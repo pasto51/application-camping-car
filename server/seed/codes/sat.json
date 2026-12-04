@@ -1,0 +1,2076 @@
+[
+ {
+  "id": "alden-boitier-de-commande-s-s-c-hd-de-l-antenne-satellite-au",
+  "brand": "Alden",
+  "appliance": "Boîtier de commande S.S.C. HD de l’antenne satellite automatique",
+  "models": "Module S.S.C. HD A (antennes Onelight, Onesat, Orbiter, AS, Megasystem… pilotées par le S.S.C.)",
+  "kind": "autre",
+  "code": "Court circuit LNB",
+  "aliases": [
+   "Court-circuit LNB",
+   "Court circuit",
+   "LNB court circuit"
+  ],
+  "meaning": "Le boîtier S.S.C. détecte un court-circuit sur le câble d’antenne (câble coaxial) entre la tête de l’antenne et le boîtier.",
+  "steps": [
+   "Éteignez le boîtier S.S.C. et le démodulateur.",
+   "Vérifiez que les fiches du câble d’antenne sont bien vissées à l’arrière du S.S.C. (entrée LNB IN), sans rien démonter.",
+   "Rallumez et relancez l’antenne."
+  ],
+  "workshop": "L’atelier contrôle le câble coaxial et ses fiches entre l’antenne et le boîtier, et le remplace si besoin.",
+  "product": "Câble coaxial et fiches F de rechange",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://alden.fr/app/uploads/2025/03/XPN-NOTICE-MODULE-SSC-V6-Auto-F-Instal-et-Util-A4ALD-14378.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "alden-boitier-de-commande-s-s-c-hd-de-l-antenne-sate-2",
+  "brand": "Alden",
+  "appliance": "Boîtier de commande S.S.C. HD de l’antenne satellite automatique",
+  "models": "Module S.S.C. HD A (antennes Onelight, Onesat, Orbiter, AS, Megasystem… pilotées par le S.S.C.)",
+  "kind": "autre",
+  "code": "Erreur LNB",
+  "aliases": [
+   "Error LNB",
+   "Erreur tete LNB"
+  ],
+  "meaning": "Les deux câbles d’antenne branchés derrière le S.S.C. sont inversés (entrée LNB IN et sortie vers le démodulateur).",
+  "steps": [
+   "Regardez l’arrière du boîtier S.S.C. : le câble qui vient du toit doit être sur « LNB IN », celui qui va au démodulateur sur « OUT TO DEMO ».",
+   "Si vous n’êtes pas sûr, n’intervertissez rien vous-même et demandez à l’atelier."
+  ],
+  "workshop": "L’atelier remet chaque câble sur la bonne prise du boîtier S.S.C.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://alden.fr/app/uploads/2025/03/XPN-NOTICE-MODULE-SSC-V6-Auto-F-Instal-et-Util-A4ALD-14378.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "alden-boitier-de-commande-s-s-c-hd-de-l-antenne-sate-3",
+  "brand": "Alden",
+  "appliance": "Boîtier de commande S.S.C. HD de l’antenne satellite automatique",
+  "models": "Module S.S.C. HD A (antennes Onelight, Onesat, Orbiter, AS, Megasystem… pilotées par le S.S.C.)",
+  "kind": "autre",
+  "code": "LNB Absent",
+  "aliases": [
+   "LNB absente",
+   "Pas de LNB",
+   "No LNB"
+  ],
+  "meaning": "Le boîtier S.S.C. ne reçoit rien de la tête de l’antenne : la liaison par le câble d’antenne est coupée.",
+  "steps": [
+   "Vérifiez que le câble d’antenne est bien vissé à l’arrière du S.S.C. (entrée LNB IN).",
+   "Éteignez puis rallumez le boîtier et relancez l’antenne."
+  ],
+  "workshop": "L’atelier contrôle le câble coaxial jusqu’au toit et la tête de l’antenne.",
+  "product": "Câble coaxial et fiches F de rechange",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://alden.fr/app/uploads/2025/03/XPN-NOTICE-MODULE-SSC-V6-Auto-F-Instal-et-Util-A4ALD-14378.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "alden-boitier-de-commande-s-s-c-hd-de-l-antenne-sate-4",
+  "brand": "Alden",
+  "appliance": "Boîtier de commande S.S.C. HD de l’antenne satellite automatique",
+  "models": "Module S.S.C. HD A (antennes Onelight, Onesat, Orbiter, AS, Megasystem… pilotées par le S.S.C.)",
+  "kind": "autre",
+  "code": "Antenne bloquée",
+  "aliases": [
+   "Antenne bloquee",
+   "Antenna blocked"
+  ],
+  "meaning": "Le boîtier S.S.C. n’arrive plus à piloter l’antenne : le câble « moteur » entre le boîtier et l’antenne ne passe plus.",
+  "steps": [
+   "Regardez depuis le sol (ou depuis une échelle stable, jamais sur un toit mouillé ou gelé) si une branche, de la neige ou du givre gêne l’antenne.",
+   "Vérifiez que la prise du câble moteur est bien enfoncée à l’arrière du S.S.C.",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "L’atelier contrôle le câble moteur et le moteur de l’antenne. Ne roulez jamais antenne levée : si elle ne se replie pas, faites-la vérifier avant de partir.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://alden.fr/app/uploads/2025/03/XPN-NOTICE-MODULE-SSC-V6-Auto-F-Instal-et-Util-A4ALD-14378.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "alden-boitier-de-commande-s-s-c-hd-de-l-antenne-sate-5",
+  "brand": "Alden",
+  "appliance": "Boîtier de commande S.S.C. HD de l’antenne satellite automatique",
+  "models": "Module S.S.C. HD A (antennes Onelight, Onesat, Orbiter, AS, Megasystem… pilotées par le S.S.C.)",
+  "kind": "autre",
+  "code": "Batterie faible",
+  "aliases": [
+   "Batterie basse",
+   "Low battery",
+   "Battery low"
+  ],
+  "meaning": "La tension de la batterie (ou de l’alimentation) est trop basse pour faire fonctionner l’antenne.",
+  "steps": [
+   "Rechargez la batterie cellule (branchez le 230 V ou roulez) puis relancez l’antenne.",
+   "Coupez les gros appareils 12 V le temps que la batterie remonte."
+  ],
+  "workshop": "L’atelier contrôle la batterie cellule et sa charge.",
+  "product": "Chargeur de batterie cellule (ou testeur de batterie)",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://alden.fr/app/uploads/2025/03/XPN-NOTICE-MODULE-SSC-V6-Auto-F-Instal-et-Util-A4ALD-14378.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "alden-boitier-de-commande-s-s-c-hd-de-l-antenne-sate-6",
+  "brand": "Alden",
+  "appliance": "Boîtier de commande S.S.C. HD de l’antenne satellite automatique",
+  "models": "Module S.S.C. HD A (antennes Onelight, Onesat, Orbiter, AS, Megasystem… pilotées par le S.S.C.)",
+  "kind": "autre",
+  "code": "-> Secu contact",
+  "aliases": [
+   "Secu contact",
+   "Sécu contact",
+   "Securite contact"
+  ],
+  "meaning": "Le contact du véhicule est mis : par sécurité, l’antenne ne peut pas se déplier.",
+  "steps": [
+   "Coupez le contact du véhicule (clé retirée), puis relancez l’antenne."
+  ],
+  "workshop": "Si le message reste contact coupé, l’atelier contrôle le fil de sécurité contact du boîtier.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://alden.fr/app/uploads/2025/03/XPN-NOTICE-MODULE-SSC-V6-Auto-F-Instal-et-Util-A4ALD-14378.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "ten-haaft-antenne-satellite-automatique-ten-haaft-code-affic",
+  "brand": "Ten Haaft",
+  "appliance": "Antenne satellite automatique Ten Haaft (code affiché sur la commande / « souris satellite »)",
+  "models": "Oyster, Oyster Digital, Oyster HDTV, CARO, Cosmo avec récepteur Ten Haaft (Digital, HD Receiver Europe)",
+  "kind": "autre",
+  "code": "E 01",
+  "aliases": [
+   "E01",
+   "E1",
+   "Error 1"
+  ],
+  "meaning": "Aucun signal de satellite n’a été trouvé pendant la recherche.",
+  "steps": [
+   "Placez le véhicule dans un endroit bien dégagé vers le sud, loin des arbres et des bâtiments, puis relancez la recherche.",
+   "Vérifiez que vous êtes bien dans la zone de réception du satellite choisi (loin dans le sud ou l’est de l’Europe, certains satellites ne passent plus)."
+  ],
+  "workshop": "L’atelier contrôle la tête de l’antenne et le réglage du satellite de recherche.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://download.ten-haaft.com/BA_Anleitung/BA_deutsch/de_hdtv_europe.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "ten-haaft-antenne-satellite-automatique-ten-haaft-co-2",
+  "brand": "Ten Haaft",
+  "appliance": "Antenne satellite automatique Ten Haaft (code affiché sur la commande / « souris satellite »)",
+  "models": "Oyster, Oyster Digital, Oyster HDTV, CARO, Cosmo avec récepteur Ten Haaft (Digital, HD Receiver Europe)",
+  "kind": "autre",
+  "code": "E 02",
+  "aliases": [
+   "E02",
+   "E2"
+  ],
+  "meaning": "L’antenne est bloquée en rotation.",
+  "steps": [
+   "Regardez depuis le sol (ou depuis une échelle stable, jamais sur un toit mouillé ou gelé) si une branche, de la neige ou du givre gêne l’antenne.",
+   "Rechargez la batterie cellule (branchez le 230 V ou roulez) puis relancez l’antenne.",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "L’atelier contrôle la rotation de l’antenne.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://download.ten-haaft.com/BA_Anleitung/BA_deutsch/de_hdtv_europe.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "ten-haaft-antenne-satellite-automatique-ten-haaft-co-3",
+  "brand": "Ten Haaft",
+  "appliance": "Antenne satellite automatique Ten Haaft (code affiché sur la commande / « souris satellite »)",
+  "models": "Oyster, Oyster Digital, Oyster HDTV, CARO, Cosmo avec récepteur Ten Haaft (Digital, HD Receiver Europe)",
+  "kind": "autre",
+  "code": "E 03",
+  "aliases": [
+   "E03",
+   "E3"
+  ],
+  "meaning": "L’antenne est bloquée en inclinaison (elle ne peut pas se lever ou se baisser).",
+  "steps": [
+   "Regardez depuis le sol (ou depuis une échelle stable, jamais sur un toit mouillé ou gelé) si une branche, de la neige ou du givre gêne l’antenne.",
+   "Rechargez la batterie cellule (branchez le 230 V ou roulez) puis relancez l’antenne.",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "L’atelier contrôle le moteur d’inclinaison de l’antenne.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://download.ten-haaft.com/BA_Anleitung/BA_deutsch/de_hdtv_europe.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "ten-haaft-antenne-satellite-automatique-ten-haaft-co-4",
+  "brand": "Ten Haaft",
+  "appliance": "Antenne satellite automatique Ten Haaft (code affiché sur la commande / « souris satellite »)",
+  "models": "Oyster, Oyster Digital, Oyster HDTV, CARO, Cosmo avec récepteur Ten Haaft (Digital, HD Receiver Europe)",
+  "kind": "autre",
+  "code": "E 04",
+  "aliases": [
+   "E04",
+   "E4"
+  ],
+  "meaning": "L’antenne ne peut pas se replier complètement et s’éteindre.",
+  "steps": [
+   "Appuyez sur EXIT : l’antenne se relève.",
+   "Regardez depuis le sol (ou depuis une échelle stable, jamais sur un toit mouillé ou gelé) si une branche, de la neige ou du givre gêne l’antenne. Faites retirer ce qui gêne dans le logement de l’antenne, puis repliez-la.",
+   "Ne coupez pas simplement l’interrupteur général tant que l’antenne n’est pas repliée."
+  ],
+  "workshop": "L’atelier contrôle le repli de l’antenne. Ne roulez jamais antenne levée : si elle ne se replie pas, faites-la vérifier avant de partir.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://download.ten-haaft.com/BA_Anleitung/BA_deutsch/de_hdtv_europe.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "ten-haaft-antenne-satellite-automatique-ten-haaft-co-5",
+  "brand": "Ten Haaft",
+  "appliance": "Antenne satellite automatique Ten Haaft (code affiché sur la commande / « souris satellite »)",
+  "models": "Oyster, Oyster Digital, Oyster HDTV, CARO, Cosmo avec récepteur Ten Haaft (Digital, HD Receiver Europe)",
+  "kind": "autre",
+  "code": "E 05",
+  "aliases": [
+   "E05",
+   "E5"
+  ],
+  "meaning": "L’antenne ne répond pas à la mise en marche ou aux commandes.",
+  "steps": [
+   "Vérifiez le fusible rouge de 10 A de l’antenne (s’il est accessible) et remplacez-le par un fusible de même calibre s’il est grillé.",
+   "Vérifiez que les câbles sont bien enfoncés à l’arrière du boîtier de commande (sans rien ouvrir).",
+   "Débranchez puis rebranchez la prise du câble de commande au récepteur, sans forcer."
+  ],
+  "workshop": "L’atelier contrôle le câble de commande et ses prises.",
+  "product": "Assortiment de fusibles auto",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://download.ten-haaft.com/BA_Anleitung/BA_deutsch/de_hdtv_europe.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "ten-haaft-antenne-satellite-automatique-ten-haaft-co-6",
+  "brand": "Ten Haaft",
+  "appliance": "Antenne satellite automatique Ten Haaft (code affiché sur la commande / « souris satellite »)",
+  "models": "Oyster, Oyster Digital, Oyster HDTV, CARO, Cosmo avec récepteur Ten Haaft (Digital, HD Receiver Europe)",
+  "kind": "autre",
+  "code": "E 06",
+  "aliases": [
+   "E06",
+   "E6"
+  ],
+  "meaning": "L’antenne ne répond pas à la mise en marche ou aux commandes.",
+  "steps": [
+   "Vérifiez le fusible rouge de 10 A de l’antenne (s’il est accessible) et remplacez-le par un fusible de même calibre s’il est grillé.",
+   "Vérifiez que les câbles sont bien enfoncés à l’arrière du boîtier de commande (sans rien ouvrir).",
+   "Débranchez puis rebranchez la prise du câble de commande au récepteur, sans forcer."
+  ],
+  "workshop": "L’atelier contrôle le câble de commande et ses prises.",
+  "product": "Assortiment de fusibles auto",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://download.ten-haaft.com/BA_Anleitung/BA_deutsch/de_hdtv_europe.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "ten-haaft-antenne-satellite-automatique-ten-haaft-co-7",
+  "brand": "Ten Haaft",
+  "appliance": "Antenne satellite automatique Ten Haaft (code affiché sur la commande / « souris satellite »)",
+  "models": "Oyster, Oyster Digital, Oyster HDTV, CARO, Cosmo avec récepteur Ten Haaft (Digital, HD Receiver Europe)",
+  "kind": "autre",
+  "code": "E 07",
+  "aliases": [
+   "E07",
+   "E7"
+  ],
+  "meaning": "Court-circuit ou coupure dans le câble d’antenne blanc ou sur l’antenne.",
+  "steps": [
+   "Vérifiez que la fiche du câble d’antenne blanc est bien vissée sur le récepteur.",
+   "Éteignez puis rallumez le récepteur."
+  ],
+  "workshop": "L’atelier contrôle le câble d’antenne et sa fiche côté tête de l’antenne.",
+  "product": "Câble coaxial et fiches F de rechange",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://download.ten-haaft.com/BA_Anleitung/BA_deutsch/de_hdtv_europe.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "ten-haaft-antenne-satellite-automatique-ten-haaft-co-8",
+  "brand": "Ten Haaft",
+  "appliance": "Antenne satellite automatique Ten Haaft (code affiché sur la commande / « souris satellite »)",
+  "models": "Oyster, Oyster Digital, Oyster HDTV, CARO, Cosmo avec récepteur Ten Haaft (Digital, HD Receiver Europe)",
+  "kind": "autre",
+  "code": "E 08",
+  "aliases": [
+   "E08",
+   "E8"
+  ],
+  "meaning": "L’antenne n’est pas alimentée (pas de tension ou tension trop faible).",
+  "steps": [
+   "Vérifiez les fusibles enfichables à l’arrière du récepteur et remplacez un fusible grillé par un fusible de même calibre.",
+   "Rechargez la batterie cellule (branchez le 230 V ou roulez) puis relancez l’antenne."
+  ],
+  "workshop": "L’atelier contrôle l’alimentation de l’antenne.",
+  "product": "Assortiment de fusibles auto",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://download.ten-haaft.com/BA_Anleitung/BA_deutsch/de_hdtv_europe.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "ten-haaft-antenne-satellite-automatique-ten-haaft-co-9",
+  "brand": "Ten Haaft",
+  "appliance": "Antenne satellite automatique Ten Haaft (code affiché sur la commande / « souris satellite »)",
+  "models": "Oyster, Oyster Digital, Oyster HDTV, CARO, Cosmo avec récepteur Ten Haaft (Digital, HD Receiver Europe)",
+  "kind": "autre",
+  "code": "E 09",
+  "aliases": [
+   "E09",
+   "E9"
+  ],
+  "meaning": "Court-circuit ou coupure dans le câble d’antenne blanc ou sur l’antenne.",
+  "steps": [
+   "Vérifiez que la fiche du câble d’antenne blanc est bien vissée sur le récepteur.",
+   "Éteignez puis rallumez le récepteur."
+  ],
+  "workshop": "L’atelier contrôle le câble d’antenne et sa fiche côté tête de l’antenne.",
+  "product": "Câble coaxial et fiches F de rechange",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://download.ten-haaft.com/BA_Anleitung/BA_deutsch/de_hdtv_europe.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "ten-haaft-antenne-satellite-automatique-ten-haaft-co-10",
+  "brand": "Ten Haaft",
+  "appliance": "Antenne satellite automatique Ten Haaft (code affiché sur la commande / « souris satellite »)",
+  "models": "Oyster, Oyster Digital, Oyster HDTV, CARO, Cosmo avec récepteur Ten Haaft (Digital, HD Receiver Europe)",
+  "kind": "autre",
+  "code": "E 10",
+  "aliases": [
+   "E10",
+   "E10"
+  ],
+  "meaning": "Alerte : la tension de la batterie baisse fortement pendant que l’antenne tourne.",
+  "steps": [
+   "Rechargez la batterie cellule dès que possible (230 V ou en roulant).",
+   "Coupez les gros appareils 12 V pendant la recherche du satellite."
+  ],
+  "workshop": "L’atelier contrôle la batterie et le branchement de l’antenne sur le 12 V du véhicule.",
+  "product": "Chargeur de batterie cellule (ou testeur de batterie)",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://download.ten-haaft.com/BA_Anleitung/BA_deutsch/de_hdtv_europe.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "ten-haaft-antenne-satellite-automatique-ten-haaft-co-11",
+  "brand": "Ten Haaft",
+  "appliance": "Antenne satellite automatique Ten Haaft (code affiché sur la commande / « souris satellite »)",
+  "models": "Oyster, Oyster Digital, Oyster HDTV, CARO, Cosmo avec récepteur Ten Haaft (Digital, HD Receiver Europe)",
+  "kind": "autre",
+  "code": "E 11",
+  "aliases": [
+   "E11",
+   "E11"
+  ],
+  "meaning": "Alerte : la tension de la batterie baisse fortement pendant que l’antenne tourne.",
+  "steps": [
+   "Rechargez la batterie cellule dès que possible (230 V ou en roulant).",
+   "Coupez les gros appareils 12 V pendant la recherche du satellite."
+  ],
+  "workshop": "L’atelier contrôle la batterie et le branchement de l’antenne sur le 12 V du véhicule.",
+  "product": "Chargeur de batterie cellule (ou testeur de batterie)",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://download.ten-haaft.com/BA_Anleitung/BA_deutsch/de_hdtv_europe.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "ten-haaft-antenne-satellite-automatique-ten-haaft-co-12",
+  "brand": "Ten Haaft",
+  "appliance": "Antenne satellite automatique Ten Haaft (code affiché sur la commande / « souris satellite »)",
+  "models": "Oyster, Oyster Digital, Oyster HDTV, CARO, Cosmo avec récepteur Ten Haaft (Digital, HD Receiver Europe)",
+  "kind": "autre",
+  "code": "E 12",
+  "aliases": [
+   "E12",
+   "E12"
+  ],
+  "meaning": "Alerte : la tension de la batterie baisse fortement pendant que l’antenne tourne.",
+  "steps": [
+   "Rechargez la batterie cellule dès que possible (230 V ou en roulant).",
+   "Coupez les gros appareils 12 V pendant la recherche du satellite."
+  ],
+  "workshop": "L’atelier contrôle la batterie et le branchement de l’antenne sur le 12 V du véhicule.",
+  "product": "Chargeur de batterie cellule (ou testeur de batterie)",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://download.ten-haaft.com/BA_Anleitung/BA_deutsch/de_hdtv_europe.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "ten-haaft-antenne-satellite-automatique-ten-haaft-co-13",
+  "brand": "Ten Haaft",
+  "appliance": "Antenne satellite automatique Ten Haaft (code affiché sur la commande / « souris satellite »)",
+  "models": "Oyster, Oyster Digital, Oyster HDTV, CARO, Cosmo avec récepteur Ten Haaft (Digital, HD Receiver Europe)",
+  "kind": "autre",
+  "code": "E 14",
+  "aliases": [
+   "E14",
+   "E14"
+  ],
+  "meaning": "Le récepteur reçoit une réponse anormale de l’antenne (antenne non compatible, alimentation instable ou relais d’alimentation usé).",
+  "steps": [
+   "Éteignez le chargeur ou les appareils qui perturbent le 12 V, puis relancez l’antenne.",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "L’atelier contrôle la compatibilité de l’antenne, le relais et l’alimentation.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://download.ten-haaft.com/BA_Anleitung/BA_deutsch/de_hdtv_europe.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "ten-haaft-antenne-satellite-automatique-ten-haaft-co-14",
+  "brand": "Ten Haaft",
+  "appliance": "Antenne satellite automatique Ten Haaft (code affiché sur la commande / « souris satellite »)",
+  "models": "Oyster, Oyster Digital, Oyster HDTV, CARO, Cosmo avec récepteur Ten Haaft (Digital, HD Receiver Europe)",
+  "kind": "autre",
+  "code": "E 15",
+  "aliases": [
+   "E15",
+   "E15"
+  ],
+  "meaning": "Le récepteur reçoit une réponse anormale de l’antenne (antenne non compatible, alimentation instable ou relais d’alimentation usé).",
+  "steps": [
+   "Éteignez le chargeur ou les appareils qui perturbent le 12 V, puis relancez l’antenne.",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "L’atelier contrôle la compatibilité de l’antenne, le relais et l’alimentation.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://download.ten-haaft.com/BA_Anleitung/BA_deutsch/de_hdtv_europe.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "ten-haaft-antenne-satellite-automatique-ten-haaft-co-15",
+  "brand": "Ten Haaft",
+  "appliance": "Antenne satellite automatique Ten Haaft (code affiché sur la commande / « souris satellite »)",
+  "models": "Oyster, Oyster Digital, Oyster HDTV, CARO, Cosmo avec récepteur Ten Haaft (Digital, HD Receiver Europe)",
+  "kind": "autre",
+  "code": "E 16",
+  "aliases": [
+   "E16"
+  ],
+  "meaning": "Erreur de configuration du modèle d’antenne (souvent après une mise à jour mal faite).",
+  "steps": [
+   "Notez le code et ne relancez pas en boucle."
+  ],
+  "workshop": "Le récepteur doit partir au service après-vente du fabricant pour être reconfiguré.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://download.ten-haaft.com/BA_Anleitung/BA_deutsch/de_hdtv_europe.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "ten-haaft-antenne-satellite-automatique-ten-haaft-co-16",
+  "brand": "Ten Haaft",
+  "appliance": "Antenne satellite automatique Ten Haaft (code affiché sur la commande / « souris satellite »)",
+  "models": "Oyster, Oyster Digital, Oyster HDTV, CARO, Cosmo avec récepteur Ten Haaft (Digital, HD Receiver Europe)",
+  "kind": "autre",
+  "code": "E 17",
+  "aliases": [
+   "E17"
+  ],
+  "meaning": "Le récepteur a trouvé des données anormales dans sa mémoire et les a corrigées.",
+  "steps": [
+   "Éteignez puis rallumez le récepteur.",
+   "Refaites si besoin certains réglages (par exemple le satellite de recherche)."
+  ],
+  "workshop": "",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://download.ten-haaft.com/BA_Anleitung/BA_deutsch/de_hdtv_europe.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "ten-haaft-antenne-satellite-automatique-ten-haaft-co-17",
+  "brand": "Ten Haaft",
+  "appliance": "Antenne satellite automatique Ten Haaft (code affiché sur la commande / « souris satellite »)",
+  "models": "Oyster, Oyster Digital, Oyster HDTV, CARO, Cosmo avec récepteur Ten Haaft (Digital, HD Receiver Europe)",
+  "kind": "autre",
+  "code": "E 18",
+  "aliases": [
+   "E18"
+  ],
+  "meaning": "Défaut de fin de course ou de mécanique dans l’antenne, parfois à cause du gel.",
+  "steps": [
+   "Par temps de gel, attendez que l’antenne dégèle avant de relancer.",
+   "Regardez depuis le sol (ou depuis une échelle stable, jamais sur un toit mouillé ou gelé) si une branche, de la neige ou du givre gêne l’antenne."
+  ],
+  "workshop": "L’atelier contrôle la mécanique et les fins de course de l’antenne. Ne roulez jamais antenne levée : si elle ne se replie pas, faites-la vérifier avant de partir.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://download.ten-haaft.com/BA_Anleitung/BA_deutsch/de_hdtv_europe.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "ten-haaft-antenne-satellite-automatique-ten-haaft-co-18",
+  "brand": "Ten Haaft",
+  "appliance": "Antenne satellite automatique Ten Haaft (code affiché sur la commande / « souris satellite »)",
+  "models": "Oyster, Oyster Digital, Oyster HDTV, CARO, Cosmo avec récepteur Ten Haaft (Digital, HD Receiver Europe)",
+  "kind": "autre",
+  "code": "E 19",
+  "aliases": [
+   "E19"
+  ],
+  "meaning": "L’autotest a trouvé un défaut matériel. N’utilisez plus l’appareil, il risque d’autres dégâts.",
+  "steps": [
+   "Ne relancez plus l’antenne et coupez le récepteur."
+  ],
+  "workshop": "L’appareil doit partir au service après-vente du fabricant.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://download.ten-haaft.com/BA_Anleitung/BA_deutsch/de_hdtv_europe.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "kathrein-antenne-satellite-automatique-kathrein-voyant-du-bo",
+  "brand": "Kathrein",
+  "appliance": "Antenne satellite automatique Kathrein (voyant du boîtier CAP-Konverter V2 ou du bouton extérieur)",
+  "models": "CAP 650 GPS, HDP 650 GPS avec CAP-Konverter V2",
+  "kind": "autre",
+  "code": "1 clignotement rouge",
+  "aliases": [
+   "1 clignotements",
+   "Voyant rouge 1 fois",
+   "LED rouge 1x",
+   "1x rouge"
+  ],
+  "meaning": "Pas de liaison entre le boîtier de commande et l’antenne.",
+  "steps": [
+   "Vérifiez que les câbles sont bien enfoncés à l’arrière du boîtier de commande (sans rien ouvrir).",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne.",
+   "Après avoir réglé la cause, appuyez une fois sur le bouton extérieur pour effacer l’erreur."
+  ],
+  "workshop": "L’atelier contrôle le câblage entre le boîtier et l’antenne.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://fbr.etailercdn.de/media/org/orgb_K/orgid_123/1853172_501_272010.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "kathrein-antenne-satellite-automatique-kathrein-voya-2",
+  "brand": "Kathrein",
+  "appliance": "Antenne satellite automatique Kathrein (voyant du boîtier CAP-Konverter V2 ou du bouton extérieur)",
+  "models": "CAP 650 GPS, HDP 650 GPS avec CAP-Konverter V2",
+  "kind": "autre",
+  "code": "2 clignotements rouges",
+  "aliases": [
+   "2 clignotements",
+   "Voyant rouge 2 fois",
+   "LED rouge 2x",
+   "2x rouge"
+  ],
+  "meaning": "Satellite non trouvé.",
+  "steps": [
+   "Placez le véhicule dans un endroit bien dégagé vers le sud, loin des arbres et des bâtiments, puis relancez la recherche.",
+   "Vérifiez que l’ordre des satellites dans le démodulateur est le même que dans le boîtier de commande.",
+   "Après avoir réglé la cause, appuyez une fois sur le bouton extérieur pour effacer l’erreur."
+  ],
+  "workshop": "L’atelier contrôle la tête de l’antenne et les réglages.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://fbr.etailercdn.de/media/org/orgb_K/orgid_123/1853172_501_272010.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "kathrein-antenne-satellite-automatique-kathrein-voya-3",
+  "brand": "Kathrein",
+  "appliance": "Antenne satellite automatique Kathrein (voyant du boîtier CAP-Konverter V2 ou du bouton extérieur)",
+  "models": "CAP 650 GPS, HDP 650 GPS avec CAP-Konverter V2",
+  "kind": "autre",
+  "code": "3 clignotements rouges",
+  "aliases": [
+   "3 clignotements",
+   "Voyant rouge 3 fois",
+   "LED rouge 3x",
+   "3x rouge"
+  ],
+  "meaning": "Le contact du véhicule est mis : l’antenne ne se déplie pas par sécurité.",
+  "steps": [
+   "Coupez le contact du véhicule, puis relancez l’antenne.",
+   "Après avoir réglé la cause, appuyez une fois sur le bouton extérieur pour effacer l’erreur."
+  ],
+  "workshop": "Si l’erreur reste contact coupé, l’atelier contrôle le fil de contact du boîtier.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://fbr.etailercdn.de/media/org/orgb_K/orgid_123/1853172_501_272010.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "kathrein-antenne-satellite-automatique-kathrein-voya-4",
+  "brand": "Kathrein",
+  "appliance": "Antenne satellite automatique Kathrein (voyant du boîtier CAP-Konverter V2 ou du bouton extérieur)",
+  "models": "CAP 650 GPS, HDP 650 GPS avec CAP-Konverter V2",
+  "kind": "autre",
+  "code": "4 clignotements rouges",
+  "aliases": [
+   "4 clignotements",
+   "Voyant rouge 4 fois",
+   "LED rouge 4x",
+   "4x rouge"
+  ],
+  "meaning": "L’unité qui fait tourner l’antenne est bloquée.",
+  "steps": [
+   "Regardez depuis le sol (ou depuis une échelle stable, jamais sur un toit mouillé ou gelé) si une branche, de la neige ou du givre gêne l’antenne.",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne.",
+   "Après avoir réglé la cause, appuyez une fois sur le bouton extérieur pour effacer l’erreur."
+  ],
+  "workshop": "L’atelier contrôle la mécanique de l’antenne. Ne roulez jamais antenne levée : si elle ne se replie pas, faites-la vérifier avant de partir.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://fbr.etailercdn.de/media/org/orgb_K/orgid_123/1853172_501_272010.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "kathrein-antenne-satellite-automatique-kathrein-voya-5",
+  "brand": "Kathrein",
+  "appliance": "Antenne satellite automatique Kathrein (voyant du boîtier CAP-Konverter V2 ou du bouton extérieur)",
+  "models": "CAP 650 GPS, HDP 650 GPS avec CAP-Konverter V2",
+  "kind": "autre",
+  "code": "5 clignotements rouges",
+  "aliases": [
+   "5 clignotements",
+   "Voyant rouge 5 fois",
+   "LED rouge 5x",
+   "5x rouge"
+  ],
+  "meaning": "La tension de la batterie est trop basse.",
+  "steps": [
+   "Rechargez la batterie cellule (branchez le 230 V ou roulez) puis relancez l’antenne.",
+   "Après avoir réglé la cause, appuyez une fois sur le bouton extérieur pour effacer l’erreur."
+  ],
+  "workshop": "L’atelier contrôle la batterie cellule et sa charge.",
+  "product": "Chargeur de batterie cellule (ou testeur de batterie)",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://fbr.etailercdn.de/media/org/orgb_K/orgid_123/1853172_501_272010.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "kathrein-antenne-satellite-automatique-kathrein-voya-6",
+  "brand": "Kathrein",
+  "appliance": "Antenne satellite automatique Kathrein (voyant du boîtier CAP-Konverter V2 ou du bouton extérieur)",
+  "models": "CAP 650 GPS, HDP 650 GPS avec CAP-Konverter V2",
+  "kind": "autre",
+  "code": "6 clignotements rouges",
+  "aliases": [
+   "6 clignotements",
+   "Voyant rouge 6 fois",
+   "LED rouge 6x",
+   "6x rouge"
+  ],
+  "meaning": "Alerte de température : l’appareil est trop chaud ou trop froid pour fonctionner.",
+  "steps": [
+   "Attendez que la température redevienne normale (ombre en plein soleil, réchauffement par grand froid), puis relancez.",
+   "Après avoir réglé la cause, appuyez une fois sur le bouton extérieur pour effacer l’erreur."
+  ],
+  "workshop": "L’atelier contrôle l’antenne si l’alerte revient par temps normal.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://fbr.etailercdn.de/media/org/orgb_K/orgid_123/1853172_501_272010.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "kathrein-antenne-satellite-automatique-kathrein-voya-7",
+  "brand": "Kathrein",
+  "appliance": "Antenne satellite automatique Kathrein (voyant du boîtier CAP-Konverter V2 ou du bouton extérieur)",
+  "models": "CAP 650 GPS, HDP 650 GPS avec CAP-Konverter V2",
+  "kind": "autre",
+  "code": "7 clignotements rouges",
+  "aliases": [
+   "7 clignotements",
+   "Voyant rouge 7 fois",
+   "LED rouge 7x",
+   "7x rouge"
+  ],
+  "meaning": "La liste des programmes (satellites) enregistrée est en défaut.",
+  "steps": [
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne.",
+   "Après avoir réglé la cause, appuyez une fois sur le bouton extérieur pour effacer l’erreur."
+  ],
+  "workshop": "L’atelier ou le magasin recharge la liste des satellites (mise à jour par clé USB).",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://fbr.etailercdn.de/media/org/orgb_K/orgid_123/1853172_501_272010.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "kathrein-antenne-satellite-automatique-kathrein-voya-8",
+  "brand": "Kathrein",
+  "appliance": "Antenne satellite automatique Kathrein (voyant du boîtier CAP-Konverter V2 ou du bouton extérieur)",
+  "models": "CAP 650 GPS, HDP 650 GPS avec CAP-Konverter V2",
+  "kind": "autre",
+  "code": "8 clignotements rouges",
+  "aliases": [
+   "8 clignotements",
+   "Voyant rouge 8 fois",
+   "LED rouge 8x",
+   "8x rouge"
+  ],
+  "meaning": "Le logiciel de l’antenne est trop ancien.",
+  "steps": [
+   "Notez le code : une mise à jour du logiciel est nécessaire.",
+   "Après avoir réglé la cause, appuyez une fois sur le bouton extérieur pour effacer l’erreur."
+  ],
+  "workshop": "L’atelier ou le magasin fait la mise à jour du logiciel par clé USB.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://fbr.etailercdn.de/media/org/orgb_K/orgid_123/1853172_501_272010.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "kathrein-antenne-satellite-automatique-kathrein-voya-9",
+  "brand": "Kathrein",
+  "appliance": "Antenne satellite automatique Kathrein (voyant du boîtier CAP-Konverter V2 ou du bouton extérieur)",
+  "models": "CAP 650 GPS, HDP 650 GPS avec CAP-Konverter V2",
+  "kind": "autre",
+  "code": "9 clignotements rouges",
+  "aliases": [
+   "9 clignotements",
+   "Voyant rouge 9 fois",
+   "LED rouge 9x",
+   "9x rouge"
+  ],
+  "meaning": "L’antenne doit être recalibrée.",
+  "steps": [
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne.",
+   "Après avoir réglé la cause, appuyez une fois sur le bouton extérieur pour effacer l’erreur."
+  ],
+  "workshop": "L’atelier fait le calibrage de l’antenne.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://fbr.etailercdn.de/media/org/orgb_K/orgid_123/1853172_501_272010.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "kathrein-antenne-satellite-automatique-kathrein-voya-10",
+  "brand": "Kathrein",
+  "appliance": "Antenne satellite automatique Kathrein (voyant du boîtier CAP-Konverter V2 ou du bouton extérieur)",
+  "models": "HDS 166, HDS 166 plus avec CAP-Konverter V2",
+  "kind": "autre",
+  "code": "Voyant rouge clignotant",
+  "aliases": [
+   "LED rouge clignote",
+   "Rouge clignotant"
+  ],
+  "meaning": "Pas de liaison avec l’antenne.",
+  "steps": [
+   "Vérifiez que les câbles sont bien enfoncés à l’arrière du boîtier de commande (sans rien ouvrir).",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne.",
+   "Après avoir réglé la cause, appuyez une fois sur le bouton extérieur pour effacer l’erreur."
+  ],
+  "workshop": "L’atelier contrôle le câblage entre le boîtier et l’antenne.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://gzhls.at/blob/ldb/b/6/d/5/28a9a33c4f7c1510f14d1f300e1315aaa375.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "kathrein-antenne-satellite-automatique-kathrein-voya-11",
+  "brand": "Kathrein",
+  "appliance": "Antenne satellite automatique Kathrein (voyant du boîtier CAP-Konverter V2 ou du bouton extérieur)",
+  "models": "HDS 166, HDS 166 plus avec CAP-Konverter V2",
+  "kind": "autre",
+  "code": "Voyant vert clignotant",
+  "aliases": [
+   "LED verte clignote",
+   "Vert clignotant"
+  ],
+  "meaning": "La liaison avec l’antenne est bonne, mais aucun satellite n’a été trouvé.",
+  "steps": [
+   "Placez le véhicule dans un endroit bien dégagé vers le sud, loin des arbres et des bâtiments, puis relancez la recherche.",
+   "Après avoir réglé la cause, appuyez une fois sur le bouton extérieur pour effacer l’erreur."
+  ],
+  "workshop": "L’atelier contrôle la tête de l’antenne et les réglages.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://gzhls.at/blob/ldb/b/6/d/5/28a9a33c4f7c1510f14d1f300e1315aaa375.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "teleco-antenne-satellite-automatique-teleco-message-sur-l-ec",
+  "brand": "Teleco",
+  "appliance": "Antenne satellite automatique Teleco (message sur l’écran du panneau de commande)",
+  "models": "Flat Sat Easy Smart, Flat Sat Classic Smart",
+  "kind": "autre",
+  "code": "NO SAT",
+  "aliases": [
+   "No sat",
+   "Nosat",
+   "Pas de satellite"
+  ],
+  "meaning": "Aucun satellite trouvé.",
+  "steps": [
+   "Placez le véhicule dans un endroit bien dégagé vers le sud, loin des arbres et des bâtiments, puis relancez la recherche.",
+   "Vérifiez que vous êtes dans la zone de réception du satellite choisi.",
+   "Vérifiez que les câbles sont bien branchés sur le boîtier de commande."
+  ],
+  "workshop": "L’atelier contrôle le câble de la tête de l’antenne et les branchements.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.scan-terieur.com/assets/files/Customer%20Information/TELECO-MANUALS/Automatic/istr%20flat%20SMART%20easy%20ing%2008_17.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "teleco-antenne-satellite-automatique-teleco-message--2",
+  "brand": "Teleco",
+  "appliance": "Antenne satellite automatique Teleco (message sur l’écran du panneau de commande)",
+  "models": "Flat Sat Easy Smart, Flat Sat Classic Smart",
+  "kind": "autre",
+  "code": "EL Error",
+  "aliases": [
+   "EL ERR",
+   "Erreur EL",
+   "Elevation error"
+  ],
+  "meaning": "Le moteur qui lève l’antenne est bloqué.",
+  "steps": [
+   "Regardez depuis le sol (ou depuis une échelle stable, jamais sur un toit mouillé ou gelé) si une branche, de la neige ou du givre gêne l’antenne.",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "L’atelier contrôle le moteur de levée. Ne roulez jamais antenne levée : si elle ne se replie pas, faites-la vérifier avant de partir.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.scan-terieur.com/assets/files/Customer%20Information/TELECO-MANUALS/Automatic/istr%20flat%20SMART%20easy%20ing%2008_17.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "teleco-antenne-satellite-automatique-teleco-message--3",
+  "brand": "Teleco",
+  "appliance": "Antenne satellite automatique Teleco (message sur l’écran du panneau de commande)",
+  "models": "Flat Sat Easy Smart, Flat Sat Classic Smart",
+  "kind": "autre",
+  "code": "AZ Error",
+  "aliases": [
+   "AZ ERR",
+   "Erreur AZ",
+   "Azimuth error"
+  ],
+  "meaning": "Le moteur qui fait tourner l’antenne est bloqué.",
+  "steps": [
+   "Regardez depuis le sol (ou depuis une échelle stable, jamais sur un toit mouillé ou gelé) si une branche, de la neige ou du givre gêne l’antenne.",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "L’atelier contrôle le moteur de rotation.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.scan-terieur.com/assets/files/Customer%20Information/TELECO-MANUALS/Automatic/istr%20flat%20SMART%20easy%20ing%2008_17.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "teleco-antenne-satellite-automatique-teleco-message--4",
+  "brand": "Teleco",
+  "appliance": "Antenne satellite automatique Teleco (message sur l’écran du panneau de commande)",
+  "models": "Flat Sat Easy Smart, Flat Sat Classic Smart",
+  "kind": "autre",
+  "code": "Error 9",
+  "aliases": [
+   "Err 9",
+   "Erreur 9",
+   "E9"
+  ],
+  "meaning": "Défaut d’un moteur au moment de la mise en marche.",
+  "steps": [
+   "Regardez depuis le sol (ou depuis une échelle stable, jamais sur un toit mouillé ou gelé) si une branche, de la neige ou du givre gêne l’antenne.",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "L’atelier contrôle les moteurs de l’antenne.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.scan-terieur.com/assets/files/Customer%20Information/TELECO-MANUALS/Automatic/istr%20flat%20SMART%20easy%20ing%2008_17.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "selfsat-antenne-satellite-automatique-selfsat-snipe-voyant-e",
+  "brand": "Selfsat",
+  "appliance": "Antenne satellite automatique Selfsat Snipe (voyant « erreur » et message sur l’écran du contrôleur)",
+  "models": "Snipe 2 (contrôleur à écran)",
+  "kind": "autre",
+  "code": "HOME POSITION error",
+  "aliases": [
+   "Home position",
+   "Erreur de position d'origine",
+   "Home error"
+  ],
+  "meaning": "L’antenne ne revient pas à sa position repliée dans le temps prévu, ou le contrôleur ne la voit pas repliée.",
+  "steps": [
+   "Regardez depuis le sol (ou depuis une échelle stable, jamais sur un toit mouillé ou gelé) si une branche, de la neige ou du givre gêne l’antenne.",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "L’atelier ou le magasin contrôle le capteur de fin de course. Ne roulez jamais antenne levée : si elle ne se replie pas, faites-la vérifier avant de partir.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.doebis.de/wp-content/uploads/2022/05/bda_selfsat_snipe_2.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "selfsat-antenne-satellite-automatique-selfsat-snipe--2",
+  "brand": "Selfsat",
+  "appliance": "Antenne satellite automatique Selfsat Snipe (voyant « erreur » et message sur l’écran du contrôleur)",
+  "models": "Snipe 2 (contrôleur à écran)",
+  "kind": "autre",
+  "code": "TUNNER error",
+  "aliases": [
+   "TUNER error",
+   "Erreur du tuner",
+   "Tuner"
+  ],
+  "meaning": "L’antenne ne reçoit aucune réponse en cherchant le satellite (réglage ou récepteur interne en défaut).",
+  "steps": [
+   "Placez le véhicule dans un endroit bien dégagé vers le sud, loin des arbres et des bâtiments, puis relancez la recherche.",
+   "Choisissez un autre satellite (par exemple Astra 3) ; s’il est trouvé, revenez sur votre satellite habituel.",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "Le magasin ou l’atelier contrôle les réglages et le récepteur interne de l’antenne.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.doebis.de/wp-content/uploads/2022/05/bda_selfsat_snipe_2.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "selfsat-antenne-satellite-automatique-selfsat-snipe--3",
+  "brand": "Selfsat",
+  "appliance": "Antenne satellite automatique Selfsat Snipe (voyant « erreur » et message sur l’écran du contrôleur)",
+  "models": "Snipe 2 (contrôleur à écran)",
+  "kind": "autre",
+  "code": "MOVEMENT error",
+  "aliases": [
+   "Erreur de mouvement",
+   "Movement"
+  ],
+  "meaning": "L’antenne n’arrive pas à se mettre dans la bonne position.",
+  "steps": [
+   "Regardez depuis le sol (ou depuis une échelle stable, jamais sur un toit mouillé ou gelé) si une branche, de la neige ou du givre gêne l’antenne.",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "Si l’antenne fait du bruit sans bouger, le magasin ou l’atelier contrôle la mécanique.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.doebis.de/wp-content/uploads/2022/05/bda_selfsat_snipe_2.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "selfsat-antenne-satellite-automatique-selfsat-snipe--4",
+  "brand": "Selfsat",
+  "appliance": "Antenne satellite automatique Selfsat Snipe (voyant « erreur » et message sur l’écran du contrôleur)",
+  "models": "Snipe 2 (contrôleur à écran)",
+  "kind": "autre",
+  "code": "COMMUNICATION error",
+  "aliases": [
+   "Erreur de communication",
+   "Communication"
+  ],
+  "meaning": "La liaison entre l’antenne et le contrôleur est coupée depuis plus de 5 secondes.",
+  "steps": [
+   "Vérifiez que le câble entre le contrôleur et l’antenne est bien branché (sur la prise de gauche de l’antenne).",
+   "Vérifiez que le câble d’alimentation n’est pas abîmé et bien branché.",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "Le magasin ou l’atelier contrôle le câblage de l’antenne.",
+  "product": "Câble coaxial et fiches F de rechange",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.doebis.de/wp-content/uploads/2022/05/bda_selfsat_snipe_2.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "megasat-antenne-satellite-automatique-megasat-voyants-numero",
+  "brand": "Megasat",
+  "appliance": "Antenne satellite automatique Megasat (voyants numérotés du boîtier de commande, avec bip)",
+  "models": "Caravanman 65 / 85 Premium V2",
+  "kind": "autre",
+  "code": "Erreur 1",
+  "aliases": [
+   "Error 1",
+   "Fehler 1",
+   "Err 1",
+   "LED 1"
+  ],
+  "meaning": "Défaut du capteur de hauteur à l’ouverture.",
+  "steps": [
+   "Vérifiez que le câble de commande est bien branché sur le boîtier de commande (sans rien ouvrir).",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "L’atelier contrôle le câble de commande côté antenne et le capteur.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.megasat.tv/wp-content/uploads/wpfd/preview_files/megasat_caravanman_65_85_v2_bedienungsanleitung(ad0345499701a306fd926b3623bf8d44).pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "megasat-antenne-satellite-automatique-megasat-voyant-2",
+  "brand": "Megasat",
+  "appliance": "Antenne satellite automatique Megasat (voyants numérotés du boîtier de commande, avec bip)",
+  "models": "Caravanman 65 / 85 Premium V2",
+  "kind": "autre",
+  "code": "Erreur 2",
+  "aliases": [
+   "Error 2",
+   "Fehler 2",
+   "Err 2",
+   "LED 2"
+  ],
+  "meaning": "Défaut du capteur de hauteur à la fermeture.",
+  "steps": [
+   "Vérifiez que le câble de commande est bien branché sur le boîtier de commande (sans rien ouvrir).",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "L’atelier contrôle le câble de commande côté antenne et le capteur. Ne roulez jamais antenne levée : si elle ne se replie pas, faites-la vérifier avant de partir.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.megasat.tv/wp-content/uploads/wpfd/preview_files/megasat_caravanman_65_85_v2_bedienungsanleitung(ad0345499701a306fd926b3623bf8d44).pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "megasat-antenne-satellite-automatique-megasat-voyant-3",
+  "brand": "Megasat",
+  "appliance": "Antenne satellite automatique Megasat (voyants numérotés du boîtier de commande, avec bip)",
+  "models": "Caravanman 65 / 85 Premium V2",
+  "kind": "autre",
+  "code": "Erreur 3",
+  "aliases": [
+   "Error 3",
+   "Fehler 3",
+   "Err 3",
+   "LED 1 + LED 2"
+  ],
+  "meaning": "L’antenne n’atteint pas ses contacts de rotation à temps : quelque chose gêne son mouvement.",
+  "steps": [
+   "Regardez depuis le sol (ou depuis une échelle stable, jamais sur un toit mouillé ou gelé) si une branche, de la neige ou du givre gêne l’antenne.",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "L’atelier contrôle la rotation de l’antenne.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.megasat.tv/wp-content/uploads/wpfd/preview_files/megasat_caravanman_65_85_v2_bedienungsanleitung(ad0345499701a306fd926b3623bf8d44).pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "megasat-antenne-satellite-automatique-megasat-voyant-4",
+  "brand": "Megasat",
+  "appliance": "Antenne satellite automatique Megasat (voyants numérotés du boîtier de commande, avec bip)",
+  "models": "Caravanman 65 / 85 Premium V2",
+  "kind": "autre",
+  "code": "Erreur 4",
+  "aliases": [
+   "Error 4",
+   "Fehler 4",
+   "Err 4",
+   "LED 3"
+  ],
+  "meaning": "Coupure du contact de rotation côté fermeture (0°) pendant le fonctionnement.",
+  "steps": [
+   "Vérifiez que le câble de commande est bien branché sur le boîtier de commande (sans rien ouvrir).",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "L’atelier contrôle le câble de commande et les contacts de l’antenne.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.megasat.tv/wp-content/uploads/wpfd/preview_files/megasat_caravanman_65_85_v2_bedienungsanleitung(ad0345499701a306fd926b3623bf8d44).pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "megasat-antenne-satellite-automatique-megasat-voyant-5",
+  "brand": "Megasat",
+  "appliance": "Antenne satellite automatique Megasat (voyants numérotés du boîtier de commande, avec bip)",
+  "models": "Caravanman 65 / 85 Premium V2",
+  "kind": "autre",
+  "code": "Erreur 5",
+  "aliases": [
+   "Error 5",
+   "Fehler 5",
+   "Err 5",
+   "LED 1 + LED 3"
+  ],
+  "meaning": "Coupure du contact de rotation retour (360°) pendant le fonctionnement.",
+  "steps": [
+   "Vérifiez que le câble de commande est bien branché sur le boîtier de commande (sans rien ouvrir).",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "L’atelier contrôle le câble de commande et les contacts de l’antenne.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.megasat.tv/wp-content/uploads/wpfd/preview_files/megasat_caravanman_65_85_v2_bedienungsanleitung(ad0345499701a306fd926b3623bf8d44).pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "megasat-antenne-satellite-automatique-megasat-voyant-6",
+  "brand": "Megasat",
+  "appliance": "Antenne satellite automatique Megasat (voyants numérotés du boîtier de commande, avec bip)",
+  "models": "Caravanman 65 / 85 Premium V2",
+  "kind": "autre",
+  "code": "Erreur 6",
+  "aliases": [
+   "Error 6",
+   "Fehler 6",
+   "Err 6",
+   "LED 2 + LED 3"
+  ],
+  "meaning": "Coupure de la liaison avec le contact avant (0°) pendant le fonctionnement.",
+  "steps": [
+   "Vérifiez que le câble de commande est bien branché sur le boîtier de commande (sans rien ouvrir).",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "L’atelier contrôle le câble de commande et les contacts de l’antenne.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.megasat.tv/wp-content/uploads/wpfd/preview_files/megasat_caravanman_65_85_v2_bedienungsanleitung(ad0345499701a306fd926b3623bf8d44).pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "megasat-antenne-satellite-automatique-megasat-voyant-7",
+  "brand": "Megasat",
+  "appliance": "Antenne satellite automatique Megasat (voyants numérotés du boîtier de commande, avec bip)",
+  "models": "Caravanman 65 / 85 Premium V2",
+  "kind": "autre",
+  "code": "Erreur 7",
+  "aliases": [
+   "Error 7",
+   "Fehler 7",
+   "Err 7",
+   "LED 1 + LED 2 + LED 3"
+  ],
+  "meaning": "Coupure de la liaison avec le contact arrière (180°), ou câble de commande débranché.",
+  "steps": [
+   "Vérifiez que le câble de commande est bien branché sur le boîtier de commande (sans rien ouvrir).",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "L’atelier contrôle le câble de commande et les contacts de l’antenne.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.megasat.tv/wp-content/uploads/wpfd/preview_files/megasat_caravanman_65_85_v2_bedienungsanleitung(ad0345499701a306fd926b3623bf8d44).pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "megasat-antenne-satellite-automatique-megasat-voyant-8",
+  "brand": "Megasat",
+  "appliance": "Antenne satellite automatique Megasat (voyants numérotés du boîtier de commande, avec bip)",
+  "models": "Caravanman 65 / 85 Premium V2",
+  "kind": "autre",
+  "code": "Erreur 8",
+  "aliases": [
+   "Error 8",
+   "Fehler 8",
+   "Err 8",
+   "LED 4"
+  ],
+  "meaning": "La tête de l’antenne (LNB) ou son câble n’est pas branché ou est abîmé.",
+  "steps": [
+   "Vérifiez que le câble d’antenne (LNB) est bien vissé sur le boîtier de commande.",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "L’atelier contrôle le câble et la tête de l’antenne.",
+  "product": "Câble coaxial et fiches F de rechange",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.megasat.tv/wp-content/uploads/wpfd/preview_files/megasat_caravanman_65_85_v2_bedienungsanleitung(ad0345499701a306fd926b3623bf8d44).pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "megasat-antenne-satellite-automatique-megasat-voyant-9",
+  "brand": "Megasat",
+  "appliance": "Antenne satellite automatique Megasat (voyants numérotés du boîtier de commande, avec bip)",
+  "models": "Caravanman 65 / 85 Premium V2",
+  "kind": "autre",
+  "code": "Erreur 9",
+  "aliases": [
+   "Error 9",
+   "Fehler 9",
+   "Err 9",
+   "LED 1 + LED 4"
+  ],
+  "meaning": "Une carte électronique de l’antenne (recherche, capteurs ou GPS) n’est pas reliée ou est abîmée.",
+  "steps": [
+   "Vérifiez que le câble de commande est bien branché sur le boîtier de commande (sans rien ouvrir).",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "L’atelier contrôle les broches du câble de commande et les cartes de l’antenne.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.megasat.tv/wp-content/uploads/wpfd/preview_files/megasat_caravanman_65_85_v2_bedienungsanleitung(ad0345499701a306fd926b3623bf8d44).pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "megasat-antenne-satellite-automatique-megasat-voyant-10",
+  "brand": "Megasat",
+  "appliance": "Antenne satellite automatique Megasat (voyants numérotés du boîtier de commande, avec bip)",
+  "models": "Caravanman 65 / 85 Premium V2",
+  "kind": "autre",
+  "code": "Erreur 10",
+  "aliases": [
+   "Error 10",
+   "Fehler 10",
+   "Err 10",
+   "LED 2 + LED 4"
+  ],
+  "meaning": "Défaut du capteur du moteur de rotation.",
+  "steps": [
+   "Vérifiez que le câble de commande est bien branché sur le boîtier de commande (sans rien ouvrir).",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "L’atelier contrôle le moteur de rotation et son câble.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.megasat.tv/wp-content/uploads/wpfd/preview_files/megasat_caravanman_65_85_v2_bedienungsanleitung(ad0345499701a306fd926b3623bf8d44).pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "megasat-antenne-satellite-automatique-megasat-voyant-11",
+  "brand": "Megasat",
+  "appliance": "Antenne satellite automatique Megasat (voyants numérotés du boîtier de commande, avec bip)",
+  "models": "Caravanman 65 / 85 Premium V2",
+  "kind": "autre",
+  "code": "Erreur 11",
+  "aliases": [
+   "Error 11",
+   "Fehler 11",
+   "Err 11",
+   "LED 1 + LED 2 + LED 4"
+  ],
+  "meaning": "Le moteur de rotation force trop (surintensité) : quelque chose gêne l’antenne.",
+  "steps": [
+   "Regardez depuis le sol (ou depuis une échelle stable, jamais sur un toit mouillé ou gelé) si une branche, de la neige ou du givre gêne l’antenne.",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "L’atelier contrôle le moteur de rotation.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.megasat.tv/wp-content/uploads/wpfd/preview_files/megasat_caravanman_65_85_v2_bedienungsanleitung(ad0345499701a306fd926b3623bf8d44).pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "megasat-antenne-satellite-automatique-megasat-voyant-12",
+  "brand": "Megasat",
+  "appliance": "Antenne satellite automatique Megasat (voyants numérotés du boîtier de commande, avec bip)",
+  "models": "Caravanman 65 / 85 Premium V2",
+  "kind": "autre",
+  "code": "Erreur 12",
+  "aliases": [
+   "Error 12",
+   "Fehler 12",
+   "Err 12",
+   "LED 3 + LED 4"
+  ],
+  "meaning": "Le moteur de levée force trop (surintensité) : quelque chose gêne l’antenne.",
+  "steps": [
+   "Regardez depuis le sol (ou depuis une échelle stable, jamais sur un toit mouillé ou gelé) si une branche, de la neige ou du givre gêne l’antenne.",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "L’atelier contrôle le moteur de levée. Ne roulez jamais antenne levée : si elle ne se replie pas, faites-la vérifier avant de partir.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.megasat.tv/wp-content/uploads/wpfd/preview_files/megasat_caravanman_65_85_v2_bedienungsanleitung(ad0345499701a306fd926b3623bf8d44).pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "megasat-antenne-satellite-automatique-megasat-voyant-13",
+  "brand": "Megasat",
+  "appliance": "Antenne satellite automatique Megasat (voyants numérotés du boîtier de commande, avec bip)",
+  "models": "Caravanman 65 / 85 Premium V2",
+  "kind": "autre",
+  "code": "Erreur 20",
+  "aliases": [
+   "Error 20",
+   "Fehler 20",
+   "Err 20",
+   "Fehler 20"
+  ],
+  "meaning": "L’antenne ne trouve pas le satellite.",
+  "steps": [
+   "Placez le véhicule dans un endroit bien dégagé vers le sud, loin des arbres et des bâtiments, puis relancez la recherche.",
+   "Demandez au magasin si une mise à jour du logiciel de l’antenne (liste des satellites) existe."
+  ],
+  "workshop": "Le magasin ou l’atelier fait la mise à jour du logiciel de l’antenne.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.megasat.tv/wp-content/uploads/wpfd/preview_files/megasat_caravanman_65_85_v2_bedienungsanleitung(ad0345499701a306fd926b3623bf8d44).pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "megasat-antenne-satellite-automatique-megasat-message-sur-l-",
+  "brand": "Megasat",
+  "appliance": "Antenne satellite automatique Megasat (message sur l’écran du boîtier de commande)",
+  "models": "Caravanman 65 / 85 Premium, Caravanman 85 Professional GPS (boîtier à écran)",
+  "kind": "autre",
+  "code": "EL Motor STALL",
+  "aliases": [
+   "EL motor stall",
+   "EL STALL"
+  ],
+  "meaning": "Le moteur de levée est bloqué : l’antenne ne peut pas se lever.",
+  "steps": [
+   "Regardez depuis le sol (ou depuis une échelle stable, jamais sur un toit mouillé ou gelé) si une branche, de la neige ou du givre gêne l’antenne.",
+   "Éteignez le boîtier en appuyant en même temps sur STOW et SEARCH, puis rallumez-le avec la touche marche."
+  ],
+  "workshop": "L’atelier contrôle le moteur de levée. Ne roulez jamais antenne levée : si elle ne se replie pas, faites-la vérifier avant de partir.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.padabo.de/data/files/Navod-k-obsluze-Megasat-Caravanman-V2.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "megasat-antenne-satellite-automatique-megasat-messag-2",
+  "brand": "Megasat",
+  "appliance": "Antenne satellite automatique Megasat (message sur l’écran du boîtier de commande)",
+  "models": "Caravanman 65 / 85 Premium, Caravanman 85 Professional GPS (boîtier à écran)",
+  "kind": "autre",
+  "code": "AZ Motor STALL",
+  "aliases": [
+   "AZ motor stall",
+   "AZ STALL"
+  ],
+  "meaning": "Le moteur de rotation est bloqué : l’antenne ne peut pas tourner.",
+  "steps": [
+   "Regardez depuis le sol (ou depuis une échelle stable, jamais sur un toit mouillé ou gelé) si une branche, de la neige ou du givre gêne l’antenne.",
+   "Éteignez le boîtier en appuyant en même temps sur STOW et SEARCH, puis rallumez-le avec la touche marche."
+  ],
+  "workshop": "L’atelier contrôle le moteur de rotation.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.padabo.de/data/files/Navod-k-obsluze-Megasat-Caravanman-V2.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "megasat-antenne-satellite-automatique-megasat-messag-3",
+  "brand": "Megasat",
+  "appliance": "Antenne satellite automatique Megasat (message sur l’écran du boîtier de commande)",
+  "models": "Caravanman 65 / 85 Premium, Caravanman 85 Professional GPS (boîtier à écran)",
+  "kind": "autre",
+  "code": "EL Motor NO POWER",
+  "aliases": [
+   "EL no power",
+   "EL motor no power"
+  ],
+  "meaning": "Le moteur de levée n’est pas assez alimenté.",
+  "steps": [
+   "Vérifiez que le câble de commande est bien branché sur le boîtier de commande (sans rien ouvrir).",
+   "Rechargez la batterie cellule (branchez le 230 V ou roulez) puis relancez l’antenne.",
+   "Éteignez le boîtier en appuyant en même temps sur STOW et SEARCH, puis rallumez-le avec la touche marche."
+  ],
+  "workshop": "L’atelier contrôle le câble de commande et l’alimentation de l’antenne (12 V, 5 A).",
+  "product": "Chargeur de batterie cellule (ou testeur de batterie)",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.padabo.de/data/files/Navod-k-obsluze-Megasat-Caravanman-V2.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "megasat-antenne-satellite-automatique-megasat-messag-4",
+  "brand": "Megasat",
+  "appliance": "Antenne satellite automatique Megasat (message sur l’écran du boîtier de commande)",
+  "models": "Caravanman 65 / 85 Premium, Caravanman 85 Professional GPS (boîtier à écran)",
+  "kind": "autre",
+  "code": "AZ Motor NO POWER",
+  "aliases": [
+   "AZ no power",
+   "AZ motor no power"
+  ],
+  "meaning": "Le moteur de rotation n’est pas assez alimenté.",
+  "steps": [
+   "Vérifiez que le câble de commande est bien branché sur le boîtier de commande (sans rien ouvrir).",
+   "Rechargez la batterie cellule (branchez le 230 V ou roulez) puis relancez l’antenne.",
+   "Éteignez le boîtier en appuyant en même temps sur STOW et SEARCH, puis rallumez-le avec la touche marche."
+  ],
+  "workshop": "L’atelier contrôle le câble de commande et l’alimentation de l’antenne (12 V, 5 A).",
+  "product": "Chargeur de batterie cellule (ou testeur de batterie)",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.padabo.de/data/files/Navod-k-obsluze-Megasat-Caravanman-V2.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "megasat-antenne-satellite-automatique-megasat-messag-5",
+  "brand": "Megasat",
+  "appliance": "Antenne satellite automatique Megasat (message sur l’écran du boîtier de commande)",
+  "models": "Caravanman 65 / 85 Premium, Caravanman 85 Professional GPS (boîtier à écran)",
+  "kind": "autre",
+  "code": "SK Motor NO POWER",
+  "aliases": [
+   "SK no power",
+   "Skew no power"
+  ],
+  "meaning": "Défaut du réglage automatique de la tête (Auto Skew).",
+  "steps": [
+   "Éteignez le boîtier en appuyant en même temps sur STOW et SEARCH, puis rallumez-le avec la touche marche."
+  ],
+  "workshop": "Un technicien du magasin ou de l’atelier contrôle l’unité Auto Skew.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.padabo.de/data/files/Navod-k-obsluze-Megasat-Caravanman-V2.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "megasat-antenne-satellite-automatique-megasat-messag-6",
+  "brand": "Megasat",
+  "appliance": "Antenne satellite automatique Megasat (message sur l’écran du boîtier de commande)",
+  "models": "Caravanman 65 / 85 Premium, Caravanman 85 Professional GPS (boîtier à écran)",
+  "kind": "autre",
+  "code": "SK Count",
+  "aliases": [
+   "SK count",
+   "Skew count"
+  ],
+  "meaning": "Défaut du réglage automatique de la tête (Auto Skew).",
+  "steps": [
+   "Éteignez le boîtier en appuyant en même temps sur STOW et SEARCH, puis rallumez-le avec la touche marche."
+  ],
+  "workshop": "Un technicien du magasin ou de l’atelier contrôle l’unité Auto Skew.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.padabo.de/data/files/Navod-k-obsluze-Megasat-Caravanman-V2.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "megasat-antenne-satellite-automatique-megasat-fail-sur-l-ecr",
+  "brand": "Megasat",
+  "appliance": "Antenne satellite automatique Megasat (« FAIL » sur l’écran et voyant rouge ERR)",
+  "models": "Campingman, Campingman Twin Auto Skew, Caravanman Kompakt",
+  "kind": "autre",
+  "code": "Antenna (FAIL)",
+  "aliases": [
+   "Antenna FAIL",
+   "Antenna fail"
+  ],
+  "meaning": "Pas de liaison avec l’antenne, ou elle communique mal avec le boîtier.",
+  "steps": [
+   "Vérifiez que le câble coaxial est bien vissé sur le boîtier de commande.",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "L’atelier contrôle le câble coaxial et l’antenne.",
+  "product": "Câble coaxial et fiches F de rechange",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://cdn-reichelt.de/documents/datenblatt/F100/MEGASAT_CAMPINGMAN_BDA_DE-EN.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "megasat-antenne-satellite-automatique-megasat-fail-s-2",
+  "brand": "Megasat",
+  "appliance": "Antenne satellite automatique Megasat (« FAIL » sur l’écran et voyant rouge ERR)",
+  "models": "Campingman, Campingman Twin Auto Skew, Caravanman Kompakt",
+  "kind": "autre",
+  "code": "Tuner (FAIL)",
+  "aliases": [
+   "Tuner FAIL",
+   "Tuner fail"
+  ],
+  "meaning": "L’entrée du récepteur interne du boîtier de commande est en défaut.",
+  "steps": [
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "Le magasin ou l’atelier fait vérifier le boîtier de commande.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://cdn-reichelt.de/documents/datenblatt/F100/MEGASAT_CAMPINGMAN_BDA_DE-EN.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "megasat-antenne-satellite-automatique-megasat-fail-s-3",
+  "brand": "Megasat",
+  "appliance": "Antenne satellite automatique Megasat (« FAIL » sur l’écran et voyant rouge ERR)",
+  "models": "Campingman, Campingman Twin Auto Skew, Caravanman Kompakt",
+  "kind": "autre",
+  "code": "Button (FAIL)",
+  "aliases": [
+   "Button FAIL",
+   "Button fail"
+  ],
+  "meaning": "La carte principale du boîtier de commande est en défaut.",
+  "steps": [
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "Le magasin ou l’atelier fait vérifier le boîtier de commande.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://cdn-reichelt.de/documents/datenblatt/F100/MEGASAT_CAMPINGMAN_BDA_DE-EN.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "maxview-antenne-satellite-automatique-maxview-target-voyants",
+  "brand": "Maxview",
+  "appliance": "Antenne satellite automatique Maxview Target (voyants du boîtier de commande)",
+  "models": "Target MXL017/50, /65, /85",
+  "kind": "autre",
+  "code": "Voyant Search rouge fixe",
+  "aliases": [
+   "Search rouge",
+   "No SAT found",
+   "Voyant rouge fixe"
+  ],
+  "meaning": "Aucun satellite trouvé : l’antenne retourne se replier après 5 secondes (le voyant du satellite cherché continue de clignoter en vert).",
+  "steps": [
+   "Placez le véhicule dans un endroit bien dégagé vers le sud, loin des arbres et des bâtiments, puis relancez la recherche.",
+   "Vérifiez que le satellite choisi est bien reçu là où vous êtes."
+  ],
+  "workshop": "L’atelier contrôle la tête de l’antenne et les réglages.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://maxview.co.uk/wp-content/uploads/2020/09/MAXVIEW-TARGET-50_65_85CM-ISS-5-WITH-SKEW.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "maxview-antenne-satellite-automatique-maxview-target-2",
+  "brand": "Maxview",
+  "appliance": "Antenne satellite automatique Maxview Target (voyants du boîtier de commande)",
+  "models": "Target MXL017/50, /65, /85",
+  "kind": "autre",
+  "code": "Tous les voyants rouges fixes",
+  "aliases": [
+   "5 voyants rouges",
+   "All LEDs red",
+   "Ignition mode"
+  ],
+  "meaning": "L’antenne s’est repliée car le contact du véhicule est mis : les touches sont bloquées.",
+  "steps": [
+   "Coupez le contact : le voyant du dernier satellite clignote et les touches remarchent."
+  ],
+  "workshop": "Si les voyants restent rouges contact coupé, l’atelier contrôle le fil de contact (fil vert).",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://maxview.co.uk/wp-content/uploads/2020/09/MAXVIEW-TARGET-50_65_85CM-ISS-5-WITH-SKEW.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "maxview-antenne-satellite-automatique-maxview-target-3",
+  "brand": "Maxview",
+  "appliance": "Antenne satellite automatique Maxview Target (voyants du boîtier de commande)",
+  "models": "Target MXL017/50, /65, /85",
+  "kind": "autre",
+  "code": "Voyant orange fixe et voyant rouge clign",
+  "aliases": [
+   "Orange fixe rouge clignotant",
+   "Azimuth Error",
+   "Elevation Error"
+  ],
+  "meaning": "Un moteur de l’antenne (rotation ou levée) s’est arrêté.",
+  "steps": [
+   "Regardez depuis le sol (ou depuis une échelle stable, jamais sur un toit mouillé ou gelé) si une branche, de la neige ou du givre gêne l’antenne.",
+   "Éteignez le boîtier de commande, attendez une minute, rallumez-le et relancez l’antenne."
+  ],
+  "workshop": "Le service client Maxview ou l’atelier contrôle le moteur. Ne roulez jamais antenne levée : si elle ne se replie pas, faites-la vérifier avant de partir.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://maxview.co.uk/wp-content/uploads/2020/09/MAXVIEW-TARGET-50_65_85CM-ISS-5-WITH-SKEW.pdf",
+  "eq": [
+   "sat"
+  ]
+ },
+ {
+  "id": "tntsat-decodeur-ou-module-tv-tntsat-message-a-l-ecran-de-la-",
+  "brand": "TNTSAT",
+  "appliance": "Décodeur ou module TV TNTSAT (message à l’écran de la télévision)",
+  "models": "Tous décodeurs et modules TV TNTSAT avec carte TNTSAT",
+  "kind": "autre",
+  "code": "Décodeur pas ou mal configuré",
+  "aliases": [
+   "Configuration du décodeur pas précise",
+   "decodeur mal configure",
+   "decodeur pas configure"
+  ],
+  "meaning": "Le décodeur a perdu son paramétrage : seules quelques chaînes (LCP, CNEWS, Chérie 25…) restent visibles.",
+  "steps": [
+   "Laissez le décodeur allumé 2 heures sur ARTE, GULLI ou RMC Story : il récupère seul son paramétrage.",
+   "Si rien ne change, notez l’identifiant du décodeur (menu Viaccess / Information : « Chipset ID » ou « STB-ID »)."
+  ],
+  "workshop": "Le service après-vente du fabricant du décodeur renvoie le paramétrage (sous 48 heures) ; laissez ensuite 2 heures sur ARTE, GULLI ou RMC Story.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.tntsat.tv/deja-equipe-tnt-sat/support-technique-sav.htm",
+  "eq": [
+   "tv"
+  ]
+ },
+ {
+  "id": "tntsat-decodeur-ou-module-tv-tntsat-message-a-l-ecra-2",
+  "brand": "TNTSAT",
+  "appliance": "Décodeur ou module TV TNTSAT (message à l’écran de la télévision)",
+  "models": "Tous décodeurs et modules TV TNTSAT avec carte TNTSAT",
+  "kind": "autre",
+  "code": "Votre carte TNTSAT va arriver à expirati",
+  "aliases": [
+   "Carte va expirer",
+   "carte expiration",
+   "renouveler ma carte"
+  ],
+  "meaning": "La carte TNTSAT arrive en fin de validité (message affiché dès 6 mois avant la fin).",
+  "steps": [
+   "Notez la date de fin indiquée.",
+   "Achetez une carte de renouvellement avant cette date ; votre décodeur reste compatible."
+  ],
+  "workshop": "",
+  "product": "Carte d’accès satellite de renouvellement (même bouquet)",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.tntsat.tv/deja-equipe-tnt-sat/support-technique-sav.htm",
+  "eq": [
+   "tv"
+  ]
+ },
+ {
+  "id": "tntsat-decodeur-ou-module-tv-tntsat-message-a-l-ecra-3",
+  "brand": "TNTSAT",
+  "appliance": "Décodeur ou module TV TNTSAT (message à l’écran de la télévision)",
+  "models": "Tous décodeurs et modules TV TNTSAT avec carte TNTSAT",
+  "kind": "autre",
+  "code": "Votre carte a expiré",
+  "aliases": [
+   "Carte expirée",
+   "carte expiree",
+   "carte périmée"
+  ],
+  "meaning": "La carte TNTSAT n’est plus valable : les chaînes ne se décodent plus.",
+  "steps": [
+   "Remplacez la carte par une carte de renouvellement neuve.",
+   "Laissez ensuite le décodeur allumé sur une chaîne le temps que les droits arrivent."
+  ],
+  "workshop": "",
+  "product": "Carte d’accès satellite de renouvellement (même bouquet)",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.tntsat.tv/deja-equipe-tnt-sat/support-technique-sav.htm",
+  "eq": [
+   "tv"
+  ]
+ },
+ {
+  "id": "tntsat-decodeur-ou-module-tv-tntsat-message-a-l-ecra-4",
+  "brand": "TNTSAT",
+  "appliance": "Décodeur ou module TV TNTSAT (message à l’écran de la télévision)",
+  "models": "Tous décodeurs et modules TV TNTSAT avec carte TNTSAT",
+  "kind": "autre",
+  "code": "Chaîne en option",
+  "aliases": [
+   "Chaîne invalide",
+   "Ce programme n'est pas accessible",
+   "chaine en option",
+   "chaine invalide"
+  ],
+  "meaning": "Le décodeur ne donne pas accès à cette chaîne.",
+  "steps": [
+   "Relancez une recherche des chaînes dans le menu du décodeur.",
+   "Vérifiez que l’antenne est bien sur ASTRA 19,2° Est."
+  ],
+  "workshop": "Contactez la hotline du fabricant du décodeur ou le revendeur installateur.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.tntsat.tv/deja-equipe-tnt-sat/support-technique-sav.htm",
+  "eq": [
+   "tv"
+  ]
+ },
+ {
+  "id": "fransat-decodeur-module-tv-ou-cle-tv-fransat-message-a-l-ecr",
+  "brand": "FRANSAT",
+  "appliance": "Décodeur, module TV ou clé TV FRANSAT (message à l’écran de la télévision)",
+  "models": "Équipements labellisés FRANSAT avec carte FRANSAT",
+  "kind": "autre",
+  "code": "Erreur carte",
+  "aliases": [
+   "Carte absente",
+   "Carte invalide",
+   "Carte insérée dans un décodeur non FRANS"
+  ],
+  "meaning": "La carte n’est pas lue : carte expirée, abîmée, mal insérée, ou placée dans un décodeur non FRANSAT.",
+  "steps": [
+   "Regardez la date d’expiration de la carte dans le menu du décodeur.",
+   "Retirez puis remettez la carte d’accès dans le bon sens. Vérifiez qu’elle n’est ni abîmée ni gondolée.",
+   "Éteignez le décodeur avec la télécommande, débranchez son alimentation, rebranchez et rallumez.",
+   "Mettez la chaîne FRANSAT INFO (canal 0) : si elle ne s’affiche pas, c’est un problème de réception (antenne)."
+  ],
+  "workshop": "Contactez le SAV du fabricant du décodeur (ou un conseiller FRANSAT).",
+  "product": "Carte d’accès satellite de renouvellement (même bouquet)",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.fransat.fr/assistance-fransat/message-erreur/erreur-carte/",
+  "eq": [
+   "tv"
+  ]
+ },
+ {
+  "id": "fransat-decodeur-module-tv-ou-cle-tv-fransat-message-2",
+  "brand": "FRANSAT",
+  "appliance": "Décodeur, module TV ou clé TV FRANSAT (message à l’écran de la télévision)",
+  "models": "Équipements labellisés FRANSAT avec carte FRANSAT",
+  "kind": "autre",
+  "code": "Carte muette",
+  "aliases": [
+   "Carte extraite"
+  ],
+  "meaning": "Le décodeur ne communique plus avec la carte.",
+  "steps": [
+   "Regardez la date d’expiration de la carte dans le menu du décodeur.",
+   "Retirez puis remettez la carte d’accès dans le bon sens. Vérifiez qu’elle n’est ni abîmée ni gondolée.",
+   "Éteignez le décodeur avec la télécommande, débranchez son alimentation, rebranchez et rallumez. Zappez sur TF1 pour vérifier.",
+   "Mettez la chaîne FRANSAT INFO (canal 0) : si elle ne s’affiche pas, c’est un problème de réception (antenne)."
+  ],
+  "workshop": "Après un retour aux paramètres d’usine du décodeur, contactez le SAV du fabricant si le message reste.",
+  "product": "Carte d’accès satellite de renouvellement (même bouquet)",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.fransat.fr/assistance-fransat/message-erreur/carte-muette-ou-carte-extraite/",
+  "eq": [
+   "tv"
+  ]
+ },
+ {
+  "id": "fransat-decodeur-module-tv-ou-cle-tv-fransat-message-3",
+  "brand": "FRANSAT",
+  "appliance": "Décodeur, module TV ou clé TV FRANSAT (message à l’écran de la télévision)",
+  "models": "Équipements labellisés FRANSAT avec carte FRANSAT",
+  "kind": "autre",
+  "code": "0000",
+  "aliases": [
+   "Message 0000"
+  ],
+  "meaning": "Le message apparaît après une mise à jour des chaînes ou quand le décodeur reste bloqué sur la chaîne 0.",
+  "steps": [
+   "Dans le menu du décodeur, choisissez la liste de chaînes « FRANSAT HD » (fiche « Changement de liste » de votre modèle sur le site FRANSAT)."
+  ],
+  "workshop": "",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.fransat.fr/assistance-fransat/message-erreur/jai-un-message-derreur-0000-2/",
+  "eq": [
+   "tv"
+  ]
+ },
+ {
+  "id": "fransat-decodeur-module-tv-ou-cle-tv-fransat-message-4",
+  "brand": "FRANSAT",
+  "appliance": "Décodeur, module TV ou clé TV FRANSAT (message à l’écran de la télévision)",
+  "models": "Équipements labellisés FRANSAT avec carte FRANSAT",
+  "kind": "autre",
+  "code": "4000",
+  "aliases": [
+   "4096"
+  ],
+  "meaning": "Problème de signal satellite le plus souvent.",
+  "steps": [
+   "Regardez la date d’expiration de la carte dans le menu du décodeur.",
+   "Éteignez le décodeur avec la télécommande, débranchez son alimentation, rebranchez et rallumez. Retirez puis remettez la carte d’accès dans le bon sens. Vérifiez qu’elle n’est ni abîmée ni gondolée.",
+   "Faites un retour aux paramètres d’usine du décodeur (fiche de votre modèle sur le site FRANSAT) : la recherche des chaînes se relance.",
+   "Regardez les niveaux SIGNAL et QUALITÉ : sous 50 %, l’antenne est mal réglée."
+  ],
+  "workshop": "Un installateur ou l’atelier règle l’antenne si les niveaux restent sous 50 %.",
+  "product": "Pointeur satellite",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.fransat.fr/assistance-fransat/message-erreur/jai-un-message-derreur-0000/",
+  "eq": [
+   "tv"
+  ]
+ },
+ {
+  "id": "fransat-decodeur-module-tv-ou-cle-tv-fransat-message-5",
+  "brand": "FRANSAT",
+  "appliance": "Décodeur, module TV ou clé TV FRANSAT (message à l’écran de la télévision)",
+  "models": "Équipements labellisés FRANSAT avec carte FRANSAT",
+  "kind": "autre",
+  "code": "FTI",
+  "aliases": [
+   "Erreur FTI"
+  ],
+  "meaning": "Message normal pendant l’installation du décodeur ; s’il reste avec un autre message, l’installation a été coupée.",
+  "steps": [
+   "Attendez la fin de l’installation sans éteindre.",
+   "Si le message reste, recommencez l’installation jusqu’au bout sans coupure : allumez la télévision, puis le décodeur, et suivez l’écran."
+  ],
+  "workshop": "Si le décodeur reste bloqué, contactez le SAV du fabricant.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.fransat.fr/assistance-fransat/message-erreur/jai-un-message-derreur-fti/",
+  "eq": [
+   "tv"
+  ]
+ },
+ {
+  "id": "fransat-decodeur-module-tv-ou-cle-tv-fransat-message-6",
+  "brand": "FRANSAT",
+  "appliance": "Décodeur, module TV ou clé TV FRANSAT (message à l’écran de la télévision)",
+  "models": "Équipements labellisés FRANSAT avec carte FRANSAT",
+  "kind": "autre",
+  "code": "Code : restriction de maturité",
+  "aliases": [
+   "Restriction de maturité",
+   "restriction de maturite"
+  ],
+  "meaning": "Le contrôle parental bloque un programme déconseillé à l’âge réglé (18 ans par défaut).",
+  "steps": [
+   "Tapez le code parental choisi à l’installation (2468 par défaut si le contrôle parental est désactivé)."
+  ],
+  "workshop": "",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.fransat.fr/assistance-fransat/message-erreur/code-restriction-de-maturite/",
+  "eq": [
+   "tv"
+  ]
+ },
+ {
+  "id": "fransat-decodeur-module-tv-ou-cle-tv-fransat-message-7",
+  "brand": "FRANSAT",
+  "appliance": "Décodeur, module TV ou clé TV FRANSAT (message à l’écran de la télévision)",
+  "models": "Équipements labellisés FRANSAT avec carte FRANSAT",
+  "kind": "autre",
+  "code": "Chaîne bloquée",
+  "aliases": [
+   "Accès interdit par l'opérateur",
+   "Absence de droits",
+   "Vous n'avez pas les droits",
+   "chaine bloquee"
+  ],
+  "meaning": "Les droits d’accès aux chaînes de la TNT ne sont pas arrivés dans la carte (souvent après une longue période éteint).",
+  "steps": [
+   "Regardez la date d’expiration de la carte dans le menu du décodeur.",
+   "Éteignez le décodeur avec la télécommande, débranchez son alimentation, rebranchez et rallumez. Retirez puis remettez la carte d’accès dans le bon sens. Vérifiez qu’elle n’est ni abîmée ni gondolée.",
+   "Mettez la chaîne FRANSAT INFO (canal 0) : si elle ne s’affiche pas, c’est un problème de réception (antenne).",
+   "Laissez le décodeur allumé sur TF1 ou W9 de 40 minutes à 2 heures : les droits arrivent par le satellite."
+  ],
+  "workshop": "Contactez le SAV du fabricant ou un conseiller FRANSAT si rien ne change après 2 heures.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.fransat.fr/assistance-fransat/message-erreur/votre-message-derreur-est-chaine-bloquee-ou-acces-interdit-par-loperateur-ou-absence-de-droits/",
+  "eq": [
+   "tv"
+  ]
+ },
+ {
+  "id": "fransat-decodeur-module-tv-ou-cle-tv-fransat-message-8",
+  "brand": "FRANSAT",
+  "appliance": "Décodeur, module TV ou clé TV FRANSAT (message à l’écran de la télévision)",
+  "models": "Équipements labellisés FRANSAT avec carte FRANSAT",
+  "kind": "autre",
+  "code": "Pas de signal",
+  "aliases": [
+   "Signal faible",
+   "No signal",
+   "Écran noir"
+  ],
+  "meaning": "Le décodeur ne reçoit pas (ou mal) le signal du satellite EUTELSAT 5° Ouest.",
+  "steps": [
+   "Éteignez le décodeur avec la télécommande, débranchez son alimentation, rebranchez et rallumez.",
+   "Vérifiez que la télévision est sur la bonne entrée (HDMI, AV, Aux ou Ext).",
+   "Mettez la chaîne FRANSAT INFO (canal 0) : si elle ne s’affiche pas, c’est un problème de réception (antenne). Si vous recevez des chaînes étrangères, l’antenne est sur un autre satellite : refaites la recherche ou le pointage."
+  ],
+  "workshop": "Un installateur ou l’atelier règle le pointage et la tête de l’antenne.",
+  "product": "Pointeur satellite",
+  "safety": "",
+  "rdv": "sat",
+  "source": "https://www.fransat.fr/assistance-fransat/message-erreur/vous-avez-un-ecran-noir-sans-aucun-message-votre-image-est-pixelisee-elle-semble-de-mauvaise-qualite/",
+  "eq": [
+   "tv"
+  ]
+ }
+]

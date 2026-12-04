@@ -1073,14 +1073,18 @@ window.startCompagnon = function(DATA){
     var cands = {}, nums = {};
     q.replace(/(^|[^a-z0-9])([a-z]{0,4})\s*[-.:]?\s*0*(\d{1,3})\s*([a-z]?)(?![a-z0-9])/g,function(m,a,l,d,x){if(l && l!=="code"){cands[ckey(l+d+x)] = 1; cands[ckey(l+d)] = 1} nums[d] = 1; if(/clign/.test(q)){cands[d+"clignotements"] = 1; cands[d+"clignotement"] = 1} return m});
     var qk = ckey(q); q.replace(/(^|[^a-z0-9])(0\d{1,2})(?![a-z0-9])/g,function(m,a,d){cands[d] = 1; return m});
-    return CODES.map(function(c){
+    var res0 = CODES.map(function(c){
       var keys = [c.code].concat(c.aliases||[]).map(ckey).filter(function(x){return !/^code\d+$/.test(x)}), dg = (String(c.code).match(/\d+/)||[""])[0].replace(/^0+(?=\d)/,"");
       var brand = norm(c.brand).split(/[^a-z]+/).some(function(w){return w.length>2 && q.indexOf(w)>=0}), kind = (CODE_KIND[c.kind]||"").split(" ").some(function(w){return w && q.indexOf(w)>=0}), k = 0;
-      if(keys.some(function(x){return cands[x] || (x.length>=6 && !/\d/.test(x) && qk.indexOf(x)>=0)})) k = 20; else if(dg && nums[dg] && (brand || kind)) k = 6;
+      if(keys.some(function(x){return cands[x] || (x.length>=6 && !/\d/.test(x) && qk.indexOf(x)>=0)})) k = 20; else if(qk.length>=8 && keys.some(function(x){return !/\d/.test(x) && x.indexOf(qk)>=0})) k = 15; else if(dg && nums[dg] && (brand || kind)) k = 6;
       if(!k) return null;
       var r = codeRel(c), mb = (c.eq||[]).some(function(e){return norm(modLabel(e)).indexOf(norm(c.brand))>=0});
-      return {c:c, k:k + (brand?3:0) + (kind?2:0) + (r>0?3:r<0&&!brand?-4:0) + (mb?3:0)};
-    }).filter(function(x){return x && x.k>=6}).sort(function(a,b){return b.k-a.k}).map(function(x){return x.c});
+      var at = norm(c.appliance+" "+(c.models||"")), aw = q.split(/[^a-z0-9]+/).some(function(w){return w.length>=5 && at.indexOf(w)>=0});
+      return {c:c, b:brand, k:k + (brand?3:0) + (kind?2:0) + (aw?3:0) + (r>0?3:r<0&&!brand?-4:0) + (mb?3:0)};
+    }).filter(function(x){return x && x.k>=6});
+    // A brand typed in the search keeps its own codes only.
+    var byBrand = res0.filter(function(x){return x.b});
+    return (byBrand.length ? byBrand : res0).sort(function(a,b){return b.k-a.k}).map(function(x){return x.c});
   }
   function cname(c){return /^code\b/i.test(c.code) ? c.code : "Code "+c.code}
   function codeSouci(c){return {id:"code:"+c.id, label:cname(c)+" · "+c.brand+" "+c.appliance, eq:(c.eq||[]).filter(present)[0]||(c.eq||[])[0]||null, tree:{cause:c.meaning, geste:(c.steps||[]).join(" "), prod:c.product||"Aucun produit nécessaire", sec:c.safety||null, rdv:c.rdv||"souci"}}}

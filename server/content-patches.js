@@ -828,6 +828,12 @@ const PATCHES = [
     key: '2026-12-06-notices',
     run: (db) => mergeNotices(db, require('./seed/notices.json')),
   },
+  {
+    // Error codes of the automatic dishes (Alden SSC, Ten Haaft Oyster, Kathrein, Teleco, Selfsat, Megasat, Maxview) and
+    // the on-screen messages of the TNTSAT and FRANSAT decoders.
+    key: '2026-12-06-codes-antennes',
+    run: (db) => mergeCodes(db, require('./seed/codes/sat.json')),
+  },
 ];
 
 const CARD_EXPIRED = {
