@@ -345,6 +345,11 @@ test('error codes: sent to the app with their solution, edited in the back-offic
   assert.deepEqual(saved.steps, ['a']);
   assert.equal((await call('PUT', '/api/admin/codes', { token: admin, body: { codes: [{ brand: 'X', code: 'E1' }] } })).status, 400);
   await call('PUT', '/api/admin/codes', { token: admin, body: { codes } });
+  // Manuals: links to the manufacturers' own files only (https), never a copy on the server.
+  const { notices } = (await call('GET', '/api/admin/notices', { token: admin })).data;
+  assert.ok(notices.length >= 40 && notices.every((n) => /^https:\/\/([a-z0-9-]+\.)*(truma|webasto|eberspaecher|alde|dometic|thetford)\.(com|se)\//.test(n.url)), 'official links');
+  assert.ok(notices.some((n) => n.eq.includes('trumad') && n.match.includes('combi d')));
+  assert.equal((await call('PUT', '/api/admin/notices', { token: admin, body: { notices: [{ brand: 'X', url: 'javascript:alert(1)' }] } })).status, 400);
 });
 
 test('a catalogue model name finds its layout', async () => {

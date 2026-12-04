@@ -28,6 +28,7 @@ const { applyFormations } = require('./formations');
 const { applyCodes } = require('./diagnostics-codes');
 const { mergeCodes } = require('./codes');
 const { applyRecherche } = require('./diagnostics-recherche');
+const { mergeNotices } = require('./notices');
 
 const BATTERY_CLASSIC = ['cell', 'agm', 'gel'];
 const ROUTINE_LISTS = {
@@ -820,6 +821,12 @@ const PATCHES = [
     // Secop, Dometic CoolAir). Data and sources: server/seed/diag-recherche.json.
     key: '2026-12-06-recherche',
     run: (db) => applyRecherche(db),
+  },
+  {
+    // Manuals of the appliances: links to the manufacturers' own files (Truma, Webasto, Eberspächer, Alde, Dometic,
+    // Thetford), shown as « Ma notice » and under the solution of an error code.
+    key: '2026-12-06-notices',
+    run: (db) => mergeNotices(db, require('./seed/notices.json')),
   },
 ];
 

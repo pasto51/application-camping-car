@@ -672,7 +672,7 @@ window.startCompagnon = function(DATA){
     return '<p class="eyebrow kidshead">Ses éléments ('+ks.length+')</p>'+ks.map(function(k){
       var o = varOpt(k.id), vl = o && o[0]!=="ns" ? o[1] : "";
       return '<details class="kid" data-kid="'+k.id+'"><summary><b>'+esc(k.name)+'</b>'+(vl?'<span>'+esc(vl)+'</span>':'')+(k.dated && dueOf(k) && dueOf(k)<=new Date()?'<span class="klate">⚠️ date dépassée</span>':'')+'</summary>'+
-        photoBox(k)+'<p>'+esc(k.text||"")+'</p>'+(k.tip?'<div class="tip">'+esc(k.tip)+'</div>':'')+(k.note?'<p class="ensnote">'+esc(k.note)+'</p>':'')+varRow(k)+dateBlock(k)+modBlock(k)+
+        photoBox(k)+'<p>'+esc(k.text||"")+'</p>'+(k.tip?'<div class="tip">'+esc(k.tip)+'</div>':'')+(k.note?'<p class="ensnote">'+esc(k.note)+'</p>':'')+varRow(k)+dateBlock(k)+modBlock(k)+noticeBlock(k)+
         '<button class="btn alt partbtn" type="button" data-part="'+k.id+'">🛒 Pièce ou remplacement</button></details>';
     }).join("");
   }
