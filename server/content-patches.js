@@ -25,6 +25,7 @@ const { applyDixPannes } = require('./diagnostics-pannes');
 const { applyBlogNuls } = require('./diagnostics-blog');
 const { addMondea } = require('./vehicle-mondea');
 const { applyFormations } = require('./formations');
+const { applyCodes } = require('./diagnostics-codes');
 
 const BATTERY_CLASSIC = ['cell', 'agm', 'gel'];
 const ROUTINE_LISTS = {
@@ -794,6 +795,12 @@ const PATCHES = [
     // proofread, the suspension and solar diagnostics completed.
     key: '2026-11-10-formations',
     run: (db) => applyFormations(db),
+  },
+  {
+    // Codes of the Truma CP plus panel (E … H, W … H), Combi gas and Combi Diesel: one diagnostic the search finds
+    // from a code typed as « E122H ».
+    key: '2026-12-04-codes-truma',
+    run: (db) => applyCodes(db),
   },
 ];
 

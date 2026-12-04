@@ -1010,7 +1010,7 @@ window.startCompagnon = function(DATA){
   function stem(w){return w.length>5 ? w.slice(0,5) : w.replace(/[sx]$/,"")}
   function qTokens(q){
     var out = [];
-    norm(q).replace(/[’']/g," ").split(/[^a-z0-9]+/).forEach(function(w){
+    norm(q).replace(/(^|[^a-z0-9])([efnw])\s*-?\s*0*(\d{1,3})\s*[ha]?(?![a-z0-9])/g,function(m,a,l,d){return a+l+d+" "+l+(d.length<2?"0"+d:d)+" code "+d+" "}).replace(/[’']/g," ").split(/[^a-z0-9]+/).forEach(function(w){
       if(!w || STOP.indexOf(w)>=0) return;
       out.push({w:w});
       if(SYN[w]) SYN[w].split(" ").forEach(function(x){if(x && !out.some(function(o){return o.w===x})) out.push({w:x,syn:true})});

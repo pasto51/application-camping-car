@@ -793,6 +793,13 @@ def main():
     # No flat « luggage » weight any more: only what the customer ticks in « Ce que j'emporte » counts.
     s = replace_once(s, 'w_gaz:"gaz",w_bag:"bag"};', 'w_gaz:"gaz"};')
 
+    # Error codes typed as « E122H », « W 255 H », « F01 » or « E 2 » are searched as the code and its number (« e122 code
+    # 122 », « f1 f01 code 1 »): the diagnostics list their codes.
+    s = replace_once(s, '''    norm(q).replace(/[’']/g," ").split(/[^a-z0-9]+/).forEach(function(w){
+      if(!w || STOP.indexOf(w)>=0) return;
+      out.push({w:w});''', '''    norm(q).replace(/(^|[^a-z0-9])([efnw])\\s*-?\\s*0*(\\d{1,3})\\s*[ha]?(?![a-z0-9])/g,function(m,a,l,d){return a+l+d+" "+l+(d.length<2?"0"+d:d)+" code "+d+" "}).replace(/[’']/g," ").split(/[^a-z0-9]+/).forEach(function(w){
+      if(!w || STOP.indexOf(w)>=0) return;
+      out.push({w:w});''')
     # ---- Page shell ----
     # The original file is a fragment (no doctype, no viewport): give it a full mobile page.
     page = head
