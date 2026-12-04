@@ -14,6 +14,7 @@ import { registerHelp } from '/admin/help.js';
 import { registerNotifsView } from '/admin/notifs.js';
 import { registerChatView } from '/admin/chat.js';
 import { registerCodesView } from '/admin/codes.js';
+import { registerNoticesView } from '/admin/notices.js';
 
 const TOKEN_KEY = 'cc-admin-token';
 const SEVERITY = { info: 'Info', attention: 'Attention', urgent: 'Urgent' };
@@ -111,6 +112,7 @@ function sections() {
     ['vehicles', '🚐', 'Véhicules', canEditContent()],
     ['diagnostics', '🛠️', 'Diagnostics (pannes)', canEditContent()],
     ['codes', '🔢', 'Codes d’erreur', canEditContent()],
+    ['notices', '📘', 'Notices', canEditContent()],
     ['equipment', '🧰', 'Équipements', canEditContent()],
     ['banners', '📣', 'À la une', canEditContent() || ['manager', 'dealer'].includes(state.user?.role)],
     ['notifs', '🔔', 'Notifications', isAdmin()],
@@ -976,6 +978,7 @@ registerContentView(VIEWS, { api, openForm, pageHeader, bind, confirmDelete });
 registerNotifsView(VIEWS, { api, openForm, pageHeader, bind, confirmDelete });
 registerChatView(VIEWS, { esc, pageHeader });
 registerCodesView(VIEWS, { api, openForm, pageHeader, bind });
+registerNoticesView(VIEWS, { api, openForm, pageHeader, bind });
 registerAnalyticsView(VIEWS, { api, pageHeader, state, canSeeAll: () => isAdmin() || isAnalyst() });
 
 // Registers a customer from the back-office (instead of the handover in the app) and hands over their access.

@@ -676,8 +676,22 @@ window.startCompagnon = function(DATA){
         '<button class="btn alt partbtn" type="button" data-part="'+k.id+'">🛒 Pièce ou remplacement</button></details>';
     }).join("");
   }
+  /* Notices des appareils : un lien vers la notice du fabricant (jamais une copie), choisie d'après le modèle noté. */
+  var NOTICES = DATA.notices || [];
+  function noticesFor(ids, text, brand){
+    var t = norm(text||""), l = NOTICES.filter(function(n){return (n.eq||[]).some(function(e){return ids.indexOf(e)>=0}) && (!brand || norm(n.brand)===norm(brand))});
+    var hit = l.filter(function(n){return (n.match||[]).some(function(w){return w && t.indexOf(norm(w))>=0})});
+    return {hit:hit.slice(0,3), all:l};
+  }
+  function noticeLinks(list){return list.map(function(n){return '<a class="btn alt notice" href="'+esc(n.url)+'" target="_blank" rel="noopener">📘 '+esc(n.title)+(n.lang && n.lang!=="fr" ? ' <span class="mut">('+(n.lang==="en"?"en anglais":"en allemand")+')</span>' : '')+'</a>'}).join("")}
+  function noticeBlock(it){
+    var r = noticesFor([it.id], modLabel(it.id)+" "+it.name);
+    if(r.hit.length) return '<div class="notices"><b>Ma notice</b>'+noticeLinks(r.hit)+'</div>';
+    if(r.all.length) return '<details class="notices"><summary>Trouver la notice de mon modèle ('+r.all.length+')</summary>'+noticeLinks(r.all)+'<p class="sub">Notez la marque et le modèle de l\'appareil dans sa fiche : l\'appli choisira la bonne notice.</p></details>';
+    return '';
+  }
   function card(it){
-    return '<div class="card">'+photoBox(it)+'<h3>'+esc(it.name)+'</h3><p>'+esc(it.text)+'</p>'+(it.tip?'<div class="tip">'+esc(it.tip)+'</div>':'')+(it.note?'<p class="ensnote">'+esc(it.note)+'</p>':'')+(varOpt(it.id) && varOpt(it.id)[0]!=="ns" ? '<p class="vline">Votre type : '+esc(varOpt(it.id)[1])+'</p>' : '')+dateBlock(it)+kidsCard(it)+modBlock(it)+'<button class="btn alt partbtn" type="button" data-part="'+it.id+'">🛒 Pièce ou remplacement</button></div>';
+    return '<div class="card">'+photoBox(it)+'<h3>'+esc(it.name)+'</h3><p>'+esc(it.text)+'</p>'+(it.tip?'<div class="tip">'+esc(it.tip)+'</div>':'')+(it.note?'<p class="ensnote">'+esc(it.note)+'</p>':'')+(varOpt(it.id) && varOpt(it.id)[0]!=="ns" ? '<p class="vline">Votre type : '+esc(varOpt(it.id)[1])+'</p>' : '')+dateBlock(it)+kidsCard(it)+modBlock(it)+noticeBlock(it)+'<button class="btn alt partbtn" type="button" data-part="'+it.id+'">🛒 Pièce ou remplacement</button></div>';
   }
   function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
   function zoomTo(s){
@@ -1079,6 +1093,7 @@ window.startCompagnon = function(DATA){
       (c.safety ? '<div class="safety">'+esc(c.safety)+'</div>' : '') +
       (none ? '' : '<div class="shop"><b>Ce qui peut vous aider</b><p>'+esc(c.product)+'</p></div>') +
       '<div class="btns">'+(none?'':'<button class="btn" data-act="shop">Demander conseil au magasin</button>')+'<button class="btn'+(none?'':' alt')+'" data-act="rdv">Rendez-vous atelier</button></div>' +
+      (function(){var r = noticesFor(c.eq||[], c.appliance+" "+(c.models||""), c.brand); return r.hit.length ? '<div class="notices"><b>Notice du fabricant</b>'+noticeLinks(r.hit)+'</div>' : ''})() +
       (codeRel(c)<0 ? '<p class="sub">Cet appareil n\'est pas coché dans votre fiche : vérifiez la marque écrite sur l\'appareil.</p>' : '') +
       '<p class="sub diagnote">Ce diagnostic est une aide : il ne remplace pas l\'avis d\'un professionnel. En cas de doute, contactez votre atelier.</p></div>' +
       (others.length ? '<p class="eyebrow" style="margin-top:14px">Le même code sur un autre appareil</p><div class="opts" style="margin-top:8px">'+others.map(function(o){return '<button class="opt" data-code="'+CODES.indexOf(o)+'">'+esc(cname(o))+' · '+esc(o.brand)+' '+esc(o.appliance)+'</button>'}).join("")+'</div>' : '');

@@ -9,6 +9,7 @@ const { camel, camelAll, optStr, optPostal, reqStr, optInt, reqInt, optEmail, bo
 const { deleteCustomer, formatAccessCode } = require('./public');
 const { readProfile, getCatalogValue, CATALOG_KEYS, carryOf } = require('../catalog');
 const { cleanCodes } = require('../codes');
+const { cleanNotices } = require('../notices');
 const { TYPES, TYPE_IDS, vehiclePlan, effectiveSpot, isApplicable, layoutList, PLANS } = require('../vehicle-types');
 const { matchLayouts } = require('../layouts');
 const { warrantyOf, SERVICES, OVERDUE_SQL, WAITING_SINCE } = require('../services');
@@ -1094,6 +1095,27 @@ function register(router) {
       .run(JSON.stringify(codes));
     bumpContentVersion(ctx.db);
     return { codes };
+  });
+
+  // Manuals of the appliances (« Notices »): links to the manufacturers' files, rebuilt field by field (server/notices.js).
+  router.get('/api/admin/notices', (ctx) => {
+    contentOnly(ctx);
+    return { notices: getCatalogValue(ctx.db, 'notices') || [] };
+  });
+
+  router.put('/api/admin/notices', (ctx) => {
+    contentOnly(ctx);
+    let notices;
+    try {
+      notices = cleanNotices(ctx.body.notices);
+    } catch (err) {
+      throw new HttpError(400, err.message);
+    }
+    ctx.db
+      .prepare("INSERT INTO catalog (key, value) VALUES ('notices', ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value, updated_at = datetime('now')")
+      .run(JSON.stringify(notices));
+    bumpContentVersion(ctx.db);
+    return { notices };
   });
 
   // Lists (arrival/departure), reminders, workshop reasons, game steps, equipment sections, settings.

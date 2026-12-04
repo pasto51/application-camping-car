@@ -197,3 +197,9 @@ details.kid[open]{padding-bottom:12px}
 .diagnote{margin-top:6px}
 .diaggate .btn,.cloud-cp .btn,.cloud-cp .lnk{flex:none}
 .cloud-cp-row .search{flex:1 1 auto}
+/* Notices des appareils (lien vers le fabricant) */
+.notices{margin-top:12px;display:flex;flex-direction:column;gap:6px}
+.notices > b{font-size:14px}
+details.notices > summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--accent)}
+details.notices[open] > summary{margin-bottom:6px}
+.btn.notice{width:100%;text-align:left;text-decoration:none;display:block}
