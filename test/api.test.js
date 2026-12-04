@@ -324,6 +324,29 @@ test('a few words find the layout and the equipment they name', async () => {
   assert.equal(p.defaultSpots.penderie, 'pend');
 });
 
+test('error codes: sent to the app with their solution, edited in the back-office field by field', async () => {
+  const admin = await login('admin@test.fr', 'motdepasse123');
+  const { codes } = (await call('GET', '/api/admin/codes', { token: admin })).data;
+  const brands = new Set(codes.map((c) => c.brand));
+  for (const b of ['Truma', 'Dometic', 'Thetford', 'Alde', 'Webasto', 'Eberspächer']) assert.ok(brands.has(b), b);
+  const e122 = codes.filter((c) => c.code === 'E 122 H');
+  assert.deepEqual(e122.map((c) => c.eq[0]).sort(), ['trumac', 'trumad'], 'E 122 H for the gas and the diesel Combi');
+  assert.ok(codes.every((c) => c.meaning && c.rdv && c.product && c.source.startsWith('https://')));
+  assert.ok(codes.every((c) => !/vinaigre|bicarbonate|savon|chiffon|ruban adh/i.test(JSON.stringify(c))), 'no home remedy');
+  // In the app's data, like the diagnostics.
+  const dealership = (await call('GET', '/api/admin/dealerships', { token: admin })).data[0];
+  const vehicle = (await call('GET', '/api/admin/vehicles', { token: admin })).data[0];
+  assert.equal(require('../server/catalog').appData(app.db, { vehicleId: vehicle.id, dealershipId: dealership.id }).codes.length, codes.length);
+  // Saved field by field: an unknown field, a bad link and a missing meaning do not get through.
+  const one = { ...codes[0], extra: '<script>', source: 'javascript:alert(1)', steps: ['a', 42, ''] };
+  const saved = (await call('PUT', '/api/admin/codes', { token: admin, body: { codes: [one, ...codes.slice(1)] } })).data.codes[0];
+  assert.equal(saved.extra, undefined);
+  assert.equal(saved.source, '');
+  assert.deepEqual(saved.steps, ['a']);
+  assert.equal((await call('PUT', '/api/admin/codes', { token: admin, body: { codes: [{ brand: 'X', code: 'E1' }] } })).status, 400);
+  await call('PUT', '/api/admin/codes', { token: admin, body: { codes } });
+});
+
 test('a catalogue model name finds its layout', async () => {
   const admin = await login('admin@test.fr', 'motdepasse123');
   const find = async (text, type) => (await call('POST', '/api/admin/layouts/match', { token: admin, body: { text, type } })).data;

@@ -800,6 +800,10 @@ def main():
       out.push({w:w});''', '''    norm(q).replace(/(^|[^a-z0-9])([efnw])\\s*-?\\s*0*(\\d{1,3})\\s*[ha]?(?![a-z0-9])/g,function(m,a,l,d){return a+l+d+" "+l+(d.length<2?"0"+d:d)+" code "+d+" "}).replace(/[’']/g," ").split(/[^a-z0-9]+/).forEach(function(w){
       if(!w || STOP.indexOf(w)>=0) return;
       out.push({w:w});''')
+    # Error codes of the appliances: typed in the search, a code opens its solution directly (pairs kept in a file,
+    # tools/compagnon-codes.json, as they are long).
+    for old, new in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'compagnon-codes.json'), encoding='utf-8')):
+        s = replace_once(s, old, new)
     # ---- Page shell ----
     # The original file is a fragment (no doctype, no viewport): give it a full mobile page.
     page = head

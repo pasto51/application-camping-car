@@ -8,6 +8,7 @@ const { hashPassword, verifyPassword, signToken, verifyToken, normalizeCode, ran
 const { camel, camelAll, optStr, optPostal, reqStr, optInt, reqInt, optEmail, bool01, normalizeSpecs, pick, safeJson } = require('../util');
 const { deleteCustomer, formatAccessCode } = require('./public');
 const { readProfile, getCatalogValue, CATALOG_KEYS, carryOf } = require('../catalog');
+const { cleanCodes } = require('../codes');
 const { TYPES, TYPE_IDS, vehiclePlan, effectiveSpot, isApplicable, layoutList, PLANS } = require('../vehicle-types');
 const { matchLayouts } = require('../layouts');
 const { warrantyOf, SERVICES, OVERDUE_SQL, WAITING_SINCE } = require('../services');
@@ -1072,6 +1073,27 @@ function register(router) {
     if (!ctx.db.prepare('DELETE FROM diagnostics WHERE id = ?').run(ctx.params.id).changes) throw new HttpError(404, 'Diagnostic introuvable');
     bumpContentVersion(ctx.db);
     return { ok: true };
+  });
+
+  // Error codes of the appliances (« Codes d'erreur »): the whole list, rebuilt field by field (server/codes.js).
+  router.get('/api/admin/codes', (ctx) => {
+    contentOnly(ctx);
+    return { codes: getCatalogValue(ctx.db, 'codes') || [] };
+  });
+
+  router.put('/api/admin/codes', (ctx) => {
+    contentOnly(ctx);
+    let codes;
+    try {
+      codes = cleanCodes(ctx.body.codes);
+    } catch (err) {
+      throw new HttpError(400, err.message);
+    }
+    ctx.db
+      .prepare("INSERT INTO catalog (key, value) VALUES ('codes', ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value, updated_at = datetime('now')")
+      .run(JSON.stringify(codes));
+    bumpContentVersion(ctx.db);
+    return { codes };
   });
 
   // Lists (arrival/departure), reminders, workshop reasons, game steps, equipment sections, settings.

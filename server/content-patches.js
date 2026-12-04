@@ -26,6 +26,7 @@ const { applyBlogNuls } = require('./diagnostics-blog');
 const { addMondea } = require('./vehicle-mondea');
 const { applyFormations } = require('./formations');
 const { applyCodes } = require('./diagnostics-codes');
+const { mergeCodes } = require('./codes');
 
 const BATTERY_CLASSIC = ['cell', 'agm', 'gel'];
 const ROUTINE_LISTS = {
@@ -801,6 +802,16 @@ const PATCHES = [
     // from a code typed as « E122H ».
     key: '2026-12-04-codes-truma',
     run: (db) => applyCodes(db),
+  },
+  {
+    // Error codes with their solution, opened directly by the search: Truma Combi gas and Combi Diesel (CP plus panel).
+    key: '2026-12-05-codes-truma',
+    run: (db) => mergeCodes(db, require('./seed/codes/truma.json')),
+  },
+  {
+    // Error codes of Dometic, Thetford, Alde, Webasto and Eberspächer appliances, from their manuals (sources in each code).
+    key: '2026-12-05-codes-marques',
+    run: (db) => ['dometic', 'thetford', 'alde', 'webasto'].reduce((n, b) => n + mergeCodes(db, require(`./seed/codes/${b}.json`)), 0),
   },
 ];
 

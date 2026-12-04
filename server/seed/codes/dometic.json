@@ -1,0 +1,2044 @@
+[
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-10-avec-ecran-rm-rm",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 10 avec écran (RM, RMS, RMD, RML 10)",
+  "models": "RM 10.5T, RMS 10.5T / 10.5XT, RMD 10.5T / 10.5XT, RML 10.4T (écran couleur). Les modèles à voyants (S, X, G, P) signalent les mêmes défauts par des voyants qui clignotent.",
+  "kind": "frigo",
+  "code": "W01",
+  "aliases": [
+   "W1",
+   "W 1",
+   "W 01"
+  ],
+  "meaning": "La sonde de température du compartiment réfrigérateur est en panne.",
+  "steps": [
+   "Coupez le réfrigérateur 1 minute, puis rallumez-le.",
+   "Si le code revient, gardez les aliments au frais autrement et prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle et remplace la sonde de température.",
+  "product": "Thermomètre pour réfrigérateur",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-10-5t_9620016672_120434.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-10-avec-ecr-2",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 10 avec écran (RM, RMS, RMD, RML 10)",
+  "models": "RM 10.5T, RMS 10.5T / 10.5XT, RMD 10.5T / 10.5XT, RML 10.4T (écran couleur). Les modèles à voyants (S, X, G, P) signalent les mêmes défauts par des voyants qui clignotent.",
+  "kind": "frigo",
+  "code": "W05",
+  "aliases": [
+   "W5",
+   "W 5",
+   "W 05"
+  ],
+  "meaning": "Le 230 V n'arrive pas au réfrigérateur, ou la tension est trop basse (moins de 190 V).",
+  "steps": [
+   "Vérifiez que le câble 230 V est bien branché à la borne et au véhicule.",
+   "Réarmez le disjoncteur du véhicule et celui de la borne.",
+   "Si la borne est trop faible ou trop loin, passez le réfrigérateur sur le gaz ou le 12 V."
+  ],
+  "workshop": "L'atelier contrôle l'arrivée 230 V et la résistance du réfrigérateur.",
+  "product": "Rallonge 230 V camping (prise CEE) avec adaptateur",
+  "safety": "N'ouvrez jamais l'arrière du réfrigérateur ni le boîtier électrique : il y a du 230 V.",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-10-5t_9620016672_120434.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-10-avec-ecr-3",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 10 avec écran (RM, RMS, RMD, RML 10)",
+  "models": "RM 10.5T, RMS 10.5T / 10.5XT, RMD 10.5T / 10.5XT, RML 10.4T (écran couleur). Les modèles à voyants (S, X, G, P) signalent les mêmes défauts par des voyants qui clignotent.",
+  "kind": "frigo",
+  "code": "W06",
+  "aliases": [
+   "W6",
+   "W 6",
+   "W 06"
+  ],
+  "meaning": "Le 12 V n'arrive pas au réfrigérateur (en mode 12 V, il ne fonctionne que moteur tournant).",
+  "steps": [
+   "Vérifiez que le moteur tourne : le 12 V du frigo ne marche qu'en roulant.",
+   "Vérifiez le fusible du réfrigérateur dans la boîte à fusibles du véhicule et remplacez-le par un fusible de même calibre.",
+   "Passez sur le gaz ou le 230 V en attendant."
+  ],
+  "workshop": "L'atelier contrôle le câblage 12 V, le relais et la résistance 12 V du réfrigérateur.",
+  "product": "Assortiment de fusibles auto",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-10-5t_9620016672_120434.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-10-avec-ecr-4",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 10 avec écran (RM, RMS, RMD, RML 10)",
+  "models": "RM 10.5T, RMS 10.5T / 10.5XT, RMD 10.5T / 10.5XT, RML 10.4T (écran couleur). Les modèles à voyants (S, X, G, P) signalent les mêmes défauts par des voyants qui clignotent.",
+  "kind": "frigo",
+  "code": "W10",
+  "aliases": [
+   "W 10"
+  ],
+  "meaning": "La porte du réfrigérateur est restée ouverte plus de 2 minutes (un bip sonne).",
+  "steps": [
+   "Fermez bien la porte.",
+   "Vérifiez que rien ne bloque la porte et que le joint est bien en place."
+  ],
+  "workshop": "",
+  "product": "Bloque-porte pour réfrigérateur de camping-car",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-10-5t_9620016672_120434.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-10-avec-ecr-5",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 10 avec écran (RM, RMS, RMD, RML 10)",
+  "models": "RM 10.5T, RMS 10.5T / 10.5XT, RMD 10.5T / 10.5XT, RML 10.4T (écran couleur). Les modèles à voyants (S, X, G, P) signalent les mêmes défauts par des voyants qui clignotent.",
+  "kind": "frigo",
+  "code": "W11",
+  "aliases": [
+   "W 11"
+  ],
+  "meaning": "La tension 12 V qui arrive au réfrigérateur est trop haute (16 V ou plus).",
+  "steps": [
+   "Débranchez le chargeur 230 V ou coupez le panneau solaire quelques minutes et voyez si le code disparaît.",
+   "Si le code revient, ne laissez pas le réfrigérateur sur le 12 V et prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle le chargeur, le régulateur solaire et l'alternateur.",
+  "product": "Contrôleur de batterie 12 V",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-10-5t_9620016672_120434.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-10-avec-ecr-6",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 10 avec écran (RM, RMS, RMD, RML 10)",
+  "models": "RM 10.5T, RMS 10.5T / 10.5XT, RMD 10.5T / 10.5XT, RML 10.4T (écran couleur). Les modèles à voyants (S, X, G, P) signalent les mêmes défauts par des voyants qui clignotent.",
+  "kind": "frigo",
+  "code": "E03",
+  "aliases": [
+   "E3",
+   "E 3",
+   "E 03"
+  ],
+  "meaning": "L'écran ne communique plus avec la carte électronique du réfrigérateur.",
+  "steps": [
+   "Coupez le réfrigérateur, attendez 1 minute et rallumez-le.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle le câble et la carte entre l'écran et le module de puissance.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-10-5t_9620016672_120434.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-10-avec-ecr-7",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 10 avec écran (RM, RMS, RMD, RML 10)",
+  "models": "RM 10.5T, RMS 10.5T / 10.5XT, RMD 10.5T / 10.5XT, RML 10.4T (écran couleur). Les modèles à voyants (S, X, G, P) signalent les mêmes défauts par des voyants qui clignotent.",
+  "kind": "frigo",
+  "code": "E07",
+  "aliases": [
+   "E7",
+   "E 7",
+   "E 07"
+  ],
+  "meaning": "Le réfrigérateur ne produit plus de froid en mode gaz.",
+  "steps": [
+   "Mettez le véhicule à niveau : un réfrigérateur à absorption ne refroidit pas s'il est penché.",
+   "Remettez le défaut à zéro : appuyez 2 secondes sur le bouton de réglage, un bip confirme.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle le groupe froid et le mode de chauffe concerné.",
+  "product": "Cales de mise à niveau avec niveau à bulle",
+  "safety": "Si vous sentez une odeur de gaz : fermez le robinet de la bouteille, n'allumez rien, aérez et faites contrôler l'installation par l'atelier.",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-10-5t_9620016672_120434.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-10-avec-ecr-8",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 10 avec écran (RM, RMS, RMD, RML 10)",
+  "models": "RM 10.5T, RMS 10.5T / 10.5XT, RMD 10.5T / 10.5XT, RML 10.4T (écran couleur). Les modèles à voyants (S, X, G, P) signalent les mêmes défauts par des voyants qui clignotent.",
+  "kind": "frigo",
+  "code": "E08",
+  "aliases": [
+   "E8",
+   "E 8",
+   "E 08"
+  ],
+  "meaning": "Le réfrigérateur ne produit plus de froid en mode 230 V.",
+  "steps": [
+   "Mettez le véhicule à niveau : un réfrigérateur à absorption ne refroidit pas s'il est penché.",
+   "Remettez le défaut à zéro : appuyez 2 secondes sur le bouton de réglage, un bip confirme.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle le groupe froid et le mode de chauffe concerné.",
+  "product": "Cales de mise à niveau avec niveau à bulle",
+  "safety": "N'ouvrez jamais l'arrière du réfrigérateur ni le boîtier électrique : il y a du 230 V.",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-10-5t_9620016672_120434.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-10-avec-ecr-9",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 10 avec écran (RM, RMS, RMD, RML 10)",
+  "models": "RM 10.5T, RMS 10.5T / 10.5XT, RMD 10.5T / 10.5XT, RML 10.4T (écran couleur). Les modèles à voyants (S, X, G, P) signalent les mêmes défauts par des voyants qui clignotent.",
+  "kind": "frigo",
+  "code": "E09",
+  "aliases": [
+   "E9",
+   "E 9",
+   "E 09"
+  ],
+  "meaning": "Le réfrigérateur ne produit plus de froid en mode 12 V.",
+  "steps": [
+   "Mettez le véhicule à niveau : un réfrigérateur à absorption ne refroidit pas s'il est penché.",
+   "Remettez le défaut à zéro : appuyez 2 secondes sur le bouton de réglage, un bip confirme.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle le groupe froid et le mode de chauffe concerné.",
+  "product": "Cales de mise à niveau avec niveau à bulle",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-10-5t_9620016672_120434.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-10-avec-ecr-10",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 10 avec écran (RM, RMS, RMD, RML 10)",
+  "models": "RM 10.5T, RMS 10.5T / 10.5XT, RMD 10.5T / 10.5XT, RML 10.4T (écran couleur). Les modèles à voyants (S, X, G, P) signalent les mêmes défauts par des voyants qui clignotent.",
+  "kind": "frigo",
+  "code": "E12",
+  "aliases": [
+   "E 12"
+  ],
+  "meaning": "Le contrôle de la vanne de gaz a échoué : le fonctionnement au gaz est bloqué.",
+  "steps": [
+   "Remettez le défaut à zéro : appuyez 2 secondes sur le bouton de réglage, un bip confirme.",
+   "En attendant, passez sur le 230 V ou le 12 V.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle la vanne de gaz et la carte électronique.",
+  "product": "Aucun produit nécessaire",
+  "safety": "Si vous sentez une odeur de gaz : fermez le robinet de la bouteille, n'allumez rien, aérez et faites contrôler l'installation par l'atelier.",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-10-5t_9620016672_120434.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-10-avec-ecr-11",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 10 avec écran (RM, RMS, RMD, RML 10)",
+  "models": "RM 10.5T, RMS 10.5T / 10.5XT, RMD 10.5T / 10.5XT, RML 10.4T (écran couleur). Les modèles à voyants (S, X, G, P) signalent les mêmes défauts par des voyants qui clignotent.",
+  "kind": "frigo",
+  "code": "E13",
+  "aliases": [
+   "E 13"
+  ],
+  "meaning": "Erreur de communication interne : le fonctionnement au gaz est bloqué.",
+  "steps": [
+   "Remettez le défaut à zéro : appuyez 2 secondes sur le bouton de réglage, un bip confirme.",
+   "En attendant, passez sur le 230 V ou le 12 V.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle la carte électronique du réfrigérateur.",
+  "product": "Aucun produit nécessaire",
+  "safety": "Si vous sentez une odeur de gaz : fermez le robinet de la bouteille, n'allumez rien, aérez et faites contrôler l'installation par l'atelier.",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-10-5t_9620016672_120434.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-10-avec-ecr-12",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 10 avec écran (RM, RMS, RMD, RML 10)",
+  "models": "RM 10.5T, RMS 10.5T / 10.5XT, RMD 10.5T / 10.5XT, RML 10.4T (écran couleur). Les modèles à voyants (S, X, G, P) signalent les mêmes défauts par des voyants qui clignotent.",
+  "kind": "frigo",
+  "code": "E14",
+  "aliases": [
+   "E 14"
+  ],
+  "meaning": "En fonctionnement au gaz sans batterie du véhicule, les piles de l'allumage sont trop faibles.",
+  "steps": [
+   "Remplacez les piles du réfrigérateur par des piles neuves (emplacement et format indiqués dans la notice).",
+   "Remettez le défaut à zéro : appuyez 2 secondes sur le bouton de réglage, un bip confirme."
+  ],
+  "workshop": "",
+  "product": "Piles alcalines neuves (format indiqué dans la notice)",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-10-5t_9620016672_120434.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-10-avec-ecr-13",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 10 avec écran (RM, RMS, RMD, RML 10)",
+  "models": "RM 10.5T, RMS 10.5T / 10.5XT, RMD 10.5T / 10.5XT, RML 10.4T (écran couleur). Les modèles à voyants (S, X, G, P) signalent les mêmes défauts par des voyants qui clignotent.",
+  "kind": "frigo",
+  "code": "E50",
+  "aliases": [
+   "E 50"
+  ],
+  "meaning": "Le gaz ne s'allume pas après 3 essais : l'allumage est bloqué (souvent bouteille vide).",
+  "steps": [
+   "Vérifiez que le robinet de la bouteille et le robinet gaz du réfrigérateur sont ouverts.",
+   "Remplacez la bouteille de gaz si elle est vide.",
+   "Remettez le défaut à zéro : appuyez 2 secondes sur le bouton de réglage, un bip confirme.",
+   "Si le code revient avec une bouteille pleine, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle l'arrivée de gaz, le brûleur et l'allumage.",
+  "product": "Indicateur de niveau de gaz pour bouteille",
+  "safety": "Si vous sentez une odeur de gaz : fermez le robinet de la bouteille, n'allumez rien, aérez et faites contrôler l'installation par l'atelier.",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-10-5t_9620016672_120434.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-10-avec-ecr-14",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 10 avec écran (RM, RMS, RMD, RML 10)",
+  "models": "RM 10.5T, RMS 10.5T / 10.5XT, RMD 10.5T / 10.5XT, RML 10.4T (écran couleur). Les modèles à voyants (S, X, G, P) signalent les mêmes défauts par des voyants qui clignotent.",
+  "kind": "frigo",
+  "code": "E51",
+  "aliases": [
+   "E 51"
+  ],
+  "meaning": "Blocage du gaz dû à une erreur interne du module de puissance.",
+  "steps": [
+   "Remettez le défaut à zéro : appuyez 2 secondes sur le bouton de réglage, un bip confirme.",
+   "En attendant, passez sur le 230 V ou le 12 V.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle le module de puissance du réfrigérateur.",
+  "product": "Aucun produit nécessaire",
+  "safety": "Si vous sentez une odeur de gaz : fermez le robinet de la bouteille, n'allumez rien, aérez et faites contrôler l'installation par l'atelier.",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-10-5t_9620016672_120434.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-10-avec-ecr-15",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 10 avec écran (RM, RMS, RMD, RML 10)",
+  "models": "RM 10.5T, RMS 10.5T / 10.5XT, RMD 10.5T / 10.5XT, RML 10.4T (écran couleur). Les modèles à voyants (S, X, G, P) signalent les mêmes défauts par des voyants qui clignotent.",
+  "kind": "frigo",
+  "code": "E52",
+  "aliases": [
+   "E 52"
+  ],
+  "meaning": "Défaut de masse (court-circuit) sur la vanne de gaz.",
+  "steps": [
+   "Remettez le défaut à zéro : appuyez 2 secondes sur le bouton de réglage, un bip confirme.",
+   "En attendant, passez sur le 230 V ou le 12 V.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle la vanne de gaz et son câblage.",
+  "product": "Aucun produit nécessaire",
+  "safety": "Si vous sentez une odeur de gaz : fermez le robinet de la bouteille, n'allumez rien, aérez et faites contrôler l'installation par l'atelier.",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-10-5t_9620016672_120434.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-10-avec-ecr-16",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 10 avec écran (RM, RMS, RMD, RML 10)",
+  "models": "RM 10.5T, RMS 10.5T / 10.5XT, RMD 10.5T / 10.5XT, RML 10.4T (écran couleur). Les modèles à voyants (S, X, G, P) signalent les mêmes défauts par des voyants qui clignotent.",
+  "kind": "frigo",
+  "code": "E53",
+  "aliases": [
+   "E 53"
+  ],
+  "meaning": "Défaut de masse (court-circuit) sur l'électrode d'allumage.",
+  "steps": [
+   "Remettez le défaut à zéro : appuyez 2 secondes sur le bouton de réglage, un bip confirme.",
+   "En attendant, passez sur le 230 V ou le 12 V.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle l'électrode d'allumage et son câble.",
+  "product": "Aucun produit nécessaire",
+  "safety": "Si vous sentez une odeur de gaz : fermez le robinet de la bouteille, n'allumez rien, aérez et faites contrôler l'installation par l'atelier.",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-10-5t_9620016672_120434.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-8-a-voyants-electro",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 8 à voyants (électronique MES ou AES)",
+  "models": "RM 8400 à 8555, RMS 8400 à 8555, RML 8550 / 8551 / 8555 (versions MES et AES)",
+  "kind": "frigo",
+  "code": "Voyant 230 V et voyant de panne clignote",
+  "aliases": [
+   "voyant 230V clignote",
+   "230 V clignote + bip 20 s"
+  ],
+  "meaning": "En mode 230 V, le courant n'arrive pas ou la tension est trop basse (bip pendant 20 secondes).",
+  "steps": [
+   "Vérifiez que le câble 230 V est bien branché à la borne et au véhicule.",
+   "Réarmez le disjoncteur du véhicule et celui de la borne.",
+   "Passez sur le gaz ou le 12 V en attendant."
+  ],
+  "workshop": "L'atelier contrôle l'arrivée 230 V et le fusible interne du réfrigérateur.",
+  "product": "Rallonge 230 V camping (prise CEE) avec adaptateur",
+  "safety": "N'ouvrez jamais l'arrière du réfrigérateur ni le boîtier électrique : il y a du 230 V.",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-8400_9500001553_51833.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-8-a-voyants-2",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 8 à voyants (électronique MES ou AES)",
+  "models": "RM 8400 à 8555, RMS 8400 à 8555, RML 8550 / 8551 / 8555 (versions MES et AES)",
+  "kind": "frigo",
+  "code": "Voyant 12 V et voyant de panne clignoten",
+  "aliases": [
+   "voyant 12V clignote",
+   "12 V clignote + bip 20 s"
+  ],
+  "meaning": "En mode 12 V, le courant n'arrive pas ou la tension est trop basse (bip pendant 20 secondes).",
+  "steps": [
+   "Vérifiez que le moteur tourne : le 12 V du frigo ne marche qu'en roulant (modèles AES : signal moteur D+).",
+   "Vérifiez le fusible du réfrigérateur dans la boîte à fusibles du véhicule et remplacez-le par un fusible de même calibre.",
+   "Rechargez la batterie si elle est faible."
+  ],
+  "workshop": "L'atelier contrôle le câblage 12 V et le signal moteur (D+).",
+  "product": "Assortiment de fusibles auto",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-8400_9500001553_51833.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-8-a-voyants-3",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 8 à voyants (électronique MES ou AES)",
+  "models": "RM 8400 à 8555, RMS 8400 à 8555, RML 8550 / 8551 / 8555 (versions MES et AES)",
+  "kind": "frigo",
+  "code": "Voyant GAS et voyant de panne clignotent",
+  "aliases": [
+   "voyant gaz clignote",
+   "GAS clignote + bip 20 s"
+  ],
+  "meaning": "En mode gaz ou automatique, la flamme ne s'est pas allumée (bip pendant 20 secondes).",
+  "steps": [
+   "Vérifiez que le robinet de la bouteille et le robinet gaz du réfrigérateur sont ouverts.",
+   "Remplacez la bouteille de gaz si elle est vide.",
+   "Appuyez sur le bouton de panne (voyant de panne) pour relancer l'allumage.",
+   "Si le défaut revient, passez sur le 230 V ou le 12 V et prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle l'arrivée de gaz, le brûleur et l'allumage.",
+  "product": "Indicateur de niveau de gaz pour bouteille",
+  "safety": "Si vous sentez une odeur de gaz : fermez le robinet de la bouteille, n'allumez rien, aérez et faites contrôler l'installation par l'atelier.",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-8400_9500001553_51833.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-8-a-voyants-4",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 8 à voyants (électronique MES ou AES)",
+  "models": "RM 8400 à 8555, RMS 8400 à 8555, RML 8550 / 8551 / 8555 (versions MES et AES)",
+  "kind": "frigo",
+  "code": "Bip de 15 secondes toutes les 2 minutes",
+  "aliases": [
+   "bip toutes les 2 minutes"
+  ],
+  "meaning": "L'éclairage intérieur est allumé : la porte est restée ouverte.",
+  "steps": [
+   "Fermez bien la porte.",
+   "Vérifiez que rien ne bloque la porte ni le contact de porte."
+  ],
+  "workshop": "L'atelier contrôle le contact de porte.",
+  "product": "Bloque-porte pour réfrigérateur de camping-car",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-8400_9500001553_51833.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-8-a-voyants-5",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 8 à voyants (électronique MES ou AES)",
+  "models": "RM 8400 à 8555, RMS 8400 à 8555, RML 8550 / 8551 / 8555 (versions MES et AES)",
+  "kind": "frigo",
+  "code": "Voyant 230 V et voyant de température cl",
+  "aliases": [
+   "230 V + température clignotent"
+  ],
+  "meaning": "La résistance 230 V du réfrigérateur est en panne (bip pendant 20 secondes).",
+  "steps": [
+   "Passez sur le gaz ou le 12 V en attendant.",
+   "Prenez rendez-vous."
+  ],
+  "workshop": "L'atelier remplace la résistance 230 V.",
+  "product": "Aucun produit nécessaire",
+  "safety": "N'ouvrez jamais l'arrière du réfrigérateur ni le boîtier électrique : il y a du 230 V.",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-8400_9500001553_51833.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-8-a-voyants-6",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 8 à voyants (électronique MES ou AES)",
+  "models": "RM 8400 à 8555, RMS 8400 à 8555, RML 8550 / 8551 / 8555 (versions MES et AES)",
+  "kind": "frigo",
+  "code": "Voyant 12 V et voyant de température cli",
+  "aliases": [
+   "12 V + température clignotent"
+  ],
+  "meaning": "La résistance 12 V du réfrigérateur est en panne (bip pendant 20 secondes).",
+  "steps": [
+   "Passez sur le gaz ou le 230 V en attendant.",
+   "Prenez rendez-vous."
+  ],
+  "workshop": "L'atelier remplace la résistance 12 V.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-8400_9500001553_51833.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-8-a-voyants-7",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 8 à voyants (électronique MES ou AES)",
+  "models": "RM 8400 à 8555, RMS 8400 à 8555, RML 8550 / 8551 / 8555 (versions MES et AES)",
+  "kind": "frigo",
+  "code": "Voyant de température clignote seul",
+  "aliases": [
+   "voyant température clignote"
+  ],
+  "meaning": "La sonde de température est débranchée ou en panne.",
+  "steps": [
+   "Coupez le réfrigérateur 1 minute, puis rallumez-le.",
+   "Si le voyant clignote encore, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle et remplace la sonde de température.",
+  "product": "Thermomètre pour réfrigérateur",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-8400_9500001553_51833.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-8-a-voyants-8",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 8 à voyants (électronique MES ou AES)",
+  "models": "RM 8400 à 8555, RMS 8400 à 8555, RML 8550 / 8551 / 8555 (versions MES et AES)",
+  "kind": "frigo",
+  "code": "Voyant GAS et voyant de température clig",
+  "aliases": [
+   "gaz + température clignotent"
+  ],
+  "meaning": "Le brûleur ou le groupe froid est défectueux (bip pendant 20 secondes).",
+  "steps": [
+   "Mettez le véhicule à niveau.",
+   "Passez sur le 230 V ou le 12 V et voyez si le réfrigérateur refroidit.",
+   "Prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle le brûleur et son injecteur, et remplace le groupe froid si besoin.",
+  "product": "Cales de mise à niveau avec niveau à bulle",
+  "safety": "Si vous sentez une odeur de gaz : fermez le robinet de la bouteille, n'allumez rien, aérez et faites contrôler l'installation par l'atelier.",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-8400_9500001553_51833.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-8-a-voyants-9",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 8 à voyants (électronique MES ou AES)",
+  "models": "RM 8400 à 8555, RMS 8400 à 8555, RML 8550 / 8551 / 8555 (versions MES et AES)",
+  "kind": "frigo",
+  "code": "Voyant GAS et voyant de panne clignotent",
+  "aliases": [
+   "gaz clignote fort piles"
+  ],
+  "meaning": "Fonctionnement sur piles : la flamme ne s'est pas allumée.",
+  "steps": [
+   "Vérifiez que le robinet de la bouteille et le robinet gaz du réfrigérateur sont ouverts.",
+   "Remplacez la bouteille de gaz si elle est vide.",
+   "Appuyez sur le bouton de panne pour relancer l'allumage."
+  ],
+  "workshop": "L'atelier contrôle l'arrivée de gaz, le brûleur et l'allumage.",
+  "product": "Indicateur de niveau de gaz pour bouteille",
+  "safety": "Si vous sentez une odeur de gaz : fermez le robinet de la bouteille, n'allumez rien, aérez et faites contrôler l'installation par l'atelier.",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-8400_9500001553_51833.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-8-a-voyants-10",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 8 à voyants (électronique MES ou AES)",
+  "models": "RM 8400 à 8555, RMS 8400 à 8555, RML 8550 / 8551 / 8555 (versions MES et AES)",
+  "kind": "frigo",
+  "code": "Voyant GAS et voyant de température clig",
+  "aliases": [
+   "gaz + température clignotent fort piles"
+  ],
+  "meaning": "Fonctionnement sur piles : le brûleur ou le groupe froid est défectueux.",
+  "steps": [
+   "Mettez le véhicule à niveau.",
+   "Passez sur le 230 V ou le 12 V si possible.",
+   "Prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle le brûleur et son injecteur, et remplace le groupe froid si besoin.",
+  "product": "Cales de mise à niveau avec niveau à bulle",
+  "safety": "Si vous sentez une odeur de gaz : fermez le robinet de la bouteille, n'allumez rien, aérez et faites contrôler l'installation par l'atelier.",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-8400_9500001553_51833.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-absorption-serie-8-a-voyants-11",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à absorption série 8 à voyants (électronique MES ou AES)",
+  "models": "RM 8400 à 8555, RMS 8400 à 8555, RML 8550 / 8551 / 8555 (versions MES et AES)",
+  "kind": "frigo",
+  "code": "Bip toutes les 15 secondes (sur piles)",
+  "aliases": [
+   "bip 15 secondes piles"
+  ],
+  "meaning": "Les piles internes du réfrigérateur sont trop faibles.",
+  "steps": [
+   "Remplacez les piles du réfrigérateur par des piles neuves (format indiqué dans la notice)."
+  ],
+  "workshop": "",
+  "product": "Piles alcalines neuves (format indiqué dans la notice)",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/dometic-rm-8400_9500001553_51833.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-coolmatic-crx-voyant-rou",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur CoolMatic CRX (voyant rouge)",
+  "models": "CRX 50, CRX 65, CRX 80, CRX 110, CRX 140",
+  "kind": "frigo",
+  "code": "1 clignotement",
+  "aliases": [
+   "1 clignotement rouge",
+   "1 flash"
+  ],
+  "meaning": "La tension de la batterie est en dehors de la plage permise (souvent batterie trop faible).",
+  "steps": [
+   "Rechargez la batterie cellule (230 V, moteur ou panneau solaire).",
+   "Vérifiez le fusible du réfrigérateur et remplacez-le par un fusible de même calibre s'il a fondu.",
+   "Le réfrigérateur repart tout seul quand la tension redevient correcte."
+  ],
+  "workshop": "L'atelier contrôle la batterie, les câbles et les connexions du réfrigérateur.",
+  "product": "Chargeur de batterie 12 V",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/crx0110s_9105306573_75861.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-coolmatic-crx-vo-2",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur CoolMatic CRX (voyant rouge)",
+  "models": "CRX 50, CRX 65, CRX 80, CRX 110, CRX 140",
+  "kind": "frigo",
+  "code": "2 clignotements",
+  "aliases": [
+   "2 clignotements rouges",
+   "2 flashs"
+  ],
+  "meaning": "Le ventilateur consomme trop de courant (ou le compresseur a démarré trop souvent en peu de temps).",
+  "steps": [
+   "Coupez le réfrigérateur quelques minutes, puis rallumez-le.",
+   "Vérifiez que les grilles d'aération extérieures ne sont pas bouchées.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle le ventilateur et l'électronique du compresseur.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/crx0110s_9105306573_75861.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-coolmatic-crx-vo-3",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur CoolMatic CRX (voyant rouge)",
+  "models": "CRX 50, CRX 65, CRX 80, CRX 110, CRX 140",
+  "kind": "frigo",
+  "code": "3 clignotements",
+  "aliases": [
+   "3 clignotements rouges",
+   "3 flashs"
+  ],
+  "meaning": "Le moteur du compresseur ne démarre pas (bloqué ou pression trop forte dans le circuit).",
+  "steps": [
+   "Coupez le réfrigérateur 5 minutes, puis rallumez-le.",
+   "Vérifiez que la batterie est bien chargée.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle le compresseur et le circuit de froid.",
+  "product": "Chargeur de batterie 12 V",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/crx0110s_9105306573_75861.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-coolmatic-crx-vo-4",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur CoolMatic CRX (voyant rouge)",
+  "models": "CRX 50, CRX 65, CRX 80, CRX 110, CRX 140",
+  "kind": "frigo",
+  "code": "4 clignotements",
+  "aliases": [
+   "4 clignotements rouges",
+   "4 flashs"
+  ],
+  "meaning": "Le compresseur tourne trop lentement : le réfrigérateur est surchargé.",
+  "steps": [
+   "Évitez d'ajouter beaucoup d'aliments chauds d'un coup.",
+   "Dégagez les grilles d'aération extérieures.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle le compresseur et la ventilation de l'appareil.",
+  "product": "Ventilateur d'aide pour grille de réfrigérateur",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/crx0110s_9105306573_75861.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-coolmatic-crx-vo-5",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur CoolMatic CRX (voyant rouge)",
+  "models": "CRX 50, CRX 65, CRX 80, CRX 110, CRX 140",
+  "kind": "frigo",
+  "code": "5 clignotements",
+  "aliases": [
+   "5 clignotements rouges",
+   "5 flashs"
+  ],
+  "meaning": "L'électronique du compresseur a trop chauffé et s'est coupée.",
+  "steps": [
+   "Dégagez les grilles d'aération extérieures.",
+   "Mettez le véhicule à l'ombre si possible.",
+   "Réglez une température moins froide et laissez refroidir avant de relancer."
+  ],
+  "workshop": "L'atelier contrôle la ventilation et l'électronique du compresseur.",
+  "product": "Ventilateur d'aide pour grille de réfrigérateur",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/crx0110s_9105306573_75861.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-coolmatic-crx-vo-6",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur CoolMatic CRX (voyant rouge)",
+  "models": "CRX 50, CRX 65, CRX 80, CRX 110, CRX 140",
+  "kind": "frigo",
+  "code": "Voyant allumé en continu",
+  "aliases": [
+   "voyant rouge fixe",
+   "voyant orange fixe",
+   "allumé en permanence"
+  ],
+  "meaning": "La sonde de température est en panne.",
+  "steps": [
+   "Coupez le réfrigérateur 1 minute, puis rallumez-le.",
+   "Si le voyant reste allumé, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier remplace la sonde de température.",
+  "product": "Thermomètre pour réfrigérateur",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/crx0110s_9105306573_75861.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-coolmatic-cre-voyant-rou",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur CoolMatic CRE (voyant rouge)",
+  "models": "CRE 50, CRE 65, CRE 80",
+  "kind": "frigo",
+  "code": "1 clignotement",
+  "aliases": [
+   "1 clignotement rouge",
+   "1 flash"
+  ],
+  "meaning": "La tension de la batterie est en dehors de la plage permise (souvent batterie trop faible).",
+  "steps": [
+   "Rechargez la batterie cellule (230 V, moteur ou panneau solaire).",
+   "Vérifiez le fusible du réfrigérateur et remplacez-le par un fusible de même calibre s'il a fondu.",
+   "Le réfrigérateur repart tout seul quand la tension redevient correcte."
+  ],
+  "workshop": "L'atelier contrôle la batterie, les câbles et les connexions du réfrigérateur.",
+  "product": "Chargeur de batterie 12 V",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://backend.seatronic.no/mpattachment/file/download/id/10796",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-coolmatic-cre-vo-2",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur CoolMatic CRE (voyant rouge)",
+  "models": "CRE 50, CRE 65, CRE 80",
+  "kind": "frigo",
+  "code": "2 clignotements",
+  "aliases": [
+   "2 clignotements rouges",
+   "2 flashs"
+  ],
+  "meaning": "Le ventilateur consomme trop de courant (ou le compresseur a démarré trop souvent en peu de temps).",
+  "steps": [
+   "Coupez le réfrigérateur quelques minutes, puis rallumez-le.",
+   "Vérifiez que les grilles d'aération extérieures ne sont pas bouchées.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle le ventilateur et l'électronique du compresseur.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://backend.seatronic.no/mpattachment/file/download/id/10796",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-coolmatic-cre-vo-3",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur CoolMatic CRE (voyant rouge)",
+  "models": "CRE 50, CRE 65, CRE 80",
+  "kind": "frigo",
+  "code": "3 clignotements",
+  "aliases": [
+   "3 clignotements rouges",
+   "3 flashs"
+  ],
+  "meaning": "Le moteur du compresseur ne démarre pas (bloqué ou pression trop forte dans le circuit).",
+  "steps": [
+   "Coupez le réfrigérateur 5 minutes, puis rallumez-le.",
+   "Vérifiez que la batterie est bien chargée.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle le compresseur et le circuit de froid.",
+  "product": "Chargeur de batterie 12 V",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://backend.seatronic.no/mpattachment/file/download/id/10796",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-coolmatic-cre-vo-4",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur CoolMatic CRE (voyant rouge)",
+  "models": "CRE 50, CRE 65, CRE 80",
+  "kind": "frigo",
+  "code": "4 clignotements",
+  "aliases": [
+   "4 clignotements rouges",
+   "4 flashs"
+  ],
+  "meaning": "Le compresseur tourne trop lentement : le réfrigérateur est surchargé.",
+  "steps": [
+   "Évitez d'ajouter beaucoup d'aliments chauds d'un coup.",
+   "Dégagez les grilles d'aération extérieures.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle le compresseur et la ventilation de l'appareil.",
+  "product": "Ventilateur d'aide pour grille de réfrigérateur",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://backend.seatronic.no/mpattachment/file/download/id/10796",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-coolmatic-cre-vo-5",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur CoolMatic CRE (voyant rouge)",
+  "models": "CRE 50, CRE 65, CRE 80",
+  "kind": "frigo",
+  "code": "5 clignotements",
+  "aliases": [
+   "5 clignotements rouges",
+   "5 flashs"
+  ],
+  "meaning": "L'électronique du compresseur a trop chauffé et s'est coupée.",
+  "steps": [
+   "Dégagez les grilles d'aération extérieures.",
+   "Mettez le véhicule à l'ombre si possible.",
+   "Réglez une température moins froide et laissez refroidir avant de relancer."
+  ],
+  "workshop": "L'atelier contrôle la ventilation et l'électronique du compresseur.",
+  "product": "Ventilateur d'aide pour grille de réfrigérateur",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://backend.seatronic.no/mpattachment/file/download/id/10796",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-coolmatic-cre-vo-6",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur CoolMatic CRE (voyant rouge)",
+  "models": "CRE 50, CRE 65, CRE 80",
+  "kind": "frigo",
+  "code": "Voyant allumé en continu",
+  "aliases": [
+   "voyant rouge fixe",
+   "voyant orange fixe",
+   "allumé en permanence"
+  ],
+  "meaning": "La sonde de température est en panne.",
+  "steps": [
+   "Coupez le réfrigérateur 1 minute, puis rallumez-le.",
+   "Si le voyant reste allumé, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier remplace la sonde de température.",
+  "product": "Thermomètre pour réfrigérateur",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://backend.seatronic.no/mpattachment/file/download/id/10796",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-coolmatic-cre-vo-7",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur CoolMatic CRE (voyant rouge)",
+  "models": "CRE 50, CRE 65, CRE 80",
+  "kind": "frigo",
+  "code": "Voyant orange clignote vite",
+  "aliases": [
+   "voyant orange clignote en continu"
+  ],
+  "meaning": "Le réfrigérateur signale un défaut électronique à réinitialiser.",
+  "steps": [
+   "Éteignez le réfrigérateur avec son bouton marche/arrêt.",
+   "Coupez son alimentation (12 V ou prise 230 V de l'adaptateur), attendez 1 minute, rebranchez et rallumez.",
+   "Si le voyant orange clignote encore, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle l'électronique du réfrigérateur.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://backend.seatronic.no/mpattachment/file/download/id/10796",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-nrx-voyant-orange-1-clig",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur NRX (voyant orange)",
+  "models": "NRX 35, 50, 60, 80, 115, 130 (E / C / S)",
+  "kind": "frigo",
+  "code": "1 clignotement",
+  "aliases": [
+   "1 clignotement orange",
+   "1 flash"
+  ],
+  "meaning": "La tension de la batterie est trop basse ou trop haute.",
+  "steps": [
+   "Rechargez la batterie cellule (230 V, moteur ou panneau solaire).",
+   "Vérifiez le fusible du réfrigérateur et remplacez-le par un fusible de même calibre s'il a fondu.",
+   "Le réfrigérateur repart tout seul quand la tension redevient correcte."
+  ],
+  "workshop": "L'atelier contrôle la batterie, les câbles et les connexions du réfrigérateur.",
+  "product": "Chargeur de batterie 12 V",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/nrx0080s_9600051675_121760.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-nrx-voyant-orange-2-clig",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur NRX (voyant orange)",
+  "models": "NRX 35, 50, 60, 80, 115, 130 (E / C / S)",
+  "kind": "frigo",
+  "code": "2 clignotements",
+  "aliases": [
+   "2 clignotements oranges",
+   "2 flashs"
+  ],
+  "meaning": "Le ventilateur consomme trop de courant.",
+  "steps": [
+   "Coupez le réfrigérateur quelques minutes, puis rallumez-le.",
+   "Vérifiez que les grilles d'aération extérieures ne sont pas bouchées.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle le ventilateur et l'électronique du compresseur.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/nrx0080s_9600051675_121760.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-nrx-voyant-orange-3-clig",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur NRX (voyant orange)",
+  "models": "NRX 35, 50, 60, 80, 115, 130 (E / C / S)",
+  "kind": "frigo",
+  "code": "3 clignotements",
+  "aliases": [
+   "3 clignotements oranges",
+   "3 flashs"
+  ],
+  "meaning": "Le moteur du compresseur ne démarre pas (bloqué ou pression trop forte dans le circuit).",
+  "steps": [
+   "Coupez le réfrigérateur 5 minutes, puis rallumez-le.",
+   "Vérifiez que la batterie est bien chargée.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle le compresseur et le circuit de froid.",
+  "product": "Chargeur de batterie 12 V",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/nrx0080s_9600051675_121760.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-nrx-voyant-orange-4-clig",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur NRX (voyant orange)",
+  "models": "NRX 35, 50, 60, 80, 115, 130 (E / C / S)",
+  "kind": "frigo",
+  "code": "4 clignotements",
+  "aliases": [
+   "4 clignotements oranges",
+   "4 flashs"
+  ],
+  "meaning": "Le compresseur tourne trop lentement : le réfrigérateur est surchargé.",
+  "steps": [
+   "Évitez d'ajouter beaucoup d'aliments chauds d'un coup.",
+   "Dégagez les grilles d'aération extérieures.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle le compresseur et la ventilation de l'appareil.",
+  "product": "Ventilateur d'aide pour grille de réfrigérateur",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/nrx0080s_9600051675_121760.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-nrx-voyant-orange-5-clig",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur NRX (voyant orange)",
+  "models": "NRX 35, 50, 60, 80, 115, 130 (E / C / S)",
+  "kind": "frigo",
+  "code": "5 clignotements",
+  "aliases": [
+   "5 clignotements oranges",
+   "5 flashs"
+  ],
+  "meaning": "L'électronique du compresseur a trop chauffé et s'est coupée.",
+  "steps": [
+   "Dégagez les grilles d'aération extérieures.",
+   "Mettez le véhicule à l'ombre si possible.",
+   "Réglez une température moins froide et laissez refroidir avant de relancer."
+  ],
+  "workshop": "L'atelier contrôle la ventilation et l'électronique du compresseur.",
+  "product": "Ventilateur d'aide pour grille de réfrigérateur",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/nrx0080s_9600051675_121760.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-nrx-voyant-orange-voyant",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur NRX (voyant orange)",
+  "models": "NRX 35, 50, 60, 80, 115, 130 (E / C / S)",
+  "kind": "frigo",
+  "code": "Voyant allumé en continu",
+  "aliases": [
+   "voyant orange fixe",
+   "allumé en permanence"
+  ],
+  "meaning": "La sonde de température est en panne.",
+  "steps": [
+   "Coupez le réfrigérateur 1 minute, puis rallumez-le.",
+   "Si le voyant reste allumé, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier remplace la sonde de température.",
+  "product": "Thermomètre pour réfrigérateur",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/nrx0080s_9600051675_121760.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-serie-10-rcd-10-5-voyant",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur série 10 RCD 10.5 (voyant orange)",
+  "models": "RCD 10.5XEG, RCD 10.5XEP",
+  "kind": "frigo",
+  "code": "1 clignotement",
+  "aliases": [
+   "1 clignotement orange",
+   "1 flash"
+  ],
+  "meaning": "La batterie est trop faible (moins de 11,7 V en 12 V, ou 24,2 V en 24 V). Le réfrigérateur repart seul une fois rechargé.",
+  "steps": [
+   "Rechargez la batterie cellule (230 V, moteur ou panneau solaire).",
+   "Vérifiez le fusible du réfrigérateur et remplacez-le par un fusible de même calibre s'il a fondu.",
+   "Le réfrigérateur repart tout seul quand la tension redevient correcte."
+  ],
+  "workshop": "L'atelier contrôle la batterie, les câbles et les connexions du réfrigérateur.",
+  "product": "Chargeur de batterie 12 V",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/rcd10-5xes_9600050531_95319.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-serie-10-rcd-10--2",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur série 10 RCD 10.5 (voyant orange)",
+  "models": "RCD 10.5XEG, RCD 10.5XEP",
+  "kind": "frigo",
+  "code": "2 clignotements",
+  "aliases": [
+   "2 clignotements oranges",
+   "2 flashs"
+  ],
+  "meaning": "Le ventilateur extérieur consomme trop de courant. Le défaut s'efface seul.",
+  "steps": [
+   "Coupez le réfrigérateur quelques minutes, puis rallumez-le.",
+   "Vérifiez que les grilles d'aération extérieures ne sont pas bouchées.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle le ventilateur et l'électronique du compresseur.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/rcd10-5xes_9600050531_95319.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-serie-10-rcd-10--3",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur série 10 RCD 10.5 (voyant orange)",
+  "models": "RCD 10.5XEG, RCD 10.5XEP",
+  "kind": "frigo",
+  "code": "3 clignotements",
+  "aliases": [
+   "3 clignotements oranges",
+   "3 flashs"
+  ],
+  "meaning": "Le compresseur ne démarre pas. Le défaut s'efface seul.",
+  "steps": [
+   "Coupez le réfrigérateur 5 minutes, puis rallumez-le.",
+   "Vérifiez que la batterie est bien chargée.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle le compresseur et le circuit de froid.",
+  "product": "Chargeur de batterie 12 V",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/rcd10-5xes_9600050531_95319.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-serie-10-rcd-10--4",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur série 10 RCD 10.5 (voyant orange)",
+  "models": "RCD 10.5XEG, RCD 10.5XEP",
+  "kind": "frigo",
+  "code": "4 clignotements",
+  "aliases": [
+   "4 clignotements oranges",
+   "4 flashs"
+  ],
+  "meaning": "Le compresseur est en surcharge. Le défaut s'efface seul.",
+  "steps": [
+   "Évitez d'ajouter beaucoup d'aliments chauds d'un coup.",
+   "Dégagez les grilles d'aération extérieures.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle le compresseur et la ventilation de l'appareil.",
+  "product": "Ventilateur d'aide pour grille de réfrigérateur",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/rcd10-5xes_9600050531_95319.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-serie-10-rcd-10--5",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur série 10 RCD 10.5 (voyant orange)",
+  "models": "RCD 10.5XEG, RCD 10.5XEP",
+  "kind": "frigo",
+  "code": "5 clignotements",
+  "aliases": [
+   "5 clignotements oranges",
+   "5 flashs"
+  ],
+  "meaning": "L'électronique du compresseur s'est coupée car elle a trop chauffé. Le défaut s'efface seul.",
+  "steps": [
+   "Dégagez les grilles d'aération extérieures.",
+   "Mettez le véhicule à l'ombre si possible.",
+   "Réglez une température moins froide et laissez refroidir avant de relancer."
+  ],
+  "workshop": "L'atelier contrôle la ventilation et l'électronique du compresseur.",
+  "product": "Ventilateur d'aide pour grille de réfrigérateur",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/rcd10-5xes_9600050531_95319.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-serie-10-rcd-10--6",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur série 10 RCD 10.5 (voyant orange)",
+  "models": "RCD 10.5XEG, RCD 10.5XEP",
+  "kind": "frigo",
+  "code": "Voyant allumé en continu",
+  "aliases": [
+   "voyant orange fixe",
+   "allumé en permanence"
+  ],
+  "meaning": "La sonde de température est en panne.",
+  "steps": [
+   "Coupez le réfrigérateur 1 minute, puis rallumez-le.",
+   "Si le voyant reste allumé, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier remplace la sonde de température.",
+  "product": "Thermomètre pour réfrigérateur",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/rcd10-5xes_9600050531_95319.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-refrigerateur-a-compresseur-serie-10-rcd-10--7",
+  "brand": "Dometic",
+  "appliance": "Réfrigérateur à compresseur série 10 RCD 10.5 (voyant orange)",
+  "models": "RCD 10.5XEG, RCD 10.5XEP",
+  "kind": "frigo",
+  "code": "Bip sans clignotement",
+  "aliases": [
+   "alarme porte"
+  ],
+  "meaning": "La porte est restée ouverte plus de 2 minutes.",
+  "steps": [
+   "Fermez bien la porte.",
+   "Vérifiez que rien ne bloque la porte et que le joint est bien en place."
+  ],
+  "workshop": "",
+  "product": "Bloque-porte pour réfrigérateur de camping-car",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.dometic.com/externalassets/rcd10-5xes_9600050531_95319.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "dometic-climatiseur-de-toit-freshjet-voyant-du-panneau-voyan",
+  "brand": "Dometic",
+  "appliance": "Climatiseur de toit FreshJet (voyant du panneau)",
+  "models": "FreshJet FJ1700, FJ2000, FJ2200, FJ3200",
+  "kind": "clim",
+  "code": "Voyant rouge fixe",
+  "aliases": [
+   "LED rouge allumée"
+  ],
+  "meaning": "Le climatiseur est alimenté en 12 V mais le 230 V n'arrive pas.",
+  "steps": [
+   "Vérifiez que le câble 230 V est bien branché à la borne et au véhicule.",
+   "Réarmez le disjoncteur du véhicule et celui de la borne."
+  ],
+  "workshop": "L'atelier contrôle l'alimentation 230 V du climatiseur.",
+  "product": "Rallonge 230 V camping (prise CEE) avec adaptateur",
+  "safety": "N'ouvrez jamais le climatiseur ni le boîtier électrique : il y a du 230 V.",
+  "rdv": "atelier",
+  "source": "https://marscampers.com.au/wp-content/uploads/2022/06/Dometic-Freshjet-Operating-Manual.pdf",
+  "eq": [
+   "clim",
+   "climcab"
+  ]
+ },
+ {
+  "id": "dometic-climatiseur-de-toit-freshjet-voyant-du-panne-2",
+  "brand": "Dometic",
+  "appliance": "Climatiseur de toit FreshJet (voyant du panneau)",
+  "models": "FreshJet FJ1700, FJ2000, FJ2200, FJ3200",
+  "kind": "clim",
+  "code": "Voyant rouge qui clignote en continu",
+  "aliases": [
+   "LED rouge clignote vite et sans arrêt",
+   "surtension"
+  ],
+  "meaning": "La tension 230 V est trop haute (surtension). Le climatiseur repart seul quand elle redevient normale.",
+  "steps": [
+   "Attendez quelques minutes : le climatiseur repart seul.",
+   "Si cela revient souvent, branchez-vous sur une autre borne."
+  ],
+  "workshop": "L'atelier contrôle l'alimentation 230 V du véhicule.",
+  "product": "Testeur de prise 230 V",
+  "safety": "N'ouvrez jamais le climatiseur ni le boîtier électrique : il y a du 230 V.",
+  "rdv": "atelier",
+  "source": "https://marscampers.com.au/wp-content/uploads/2022/06/Dometic-Freshjet-Operating-Manual.pdf",
+  "eq": [
+   "clim",
+   "climcab"
+  ]
+ },
+ {
+  "id": "dometic-climatiseur-de-toit-freshjet-voyant-du-panne-3",
+  "brand": "Dometic",
+  "appliance": "Climatiseur de toit FreshJet (voyant du panneau)",
+  "models": "FreshJet FJ1700, FJ2000, FJ2200, FJ3200",
+  "kind": "clim",
+  "code": "Voyant rouge qui clignote lentement",
+  "aliases": [
+   "E1",
+   "E 1",
+   "E01"
+  ],
+  "meaning": "Défaut de la sonde de température intérieure (E1).",
+  "steps": [
+   "Éteignez le climatiseur, coupez le 230 V 1 minute, puis rallumez.",
+   "Si le défaut revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle et remplace la sonde de température intérieure.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "atelier",
+  "source": "https://marscampers.com.au/wp-content/uploads/2022/06/Dometic-Freshjet-Operating-Manual.pdf",
+  "eq": [
+   "clim",
+   "climcab"
+  ]
+ },
+ {
+  "id": "dometic-climatiseur-de-toit-freshjet-voyant-du-panne-4",
+  "brand": "Dometic",
+  "appliance": "Climatiseur de toit FreshJet (voyant du panneau)",
+  "models": "FreshJet FJ1700, FJ2000, FJ2200, FJ3200",
+  "kind": "clim",
+  "code": "Voyant rouge qui clignote à vitesse moye",
+  "aliases": [
+   "E2",
+   "E 2",
+   "E02"
+  ],
+  "meaning": "Défaut de la sonde de température extérieure (E2).",
+  "steps": [
+   "Éteignez le climatiseur, coupez le 230 V 1 minute, puis rallumez.",
+   "Si le défaut revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle et remplace la sonde de température extérieure.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "atelier",
+  "source": "https://marscampers.com.au/wp-content/uploads/2022/06/Dometic-Freshjet-Operating-Manual.pdf",
+  "eq": [
+   "clim",
+   "climcab"
+  ]
+ },
+ {
+  "id": "dometic-climatiseur-de-toit-freshlight-voyant-du-panneau-voy",
+  "brand": "Dometic",
+  "appliance": "Climatiseur de toit FreshLight (voyant du panneau)",
+  "models": "FreshLight FL1600, FL2200",
+  "kind": "clim",
+  "code": "Voyant rouge fixe",
+  "aliases": [
+   "LED rouge allumée"
+  ],
+  "meaning": "Le climatiseur est alimenté en 12 V mais le 230 V n'arrive pas.",
+  "steps": [
+   "Vérifiez que le câble 230 V est bien branché à la borne et au véhicule.",
+   "Réarmez le disjoncteur du véhicule et celui de la borne."
+  ],
+  "workshop": "L'atelier contrôle l'alimentation 230 V du climatiseur.",
+  "product": "Rallonge 230 V camping (prise CEE) avec adaptateur",
+  "safety": "N'ouvrez jamais le climatiseur ni le boîtier électrique : il y a du 230 V.",
+  "rdv": "atelier",
+  "source": "https://www.dometic.com/externalassets/dometic-freshlight-2200_9102900165_74863.pdf",
+  "eq": [
+   "clim",
+   "climcab"
+  ]
+ },
+ {
+  "id": "dometic-climatiseur-de-toit-freshlight-voyant-du-pan-2",
+  "brand": "Dometic",
+  "appliance": "Climatiseur de toit FreshLight (voyant du panneau)",
+  "models": "FreshLight FL1600, FL2200",
+  "kind": "clim",
+  "code": "Voyant rouge qui clignote en continu",
+  "aliases": [
+   "LED rouge clignote vite et sans arrêt",
+   "surtension"
+  ],
+  "meaning": "La tension 230 V est trop haute (surtension). Le climatiseur repart seul quand elle redevient normale.",
+  "steps": [
+   "Attendez quelques minutes : le climatiseur repart seul.",
+   "Si cela revient souvent, branchez-vous sur une autre borne."
+  ],
+  "workshop": "L'atelier contrôle l'alimentation 230 V du véhicule.",
+  "product": "Testeur de prise 230 V",
+  "safety": "N'ouvrez jamais le climatiseur ni le boîtier électrique : il y a du 230 V.",
+  "rdv": "atelier",
+  "source": "https://www.dometic.com/externalassets/dometic-freshlight-2200_9102900165_74863.pdf",
+  "eq": [
+   "clim",
+   "climcab"
+  ]
+ },
+ {
+  "id": "dometic-climatiseur-de-toit-freshlight-voyant-du-pan-3",
+  "brand": "Dometic",
+  "appliance": "Climatiseur de toit FreshLight (voyant du panneau)",
+  "models": "FreshLight FL1600, FL2200",
+  "kind": "clim",
+  "code": "Voyant rouge qui clignote lentement",
+  "aliases": [
+   "E1",
+   "E 1",
+   "E01"
+  ],
+  "meaning": "Défaut de la sonde de température intérieure (E1).",
+  "steps": [
+   "Éteignez le climatiseur, coupez le 230 V 1 minute, puis rallumez.",
+   "Si le défaut revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle et remplace la sonde de température intérieure.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "atelier",
+  "source": "https://www.dometic.com/externalassets/dometic-freshlight-2200_9102900165_74863.pdf",
+  "eq": [
+   "clim",
+   "climcab"
+  ]
+ },
+ {
+  "id": "dometic-climatiseur-de-toit-freshlight-voyant-du-pan-4",
+  "brand": "Dometic",
+  "appliance": "Climatiseur de toit FreshLight (voyant du panneau)",
+  "models": "FreshLight FL1600, FL2200",
+  "kind": "clim",
+  "code": "Voyant rouge qui clignote à vitesse moye",
+  "aliases": [
+   "E2",
+   "E 2",
+   "E02"
+  ],
+  "meaning": "Défaut de la sonde de température extérieure (E2).",
+  "steps": [
+   "Éteignez le climatiseur, coupez le 230 V 1 minute, puis rallumez.",
+   "Si le défaut revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle et remplace la sonde de température extérieure.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "atelier",
+  "source": "https://www.dometic.com/externalassets/dometic-freshlight-2200_9102900165_74863.pdf",
+  "eq": [
+   "clim",
+   "climcab"
+  ]
+ },
+ {
+  "id": "dometic-climatiseur-de-toit-freshlight-voyant-du-pan-5",
+  "brand": "Dometic",
+  "appliance": "Climatiseur de toit FreshLight (voyant du panneau)",
+  "models": "FreshLight FL1600, FL2200",
+  "kind": "clim",
+  "code": "Voyant rouge qui clignote vite",
+  "aliases": [
+   "E3",
+   "E 3",
+   "E03"
+  ],
+  "meaning": "Défaut d'une sonde de température extérieure (E3).",
+  "steps": [
+   "Éteignez le climatiseur, coupez le 230 V 1 minute, puis rallumez.",
+   "Si le défaut revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle et remplace la sonde de température concernée.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "atelier",
+  "source": "https://www.dometic.com/externalassets/dometic-freshlight-2200_9102900165_74863.pdf",
+  "eq": [
+   "clim",
+   "climcab"
+  ]
+ },
+ {
+  "id": "dometic-climatiseur-sous-banquette-freshwell-3000-e1",
+  "brand": "Dometic",
+  "appliance": "Climatiseur sous banquette FreshWell 3000",
+  "models": "FreshWell 3000",
+  "kind": "clim",
+  "code": "E1",
+  "aliases": [
+   "E 1",
+   "E 01",
+   "E01"
+  ],
+  "meaning": "Défaut de la sonde de température de la pièce.",
+  "steps": [
+   "Éteignez le climatiseur, coupez le 230 V 1 minute, puis rallumez.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle et remplace la sonde de température ambiante.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "atelier",
+  "source": "https://www.dometic.com/externalassets/dometic-freshwell-3000-_9105305764_98740.pdf",
+  "eq": [
+   "clim",
+   "climcab"
+  ]
+ },
+ {
+  "id": "dometic-climatiseur-sous-banquette-freshwell-3000-e2",
+  "brand": "Dometic",
+  "appliance": "Climatiseur sous banquette FreshWell 3000",
+  "models": "FreshWell 3000",
+  "kind": "clim",
+  "code": "E2",
+  "aliases": [
+   "E 2",
+   "E 02",
+   "E02"
+  ],
+  "meaning": "Défaut de la sonde de température de l'échangeur intérieur.",
+  "steps": [
+   "Éteignez le climatiseur, coupez le 230 V 1 minute, puis rallumez.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle et remplace la sonde de l'échangeur intérieur.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "atelier",
+  "source": "https://www.dometic.com/externalassets/dometic-freshwell-3000-_9105305764_98740.pdf",
+  "eq": [
+   "clim",
+   "climcab"
+  ]
+ },
+ {
+  "id": "dometic-climatiseur-sous-banquette-freshwell-3000-e3",
+  "brand": "Dometic",
+  "appliance": "Climatiseur sous banquette FreshWell 3000",
+  "models": "FreshWell 3000",
+  "kind": "clim",
+  "code": "E3",
+  "aliases": [
+   "E 3",
+   "E 03",
+   "E03"
+  ],
+  "meaning": "Défaut de la sonde de température de l'échangeur extérieur.",
+  "steps": [
+   "Éteignez le climatiseur, coupez le 230 V 1 minute, puis rallumez.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle et remplace la sonde de l'échangeur extérieur.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "atelier",
+  "source": "https://www.dometic.com/externalassets/dometic-freshwell-3000-_9105305764_98740.pdf",
+  "eq": [
+   "clim",
+   "climcab"
+  ]
+ },
+ {
+  "id": "dometic-climatiseur-sous-banquette-freshwell-3000-e4",
+  "brand": "Dometic",
+  "appliance": "Climatiseur sous banquette FreshWell 3000",
+  "models": "FreshWell 3000",
+  "kind": "clim",
+  "code": "E4",
+  "aliases": [
+   "E 4",
+   "E 04",
+   "E04"
+  ],
+  "meaning": "Défaut de communication avec la carte de commande (carte en panne).",
+  "steps": [
+   "Éteignez le climatiseur, coupez le 230 V 1 minute, puis rallumez.",
+   "Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "L'atelier contrôle et remplace la carte de commande.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "atelier",
+  "source": "https://www.dometic.com/externalassets/dometic-freshwell-3000-_9105305764_98740.pdf",
+  "eq": [
+   "clim",
+   "climcab"
+  ]
+ },
+ {
+  "id": "dometic-climatiseur-sous-banquette-freshwell-3000-voyant-rou",
+  "brand": "Dometic",
+  "appliance": "Climatiseur sous banquette FreshWell 3000",
+  "models": "FreshWell 3000",
+  "kind": "clim",
+  "code": "Voyant rouge/vert qui clignote",
+  "aliases": [
+   "LED rouge et verte clignotent"
+  ],
+  "meaning": "Le climatiseur est allumé mais le 230 V n'arrive pas.",
+  "steps": [
+   "Vérifiez que le câble 230 V est bien branché à la borne et au véhicule.",
+   "Réarmez le disjoncteur du véhicule et celui de la borne."
+  ],
+  "workshop": "L'atelier contrôle l'alimentation 230 V du climatiseur.",
+  "product": "Rallonge 230 V camping (prise CEE) avec adaptateur",
+  "safety": "N'ouvrez jamais le climatiseur ni le boîtier électrique : il y a du 230 V.",
+  "rdv": "atelier",
+  "source": "https://www.dometic.com/externalassets/dometic-freshwell-3000-_9105305764_98740.pdf",
+  "eq": [
+   "clim",
+   "climcab"
+  ]
+ }
+]

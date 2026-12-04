@@ -1050,11 +1050,45 @@ window.startCompagnon = function(DATA){
   function eqName(s){var it = s.eq && eqById(s.eq); return it ? it.name : "Autres"}
   function groupBtns(list){var cur = null, h = ""; list.forEach(function(s){var n = eqName(s); if(n!==cur){cur = n; h += '<p class="eyebrow" style="margin:12px 0 4px">'+esc(n)+'</p>'} h += dBtn(s)}); return h}
   function dBtn(s){var i = SOUCIS.indexOf(s); return '<button class="opt'+(s.urgent?' urg':'')+'" data-s="'+i+'">'+(s.urgent?'<span class="urgtag">Urgent</span> ':'')+esc(s.label)+(relevant(s)?'':' <span class="mut">(autre équipement)</span>')+'</button>'}
+  /* Codes d'erreur des appareils (Truma, Dometic, Thetford, Alde, Webasto…) : tapé dans la recherche, le code ouvre sa solution directement. */
+  var CODES = DATA.codes || [];
+  var CODE_KIND = {frigo:"frigo refrigerateur frigidaire",chauffage:"chauffage chauffe chaudiere radiateur",eauchaude:"eau chaude chauffe boiler",clim:"clim climatisation climatiseur",wc:"wc toilette toilettes cassette",energie:"batterie chargeur solaire panneau"};
+  function ckey(t){return norm(t).replace(/[^a-z0-9]/g,"").replace(/([a-z])0+(\d)/g,"$1$2")}
+  function codeRel(c){var e = c.eq||[]; if(!e.length) return 0; if(!e.some(present)) return -1; if(c.variant){var v = vars[c.variant[0]]; if(v && v!=="ns" && c.variant[1].indexOf(v)<0) return -1} return 1}
+  function codeFind(q){
+    var cands = {}, nums = {};
+    q.replace(/(^|[^a-z0-9])([a-z]{0,4})\s*[-.:]?\s*0*(\d{1,3})\s*([a-z]?)(?![a-z0-9])/g,function(m,a,l,d,x){if(l && l!=="code"){cands[ckey(l+d+x)] = 1; cands[ckey(l+d)] = 1} nums[d] = 1; if(/clign/.test(q)){cands[d+"clignotements"] = 1; cands[d+"clignotement"] = 1} return m});
+    var qk = ckey(q); q.replace(/(^|[^a-z0-9])(0\d{1,2})(?![a-z0-9])/g,function(m,a,d){cands[d] = 1; return m});
+    return CODES.map(function(c){
+      var keys = [c.code].concat(c.aliases||[]).map(ckey).filter(function(x){return !/^code\d+$/.test(x)}), dg = (String(c.code).match(/\d+/)||[""])[0].replace(/^0+(?=\d)/,"");
+      var brand = norm(c.brand).split(/[^a-z]+/).some(function(w){return w.length>2 && q.indexOf(w)>=0}), kind = (CODE_KIND[c.kind]||"").split(" ").some(function(w){return w && q.indexOf(w)>=0}), k = 0;
+      if(keys.some(function(x){return cands[x] || (x.length>=6 && !/\d/.test(x) && qk.indexOf(x)>=0)})) k = 20; else if(dg && nums[dg] && (brand || kind)) k = 6;
+      if(!k) return null;
+      var r = codeRel(c), mb = (c.eq||[]).some(function(e){return norm(modLabel(e)).indexOf(norm(c.brand))>=0});
+      return {c:c, k:k + (brand?3:0) + (kind?2:0) + (r>0?3:r<0&&!brand?-4:0) + (mb?3:0)};
+    }).filter(function(x){return x && x.k>=6}).sort(function(a,b){return b.k-a.k}).map(function(x){return x.c});
+  }
+  function cname(c){return /^code\b/i.test(c.code) ? c.code : "Code "+c.code}
+  function codeSouci(c){return {id:"code:"+c.id, label:cname(c)+" · "+c.brand+" "+c.appliance, eq:(c.eq||[]).filter(present)[0]||(c.eq||[])[0]||null, tree:{cause:c.meaning, geste:(c.steps||[]).join(" "), prod:c.product||"Aucun produit nécessaire", sec:c.safety||null, rdv:c.rdv||"souci"}}}
+  function codeHTML(c,others){
+    var none = !c.product || c.product.indexOf("Aucun")===0, st = c.steps||[];
+    return '<div class="result coderes"><p class="eyebrow">'+esc(cname(c))+' · '+esc(c.brand)+'</p><h3>'+esc(c.appliance)+'</h3>'+(c.models?'<p class="sub">'+esc(c.models)+'</p>':'') +
+      '<div class="block"><b>Ce que veut dire ce code</b><p>'+esc(c.meaning)+'</p></div>' +
+      (st.length ? '<div class="block"><b>Ce que vous pouvez vérifier, dans l\'ordre</b><ol>'+st.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ol></div>' : '') +
+      (c.workshop ? '<div class="block"><b>Si rien n\'a suffi</b><p>'+esc(c.workshop)+'</p></div>' : '') +
+      (c.safety ? '<div class="safety">'+esc(c.safety)+'</div>' : '') +
+      (none ? '' : '<div class="shop"><b>Ce qui peut vous aider</b><p>'+esc(c.product)+'</p></div>') +
+      '<div class="btns">'+(none?'':'<button class="btn" data-act="shop">Demander conseil au magasin</button>')+'<button class="btn'+(none?'':' alt')+'" data-act="rdv">Rendez-vous atelier</button></div>' +
+      (codeRel(c)<0 ? '<p class="sub">Cet appareil n\'est pas coché dans votre fiche : vérifiez la marque écrite sur l\'appareil.</p>' : '') +
+      '<p class="sub diagnote">Ce diagnostic est une aide : il ne remplace pas l\'avis d\'un professionnel. En cas de doute, contactez votre atelier.</p></div>' +
+      (others.length ? '<p class="eyebrow" style="margin-top:14px">Le même code sur un autre appareil</p><div class="opts" style="margin-top:8px">'+others.map(function(o){return '<button class="opt" data-code="'+CODES.indexOf(o)+'">'+esc(cname(o))+' · '+esc(o.brand)+' '+esc(o.appliance)+'</button>'}).join("")+'</div>' : '');
+  }
   function drawDiagList(q){
     var el = $("#dlist"), h = ""; if(!el) return;
     if(q){
       var tk = qTokens(q), res = SOUCIS.map(function(s){return {s:s,k:dScore(s,tk)}}).filter(function(x){return x.k>0}).sort(function(a,b){return b.k-a.k || (a.s.urgent?1:0)-(b.s.urgent?1:0)}); var top = res.length ? res[0].k : 0; res = res.filter(function(x){return x.k >= Math.max(top*0.55,1)}).slice(0,8).map(function(x){return x.s}); window.CDB_TRACK&&window.CDB_TRACK("search",{q:q,n:res.length});
-      el.innerHTML = res.length ? '<p class="eyebrow">'+res.length+' proposition'+(res.length>1?'s':'')+', la plus proche en premier</p><div class="opts" style="margin-top:8px">'+res.map(dBtn).join("")+'</div><p class="sub" style="margin-top:12px">Ce n\'est pas tout à fait ça ? Reformulez avec d\'autres mots, ou passez à l\'atelier.</p><button class="btn alt" data-act="rdvfree" style="width:100%">Rendez-vous atelier</button>' : '<div class="empty"><p>Aucun souci ne correspond. Essayez un autre mot, par exemple « gaz », « batterie » ou « odeur », ou passez à l\'atelier.</p><button class="btn" data-act="rdvfree">Rendez-vous atelier</button></div>';
+      var cf = codeFind(q); diag.code = cf.length ? codeSouci(cf[0]) : null;
+      el.innerHTML = (cf.length ? codeHTML(cf[0],cf.slice(1,5)) + (res.length ? '<p class="eyebrow" style="margin-top:18px">Autres pistes</p>' : '') : '') + (res.length ? '<p class="eyebrow">'+res.length+' proposition'+(res.length>1?'s':'')+', la plus proche en premier</p><div class="opts" style="margin-top:8px">'+res.map(dBtn).join("")+'</div><p class="sub" style="margin-top:12px">Ce n\'est pas tout à fait ça ? Reformulez avec d\'autres mots, ou passez à l\'atelier.</p><button class="btn alt" data-act="rdvfree" style="width:100%">Rendez-vous atelier</button>' : cf.length ? '' : '<div class="empty"><p>Aucun souci ne correspond. Essayez un autre mot, par exemple « gaz », « batterie » ou « odeur », ou passez à l\'atelier.</p><button class="btn" data-act="rdvfree">Rendez-vous atelier</button></div>');
       return;
     }
     var urg = SOUCIS.filter(function(s){return s.urgent && relevant(s)});
@@ -1116,7 +1150,9 @@ window.startCompagnon = function(DATA){
   $("#diagbody").addEventListener("input",function(e){if(e.target.id==="dsearch") drawDiagList(norm(e.target.value).trim())});
   $("#diagbody").addEventListener("click",function(e){
     var s = e.target.closest("[data-s]");
-    if(s){diag.i = +s.dataset.s; diag.ans = []; diag.auto = []; diag.h = []; window.CDB_TRACK&&window.CDB_TRACK("diag",{id:SOUCIS[diag.i].id,label:SOUCIS[diag.i].label}); renderDiagStep(); window.scrollTo(0,0); return}
+    var cd = e.target.closest("[data-code]");
+    if(cd){var c = CODES[+cd.dataset.code]; diag.code = codeSouci(c); $("#dlist").innerHTML = codeHTML(c,[]) + '<button class="btn alt" id="dagain" style="width:100%;margin-top:12px">Un autre souci</button>'; window.scrollTo(0,0); return}
+    if(s){diag.code = null; diag.i = +s.dataset.s; diag.ans = []; diag.auto = []; diag.h = []; window.CDB_TRACK&&window.CDB_TRACK("diag",{id:SOUCIS[diag.i].id,label:SOUCIS[diag.i].label}); renderDiagStep(); window.scrollTo(0,0); return}
     if(e.target.closest("[data-back]")){ if(SOUCIS[diag.i].elim){ if(diag.h.length){diag.h.pop(); renderDiagStep()} else renderDiagList(); window.scrollTo(0,0); return } do{diag.ans.pop(); diag.auto.length = Math.min(diag.auto.length, diag.ans.length+1); var wasAuto = diag.auto[diag.ans.length]; diag.auto[diag.ans.length] = undefined}while(diag.ans.length && wasAuto); diag.auto.length = diag.ans.length; if(diag.ans.length || SOUCIS[diag.i].tree.n){ if(!diag.ans.length && SOUCIS[diag.i].tree.vk && vars[SOUCIS[diag.i].tree.vk] && vars[SOUCIS[diag.i].tree.vk]!=="ns"){renderDiagList()} else renderDiagStep()} else renderDiagList(); window.scrollTo(0,0); return}
     var ea = e.target.closest("[data-ea]");
     if(ea){diag.h.push({q:+ea.dataset.eq,a:+ea.dataset.ea}); renderDiagStep(); window.scrollTo(0,0); return}
@@ -1126,7 +1162,7 @@ window.startCompagnon = function(DATA){
     if(an){diag.ans.push(+an.dataset.a); renderDiagStep(); window.scrollTo(0,0); return}
     var a = e.target.closest("[data-act]");
     if(a){
-      var sj = SOUCIS[diag.i], rr = sj ? diagNode() : null;
+      var sj = diag.code || SOUCIS[diag.i], rr = diag.code ? diag.code.tree : (sj ? diagNode() : null);
       if(a.dataset.act==="rdv"){openRdv(rr.rdv || "souci", sj.label + ". Cause probable : " + rr.cause + (sj.eq && modLabel(sj.eq) ? " Mon modèle : " + modLabel(sj.eq) + "." : ""))}
       else if(a.dataset.act==="rdvfree"){openRdv("souci","")}
       else if(a.dataset.act==="fill"){$("#wsearch").value = ""; go("what"); showItem(sj.eq)}

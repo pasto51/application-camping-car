@@ -185,6 +185,8 @@ function appData(db, { vehicleId, dealershipId }) {
     },
   };
   for (const key of CATALOG_KEYS) data[key] = getCatalogValue(db, key);
+  // Error codes of the appliances: typed in the search, a code opens its solution directly (server/codes.js).
+  data.codes = getCatalogValue(db, 'codes') || [];
   data.tips = publishedTips(db);
   data.tipCategories = CATEGORIES;
   data.carry = carryOf(db);

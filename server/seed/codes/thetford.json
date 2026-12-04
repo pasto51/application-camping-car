@@ -1,0 +1,1262 @@
+[
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-series-n3000-et-",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran (séries N3000 et N4000)",
+  "models": "N3080, N3090, N3100, N3112, N3141, N3142, N3145, N3150, N3175, N4080, N4100, N4112, N4141, N4142, N4145, N4150, N4175",
+  "kind": "frigo",
+  "code": "Code 1",
+  "aliases": [
+   "1",
+   "Code 1"
+  ],
+  "meaning": "Le frigo voit une flamme alors que le gaz devrait être coupé (défaut de la carte ou de la vanne gaz).",
+  "steps": [
+   "Éteignez le frigo, attendez une minute, puis rallumez-le.",
+   "Si le code revient, ne l'utilisez plus au gaz : passez en 230 V ou en 12 V moteur tournant."
+  ],
+  "workshop": "L'atelier contrôle la vanne gaz et la carte de puissance du frigo, et remplace la pièce en défaut.",
+  "product": "Détecteur de gaz pour camping-car",
+  "safety": "Si vous sentez une odeur de gaz : fermez la bouteille, n'allumez rien, aérez et éloignez-vous du véhicule.",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/2024/08/TS_absorption-refrigerator_N4000_EN.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-series-n-2",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran (séries N3000 et N4000)",
+  "models": "N3080, N3090, N3100, N3112, N3141, N3142, N3145, N3150, N3175, N4080, N4100, N4112, N4141, N4142, N4145, N4150, N4175",
+  "kind": "frigo",
+  "code": "Code 2",
+  "aliases": [
+   "2",
+   "Code 2"
+  ],
+  "meaning": "Le boîtier qui commande le brûleur gaz ne répond plus correctement (panne électronique).",
+  "steps": [
+   "Éteignez le frigo, attendez une minute, puis rallumez-le.",
+   "Si le code revient, utilisez le frigo en 230 V ou en 12 V moteur tournant."
+  ],
+  "workshop": "L'atelier remplace la carte de puissance du frigo.",
+  "product": "Aucun produit nécessaire",
+  "safety": "Si vous sentez une odeur de gaz : fermez la bouteille, n'allumez rien, aérez et éloignez-vous du véhicule.",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/2024/08/TS_absorption-refrigerator_N4000_EN.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-series-n-3",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran (séries N3000 et N4000)",
+  "models": "N3080, N3090, N3100, N3112, N3141, N3142, N3145, N3150, N3175, N4080, N4100, N4112, N4141, N4142, N4145, N4150, N4175",
+  "kind": "frigo",
+  "code": "Code 3",
+  "aliases": [
+   "3",
+   "Code 3"
+  ],
+  "meaning": "Le gaz est bloqué par sécurité : la flamme ne s'est pas allumée en 30 secondes.",
+  "steps": [
+   "Vérifiez que la bouteille de gaz n'est pas vide (changez-la si besoin).",
+   "Vérifiez que le robinet de la bouteille et le robinet du frigo sont bien ouverts.",
+   "Choisissez le mode gaz à la main, puis éteignez et rallumez le frigo pour relancer l'allumage (essayez 3 ou 4 fois).",
+   "Si rien ne change, passez en 230 V ou en 12 V moteur tournant."
+  ],
+  "workshop": "L'atelier contrôle l'arrivée de gaz, la pression, l'allumage et le brûleur, et le nettoie.",
+  "product": "Indicateur de niveau de gaz pour bouteille",
+  "safety": "Si vous sentez une odeur de gaz : fermez la bouteille, n'allumez rien, aérez et éloignez-vous du véhicule.",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/2024/09/TS_absorption-refrigerator_N3000_FR.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-series-n-4",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran (séries N3000 et N4000)",
+  "models": "N3080, N3090, N3100, N3112, N3141, N3142, N3145, N3150, N3175, N4080, N4100, N4112, N4141, N4142, N4145, N4150, N4175",
+  "kind": "frigo",
+  "code": "Code 4",
+  "aliases": [
+   "4",
+   "Code 4"
+  ],
+  "meaning": "La résistance 12 V ne chauffe pas alors qu'elle devrait (défaut du circuit 12 V du frigo).",
+  "steps": [
+   "Vérifiez que le moteur tourne : le frigo ne marche en 12 V que moteur en marche.",
+   "Vérifiez le fusible du frigo dans le boîtier à fusibles du véhicule et remplacez-le s'il est grillé, par un fusible de même calibre.",
+   "En attendant, utilisez le gaz ou le 230 V."
+  ],
+  "workshop": "L'atelier contrôle le câblage 12 V, la résistance 12 V et la carte de puissance.",
+  "product": "Assortiment de fusibles automobiles",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/2024/08/TS_absorption-refrigerator_N4000_EN.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-series-n-5",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran (séries N3000 et N4000)",
+  "models": "N3080, N3090, N3100, N3112, N3141, N3142, N3145, N3150, N3175, N4080, N4100, N4112, N4141, N4142, N4145, N4150, N4175",
+  "kind": "frigo",
+  "code": "Code 5",
+  "aliases": [
+   "5",
+   "Code 5"
+  ],
+  "meaning": "La résistance 12 V reste allumée alors qu'elle devrait être éteinte (panne de la carte du frigo).",
+  "steps": [
+   "Éteignez le frigo, attendez une minute, puis rallumez-le.",
+   "Si le code revient, utilisez le gaz ou le 230 V en attendant l'atelier."
+  ],
+  "workshop": "L'atelier remplace la carte de puissance du frigo.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/2024/08/TS_absorption-refrigerator_N4000_EN.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-series-n-6",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran (séries N3000 et N4000)",
+  "models": "N3080, N3090, N3100, N3112, N3141, N3142, N3145, N3150, N3175, N4080, N4100, N4112, N4141, N4142, N4145, N4150, N4175",
+  "kind": "frigo",
+  "code": "Code 6",
+  "aliases": [
+   "6",
+   "Code 6"
+  ],
+  "meaning": "La tension 12 V qui arrive au frigo est trop basse ou trop haute (hors de 10 à 15 V environ).",
+  "steps": [
+   "Rechargez la batterie (moteur en marche, branchement 230 V ou chargeur).",
+   "Vérifiez le fusible du frigo dans le boîtier à fusibles du véhicule et remplacez-le s'il est grillé, par un fusible de même calibre.",
+   "Si vous avez un panneau solaire, regardez si le code disparaît la nuit ou quand le soleil faiblit : c'est alors le régulateur solaire qu'il faut faire contrôler."
+  ],
+  "workshop": "L'atelier mesure la tension au frigo et contrôle la batterie, le câblage, le régulateur solaire ou la carte du frigo.",
+  "product": "Testeur de batterie 12 V",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/2024/08/TS_absorption-refrigerator_N4000_EN.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-series-n-7",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran (séries N3000 et N4000)",
+  "models": "N3080, N3090, N3100, N3112, N3141, N3142, N3145, N3150, N3175, N4080, N4100, N4112, N4141, N4142, N4145, N4150, N4175",
+  "kind": "frigo",
+  "code": "Code 7",
+  "aliases": [
+   "7",
+   "Code 7"
+  ],
+  "meaning": "Le frigo est réglé en 12 V à la main mais il ne reçoit pas le signal « moteur en marche ».",
+  "steps": [
+   "Démarrez le moteur : le 12 V ne fonctionne que moteur tournant.",
+   "Moteur arrêté, choisissez une autre énergie (gaz ou 230 V) ou le mode AUTO."
+  ],
+  "workshop": "L'atelier contrôle le fil du signal moteur (D+) qui arrive au frigo.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/2024/08/TS_absorption-refrigerator_N4000_EN.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-series-n-8",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran (séries N3000 et N4000)",
+  "models": "N3080, N3090, N3100, N3112, N3141, N3142, N3145, N3150, N3175, N4080, N4100, N4112, N4141, N4142, N4145, N4150, N4175",
+  "kind": "frigo",
+  "code": "Code 8",
+  "aliases": [
+   "8",
+   "Code 8"
+  ],
+  "meaning": "La résistance 230 V chauffe trop peu (défaut du circuit 230 V du frigo).",
+  "steps": [
+   "Vérifiez que le véhicule est bien branché au 230 V et que le disjoncteur du camping-car est enclenché ; réarmez-le s'il a sauté.",
+   "En attendant, utilisez le gaz ou le 12 V moteur tournant."
+  ],
+  "workshop": "L'atelier contrôle la résistance 230 V et la carte de puissance, et remplace la pièce en défaut.",
+  "product": "Aucun produit nécessaire",
+  "safety": "N'ouvrez jamais le frigo ni la prise 230 V : seul un professionnel intervient sur le 230 V.",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/2024/08/TS_absorption-refrigerator_N4000_EN.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-series-n-9",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran (séries N3000 et N4000)",
+  "models": "N3080, N3090, N3100, N3112, N3141, N3142, N3145, N3150, N3175, N4080, N4100, N4112, N4141, N4142, N4145, N4150, N4175",
+  "kind": "frigo",
+  "code": "Code 9",
+  "aliases": [
+   "9",
+   "Code 9"
+  ],
+  "meaning": "La résistance 230 V reste allumée alors qu'elle devrait être éteinte (panne de la carte du frigo).",
+  "steps": [
+   "Éteignez le frigo, attendez une minute, puis rallumez-le.",
+   "Si le code revient, utilisez le gaz ou le 12 V moteur tournant en attendant l'atelier."
+  ],
+  "workshop": "L'atelier remplace la carte de puissance du frigo.",
+  "product": "Aucun produit nécessaire",
+  "safety": "N'ouvrez jamais le frigo ni la prise 230 V : seul un professionnel intervient sur le 230 V.",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/2024/08/TS_absorption-refrigerator_N4000_EN.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-series-n-10",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran (séries N3000 et N4000)",
+  "models": "N3080, N3090, N3100, N3112, N3141, N3142, N3145, N3150, N3175, N4080, N4100, N4112, N4141, N4142, N4145, N4150, N4175",
+  "kind": "frigo",
+  "code": "Code 10",
+  "aliases": [
+   "10",
+   "Code 10"
+  ],
+  "meaning": "Le courant 230 V qui arrive au frigo est trop faible ou trop fort (hors de 190 à 260 V environ).",
+  "steps": [
+   "Vérifiez que le câble 230 V est bien branché à la borne et au véhicule.",
+   "Vérifiez que le disjoncteur du camping-car et celui de la borne sont enclenchés ; réarmez-les s'ils ont sauté.",
+   "Essayez une autre borne : sur certains campings, la tension est trop faible.",
+   "En attendant, utilisez le gaz."
+  ],
+  "workshop": "L'atelier mesure le 230 V qui arrive au frigo et contrôle l'installation du véhicule.",
+  "product": "Testeur de prise 230 V",
+  "safety": "N'ouvrez jamais le frigo ni la prise 230 V : seul un professionnel intervient sur le 230 V.",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/2024/08/TS_absorption-refrigerator_N4000_EN.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-series-n-11",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran (séries N3000 et N4000)",
+  "models": "N3080, N3090, N3100, N3112, N3141, N3142, N3145, N3150, N3175, N4080, N4100, N4112, N4141, N4142, N4145, N4150, N4175",
+  "kind": "frigo",
+  "code": "Code 11",
+  "aliases": [
+   "11",
+   "Code 11"
+  ],
+  "meaning": "En mode AUTO, le frigo ne trouve aucune énergie disponible (ni 230 V, ni 12 V moteur, ni gaz).",
+  "steps": [
+   "Ouvrez le gaz, branchez le 230 V ou démarrez le moteur.",
+   "Puis éteignez et rallumez le frigo.",
+   "Choisissez chaque énergie à la main : si un autre code apparaît, suivez ce code."
+  ],
+  "workshop": "L'atelier contrôle chaque énergie et la carte de puissance du frigo.",
+  "product": "Indicateur de niveau de gaz pour bouteille",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/2024/08/TS_absorption-refrigerator_N4000_EN.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-series-n-12",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran (séries N3000 et N4000)",
+  "models": "N3080, N3090, N3100, N3112, N3141, N3142, N3145, N3150, N3175, N4080, N4100, N4112, N4141, N4142, N4145, N4150, N4175",
+  "kind": "frigo",
+  "code": "Code 12",
+  "aliases": [
+   "12",
+   "Code 12"
+  ],
+  "meaning": "Le panneau de commande et la carte du frigo ne communiquent plus (câble de liaison ou carte en défaut).",
+  "steps": [
+   "Coupez le 12 V du frigo (interrupteur général du véhicule ou fusible du frigo) pendant 15 minutes, puis remettez-le."
+  ],
+  "workshop": "L'atelier contrôle le câble entre le panneau et la carte, et remplace le câble ou la carte.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/2024/08/TS_absorption-refrigerator_N4000_EN.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-series-n-13",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran (séries N3000 et N4000)",
+  "models": "N3080, N3090, N3100, N3112, N3141, N3142, N3145, N3150, N3175, N4080, N4100, N4112, N4141, N4142, N4145, N4150, N4175",
+  "kind": "frigo",
+  "code": "Code 13",
+  "aliases": [
+   "13",
+   "Code 13"
+  ],
+  "meaning": "La sonde de température est en défaut : le frigo passe en mode de secours et continue de refroidir.",
+  "steps": [
+   "Vérifiez que la sonde (petit capteur fixé sur une ailette au fond du frigo) est bien en place, sans rien démonter.",
+   "Surveillez la température : le frigo refroidit encore, mais sans réglage précis."
+  ],
+  "workshop": "L'atelier remet en place ou remplace la sonde de température.",
+  "product": "Thermomètre de réfrigérateur",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/2024/08/TS_absorption-refrigerator_N4000_EN.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-series-n-14",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran (séries N3000 et N4000)",
+  "models": "N3080, N3090, N3100, N3112, N3141, N3142, N3145, N3150, N3175, N4080, N4100, N4112, N4141, N4142, N4145, N4150, N4175",
+  "kind": "frigo",
+  "code": "Code 18",
+  "aliases": [
+   "18",
+   "Code 18"
+  ],
+  "meaning": "Le frigo est en cours de démarrage : tous les symboles s'allument quelques secondes. Ce n'est pas une panne s'il disparaît vite.",
+  "steps": [
+   "Attendez quelques secondes que le frigo démarre normalement.",
+   "Si le code reste plus de 2 minutes, coupez le 12 V du frigo pendant 15 minutes puis remettez-le.",
+   "Rechargez la batterie si elle est faible."
+  ],
+  "workshop": "Si le code reste affiché, l'atelier contrôle l'alimentation 12 V et remplace la carte du frigo.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/2024/09/TS_absorption-refrigerator_N3000_FR.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-lcd-ancienne-gam",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran LCD, ancienne gamme « Premium LCD » (2005-2012)",
+  "models": "N90, N97, N100, N104, N109, N112, N145, N150, N175, N180 (modèles à écran LCD)",
+  "kind": "frigo",
+  "code": "Code 1",
+  "aliases": [
+   "1",
+   "Code 1"
+  ],
+  "meaning": "La résistance 230 V chauffe trop peu (défaut du circuit 230 V).",
+  "steps": [
+   "Vérifiez le branchement 230 V et réarmez le disjoncteur du camping-car s'il a sauté.",
+   "En attendant, utilisez le gaz ou le 12 V moteur tournant."
+  ],
+  "workshop": "L'atelier contrôle la résistance 230 V et la carte de puissance.",
+  "product": "Aucun produit nécessaire",
+  "safety": "N'ouvrez jamais le frigo ni la prise 230 V : seul un professionnel intervient sur le 230 V.",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/User-manual-Premium-LCD-line.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-lcd-anci-2",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran LCD, ancienne gamme « Premium LCD » (2005-2012)",
+  "models": "N90, N97, N100, N104, N109, N112, N145, N150, N175, N180 (modèles à écran LCD)",
+  "kind": "frigo",
+  "code": "Code 2",
+  "aliases": [
+   "2",
+   "Code 2"
+  ],
+  "meaning": "La résistance 12 V chauffe trop peu (défaut du circuit 12 V).",
+  "steps": [
+   "Vérifiez le fusible du frigo dans le boîtier à fusibles du véhicule et remplacez-le s'il est grillé, par un fusible de même calibre.",
+   "En attendant, utilisez le gaz ou le 230 V."
+  ],
+  "workshop": "L'atelier contrôle le câblage 12 V, la résistance 12 V et la carte de puissance.",
+  "product": "Assortiment de fusibles automobiles",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/User-manual-Premium-LCD-line.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-lcd-anci-3",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran LCD, ancienne gamme « Premium LCD » (2005-2012)",
+  "models": "N90, N97, N100, N104, N109, N112, N145, N150, N175, N180 (modèles à écran LCD)",
+  "kind": "frigo",
+  "code": "Code 3",
+  "aliases": [
+   "3",
+   "Code 3"
+  ],
+  "meaning": "La résistance 230 V reste allumée alors qu'elle devrait être éteinte (panne de la carte).",
+  "steps": [
+   "Éteignez le frigo, attendez une minute, puis rallumez-le.",
+   "Si le code revient, utilisez le gaz ou le 12 V moteur tournant."
+  ],
+  "workshop": "L'atelier contrôle la carte de puissance du frigo.",
+  "product": "Aucun produit nécessaire",
+  "safety": "N'ouvrez jamais le frigo ni la prise 230 V : seul un professionnel intervient sur le 230 V.",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/User-manual-Premium-LCD-line.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-lcd-anci-4",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran LCD, ancienne gamme « Premium LCD » (2005-2012)",
+  "models": "N90, N97, N100, N104, N109, N112, N145, N150, N175, N180 (modèles à écran LCD)",
+  "kind": "frigo",
+  "code": "Code 4",
+  "aliases": [
+   "4",
+   "Code 4"
+  ],
+  "meaning": "La résistance 12 V reste allumée alors qu'elle devrait être éteinte (panne de la carte).",
+  "steps": [
+   "Éteignez le frigo, attendez une minute, puis rallumez-le.",
+   "Si le code revient, utilisez le gaz ou le 230 V."
+  ],
+  "workshop": "L'atelier contrôle la carte de puissance du frigo.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/User-manual-Premium-LCD-line.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-lcd-anci-5",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran LCD, ancienne gamme « Premium LCD » (2005-2012)",
+  "models": "N90, N97, N100, N104, N109, N112, N145, N150, N175, N180 (modèles à écran LCD)",
+  "kind": "frigo",
+  "code": "Code 5",
+  "aliases": [
+   "5",
+   "Code 5"
+  ],
+  "meaning": "Le frigo voit une flamme alors que le gaz devrait être coupé.",
+  "steps": [
+   "Éteignez le frigo, attendez une minute, puis rallumez-le.",
+   "Si le code revient, ne l'utilisez plus au gaz : passez en 230 V ou en 12 V moteur tournant."
+  ],
+  "workshop": "L'atelier contrôle la vanne gaz et la carte du frigo.",
+  "product": "Détecteur de gaz pour camping-car",
+  "safety": "Si vous sentez une odeur de gaz : fermez la bouteille, n'allumez rien, aérez et éloignez-vous du véhicule.",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/User-manual-Premium-LCD-line.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-lcd-anci-6",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran LCD, ancienne gamme « Premium LCD » (2005-2012)",
+  "models": "N90, N97, N100, N104, N109, N112, N145, N150, N175, N180 (modèles à écran LCD)",
+  "kind": "frigo",
+  "code": "Code 6",
+  "aliases": [
+   "6",
+   "Code 6"
+  ],
+  "meaning": "La commande du gaz reste active alors qu'elle devrait être coupée (panne de la carte).",
+  "steps": [
+   "Ne l'utilisez plus au gaz : passez en 230 V ou en 12 V moteur tournant.",
+   "Faites contrôler le frigo par l'atelier."
+  ],
+  "workshop": "L'atelier contrôle la carte ; Thetford ne fournit plus cette pièce, le frigo peut devoir être remplacé.",
+  "product": "Aucun produit nécessaire",
+  "safety": "Si vous sentez une odeur de gaz : fermez la bouteille, n'allumez rien, aérez et éloignez-vous du véhicule.",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/User-manual-Premium-LCD-line.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-lcd-anci-7",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran LCD, ancienne gamme « Premium LCD » (2005-2012)",
+  "models": "N90, N97, N100, N104, N109, N112, N145, N150, N175, N180 (modèles à écran LCD)",
+  "kind": "frigo",
+  "code": "Code 7",
+  "aliases": [
+   "7",
+   "Code 7"
+  ],
+  "meaning": "La commande du gaz reste coupée alors qu'elle devrait être active (panne de la carte).",
+  "steps": [
+   "Utilisez le 230 V ou le 12 V moteur tournant.",
+   "Faites contrôler le frigo par l'atelier."
+  ],
+  "workshop": "L'atelier contrôle la carte ; Thetford ne fournit plus cette pièce, le frigo peut devoir être remplacé.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/User-manual-Premium-LCD-line.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-lcd-anci-8",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran LCD, ancienne gamme « Premium LCD » (2005-2012)",
+  "models": "N90, N97, N100, N104, N109, N112, N145, N150, N175, N180 (modèles à écran LCD)",
+  "kind": "frigo",
+  "code": "Code 8",
+  "aliases": [
+   "8",
+   "Code 8"
+  ],
+  "meaning": "Le frigo est réglé en 230 V mais le courant 230 V est absent ou trop faible.",
+  "steps": [
+   "Vérifiez que le câble 230 V est bien branché à la borne et au véhicule.",
+   "Réarmez le disjoncteur du camping-car ou de la borne s'il a sauté.",
+   "Essayez une autre borne, ou passez au gaz."
+  ],
+  "workshop": "L'atelier mesure le 230 V qui arrive au frigo et contrôle l'installation.",
+  "product": "Testeur de prise 230 V",
+  "safety": "N'ouvrez jamais le frigo ni la prise 230 V : seul un professionnel intervient sur le 230 V.",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/User-manual-Premium-LCD-line.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-lcd-anci-9",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran LCD, ancienne gamme « Premium LCD » (2005-2012)",
+  "models": "N90, N97, N100, N104, N109, N112, N145, N150, N175, N180 (modèles à écran LCD)",
+  "kind": "frigo",
+  "code": "Code 9",
+  "aliases": [
+   "9",
+   "Code 9"
+  ],
+  "meaning": "Le gaz est bloqué par sécurité : la flamme ne s'est pas allumée en 30 secondes.",
+  "steps": [
+   "Vérifiez que la bouteille de gaz n'est pas vide (changez-la si besoin).",
+   "Vérifiez que le robinet de la bouteille et le robinet du frigo sont ouverts.",
+   "Éteignez et rallumez le frigo en mode gaz, 3 ou 4 fois, jusqu'à ce que la flamme s'allume.",
+   "Sinon, choisissez une autre énergie."
+  ],
+  "workshop": "L'atelier contrôle l'arrivée de gaz, l'allumage et le brûleur, et le nettoie.",
+  "product": "Indicateur de niveau de gaz pour bouteille",
+  "safety": "Si vous sentez une odeur de gaz : fermez la bouteille, n'allumez rien, aérez et éloignez-vous du véhicule.",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/User-manual-Premium-LCD-line.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-lcd-anci-10",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran LCD, ancienne gamme « Premium LCD » (2005-2012)",
+  "models": "N90, N97, N100, N104, N109, N112, N145, N150, N175, N180 (modèles à écran LCD)",
+  "kind": "frigo",
+  "code": "Code 10",
+  "aliases": [
+   "10",
+   "Code 10"
+  ],
+  "meaning": "Le frigo est réglé en 12 V à la main mais le moteur ne tourne pas.",
+  "steps": [
+   "Démarrez le moteur : le 12 V ne fonctionne que moteur tournant.",
+   "Moteur arrêté, choisissez le gaz, le 230 V ou le mode AUTO."
+  ],
+  "workshop": "L'atelier contrôle le fil du signal moteur (D+) qui arrive au frigo.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/User-manual-Premium-LCD-line.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-lcd-anci-11",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran LCD, ancienne gamme « Premium LCD » (2005-2012)",
+  "models": "N90, N97, N100, N104, N109, N112, N145, N150, N175, N180 (modèles à écran LCD)",
+  "kind": "frigo",
+  "code": "Code 11",
+  "aliases": [
+   "11",
+   "Code 11"
+  ],
+  "meaning": "En mode AUTO, le frigo ne trouve aucune énergie disponible.",
+  "steps": [
+   "Démarrez le moteur, branchez le 230 V ou ouvrez le gaz.",
+   "Puis éteignez et rallumez le frigo."
+  ],
+  "workshop": "L'atelier contrôle chaque énergie et la carte du frigo.",
+  "product": "Indicateur de niveau de gaz pour bouteille",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/User-manual-Premium-LCD-line.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-lcd-anci-12",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran LCD, ancienne gamme « Premium LCD » (2005-2012)",
+  "models": "N90, N97, N100, N104, N109, N112, N145, N150, N175, N180 (modèles à écran LCD)",
+  "kind": "frigo",
+  "code": "Code 12",
+  "aliases": [
+   "12",
+   "Code 12"
+  ],
+  "meaning": "La tension 12 V qui arrive au frigo est hors limites (en dessous de 9,5 V ou au-dessus de 15,5 V).",
+  "steps": [
+   "Rechargez la batterie (moteur en marche, branchement 230 V ou chargeur).",
+   "Vérifiez le fusible du frigo dans le boîtier à fusibles du véhicule.",
+   "Faites contrôler le frigo par l'atelier."
+  ],
+  "workshop": "L'atelier mesure la tension au frigo et contrôle la batterie et le câblage.",
+  "product": "Testeur de batterie 12 V",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/2024/09/TS_absorption-refrigerator_PremiumLCD_EN.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-lcd-anci-13",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran LCD, ancienne gamme « Premium LCD » (2005-2012)",
+  "models": "N90, N97, N100, N104, N109, N112, N145, N150, N175, N180 (modèles à écran LCD)",
+  "kind": "frigo",
+  "code": "Code 13",
+  "aliases": [
+   "13",
+   "Code 13"
+  ],
+  "meaning": "La sonde de température est en défaut : le frigo passe en mode de secours et continue de refroidir.",
+  "steps": [
+   "Regardez si la petite prise de la sonde, au-dessus de l'ailette à l'intérieur du frigo, est bien branchée, sans rien démonter.",
+   "Surveillez la température en attendant."
+  ],
+  "workshop": "L'atelier remplace la sonde de température.",
+  "product": "Thermomètre de réfrigérateur",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/User-manual-Premium-LCD-line.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-lcd-anci-14",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran LCD, ancienne gamme « Premium LCD » (2005-2012)",
+  "models": "N90, N97, N100, N104, N109, N112, N145, N150, N175, N180 (modèles à écran LCD)",
+  "kind": "frigo",
+  "code": "Code 14",
+  "aliases": [
+   "14",
+   "Code 14"
+  ],
+  "meaning": "Le panneau de commande et la carte du frigo ne communiquent plus.",
+  "steps": [
+   "Coupez le 12 V du frigo quelques minutes puis remettez-le.",
+   "Faites contrôler le frigo par l'atelier."
+  ],
+  "workshop": "L'atelier contrôle le câble entre le panneau et la carte, et remplace la pièce en défaut.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/User-manual-Premium-LCD-line.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-absorption-a-ecran-lcd-anci-15",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à absorption à écran LCD, ancienne gamme « Premium LCD » (2005-2012)",
+  "models": "N90, N97, N100, N104, N109, N112, N145, N150, N175, N180 (modèles à écran LCD)",
+  "kind": "frigo",
+  "code": "Code 18",
+  "aliases": [
+   "18",
+   "Code 18"
+  ],
+  "meaning": "Ce n'est pas une panne : tous les segments de l'écran s'allument au démarrage.",
+  "steps": [
+   "Attendez quelques secondes que le frigo démarre normalement."
+  ],
+  "workshop": "",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/User-manual-Premium-LCD-line.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "trimixte"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-compresseur-12-v-serie-t2000-code-1",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à compresseur 12 V (série T2000)",
+  "models": "T2090, T2095, T2120, T2138, T2152, T2156, T2160, T2175",
+  "kind": "frigo",
+  "code": "Code 14",
+  "aliases": [
+   "14",
+   "Code 14"
+  ],
+  "meaning": "Le ventilateur intérieur du frigo est en panne (voyant rouge fixe : à faire réparer vite).",
+  "steps": [
+   "Éteignez le frigo, attendez une minute, puis rallumez-le.",
+   "Vérifiez que rien ne bloque le ventilateur à l'intérieur (aliments, sachets)."
+  ],
+  "workshop": "L'atelier contrôle l'alimentation du ventilateur intérieur et le remplace.",
+  "product": "Thermomètre de réfrigérateur",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/2024/08/TS_compressor-refrigerator_T2000-series_EN.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-compresseur-12-v-serie-t200-2",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à compresseur 12 V (série T2000)",
+  "models": "T2090, T2095, T2120, T2138, T2152, T2156, T2160, T2175",
+  "kind": "frigo",
+  "code": "Code 15",
+  "aliases": [
+   "15",
+   "Code 15"
+  ],
+  "meaning": "Le ventilateur du condenseur (à l'arrière, côté extérieur) est en panne ; le frigo continue mais refroidit moins (voyant orange fixe).",
+  "steps": [
+   "Vérifiez que les grilles d'aération extérieures du frigo ne sont pas bouchées ou couvertes.",
+   "Éteignez le frigo, attendez une minute, puis rallumez-le."
+  ],
+  "workshop": "L'atelier contrôle l'alimentation du ventilateur du condenseur et le remplace.",
+  "product": "Thermomètre de réfrigérateur",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/2024/08/TS_compressor-refrigerator_T2000-series_EN.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-compresseur-12-v-serie-t2000-code-2",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à compresseur 12 V (série T2000)",
+  "models": "T2090, T2095, T2120, T2138, T2152, T2156, T2160, T2175",
+  "kind": "frigo",
+  "code": "Code 20",
+  "aliases": [
+   "20",
+   "Code 20"
+  ],
+  "meaning": "La sonde de température du compartiment frigo est en défaut (voyant rouge clignotant).",
+  "steps": [
+   "Éteignez le frigo, attendez une minute, puis rallumez-le.",
+   "Surveillez la température des aliments en attendant."
+  ],
+  "workshop": "L'atelier contrôle et remplace la sonde du compartiment frigo.",
+  "product": "Thermomètre de réfrigérateur",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/2024/08/TS_compressor-refrigerator_T2000-series_EN.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-compresseur-12-v-serie-t200-3",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à compresseur 12 V (série T2000)",
+  "models": "T2090, T2095, T2120, T2138, T2152, T2156, T2160, T2175",
+  "kind": "frigo",
+  "code": "Code 21",
+  "aliases": [
+   "21",
+   "Code 21"
+  ],
+  "meaning": "La sonde de température du freezer est en défaut (voyant rouge clignotant).",
+  "steps": [
+   "Éteignez le frigo, attendez une minute, puis rallumez-le.",
+   "Surveillez la température du freezer en attendant."
+  ],
+  "workshop": "L'atelier contrôle et remplace la sonde du freezer.",
+  "product": "Thermomètre de réfrigérateur",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/2024/08/TS_compressor-refrigerator_T2000-series_EN.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-compresseur-12-v-serie-t200-4",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à compresseur 12 V (série T2000)",
+  "models": "T2090, T2095, T2120, T2138, T2152, T2156, T2160, T2175",
+  "kind": "frigo",
+  "code": "Code 22",
+  "aliases": [
+   "22",
+   "Code 22"
+  ],
+  "meaning": "La sonde de température ambiante est en défaut (voyant rouge clignotant).",
+  "steps": [
+   "Éteignez le frigo, attendez une minute, puis rallumez-le.",
+   "Surveillez la température des aliments en attendant."
+  ],
+  "workshop": "L'atelier contrôle et remplace la sonde ambiante.",
+  "product": "Thermomètre de réfrigérateur",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/2024/08/TS_compressor-refrigerator_T2000-series_EN.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-compresseur-12-v-serie-t200-5",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à compresseur 12 V (série T2000)",
+  "models": "T2090, T2095, T2120, T2138, T2152, T2156, T2160, T2175",
+  "kind": "frigo",
+  "code": "Code 23",
+  "aliases": [
+   "23",
+   "Code 23"
+  ],
+  "meaning": "Le frigo ne comprend pas les ordres du tableau de bord du camping-car (liaison CI-Bus) ; il continue de fonctionner (voyant orange fixe).",
+  "steps": [
+   "Coupez le 12 V du frigo au moins 30 secondes, puis remettez-le.",
+   "Réglez le frigo directement sur son propre panneau en attendant."
+  ],
+  "workshop": "L'atelier contrôle la liaison CI-Bus, la mise à jour du tableau de bord et la carte du frigo.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/2024/08/TS_compressor-refrigerator_T2000-series_EN.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-compresseur-12-v-serie-t200-6",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à compresseur 12 V (série T2000)",
+  "models": "T2090, T2095, T2120, T2138, T2152, T2156, T2160, T2175",
+  "kind": "frigo",
+  "code": "Code 25",
+  "aliases": [
+   "25",
+   "Code 25"
+  ],
+  "meaning": "La tension 12 V qui arrive au frigo est trop basse ou trop haute (hors de 10,4 à 15,4 V) ; sous 10,4 V le compresseur ne démarre pas.",
+  "steps": [
+   "Rechargez la batterie (moteur en marche, branchement 230 V ou chargeur).",
+   "Vérifiez le fusible du frigo dans le boîtier à fusibles du véhicule et remplacez-le s'il est grillé, par un fusible de même calibre."
+  ],
+  "workshop": "L'atelier contrôle la batterie, le câblage 12 V et la carte d'affichage du frigo.",
+  "product": "Testeur de batterie 12 V",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/2024/08/TS_compressor-refrigerator_T2000-series_EN.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-refrigerateur-a-compresseur-12-v-serie-t2000-voyant",
+  "brand": "Thetford",
+  "appliance": "Réfrigérateur à compresseur 12 V (série T2000)",
+  "models": "T2090, T2095, T2120, T2138, T2152, T2156, T2160, T2175",
+  "kind": "frigo",
+  "code": "Voyant rouge clignotant sans code",
+  "aliases": [
+   "clignotement rouge",
+   "voyant rouge qui clignote",
+   "porte ouverte"
+  ],
+  "meaning": "La porte est restée ouverte trop longtemps ou le frigo ne détecte pas qu'elle est fermée ; après 2 minutes, la lumière et le froid s'arrêtent.",
+  "steps": [
+   "Fermez bien la porte : le frigo repart tout seul.",
+   "Vérifiez que rien (aliment, bac, joint plié) n'empêche la porte de fermer."
+  ],
+  "workshop": "L'atelier règle ou remplace le contact de porte.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "frigo",
+  "source": "https://www.thetford.com/app/uploads/2024/08/TS_compressor-refrigerator_T2000-series_EN.pdf",
+  "eq": [
+   "frigo"
+  ],
+  "variant": [
+   "frigo",
+   [
+    "comp"
+   ]
+  ]
+ },
+ {
+  "id": "thetford-wc-a-cassette-avec-panneau-a-voyants-c250-c260-voya",
+  "brand": "Thetford",
+  "appliance": "WC à cassette avec panneau à voyants (C250, C260)",
+  "models": "C250, C252, C253, C260, C262, C263 (selon équipement)",
+  "kind": "wc",
+  "code": "Voyant rouge fixe",
+  "aliases": [
+   "lumière rouge",
+   "voyant rouge allumé",
+   "cassette pleine"
+  ],
+  "meaning": "La cassette est presque pleine : il reste de la place pour environ 2 litres, soit 2 ou 3 utilisations.",
+  "steps": [
+   "Fermez la trappe (lame) des toilettes.",
+   "Videz la cassette à une borne de vidange autorisée.",
+   "Remettez de l'additif pour cassette avant de la remettre en place."
+  ],
+  "workshop": "",
+  "product": "Additif sanitaire pour cassette de WC chimique",
+  "safety": "",
+  "rdv": "atelier",
+  "source": "https://www.jacksonsleisure.com/content/pdf/thetford/thetford_c250.pdf",
+  "eq": [
+   "wc"
+  ]
+ },
+ {
+  "id": "thetford-wc-a-cassette-avec-panneau-a-voyants-c250-c-2",
+  "brand": "Thetford",
+  "appliance": "WC à cassette avec panneau à voyants (C250, C260)",
+  "models": "C250, C252, C253, C260, C262, C263 (selon équipement)",
+  "kind": "wc",
+  "code": "Voyant rouge clignotant",
+  "aliases": [
+   "lumière rouge qui clignote",
+   "clignotement rouge"
+  ],
+  "meaning": "La cassette n'est pas en place ou est mal enfoncée.",
+  "steps": [
+   "Vérifiez que la cassette est bien dans son logement, enfoncée jusqu'au bout, et que le verrou est fermé.",
+   "Si le voyant clignote encore, sortez la cassette et remettez-la."
+  ],
+  "workshop": "L'atelier contrôle le capteur de niveau (contact aimanté) ou le panneau de commande.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "atelier",
+  "source": "https://d1blekj7w4kc3j.cloudfront.net/files/catalogue/products/User%20manual%20C260.pdf",
+  "eq": [
+   "wc"
+  ]
+ },
+ {
+  "id": "thetford-wc-a-cassette-avec-panneau-a-voyants-c250-c260-bout",
+  "brand": "Thetford",
+  "appliance": "WC à cassette avec panneau à voyants (C250, C260)",
+  "models": "C250, C252, C253, C260, C262, C263 (selon équipement)",
+  "kind": "wc",
+  "code": "Bouton de vidange qui clignote vite",
+  "aliases": [
+   "pump-out clignote vite",
+   "vidange électrique clignote rapidement"
+  ],
+  "meaning": "Modèles avec vidange électrique vers le réservoir du véhicule : le réservoir des eaux noires du véhicule est plein, la vidange est bloquée.",
+  "steps": [
+   "Videz le réservoir des eaux noires du camping-car à une aire de vidange.",
+   "Relancez ensuite la vidange de la cassette."
+  ],
+  "workshop": "",
+  "product": "Additif sanitaire pour cassette de WC chimique",
+  "safety": "",
+  "rdv": "atelier",
+  "source": "https://d1blekj7w4kc3j.cloudfront.net/files/catalogue/products/User%20manual%20C260.pdf",
+  "eq": [
+   "wc"
+  ]
+ },
+ {
+  "id": "thetford-wc-a-cassette-avec-panneau-a-voyants-c250-c-3",
+  "brand": "Thetford",
+  "appliance": "WC à cassette avec panneau à voyants (C250, C260)",
+  "models": "C252, C262 (modèles avec réservoir de chasse séparé)",
+  "kind": "wc",
+  "code": "Voyant du réservoir de chasse allumé",
+  "aliases": [
+   "voyant eau de chasse",
+   "réservoir de chasse vide"
+  ],
+  "meaning": "Le réservoir d'eau de chasse est presque vide : il reste environ 1 litre, soit 2 chasses.",
+  "steps": [
+   "Remplissez le réservoir d'eau de chasse.",
+   "Ajoutez le produit de rinçage pour chasse d'eau à la bonne dose."
+  ],
+  "workshop": "",
+  "product": "Produit de rinçage pour réservoir de chasse de WC chimique",
+  "safety": "",
+  "rdv": "atelier",
+  "source": "https://www.jacksonsleisure.com/content/pdf/thetford/thetford_c250.pdf",
+  "eq": [
+   "wc"
+  ]
+ }
+]

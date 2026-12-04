@@ -1,0 +1,1191 @@
+[
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-alde-comp",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3010 (panneau à écran)",
+  "models": "Alde Compact 3010 avec panneau 3010 413 ou 3010 613",
+  "kind": "chauffage",
+  "code": "Battery too low",
+  "aliases": [
+   "Battery low",
+   "Batterie faible",
+   "Low battery"
+  ],
+  "meaning": "La tension de la batterie cellule est tombée sous 10,5 V : la chaudière s’arrête. Elle repart toute seule quand la tension remonte à 11 V.",
+  "steps": [
+   "Branchez le véhicule sur le 230 V ou roulez pour recharger la batterie cellule.",
+   "Vérifiez la tension de la batterie cellule sur le tableau de bord de la cellule (au moins 12 V au repos).",
+   "Coupez les gros consommateurs 12 V le temps que la batterie remonte."
+  ],
+  "workshop": "L’atelier contrôle la batterie cellule, sa charge et le câblage 12 V de la chaudière.",
+  "product": "Chargeur de batterie cellule (ou testeur de tension de batterie)",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://manualslib.de/manual/92115/Alde-3010-613.html?page=17",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-2",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3010 (panneau à écran)",
+  "models": "Alde Compact 3010 avec panneau 3010 413 ou 3010 613",
+  "kind": "chauffage",
+  "code": "Fan failure",
+  "aliases": [
+   "Défaut ventilateur"
+  ],
+  "meaning": "La vitesse du ventilateur de combustion n’est pas bonne : la chaudière ne peut pas fonctionner au gaz.",
+  "steps": [
+   "Attendez 5 minutes : le défaut se réarme tout seul.",
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau.",
+   "Vérifiez que la cheminée extérieure n’est pas bouchée (neige, glace, feuilles, insecte)."
+  ],
+  "workshop": "Si le défaut revient, l’atelier contrôle et remplace le ventilateur de combustion.",
+  "product": "Aucun produit nécessaire",
+  "safety": "Ne bouchez jamais la cheminée de la chaudière : au gaz, une sortie bouchée peut faire entrer des fumées (monoxyde de carbone) dans le véhicule.",
+  "rdv": "chauf",
+  "source": "https://manualslib.de/manual/92115/Alde-3010-613.html?page=17",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-3",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3010 (panneau à écran)",
+  "models": "Alde Compact 3010 avec panneau 3010 413 ou 3010 613",
+  "kind": "chauffage",
+  "code": "Gas failure",
+  "aliases": [
+   "Défaut gaz",
+   "Panne gaz"
+  ],
+  "meaning": "La chaudière n’a pas de gaz ou n’arrive pas à allumer la flamme.",
+  "steps": [
+   "Vérifiez que la bouteille n’est pas vide et que son robinet et le robinet de la chaudière sont bien ouverts.",
+   "Par temps froid (sous +10 °C), utilisez du propane, pas du butane.",
+   "Éteignez la chaudière sur le panneau puis rallumez-la (une bouteille neuve peut demander plusieurs essais)."
+  ],
+  "workshop": "Si le défaut revient avec du gaz disponible, l’atelier contrôle l’allumage, le brûleur et la pression du gaz.",
+  "product": "Bouteille de propane et indicateur de niveau de gaz pour bouteille",
+  "safety": "Si vous sentez une odeur de gaz : fermez la bouteille, n’allumez rien, ouvrez portes et fenêtres, sortez et faites contrôler l’installation par un professionnel.",
+  "rdv": "chauf",
+  "source": "https://manualslib.de/manual/92115/Alde-3010-613.html?page=17",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-4",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3010 (panneau à écran)",
+  "models": "Alde Compact 3010 avec panneau 3010 413 ou 3010 613",
+  "kind": "chauffage",
+  "code": "Overheat red fail",
+  "aliases": [
+   "Overheat 1",
+   "Surchauffe rouge"
+  ],
+  "meaning": "La sécurité de surchauffe (câble rouge) a déclenché : le liquide de chauffage est devenu trop chaud.",
+  "steps": [
+   "Laissez refroidir la chaudière au moins 15 minutes.",
+   "Moteur et chauffage froids, regardez le niveau dans le vase d’expansion : il doit être environ 1 cm au-dessus du repère MIN ; complétez avec le même liquide antigel si besoin.",
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau."
+  ],
+  "workshop": "Si le défaut revient, l’atelier purge l’air du circuit, contrôle la pompe de circulation et la sonde de surchauffe.",
+  "product": "Liquide antigel prêt à l’emploi pour chauffage central de camping-car",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://manualslib.de/manual/92115/Alde-3010-613.html?page=17",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-5",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3010 (panneau à écran)",
+  "models": "Alde Compact 3010 avec panneau 3010 413 ou 3010 613",
+  "kind": "chauffage",
+  "code": "Overheat blue fail",
+  "aliases": [
+   "Overheat",
+   "Surchauffe bleue"
+  ],
+  "meaning": "La seconde sécurité de surchauffe (câble bleu) a déclenché.",
+  "steps": [
+   "Laissez refroidir la chaudière au moins 15 minutes.",
+   "Chauffage froid, vérifiez le niveau dans le vase d’expansion (environ 1 cm au-dessus du repère MIN).",
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau."
+  ],
+  "workshop": "Si le défaut revient, l’atelier contrôle la circulation du liquide et la sonde de surchauffe.",
+  "product": "Liquide antigel prêt à l’emploi pour chauffage central de camping-car",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://manualslib.de/manual/92115/Alde-3010-613.html?page=17",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-6",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3010 (panneau à écran)",
+  "models": "Alde Compact 3010 avec panneau 3010 413 ou 3010 613",
+  "kind": "chauffage",
+  "code": "Window open",
+  "aliases": [
+   "Window switch act",
+   "Fenêtre ouverte"
+  ],
+  "meaning": "Une fenêtre proche de la cheminée est ouverte : la chaudière arrête le gaz. Le chauffage électrique continue.",
+  "steps": [
+   "Fermez la fenêtre proche de la sortie de cheminée : le gaz repart tout seul.",
+   "Si toutes les fenêtres sont fermées, ouvrez puis refermez bien celle qui est près de la cheminée."
+  ],
+  "workshop": "Si le message reste fenêtre fermée, l’atelier contrôle le contact de fenêtre.",
+  "product": "Aucun produit nécessaire",
+  "safety": "Ne bouchez jamais la cheminée de la chaudière : au gaz, une sortie bouchée peut faire entrer des fumées (monoxyde de carbone) dans le véhicule.",
+  "rdv": "chauf",
+  "source": "https://manualslib.de/manual/92115/Alde-3010-613.html?page=17",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-7",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3010 (panneau à écran)",
+  "models": "Alde Compact 3010 avec panneau 3010 413 ou 3010 613",
+  "kind": "chauffage",
+  "code": "Connection failure",
+  "aliases": [
+   "Serial bus failure",
+   "Défaut de connexion"
+  ],
+  "meaning": "La chaudière et le panneau de commande ne communiquent plus.",
+  "steps": [
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau.",
+   "Vérifiez que le fusible 12 V de la chaudière (accessible sur le tableau électrique de la cellule) est intact ; remplacez-le par un fusible de même calibre si besoin."
+  ],
+  "workshop": "Si le défaut reste, l’atelier contrôle le câble entre le panneau et la chaudière et la carte électronique.",
+  "product": "Assortiment de fusibles plats pour véhicule",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://manualslib.de/manual/92115/Alde-3010-613.html?page=17",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-8",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3010 (panneau à écran)",
+  "models": "Alde Compact 3010 avec panneau 3010 413 ou 3010 613",
+  "kind": "chauffage",
+  "code": "Connection fail ext",
+  "aliases": [
+   "Défaut connexion panneau externe"
+  ],
+  "meaning": "Le panneau Alde ne communique plus avec un autre panneau de commande du véhicule (panneau central du constructeur).",
+  "steps": [
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau."
+  ],
+  "workshop": "L’atelier contrôle le câble entre le panneau Alde et le panneau du véhicule.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://manualslib.de/manual/92115/Alde-3010-613.html?page=17",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-9",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3010 (panneau à écran)",
+  "models": "Alde Compact 3010 avec panneau 3010 413 ou 3010 613",
+  "kind": "chauffage",
+  "code": "Panel failure 1",
+  "aliases": [
+   "Panel failure",
+   "Cristal 32K fail",
+   "Défaut panneau 1"
+  ],
+  "meaning": "Défaut interne du panneau de commande.",
+  "steps": [
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau."
+  ],
+  "workshop": "L’atelier contrôle ou remplace le panneau de commande.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://manualslib.de/manual/92115/Alde-3010-613.html?page=17",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-10",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3010 (panneau à écran)",
+  "models": "Alde Compact 3010 avec panneau 3010 413 ou 3010 613",
+  "kind": "chauffage",
+  "code": "Panel failure 2",
+  "aliases": [
+   "Panel failure",
+   "Watch 32K fail",
+   "Défaut panneau 2"
+  ],
+  "meaning": "Défaut interne du panneau de commande.",
+  "steps": [
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau."
+  ],
+  "workshop": "L’atelier contrôle ou remplace le panneau de commande.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://manualslib.de/manual/92115/Alde-3010-613.html?page=17",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-11",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3020 / 3020 HE (panneau tactile)",
+  "models": "Alde Compact 3020 (série A, panneau 3020-013), Compact 3020 HE (panneau 3020-113)",
+  "kind": "chauffage",
+  "code": "Low battery",
+  "aliases": [
+   "Low battery voltage",
+   "Battery too low",
+   "Batterie faible"
+  ],
+  "meaning": "La tension 12 V qui arrive à la chaudière est trop basse (sous 10,5 à 10,8 V selon la version) : la chaudière s’arrête et d’autres faux messages peuvent apparaître. Le message s’efface tout seul à 11 V.",
+  "steps": [
+   "Branchez le véhicule sur le 230 V ou roulez pour recharger la batterie cellule.",
+   "Vérifiez la tension de la batterie cellule sur le tableau de bord de la cellule (au moins 12 V au repos).",
+   "Coupez les gros consommateurs 12 V le temps que la batterie remonte."
+  ],
+  "workshop": "L’atelier contrôle la batterie cellule, sa charge et le câblage 12 V de la chaudière.",
+  "product": "Chargeur de batterie cellule (ou testeur de tension de batterie)",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://products.alde.se/storage/media/15554011225cb589a25f9ac/v-3020-05-rev1504-bruksanvisning-compact-3020he-en.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-12",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3020 / 3020 HE (panneau tactile)",
+  "models": "Alde Compact 3020 (série A, panneau 3020-013), Compact 3020 HE (panneau 3020-113)",
+  "kind": "chauffage",
+  "code": "Fan restarts",
+  "aliases": [
+   "Fan restarts...",
+   "Redémarrage ventilateur"
+  ],
+  "meaning": "Le ventilateur de combustion n’a pas eu la bonne vitesse : la chaudière refait un essai. Ce n’est pas une panne.",
+  "steps": [
+   "Attendez : la chaudière refait un démarrage toute seule.",
+   "Vérifiez que la cheminée extérieure n’est pas bouchée (neige, glace, feuilles)."
+  ],
+  "workshop": "",
+  "product": "Aucun produit nécessaire",
+  "safety": "Ne bouchez jamais la cheminée de la chaudière : au gaz, une sortie bouchée peut faire entrer des fumées (monoxyde de carbone) dans le véhicule.",
+  "rdv": "chauf",
+  "source": "https://products.alde.se/storage/media/15554011225cb589a25f9ac/v-3020-05-rev1504-bruksanvisning-compact-3020he-en.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-13",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3020 / 3020 HE (panneau tactile)",
+  "models": "Alde Compact 3020 (série A, panneau 3020-013), Compact 3020 HE (panneau 3020-113)",
+  "kind": "chauffage",
+  "code": "Fan failure",
+  "aliases": [
+   "Défaut ventilateur"
+  ],
+  "meaning": "Après plusieurs essais, le ventilateur de combustion n’atteint pas la bonne vitesse.",
+  "steps": [
+   "Vérifiez que la cheminée extérieure n’est pas bouchée (neige, glace, feuilles).",
+   "Éteignez la chaudière sur le panneau, coupez le 230 V du véhicule et le 12 V de la cellule, attendez une minute, puis remettez tout et relancez."
+  ],
+  "workshop": "Si le défaut revient après ce redémarrage, l’atelier contrôle et remplace le ventilateur de combustion.",
+  "product": "Aucun produit nécessaire",
+  "safety": "Ne bouchez jamais la cheminée de la chaudière : au gaz, une sortie bouchée peut faire entrer des fumées (monoxyde de carbone) dans le véhicule.",
+  "rdv": "chauf",
+  "source": "https://products.alde.se/storage/media/15554011225cb589a25f9ac/v-3020-05-rev1504-bruksanvisning-compact-3020he-en.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-14",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3020 / 3020 HE (panneau tactile)",
+  "models": "Alde Compact 3020 (série A, panneau 3020-013), Compact 3020 HE (panneau 3020-113)",
+  "kind": "chauffage",
+  "code": "Gas failure",
+  "aliases": [
+   "Défaut gaz",
+   "Panne gaz"
+  ],
+  "meaning": "Plus de gaz, ou la chaudière n’arrive pas à allumer la flamme.",
+  "steps": [
+   "Vérifiez que la bouteille n’est pas vide ; essayez une autre bouteille, de préférence en propane.",
+   "Vérifiez que le robinet de la bouteille, le détendeur et le robinet de la chaudière sont ouverts et ne sont pas gelés.",
+   "Par temps froid (sous +10 °C), n’utilisez pas de butane.",
+   "Éteignez puis rallumez le gaz sur le panneau (une bouteille neuve peut demander plusieurs essais)."
+  ],
+  "workshop": "Si le défaut revient avec du gaz disponible, l’atelier contrôle l’allumage, le brûleur et la pression du gaz.",
+  "product": "Bouteille de propane et indicateur de niveau de gaz pour bouteille",
+  "safety": "Si vous sentez une odeur de gaz : fermez la bouteille, n’allumez rien, ouvrez portes et fenêtres, sortez et faites contrôler l’installation par un professionnel.",
+  "rdv": "chauf",
+  "source": "https://products.alde.se/storage/media/15554011225cb589a25f9ac/v-3020-05-rev1504-bruksanvisning-compact-3020he-en.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-15",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3020 / 3020 HE (panneau tactile)",
+  "models": "Alde Compact 3020 (série A, panneau 3020-013), Compact 3020 HE (panneau 3020-113)",
+  "kind": "chauffage",
+  "code": "Overheat red fail",
+  "aliases": [
+   "Surchauffe rouge"
+  ],
+  "meaning": "La sécurité de surchauffe (câble rouge) a déclenché, souvent à cause d’air dans le circuit ou de liquide trop bas.",
+  "steps": [
+   "Laissez refroidir la chaudière au moins 15 minutes.",
+   "Chauffage froid, vérifiez le niveau dans le vase d’expansion : environ 1 cm au-dessus du repère MIN ; complétez avec le même liquide antigel si besoin.",
+   "Vérifiez que le symbole de la pompe de circulation s’affiche et que la pompe tourne (léger bruit) quand le chauffage demande de la chaleur.",
+   "Éteignez la chaudière, coupez le 230 V du véhicule et le 12 V de la cellule, puis remettez tout et relancez."
+  ],
+  "workshop": "Si le défaut revient, l’atelier purge l’air du circuit et contrôle la pompe de circulation.",
+  "product": "Liquide antigel prêt à l’emploi pour chauffage central de camping-car",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://products.alde.se/storage/media/15554011225cb589a25f9ac/v-3020-05-rev1504-bruksanvisning-compact-3020he-en.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-16",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3020 / 3020 HE (panneau tactile)",
+  "models": "Alde Compact 3020 (série A, panneau 3020-013), Compact 3020 HE (panneau 3020-113)",
+  "kind": "chauffage",
+  "code": "Overheat blue fail",
+  "aliases": [
+   "Surchauffe bleue"
+  ],
+  "meaning": "La seconde sécurité de surchauffe (câble bleu) a déclenché.",
+  "steps": [
+   "Laissez refroidir la chaudière au moins 15 minutes.",
+   "Chauffage froid, vérifiez le niveau dans le vase d’expansion (environ 1 cm au-dessus du repère MIN).",
+   "Éteignez la chaudière, coupez le 230 V du véhicule et le 12 V de la cellule, puis remettez tout et relancez."
+  ],
+  "workshop": "Si le défaut revient, l’atelier contrôle la circulation du liquide et la sonde de surchauffe.",
+  "product": "Liquide antigel prêt à l’emploi pour chauffage central de camping-car",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://products.alde.se/storage/media/15554011225cb589a25f9ac/v-3020-05-rev1504-bruksanvisning-compact-3020he-en.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-17",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3020 / 3020 HE (panneau tactile)",
+  "models": "Alde Compact 3020 (série A, panneau 3020-013), Compact 3020 HE (panneau 3020-113)",
+  "kind": "chauffage",
+  "code": "Overheat PCB",
+  "aliases": [
+   "Surchauffe carte"
+  ],
+  "meaning": "La sécurité de la carte électronique a déclenché : la chaudière ou son coffre est trop chaud.",
+  "steps": [
+   "Laissez refroidir la chaudière.",
+   "Videz le coffre de la chaudière : rien ne doit y être rangé.",
+   "Vérifiez que les grilles d’aération du coffre de la chaudière ne sont pas bouchées.",
+   "Chauffage froid, vérifiez le niveau dans le vase d’expansion (environ 1 cm au-dessus du repère MIN)."
+  ],
+  "workshop": "Si le défaut revient, l’atelier contrôle la ventilation du coffre et la carte électronique.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://products.alde.se/storage/media/15554011225cb589a25f9ac/v-3020-05-rev1504-bruksanvisning-compact-3020he-en.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-18",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3020 / 3020 HE (panneau tactile)",
+  "models": "Alde Compact 3020 (série A, panneau 3020-013), Compact 3020 HE (panneau 3020-113)",
+  "kind": "chauffage",
+  "code": "Window open",
+  "aliases": [
+   "Fenêtre ouverte"
+  ],
+  "meaning": "Le contact de fenêtre (option) a déclenché : le gaz est arrêté. Il repart tout seul quand la fenêtre est fermée.",
+  "steps": [
+   "Fermez la fenêtre proche de la sortie de cheminée.",
+   "Si elle est fermée, ouvrez-la puis refermez-la bien."
+  ],
+  "workshop": "Si le message reste fenêtre fermée, l’atelier contrôle le contact de fenêtre.",
+  "product": "Aucun produit nécessaire",
+  "safety": "Ne bouchez jamais la cheminée de la chaudière : au gaz, une sortie bouchée peut faire entrer des fumées (monoxyde de carbone) dans le véhicule.",
+  "rdv": "chauf",
+  "source": "https://products.alde.se/storage/media/15554011225cb589a25f9ac/v-3020-05-rev1504-bruksanvisning-compact-3020he-en.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-19",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3020 / 3020 HE (panneau tactile)",
+  "models": "Alde Compact 3020 (série A, panneau 3020-013), Compact 3020 HE (panneau 3020-113)",
+  "kind": "chauffage",
+  "code": "Connection failure",
+  "aliases": [
+   "Défaut de connexion"
+  ],
+  "meaning": "La liaison est coupée entre le panneau Alde et un autre panneau de commande branché à la suite (panneau du constructeur).",
+  "steps": [
+   "Éteignez la chaudière, coupez le 230 V du véhicule et le 12 V de la cellule, puis remettez tout et relancez."
+  ],
+  "workshop": "L’atelier contrôle le câble entre le panneau Alde et l’autre panneau.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://products.alde.se/storage/media/15554011225cb589a25f9ac/v-3020-05-rev1504-bruksanvisning-compact-3020he-en.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-20",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3020 / 3020 HE (panneau tactile)",
+  "models": "Alde Compact 3020 (série A, panneau 3020-013), Compact 3020 HE (panneau 3020-113)",
+  "kind": "chauffage",
+  "code": "3rd party C. fail",
+  "aliases": [
+   "3rd Part Panel C. fail",
+   "3rd party panel fail",
+   "Défaut panneau externe"
+  ],
+  "meaning": "Défaut de communication entre le panneau Alde et un panneau externe du véhicule.",
+  "steps": [
+   "Éteignez la chaudière, coupez le 230 V du véhicule et le 12 V de la cellule, puis remettez tout et relancez."
+  ],
+  "workshop": "L’atelier contrôle la liaison entre le panneau Alde et le panneau externe.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://products.alde.se/storage/media/15554011225cb589a25f9ac/v-3020-05-rev1504-bruksanvisning-compact-3020he-en.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-21",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3020 / 3020 HE (panneau tactile)",
+  "models": "Alde Compact 3020 (série A, panneau 3020-013), Compact 3020 HE (panneau 3020-113)",
+  "kind": "chauffage",
+  "code": "Panel failure 1",
+  "aliases": [
+   "Panel failure",
+   "Panel failure 2",
+   "Défaut panneau"
+  ],
+  "meaning": "De l’humidité est restée enfermée dans le panneau de commande.",
+  "steps": [
+   "Aérez et chauffez le véhicule à l’électricité pour assécher l’intérieur.",
+   "Éteignez la chaudière, coupez le 230 V du véhicule et le 12 V de la cellule, puis remettez tout et relancez."
+  ],
+  "workshop": "Si le message reste, l’atelier dépose le panneau pour le faire sécher une nuit au chaud, ou le remplace.",
+  "product": "Absorbeur d’humidité pour camping-car",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://products.alde.se/storage/media/15554011225cb589a25f9ac/v-3020-05-rev1504-bruksanvisning-compact-3020he-en.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-22",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3020 / 3020 HE (panneau tactile)",
+  "models": "Alde Compact 3020 (série A, panneau 3020-013), Compact 3020 HE (panneau 3020-113)",
+  "kind": "chauffage",
+  "code": "No match Heater/Panel",
+  "aliases": [
+   "No match heater panel",
+   "Panneau incompatible"
+  ],
+  "meaning": "Le panneau de commande ne correspond pas à la carte électronique de la chaudière (panneau 3020-013 pour 3020 série A, 3020-113 pour 3020 HE).",
+  "steps": [
+   "Si le panneau vient d’être changé, signalez-le à l’atelier qui l’a posé : la chaudière ne fonctionnera pas avec ce panneau."
+  ],
+  "workshop": "L’atelier vérifie la référence du panneau et pose le panneau qui correspond à la chaudière.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://products.alde.se/storage/media/15554011225cb589a25f9ac/v-3020-05-rev1504-bruksanvisning-compact-3020he-en.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-23",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3020 / 3020 HE (panneau tactile)",
+  "models": "Alde Compact 3020 (série A, panneau 3020-013), Compact 3020 HE (panneau 3020-113)",
+  "kind": "chauffage",
+  "code": "Heater not found",
+  "aliases": [
+   "Chaudière non trouvée"
+  ],
+  "meaning": "Le panneau ne communique plus avec la chaudière.",
+  "steps": [
+   "Vérifiez que le fusible 12 V de la chaudière (accessible sur le tableau électrique de la cellule) est intact ; remplacez-le par un fusible de même calibre si besoin.",
+   "Éteignez la chaudière, coupez le 230 V du véhicule et le 12 V de la cellule, puis remettez tout et relancez."
+  ],
+  "workshop": "L’atelier contrôle le câble entre le panneau et la chaudière et la carte électronique de la chaudière.",
+  "product": "Assortiment de fusibles plats pour véhicule",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://products.alde.se/storage/media/15737257605dcd264041a31/alde-compact-3020-operating-instructions-v-302024-rev1914-us-fr-ca-190924-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-24",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3020 / 3020 HE (panneau tactile)",
+  "models": "Alde Compact 3020 (série A, panneau 3020-013), Compact 3020 HE (panneau 3020-113)",
+  "kind": "chauffage",
+  "code": "Red connection failure",
+  "aliases": [
+   "Red connection fail",
+   "Défaut connexion rouge"
+  ],
+  "meaning": "Problème sur le câble rouge ou ses prises : plus de communication avec la chaudière, la climatisation ou le boîtier iNet.",
+  "steps": [
+   "Éteignez la chaudière, coupez le 230 V du véhicule et le 12 V de la cellule, puis remettez tout et relancez."
+  ],
+  "workshop": "L’atelier contrôle le câble rouge et ses prises.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://products.alde.se/storage/media/15737257605dcd264041a31/alde-compact-3020-operating-instructions-v-302024-rev1914-us-fr-ca-190924-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-25",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3020 / 3020 HE (panneau tactile)",
+  "models": "Alde Compact 3020 (série A, panneau 3020-013), Compact 3020 HE (panneau 3020-113)",
+  "kind": "chauffage",
+  "code": "Yellow connection fail",
+  "aliases": [
+   "Yellow connection failure",
+   "Défaut connexion jaune"
+  ],
+  "meaning": "Problème sur le câble entre le panneau Alde et le panneau central du véhicule (CI-bus), ou sur ses prises.",
+  "steps": [
+   "Éteignez la chaudière, coupez le 230 V du véhicule et le 12 V de la cellule, puis remettez tout et relancez."
+  ],
+  "workshop": "L’atelier contrôle le câble jaune et ses prises.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://products.alde.se/storage/media/15737257605dcd264041a31/alde-compact-3020-operating-instructions-v-302024-rev1914-us-fr-ca-190924-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-26",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3020 / 3020 HE (panneau tactile)",
+  "models": "Alde Compact 3020 (série A, panneau 3020-013), Compact 3020 HE (panneau 3020-113)",
+  "kind": "chauffage",
+  "code": "iNet connection fail",
+  "aliases": [
+   "iNet connection error",
+   "Défaut iNet"
+  ],
+  "meaning": "Le panneau ne trouve plus le boîtier iNet (commande à distance).",
+  "steps": [
+   "Si le boîtier iNet a été débranché volontairement, appuyez sur le bouton proposé à l’écran pour effacer le message.",
+   "Sinon, éteignez la chaudière, coupez le 230 V du véhicule et le 12 V de la cellule, puis remettez tout et relancez."
+  ],
+  "workshop": "L’atelier contrôle le boîtier iNet et son câble.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://manualslib.com/manual/1482373/Alde-3020-He-Compact.html?page=27",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-27",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3030 / 3030 Plus (panneau tactile couleur)",
+  "models": "Alde Compact 3030, Compact 3030 Plus",
+  "kind": "chauffage",
+  "code": "Connector failure",
+  "aliases": [
+   "Défaut connecteur"
+  ],
+  "meaning": "Problème sur le câble rouge entre la chaudière et le panneau, ou sur un câble branché à la prise noire de la chaudière (climatisation, boîtier iNet).",
+  "steps": [
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau.",
+   "Si le défaut reste, coupez aussi le 230 V du véhicule, puis le 12 V ; remettez le 230 V et le 12 V."
+  ],
+  "workshop": "L’atelier contrôle le câble rouge, ses prises et les câbles branchés à la chaudière.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://de.alde.se/wp-content/uploads/2024/06/v-303034-compact-3030_3030-plus-rev-2262-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-28",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3030 / 3030 Plus (panneau tactile couleur)",
+  "models": "Alde Compact 3030, Compact 3030 Plus",
+  "kind": "chauffage",
+  "code": "Heater not found",
+  "aliases": [
+   "Chaudière non trouvée"
+  ],
+  "meaning": "Le panneau ne communique plus avec la chaudière, le plus souvent à cause de la carte électronique de la chaudière.",
+  "steps": [
+   "Vérifiez que le fusible 12 V de la chaudière (accessible sur le tableau électrique de la cellule) est intact ; remplacez-le par un fusible de même calibre si besoin.",
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau."
+  ],
+  "workshop": "L’atelier contrôle la carte électronique de la chaudière et la compatibilité des logiciels de la chaudière et du panneau.",
+  "product": "Assortiment de fusibles plats pour véhicule",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://de.alde.se/wp-content/uploads/2024/06/v-303034-compact-3030_3030-plus-rev-2262-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-29",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3030 / 3030 Plus (panneau tactile couleur)",
+  "models": "Alde Compact 3030, Compact 3030 Plus",
+  "kind": "chauffage",
+  "code": "Overheat glycol",
+  "aliases": [
+   "Surchauffe glycol"
+  ],
+  "meaning": "Le liquide de chauffage est trop chaud, souvent à cause d’air dans le circuit, de liquide trop bas ou d’une pompe de circulation arrêtée.",
+  "steps": [
+   "Laissez refroidir : le liquide doit redescendre sous 50 °C.",
+   "Chauffage froid, vérifiez le niveau dans le vase d’expansion : au moins 1 cm au-dessus du repère MIN ; complétez avec le même liquide antigel si besoin.",
+   "Vérifiez que le symbole de la pompe de circulation s’affiche quand le chauffage demande de la chaleur.",
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau."
+  ],
+  "workshop": "Si le défaut revient, l’atelier purge l’air du circuit et contrôle ou remplace la pompe de circulation.",
+  "product": "Liquide antigel prêt à l’emploi pour chauffage central de camping-car",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://de.alde.se/wp-content/uploads/2024/06/v-303034-compact-3030_3030-plus-rev-2262-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-30",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3030 / 3030 Plus (panneau tactile couleur)",
+  "models": "Alde Compact 3030, Compact 3030 Plus",
+  "kind": "chauffage",
+  "code": "Overheat lockout",
+  "aliases": [
+   "Verrouillage surchauffe"
+  ],
+  "meaning": "La chaudière a surchauffé : la température est redescendue mais la chaudière reste bloquée.",
+  "steps": [
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau.",
+   "Chauffage froid, vérifiez le niveau dans le vase d’expansion (au moins 1 cm au-dessus du repère MIN)."
+  ],
+  "workshop": "Si le blocage revient, l’atelier cherche la cause de la surchauffe (air, pompe, sonde).",
+  "product": "Liquide antigel prêt à l’emploi pour chauffage central de camping-car",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://de.alde.se/wp-content/uploads/2024/06/v-303034-compact-3030_3030-plus-rev-2262-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-31",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3030 / 3030 Plus (panneau tactile couleur)",
+  "models": "Alde Compact 3030, Compact 3030 Plus",
+  "kind": "chauffage",
+  "code": "Overheat PCB",
+  "aliases": [
+   "Surchauffe carte"
+  ],
+  "meaning": "Surchauffe dans la chaudière ou dans son coffre.",
+  "steps": [
+   "Laissez refroidir la chaudière.",
+   "Videz le coffre de la chaudière et vérifiez que ses aérations ne sont pas bouchées.",
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau."
+  ],
+  "workshop": "Si le défaut reste, l’atelier contrôle la ventilation du coffre et la carte électronique.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://de.alde.se/wp-content/uploads/2024/06/v-303034-compact-3030_3030-plus-rev-2262-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-32",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3030 / 3030 Plus (panneau tactile couleur)",
+  "models": "Alde Compact 3030, Compact 3030 Plus",
+  "kind": "chauffage",
+  "code": "Heater failure",
+  "aliases": [
+   "Défaut chaudière"
+  ],
+  "meaning": "La carte électronique de la chaudière est endommagée.",
+  "steps": [
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau."
+  ],
+  "workshop": "Si le défaut reste, l’atelier contrôle et remplace la carte électronique.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://de.alde.se/wp-content/uploads/2024/06/v-303034-compact-3030_3030-plus-rev-2262-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-33",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3030 / 3030 Plus (panneau tactile couleur)",
+  "models": "Alde Compact 3030, Compact 3030 Plus",
+  "kind": "chauffage",
+  "code": "Low battery voltage",
+  "aliases": [
+   "Low battery",
+   "Batterie faible"
+  ],
+  "meaning": "La tension 12 V qui arrive à la chaudière est sous 10,8 V : la chaudière s’arrête et d’autres faux messages peuvent apparaître. Elle repart toute seule à 11 V.",
+  "steps": [
+   "Branchez le véhicule sur le 230 V ou roulez pour recharger la batterie cellule.",
+   "Lisez la tension réelle dans le menu Service du panneau (« Service Information ») : elle doit dépasser 11 V.",
+   "Coupez les gros consommateurs 12 V le temps que la batterie remonte."
+  ],
+  "workshop": "L’atelier contrôle la batterie cellule, sa charge et le câblage 12 V de la chaudière.",
+  "product": "Chargeur de batterie cellule (ou testeur de tension de batterie)",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://de.alde.se/wp-content/uploads/2024/06/v-303034-compact-3030_3030-plus-rev-2262-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-34",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3030 / 3030 Plus (panneau tactile couleur)",
+  "models": "Alde Compact 3030, Compact 3030 Plus",
+  "kind": "chauffage",
+  "code": "Gas failure",
+  "aliases": [
+   "Défaut gaz",
+   "Panne gaz"
+  ],
+  "meaning": "La chaudière ne reçoit pas de gaz ou n’arrive pas à allumer la flamme.",
+  "steps": [
+   "Vérifiez que la bouteille n’est pas vide et que le robinet principal est bien ouvert ; par temps froid (sous +10 °C), utilisez du propane.",
+   "Vérifiez que la cheminée extérieure n’est pas bouchée (neige, glace, objet).",
+   "Si votre véhicule a une sécurité gaz avec capteur de choc, vérifiez qu’elle n’a pas déclenché (voir la notice du véhicule).",
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau. Puis réactivez le gaz sur le panneau."
+  ],
+  "workshop": "Si le défaut revient, l’atelier contrôle la pression du gaz, l’allumage, le brûleur et le tuyau d’évacuation.",
+  "product": "Bouteille de propane et indicateur de niveau de gaz pour bouteille",
+  "safety": "Si vous sentez une odeur de gaz : fermez la bouteille, n’allumez rien, ouvrez portes et fenêtres, sortez et faites contrôler l’installation par un professionnel.",
+  "rdv": "chauf",
+  "source": "https://de.alde.se/wp-content/uploads/2024/06/v-303034-compact-3030_3030-plus-rev-2262-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-35",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3030 / 3030 Plus (panneau tactile couleur)",
+  "models": "Alde Compact 3030, Compact 3030 Plus",
+  "kind": "chauffage",
+  "code": "Fan failure",
+  "aliases": [
+   "Défaut ventilateur"
+  ],
+  "meaning": "Le ventilateur de combustion est en panne.",
+  "steps": [
+   "Vérifiez que la cheminée extérieure n’est pas bouchée (neige, glace, feuilles).",
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau."
+  ],
+  "workshop": "L’atelier contrôle et remplace le ventilateur de combustion.",
+  "product": "Aucun produit nécessaire",
+  "safety": "Ne bouchez jamais la cheminée de la chaudière : au gaz, une sortie bouchée peut faire entrer des fumées (monoxyde de carbone) dans le véhicule.",
+  "rdv": "chauf",
+  "source": "https://de.alde.se/wp-content/uploads/2024/06/v-303034-compact-3030_3030-plus-rev-2262-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-36",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3030 / 3030 Plus (panneau tactile couleur)",
+  "models": "Alde Compact 3030, Compact 3030 Plus",
+  "kind": "chauffage",
+  "code": "Window open",
+  "aliases": [
+   "Fenêtre ouverte"
+  ],
+  "meaning": "Une fenêtre près de la cheminée est ouverte : la chaudière arrête le gaz. Le chauffage électrique continue.",
+  "steps": [
+   "Fermez la fenêtre proche de la sortie de cheminée : le gaz repart tout seul.",
+   "Si elle est fermée, ouvrez-la puis refermez-la bien."
+  ],
+  "workshop": "Si le message reste fenêtre fermée, l’atelier contrôle le contact de fenêtre.",
+  "product": "Aucun produit nécessaire",
+  "safety": "Ne bouchez jamais la cheminée de la chaudière : au gaz, une sortie bouchée peut faire entrer des fumées (monoxyde de carbone) dans le véhicule.",
+  "rdv": "chauf",
+  "source": "https://de.alde.se/wp-content/uploads/2024/06/v-303034-compact-3030_3030-plus-rev-2262-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-37",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3030 / 3030 Plus (panneau tactile couleur)",
+  "models": "Alde Compact 3030, Compact 3030 Plus",
+  "kind": "chauffage",
+  "code": "Panel failure",
+  "aliases": [
+   "Défaut panneau"
+  ],
+  "meaning": "Le panneau de commande a pris l’humidité pendant longtemps.",
+  "steps": [
+   "Aérez et chauffez le véhicule à l’électricité pour assécher l’intérieur.",
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau."
+  ],
+  "workshop": "Si le message reste, l’atelier fait sécher ou remplace le panneau.",
+  "product": "Absorbeur d’humidité pour camping-car",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://de.alde.se/wp-content/uploads/2024/06/v-303034-compact-3030_3030-plus-rev-2262-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-38",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3030 / 3030 Plus (panneau tactile couleur)",
+  "models": "Alde Compact 3030, Compact 3030 Plus",
+  "kind": "chauffage",
+  "code": "Opt. dongle not found",
+  "aliases": [
+   "Option dongle not found",
+   "Carte option non trouvée"
+  ],
+  "meaning": "La carte d’option, reconnue avant, ne répond plus sur la chaudière.",
+  "steps": [
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau."
+  ],
+  "workshop": "L’atelier rebranche ou remplace la carte d’option, ou désinstalle les accessoires qui en ont besoin.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://de.alde.se/wp-content/uploads/2024/06/v-303034-compact-3030_3030-plus-rev-2262-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-39",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3030 / 3030 Plus (panneau tactile couleur)",
+  "models": "Alde Compact 3030, Compact 3030 Plus",
+  "kind": "chauffage",
+  "code": "Load monitor not found",
+  "aliases": [
+   "Délesteur non trouvé"
+  ],
+  "meaning": "Le délesteur (capteur de puissance 230 V), reconnu avant, ne répond plus : il est débranché ou en panne.",
+  "steps": [
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau."
+  ],
+  "workshop": "L’atelier rebranche ou remplace le délesteur.",
+  "product": "Aucun produit nécessaire",
+  "safety": "Ne touchez jamais aux branchements 230 V ni aux résistances électriques de la chaudière : c’est un travail d’atelier.",
+  "rdv": "chauf",
+  "source": "https://de.alde.se/wp-content/uploads/2024/06/v-303034-compact-3030_3030-plus-rev-2262-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-40",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3030 / 3030 Plus (panneau tactile couleur)",
+  "models": "Alde Compact 3030, Compact 3030 Plus",
+  "kind": "chauffage",
+  "code": "Zone 1 sensor error",
+  "aliases": [
+   "Zone 1 sensor",
+   "Défaut sonde zone 1"
+  ],
+  "meaning": "La sonde de température de la zone 1 (par exemple près de la dînette ou du lit) est débranchée ou en panne.",
+  "steps": [
+   "Vérifiez que rien n’a arraché ou écrasé la petite sonde de température dans la zone concernée (sans la démonter).",
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau."
+  ],
+  "workshop": "L’atelier contrôle la sonde et son câble et les remplace si besoin.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://de.alde.se/wp-content/uploads/2024/06/v-303034-compact-3030_3030-plus-rev-2262-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-41",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3030 / 3030 Plus (panneau tactile couleur)",
+  "models": "Alde Compact 3030, Compact 3030 Plus",
+  "kind": "chauffage",
+  "code": "Zone 2 sensor error",
+  "aliases": [
+   "Zone 2 sensor",
+   "Défaut sonde zone 2"
+  ],
+  "meaning": "La sonde de température de la zone 2 (par exemple près de la dînette ou du lit) est débranchée ou en panne.",
+  "steps": [
+   "Vérifiez que rien n’a arraché ou écrasé la petite sonde de température dans la zone concernée (sans la démonter).",
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau."
+  ],
+  "workshop": "L’atelier contrôle la sonde et son câble et les remplace si besoin.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://de.alde.se/wp-content/uploads/2024/06/v-303034-compact-3030_3030-plus-rev-2262-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-42",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3030 / 3030 Plus (panneau tactile couleur)",
+  "models": "Alde Compact 3030, Compact 3030 Plus",
+  "kind": "chauffage",
+  "code": "Hot water sensor error",
+  "aliases": [
+   "Défaut sonde eau chaude"
+  ],
+  "meaning": "La sonde d’eau chaude est débranchée ou en panne : la chaudière chauffe encore mais ne produit plus l’eau chaude de façon active.",
+  "steps": [
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau."
+  ],
+  "workshop": "L’atelier contrôle et remplace la sonde d’eau chaude.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://de.alde.se/wp-content/uploads/2024/06/v-303034-compact-3030_3030-plus-rev-2262-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-43",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3030 / 3030 Plus (panneau tactile couleur)",
+  "models": "Alde Compact 3030, Compact 3030 Plus",
+  "kind": "chauffage",
+  "code": "Outdoor sensor error",
+  "aliases": [
+   "Défaut sonde extérieure"
+  ],
+  "meaning": "La sonde de température extérieure est débranchée ou en panne.",
+  "steps": [
+   "Si la sonde extérieure a été débranchée volontairement, appuyez sur « dismiss » (ignorer) sur le panneau.",
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau."
+  ],
+  "workshop": "L’atelier contrôle et remplace la sonde extérieure.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://de.alde.se/wp-content/uploads/2024/06/v-303034-compact-3030_3030-plus-rev-2262-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-44",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3030 / 3030 Plus (panneau tactile couleur)",
+  "models": "Alde Compact 3030, Compact 3030 Plus",
+  "kind": "chauffage",
+  "code": "CI-bus error",
+  "aliases": [
+   "CI bus error",
+   "Défaut CI-bus"
+  ],
+  "meaning": "Trop de communication sur la prise jaune du panneau (liaison avec le panneau central du véhicule).",
+  "steps": [
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau."
+  ],
+  "workshop": "L’atelier contrôle le câble jaune, ses prises et le panneau central du véhicule.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://de.alde.se/wp-content/uploads/2024/06/v-303034-compact-3030_3030-plus-rev-2262-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-45",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3030 / 3030 Plus (panneau tactile couleur)",
+  "models": "Alde Compact 3030, Compact 3030 Plus",
+  "kind": "chauffage",
+  "code": "iNet Connection error",
+  "aliases": [
+   "iNet connection fail",
+   "Défaut iNet"
+  ],
+  "meaning": "Le boîtier iNet (commande à distance) est débranché ou en panne.",
+  "steps": [
+   "Si le boîtier iNet a été débranché volontairement, appuyez sur « dismiss » (ignorer) sur le panneau.",
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau."
+  ],
+  "workshop": "L’atelier contrôle le boîtier iNet et son câble.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://de.alde.se/wp-content/uploads/2024/06/v-303034-compact-3030_3030-plus-rev-2262-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-46",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3030 / 3030 Plus (panneau tactile couleur)",
+  "models": "Alde Compact 3030, Compact 3030 Plus",
+  "kind": "chauffage",
+  "code": "Remote Control error",
+  "aliases": [
+   "Défaut télécommande"
+  ],
+  "meaning": "La commande à distance branchée derrière le panneau (prise JP3) est débranchée ou en panne.",
+  "steps": [
+   "Si la commande à distance a été retirée volontairement, appuyez sur « uninstall » (désinstaller) sur le panneau.",
+   "Coupez le 12 V de la cellule (interrupteur général), attendez une minute, puis remettez-le et relancez le chauffage sur le panneau."
+  ],
+  "workshop": "L’atelier contrôle le câble et les prises de la commande à distance.",
+  "product": "Aucun produit nécessaire",
+  "safety": "",
+  "rdv": "chauf",
+  "source": "https://de.alde.se/wp-content/uploads/2024/06/v-303034-compact-3030_3030-plus-rev-2262-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-47",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3030 / 3030 Plus (panneau tactile couleur)",
+  "models": "Alde Compact 3030, Compact 3030 Plus",
+  "kind": "chauffage",
+  "code": "Fan restarts...",
+  "aliases": [
+   "Fan restarts",
+   "Redémarrage ventilateur"
+  ],
+  "meaning": "Message de fonctionnement, pas une panne : le ventilateur n’a pas eu la bonne vitesse, la chaudière refait un essai dans quelques minutes.",
+  "steps": [
+   "Attendez tant que le message s’affiche.",
+   "Vérifiez que la cheminée extérieure n’est pas bouchée (neige, glace, feuilles)."
+  ],
+  "workshop": "",
+  "product": "Aucun produit nécessaire",
+  "safety": "Ne bouchez jamais la cheminée de la chaudière : au gaz, une sortie bouchée peut faire entrer des fumées (monoxyde de carbone) dans le véhicule.",
+  "rdv": "chauf",
+  "source": "https://de.alde.se/wp-content/uploads/2024/06/v-303034-compact-3030_3030-plus-rev-2262-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ },
+ {
+  "id": "alde-chaudiere-de-chauffage-central-a-eau-glycolee-a-48",
+  "brand": "Alde",
+  "appliance": "Chaudière de chauffage central à eau glycolée Alde Compact 3030 / 3030 Plus (panneau tactile couleur)",
+  "models": "Alde Compact 3030, Compact 3030 Plus",
+  "kind": "chauffage",
+  "code": "Full gas power unavailable",
+  "aliases": [
+   "Puissance gaz maximale indisponible"
+  ],
+  "meaning": "Message de fonctionnement : le ventilateur n’atteint pas la vitesse pour la pleine puissance gaz. C’est normal si le mode altitude (« High Altitude Mode ») est activé.",
+  "steps": [
+   "Regardez si le mode altitude est activé dans les sources d’énergie du panneau ; c’est alors normal.",
+   "Vérifiez que la cheminée extérieure n’est pas bouchée."
+  ],
+  "workshop": "Si le message reste sans mode altitude, l’atelier contrôle le ventilateur de combustion.",
+  "product": "Aucun produit nécessaire",
+  "safety": "Ne bouchez jamais la cheminée de la chaudière : au gaz, une sortie bouchée peut faire entrer des fumées (monoxyde de carbone) dans le véhicule.",
+  "rdv": "chauf",
+  "source": "https://de.alde.se/wp-content/uploads/2024/06/v-303034-compact-3030_3030-plus-rev-2262-lr.pdf",
+  "eq": [
+   "alde"
+  ]
+ }
+]
