@@ -5,7 +5,7 @@
 // catalogue under « codes », editable in the back-office (« Codes d'erreur »); rebuilt field by field on save.
 
 const KINDS = ['frigo', 'chauffage', 'eauchaude', 'clim', 'wc', 'energie', 'autre'];
-const RDV = ['atelier', 'etanch', 'revision', 'gaz', 'hiv', 'frigo', 'chauf', 'eauch', 'energie', 'sat', 'souci'];
+const RDV = ['atelier', 'etanch', 'revision', 'gaz', 'hiv', 'frigo', 'chauf', 'eauch', 'energie', 'chassis', 'sat', 'souci'];
 const KIND_RDV = { frigo: 'frigo', chauffage: 'chauf', eauchaude: 'eauch', clim: 'atelier', wc: 'atelier', energie: 'energie', autre: 'souci' };
 
 const str = (v, max) => (typeof v === 'string' ? v.replace(/\s+/g, ' ').trim().slice(0, max) : '');

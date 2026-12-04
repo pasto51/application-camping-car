@@ -27,6 +27,7 @@ const { addMondea } = require('./vehicle-mondea');
 const { applyFormations } = require('./formations');
 const { applyCodes } = require('./diagnostics-codes');
 const { mergeCodes } = require('./codes');
+const { applyRecherche } = require('./diagnostics-recherche');
 
 const BATTERY_CLASSIC = ['cell', 'agm', 'gel'];
 const ROUTINE_LISTS = {
@@ -812,6 +813,13 @@ const PATCHES = [
     // Error codes of Dometic, Thetford, Alde, Webasto and Eberspächer appliances, from their manuals (sources in each code).
     key: '2026-12-05-codes-marques',
     run: (db) => ['dometic', 'thetford', 'alde', 'webasto'].reduce((n, b) => n + mergeCodes(db, require(`./seed/codes/${b}.json`)), 0),
+  },
+  {
+    // Breakdowns and worries of owners found by a wide search (six themes): new diagnostics, checks added to existing
+    // ones, error codes of more appliances (Victron, Votronic, Schaudt, Truma VarioHeat and air conditioners, Autoterm,
+    // Secop, Dometic CoolAir). Data and sources: server/seed/diag-recherche.json.
+    key: '2026-12-06-recherche',
+    run: (db) => applyRecherche(db),
   },
 ];
 
