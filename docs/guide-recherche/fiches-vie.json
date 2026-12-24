@@ -2299,6 +2299,11 @@
     "url": "https://www.narbonneaccessoires.fr/content_files/pdf/check-list/checklist_depart.pdf",
     "titre": "Liste de contrôle avant le départ",
     "langue": "fr"
+   },
+   {
+    "url": "https://www.l-itineraire.com/camping-car/aires-camping-car-france",
+    "titre": "Aires de camping-car en France : prix 2026",
+    "langue": "fr"
    }
   ],
   "confiance": "élevée"
@@ -2856,7 +2861,7 @@
    "insomnie van",
    "on se réveille l’un l’autre"
   ],
-  "reponse": "Quatre choses comptent plus que le matelas : être à plat, avoir de l’air, une chambre entre 18 et 21 °C, et se coucher à la même heure. Réglez-les avant d’acheter quoi que ce soit.",
+  "reponse": "Quatre choses comptent plus que le matelas : être à plat, avoir de l’air, une chambre fraîche, et se coucher à la même heure. Réglez-les avant d’acheter quoi que ce soit.",
   "verifier": [
    {
     "quoi": "À plat ?",
@@ -2871,7 +2876,7 @@
    {
     "quoi": "La température",
     "comment": "Un petit thermomètre près du lit.",
-    "si": "Au-dessus de 21 °C, ouvrez ; en dessous de 18 °C, ajoutez une couverture avant de monter le chauffage."
+    "si": "Trop chaud : ouvrez. Trop froid : ajoutez une couverture avant de monter le chauffage."
    }
   ],
   "etapes": [],
@@ -4561,6 +4566,11 @@
     "url": "https://generationvoyage.fr/louer-camping-car/",
     "titre": "Louer un camping-car",
     "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/prix-de-la-location-dun-camping-car/",
+    "titre": "Prix de la location d’un camping-car (2026)",
+    "langue": "fr"
    }
   ],
   "confiance": "moyenne"
@@ -5786,7 +5796,7 @@
    }
   ],
   "chiffres": [
-   "Sans la case « hors résidence habituelle », une consultation à 30 € peut n’être remboursée que 8,40 € au lieu de 19 €."
+   "Sans cette mention, l’Assurance maladie peut ne rembourser que 30 % du tarif de base au lieu de 70 %."
   ],
   "attention": "",
   "astuce": "",
@@ -6216,7 +6226,7 @@
    {
     "nom": "Médicament contre le mal des transports",
     "pour": "Longs trajets, ferry",
-    "plus": "Efficace s’il est pris 30 minutes à 1 heure avant",
+    "plus": "Efficace s’il est pris avant le départ, selon la notice",
     "moins": "Peut endormir : jamais pour le conducteur",
     "budget": "",
     "qui": "soi-même"
@@ -6276,7 +6286,7 @@
    "encéphalite à tiques",
    "tique enfant"
   ],
-  "reponse": "Retirez-la tout de suite avec un tire-tique, en tournant doucement, sans rien mettre dessus. Désinfectez après, notez la date, et surveillez la peau pendant 30 jours. Une rougeur qui s’étend ou de la fièvre : médecin.",
+  "reponse": "Retirez-la tout de suite avec un tire-tique, en tournant doucement, sans rien mettre dessus. Désinfectez après, notez la date, et surveillez la peau pendant plusieurs semaines. Une rougeur qui s’étend ou de la fièvre : médecin.",
   "verifier": [
    {
     "quoi": "Après chaque balade",
@@ -6465,7 +6475,7 @@
    "bébé trop chaud",
    "déshydratation"
   ],
-  "reponse": "Fatigue, vertiges, maux de tête : mettez la personne au frais, enlevez des vêtements, faites boire, mouillez la peau. Elle doit aller mieux en 30 minutes. Peau brûlante, propos confus ou plus de 40 °C : 15 ou 112 tout de suite.",
+  "reponse": "Fatigue, vertiges, maux de tête : mettez la personne au frais, enlevez des vêtements, faites boire, mouillez la peau. Elle doit aller mieux en 30 minutes. Peau brûlante, propos confus ou fièvre de plus de 39 °C : 15 ou 112 tout de suite.",
   "verifier": [
    {
     "quoi": "La conscience",
@@ -6827,7 +6837,7 @@
    {
     "quoi": "La fièvre",
     "comment": "Prenez votre température.",
-    "si": "38 °C ou plus, ou mal dans le bas du dos : ce n’est plus une simple cystite."
+    "si": "Fièvre, frissons ou mal dans le bas du dos : ce n’est plus une simple cystite."
    }
   ],
   "etapes": [
@@ -9111,6 +9121,11 @@
     "langue": "fr"
    },
    {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1255",
+    "titre": "Visite médicale du permis de conduire",
+    "langue": "fr"
+   },
+   {
     "url": "https://www.matmut.fr/assurance/auto/service/stage-conduite-seniors-matmut",
     "titre": "Stage gratuit « Code et conduite » pour assurés",
     "langue": "fr"
@@ -9895,7 +9910,7 @@
     "pour": "Visites, plages",
     "plus": "Sûr",
     "moins": "Prix",
-    "budget": "environ 15 à 40 € par jour",
+    "budget": "",
     "qui": "soi-même"
    },
    {
@@ -9968,7 +9983,7 @@
    "chien Angleterre",
    "emmener son chat en Espagne"
   ],
-  "reponse": "Dans l’Union européenne : puce, passeport européen et vaccin contre la rage fait depuis au moins 21 jours. Pour le Maroc ou la Turquie, le retour demande en plus une prise de sang préparée des mois avant.",
+  "reponse": "Dans l’Union européenne : puce, passeport européen et vaccin contre la rage fait depuis au moins 21 jours. Pour le Maroc et les autres pays hors de la liste européenne, le retour demande en plus une prise de sang préparée des mois avant.",
   "verifier": [
    {
     "quoi": "La date du rappel",
@@ -9986,7 +10001,7 @@
    "Puce lisible, puis vaccin contre la rage (à partir de 12 semaines), puis 21 jours d’attente.",
    "Faites remplir le passeport : traitement, dates, signature.",
    "Finlande, Irlande, Malte, Norvège : vermifuge noté par un vétérinaire entre 24 et 120 heures avant l’entrée.",
-   "Maroc, Turquie : analyse de sang contre la rage faite avant de partir, avec le délai du laboratoire.",
+   "Maroc et pays hors liste : analyse de sang contre la rage, au moins 30 jours après le vaccin, faite avant de quitter l’Union européenne et notée dans le passeport.",
    "Vérifiez la règle du pays sur le site de son ambassade."
   ],
   "solutions": [],
@@ -10155,7 +10170,7 @@
     "pour": "Journée en parc national",
     "plus": "Tranquille",
     "moins": "",
-    "budget": "environ 15 à 40 € par jour",
+    "budget": "",
     "qui": "soi-même"
    }
   ],
@@ -10322,7 +10337,7 @@
     "pour": "Visite d’un site interdit aux chiens",
     "plus": "Pas d’attente au chaud",
     "moins": "À réserver l’été",
-    "budget": "environ 15 à 40 € par jour",
+    "budget": "",
     "qui": "soi-même"
    }
   ],
@@ -10669,6 +10684,11 @@
    {
     "url": "https://www.futura-sciences.com/planete/actualites/chat-anti-puces-votre-chien-peut-tuer-votre-chat-38215/",
     "titre": "L’antipuces du chien peut tuer le chat (rappel de l’Anses)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.santevet.com/articles/comment-fonctionne-la-garde-d-un-chien-a-domicile",
+    "titre": "La garde d’un chien : fonctionnement et tarifs",
     "langue": "fr"
    }
   ],

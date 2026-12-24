@@ -5016,7 +5016,7 @@
    "ça démarre pas par grand froid",
    "motorvärmare"
   ],
-  "reponse": "Quatre choses comptent : une batterie en forme, un antigel moteur mesuré, une huile à la bonne norme et du gazole acheté sur place. Beaucoup de moteurs récents démarrent à − 30 °C ; le réchauffeur est un confort pour qui y retourne souvent.",
+  "reponse": "Quatre choses comptent : une batterie en forme, un antigel moteur mesuré, une huile à la bonne norme et du gazole acheté sur place. Un équipage suédois raconte que son Fiat a démarré à − 30 °C sans réchauffeur : c'est un confort, surtout pour qui y retourne souvent.",
   "verifier": [
    {
     "quoi": "L'antigel du moteur",
@@ -5222,5 +5222,940 @@
    }
   ],
   "confiance": "moyenne"
+ },
+ {
+  "id": "premiers-kilometres",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Je n'ai jamais conduit de camping-car : par où commencer ?",
+  "mots": [
+   "premiers kilomètres",
+   "débuter",
+   "je viens d'acheter",
+   "location camping-car première fois",
+   "peur du gabarit",
+   "apprendre à conduire un camping-car",
+   "est-ce dur à conduire",
+   "prise en main",
+   "différence avec une voiture",
+   "débutant"
+  ],
+  "reponse": "Sur un grand parking vide, une demi-heure, véhicule chargé. Freiner, tourner serré, reculer, regarder l'arrière balayer : ensuite la route paraît simple. Trois choses changent : il est plus haut, plus long et il s'arrête moins vite.",
+  "verifier": [
+   {
+    "quoi": "Vos mesures",
+    "comment": "Hauteur avec l'antenne et le lanterneau, longueur avec les vélos, largeur avec les rétroviseurs.",
+    "si": "Notez-les sur une étiquette au tableau de bord."
+   },
+   {
+    "quoi": "Les rétroviseurs",
+    "comment": "Assis, dos calé : le flanc du véhicule doit occuper une petite bande du miroir.",
+    "si": "Vous ne voyez pas les roues arrière : réglez le petit miroir du bas plus bas."
+   },
+   {
+    "quoi": "Le poids",
+    "comment": "Ticket de pesée ou estimation.",
+    "si": "Plein, il freine et vire moins bien que lors de l'essai à vide."
+   }
+  ],
+  "etapes": [
+   "Parking vide : freinez doucement, puis fort, pour sentir la distance.",
+   "Posez deux objets mous au sol et tournez autour : regardez les roues arrière couper le virage.",
+   "Quelqu'un reste dehors et vous dit de combien l'arrière sort du côté opposé.",
+   "Reculez dans une place, dix fois, avec les miroirs puis avec la caméra.",
+   "Première sortie : une route connue, de jour, moins de 100 km, sans vent.",
+   "Arrivez en milieu d'après-midi, jamais à la nuit."
+  ],
+  "solutions": [
+   {
+    "nom": "S'entraîner seul sur un parking",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Étiquette de gabarit au tableau de bord",
+    "pour": "Tous",
+    "plus": "Évite le choc sous une barre",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Stage de conduite camping-car",
+    "pour": "Peu sûr de soi, grand véhicule",
+    "plus": "Moniteur, exercices en sécurité",
+    "moins": "Peu de lieux",
+    "budget": "autour de 215 € la journée (exemple allemand)",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Le temps du GPS voiture se compte avec moitié en plus : 4 heures affichées, prévoyez 6 heures avec les pauses.",
+   "Réservoir : ne descendez pas sous le quart."
+  ],
+  "attention": "Ne partez pas de nuit et fatigué dès la remise des clés : c'est là qu'arrivent les accrochages.",
+  "astuce": "",
+  "voir": [
+   "gabarit-voie",
+   "tourner",
+   "reculer",
+   "checklist-depart",
+   "stage-conduite",
+   "peur-de-conduire",
+   "premiere-sortie"
+  ],
+  "sources": [
+   {
+    "url": "https://www.pincamp.de/magazin/ratgeber/fuer-einsteiger/wohnmobil-fahren-11-tipps",
+    "titre": "Pincamp (ADAC) : 11 conseils pour conduire un camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/conseils-nouveaux-conducteurs-de-camping-cars.php",
+    "titre": "TCS : conseils aux nouveaux conducteurs de camping-cars",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/les-10-principales-erreurs-de-d-butants-chez-les-conducteurs-de-camping-car.php",
+    "titre": "TCS : 10 erreurs de débutants",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/klare-zeichen-beim-einparken-wohnmobil-sicher-rangieren/",
+    "titre": "promobil : gestes et accords pour guider une manœuvre",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "checklist-depart",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Que vérifier avant de tourner la clé, à chaque départ ?",
+  "mots": [
+   "checklist départ",
+   "oublié de rentrer le marchepied",
+   "parti avec le câble branché",
+   "lanterneau ouvert en roulant",
+   "antenne levée",
+   "tour du véhicule",
+   "liste avant de rouler",
+   "j'ai arraché le câble",
+   "cales oubliées",
+   "frigo ouvert en roulant"
+  ],
+  "reponse": "Toujours dans le même ordre : dedans, dehors, puis cabine. Une seule personne fait le tour et le termine sans parler d'autre chose : c'est une interruption qui fait oublier le câble.",
+  "verifier": [],
+  "etapes": [
+   "Dedans : fenêtres et lanterneaux fermés, frigo verrouillé, placards et tiroirs bloqués, table et vaisselle rangées, robinets et pompe coupés.",
+   "Gaz : fermé, sauf installation prévue pour rouler.",
+   "Dehors, en tournant toujours dans le même sens : câble 230 V, tuyau d'eau, cales, béquilles, store, antenne, marchepied, soutes fermées à clé, vélos sanglés.",
+   "Regardez dessous et derrière : flaque, objet, animal.",
+   "Cabine : papiers, rétroviseurs, ceintures, GPS réglé, téléphone rangé.",
+   "Contact mis : voyants, alarme de marchepied ou d'antenne.",
+   "Au bout de 50 mètres, arrêt sur le côté : regardez la place que vous quittez."
+  ],
+  "solutions": [
+   {
+    "nom": "Liste plastifiée au-dessus du volant",
+    "pour": "Tous",
+    "plus": "Marche à tous les coups",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Un objet repère sur le volant (la clé du câble, par exemple) tant que c'est branché",
+    "pour": "Séjour avec électricité",
+    "plus": "Impossible de partir branché",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Alarme de marchepied ou d'antenne",
+    "pour": "Oublis fréquents",
+    "plus": "Sonne moteur tournant",
+    "moins": "À poser",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Aucun passager debout ou couché pendant que le véhicule roule : ceinture pour tous, toujours.",
+  "astuce": "",
+  "voir": [
+   "oubli-depart",
+   "objets-qui-bougent",
+   "securite-places-ceintures",
+   "lanterneau-rouler-ouvert"
+  ],
+  "sources": [
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/conseils/securite/camping-cars-securite/",
+    "titre": "VINCI Autoroutes : conduire un camping-car en sécurité",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/les-10-principales-erreurs-de-d-butants-chez-les-conducteurs-de-camping-car.php",
+    "titre": "TCS : 10 erreurs de débutants",
+    "langue": "fr"
+   },
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gabarit-voie",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Je n'arrive pas à me placer sur la route : trop à droite ou trop à gauche ?",
+  "mots": [
+   "placement sur la route",
+   "je mords la ligne",
+   "trop à droite",
+   "largeur du camping-car",
+   "gabarit",
+   "je frôle les voitures",
+   "largeur avec rétroviseurs",
+   "trottoir",
+   "se centrer dans la voie",
+   "2,30 m"
+  ],
+  "reponse": "Regardez loin devant, au milieu de votre voie, pas le bord. Puis contrôlez dans les deux rétroviseurs : la ligne doit être à la même distance de chaque côté.",
+  "verifier": [
+   {
+    "quoi": "Votre largeur réelle",
+    "comment": "Carrosserie, puis rétroviseurs ouverts.",
+    "si": "La loi limite la carrosserie à 2,55 m ; les rétroviseurs dépassent en plus."
+   },
+   {
+    "quoi": "Vous mordez toujours du même côté ?",
+    "comment": "Regardez les rétroviseurs sur route droite.",
+    "si": "À droite : vous fuyez les voitures d'en face. À gauche : vous fuyez le trottoir."
+   },
+   {
+    "quoi": "Le siège",
+    "comment": "Hauteur, dossier, volant.",
+    "si": "Mal assis, on évalue mal les bords."
+   }
+  ],
+  "etapes": [
+   "Sur une route droite et vide, mettez la ligne de droite à 50 cm des roues et regardez où elle passe sur le pare-brise : c'est votre repère.",
+   "Croisement étroit : ralentissez avant, serrez à droite, reprenez le milieu après.",
+   "Zone de travaux : lisez la largeur affichée pour la voie de gauche, elle est souvent plus petite. Restez à droite."
+  ],
+  "solutions": [
+   {
+    "nom": "Repère visuel et exercice",
+    "pour": "Débutant",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Petit miroir grand angle collé sur le rétroviseur",
+    "pour": "Miroir d'origine trop juste",
+    "plus": "Voit la roue arrière et la ligne",
+    "moins": "Les distances y paraissent plus grandes",
+    "budget": "environ 11 à 32 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Un accotement herbeux ou ramolli par la pluie ne porte pas un véhicule de 3 tonnes : ne roulez pas dessus pour croiser.",
+  "astuce": "",
+  "voir": [
+   "premiers-kilometres",
+   "routes-etroites",
+   "angles-morts",
+   "retroviseur-casse"
+  ],
+  "sources": [
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/wohnmobil-fahren-lernen-tipps-7-dumme-fahrfehler-camping-anfaenger/",
+    "titre": "promobil : 7 erreurs de conduite de débutants",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.pincamp.de/magazin/ratgeber/fuer-einsteiger/wohnmobil-fahren-11-tipps",
+    "titre": "Pincamp (ADAC) : 11 conseils pour conduire un camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/exterieur-cabine-cellule/retroviseurs-et-lentilles/",
+    "titre": "Camping-Car Plus : rétroviseurs et lentilles, prix",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "angles-morts",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Les angles morts : que ne voit-on pas, et les autocollants sont-ils obligatoires ?",
+  "mots": [
+   "angle mort",
+   "autocollant angles morts",
+   "sticker camping-car",
+   "plus de 3,5 tonnes autocollant",
+   "cycliste à droite",
+   "je n'ai pas vu la voiture",
+   "rétroviseur grand angle",
+   "caméra latérale",
+   "amende autocollant"
+  ],
+  "reponse": "Vous ne voyez ni juste derrière, ni le long du flanc droit, ni une voiture collée à votre portière. Les autocollants « angles morts » sont obligatoires en France au-dessus de 3,5 tonnes, camping-cars étrangers compris. À 3,5 tonnes ou moins, ils ne le sont pas.",
+  "verifier": [
+   {
+    "quoi": "Cherchez vos angles morts",
+    "comment": "Au volant, faites tourner quelqu'un autour du véhicule.",
+    "si": "Là où il disparaît : retenez l'endroit, ou ajoutez un miroir ou une caméra."
+   },
+   {
+    "quoi": "Le poids sur la carte grise, ligne F.2",
+    "comment": "Plus de 3 500 kg ?",
+    "si": "Trois autocollants : un de chaque côté vers l'avant, un à l'arrière."
+   }
+  ],
+  "etapes": [
+   "Avant de tourner à droite : clignotant tôt, regard à droite deux fois, puis avancez au pas.",
+   "Avant de changer de voie : clignotant, trois secondes d'attente, second regard.",
+   "Penchez le buste vers l'avant au stop : le montant de pare-brise cache un piéton entier."
+  ],
+  "solutions": [
+   {
+    "nom": "Miroir grand angle à coller",
+    "pour": "Miroir d'origine en une seule pièce",
+    "plus": "Pas cher, sans fil",
+    "moins": "Image déformée",
+    "budget": "11 à 32 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Lentille collée sur la vitre arrière",
+    "pour": "Fourgon avec vitres arrière",
+    "plus": "Voit un enfant ou un poteau bas",
+    "moins": "Inutile si l'arrière est aveugle",
+    "budget": "9 à 10 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Caméra arrière",
+    "pour": "Arrière sans vitre",
+    "plus": "Voit juste derrière",
+    "moins": "Pose par l'atelier si plusieurs fils",
+    "budget": "130 à 290 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Autocollant de 25 sur 17 cm, collé entre 0,90 m et 1,50 m du sol.",
+   "Amende de 135 € si un véhicule de plus de 3,5 tonnes n'en a pas."
+  ],
+  "attention": "Un cycliste qui vous double à droite au feu est invisible. Ne démarrez pas sans l'avoir cherché.",
+  "astuce": "",
+  "voir": [
+   "reculer",
+   "tourner",
+   "multimedia-camera-recul",
+   "pl-35t"
+  ],
+  "sources": [
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/frankreich-toter-winkel-aufkleber-wohnmobil/",
+    "titre": "promobil : autocollants d'angle mort en France",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/news/wohnmobil-frankreich/",
+    "titre": "ADAC : autocollants d'angle mort en France, où les coller",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/exterieur-cabine-cellule/retroviseurs-et-lentilles/",
+    "titre": "Camping-Car Plus : rétroviseurs et lentilles, prix",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "tourner",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Comment tourner sans que l'arrière accroche ?",
+  "mots": [
+   "prendre un virage",
+   "tourner à droite",
+   "le cul balaie",
+   "arrière qui touche",
+   "j'ai frotté le flanc",
+   "rayon de braquage",
+   "porte-à-faux",
+   "couper le virage",
+   "angle de rue",
+   "tourner à la pompe",
+   "virage serré"
+  ],
+  "reponse": "Avancez plus loin qu'en voiture avant de braquer. Les roues arrière coupent vers l'intérieur, et l'arrière sort du côté opposé. Regardez les deux côtés, tour à tour, pendant toute la manœuvre.",
+  "verifier": [
+   {
+    "quoi": "Combien votre arrière sort-il ?",
+    "comment": "Le long d'une ligne de parking, braquez à fond et faites mesurer.",
+    "si": "C'est la distance à garder avec un mur ou une pompe quand vous partez en tournant."
+   },
+   {
+    "quoi": "L'intérieur du virage",
+    "comment": "Rétroviseur du côté où vous tournez.",
+    "si": "La roue arrière doit passer au large du trottoir ou de la borne."
+   }
+  ],
+  "etapes": [
+   "Virage à droite : ralentissez, gardez un peu d'espace à droite, avancez jusqu'à ce que votre épaule dépasse l'angle, puis braquez.",
+   "Virage à gauche : avancez jusqu'au milieu du croisement avant de braquer.",
+   "Départ d'un mur, d'un trottoir ou d'une pompe : avancez droit de deux ou trois mètres avant de tourner.",
+   "Ça ne passe pas ? Arrêtez-vous, reculez de deux mètres et reprenez plus large. Tout le monde attendra."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Plus la partie derrière les roues arrière est longue, plus elle balaie loin. Un porte-vélos l'allonge encore."
+  ],
+  "attention": "Regardez aussi en hauteur : balcon, branche, auvent de station. Le haut touche avant le bas.",
+  "astuce": "",
+  "voir": [
+   "porte-a-faux",
+   "ronds-points",
+   "routes-etroites",
+   "angles-morts"
+  ],
+  "sources": [
+   {
+    "url": "https://www.pincamp.de/magazin/ratgeber/fuer-einsteiger/wohnmobil-fahren-11-tipps",
+    "titre": "Pincamp (ADAC) : 11 conseils pour conduire un camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/wohnmobil-fahren-lernen-tipps-7-dumme-fahrfehler-camping-anfaenger/",
+    "titre": "promobil : 7 erreurs de conduite de débutants",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/comment-bien-conduire-un-camping-car",
+    "titre": "Wikicampers : bien conduire un camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "ronds-points",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Rond-point, petit giratoire, sens giratoire serré : comment passer ?",
+  "mots": [
+   "rond-point",
+   "giratoire",
+   "mini rond-point",
+   "rouler sur le terre-plein",
+   "quelle voie dans le rond-point",
+   "rond-point en camping-car",
+   "le véhicule penche dans le rond-point",
+   "giratoire étroit"
+  ],
+  "reponse": "Entrez lentement, en deuxième, et restez à allure constante. Un véhicule haut penche : c'est la vitesse d'entrée qui fait tout. Dans un petit giratoire, la bordure basse du centre est faite pour les roues arrière des véhicules longs.",
+  "verifier": [],
+  "etapes": [
+   "Ralentissez avant, jamais dedans.",
+   "Prenez la voie de droite, sauf pour repartir à gauche dans un grand rond-point.",
+   "Gardez de la place à droite : la roue arrière coupe vers le trottoir à la sortie.",
+   "Clignotant à droite avant la sortie, regard dans le rétroviseur droit pour un vélo.",
+   "Vous avez manqué la sortie : refaites un tour, sans hésiter."
+  ],
+  "solutions": [
+   {
+    "nom": "Ranger le lourd en bas et au milieu",
+    "pour": "Véhicule qui penche",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Contrôle des amortisseurs et des barres antiroulis",
+    "pour": "Il penche plus qu'avant",
+    "plus": "Traite la cause",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "À gauche dans un rond-point britannique ou irlandais, on tourne dans le sens des aiguilles d'une montre et on cède à droite.",
+  "astuce": "",
+  "voir": [
+   "tourner",
+   "roulis",
+   "conduite-a-gauche-gestes",
+   "charger-camping-car"
+  ],
+  "sources": [
+   {
+    "url": "https://www.pincamp.de/magazin/ratgeber/fuer-einsteiger/wohnmobil-fahren-11-tipps",
+    "titre": "Pincamp (ADAC) : 11 conseils pour conduire un camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/comment-bien-conduire-un-camping-car",
+    "titre": "Wikicampers : bien conduire un camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.leshuttle.com/fr-fr/voyager-avec-nous/avant-de-partir/conduire-a-l-etranger",
+    "titre": "LeShuttle : conduire à l'étranger",
+    "langue": "fr"
+   },
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "reculer",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Reculer et se garer sans rien toucher",
+  "mots": [
+   "marche arrière",
+   "créneau",
+   "se garer",
+   "manœuvre",
+   "caméra de recul",
+   "radar de recul",
+   "j'ai reculé dans un poteau",
+   "reculer seul",
+   "entrer en marche arrière",
+   "place étroite",
+   "parking en épi"
+  ],
+  "reponse": "Descendez et regardez avant de reculer : c'est le réflexe des chauffeurs. Reculez ensuite au pas, avec de petits coups de volant, et arrêtez-vous dès que vous ne savez plus.",
+  "verifier": [
+   {
+    "quoi": "Le terrain",
+    "comment": "À pied : poteau, branche, borne, fossé, pente, sol mou.",
+    "si": "La caméra ne montre ni la branche ni ce qui dépasse sur le côté."
+   },
+   {
+    "quoi": "La caméra et les radars",
+    "comment": "Propres ? Image nette ?",
+    "si": "Trouble : nettoyez. Toujours noire : ce n'est plus une aide, faites réparer."
+   },
+   {
+    "quoi": "Le côté",
+    "comment": "Quand vous avez le choix, reculez vers votre côté conducteur.",
+    "si": "Vous voyez tout le flanc par la vitre."
+   }
+  ],
+  "etapes": [
+   "Baissez les vitres et coupez la radio.",
+   "Mettez le véhicule droit et loin, puis reculez en ligne le plus longtemps possible.",
+   "Regardez un miroir, l'autre, la caméra, et recommencez.",
+   "Pour corriger, avancez : c'est plus facile que de rattraper en reculant.",
+   "Laissez l'arrière dépasser au-dessus d'une bande d'herbe seulement si elle est vide et basse."
+  ],
+  "solutions": [
+   {
+    "nom": "Quelqu'un dehors",
+    "pour": "Tous",
+    "plus": "Voit le haut et les côtés",
+    "moins": "Signes à convenir avant",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Radar de recul",
+    "pour": "Arrière aveugle, petit budget",
+    "plus": "Sonne avant le choc",
+    "moins": "Ne voit pas toujours un poteau fin",
+    "budget": "46 à 104 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Caméra de recul avec écran",
+    "pour": "Conducteur seul",
+    "plus": "Voit le sol et la distance",
+    "moins": "Ne remplace pas les miroirs",
+    "budget": "130 à 290 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Bip de recul dans l'ampoule",
+    "pour": "Prévenir les piétons",
+    "plus": "Pas cher",
+    "moins": "Bruyant la nuit au camping",
+    "budget": "environ 10 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Reculer est l'endroit où l'on blesse un enfant ou son propre passager. Vous ne voyez plus votre guide : stop immédiat.",
+  "astuce": "",
+  "voir": [
+   "marche-arriere-a-deux",
+   "x_marchearriere",
+   "p_camera",
+   "p_radar",
+   "multimedia-camera-recul",
+   "tourner"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/klare-zeichen-beim-einparken-wohnmobil-sicher-rangieren/",
+    "titre": "promobil : gestes et accords pour guider une manœuvre",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.pincamp.de/magazin/ratgeber/fuer-einsteiger/wohnmobil-fahren-11-tipps",
+    "titre": "Pincamp (ADAC) : 11 conseils pour conduire un camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/high-tech-electricite/produits-multimedia/cameras-de-recul/",
+    "titre": "Camping-Car Plus : caméras et radars de recul, prix",
+    "langue": "fr"
+   },
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "marche-arriere-a-deux",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Guider la marche arrière à deux sans se disputer",
+  "mots": [
+   "guider le conducteur",
+   "signes de la main",
+   "on se dispute en se garant",
+   "aider à reculer",
+   "mon mari me crie dessus",
+   "talkie",
+   "stop",
+   "guidage",
+   "signaux",
+   "co-pilote",
+   "manœuvre en couple"
+  ],
+  "reponse": "Mettez-vous d'accord sur cinq signes avant de bouger, et une seule personne guide. Règle d'or : le conducteur ne voit plus le guide, il s'arrête.",
+  "verifier": [
+   {
+    "quoi": "Le guide se voit-il dans le miroir ?",
+    "comment": "Le conducteur dit « je te vois ».",
+    "si": "Non : le guide se déplace avant que le véhicule bouge."
+   },
+   {
+    "quoi": "La place du guide",
+    "comment": "Sur le côté, en arrière, du côté du miroir conducteur.",
+    "si": "Jamais juste derrière, jamais en marchant à reculons."
+   },
+   {
+    "quoi": "Le sol et le haut",
+    "comment": "Le guide fait le tour avant.",
+    "si": "Il annonce branche, poteau, trou."
+   }
+  ],
+  "etapes": [
+   "Stop : les deux bras tendus sur les côtés.",
+   "Reculer : signe lent des deux mains vers soi.",
+   "À droite ou à gauche : bras tendu du côté où l'arrière doit aller.",
+   "Distance : les deux mains face à face, qui se rapprochent.",
+   "Terminé : pouce levé, puis frein à main.",
+   "Personne ne crie : au premier doute, on arrête et on se parle à la vitre."
+  ],
+  "solutions": [
+   {
+    "nom": "Signes convenus à l'avance",
+    "pour": "Tous",
+    "plus": "Gratuit, marche partout",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Deux petits talkies-walkies",
+    "pour": "Grand véhicule, bruit, nuit",
+    "plus": "On s'entend sans crier",
+    "moins": "À charger",
+    "budget": "voir la fiche sur les talkies",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Gilet fluo et lampe",
+    "pour": "Nuit ou pluie",
+    "plus": "Le guide reste visible",
+    "moins": "",
+    "budget": "gilet et triangle : environ 18 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Le guide n'a ni téléphone en main ni dos au danger, et ne passe jamais entre le véhicule et un mur.",
+  "astuce": "",
+  "voir": [
+   "reculer",
+   "multimedia-convoi-talkie",
+   "premiers-kilometres"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/klare-zeichen-beim-einparken-wohnmobil-sicher-rangieren/",
+    "titre": "promobil : gestes et accords pour guider une manœuvre",
+    "langue": "de"
+   },
+   {
+    "url": "https://bg-verkehr.de/medien/medienkatalog/unterweisungsmedien/unterweisungskarte-g2/at_download/file",
+    "titre": "BG Verkehr : guider un véhicule qui recule",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "routes-etroites",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Route étroite : comment croiser, et qui doit reculer ?",
+  "mots": [
+   "route étroite",
+   "croiser un camion",
+   "qui recule",
+   "route à une voie",
+   "passing place",
+   "je suis coincé dans une ruelle",
+   "petite route de campagne",
+   "route de montagne étroite",
+   "croisement impossible",
+   "ruelle de village",
+   "single track"
+  ],
+  "reponse": "Sur une route trop étroite, c'est au plus grand de faciliter le passage : au-delà de 2 m de large ou 7 m de long, vous ralentissez, vous serrez ou vous vous arrêtez pour laisser passer les plus petits. En montagne, celui qui descend s'arrête le premier.",
+  "verifier": [
+   {
+    "quoi": "Avant de vous engager",
+    "comment": "Lisez les panneaux de largeur et de longueur, regardez la carte en photo satellite.",
+    "si": "Doute : garez-vous et allez voir à pied."
+   },
+   {
+    "quoi": "Le dernier endroit pour croiser",
+    "comment": "Gardez-le en tête en avançant.",
+    "si": "C'est là que vous reculerez."
+   },
+   {
+    "quoi": "Ce qui dépasse",
+    "comment": "Rétroviseurs, store, porte-vélos.",
+    "si": "Repliez un rétroviseur si besoin, arrêté."
+   }
+  ],
+  "etapes": [
+   "Quelqu'un arrive : ralentissez tôt, choisissez l'endroit large, clignotant du côté où vous vous rangez.",
+   "Ne descendez pas sur un bas-côté mou.",
+   "Impossible de croiser : le véhicule seul recule plutôt que celui avec remorque, le léger plutôt que le lourd.",
+   "Même catégorie de véhicule en montagne : celui qui descend recule, sauf si c'est nettement plus facile pour celui qui monte.",
+   "Écosse, Irlande : aire de croisement à gauche, vous y entrez ; à droite, vous attendez en face. Laissez aussi doubler ceux qui suivent."
+  ],
+  "solutions": [
+   {
+    "nom": "Changer de route",
+    "pour": "Plus de 7 m ou de 3 m de haut",
+    "plus": "Le plus sûr",
+    "moins": "Quelques kilomètres",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "GPS réglé sur votre gabarit",
+    "pour": "Voyages dans des régions inconnues",
+    "plus": "Évite une partie des pièges",
+    "moins": "Cartes jamais complètes",
+    "budget": "390 à 850 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Protections de rétroviseurs",
+    "pour": "Petites routes fréquentes",
+    "plus": "La coque casse à la place du miroir",
+    "moins": "Quelques centimètres de plus",
+    "budget": "50 à 100 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Coincé dans une ruelle : moteur arrêté, feux de détresse, faites guider ou appelez la mairie ou les gendarmes. Ne forcez pas.",
+  "astuce": "",
+  "voir": [
+   "gabarit-voie",
+   "reculer",
+   "multimedia-gps-gabarit",
+   "retroviseur-casse",
+   "ecosse-voyage"
+  ],
+  "sources": [
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://theorytest.org.uk/hwc/highway-code/rule-155.html",
+    "titre": "Code de la route britannique, règle 155 : route à une voie",
+    "langue": "en"
+   },
+   {
+    "url": "https://theorytest.org.uk/hwc/highway-code/rule-156.html",
+    "titre": "Code de la route britannique, règle 156 : aires de croisement",
+    "langue": "en"
+   },
+   {
+    "url": "https://motorhomefun.co.uk/forum/threads/tips-for-motorhome-trip-on-nc500.295090",
+    "titre": "Forum MotorhomeFun : conseils pour les petites routes d'Écosse",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "pont-bas",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Pont bas, tunnel, branches : est-ce que je passe ?",
+  "mots": [
+   "pont trop bas",
+   "hauteur limitée",
+   "j'ai touché le pont",
+   "lanterneau arraché",
+   "quelle est ma hauteur",
+   "panneau hauteur",
+   "3 mètres",
+   "branches basses",
+   "porche",
+   "auvent de station",
+   "climatisation de toit"
+  ],
+  "reponse": "Vous ne passez que si votre hauteur réelle, avec tout ce qui dépasse, est plus petite que le chiffre du panneau. Mesurez-la une fois pour toutes et affichez-la devant vous.",
+  "verifier": [
+   {
+    "quoi": "Votre hauteur réelle",
+    "comment": "Véhicule chargé, sol plat : mesurez le point le plus haut (antenne, climatisation, lanterneau, panneau solaire).",
+    "si": "Ajoutez 10 cm et notez ce chiffre."
+   },
+   {
+    "quoi": "Le panneau",
+    "comment": "Rond rouge avec un chiffre entre deux flèches.",
+    "si": "Plus petit que votre chiffre : demi-tour, sans discuter."
+   },
+   {
+    "quoi": "Pas de panneau",
+    "comment": "En France, un passage sans panneau fait normalement 4,30 m ou plus.",
+    "si": "À l'étranger, sous un porche ou sur un chemin privé, rien ne le garantit : allez voir à pied."
+   }
+  ],
+  "etapes": [
+   "Doute devant un pont : arrêtez-vous avant, feux de détresse, faites descendre quelqu'un.",
+   "Pont en arc : passez au milieu si la route est libre, car les bords sont plus bas.",
+   "Vous avez touché : arrêtez-vous, regardez le toit, couvrez toute ouverture et passez à l'atelier. L'eau entre par une fissure fine."
+  ],
+  "solutions": [
+   {
+    "nom": "Étiquette de hauteur au tableau de bord",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "GPS réglé sur votre hauteur",
+    "pour": "Plus de 2,70 m de haut",
+    "plus": "Évite la plupart des ponts",
+    "moins": "À vérifier avec les panneaux",
+    "budget": "390 à 850 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Contrôle d'étanchéité après un choc",
+    "pour": "Toit touché",
+    "plus": "Évite une infiltration cachée",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Fourgon : environ 2,25 à 2,75 m. Profilé : autour de 2,80 m. Capucine et intégral : 3 m et plus.",
+   "Aucune hauteur maximale n'est fixée par la loi française : c'est au conducteur de savoir s'il passe."
+  ],
+  "attention": "Ne comptez jamais sur la marge cachée d'un panneau : route refaite, neige tassée ou véhicule qui rebondit la mangent.",
+  "astuce": "",
+  "voir": [
+   "grande-hauteur",
+   "barre-hauteur",
+   "multimedia-gps-gabarit",
+   "station-trop-basse"
+  ],
+  "sources": [
+   {
+    "url": "https://www.pincamp.de/magazin/ratgeber/wohnmobil-camper-van/wohnmobil-hoehe-wie-hoch-sollte-mein-campingfahrzeug-sein",
+    "titre": "Pincamp : hauteur des camping-cars",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE48432.pdf",
+    "titre": "Réponse ministérielle : hauteur des véhicules et signalisation des passages bas",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.cetu.developpement-durable.gouv.fr/IMG/pdf/note_info_18_hdef-2.pdf",
+    "titre": "Centre d'études des tunnels : hauteur des véhicules et panneaux",
+    "langue": "fr"
+   },
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
  }
 ]
