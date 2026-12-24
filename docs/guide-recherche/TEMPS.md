@@ -4,3 +4,4 @@
 - 19 h 33 : reprise
 - Les 2 heures de recherche réelle sont atteintes à 20 h 50 UTC (21 h 50 à Paris). Aucun développement avant.
 - 20:08 UTC : contrôle des langues. Allemand, italien, anglais, nordique solides ; néerlandais, espagnol et arabe trop maigres : deux recherches de plus lancées. Développement au plus tôt à 20:50 UTC et une fois ces recherches livrées.
+- 20:15 UTC : 2 328 adresses citées retestées une par une avec une identité honnête : 98 % répondent ; 9 sites qui refusent retirés des fiches (il reste toujours au moins une source).
