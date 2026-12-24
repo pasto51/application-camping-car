@@ -9,6 +9,7 @@
   ],
   "type": "projet",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "h_bat",
   "solutions_vues": [
    "comparer poids, façon de recharger et prix",
@@ -34,6 +35,7 @@
   ],
   "type": "projet",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "h_lith",
   "solutions_vues": [
    "chargeur, régulateur et booster compatibles lithium",
@@ -60,11 +62,9 @@
   ],
   "type": "panne",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "p_booster",
-  "solutions_vues": [
-   "booster de charge (DC-DC) entre l'alternateur et la batterie",
-   "réglage par un professionnel"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 128489,
   "sources": [
@@ -84,6 +84,7 @@
   ],
   "type": "panne",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": "batdrain",
   "solutions_vues": [
    "chercher un appareil resté allumé",
@@ -112,6 +113,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 4,
+  "frequence_vues": 5,
   "deja": "h_bat",
   "solutions_vues": [
    "mesurer la tension au repos, moteur et chargeur coupés",
@@ -138,11 +140,9 @@
   ],
   "type": "savoir-faire",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": "h_bat",
-  "solutions_vues": [
-   "même technologie, sinon régler le chargeur",
-   "repérer les fils avant de débrancher"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 81490,
   "sources": [
@@ -161,12 +161,9 @@
   ],
   "type": "panne",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "nocharge",
-  "solutions_vues": [
-   "repérer son type d'alternateur",
-   "booster de charge",
-   "vérifier les fusibles"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 111030,
   "sources": [
@@ -186,6 +183,7 @@
   ],
   "type": "projet",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "p_autonomie",
   "solutions_vues": [
    "choisir la puissance d'après sa consommation",
@@ -199,7 +197,8 @@
    "https://www.youtube.com/watch?v=RUcGgs5V6S0",
    "https://www.youtube.com/watch?v=_F_R_KauCTM",
    "https://www.youtube.com/watch?v=yEXOu1VTmJw",
-   "https://blog.ypocamp.fr/quel-panneau-solaire-choisir-pour-mon-camping-car"
+   "https://blog.ypocamp.fr/quel-panneau-solaire-choisir-pour-mon-camping-car",
+   "https://www.wikicampers.fr/blog/investir-dans-un-panneau-solaire-camping-car"
   ]
  },
  {
@@ -212,11 +211,9 @@
   ],
   "type": "savoir-faire",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": null,
-  "solutions_vues": [
-   "collage et passe-câble étanche",
-   "pose par l'atelier si on ne veut pas toucher au toit"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 126506,
   "sources": [
@@ -235,6 +232,7 @@
   ],
   "type": "panne",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": "h_solaire",
   "solutions_vues": [
    "nettoyer et regarder l'état du panneau, chercher une ombre",
@@ -262,11 +260,9 @@
   ],
   "type": "projet",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": "h_solaire",
-  "solutions_vues": [
-   "MPPT pour mieux tirer parti du panneau",
-   "régulateur adapté au type de batterie"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 184760,
   "sources": [
@@ -285,12 +281,9 @@
   ],
   "type": "projet",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "p_booster",
-  "solutions_vues": [
-   "utile avec du lithium ou un moteur récent",
-   "vérifier la compatibilité avec le bloc électrique d'origine",
-   "pose par un professionnel"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 151506,
   "sources": [
@@ -310,6 +303,7 @@
   ],
   "type": "manque",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": "p_appareils",
   "solutions_vues": [
    "choisir la puissance d'après l'appareil",
@@ -337,12 +331,9 @@
   ],
   "type": "projet",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": null,
-  "solutions_vues": [
-   "station portable si on ne veut rien installer",
-   "installation fixe si on part souvent",
-   "lire la capacité en Wh, pas seulement la puissance"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 229838,
   "sources": [
@@ -362,11 +353,9 @@
   ],
   "type": "savoir-faire",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": "p_autonomie",
-  "solutions_vues": [
-   "additionner la consommation de chaque appareil sur 24 h",
-   "mesurer avec un moniteur de batterie"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 34405,
   "sources": [
@@ -386,6 +375,7 @@
   ],
   "type": "panne",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": "no12v",
   "solutions_vues": [
    "coupe-batterie resté coupé",
@@ -413,11 +403,9 @@
   ],
   "type": "savoir-faire",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": null,
-  "solutions_vues": [
-   "distinguer batterie moteur et batterie cellule",
-   "schéma simple de l'installation"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 210427,
   "sources": [
@@ -437,11 +425,9 @@
   ],
   "type": "savoir-faire",
   "frequence": 1,
+  "frequence_vues": 1,
   "deja": "p_tableau",
-  "solutions_vues": [
-   "reconnaître les touches : pompe, 12 V, niveaux, batteries",
-   "notice du fabricant"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 9048,
   "sources": [
@@ -461,6 +447,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": "x_prise_borne",
   "solutions_vues": [
    "câble et prise de camping aux normes, déroulé en entier",
@@ -486,13 +473,9 @@
   ],
   "type": "manque",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "p_recharge",
-  "solutions_vues": [
-   "convertisseur",
-   "chargeur direct 12 V",
-   "station d'énergie",
-   "solaire"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 91359,
   "sources": [
@@ -512,6 +495,7 @@
   ],
   "type": "manque",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": "p_appareils",
   "solutions_vues": [
    "convertisseur et batterie dimensionnés",
@@ -538,11 +522,9 @@
   ],
   "type": "projet",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": "g_efoy",
-  "solutions_vues": [
-   "utile l'hiver sans soleil",
-   "comparer au solaire et au booster"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 19903,
   "sources": [
@@ -560,11 +542,9 @@
   ],
   "type": "projet",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": "p_autonomie",
-  "solutions_vues": [
-   "deux batteries identiques",
-   "ou une seule lithium à la place"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 22142,
   "sources": [
@@ -583,6 +563,7 @@
   ],
   "type": "panne",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": "h_pompe",
   "solutions_vues": [
    "réservoir vide ou jauge fausse",
@@ -610,13 +591,9 @@
   ],
   "type": "panne",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": "h_pompe",
-  "solutions_vues": [
-   "régler le pressostat",
-   "vase d'expansion",
-   "chercher une fuite",
-   "pompe silencieuse"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 88741,
   "sources": [
@@ -636,11 +613,9 @@
   ],
   "type": "savoir-faire",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": null,
-  "solutions_vues": [
-   "ne pas confondre l'eau potable et le rinçage des toilettes",
-   "tuyau alimentaire réservé à l'eau propre"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 102510,
   "sources": [
@@ -660,6 +635,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "taste",
   "solutions_vues": [
    "vidange complète",
@@ -685,11 +661,9 @@
   ],
   "type": "panne",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": "nohotwater",
-  "solutions_vues": [
-   "détartrant prévu pour circuit de camping-car",
-   "rinçage complet"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 217583,
   "sources": [
@@ -707,6 +681,7 @@
   ],
   "type": "manque",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "p_eaupotable",
   "solutions_vues": [
    "filtre sur le circuit ou au remplissage",
@@ -733,6 +708,7 @@
   ],
   "type": "manque",
   "frequence": 3,
+  "frequence_vues": 4,
   "deja": "p_eau",
   "solutions_vues": [
    "douchette économe",
@@ -759,12 +735,9 @@
   ],
   "type": "vie",
   "frequence": 2,
+  "frequence_vues": 4,
   "deja": null,
-  "solutions_vues": [
-   "bornes hors gel",
-   "campings ouverts à l'année",
-   "garder une réserve à l'intérieur"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 122696,
   "sources": [
@@ -783,12 +756,9 @@
   ],
   "type": "panne",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "p_bacdouche",
-  "solutions_vues": [
-   "kit de réparation pour bac en plastique",
-   "renfort dessous",
-   "remplacement par l'atelier"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 144718,
   "sources": [
@@ -807,12 +777,9 @@
   ],
   "type": "panne",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "p_fuite",
-  "solutions_vues": [
-   "vérifier d'abord que ce n'est pas de la condensation",
-   "resserrer ou changer un raccord",
-   "réparer le réservoir"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 91120,
   "sources": [
@@ -832,11 +799,9 @@
   ],
   "type": "panne",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "p_robinet",
-  "solutions_vues": [
-   "remplacer le microrupteur ou le mitigeur",
-   "modèle prévu pour le 12 V"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 91120,
   "sources": [
@@ -856,6 +821,7 @@
   ],
   "type": "panne",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": "evier",
   "solutions_vues": [
    "nettoyer le réservoir d'eaux grises avec un produit spécial",
@@ -882,6 +848,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "c_tank_vidange",
   "solutions_vues": [
    "seulement sur une aire de vidange",
@@ -908,6 +875,7 @@
   ],
   "type": "panne",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "c_tank_gel",
   "solutions_vues": [
    "tout vidanger si on ne chauffe pas",
@@ -936,11 +904,9 @@
   ],
   "type": "panne",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": "c_tank_niveau",
-  "solutions_vues": [
-   "nettoyer les sondes",
-   "poser une nouvelle jauge"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 20475,
   "sources": [
@@ -959,6 +925,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": "h_wc",
   "solutions_vues": [
    "gants, bouton d'aération, ouverture douce",
@@ -985,12 +952,9 @@
   ],
   "type": "panne",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "h_wc",
-  "solutions_vues": [
-   "bonne dose de produit",
-   "ventilation de cassette",
-   "joint à nettoyer ou à changer"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 97990,
   "sources": [
@@ -1010,6 +974,7 @@
   ],
   "type": "panne",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "h_wc",
   "solutions_vues": [
    "nettoyer et graisser le joint avec un produit adapté",
@@ -1036,12 +1001,9 @@
   ],
   "type": "panne",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "h_wc",
-  "solutions_vues": [
-   "réservoir d'eau vide",
-   "nettoyer le petit filtre d'arrivée",
-   "remplacer l'électrovanne ou la pompe"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 122886,
   "sources": [
@@ -1061,6 +1023,7 @@
   ],
   "type": "projet",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": "p_wcseches",
   "solutions_vues": [
    "toilettes à séparation",
@@ -1087,12 +1050,9 @@
   ],
   "type": "savoir-faire",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "gasodor",
-  "solutions_vues": [
-   "fermer la bouteille en roulant, sauf détendeur de sécurité",
-   "contrôle régulier par un professionnel",
-   "détecteur"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 94050,
   "sources": [
@@ -1111,11 +1071,9 @@
   ],
   "type": "savoir-faire",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": "h_gaz",
-  "solutions_vues": [
-   "fermer le robinet, changer le joint si besoin",
-   "contrôler l'étanchéité avec un détecteur de fuite en bombe"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 37106,
   "sources": [
@@ -1134,6 +1092,7 @@
   ],
   "type": "manque",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "p_gaz",
   "solutions_vues": [
    "appareil à ultrasons qui montre le niveau",
@@ -1161,6 +1120,7 @@
   ],
   "type": "projet",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "p_pleingpl",
   "solutions_vues": [
    "rentable si on consomme beaucoup de gaz",
@@ -1187,12 +1147,9 @@
   ],
   "type": "panne",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": "nogas",
-  "solutions_vues": [
-   "propane plutôt que butane quand il gèle",
-   "filtre à gaz",
-   "détendeur à faire remplacer"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 21839,
   "sources": [
@@ -1210,6 +1167,7 @@
   ],
   "type": "manque",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": "p_gazetranger",
   "solutions_vues": [
    "kit d'adaptateurs européens",
@@ -1234,11 +1192,9 @@
   ],
   "type": "savoir-faire",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": null,
-  "solutions_vues": [
-   "lire la date marquée sur le tuyau",
-   "remplacement par l'atelier"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 15821,
   "sources": [
@@ -1257,12 +1213,9 @@
   ],
   "type": "panne",
   "frequence": 3,
+  "frequence_vues": 5,
   "deja": "plaque",
-  "solutions_vues": [
-   "garder le bouton appuyé plus longtemps",
-   "brûleur mal posé ou sale",
-   "capteur de flamme à faire changer"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 200067,
   "sources": [
@@ -1281,11 +1234,9 @@
   ],
   "type": "manque",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
-  "solutions_vues": [
-   "four à poser sur la plaque",
-   "petit four électrique au camping"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 57700,
   "sources": [
@@ -1304,11 +1255,9 @@
   ],
   "type": "vie",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": null,
-  "solutions_vues": [
-   "recettes en une seule casserole",
-   "préparer avant de partir"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 26466,
   "sources": [
@@ -1327,12 +1276,9 @@
   ],
   "type": "projet",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": "p_dehors",
-  "solutions_vues": [
-   "petit modèle à gaz",
-   "prise de gaz extérieure",
-   "regarder ce que le camping autorise"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 19667,
   "sources": [
@@ -1351,11 +1297,9 @@
   ],
   "type": "projet",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": "p_induction",
-  "solutions_vues": [
-   "grosse batterie lithium et convertisseur puissant",
-   "garder une solution de secours"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 30724,
   "sources": [
@@ -1375,6 +1319,7 @@
   ],
   "type": "panne",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": "h_frigo",
   "solutions_vues": [
    "vérifier la source choisie : gaz, 12 V ou 230 V",
@@ -1404,6 +1349,7 @@
   ],
   "type": "panne",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": "p_frigochaud",
   "solutions_vues": [
    "ventilateur derrière les grilles",
@@ -1430,6 +1376,7 @@
   ],
   "type": "projet",
   "frequence": 4,
+  "frequence_vues": 3,
   "deja": null,
   "solutions_vues": [
    "compression : seulement électrique, prend moins de place",
@@ -1455,6 +1402,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": null,
   "solutions_vues": [
    "12 V en roulant, 230 V branché, gaz à l'arrêt"
@@ -1479,10 +1427,9 @@
   ],
   "type": "projet",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": "p_glaciere",
-  "solutions_vues": [
-   "glacière à compresseur plutôt que thermoélectrique"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 74580,
   "sources": [
@@ -1501,6 +1448,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": "g_truma",
   "solutions_vues": [
    "choisir l'énergie : gaz, électricité ou les deux",
@@ -1527,6 +1475,7 @@
   ],
   "type": "panne",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": "h_trumacodes",
   "solutions_vues": [
    "remettre à zéro",
@@ -1553,11 +1502,9 @@
   ],
   "type": "panne",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": "c_tank_gel",
-  "solutions_vues": [
-   "c'est la sécurité antigel : chauffer d'abord, puis refermer la vanne",
-   "ne pas forcer le bouton"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 49025,
   "sources": [
@@ -1576,6 +1523,7 @@
   ],
   "type": "panne",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "nohotwater",
   "solutions_vues": [
    "gaz fermé ou bouteille vide",
@@ -1603,12 +1551,9 @@
   ],
   "type": "projet",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": null,
-  "solutions_vues": [
-   "gazole : pas de bouteille à porter",
-   "gaz : eau chaude dans le même appareil",
-   "pose par un professionnel"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 103580,
   "sources": [
@@ -1628,12 +1573,9 @@
   ],
   "type": "projet",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "g_web",
-  "solutions_vues": [
-   "modèle de marque avec réparateur",
-   "pose par un professionnel",
-   "détecteur de monoxyde de carbone"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 177709,
   "sources": [
@@ -1653,12 +1595,9 @@
   ],
   "type": "panne",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": "g_web",
-  "solutions_vues": [
-   "code d'erreur à lire",
-   "faire nettoyer la chambre de combustion",
-   "atelier"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 36178,
   "sources": [
@@ -1678,11 +1617,9 @@
   ],
   "type": "savoir-faire",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": "p_alde",
-  "solutions_vues": [
-   "notice du fabricant",
-   "liquide à faire changer par l'atelier"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 24722,
   "sources": [
@@ -1701,11 +1638,9 @@
   ],
   "type": "projet",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": "p_appoint",
-  "solutions_vues": [
-   "oui sur une borne assez puissante",
-   "sur batterie, cela ne tient pas longtemps"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 71579,
   "sources": [
@@ -1724,12 +1659,9 @@
   ],
   "type": "manque",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": null,
-  "solutions_vues": [
-   "chauffe-eau électrique",
-   "douche portable",
-   "chauffe-eau relié au moteur, posé par un professionnel"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 94957,
   "sources": [
@@ -1749,6 +1681,7 @@
   ],
   "type": "manque",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": "p_froid",
   "solutions_vues": [
    "volets isolants extérieurs sur la cabine",
@@ -1778,6 +1711,7 @@
   ],
   "type": "panne",
   "frequence": 3,
+  "frequence_vues": 2,
   "deja": "humid",
   "solutions_vues": [
    "aérer un peu, même en hiver",
@@ -1805,6 +1739,7 @@
   ],
   "type": "projet",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": "p_froid",
   "solutions_vues": [
    "protéger les réservoirs du gel",
@@ -1832,6 +1767,7 @@
   ],
   "type": "manque",
   "frequence": 4,
+  "frequence_vues": 2,
   "deja": "p_chaleur",
   "solutions_vues": [
    "se garer à l'ombre, sortir le store",
@@ -1860,6 +1796,7 @@
   ],
   "type": "projet",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "h_clim",
   "solutions_vues": [
    "climatisation de toit, de coffre ou portable",
@@ -1872,7 +1809,8 @@
    "https://www.youtube.com/watch?v=hWN4xbXELw4",
    "https://www.youtube.com/watch?v=5f66MahH1wY",
    "https://www.youtube.com/watch?v=aaFXsndMJ4k",
-   "https://blog.ypocamp.fr/climatisation-camping-car-cabine-ventilateur"
+   "https://blog.ypocamp.fr/climatisation-camping-car-cabine-ventilateur",
+   "https://blog.ypocamp.fr/aide-choix-climatisation-camping-car"
   ]
  },
  {
@@ -1885,12 +1823,9 @@
   ],
   "type": "projet",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": null,
-  "solutions_vues": [
-   "climatiseur 12 V",
-   "grosse batterie lithium ou station d'énergie",
-   "accepter peu d'heures d'autonomie"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 144216,
   "sources": [
@@ -1909,6 +1844,7 @@
   ],
   "type": "panne",
   "frequence": 5,
+  "frequence_vues": 3,
   "deja": "h_eau",
   "solutions_vues": [
    "contrôle d'humidité chaque année",
@@ -1937,12 +1873,9 @@
   ],
   "type": "savoir-faire",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": "h_eau",
-  "solutions_vues": [
-   "mastic d'étanchéité prévu pour véhicules de loisirs",
-   "retirer l'ancien joint avant",
-   "atelier pour garder la garantie étanchéité"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 311687,
   "sources": [
@@ -1962,6 +1895,7 @@
   ],
   "type": "panne",
   "frequence": 4,
+  "frequence_vues": 5,
   "deja": "lant",
   "solutions_vues": [
    "remplacer le lanterneau et refaire son joint",
@@ -1987,12 +1921,9 @@
   ],
   "type": "panne",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": "p_baie",
-  "solutions_vues": [
-   "produit à polir pour vitre acrylique",
-   "changer le compas",
-   "remplacer la baie ou son joint"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 191170,
   "sources": [
@@ -2012,6 +1943,7 @@
   ],
   "type": "panne",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "p_storeplisse",
   "solutions_vues": [
    "retendre le ressort",
@@ -2039,12 +1971,9 @@
   ],
   "type": "panne",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": "p_porte",
-  "solutions_vues": [
-   "débloquer sans forcer",
-   "changer la serrure ou le barillet",
-   "renforcer les charnières"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 43760,
   "sources": [
@@ -2064,11 +1993,9 @@
   ],
   "type": "panne",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": "bedlift",
-  "solutions_vues": [
-   "remise en route manuelle ou réglage",
-   "rien sur le lit ni dessous"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 67698,
   "sources": [
@@ -2088,12 +2015,9 @@
   ],
   "type": "vie",
   "frequence": 2,
+  "frequence_vues": 1,
   "deja": "p_bruits",
-  "solutions_vues": [
-   "caler la vaisselle",
-   "revisser et amortir les meubles",
-   "joints à changer"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 9352,
   "sources": [
@@ -2111,12 +2035,9 @@
   ],
   "type": "manque",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "p_rangement",
-  "solutions_vues": [
-   "bacs et boîtes de même taille",
-   "étagères ou filets",
-   "trier et alléger"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 116566,
   "sources": [
@@ -2136,12 +2057,9 @@
   ],
   "type": "panne",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": "p_carrosserie",
-  "solutions_vues": [
-   "kit de réparation pour polyester",
-   "remplacement de la paroi par l'atelier",
-   "étancher tout de suite"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 56959,
   "sources": [
@@ -2161,6 +2079,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
   "solutions_vues": [
    "faire sécher la toile avant de fermer",
@@ -2184,6 +2103,7 @@
   ],
   "type": "panne",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": "p_adblue",
   "solutions_vues": [
    "faire l'appoint avec un produit neuf",
@@ -2210,11 +2130,9 @@
   ],
   "type": "panne",
   "frequence": 4,
+  "frequence_vues": 5,
   "deja": "p_modedegrade",
-  "solutions_vues": [
-   "orange : rouler doucement jusqu'à l'atelier ; rouge : s'arrêter",
-   "lecture du défaut"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 1409745,
   "sources": [
@@ -2234,18 +2152,21 @@
   ],
   "type": "panne",
   "frequence": 4,
+  "frequence_vues": 5,
   "deja": "start",
   "solutions_vues": [
    "booster de démarrage ou câbles",
    "maintenir la charge à l'arrêt",
    "batterie à changer"
   ],
-  "confiance": "faible",
+  "confiance": "moyenne",
   "vues_max": 1084134,
   "sources": [
    "https://www.youtube.com/watch?v=BBhXM_6hjlI",
    "https://www.youtube.com/watch?v=MUIh3vISLu0",
-   "https://www.youtube.com/watch?v=_PzyDR9jvjs"
+   "https://www.youtube.com/watch?v=_PzyDR9jvjs",
+   "https://www.wikicampers.fr/blog/demarrer-un-camping-car",
+   "https://www.camping-car.com/actualites/toute-l-actualite/25259-vos-pires-souvenirs-en-camping-car/"
   ]
  },
  {
@@ -2258,11 +2179,12 @@
   ],
   "type": "savoir-faire",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "tyres",
   "solutions_vues": [
    "pression selon l'étiquette du véhicule",
    "pneus CP faits pour le camping-car",
-   "valves métalliques au-delà de 4,5 bars",
+   "valves rigides : les valves en caoutchouc plafonnent vers 4,5 bars",
    "surveillance de pression"
   ],
   "confiance": "moyenne",
@@ -2286,6 +2208,7 @@
   ],
   "type": "panne",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": "p_crevaison",
   "solutions_vues": [
    "se mettre en sécurité",
@@ -2312,12 +2235,9 @@
   ],
   "type": "manque",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "p_balan",
-  "solutions_vues": [
-   "coussins d'air à l'arrière",
-   "répartir et alléger le chargement",
-   "pose par l'atelier"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 131903,
   "sources": [
@@ -2337,6 +2257,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": null,
   "solutions_vues": [
    "suivre le carnet du constructeur",
@@ -2349,7 +2270,8 @@
    "https://www.youtube.com/watch?v=mJFupsOTPbM",
    "https://www.youtube.com/watch?v=h9gfH8OeaEg",
    "https://www.youtube.com/watch?v=iOlYzSpYJOs",
-   "https://blog.ypocamp.fr/combien-coute-un-camping-car-a-lannee-calcul-complet-2026"
+   "https://blog.ypocamp.fr/combien-coute-un-camping-car-a-lannee-calcul-complet-2026",
+   "https://blog.ypocamp.fr/entretien/vidange-huile-moteur"
   ]
  },
  {
@@ -2362,11 +2284,9 @@
   ],
   "type": "savoir-faire",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
-  "solutions_vues": [
-   "vérifier l'écoulement d'eau près du pare-brise",
-   "demander l'historique d'entretien"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 54479,
   "sources": [
@@ -2386,12 +2306,9 @@
   ],
   "type": "panne",
   "frequence": 2,
+  "frequence_vues": 5,
   "deja": "p_coulissante",
-  "solutions_vues": [
-   "nettoyer et graisser le rail",
-   "changer les roulettes",
-   "réglage à l'atelier"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 213454,
   "sources": [
@@ -2410,6 +2327,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "p_manoeuvre",
   "solutions_vues": [
    "doubler les distances de sécurité",
@@ -2438,6 +2356,7 @@
   ],
   "type": "panne",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": "x_descente",
   "solutions_vues": [
    "rétrograder avant la descente",
@@ -2462,6 +2381,7 @@
   ],
   "type": "admin",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "x_neige",
   "solutions_vues": [
    "équipement demandé du 1er novembre au 31 mars dans certaines communes de montagne",
@@ -2487,6 +2407,7 @@
   ],
   "type": "panne",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": "x_patine",
   "solutions_vues": [
    "plaques de désenlisement",
@@ -2511,17 +2432,19 @@
   ],
   "type": "vie",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": null,
   "solutions_vues": [
    "s'abriter",
    "rentrer le store",
    "ne pas rouler en alerte"
   ],
-  "confiance": "faible",
+  "confiance": "moyenne",
   "vues_max": 115751,
   "sources": [
    "https://www.youtube.com/watch?v=N9YD3gV7wFA",
-   "https://www.youtube.com/watch?v=XbCBUPAHJTM"
+   "https://www.youtube.com/watch?v=XbCBUPAHJTM",
+   "https://blog.ypocamp.fr/communaute/preparation-tempete-camping-car-van"
   ]
  },
  {
@@ -2534,11 +2457,9 @@
   ],
   "type": "admin",
   "frequence": 2,
+  "frequence_vues": 3,
   "deja": null,
-  "solutions_vues": [
-   "le tarif dépend de la hauteur et du poids",
-   "voie télépéage selon la hauteur"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 42337,
   "sources": [
@@ -2557,6 +2478,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "h_store",
   "solutions_vues": [
    "dérouler avec la manivelle, sortir vite les pieds",
@@ -2583,12 +2505,9 @@
   ],
   "type": "panne",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "h_store",
-  "solutions_vues": [
-   "réglage des bras",
-   "pièces d'origine ou nouvelle toile",
-   "atelier"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 105163,
   "sources": [
@@ -2606,18 +2525,20 @@
   ],
   "type": "projet",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": "h_portevelos",
   "solutions_vues": [
    "vérifier le poids permis, surtout pour les vélos électriques",
    "sur paroi, sur attelage ou dans la soute"
   ],
-  "confiance": "faible",
+  "confiance": "moyenne",
   "vues_max": 58867,
   "sources": [
    "https://www.youtube.com/watch?v=PItIGW3SPgM",
    "https://www.youtube.com/watch?v=F9fNU5eZz4o",
    "https://www.youtube.com/watch?v=njr1sAz-dII",
-   "https://www.youtube.com/watch?v=z8GsEBWvZiE"
+   "https://www.youtube.com/watch?v=z8GsEBWvZiE",
+   "https://blog.ypocamp.fr/quel-porte-velo-choisir-pour-mon-camping-car"
   ]
  },
  {
@@ -2630,6 +2551,7 @@
   ],
   "type": "projet",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": "p_scooter",
   "solutions_vues": [
    "porte-moto, remorque ou soute",
@@ -2656,11 +2578,9 @@
   ],
   "type": "projet",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": null,
-  "solutions_vues": [
-   "lire la carte grise",
-   "pose par un professionnel"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 35885,
   "sources": [
@@ -2679,12 +2599,9 @@
   ],
   "type": "panne",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": "step",
-  "solutions_vues": [
-   "nettoyer et graisser",
-   "fusible et contact de porte",
-   "moteur à changer"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 29571,
   "sources": [
@@ -2704,17 +2621,19 @@
   ],
   "type": "projet",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": "p_ombre",
   "solutions_vues": [
    "auvent gonflable plus rapide à monter",
    "store ou toile légère si on bouge tous les jours"
   ],
-  "confiance": "faible",
+  "confiance": "moyenne",
   "vues_max": 52023,
   "sources": [
    "https://www.youtube.com/watch?v=O_QuMsDkNbI",
    "https://www.youtube.com/watch?v=F2iRsFVOpOU",
-   "https://www.youtube.com/watch?v=Yd5qdsh8APs"
+   "https://www.youtube.com/watch?v=Yd5qdsh8APs",
+   "https://blog.ypocamp.fr/store-auvent-pour-mon-camping-car-que-choisir"
   ]
  },
  {
@@ -2727,6 +2646,7 @@
   ],
   "type": "manque",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": "p_niveau",
   "solutions_vues": [
    "cales de niveau",
@@ -2753,6 +2673,7 @@
   ],
   "type": "projet",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": "p_tele",
   "solutions_vues": [
    "TNT en France, satellite à l'étranger",
@@ -2779,6 +2700,7 @@
   ],
   "type": "panne",
   "frequence": 3,
+  "frequence_vues": 2,
   "deja": "e_man_pointage",
   "solutions_vues": [
    "se garer sans arbre ni immeuble devant",
@@ -2806,6 +2728,7 @@
   ],
   "type": "manque",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "p_internet",
   "solutions_vues": [
    "partage de connexion du téléphone",
@@ -2832,12 +2755,9 @@
   ],
   "type": "projet",
   "frequence": 3,
+  "frequence_vues": 2,
   "deja": "p_starlink",
-  "solutions_vues": [
-   "utile hors réseau mobile",
-   "alimentation 12 V",
-   "il faut un ciel dégagé"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 14770,
   "sources": [
@@ -2856,11 +2776,9 @@
   ],
   "type": "vie",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
-  "solutions_vues": [
-   "carte eSIM du pays",
-   "couper les données hors Union européenne"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 62347,
   "sources": [
@@ -2879,10 +2797,9 @@
   ],
   "type": "manque",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": "p_gps",
-  "solutions_vues": [
-   "GPS ou application où l'on entre les dimensions du véhicule"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 57975,
   "sources": [
@@ -2900,11 +2817,9 @@
   ],
   "type": "projet",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "p_manoeuvre",
-  "solutions_vues": [
-   "avec ou sans fil",
-   "sur le feu stop pour un fourgon"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 91666,
   "sources": [
@@ -2923,11 +2838,9 @@
   ],
   "type": "projet",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": "p_carplay",
-  "solutions_vues": [
-   "poste adapté au tableau de bord",
-   "écran à poser"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 46480,
   "sources": [
@@ -2946,11 +2859,9 @@
   ],
   "type": "savoir-faire",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
-  "solutions_vues": [
-   "application d'aires et de lieux, de carburant, de météo",
-   "regarder les avis récents"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 70979,
   "sources": [
@@ -2970,6 +2881,7 @@
   ],
   "type": "manque",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": "p_vol",
   "solutions_vues": [
    "antivol de portes de cabine",
@@ -3001,6 +2913,7 @@
   ],
   "type": "manque",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": "p_vol",
   "solutions_vues": [
    "traceur GPS avec ou sans abonnement"
@@ -3025,11 +2938,9 @@
   ],
   "type": "vie",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": null,
-  "solutions_vues": [
-   "sujet très discuté : à traiter avec des sources médicales",
-   "verrouiller, alarme, bien choisir son lieu"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 36850,
   "sources": [
@@ -3046,6 +2957,7 @@
   ],
   "type": "manque",
   "frequence": 3,
+  "frequence_vues": 2,
   "deja": "p_detecteur",
   "solutions_vues": [
    "détecteur de monoxyde de carbone",
@@ -3073,18 +2985,20 @@
   ],
   "type": "savoir-faire",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
   "solutions_vues": [
    "sortir d'abord tout le monde",
    "extincteur et couverture anti-feu à portée",
    "détecteur de fumée"
   ],
-  "confiance": "faible",
+  "confiance": "moyenne",
   "vues_max": 63454,
   "sources": [
    "https://www.youtube.com/watch?v=rxg9TqdXErU",
    "https://www.youtube.com/watch?v=kdln7ypkpnM",
-   "https://www.youtube.com/watch?v=6abtxyLAQBo"
+   "https://www.youtube.com/watch?v=6abtxyLAQBo",
+   "https://www.wikicampers.fr/blog/securite-camping-car"
   ]
  },
  {
@@ -3097,6 +3011,7 @@
   ],
   "type": "vie",
   "frequence": 4,
+  "frequence_vues": 5,
   "deja": null,
   "solutions_vues": [
    "aire ou camping surveillé",
@@ -3123,20 +3038,23 @@
   ],
   "type": "projet",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": null,
   "solutions_vues": [
    "passer par le ferry en Espagne",
    "papiers du véhicule et passage en douane",
-   "conseils de sécurité sur place"
+   "nuits en camping, en aire de station-service ou chez l'habitant"
   ],
-  "confiance": "faible",
+  "confiance": "moyenne",
   "vues_max": 250037,
   "sources": [
    "https://www.youtube.com/watch?v=JfARl1eDu5o",
    "https://www.youtube.com/watch?v=-L1vl1P9e0Y",
    "https://www.youtube.com/watch?v=Q9_2BM7FIOs",
    "https://www.youtube.com/watch?v=gYB1fM6rdjU",
-   "https://www.youtube.com/watch?v=rbpnUzh7FPI"
+   "https://www.youtube.com/watch?v=rbpnUzh7FPI",
+   "https://blog.ypocamp.fr/destination/afrique/reglementation-routiere-maroc",
+   "https://www.wikicampers.fr/blog/ferry-et-camping-car"
   ]
  },
  {
@@ -3149,11 +3067,9 @@
   ],
   "type": "projet",
   "frequence": 4,
+  "frequence_vues": 3,
   "deja": null,
-  "solutions_vues": [
-   "budget, péages et ferries à prévoir",
-   "en hiver : pneus et protection contre le gel"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 70431,
   "sources": [
@@ -3173,20 +3089,22 @@
   ],
   "type": "projet",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
   "solutions_vues": [
    "distinguer stationner et camper",
    "campings et aires l'hiver",
    "règles à vérifier avant de partir"
   ],
-  "confiance": "faible",
+  "confiance": "moyenne",
   "vues_max": 72462,
   "sources": [
    "https://www.youtube.com/watch?v=IER7FpXcfxk",
    "https://www.youtube.com/watch?v=wM2U4qVVOo8",
    "https://www.youtube.com/watch?v=PLqatF5oy3E",
    "https://www.youtube.com/watch?v=JZMsuuYRyB0",
-   "https://www.youtube.com/watch?v=gyt-vKcvrV0"
+   "https://www.youtube.com/watch?v=gyt-vKcvrV0",
+   "https://blog.ypocamp.fr/voyage-en-camping-car-en-espagne-les-regles-a-connaitre"
   ]
  },
  {
@@ -3199,11 +3117,9 @@
   ],
   "type": "admin",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": null,
-  "solutions_vues": [
-   "se garer hors du centre et prendre un bus",
-   "repérer les panneaux de zone"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 26539,
   "sources": [
@@ -3223,11 +3139,9 @@
   ],
   "type": "projet",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": null,
-  "solutions_vues": [
-   "s'entraîner sur des petites routes",
-   "prévoir les barres de hauteur et le ferry"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 96762,
   "sources": [
@@ -3246,6 +3160,7 @@
   ],
   "type": "projet",
   "frequence": 3,
+  "frequence_vues": 4,
   "deja": null,
   "solutions_vues": [
    "campings plutôt que nuits sur les parkings",
@@ -3271,11 +3186,9 @@
   ],
   "type": "projet",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
-  "solutions_vues": [
-   "vérifier l'assurance et les papiers de chaque pays",
-   "préparer internet et l'argent"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 72271,
   "sources": [
@@ -3295,6 +3208,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": "x_ferry",
   "solutions_vues": [
    "réserver tôt en été",
@@ -3321,11 +3235,9 @@
   ],
   "type": "admin",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
-  "solutions_vues": [
-   "vignette jusqu'à 3,5 t, boîtier au-delà en Autriche",
-   "deux vignettes en Suisse si remorque"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 82682,
   "sources": [
@@ -3344,10 +3256,9 @@
   ],
   "type": "projet",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
-  "solutions_vues": [
-   "transport par bateau depuis un port d'Europe"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 42897,
   "sources": [
@@ -3365,6 +3276,7 @@
   ],
   "type": "projet",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
   "solutions_vues": [
    "aires et campings de montagne ouverts l'hiver",
@@ -3390,6 +3302,7 @@
   ],
   "type": "admin",
   "frequence": 5,
+  "frequence_vues": 4,
   "deja": null,
   "solutions_vues": [
    "se garer comme une voiture, rien dehors, sans cales",
@@ -3417,6 +3330,7 @@
   ],
   "type": "admin",
   "frequence": 3,
+  "frequence_vues": 4,
   "deja": null,
   "solutions_vues": [
    "demander l'arrêté à la mairie",
@@ -3442,11 +3356,9 @@
   ],
   "type": "admin",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
-  "solutions_vues": [
-   "interdit dans certains lieux protégés",
-   "demander au propriétaire"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 85527,
   "sources": [
@@ -3464,6 +3376,7 @@
   ],
   "type": "vie",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
   "solutions_vues": [
    "aires municipales gratuites",
@@ -3491,6 +3404,7 @@
   ],
   "type": "vie",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
   "solutions_vues": [
    "eau, électricité, vidange et barrière",
@@ -3516,11 +3430,9 @@
   ],
   "type": "savoir-faire",
   "frequence": 3,
+  "frequence_vues": 4,
   "deja": null,
-  "solutions_vues": [
-   "raccords de plusieurs tailles",
-   "monnaie, carte ou jeton"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 102510,
   "sources": [
@@ -3540,6 +3452,7 @@
   ],
   "type": "vie",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": null,
   "solutions_vues": [
    "carburant, nourriture, assurance, entretien",
@@ -3565,6 +3478,7 @@
   ],
   "type": "projet",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": null,
   "solutions_vues": [
    "louer et essayer avant de vendre sa maison",
@@ -3591,11 +3505,9 @@
   ],
   "type": "vie",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": null,
-  "solutions_vues": [
-   "louer d'abord",
-   "commencer par des petits voyages"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 421999,
   "sources": [
@@ -3618,6 +3530,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": null,
   "solutions_vues": [
    "faire une première sortie près de chez soi",
@@ -3631,7 +3544,8 @@
    "https://www.youtube.com/watch?v=29uZsYLvXuc",
    "https://www.youtube.com/watch?v=BfbmAyqh8K8",
    "https://www.youtube.com/watch?v=Cmw6pSEfdag",
-   "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/preparatifs/pannes-de-camping-car-et-depannage.php"
+   "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/preparatifs/pannes-de-camping-car-et-depannage.php",
+   "https://blog.ypocamp.fr/8-conseil-campingcariste-debutant-camping-car"
   ]
  },
  {
@@ -3644,11 +3558,9 @@
   ],
   "type": "savoir-faire",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": null,
-  "solutions_vues": [
-   "cales, tuyau, câble, produit de toilettes",
-   "peu de choses, à compléter ensuite"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 98896,
   "sources": [
@@ -3668,18 +3580,21 @@
   ],
   "type": "vie",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
   "solutions_vues": [
    "choisir des lieux habités ou des campings",
    "garder un téléphone chargé",
    "rejoindre des groupes"
   ],
-  "confiance": "faible",
+  "confiance": "moyenne",
   "vues_max": 88745,
   "sources": [
    "https://www.youtube.com/watch?v=Jt04JRjDG4g",
    "https://www.youtube.com/watch?v=zZvcH3VtCXE",
-   "https://www.youtube.com/watch?v=OvLvaLmMdyo"
+   "https://www.youtube.com/watch?v=OvLvaLmMdyo",
+   "https://blog.ypocamp.fr/communaute/temoignage-voyage-solo-femme",
+   "https://www.wikicampers.fr/blog/ou-dormir-en-securite-en-camping-car"
   ]
  },
  {
@@ -3692,6 +3607,7 @@
   ],
   "type": "vie",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
   "solutions_vues": [
    "laveries",
@@ -3718,6 +3634,7 @@
   ],
   "type": "vie",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": null,
   "solutions_vues": [
    "douche courte avec pommeau économe",
@@ -3744,12 +3661,9 @@
   ],
   "type": "manque",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": "p_lit",
-  "solutions_vues": [
-   "surmatelas",
-   "sous-matelas aéré contre l'humidité",
-   "se mettre à plat"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 14298,
   "sources": [
@@ -3769,12 +3683,9 @@
   ],
   "type": "manque",
   "frequence": 3,
+  "frequence_vues": 4,
   "deja": "p_moustiques",
-  "solutions_vues": [
-   "moustiquaires aux ouvertures",
-   "ventilateur",
-   "produit adapté de magasin"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 90126,
   "sources": [
@@ -3794,12 +3705,9 @@
   ],
   "type": "vie",
   "frequence": 2,
+  "frequence_vues": 4,
   "deja": "p_internet",
-  "solutions_vues": [
-   "connexion de secours",
-   "batterie suffisante",
-   "coin bureau"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 97154,
   "sources": [
@@ -3814,16 +3722,14 @@
   "probleme": "Des voisins se tiennent mal sur l'aire",
   "variantes": [
    "incivilités camping car",
-   "groupe électrogène voisin",
+   "voisins bruyants aire",
    "sans gêne"
   ],
   "type": "vie",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": null,
-  "solutions_vues": [
-   "parler calmement",
-   "changer de place"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 20041,
   "sources": [
@@ -3841,6 +3747,7 @@
   ],
   "type": "vie",
   "frequence": 4,
+  "frequence_vues": 5,
   "deja": null,
   "solutions_vues": [
    "étapes courtes choisies avec eux",
@@ -3867,11 +3774,9 @@
   ],
   "type": "admin",
   "frequence": 3,
+  "frequence_vues": 5,
   "deja": null,
-  "solutions_vues": [
-   "place face à la route avec ceinture trois points ou Isofix",
-   "vérifier la notice du siège"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 223842,
   "sources": [
@@ -3891,6 +3796,7 @@
   ],
   "type": "vie",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": "p_chien",
   "solutions_vues": [
    "l'attacher ou le mettre en caisse en roulant",
@@ -3917,6 +3823,7 @@
   ],
   "type": "vie",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
   "solutions_vues": [
    "l'habituer petit à petit",
@@ -3942,11 +3849,9 @@
   ],
   "type": "projet",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": null,
-  "solutions_vues": [
-   "véhicules adaptés",
-   "marchepied électrique, siège pivotant"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 34032,
   "sources": [
@@ -3965,6 +3870,7 @@
   ],
   "type": "projet",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": null,
   "solutions_vues": [
    "contrôle d'humidité récent",
@@ -3980,7 +3886,8 @@
    "https://www.youtube.com/watch?v=44SZUROMwR8",
    "https://www.youtube.com/watch?v=fA2DvAA4h5w",
    "https://www.wikicampers.fr/blog/points-a-verifier-achat-camping-car-occasion",
-   "https://www.wikicampers.fr/blog/litige-vente-camping-car"
+   "https://www.wikicampers.fr/blog/litige-vente-camping-car",
+   "https://blog.ypocamp.fr/achat/fourgon-van/attention-erreurs"
   ]
  },
  {
@@ -3993,11 +3900,13 @@
   ],
   "type": "admin",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": null,
   "solutions_vues": [
    "écrire au vendeur avec des preuves",
    "expert indépendant",
-   "infiltration : cause la plus fréquente"
+   "protection juridique de l'assurance",
+   "l'infiltration est citée comme le problème le plus fréquent"
   ],
   "confiance": "moyenne",
   "vues_max": 155914,
@@ -4018,18 +3927,21 @@
   ],
   "type": "projet",
   "frequence": 4,
+  "frequence_vues": 5,
   "deja": null,
   "solutions_vues": [
    "louer pour essayer",
    "partir de son usage : ville, hiver, famille"
   ],
-  "confiance": "faible",
+  "confiance": "moyenne",
   "vues_max": 199891,
   "sources": [
    "https://www.youtube.com/watch?v=_oYtNCKnYZM",
    "https://www.youtube.com/watch?v=oVEaW7ox5gk",
    "https://www.youtube.com/watch?v=SxsHZW263LA",
-   "https://www.youtube.com/watch?v=s3s4l_YGPpY"
+   "https://www.youtube.com/watch?v=s3s4l_YGPpY",
+   "https://www.wikicampers.fr/blog/fourgon-vs-camping-car-quel-vehicule-est-le-plus-confortable",
+   "https://blog.ypocamp.fr/achat/fourgon-van/amenagement-conseils"
   ]
  },
  {
@@ -4042,11 +3954,9 @@
   ],
   "type": "projet",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": null,
-  "solutions_vues": [
-   "contrôle d'humidité avant tout",
-   "garder de l'argent pour les réparations"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 315110,
   "sources": [
@@ -4067,6 +3977,7 @@
   ],
   "type": "admin",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "p_poids",
   "solutions_vues": [
    "se peser chargé, essieu par essieu",
@@ -4094,6 +4005,7 @@
   ],
   "type": "admin",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
   "solutions_vues": [
    "permis C1 au-delà de 3,5 t",
@@ -4119,6 +4031,7 @@
   ],
   "type": "admin",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
   "solutions_vues": [
    "permis B avec une remorque jusqu'à 750 kg",
@@ -4144,6 +4057,7 @@
   ],
   "type": "admin",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
   "solutions_vues": [
    "case S.1 de la carte grise",
@@ -4167,6 +4081,7 @@
   ],
   "type": "admin",
   "frequence": 3,
+  "frequence_vues": 1,
   "deja": null,
   "solutions_vues": [
    "commander la vignette sur le site officiel",
@@ -4191,6 +4106,7 @@
   ],
   "type": "admin",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": null,
   "solutions_vues": [
    "surcharge, stationnement, place assise, objets dehors",
@@ -4217,6 +4133,7 @@
   ],
   "type": "admin",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": null,
   "solutions_vues": [
    "adresse d'un proche",
@@ -4243,6 +4160,7 @@
   ],
   "type": "admin",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": null,
   "solutions_vues": [
    "comparer plusieurs assureurs",
@@ -4268,10 +4186,9 @@
   ],
   "type": "admin",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
-  "solutions_vues": [
-   "vérifier éclairage, pneus, freins et fuites avant"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 48151,
   "sources": [
@@ -4291,6 +4208,7 @@
   ],
   "type": "admin",
   "frequence": 3,
+  "frequence_vues": 2,
   "deja": null,
   "solutions_vues": [
    "dossier à déposer auprès de l'administration",
@@ -4316,6 +4234,7 @@
   ],
   "type": "admin",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
   "solutions_vues": [
    "particulier, dépôt-vente ou mandataire",
@@ -4341,11 +4260,9 @@
   ],
   "type": "admin",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
-  "solutions_vues": [
-   "assurance prévue pour la location",
-   "état des lieux"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 40170,
   "sources": [
@@ -4364,10 +4281,9 @@
   ],
   "type": "projet",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
-  "solutions_vues": [
-   "comparer neuf et occasion"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 42078,
   "sources": [
@@ -4386,12 +4302,9 @@
   ],
   "type": "projet",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": null,
-  "solutions_vues": [
-   "dessiner le plan et peser",
-   "isolation, électricité, eau, puis meubles",
-   "prévoir l'homologation dès le départ"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 501628,
   "sources": [
@@ -4411,11 +4324,9 @@
   ],
   "type": "savoir-faire",
   "frequence": 5,
+  "frequence_vues": 5,
   "deja": null,
-  "solutions_vues": [
-   "mousse souple à cellules fermées ou liège",
-   "éviter les endroits où l'eau reste"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 483408,
   "sources": [
@@ -4436,11 +4347,9 @@
   ],
   "type": "savoir-faire",
   "frequence": 4,
+  "frequence_vues": 5,
   "deja": null,
-  "solutions_vues": [
-   "fixations solides dans la structure",
-   "matériaux légers"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 259859,
   "sources": [
@@ -4460,12 +4369,9 @@
   ],
   "type": "savoir-faire",
   "frequence": 4,
+  "frequence_vues": 5,
   "deja": null,
-  "solutions_vues": [
-   "peinture antirouille sur la coupe",
-   "mastic prévu pour véhicules",
-   "pose par un atelier"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 330500,
   "sources": [
@@ -4485,11 +4391,9 @@
   ],
   "type": "savoir-faire",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": null,
-  "solutions_vues": [
-   "schéma avant de câbler, fusible à chaque départ",
-   "gaz et 230 V : professionnel"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 156196,
   "sources": [
@@ -4509,12 +4413,9 @@
   ],
   "type": "projet",
   "frequence": 4,
+  "frequence_vues": 5,
   "deja": null,
-  "solutions_vues": [
-   "film adhésif décoratif pour meubles",
-   "refaire les coussins chez un sellier",
-   "rester léger"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 203645,
   "sources": [
@@ -4533,11 +4434,9 @@
   ],
   "type": "projet",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": null,
-  "solutions_vues": [
-   "embase homologuée",
-   "pose par un professionnel"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 52934,
   "sources": [
@@ -4556,16 +4455,18 @@
   ],
   "type": "projet",
   "frequence": 2,
+  "frequence_vues": 3,
   "deja": null,
   "solutions_vues": [
    "pneus adaptés et plaques souvent suffisants",
    "prix, poids et consommation en plus"
   ],
-  "confiance": "faible",
+  "confiance": "moyenne",
   "vues_max": 47436,
   "sources": [
    "https://www.youtube.com/watch?v=azpLZKKUIXw",
-   "https://www.youtube.com/watch?v=HIqC-RbIw-I"
+   "https://www.youtube.com/watch?v=HIqC-RbIw-I",
+   "https://blog.ypocamp.fr/achat/camping-car-fourgon-4x4"
   ]
  },
  {
@@ -4578,6 +4479,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 4,
+  "frequence_vues": 4,
   "deja": "p_stockage",
   "solutions_vues": [
    "vider toute l'eau",
@@ -4607,6 +4509,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 3,
+  "frequence_vues": 4,
   "deja": "winter",
   "solutions_vues": [
    "désinfecter le réservoir",
@@ -4633,6 +4536,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 3,
+  "frequence_vues": 3,
   "deja": "p_lavage",
   "solutions_vues": [
    "nettoyant spécial camping-car",
@@ -4659,10 +4563,9 @@
   ],
   "type": "savoir-faire",
   "frequence": 2,
+  "frequence_vues": 2,
   "deja": null,
-  "solutions_vues": [
-   "produit à polir pour polyester puis cire"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 34492,
   "sources": [
@@ -4680,12 +4583,9 @@
   ],
   "type": "panne",
   "frequence": 2,
+  "frequence_vues": 1,
   "deja": "p_souris",
-  "solutions_vues": [
-   "boucher les passages",
-   "répulsif ou pièges de magasin",
-   "ne rien laisser à manger"
-  ],
+  "solutions_vues": [],
   "confiance": "faible",
   "vues_max": 10280,
   "sources": [
@@ -4704,6 +4604,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 3,
+  "frequence_vues": 4,
   "deja": null,
   "solutions_vues": [
    "contrôle d'étanchéité annuel",
