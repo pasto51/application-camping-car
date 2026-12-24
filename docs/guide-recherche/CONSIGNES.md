@@ -64,3 +64,5 @@ Les lois changent : sources officielles d'abord (service public, ministère, pol
 6. Les données utiles à un petit calculateur ou un tableau (consommation des appareils, litres d'eau par usage, kilos de gaz par jour, autonomie…) vont dans `tables-<theme>.json` : tableau de {"id","titre","colonnes":[],"lignes":[[]],"notes","sources":[]}.
 
 Source écartée : bobilverden.no (refuse la fouille automatique) : ne pas la lire ni la citer.
+
+Refus d'un site : ne changez ni d'adresse, ni d'outil, ni d'identité (ne vous faites pas passer pour un navigateur) pour lire quand même une page refusée. ManualsLib refuse : ne l'utilisez pas.

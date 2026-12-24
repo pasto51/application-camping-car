@@ -1829,7 +1829,7 @@
   "voir": [
    "homologuer-fourgon",
    "ct-fourgon-refuse",
-   "assurance-accessoires"
+   "assurance-contenu"
   ],
   "sources": [
    {
@@ -3676,7 +3676,7 @@
    },
    {
     "quoi": "La pièce",
-    "comment": "Demandez par écrit la référence de commande et la date prévue.",
+    "comment": "Demandez par écrit la date de commande et la date de livraison prévue.",
     "si": "Aucune commande passée : le retard vient de l'atelier."
    }
   ],
@@ -3788,7 +3788,7 @@
   "chiffres": [
    "Au-dessus de 1 500 €, la preuve d'une commande se fait par écrit (INC)"
   ],
-  "attention": "L'atelier peut garder le véhicule tant que la facture due n'est pas payée : en cas de blocage, payez avec réserves écrites puis contestez.",
+  "attention": "L'atelier a le droit de garder le véhicule tant que la facture n'est pas payée, même contestée : payez avec des réserves écrites, puis contestez. Ne faites jamais opposition au chèque.",
   "astuce": "Écrivez sur l'ordre de réparation : « m'appeler avant tout travail au-delà de … € ».",
   "voir": [
    "reparation-qui-traine",
@@ -3802,16 +3802,16 @@
    },
    {
     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R24072",
-    "titre": "Service-Public.fr — Lettre : refuser de payer des réparations non prévues (page vérifiée le 2026)",
+    "titre": "Service-Public.fr — Lettre : refuser de payer des réparations non prévues (page vérifiée le 21/01/2020)",
     "langue": "fr"
    },
    {
     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R24071",
-    "titre": "Service-Public.fr — Lettre : demander de refaire une réparation mal faite (page vérifiée le 2026)",
+    "titre": "Service-Public.fr — Lettre : demander de refaire une réparation mal faite (page vérifiée le 21/01/2020)",
     "langue": "fr"
    }
   ],
-  "confiance": "moyenne"
+  "confiance": "élevée"
  },
  {
   "id": "mediation",
@@ -4073,6 +4073,11 @@
     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2628",
     "titre": "Service-Public.fr — Défaut d'assurance (page vérifiée le 10/04/2026)",
     "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1362",
+    "titre": "Service-Public.fr — Prouver qu'un véhicule est assuré (page vérifiée le 10/04/2026)",
+    "langue": "fr"
    }
   ],
   "confiance": "élevée"
@@ -4155,7 +4160,7 @@
    "Catastrophe naturelle : 380 € restent à votre charge (Service-Public.fr, 14/04/2025)",
    "Après un an de contrat, vous pouvez changer quand vous voulez"
   ],
-  "attention": "Deux refus d'assurance ? Le Bureau central de tarification peut obliger un assureur à vous couvrir au tiers.",
+  "attention": "Un assureur refuse de vous couvrir ? Le Bureau central de tarification peut en obliger un à vous assurer pour la responsabilité civile.",
   "astuce": "",
   "voir": [
    "assurance-contenu",
@@ -4452,7 +4457,7 @@
    "store arraché",
    "indemnisation"
   ],
-  "reponse": "Remplissez un constat, prenez des photos larges et proches, et déclarez à l'assureur dans les 5 jours ouvrés. Ne faites rien réparer avant le passage de l'expert.",
+  "reponse": "Remplissez un constat, prenez des photos larges et proches, et déclarez à l'assureur dans le délai du contrat (5 jours ouvrés en général). Ne faites rien réparer avant le passage de l'expert.",
   "verifier": [
    {
     "quoi": "La sécurité",
@@ -4506,6 +4511,11 @@
    "assurance-choisir"
   ],
   "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2149",
+    "titre": "Service-Public.fr — Remplir le constat amiable (page vérifiée le 22/04/2025)",
+    "langue": "fr"
+   },
    {
     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31268",
     "titre": "Service-Public.fr — Expertise du véhicule après un accident (page vérifiée le 22/04/2026)",
@@ -4897,22 +4907,22 @@
    {
     "quoi": "Votre poids",
     "comment": "Dites le PTAC, la hauteur et la longueur.",
-    "si": "Au-dessus de 3,5 t, ce tarif fixe ne s'applique pas : demandez le prix avant."
+    "si": "Le tarif fixe est prévu pour moins de 3,5 t. À 3 500 kg pile ou au-dessus, demandez le prix avant."
    }
   ],
   "etapes": [
    "Avancez si possible jusqu'à une aire ou une sortie.",
    "Alertez par la borne orange, elle vous localise.",
-   "Attendez le dépanneur, environ 30 minutes.",
+   "Attendez le dépanneur : il doit arriver dans les 30 minutes.",
    "Demandez une facture détaillée.",
    "Envoyez-la à votre assistance."
   ],
   "solutions": [],
   "chiffres": [
    "Dépannage sur place : 151 €, 226,50 € la nuit, le week-end et les jours fériés (Service-Public.fr, 01/01/2026)",
-   "Remorquage de 1,8 à 3,5 t : 186,72 €, ou 280,08 € la nuit et le week-end"
+   "Remorquage, PTAC entre 1,8 t et moins de 3,5 t : 186,72 €, ou 280,08 € la nuit et le week-end"
   ],
-  "attention": "Le triangle ne se pose pas sur autoroute si cela vous met en danger.",
+  "attention": "Ne posez le triangle que si vous pouvez le faire sans aucun danger.",
   "astuce": "",
   "voir": [
    "assistance"
@@ -4921,6 +4931,2141 @@
    {
     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11056",
     "titre": "Service-Public.fr — Panne sur autoroute : tarif du dépannage (page vérifiée le 01/01/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "critair-zfe",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Mon camping-car peut-il encore entrer en ville avec la vignette Crit'Air ?",
+  "mots": [
+   "Crit'Air",
+   "ZFE",
+   "vignette",
+   "zone à faibles émissions",
+   "Paris",
+   "Lyon",
+   "diesel ancien",
+   "interdiction ville"
+  ],
+  "reponse": "La vignette reste obligatoire dans les zones à faibles émissions fin 2026. Leur suppression, votée au printemps, a été annulée par le Conseil constitutionnel le 21 mai 2026. Vérifiez votre ville avant chaque départ.",
+  "verifier": [
+   {
+    "quoi": "Votre vignette",
+    "comment": "Regardez l'année et la norme Euro sur la carte grise (case V.9).",
+    "si": "Diesel : 2011 et après = 2 ; 2006 à 2010 = 3 ; 2001 à 2005 = 4 ; 1997 à 2000 = 5 ; avant = aucune."
+   },
+   {
+    "quoi": "Votre trajet",
+    "comment": "Tapez départ et arrivée sur le site officiel Itinériz ou Bison Futé.",
+    "si": "Zone rouge pour votre vignette : contournez ou changez d'horaire."
+   },
+   {
+    "quoi": "Votre poids",
+    "comment": "Plus de 3,5 t ?",
+    "si": "Les règles des poids lourds sont plus dures : à Paris, 7 jours sur 7."
+   }
+  ],
+  "etapes": [
+   "Commandez la vignette sur le site officiel de l'État seulement.",
+   "Collez-la en bas à droite du pare-brise, côté intérieur.",
+   "Dormez en dehors de la zone et entrez en transports.",
+   "À l'étranger, cherchez la vignette du pays : Allemagne, Espagne, Italie, Belgique ont leurs propres règles."
+  ],
+  "solutions": [
+   {
+    "nom": "Aire ou camping relié par train, tram ou bus",
+    "pour": "Visiter une grande ville",
+    "plus": "Pas de vignette à craindre, pas de garage à chercher",
+    "moins": "Prix du billet",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Venir le soir ou le week-end",
+    "pour": "Zones à horaires (Paris)",
+    "plus": "Autorisé si 3,5 t ou moins",
+    "moins": "À vérifier chaque fois",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Grand Paris : vignettes 3, 4, 5 et non classés interdits du lundi au vendredi de 8 h à 20 h pour 3,5 t ou moins (Service-Public.fr, 04/12/2026)",
+   "Une nouvelle proposition de suppression n'a pas pu être votée le 8 octobre 2026"
+  ],
+  "attention": "Les règles changent vite et d'une ville à l'autre : ne vous fiez pas à un article de plus de quelques mois.",
+  "astuce": "La carte mobilité inclusion « stationnement » permet de circuler dans ces zones.",
+  "voir": [
+   "camping-car-collection",
+   "papiers-controle-route"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33371",
+    "titre": "Service-Public.fr — Vignette Crit'Air (page vérifiée le 04/12/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.banquedesterritoires.fr/loi-de-simplification-les-zfe-remises-en-piste-apres-la-decision-du-conseil-constitutionnel",
+    "titre": "Banque des territoires — Les ZFE maintenues par le Conseil constitutionnel (22/05/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://lcp.fr/actualites/zfe-le-rassemblement-national-ne-parvient-pas-a-faire-voter-leur-suppression-lors-de-sa",
+    "titre": "LCP — La suppression des ZFE n'est pas votée (09/10/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "malus-camping-car",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Y a-t-il un malus écologique ou une taxe au poids sur un camping-car ?",
+  "mots": [
+   "malus",
+   "malus CO2",
+   "malus poids",
+   "VASP",
+   "van VP",
+   "taxe achat"
+  ],
+  "reponse": "Un camping-car classé VASP sur la carte grise n'a ni malus CO2 ni malus au poids. En revanche, un van immatriculé en voiture (VP) peut payer les deux, et la note peut être très lourde.",
+  "verifier": [
+   {
+    "quoi": "Le genre",
+    "comment": "Case J.1 du projet de carte grise ou du certificat de conformité.",
+    "si": "VASP : pas de malus. VP : demandez le montant avant de signer."
+   },
+   {
+    "quoi": "Le devis",
+    "comment": "Cherchez une ligne « malus » ou « taxe sur la masse ».",
+    "si": "Absente sur un van VP : faites-la chiffrer par écrit."
+   },
+   {
+    "quoi": "Achat à l'étranger",
+    "comment": "Première immatriculation en France ?",
+    "si": "Un van VP d'occasion importé peut aussi être taxé."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Van déjà homologué VASP par le fabricant",
+    "pour": "Éviter le malus",
+    "plus": "Aucun malus",
+    "moins": "Vérifiez places et assurance",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Van VP d'occasion déjà immatriculé en France",
+    "pour": "Budget serré",
+    "plus": "Le malus a déjà été payé à l'achat neuf",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Seuils 2026 pour les voitures : 108 g de CO2 par km et 1 500 kg, plafond commun de 80 000 € (Service-Public.fr, 21/02 et 01/03/2026)"
+  ],
+  "attention": "Transformer un VP en VASP après l'achat ne rend pas le malus déjà payé.",
+  "astuce": "",
+  "voir": [
+   "choisir-type",
+   "homologuer-fourgon",
+   "taxes-rumeurs"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35947",
+    "titre": "Service-Public.fr — Malus CO2 (page vérifiée le 21/02/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35950",
+    "titre": "Service-Public.fr — Malus masse (page vérifiée le 01/03/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.ecologie.gouv.fr/politiques-publiques/fiscalite-environnementale-relative-aux-vehicules",
+    "titre": "Ministère de l'Écologie — Fiscalité des véhicules",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "taxes-rumeurs",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Dois-je payer une taxe chaque année pour mon camping-car ?",
+  "mots": [
+   "taxe annuelle",
+   "taxe à l'essieu",
+   "vignette auto",
+   "taxe habitation",
+   "1000 euros",
+   "rumeur",
+   "taxe résidence mobile"
+  ],
+  "reponse": "Non. Fin 2026, un particulier ne paie en France ni vignette annuelle, ni taxe à l'essieu, ni taxe d'habitation pour son camping-car. Les annonces d'une taxe annuelle qui circulent sont des rumeurs, des pétitions ou concernent d'autres pays.",
+  "verifier": [
+   {
+    "quoi": "D'où vient l'information",
+    "comment": "Cherchez la date, le pays et un texte officiel.",
+    "si": "Pas de texte officiel : ce n'est qu'une rumeur."
+   },
+   {
+    "quoi": "La taxe à l'essieu",
+    "comment": "Elle vise le transport de marchandises à partir de 12 tonnes.",
+    "si": "Votre camping-car n'est pas concerné."
+   },
+   {
+    "quoi": "La taxe sur l'habitat mobile",
+    "comment": "150 € par an autrefois pour ceux qui y vivent.",
+    "si": "Supprimée depuis le 1er octobre 2019."
+   }
+  ],
+  "etapes": [],
+  "solutions": [],
+  "chiffres": [
+   "Taxe annuelle sur les résidences mobiles terrestres : abrogée au 1er octobre 2019 (BOFiP)",
+   "En Belgique, une vignette routière est annoncée pour les moins de 3,5 t au 1er mai 2027 (Camping-car.com, 22/12/2026)"
+  ],
+  "attention": "Un e-mail ou un SMS qui réclame une « taxe camping-car » est une arnaque.",
+  "astuce": "",
+  "voir": [
+   "malus-camping-car",
+   "arnaque-achat"
+  ],
+  "sources": [
+   {
+    "url": "https://bofip.impots.gouv.fr/bofip/6038-PGP.html",
+    "titre": "BOFiP — Taxe sur les résidences mobiles terrestres (abrogée)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.impots.gouv.fr/fiche-taxe-annuelle-sur-les-vehicules-lourds-de-transports-de-marchandises-ta-vltm",
+    "titre": "impots.gouv.fr — Taxe annuelle sur les véhicules lourds de transport de marchandises",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "contester-amende",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "J'ai reçu une amende que je trouve injuste, comment la contester ?",
+  "mots": [
+   "contester amende",
+   "contravention",
+   "45 jours",
+   "ANTAI",
+   "PV",
+   "stationnement gênant",
+   "amende camping-car"
+  ],
+  "reponse": "Ne payez pas : payer, c'est reconnaître. Vous avez 45 jours pour contester en ligne sur le site officiel de l'ANTAI ou en recommandé, avec des preuves.",
+  "verifier": [
+   {
+    "quoi": "Le motif exact",
+    "comment": "Lisez l'article cité : gênant, très gênant, abusif, arrêté municipal ?",
+    "si": "La défense n'est pas la même."
+   },
+   {
+    "quoi": "Les panneaux",
+    "comment": "Retournez photographier l'entrée de la zone et la place, le jour même si possible.",
+    "si": "Pas de panneau visible : l'interdiction ne peut pas vous être opposée."
+   },
+   {
+    "quoi": "L'arrêté",
+    "comment": "Demandez-en la copie à la mairie.",
+    "si": "Lieu, heure ou type de véhicule différents : bon argument."
+   },
+   {
+    "quoi": "Le conducteur",
+    "comment": "Vous ne conduisiez pas ?",
+    "si": "Désignez le conducteur, ou expliquez la vente ou le vol."
+   }
+  ],
+  "etapes": [
+   "Rassemblez photos datées, ticket, facture, témoins.",
+   "Remplissez la requête en ligne ou le formulaire joint.",
+   "Expliquez les faits en quelques lignes, sans colère.",
+   "Joignez l'avis d'origine si demandé et gardez l'accusé.",
+   "Rejet : vous pouvez demander à passer devant le tribunal."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "45 jours pour contester (Service-Public.fr, 20/11/2026)",
+   "Stationnement gênant ou abusif : 35 €, 75 € si majorée ; très gênant ou dangereux : 135 € (Service-Public.fr, 20/05/2025)"
+  ],
+  "attention": "Devant le tribunal, l'amende peut être plus élevée que le forfait. N'y allez qu'avec un vrai argument.",
+  "astuce": "Écrire « j'étais juste garé pour manger » ne suffit pas ; « aucun panneau à l'entrée, photos jointes » oui.",
+  "voir": [
+   "amende-majoree",
+   "contester-fps",
+   "interdit-camping-car",
+   "carte-grise-adresse"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F18509",
+    "titre": "Service-Public.fr — Payer ou contester une amende (page vérifiée le 20/11/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34212",
+    "titre": "Service-Public.fr — Amende pour stationnement interdit (page vérifiée le 20/05/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://kohenavocats.fr/2026/11/29/interdiction-stationnement-camping-car-loi-arrete-maire-contester-amende/",
+    "titre": "Cabinet d'avocats — Interdiction de stationnement des camping-cars : loi et décisions de justice (29/11/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "amende-majoree",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "J'ai reçu une amende majorée sans avoir vu la première",
+  "mots": [
+   "amende majorée",
+   "avis non reçu",
+   "adresse carte grise",
+   "Trésor public",
+   "saisie compte",
+   "opposition carte grise"
+  ],
+  "reponse": "C'est presque toujours une adresse de carte grise pas à jour. Si vous corrigez l'adresse à temps, vous pouvez revenir au montant de départ. Sinon, payez vite pour avoir 20 % de moins.",
+  "verifier": [
+   {
+    "quoi": "L'adresse de la carte grise",
+    "comment": "Comparez-la à la vôtre.",
+    "si": "Fausse : faites le changement en ligne aujourd'hui."
+   },
+   {
+    "quoi": "La date d'envoi",
+    "comment": "Regardez la date de l'avis majoré.",
+    "si": "3 mois pour prouver le changement d'adresse (infraction relevée par radar)."
+   },
+   {
+    "quoi": "Le motif",
+    "comment": "Est-ce bien vous, ce jour-là, à cet endroit ?",
+    "si": "Non : réclamation, avec l'avis majoré et vos preuves."
+   }
+  ],
+  "etapes": [
+   "Déclarez la bonne adresse sur le site ANTS.",
+   "Envoyez la preuve au service indiqué sur l'avis.",
+   "Payez l'amende forfaitaire dans les 45 jours qui suivent.",
+   "Difficultés d'argent : demandez un délai ou une remise au service des amendes."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "30 jours pour payer avec 20 % de réduction, 45 jours si vous payez en ligne (Service-Public.fr, 20/11/2026)",
+   "3 mois puis 45 jours en cas de changement d'adresse (Service-Public.fr, 24/06/2025)"
+  ],
+  "attention": "Une amende impayée peut bloquer la revente du camping-car.",
+  "astuce": "",
+  "voir": [
+   "carte-grise-adresse",
+   "gage-opposition",
+   "contester-amende"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F18510",
+    "titre": "Service-Public.fr — Contester une amende majorée non reçue (page vérifiée le 24/06/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F18509",
+    "titre": "Service-Public.fr — Payer ou contester une amende (page vérifiée le 20/11/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "contester-fps",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "J'ai reçu un forfait de post-stationnement, que faire ?",
+  "mots": [
+   "FPS",
+   "post-stationnement",
+   "parking payant",
+   "horodateur",
+   "RAPO",
+   "stationnement payant"
+  ],
+  "reponse": "Ce n'est pas une amende mais le prix d'un stationnement payant non réglé. Vous avez 3 mois pour payer et 1 mois seulement pour contester auprès du service écrit sur l'avis.",
+  "verifier": [
+   {
+    "quoi": "L'horodateur ou l'application",
+    "comment": "Retrouvez ticket et relevé de paiement.",
+    "si": "Plaque mal saisie : joignez la preuve de paiement."
+   },
+   {
+    "quoi": "Le lieu et l'heure",
+    "comment": "Étiez-vous dans la zone payante ?",
+    "si": "Erreur de rue ou d'horaire : photo à l'appui."
+   }
+  ],
+  "etapes": [
+   "Envoyez le recours préalable dans le mois, en recommandé ou en ligne.",
+   "Attendez un mois : pas de réponse vaut refus.",
+   "Refus : saisissez le Tribunal du stationnement payant dans le mois.",
+   "Payez avant 3 mois même si le recours est en cours, pour éviter la majoration."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "1 mois pour contester, 3 mois pour payer (Service-Public.fr, 29/10/2026)"
+  ],
+  "attention": "Contester ne suspend pas le délai de paiement.",
+  "astuce": "Avant de payer, vérifiez que la place accepte votre longueur : dépasser sur la place voisine peut coûter un second ticket.",
+  "voir": [
+   "contester-amende",
+   "stationner-rue"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34440",
+    "titre": "Service-Public.fr — Forfait de post-stationnement (page vérifiée le 29/10/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "stationner-rue",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Ai-je le droit de dormir dans mon camping-car garé dans la rue ?",
+  "mots": [
+   "stationner",
+   "dormir dans la rue",
+   "droit de stationnement",
+   "camper",
+   "caler",
+   "déballer",
+   "nuit sur parking",
+   "7 jours"
+  ],
+  "reponse": "En France, un camping-car bien garé a les mêmes droits de base qu'une voiture. Rester à bord n'est pas interdit en soi, mais dès que vous sortez table, auvent ou chaises, vous campez, et camper sur la voie publique est interdit.",
+  "verifier": [
+   {
+    "quoi": "Les panneaux",
+    "comment": "Regardez à l'entrée du village, du parking et de la plage.",
+    "si": "Panneau ou arrêté précis (lieu, horaires) : respectez-le."
+   },
+   {
+    "quoi": "La place",
+    "comment": "Tenez-vous dans les lignes, sans dépasser sur le trottoir ou la chaussée ?",
+    "si": "Dépasser rend le stationnement gênant."
+   },
+   {
+    "quoi": "La durée",
+    "comment": "Comptez les jours au même endroit.",
+    "si": "Plus de 7 jours : stationnement abusif, parfois moins selon la commune."
+   },
+   {
+    "quoi": "Ce qui sort",
+    "comment": "Marchepied seulement ? Ni cales, ni store, ni eau qui coule ?",
+    "si": "Tout ce qui dépasse fait de vous un campeur."
+   }
+  ],
+  "etapes": [
+   "Arrivez discrètement, moteur coupé.",
+   "Restez une nuit ou deux, puis changez de place.",
+   "Gardez vos eaux usées et déchets pour une aire de services.",
+   "Si on vous demande de partir, partez : discutez le lendemain avec la mairie."
+  ],
+  "solutions": [
+   {
+    "nom": "Aire de services ou aire d'étape",
+    "pour": "Nuit tranquille",
+    "plus": "Légal et équipé",
+    "moins": "Payant ou complet en saison",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Accueil chez un agriculteur, un vigneron",
+    "pour": "Nuit au calme",
+    "plus": "Autorisé par le propriétaire",
+    "moins": "Une nuit en général",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Plus de 7 jours au même endroit : abusif, 35 € (Service-Public.fr, 20/05/2025)"
+  ],
+  "attention": "Sur le littoral, dans les sites classés et les parcs, les règles sont plus dures, surtout la nuit.",
+  "astuce": "",
+  "voir": [
+   "interdit-camping-car",
+   "contester-amende",
+   "stationner-devant-chez-soi"
+  ],
+  "sources": [
+   {
+    "url": "https://www.senat.fr/questions/base/2025/qSEQ250504932.html",
+    "titre": "Sénat — Réponse du ministre sur le stationnement des camping-cars (17/07/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34212",
+    "titre": "Service-Public.fr — Stationnement interdit : amendes (page vérifiée le 20/05/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://kohenavocats.fr/2026/11/29/interdiction-stationnement-camping-car-loi-arrete-maire-contester-amende/",
+    "titre": "Cabinet d'avocats — Interdiction de stationnement des camping-cars : loi et décisions de justice (29/11/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "interdit-camping-car",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Un maire peut-il interdire les camping-cars ?",
+  "mots": [
+   "arrêté municipal",
+   "panneau interdit camping-car",
+   "barre de hauteur",
+   "interdiction de nuit",
+   "recours",
+   "maire"
+  ],
+  "reponse": "Il peut les écarter de certaines rues ou de certaines heures, par un arrêté motivé et des panneaux. Il ne peut pas les bannir de toute la commune sans raison. En 2026 encore, les juges ont validé des interdictions limitées et annulé celles qui étaient mal justifiées.",
+  "verifier": [
+   {
+    "quoi": "Le texte",
+    "comment": "Demandez l'arrêté à la mairie : date, rues, horaires, raisons, signature.",
+    "si": "Pas de raisons ou signature sans délégation : l'arrêté peut tomber."
+   },
+   {
+    "quoi": "L'étendue",
+    "comment": "Quelques secteurs ou toute la commune ?",
+    "si": "Toute la commune, jour et nuit, sans justification : très contestable."
+   },
+   {
+    "quoi": "La solution proposée",
+    "comment": "Y a-t-il une aire, même payante ou privée ?",
+    "si": "Les juges en tiennent compte en faveur du maire."
+   }
+  ],
+  "etapes": [
+   "Changez de place d'abord, contestez ensuite.",
+   "Écrivez au maire pour demander la modification ou le retrait de l'arrêté.",
+   "Sans réponse après deux mois, ou dans les deux mois après la publication : tribunal administratif.",
+   "Prévenez une association de camping-caristes : elle connaît souvent le dossier."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Royan : interdiction limitée au front de mer validée par la cour administrative d'appel de Bordeaux (21/04/2026)",
+   "Mansigné et Damvix : arrêtés annulés par le tribunal administratif de Nantes (11/12/2024)",
+   "Celui qui perd peut devoir payer 1 000 à 1 500 € de frais"
+  ],
+  "attention": "« Toute interdiction visant les camping-cars est illégale » : c'est faux, malgré ce qu'on lit sur les forums.",
+  "astuce": "",
+  "voir": [
+   "stationner-rue",
+   "contester-amende"
+  ],
+  "sources": [
+   {
+    "url": "https://kohenavocats.fr/2026/11/29/interdiction-stationnement-camping-car-loi-arrete-maire-contester-amende/",
+    "titre": "Cabinet d'avocats — Interdiction de stationnement des camping-cars : loi et décisions de justice (29/11/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.senat.fr/questions/base/2025/qSEQ250504932.html",
+    "titre": "Sénat — Réponse du ministre sur le stationnement des camping-cars (17/07/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/tourisme/actus-des-aires/30241-deux-communes-condamnees-a-retirer-leurs-interdictions-de-stationner-aux-camping-cars/",
+    "titre": "Camping-car.com — Deux communes condamnées (09/01/2025)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "stationner-devant-chez-soi",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Puis-je laisser mon camping-car dans la rue devant chez moi ?",
+  "mots": [
+   "devant chez moi",
+   "voisin se plaint",
+   "rue",
+   "stationnement longue durée",
+   "hivernage rue",
+   "ventouse"
+  ],
+  "reponse": "Oui, si la place est autorisée, mais pas plus de 7 jours au même endroit. Et vous n'avez pas le droit de bloquer votre propre garage ou un trottoir.",
+  "verifier": [
+   {
+    "quoi": "Le règlement local",
+    "comment": "Regardez les panneaux et les arrêtés de la mairie.",
+    "si": "Zone bleue, payante ou réservée : mêmes règles que pour une voiture."
+   },
+   {
+    "quoi": "La gêne",
+    "comment": "Visibilité au carrefour, passage piéton, entrée d'un voisin ?",
+    "si": "À moins de 5 m avant un passage piéton : interdit, sauf place marquée."
+   },
+   {
+    "quoi": "Le lotissement",
+    "comment": "Relisez le cahier des charges.",
+    "si": "Certains interdisent les véhicules de loisirs dans les parties communes."
+   }
+  ],
+  "etapes": [
+   "Prévenez les voisins et laissez un numéro.",
+   "Déplacez-le vraiment, pas de quelques centimètres.",
+   "Cherchez une vraie place avant l'hiver."
+  ],
+  "solutions": [
+   {
+    "nom": "Emplacement de gardiennage",
+    "pour": "Pas de terrain",
+    "plus": "Surveillé, parfois couvert",
+    "moins": "Coût mensuel, trajet",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Terrain ou hangar loué à un particulier",
+    "pour": "Hivernage",
+    "plus": "Souvent moins cher",
+    "moins": "Contrat écrit et assurance à prévoir",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Dans votre jardin",
+    "pour": "Vous avez l'accès",
+    "plus": "Gratuit, sous vos yeux",
+    "moins": "Voyez les règles du jardin",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "7 jours au plus au même endroit, 35 € et fourrière possible (Service-Public.fr, 20/05/2025)"
+  ],
+  "attention": "Beaucoup de contrats demandent où le véhicule dort : déclarez la rue si c'est la rue.",
+  "astuce": "",
+  "voir": [
+   "stationner-jardin",
+   "stationner-rue",
+   "assurance-obligatoire"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34212",
+    "titre": "Service-Public.fr — Stationnement interdit (page vérifiée le 20/05/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://kohenavocats.fr/?p=2179213",
+    "titre": "Cabinet d'avocats — Garer un camping-car ou une caravane dans son jardin (règles au 25/11/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "stationner-jardin",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Ai-je le droit de garer mon camping-car dans mon jardin toute l'année ?",
+  "mots": [
+   "jardin",
+   "terrain",
+   "garer chez soi",
+   "3 mois",
+   "déclaration préalable",
+   "PLU",
+   "voisin",
+   "lotissement",
+   "carport"
+  ],
+  "reponse": "Oui, pour le ranger entre deux voyages sur le terrain de votre maison. En revanche, si quelqu'un l'occupe ou s'il reste installé plus de 3 mois par an, il faut une déclaration préalable en mairie.",
+  "verifier": [
+   {
+    "quoi": "L'usage réel",
+    "comment": "Est-il simplement rangé, ou quelqu'un y dort-il ?",
+    "si": "Occupé : comptez les jours, plus de 3 mois par an demande une déclaration."
+   },
+   {
+    "quoi": "Le terrain",
+    "comment": "Votre maison est-elle sur ce terrain ?",
+    "si": "Terrain nu : le rangement « à la maison » ne joue pas, demandez à la mairie."
+   },
+   {
+    "quoi": "Le lotissement ou la copropriété",
+    "comment": "Lisez le cahier des charges ou le règlement.",
+    "si": "Une clause peut l'interdire, même si la loi l'autorise."
+   },
+   {
+    "quoi": "La clôture",
+    "comment": "Rien ne dépasse chez le voisin ou sur le trottoir ?",
+    "si": "Reculez-le : un store ou une échelle qui dépasse suffit à créer un litige."
+   }
+  ],
+  "etapes": [
+   "Demandez à la mairie ce que dit le plan local d'urbanisme.",
+   "Gardez les roues et la possibilité de rouler.",
+   "Déposez une déclaration préalable si nécessaire.",
+   "Parlez au voisin avant d'installer."
+  ],
+  "solutions": [
+   {
+    "nom": "Emplacement stabilisé et gravillonné",
+    "pour": "Sol mou",
+    "plus": "Le véhicule ne s'enfonce pas",
+    "moins": "Travaux",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Abri ou carport haut",
+    "pour": "Protéger toit et joints",
+    "plus": "Allonge la vie du véhicule",
+    "moins": "C'est une construction : autorisation d'urbanisme à demander",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Housse respirante",
+    "pour": "Pas de place pour un abri",
+    "plus": "Protège du soleil et des feuilles",
+    "moins": "À poser par temps sec",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Plus de 3 mois par an : déclaration préalable, toutes les périodes s'additionnent (Service-Public.fr, 08/04/2026)",
+   "Rangement permis sur le terrain de sa résidence : article R. 111-50 du code de l'urbanisme"
+  ],
+  "attention": "Le code de l'urbanisme parle de « caravane » : l'application au camping-car est l'avis des juristes. En cas de doute, demandez une réponse écrite à la mairie.",
+  "astuce": "",
+  "voir": [
+   "stationner-devant-chez-soi",
+   "assurance-obligatoire",
+   "loger-proche"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31477",
+    "titre": "Service-Public.fr — Caravane ou mobil-home dans son jardin (page vérifiée le 08/04/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://kohenavocats.fr/?p=2179213",
+    "titre": "Cabinet d'avocats — Garer un camping-car ou une caravane dans son jardin (règles au 25/11/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "loger-proche",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Puis-je loger un proche dans le camping-car garé chez moi ?",
+  "mots": [
+   "loger famille",
+   "camping-car dans le jardin",
+   "habiter",
+   "annexe maison",
+   "invité",
+   "étudiant"
+  ],
+  "reponse": "Quelques jours ou quelques semaines, oui en pratique. Au-delà de 3 mois par an au total, il faut une déclaration en mairie, et ce ne doit pas devenir une vraie habitation sans autorisation.",
+  "verifier": [
+   {
+    "quoi": "La durée totale",
+    "comment": "Additionnez toutes les périodes de l'année.",
+    "si": "3 mois dépassés : déclaration préalable."
+   },
+   {
+    "quoi": "La sécurité",
+    "comment": "Détecteurs de monoxyde de carbone et de fumée, aérations libres, gaz contrôlé.",
+    "si": "Un appareil défectueux : ne laissez personne y dormir."
+   },
+   {
+    "quoi": "L'eau et l'électricité",
+    "comment": "Câble extérieur aux normes et prise protégée ; eaux usées vers une vraie évacuation.",
+    "si": "Jamais d'évacuation dans le jardin ou la rue."
+   }
+  ],
+  "etapes": [
+   "Prévenez la mairie et votre assureur habitation.",
+   "Faites contrôler gaz et électricité.",
+   "Montrez l'arrêt du gaz et la sortie de secours."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "3 mois par an, consécutifs ou non (Service-Public.fr, 08/04/2026)"
+  ],
+  "attention": "Louer ce couchage à un inconnu est une autre activité : assurance, impôts et mairie à voir d'abord.",
+  "astuce": "",
+  "voir": [
+   "stationner-jardin",
+   "vivre-annee",
+   "louer-son-camping-car"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31477",
+    "titre": "Service-Public.fr — Caravane dans son jardin (page vérifiée le 08/04/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://kohenavocats.fr/?p=2179213",
+    "titre": "Cabinet d'avocats — Garer un camping-car ou une caravane dans son jardin (règles au 25/11/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "plainte",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Comment porter plainte quand je suis en voyage ?",
+  "mots": [
+   "porter plainte",
+   "police",
+   "gendarmerie",
+   "plainte en ligne",
+   "vol",
+   "dégradation",
+   "escroquerie",
+   "récépissé"
+  ],
+  "reponse": "Vous pouvez porter plainte dans n'importe quel commissariat ou gendarmerie de France. Si vous ne connaissez pas l'auteur d'un vol, d'une dégradation ou d'une escroquerie, vous pouvez aussi le faire en ligne.",
+  "verifier": [
+   {
+    "quoi": "L'urgence",
+    "comment": "L'auteur est-il encore là ?",
+    "si": "Appelez le 17, le 112 ou écrivez au 114 par SMS si vous ne pouvez pas parler."
+   },
+   {
+    "quoi": "Vos preuves",
+    "comment": "Photos, factures, numéros de série, témoins.",
+    "si": "Plus la liste est précise, plus l'assurance paie vite."
+   }
+  ],
+  "etapes": [
+   "Notez lieu, heure et ce qui manque.",
+   "Allez à la brigade la plus proche ou utilisez la plainte en ligne.",
+   "Relisez avant de signer.",
+   "Demandez le récépissé et une copie de la plainte.",
+   "Envoyez la copie à l'assureur dans son délai."
+  ],
+  "solutions": [
+   {
+    "nom": "Plainte en ligne",
+    "pour": "Auteur inconnu",
+    "plus": "Sans attendre, depuis le camping-car",
+    "moins": "Un agent peut vous rappeler",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Au commissariat ou à la gendarmerie",
+    "pour": "Violence, auteur connu, urgence",
+    "plus": "Réponse immédiate",
+    "moins": "Attente possible",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Plainte en ligne possible pour vol, dégradation, escroquerie, délit de fuite… si l'auteur est inconnu (Service-Public.fr, 08/07/2026)"
+  ],
+  "attention": "On ne peut pas refuser de prendre votre plainte. Une main courante n'est pas une plainte et l'assureur ne s'en contente pas toujours.",
+  "astuce": "À l'étranger, portez plainte sur place avant de repartir et demandez une copie : l'assureur la réclamera.",
+  "voir": [
+   "vol-camping-car",
+   "arnaque-achat"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1435",
+    "titre": "Service-Public.fr — Porter plainte (page vérifiée le 08/07/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1523",
+    "titre": "Service-Public.fr — Vol, cambriolage (page vérifiée le 19/06/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "louer-camping-car",
+  "theme": "admin",
+  "type": "projet",
+  "titre": "Louer un camping-car pour les vacances : à quoi faire attention ?",
+  "mots": [
+   "louer camping-car",
+   "location vacances",
+   "caution",
+   "état des lieux",
+   "essayer avant d'acheter",
+   "permis location",
+   "prix location"
+  ],
+  "reponse": "Vérifiez trois choses : le permis et l'âge demandés, la franchise qui reste à votre charge, et ce qui est compris (kilomètres, gaz, linge). Faites un état des lieux avec photos au départ et au retour.",
+  "verifier": [
+   {
+    "quoi": "Le conducteur",
+    "comment": "Âge et années de permis demandés ?",
+    "si": "Souvent 23 ans et 3 ans de permis chez les plateformes."
+   },
+   {
+    "quoi": "La franchise et la caution",
+    "comment": "Quel montant si le toit ou le bas de caisse est abîmé ?",
+    "si": "Hauteur et soubassement sont souvent exclus de l'assurance."
+   },
+   {
+    "quoi": "Le poids",
+    "comment": "Demandez la charge restante avec tout le monde à bord.",
+    "si": "Trop juste : prenez un modèle plus léger."
+   },
+   {
+    "quoi": "Le contrat",
+    "comment": "Kilomètres, ménage, vidange, pays autorisés, annulation.",
+    "si": "Ce qui n'est pas écrit peut vous être facturé."
+   }
+  ],
+  "etapes": [
+   "Réservez tôt pour l'été.",
+   "Filmez l'extérieur, l'intérieur, le toit et le compteur.",
+   "Faites-vous montrer gaz, eau, électricité, toilettes et marche arrière.",
+   "Collez la hauteur du véhicule sur le tableau de bord.",
+   "Rendez-le propre, vidangé et plein fait.",
+   "Refaites l'état des lieux ensemble."
+  ],
+  "solutions": [
+   {
+    "nom": "Loueur professionnel",
+    "pour": "Première fois",
+    "plus": "Véhicule récent, assistance",
+    "moins": "Plus cher",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Location entre particuliers avec assurance",
+    "pour": "Budget, modèle précis",
+    "plus": "Prix, conseils du propriétaire",
+    "moins": "Vérifiez l'assurance de la plateforme",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Assurance qui réduit la franchise",
+    "pour": "Éviter une grosse note",
+    "plus": "Tranquillité",
+    "moins": "En plus, lisez les exclusions",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Le loueur doit inclure la responsabilité civile ; les dégâts au véhicule et le vol sont en option (Service-Public.fr, 18/09/2025)"
+  ],
+  "attention": "Une hauteur de 2,80 m à 3,20 m ne passe pas sous beaucoup de parkings : c'est l'accident le plus courant en location.",
+  "astuce": "Restez la première nuit à moins d'une heure du loueur : une question se règle en dix minutes.",
+  "voir": [
+   "choisir-type",
+   "permis-b-35",
+   "assurance-pret"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F23420",
+    "titre": "Service-Public.fr — Voiture de location et assurance (page vérifiée le 18/09/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/achat-camping-car-controles-a-effectuer/",
+    "titre": "Wikicampers — conseils aux camping-caristes (2022)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "vivre-annee",
+  "theme": "admin",
+  "type": "vie",
+  "titre": "Vivre à l'année dans son camping-car, est-ce permis en France ?",
+  "mots": [
+   "vivre à l'année",
+   "fulltime",
+   "nomade",
+   "résidence principale",
+   "vanlife",
+   "retraite en camping-car",
+   "tour de France"
+  ],
+  "reponse": "Aucune loi n'interdit de vivre dans un camping-car, mais il faut une adresse pour le courrier, les impôts, la santé, le vote et l'assurance. Réglez ces cinq points avant de rendre votre logement.",
+  "verifier": [
+   {
+    "quoi": "L'adresse",
+    "comment": "Famille ou ami qui vous héberge, ou domiciliation ?",
+    "si": "Ni l'un ni l'autre : demandez une domiciliation à la mairie."
+   },
+   {
+    "quoi": "L'assurance",
+    "comment": "Votre contrat accepte-t-il l'habitation permanente ?",
+    "si": "Beaucoup la refusent : changez avant de partir."
+   },
+   {
+    "quoi": "Le budget",
+    "comment": "Comptez carburant, gaz, aires, entretien, pneus, assurance, téléphone, santé.",
+    "si": "Gardez une réserve pour une panne ou quelques nuits d'hôtel."
+   },
+   {
+    "quoi": "L'hiver",
+    "comment": "Isolation, chauffage, eau hors gel, électricité.",
+    "si": "Faites un essai d'un mois en janvier avant de vendre la maison."
+   },
+   {
+    "quoi": "Le lieu",
+    "comment": "Où passerez-vous l'essentiel de l'année ?",
+    "si": "Plus de 7 jours au même endroit dans la rue est interdit ; un camping à l'année a aussi ses règles."
+   }
+  ],
+  "etapes": [
+   "Essayez trois mois sans rien rendre.",
+   "Trouvez l'adresse et le suivi du courrier.",
+   "Prévenez impôts, caisse de santé, retraite, banque, carte grise.",
+   "Numérisez tous vos papiers.",
+   "Prévoyez un point de chute en cas de maladie ou de panne longue."
+  ],
+  "solutions": [
+   {
+    "nom": "Être hébergé administrativement par un proche",
+    "pour": "Vous avez de la famille",
+    "plus": "Simple, gratuit",
+    "moins": "Il reçoit votre courrier et doit accepter",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Domiciliation à la mairie ou dans une association agréée",
+    "pour": "Personne pour vous héberger",
+    "plus": "Donne accès à tous vos droits",
+    "moins": "Lien avec la commune à prouver, contact tous les 3 mois",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Gardez toujours une trace de l'endroit où vous vivez vraiment : c'est lui qui compte pour les impôts et la santé.",
+  "astuce": "",
+  "voir": [
+   "domiciliation",
+   "assurance-annee",
+   "courrier-voyage",
+   "impots-sans-adresse",
+   "secu-nomade",
+   "vote-nomade"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17317",
+    "titre": "Service-Public.fr — Domiciliation des personnes sans domicile stable (page vérifiée le 10/10/2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1028",
+    "titre": "Service-Public.fr — Justifier de son domicile pour la carte grise (page vérifiée le 06/08/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34212",
+    "titre": "Service-Public.fr — Stationnement abusif (page vérifiée le 20/05/2025)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "domiciliation",
+  "theme": "admin",
+  "type": "vie",
+  "titre": "Je n'ai plus de logement, comment avoir une adresse ?",
+  "mots": [
+   "domiciliation",
+   "élection de domicile",
+   "CCAS",
+   "sans domicile stable",
+   "adresse administrative",
+   "mairie"
+  ],
+  "reponse": "Demandez une domiciliation au centre d'action sociale de la commune avec laquelle vous avez un lien, ou à une association agréée. Elle dure un an, est renouvelable et sert pour le courrier, les papiers, les droits et le vote.",
+  "verifier": [
+   {
+    "quoi": "Le lien avec la commune",
+    "comment": "Famille, travail, soins, enfant à l'école, séjour ?",
+    "si": "Apportez une preuve : attestation, contrat, certificat."
+   },
+   {
+    "quoi": "Votre situation",
+    "comment": "Vivre dans un véhicule sans adresse fixe est accepté.",
+    "si": "Hébergé longtemps chez un proche : utilisez plutôt son adresse."
+   }
+  ],
+  "etapes": [
+   "Prenez rendez-vous au centre d'action sociale ou à la mairie.",
+   "Expliquez votre mode de vie pendant l'entretien.",
+   "Attendez la réponse écrite, au plus 2 mois.",
+   "Passez ou téléphonez au moins une fois tous les 3 mois.",
+   "Demandez le renouvellement 2 mois avant la fin."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Accord pour 1 an renouvelable, contact au moins tous les 3 mois (Service-Public.fr, 10/10/2024)"
+  ],
+  "attention": "Plus de 3 mois sans nouvelles et la domiciliation peut être arrêtée : prévenez avant un long voyage à l'étranger.",
+  "astuce": "Un refus doit être écrit et motivé : vous pouvez le contester ou essayer une association agréée.",
+  "voir": [
+   "vivre-annee",
+   "courrier-voyage",
+   "sans-adresse-carte-grise",
+   "papiers-identite"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17317",
+    "titre": "Service-Public.fr — Domiciliation des personnes sans domicile stable (page vérifiée le 10/10/2024)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "courrier-voyage",
+  "theme": "admin",
+  "type": "vie",
+  "titre": "Comment recevoir mon courrier quand je voyage longtemps ?",
+  "mots": [
+   "courrier",
+   "réexpédition",
+   "La Poste",
+   "garde du courrier",
+   "lettre recommandée",
+   "poste restante",
+   "numériser courrier"
+  ],
+  "reponse": "Passez d'abord tout ce qui peut l'être en numérique, puis faites suivre le reste chez un proche ou par La Poste. Le vrai risque, c'est le recommandé jamais retiré.",
+  "verifier": [
+   {
+    "quoi": "Ce qui arrive encore sur papier",
+    "comment": "Faites la liste pendant deux mois : banque, impôts, assurance, amendes, santé.",
+    "si": "Demandez la version électronique à chacun."
+   },
+   {
+    "quoi": "La durée du voyage",
+    "comment": "Quelques semaines ou plus de six mois ?",
+    "si": "Garde du courrier, réexpédition ou proche de confiance."
+   }
+  ],
+  "etapes": [
+   "Activez les comptes en ligne : impôts, assurance maladie, retraite, banque, amendes.",
+   "Donnez une procuration postale à un proche pour les recommandés.",
+   "Demandez la réexpédition au moins une semaine avant le départ.",
+   "Demandez une photo des enveloppes importantes."
+  ],
+  "solutions": [
+   {
+    "nom": "Un proche relève et photographie",
+    "pour": "Tous les voyages",
+    "plus": "Gratuit, humain",
+    "moins": "Il faut quelqu'un de fiable",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Garde du courrier par La Poste",
+    "pour": "Absence de deux mois au plus",
+    "plus": "Rien ne déborde de la boîte",
+    "moins": "Rien ne vous suit",
+    "budget": "35 € (tarif lu en extrait fin 2026)",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Réexpédition temporaire",
+    "pour": "Adresse fixe à l'arrivée",
+    "plus": "Suit votre séjour",
+    "moins": "À refaire si vous bougez",
+    "budget": "37 à 86 € en France selon la durée (tarifs lus en extrait fin 2026)",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Service de numérisation du courrier",
+    "pour": "Voyage au long cours",
+    "plus": "Courrier lisible partout",
+    "moins": "Abonnement mensuel",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Une amende, un rappel de sécurité ou une lettre des impôts non lue continue de courir, même si vous êtes à l'autre bout du monde.",
+  "astuce": "",
+  "voir": [
+   "domiciliation",
+   "carte-grise-adresse",
+   "amende-majoree"
+  ],
+  "sources": [
+   {
+    "url": "https://www.laposte.fr/reexpedition-courrier-colis",
+    "titre": "La Poste — Réexpédition du courrier (tarifs lus en extrait de recherche, page non ouverte)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17317",
+    "titre": "Service-Public.fr — Domiciliation des personnes sans domicile stable (page vérifiée le 10/10/2024)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "impots-sans-adresse",
+  "theme": "admin",
+  "type": "vie",
+  "titre": "Où déclarer mes impôts si je vis en camping-car ?",
+  "mots": [
+   "impôts",
+   "déclaration de revenus",
+   "résidence fiscale",
+   "sans adresse",
+   "tour du monde",
+   "centre des impôts"
+  ],
+  "reponse": "Vous continuez à déclarer en ligne, avec l'adresse où vous recevez votre courrier. Vivre sur la route ne supprime pas l'impôt sur le revenu : tant que la France reste votre centre de vie, vous y déclarez tous vos revenus.",
+  "verifier": [
+   {
+    "quoi": "Votre centre de vie",
+    "comment": "Où sont votre famille, vos revenus, votre séjour principal ?",
+    "si": "En France : déclaration en France, même après des mois à l'étranger."
+   },
+   {
+    "quoi": "L'adresse dans votre espace",
+    "comment": "Vérifiez-la à chaque printemps.",
+    "si": "Hébergé : ajoutez « chez ». Domicilié : l'adresse du centre d'action sociale."
+   },
+   {
+    "quoi": "La taxe d'habitation",
+    "comment": "Supprimée pour la résidence principale.",
+    "si": "Vous gardez une maison : elle peut être vue comme résidence secondaire, posez la question."
+   }
+  ],
+  "etapes": [
+   "Changez l'adresse dans votre espace en ligne.",
+   "Écrivez par la messagerie sécurisée pour expliquer votre situation.",
+   "Déclarez aussi la location de votre logement ou de votre camping-car.",
+   "Gardez les justificatifs de séjour si vous passez beaucoup de temps hors de France."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Sans domicile fixe : le service des impôts est celui de la commune de rattachement ; grand voyage : celle de la personne qui vous représente (doctrine fiscale de 2012, à confirmer)"
+  ],
+  "attention": "Partir longtemps ne fait pas de vous un non-résident. Mal déclaré, cela se paie des années plus tard.",
+  "astuce": "",
+  "voir": [
+   "vivre-annee",
+   "louer-son-camping-car",
+   "courrier-voyage"
+  ],
+  "sources": [
+   {
+    "url": "https://bofip.impots.gouv.fr/export/pdf/9817",
+    "titre": "BOFiP — Déclaration des revenus, lieu de dépôt (12/09/2012)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE52946.pdf",
+    "titre": "Assemblée nationale — Revenus de la location d'un camping-car (24/05/2016)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "secu-nomade",
+  "theme": "admin",
+  "type": "vie",
+  "titre": "Suis-je encore remboursé par la Sécurité sociale en vivant sur la route ?",
+  "mots": [
+   "Sécurité sociale",
+   "carte Vitale",
+   "médecin traitant",
+   "Puma",
+   "CPAM",
+   "mutuelle",
+   "résidence stable"
+  ],
+  "reponse": "Oui, tant que vous travaillez ou vivez en France de façon stable. Il faut une adresse, même une domiciliation. Si vous passez plus de six mois par an à l'étranger, parlez-en d'abord à votre caisse.",
+  "verifier": [
+   {
+    "quoi": "L'adresse",
+    "comment": "Mettez-la à jour dans votre compte.",
+    "si": "Pas d'adresse : domiciliation."
+   },
+   {
+    "quoi": "Le temps passé en France",
+    "comment": "Comptez les jours dans l'année.",
+    "si": "Moins de six mois en France : vos droits peuvent s'arrêter."
+   },
+   {
+    "quoi": "Les ordonnances",
+    "comment": "Demandez à votre médecin et à votre pharmacie une délivrance pour toute la durée du voyage.",
+    "si": "Traitement long : préparez-le un mois avant."
+   }
+  ],
+  "etapes": [
+   "Mettez à jour carte Vitale et mutuelle avant le départ.",
+   "Gardez votre médecin traitant et utilisez la téléconsultation.",
+   "Loin de chez vous, dites que vous êtes « hors de votre résidence habituelle » pour être bien remboursé.",
+   "Notez groupe sanguin, allergies et traitements sur une fiche à bord."
+  ],
+  "solutions": [
+   {
+    "nom": "Téléconsultation",
+    "pour": "Petit souci loin de tout",
+    "plus": "Ordonnance sur le téléphone",
+    "moins": "Il faut du réseau",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Pharmacie",
+    "pour": "Conseil de proximité",
+    "plus": "Sans rendez-vous",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Protection maladie : travailler ou résider en France de façon stable et régulière (Service-Public.fr, 13/05/2026)"
+  ],
+  "attention": "Une participation est prévue par la loi pour certains résidents sans activité et couverts par une convention internationale ; le décret était attendu en mai 2026.",
+  "astuce": "",
+  "voir": [
+   "soins-etranger",
+   "domiciliation",
+   "vivre-annee"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34047",
+    "titre": "Service-Public.fr — Protection universelle maladie (page vérifiée le 13/05/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17317",
+    "titre": "Service-Public.fr — Domiciliation des personnes sans domicile stable (page vérifiée le 10/10/2024)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "soins-etranger",
+  "theme": "admin",
+  "type": "vie",
+  "titre": "Je tombe malade à l'étranger, suis-je remboursé ?",
+  "mots": [
+   "carte européenne",
+   "CEAM",
+   "soins à l'étranger",
+   "hôpital étranger",
+   "rapatriement",
+   "assurance voyage",
+   "Maroc santé"
+  ],
+  "reponse": "En Europe, prenez la carte européenne d'assurance maladie : elle est gratuite. Ailleurs, seuls les soins urgents peuvent être remboursés, et rarement en entier : prenez une assurance voyage.",
+  "verifier": [
+   {
+    "quoi": "La carte européenne",
+    "comment": "Regardez la date : elle est limitée dans le temps.",
+    "si": "Une carte par personne, enfants compris. À demander 3 semaines avant."
+   },
+   {
+    "quoi": "Le rapatriement",
+    "comment": "Lisez assurance du camping-car, mutuelle et carte bancaire.",
+    "si": "La Sécurité sociale ne le paie pas."
+   },
+   {
+    "quoi": "La durée",
+    "comment": "Cherchez la limite, souvent 90 jours pour les cartes bancaires.",
+    "si": "Voyage plus long : contrat dédié."
+   }
+  ],
+  "etapes": [
+   "Demandez la carte européenne dans votre compte en ligne.",
+   "Emportez ordonnances avec le nom scientifique des médicaments.",
+   "Sur place, gardez factures et preuves de paiement.",
+   "Au retour, envoyez le formulaire « soins reçus à l'étranger »."
+  ],
+  "solutions": [
+   {
+    "nom": "Carte européenne d'assurance maladie",
+    "pour": "Europe, Suisse, Royaume-Uni",
+    "plus": "Mêmes droits qu'un habitant du pays",
+    "moins": "Pas les cliniques privées ni le rapatriement",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Assurance voyage",
+    "pour": "Hors Europe ou séjour long",
+    "plus": "Hospitalisation, rapatriement",
+    "moins": "À comparer : plafonds, âge, maladies connues",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Carte européenne valable dans l'Espace économique européen, en Suisse et au Royaume-Uni (Service-Public.fr, 07/08/2026)"
+  ],
+  "attention": "N'avancez pas de gros frais sans appeler votre assistance : un accord avant est souvent exigé.",
+  "astuce": "",
+  "voir": [
+   "secu-nomade",
+   "assurance-hors-europe",
+   "assistance"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F213",
+    "titre": "Service-Public.fr — Remboursement des soins à l'étranger (page vérifiée le 07/08/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "ecole-nomade",
+  "theme": "admin",
+  "type": "vie",
+  "titre": "Peut-on voyager toute l'année avec des enfants d'âge scolaire ?",
+  "mots": [
+   "école",
+   "instruction en famille",
+   "CNED",
+   "enfant",
+   "itinérance",
+   "voyage en famille",
+   "autorisation"
+  ],
+  "reponse": "Oui, mais entre 3 et 16 ans l'instruction est obligatoire et il faut une autorisation de l'Éducation nationale pour la faire en famille. « L'itinérance de la famille en France » est un motif prévu.",
+  "verifier": [
+   {
+    "quoi": "La durée",
+    "comment": "Quelques semaines ou une année ?",
+    "si": "Courte absence : parlez-en au directeur. Longue : autorisation."
+   },
+   {
+    "quoi": "Le lieu",
+    "comment": "En France ou à l'étranger ?",
+    "si": "Un enfant français qui habite à l'étranger n'est pas soumis à cette autorisation."
+   },
+   {
+    "quoi": "Votre temps",
+    "comment": "Pouvez-vous assurer deux à trois heures de travail par jour ?",
+    "si": "Sinon, école à chaque étape."
+   }
+  ],
+  "etapes": [
+   "Demandez l'autorisation entre le 1er mars et le 31 mai pour la rentrée suivante.",
+   "Joignez identité, domicile et preuves de l'itinérance.",
+   "Attendez la réponse : au bout de 2 mois, le silence vaut accord.",
+   "Refus : recours sous 15 jours.",
+   "Acceptez les contrôles de la mairie et de l'inspection."
+  ],
+  "solutions": [
+   {
+    "nom": "Cours à distance réglementés du CNED",
+    "pour": "Itinérance reconnue",
+    "plus": "Programme officiel, suivi, gratuit dans ce cadre",
+    "moins": "Courrier ou internet régulier",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Accueil ponctuel dans l'école du lieu d'étape",
+    "pour": "Séjour de quelques semaines",
+    "plus": "Copains, vraie classe",
+    "moins": "À demander à la mairie ou à l'école",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Autorisation valable un an, à redemander (Service-Public.fr, 30/01/2026)"
+  ],
+  "attention": "Partir sans autorisation expose à une mise en demeure de réinscrire l'enfant.",
+  "astuce": "Gardez les cahiers, photos et dates : c'est ce que regarde l'inspecteur.",
+  "voir": [
+   "vivre-annee",
+   "domiciliation"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F23429",
+    "titre": "Service-Public.fr — Instruction dans la famille (page vérifiée le 30/01/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.cned.fr/professionnels-formation/familles-itinerantes/parcours-scolaire-evaluation",
+    "titre": "CNED — Familles itinérantes",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "banque-nomade",
+  "theme": "admin",
+  "type": "vie",
+  "titre": "Une banque peut-elle me refuser un compte parce que je vis en camping-car ?",
+  "mots": [
+   "banque",
+   "ouvrir un compte",
+   "droit au compte",
+   "justificatif de domicile",
+   "carte bancaire",
+   "Banque de France"
+  ],
+  "reponse": "Elle peut refuser, mais si vous n'avez aucun compte, la Banque de France désigne une banque qui doit vous en ouvrir un. Une attestation de domiciliation sert de justificatif d'adresse.",
+  "verifier": [
+   {
+    "quoi": "Votre compte actuel",
+    "comment": "Gardez-le : changez seulement l'adresse.",
+    "si": "Une adresse à jour évite le blocage."
+   },
+   {
+    "quoi": "Le refus",
+    "comment": "Demandez la lettre de refus.",
+    "si": "Sans réponse au bout de 15 jours, c'est un refus."
+   }
+  ],
+  "etapes": [
+   "Présentez pièce d'identité et attestation de domiciliation ou d'hébergement.",
+   "Refus : saisissez la Banque de France avec la lettre.",
+   "Prévenez la banque avant un long voyage et relevez les plafonds.",
+   "Gardez deux cartes de réseaux différents, rangées à deux endroits."
+  ],
+  "solutions": [
+   {
+    "nom": "Compte joint ou individuel conservé",
+    "pour": "Vous avez déjà un compte",
+    "plus": "Rien à refaire",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Procédure du droit au compte",
+    "pour": "Refus partout",
+    "plus": "Obligatoire pour la banque désignée, services de base gratuits",
+    "moins": "Un seul compte, services limités",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "15 jours sans réponse = refus (Service-Public.fr, 19/10/2026)"
+  ],
+  "attention": "Cette procédure n'existe que si vous n'avez aucun compte individuel en France.",
+  "astuce": "",
+  "voir": [
+   "domiciliation",
+   "vivre-annee"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2417",
+    "titre": "Service-Public.fr — Droit au compte (page vérifiée le 19/10/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "vote-nomade",
+  "theme": "admin",
+  "type": "vie",
+  "titre": "Comment voter quand on vit ou voyage en camping-car ?",
+  "mots": [
+   "voter",
+   "liste électorale",
+   "procuration",
+   "élection 2027",
+   "sans domicile",
+   "inscription"
+  ],
+  "reponse": "Restez inscrit là où vous avez une attache, et donnez une procuration si vous êtes loin. Avec une domiciliation, vous pouvez vous inscrire dans la commune de l'organisme.",
+  "verifier": [
+   {
+    "quoi": "Votre inscription",
+    "comment": "Vérifiez-la en ligne : c'est immédiat.",
+    "si": "Radié : inscrivez-vous avant le 6e vendredi qui précède le premier tour."
+   },
+   {
+    "quoi": "Votre lien avec la commune",
+    "comment": "Domicile depuis 6 mois, taxe foncière depuis 2 ans ou domiciliation ?",
+    "si": "Un seul de ces liens suffit."
+   }
+  ],
+  "etapes": [
+   "Vérifiez votre inscription en ligne.",
+   "Changez de commune en ligne si besoin.",
+   "Faites la procuration en ligne, puis validez-la dans une gendarmerie ou un commissariat.",
+   "Prévenez la personne : elle vote dans votre bureau."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Élection présidentielle : 11 et 25 avril 2027",
+   "Personnes sans domicile et gens du voyage : inscription dans la commune de domiciliation (Service-Public.fr, 03/03/2026)"
+  ],
+  "attention": "Faites la procuration plusieurs semaines avant, pas la veille.",
+  "astuce": "",
+  "voir": [
+   "domiciliation",
+   "vivre-annee"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1367",
+    "titre": "Service-Public.fr — Première inscription sur les listes électorales (page vérifiée le 03/03/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1372",
+    "titre": "Service-Public.fr — Listes électorales et déménagement (page vérifiée le 20/11/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "papiers-identite",
+  "theme": "admin",
+  "type": "vie",
+  "titre": "Ma carte d'identité expire pendant mon voyage, où la refaire ?",
+  "mots": [
+   "carte d'identité",
+   "passeport",
+   "renouveler papiers",
+   "mairie",
+   "sans adresse",
+   "rendez-vous mairie"
+  ],
+  "reponse": "Dans n'importe quelle mairie de France équipée, pas seulement la vôtre. Cherchez une petite ville avec un rendez-vous rapide sur votre route, et prévoyez d'y repasser : la carte se retire là où vous l'avez demandée.",
+  "verifier": [
+   {
+    "quoi": "La date",
+    "comment": "Regardez toutes les pièces : carte, passeport, permis, carte européenne.",
+    "si": "Moins de six mois : lancez la demande avant de partir à l'étranger."
+   },
+   {
+    "quoi": "Le justificatif d'adresse",
+    "comment": "Domicile, hébergement ou domiciliation.",
+    "si": "De moins d'un an."
+   },
+   {
+    "quoi": "Le pays visité",
+    "comment": "Carte ou passeport exigé ? Durée restante demandée ?",
+    "si": "Hors Union européenne, le passeport est souvent obligatoire."
+   }
+  ],
+  "etapes": [
+   "Faites la pré-demande en ligne et notez le numéro.",
+   "Prenez rendez-vous dans une mairie sur votre route.",
+   "Venez avec photo récente, ancien titre et justificatif.",
+   "Suivez la fabrication par SMS et repassez la chercher."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "La carte d'identité est gratuite (Service-Public.fr, 08/04/2026)"
+  ],
+  "attention": "Perdue ou volée : déclarez-le tout de suite, le renouvellement devient payant.",
+  "astuce": "",
+  "voir": [
+   "domiciliation",
+   "validite-permis"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1341",
+    "titre": "Service-Public.fr — Carte d'identité d'un majeur (page vérifiée le 08/04/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "sans-adresse-carte-grise",
+  "theme": "admin",
+  "type": "vie",
+  "titre": "Quelle adresse mettre sur la carte grise et le permis si je vis en camping-car ?",
+  "mots": [
+   "carte grise sans domicile",
+   "adresse camping",
+   "hébergé",
+   "justificatif de domicile",
+   "permis sans domicile"
+  ],
+  "reponse": "Trois solutions acceptées : un proche qui vous héberge, une attestation de domiciliation, ou la facture du camping où vous habitez.",
+  "verifier": [
+   {
+    "quoi": "Hébergé chez un proche",
+    "comment": "Sa pièce d'identité, son justificatif et une attestation signée par vous deux.",
+    "si": "L'adresse s'écrit « chez » suivi de son nom."
+   },
+   {
+    "quoi": "Domicilié",
+    "comment": "Attestation du centre d'action sociale ou de l'association agréée.",
+    "si": "Vérifiez qu'elle est encore valable."
+   },
+   {
+    "quoi": "Au camping",
+    "comment": "Facture faite par le gérant.",
+    "si": "Elle doit porter votre nom."
+   }
+  ],
+  "etapes": [
+   "Choisissez une adresse où le courrier est relevé.",
+   "Joignez les pièces dans la démarche en ligne.",
+   "Mettez la même adresse chez l'assureur."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Ces justificatifs sont acceptés pour la carte grise (Service-Public.fr, 06/08/2025) et la domiciliation pour le permis (Service-Public.fr, 27/04/2026)"
+  ],
+  "attention": "Une adresse de complaisance où personne ne lit le courrier, ce sont des amendes majorées assurées.",
+  "astuce": "",
+  "voir": [
+   "domiciliation",
+   "carte-grise-adresse",
+   "courrier-voyage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1028",
+    "titre": "Service-Public.fr — Justifier de son domicile pour la carte grise (page vérifiée le 06/08/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31847",
+    "titre": "Service-Public.fr — Justificatifs de domicile pour le permis (page vérifiée le 27/04/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "succession",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Mon conjoint est décédé, que faire du camping-car ?",
+  "mots": [
+   "succession",
+   "décès",
+   "héritage",
+   "carte grise héritier",
+   "vendre camping-car défunt",
+   "veuve",
+   "veuf"
+  ],
+  "reponse": "Prévenez d'abord l'assureur, puis choisissez : le garder et refaire la carte grise au nom de l'héritier, ou le vendre. Dans les 3 mois après le décès, la vente est possible sans refaire la carte grise.",
+  "verifier": [
+   {
+    "quoi": "Les noms sur la carte grise",
+    "comment": "Le vôtre y figure-t-il ?",
+    "si": "Vous étiez mariés en communauté : elle peut passer à votre nom."
+   },
+   {
+    "quoi": "Les héritiers",
+    "comment": "Êtes-vous seul ?",
+    "si": "Plusieurs : tous doivent signer l'attestation et la vente."
+   },
+   {
+    "quoi": "La date",
+    "comment": "Comptez depuis le décès.",
+    "si": "Plus de 3 mois et le véhicule a roulé : nouvelle carte grise obligatoire avant de vendre."
+   },
+   {
+    "quoi": "L'assurance",
+    "comment": "Demandez que le contrat continue à votre nom.",
+    "si": "Personne ne doit conduire sans confirmation."
+   }
+  ],
+  "etapes": [
+   "Prévenez l'assureur et l'organisme de crédit (une assurance décès peut solder le prêt).",
+   "Demandez au notaire une attestation, ou faites l'attestation signée par tous les héritiers avec le certificat de décès.",
+   "Pour garder : demandez la carte grise en ligne.",
+   "Pour vendre : certificat de cession au nom des héritiers, situation administrative de moins de 15 jours, contrôle technique de moins de 6 mois.",
+   "Terminez la déclaration en ligne sous 15 jours."
+  ],
+  "solutions": [
+   {
+    "nom": "Le garder",
+    "pour": "Vous voulez continuer à voyager",
+    "plus": "Le véhicule que vous connaissez",
+    "moins": "Faites une prise en main de la conduite et des appareils",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Le confier à un professionnel pour la vente",
+    "pour": "Vous ne voulez pas gérer les visites",
+    "plus": "Tout est fait pour vous",
+    "moins": "Prix plus bas ou commission",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "3 mois après le décès (Service-Public.fr, 13/01/2025)"
+  ],
+  "attention": "Méfiez-vous des acheteurs qui se présentent très vite après un décès avec un prix « cash ».",
+  "astuce": "Prenez votre temps : beaucoup de concessions acceptent de garder le véhicule quelques semaines et de vous réexpliquer son fonctionnement.",
+  "voir": [
+   "vendre-camping-car",
+   "declarer-cession",
+   "arnaque-vente"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1480",
+    "titre": "Service-Public.fr — Hériter d'un véhicule immatriculé en France (page vérifiée le 13/01/2025)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "divorce-camping-car",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "On se sépare, qui garde le camping-car et la carte grise ?",
+  "mots": [
+   "divorce",
+   "séparation",
+   "cotitulaire",
+   "retirer un nom",
+   "concubin",
+   "pacs",
+   "partage"
+  ],
+  "reponse": "Celui qui le garde doit avoir la carte grise à son seul nom. Après un divorce, la démarche évite la taxe régionale. Entre concubins, elle compte comme un changement de propriétaire.",
+  "verifier": [
+   {
+    "quoi": "Les noms",
+    "comment": "Regardez les cases C.1 et C.4.1.",
+    "si": "Deux noms : personne ne peut vendre seul."
+   },
+   {
+    "quoi": "Le jugement ou la convention",
+    "comment": "Le camping-car y est-il nommé, avec sa marque et son immatriculation ?",
+    "si": "Non : faites-le préciser par l'avocat ou le notaire."
+   },
+   {
+    "quoi": "Le crédit et l'assurance",
+    "comment": "Aux deux noms ?",
+    "si": "Écrivez à la banque et à l'assureur : la carte grise ne change pas le prêt."
+   }
+  ],
+  "etapes": [
+   "Écrivez l'accord : qui garde, à quel prix, qui paie le crédit.",
+   "Demandez la nouvelle carte grise en ligne avec le jugement.",
+   "Refaites l'assurance au bon nom.",
+   "Récupérez vos papiers et objets personnels."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Contrôle technique valable demandé si le véhicule a plus de 4 ans (Service-Public.fr, 20/10/2025)"
+  ],
+  "attention": "Tant que les deux noms restent, les deux peuvent recevoir les amendes et les frais.",
+  "astuce": "",
+  "voir": [
+   "gage-opposition",
+   "carte-grise-achat"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34748",
+    "titre": "Service-Public.fr — Carte grise après un divorce (page vérifiée le 20/10/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10477",
+    "titre": "Service-Public.fr — Titulaire et cotitulaires (page vérifiée le 15/12/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31218",
+    "titre": "Service-Public.fr — Retirer un nom de la carte grise (page vérifiée le lu en extrait, 12/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "partir-etranger",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Je pars vivre à l'étranger, puis-je garder mon camping-car immatriculé en France ?",
+  "mots": [
+   "expatrié",
+   "partir à l'étranger",
+   "immatriculation française",
+   "non-résident",
+   "cotitulaire",
+   "adresse en France"
+  ],
+  "reponse": "Oui si vous gardez une vraie adresse en France. Sinon, non : l'immatriculation française demande un domicile en France. Solution prévue : ajouter un proche comme cotitulaire, son adresse devient celle de la carte grise.",
+  "verifier": [
+   {
+    "quoi": "Votre adresse en France",
+    "comment": "Logement gardé ou plus rien ?",
+    "si": "Plus rien : ajoutez un cotitulaire ou immatriculez dans votre nouveau pays."
+   },
+   {
+    "quoi": "Où dort le camping-car",
+    "comment": "En France, ou avec vous ?",
+    "si": "Avec vous : la plupart des pays exigent leur immatriculation après quelques mois."
+   },
+   {
+    "quoi": "L'assureur",
+    "comment": "Accepte-t-il un propriétaire qui vit à l'étranger ?",
+    "si": "Demandez la réponse écrite avant de partir."
+   }
+  ],
+  "etapes": [
+   "Prévenez l'assureur et le lieu de gardiennage.",
+   "Ajoutez le cotitulaire sur la carte grise en ligne si besoin.",
+   "Vérifiez les règles d'immatriculation de votre pays d'accueil.",
+   "Gardez le contrôle technique à jour pour vos retours."
+  ],
+  "solutions": [
+   {
+    "nom": "Proche cotitulaire en France",
+    "pour": "Camping-car utilisé pendant vos vacances en France",
+    "plus": "Immatriculation française gardée",
+    "moins": "Il devient aussi responsable des amendes",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Vendre avant de partir",
+    "pour": "Absence de plusieurs années",
+    "plus": "Plus de frais",
+    "moins": "Il faudra racheter",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Immatriculer dans le nouveau pays",
+    "pour": "Vous l'emmenez",
+    "plus": "En règle sur place",
+    "moins": "Taxes et contrôles locaux",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Sans adresse en France, pas d'immatriculation française (réponse du ministère de l'Intérieur, 19/05/2020 ; fiche publique mise à jour le 13/01/2025)"
+  ],
+  "attention": "Une fausse adresse en France peut faire refuser l'indemnisation après un accident.",
+  "astuce": "",
+  "voir": [
+   "revenir-france",
+   "assurance-hors-europe",
+   "sans-adresse-carte-grise"
+  ],
+  "sources": [
+   {
+    "url": "https://www.justice.fr/fiche/faire-vehicule-on-part-installer-etranger",
+    "titre": "Justice.fr / Service Public — Que faire de son véhicule quand on part à l'étranger (13/01/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://questions.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE24558.pdf",
+    "titre": "Assemblée nationale — Immatriculation et résidence à l'étranger (réponse du 19/05/2020)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "revenir-france",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Je reviens m'installer en France avec un camping-car étranger",
+  "mots": [
+   "retour en France",
+   "expatrié",
+   "immatriculer véhicule étranger",
+   "s'installer en France",
+   "permis étranger",
+   "échange de permis"
+  ],
+  "reponse": "Vous avez un mois pour demander une immatriculation française. Votre permis européen reste valable ; un permis d'un autre pays doit être échangé dans l'année.",
+  "verifier": [
+   {
+    "quoi": "Le pays d'immatriculation",
+    "comment": "Union européenne ou non ?",
+    "si": "Hors Union : passage en douane et taxes possibles."
+   },
+   {
+    "quoi": "La conformité",
+    "comment": "Avez-vous le certificat de conformité européen ?",
+    "si": "Non : prévoyez une réception avant l'immatriculation."
+   },
+   {
+    "quoi": "Le contrôle technique",
+    "comment": "Plus de 4 ans : moins de 6 mois.",
+    "si": "Un contrôle fait dans le pays européen d'origine est accepté."
+   },
+   {
+    "quoi": "Votre permis",
+    "comment": "Où a-t-il été délivré ?",
+    "si": "Hors Europe : un an pour demander l'échange, sinon il n'est plus valable."
+   }
+  ],
+  "etapes": [
+   "Trouvez une assurance provisoire avec le numéro de série.",
+   "Demandez le quitus fiscal ou le document de douane.",
+   "Demandez la carte grise en ligne.",
+   "Faites poser les plaques et prévenez l'assureur."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "1 mois pour immatriculer (Service-Public.fr, 26/02/2026 et 03/03/2026)",
+   "1 an pour échanger un permis non européen (Service-Public.fr, 01/06/2026)"
+  ],
+  "attention": "Rouler des années avec une plaque étrangère en habitant en France, c'est une amende et un problème d'assurance.",
+  "astuce": "",
+  "voir": [
+   "acheter-etranger",
+   "partir-etranger",
+   "carte-grise-achat"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10519",
+    "titre": "Service-Public.fr — S'installer en France avec son véhicule (page vérifiée le 26/02/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.justice.fr/fiche/expatrie-revenir-france-vehicule",
+    "titre": "Justice.fr / Service Public — Expatrié qui revient avec son véhicule (03/03/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1460",
+    "titre": "Service-Public.fr — Échange d'un permis non européen (page vérifiée le 01/06/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "visiteur-permis-etranger",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Un ami étranger peut-il conduire mon camping-car en France ?",
+  "mots": [
+   "permis étranger",
+   "permis international",
+   "visiteur",
+   "conducteur étranger",
+   "traduction permis",
+   "Maroc",
+   "Algérie",
+   "Canada"
+  ],
+  "reponse": "Avec un permis européen valable, oui. Avec un autre permis, oui pour un court séjour de moins de 6 mois, s'il est valable et écrit en français, ou accompagné d'un permis international ou d'une traduction officielle.",
+  "verifier": [
+   {
+    "quoi": "La catégorie",
+    "comment": "Son permis permet-il 3,5 t ?",
+    "si": "Au-dessus de 3,5 t, il lui faut la catégorie équivalente au C1."
+   },
+   {
+    "quoi": "La langue",
+    "comment": "Est-il en français ?",
+    "si": "Non : permis international ou traduction officielle."
+   },
+   {
+    "quoi": "Votre assurance",
+    "comment": "Le conducteur étranger est-il accepté ?",
+    "si": "Demandez un accord écrit avec son nom et les dates."
+   }
+  ],
+  "etapes": [
+   "Photographiez son permis et envoyez-le à l'assureur.",
+   "Faites un essai ensemble sur un parking vide.",
+   "Rappelez les règles françaises : priorité à droite, limitations, hauteur."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Court séjour : moins de 6 mois (Service-Public.fr, 01/06/2026)"
+  ],
+  "attention": "S'il s'installe en France, la règle change : échange du permis dans l'année.",
+  "astuce": "",
+  "voir": [
+   "assurance-pret",
+   "revenir-france",
+   "permis-c1"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2611",
+    "titre": "Service-Public.fr — Conduire avec un permis étranger pendant un court séjour (page vérifiée le 01/06/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34822",
+    "titre": "Service-Public.fr — Conduire en France avec un permis étranger (page vérifiée le 13/08/2025)",
     "langue": "fr"
    }
   ],

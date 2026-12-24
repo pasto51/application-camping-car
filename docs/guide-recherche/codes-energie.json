@@ -10491,7 +10491,7 @@
   "appliance": "Station d’énergie portable (code sur l’écran)",
   "models": "Explorer 240 à 5000 (Pro, Plus, V2)",
   "kind": "energie",
-  "code": "Thermomètre rouge",
+  "code": "Avertissement température",
   "aliases": [
    "high temperature warning Jackery",
    "température élevée Jackery"
@@ -10723,5 +10723,5233 @@
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
   "source": "https://www.electrodepot.fr/media/wysiwyg/page/notice/pdf/fr/N10019344.pdf#page=19"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E01",
+  "aliases": [
+   "E1",
+   "E 1",
+   "Error 1",
+   "Erreur 1"
+  ],
+  "meaning": "La batterie est trop déchargée : l’appareil s’est protégé.",
+  "steps": [
+   "Éteignez les appareils branchés sur le convertisseur.",
+   "Rechargez la batterie : borne, route ou soleil.",
+   "Mesurez la batterie au repos : sous 11 V, elle a souffert."
+  ],
+  "workshop": "L’atelier teste la batterie si le code revient.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E03",
+  "aliases": [
+   "E3",
+   "E 3",
+   "Error 3",
+   "Erreur 3"
+  ],
+  "meaning": "L’appareil ne voit pas de batterie.",
+  "steps": [
+   "Vérifiez que le coupe-batterie de la cellule est fermé (en marche).",
+   "Regardez le gros fusible de la batterie et les cosses, sans rien démonter."
+  ],
+  "workshop": "L’atelier contrôle les câbles et le fusible entre la batterie et l’appareil.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Assortiment de fusibles de rechange pour camping-car",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E06",
+  "aliases": [
+   "E6",
+   "E 6",
+   "Error 6",
+   "Erreur 6"
+  ],
+  "meaning": "La tension de charge de la batterie est montée trop haut.",
+  "steps": [
+   "Arrêtez la charge : débranchez le câble de la borne.",
+   "Arrêtez les autres chargeurs (panneau solaire, moteur).",
+   "Vérifiez que le bon type de batterie est réglé dans l’appareil."
+  ],
+  "workshop": "L’atelier contrôle les réglages et la batterie.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Contrôleur de batterie (testeur de tension 12 V)",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E08",
+  "aliases": [
+   "E8",
+   "E 8",
+   "Error 8",
+   "Erreur 8"
+  ],
+  "meaning": "Panne interne de l’appareil.",
+  "steps": [
+   "Éteignez l’appareil, débranchez la borne, attendez quelques minutes et rallumez une seule fois.",
+   "Si le code revient, laissez-le éteint."
+  ],
+  "workshop": "Notez le code et voyez l’atelier ou le service technique du fabricant.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E29",
+  "aliases": [
+   "E 29",
+   "Error 29",
+   "Erreur 29"
+  ],
+  "meaning": "Panne interne de l’appareil.",
+  "steps": [
+   "Éteignez l’appareil, débranchez la borne, attendez quelques minutes et rallumez une seule fois.",
+   "Si le code revient, laissez-le éteint."
+  ],
+  "workshop": "Notez le code et voyez l’atelier ou le service technique du fabricant.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E75",
+  "aliases": [
+   "E 75",
+   "Error 75",
+   "Erreur 75"
+  ],
+  "meaning": "Panne interne de l’appareil.",
+  "steps": [
+   "Éteignez l’appareil, débranchez la borne, attendez quelques minutes et rallumez une seule fois.",
+   "Si le code revient, laissez-le éteint."
+  ],
+  "workshop": "Notez le code et voyez l’atelier ou le service technique du fabricant.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E77",
+  "aliases": [
+   "E 77",
+   "Error 77",
+   "Erreur 77"
+  ],
+  "meaning": "Panne interne de l’appareil.",
+  "steps": [
+   "Éteignez l’appareil, débranchez la borne, attendez quelques minutes et rallumez une seule fois.",
+   "Si le code revient, laissez-le éteint."
+  ],
+  "workshop": "Notez le code et voyez l’atelier ou le service technique du fabricant.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E14",
+  "aliases": [
+   "E 14",
+   "Error 14",
+   "Erreur 14"
+  ],
+  "meaning": "Trop d’appareils 230 V branchés en même temps.",
+  "steps": [
+   "Débranchez les plus gros : chauffage, bouilloire, sèche-cheveux, climatiseur.",
+   "Rallumez, puis rebranchez les appareils un par un."
+  ],
+  "workshop": "L’atelier vérifie si l’appareil est assez puissant pour votre usage.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E15",
+  "aliases": [
+   "E 15",
+   "Error 15",
+   "Erreur 15"
+  ],
+  "meaning": "Le convertisseur tire trop de courant sur la batterie.",
+  "steps": [
+   "Débranchez les gros appareils 230 V et rallumez.",
+   "Vérifiez que la batterie est bien chargée."
+  ],
+  "workshop": "L’atelier contrôle la section des câbles et l’état de la batterie.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E17",
+  "aliases": [
+   "E 17",
+   "Error 17",
+   "Erreur 17"
+  ],
+  "meaning": "Court-circuit sur la sortie 230 V.",
+  "steps": [
+   "Éteignez l’appareil et débranchez tout ce qui est sur les prises.",
+   "Rallumez sans rien brancher.",
+   "Rebranchez un par un : celui qui redonne le code est en panne."
+  ],
+  "workshop": "Si le code reste sans rien de branché, le circuit 230 V est à contrôler à l’atelier.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E18",
+  "aliases": [
+   "E 18",
+   "Error 18",
+   "Erreur 18"
+  ],
+  "meaning": "Le courant de charge est trop fort.",
+  "steps": [
+   "Débranchez la borne puis rebranchez-la.",
+   "Vérifiez que le courant de charge réglé convient à la batterie."
+  ],
+  "workshop": "L’atelier règle le courant de charge et contrôle la batterie.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E20",
+  "aliases": [
+   "E 20",
+   "Error 20",
+   "Erreur 20"
+  ],
+  "meaning": "L’appareil est trop chaud à l’intérieur.",
+  "steps": [
+   "Éteignez-le et laissez-le refroidir.",
+   "Dégagez tout ce qui bouche ses grilles.",
+   "Réduisez les appareils branchés."
+  ],
+  "workshop": "L’atelier améliore l’aération du coffre.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E21",
+  "aliases": [
+   "E 21",
+   "Error 21",
+   "Erreur 21"
+  ],
+  "meaning": "Un ventilateur de l’appareil ne tourne pas bien.",
+  "steps": [
+   "Éteignez l’appareil.",
+   "Vérifiez que rien ne bloque les grilles, sans rien démonter."
+  ],
+  "workshop": "L’atelier ou le service technique remplace le ventilateur.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E27",
+  "aliases": [
+   "E 27",
+   "Error 27",
+   "Erreur 27"
+  ],
+  "meaning": "La batterie est trop chaude : l’appareil se protège.",
+  "steps": [
+   "Arrêtez la charge et aérez le coffre de la batterie.",
+   "Laissez refroidir avant de relancer."
+  ],
+  "workshop": "L’atelier teste la batterie si elle chauffe encore.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E33",
+  "aliases": [
+   "E 33",
+   "Error 33",
+   "Erreur 33"
+  ],
+  "meaning": "Avertissement : la tension de la batterie est trop haute.",
+  "steps": [
+   "Arrêtez les autres chargeurs.",
+   "Vérifiez le type de batterie réglé."
+  ],
+  "workshop": "L’atelier contrôle les chargeurs si l’avertissement reste.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Contrôleur de batterie (testeur de tension 12 V)",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E34",
+  "aliases": [
+   "E 34",
+   "Error 34",
+   "Erreur 34"
+  ],
+  "meaning": "Avertissement : la batterie est basse, la coupure est proche.",
+  "steps": [
+   "Éteignez les gros appareils et rechargez."
+  ],
+  "workshop": "L’atelier teste la batterie si elle se vide trop vite.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E50",
+  "aliases": [
+   "E 50",
+   "Error 50",
+   "Erreur 50"
+  ],
+  "meaning": "La tension de la batterie est trop haute : l’appareil s’est arrêté.",
+  "steps": [
+   "Arrêtez tous les chargeurs (borne, solaire, moteur).",
+   "Laissez la tension redescendre, puis rallumez."
+  ],
+  "workshop": "L’atelier cherche le chargeur en cause.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Contrôleur de batterie (testeur de tension 12 V)",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E63",
+  "aliases": [
+   "E 63",
+   "Error 63",
+   "Erreur 63"
+  ],
+  "meaning": "La fréquence du courant de la borne est mauvaise.",
+  "steps": [
+   "Débranchez la borne.",
+   "Essayez une autre prise ou une autre borne."
+  ],
+  "workshop": "Si le code apparaît partout, l’appareil est à contrôler.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Testeur de prise de camping (polarité et tension)",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E64",
+  "aliases": [
+   "E 64",
+   "Error 64",
+   "Erreur 64"
+  ],
+  "meaning": "La sonde de température est en défaut.",
+  "steps": [
+   "Éteignez puis rallumez l’appareil."
+  ],
+  "workshop": "L’atelier contrôle ou remplace la sonde.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E70",
+  "aliases": [
+   "E 70",
+   "Error 70",
+   "Erreur 70"
+  ],
+  "meaning": "Une alimentation interne de l’appareil est en défaut (convertisseur 12 V interne).",
+  "steps": [
+   "Éteignez l’appareil, débranchez la borne, attendez quelques minutes et rallumez."
+  ],
+  "workshop": "Notez le code et voyez l’atelier ou le service technique du fabricant.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E71",
+  "aliases": [
+   "E 71",
+   "Error 71",
+   "Erreur 71"
+  ],
+  "meaning": "Une alimentation interne de l’appareil est en défaut (chargeur interne).",
+  "steps": [
+   "Éteignez l’appareil, débranchez la borne, attendez quelques minutes et rallumez."
+  ],
+  "workshop": "Notez le code et voyez l’atelier ou le service technique du fabricant.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E73",
+  "aliases": [
+   "E 73",
+   "Error 73",
+   "Erreur 73"
+  ],
+  "meaning": "La batterie est tombée trop bas 3 fois en moins d’une minute : la sortie 230 V est arrêtée.",
+  "steps": [
+   "Débranchez les appareils 230 V.",
+   "Rechargez complètement la batterie.",
+   "Rallumez, puis rebranchez un appareil à la fois."
+  ],
+  "workshop": "Batterie fatiguée ou câbles trop fins : test à l’atelier.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E74",
+  "aliases": [
+   "E 74",
+   "Error 74",
+   "Erreur 74"
+  ],
+  "meaning": "La charge ne passe pas : aucun courant vers la batterie.",
+  "steps": [
+   "Vérifiez le coupe-batterie et le gros fusible de la batterie.",
+   "Débranchez et rebranchez la borne."
+  ],
+  "workshop": "L’atelier contrôle le chargeur et ses câbles.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Assortiment de fusibles de rechange pour camping-car",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E76",
+  "aliases": [
+   "E 76",
+   "Error 76",
+   "Erreur 76"
+  ],
+  "meaning": "La borne envoie une tension trop haute (plus de 260 V).",
+  "steps": [
+   "Débranchez tout de suite le câble de la borne.",
+   "Signalez-le au camping et changez de borne."
+  ],
+  "workshop": "Faites contrôler les appareils 230 V s’ils ne marchent plus.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Protection de surtension pour prise de camping",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E78",
+  "aliases": [
+   "E 78",
+   "Error 78",
+   "Erreur 78"
+  ],
+  "meaning": "La partie 230 V de l’appareil est trop chaude.",
+  "steps": [
+   "Réduisez les appareils 230 V branchés.",
+   "Dégagez les grilles et laissez refroidir."
+  ],
+  "workshop": "L’atelier contrôle l’aération et les raccords 230 V.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E79",
+  "aliases": [
+   "E 79",
+   "Error 79",
+   "Erreur 79"
+  ],
+  "meaning": "La partie 230 V de l’appareil est trop chaude.",
+  "steps": [
+   "Réduisez les appareils 230 V branchés.",
+   "Dégagez les grilles et laissez refroidir."
+  ],
+  "workshop": "L’atelier contrôle l’aération et les raccords 230 V.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
+  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "kind": "energie",
+  "eq": [
+   "onduleur",
+   "charg"
+  ],
+  "code": "E80",
+  "aliases": [
+   "E 80",
+   "Error 80",
+   "Erreur 80"
+  ],
+  "meaning": "La borne ne donne pas assez de tension (moins de 185 V), ou le disjoncteur de l’appareil a sauté.",
+  "steps": [
+   "Regardez si le disjoncteur a sauté ; réarmez-le une seule fois.",
+   "Déroulez entièrement l’enrouleur de câble.",
+   "Essayez une autre borne et branchez moins d’appareils."
+  ],
+  "workshop": "Si le disjoncteur ressaute, contrôle du circuit 230 V à l’atelier.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Câble de branchement camping de section suffisante",
+  "rdv": "energie",
+  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Onduleur 12 V / 230 V (voyant de défaut et alarme sonore)",
+  "models": "Onduleurs Renogy pur sinus",
+  "kind": "energie",
+  "eq": [
+   "onduleur"
+  ],
+  "code": "Voyant de défaut allumé et bip",
+  "aliases": [
+   "fault Renogy inverter",
+   "onduleur Renogy bip",
+   "fault light inverter"
+  ],
+  "meaning": "L’onduleur s’est mis en protection et a coupé le 230 V.",
+  "steps": [
+   "Éteignez l’onduleur et débranchez tous les appareils 230 V.",
+   "Rallumez-le sans rien brancher.",
+   "S’il repart, rebranchez les appareils un par un : celui qui le fait couper est trop puissant ou en panne.",
+   "Contrôlez aussi que la batterie est bien chargée."
+  ],
+  "workshop": "S’il reste en défaut sans rien de branché, l’atelier contrôle l’onduleur et ses câbles.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.renogy.com/troubleshooting/Troubleshooting-Guide-Power-Inverters"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Batterie lithium (coupure par sa protection interne)",
+  "models": "Batteries lithium 12 V Renogy 100 Ah",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "Batterie coupée : tension trop basse",
+  "aliases": [
+   "Renogy 0 V",
+   "batterie Renogy sous 10 V",
+   "under voltage Renogy battery"
+  ],
+  "meaning": "Sous 10 V, la batterie coupe tout pour se protéger.",
+  "steps": [
+   "Éteignez tous les appareils 12 V.",
+   "Rechargez avec un chargeur lithium : elle se remet en route quand sa tension remonte (à partir de 12,4 V)."
+  ],
+  "workshop": "Si elle ne repart pas avec un chargeur lithium, voyez le magasin ou l’atelier.",
+  "safety": "N’ouvrez jamais une batterie lithium.",
+  "product": "Chargeur de batterie compatible lithium (LiFePO4)",
+  "rdv": "energie",
+  "source": "https://www.mygenerator.com.au/assets/files/RBT100LFP12SH_Manual.pdf"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Batterie lithium (coupure par sa protection interne)",
+  "models": "Batteries lithium 12 V Renogy 100 Ah",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "Batterie coupée : tension trop haute",
+  "aliases": [
+   "over voltage Renogy battery"
+  ],
+  "meaning": "La charge est montée trop haut : la batterie la refuse.",
+  "steps": [
+   "Arrêtez les chargeurs.",
+   "Attendez que la tension redescende (13,8 V ou moins) : la charge redevient possible.",
+   "Vérifiez que chaque chargeur est réglé sur lithium."
+  ],
+  "workshop": "L’atelier règle les chargeurs qui montent trop haut.",
+  "safety": "N’ouvrez jamais une batterie lithium.",
+  "product": "Chargeur de batterie compatible lithium (LiFePO4)",
+  "rdv": "energie",
+  "source": "https://www.mygenerator.com.au/assets/files/RBT100LFP12SH_Manual.pdf"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Chargeur de batterie 230 V PerfectCharge (voyant du boîtier)",
+  "models": "PerfectCharge MCA1215, MCA1225, MCA1235, MCA1250, MCA1280, MCA2415, MCA2425, MCA2440",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Voyant rouge fixe",
+  "aliases": [
+   "MCA rouge fixe",
+   "PerfectCharge rouge fixe"
+  ],
+  "meaning": "Court-circuit, fils de batterie inversés ou fusible grillé.",
+  "steps": [
+   "Débranchez le câble de la borne.",
+   "Vérifiez le gros fusible entre le chargeur et la batterie.",
+   "Si vous venez de changer la batterie, ses fils sont peut-être inversés : ne rebranchez rien."
+  ],
+  "workshop": "L’atelier contrôle le branchement et le fusible interne.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Assortiment de fusibles de rechange pour camping-car",
+  "rdv": "energie",
+  "source": "https://www.dometic.com/externalassets/mca1215_71029.pdf#page=89"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Chargeur de batterie 230 V PerfectCharge (voyant du boîtier)",
+  "models": "PerfectCharge MCA1215, MCA1225, MCA1235, MCA1250, MCA1280, MCA2415, MCA2425, MCA2440",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Voyant rouge clignote lentement",
+  "aliases": [
+   "MCA rouge clignote lentement"
+  ],
+  "meaning": "La tension de la batterie est trop basse ou trop haute, ou la batterie est défectueuse.",
+  "steps": [
+   "Éteignez puis rallumez le chargeur.",
+   "Coupez les appareils 12 V et mesurez la batterie."
+  ],
+  "workshop": "L’atelier teste la batterie : elle est souvent à remplacer.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Batterie cellule neuve adaptée à votre camping-car",
+  "rdv": "energie",
+  "source": "https://www.dometic.com/externalassets/mca1215_71029.pdf#page=89"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Chargeur de batterie 230 V PerfectCharge (voyant du boîtier)",
+  "models": "PerfectCharge MCA1215, MCA1225, MCA1235, MCA1250, MCA1280, MCA2415, MCA2425, MCA2440",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Voyant rouge clignote vite",
+  "aliases": [
+   "MCA rouge clignote vite"
+  ],
+  "meaning": "La batterie ou le chargeur est trop chaud.",
+  "steps": [
+   "Dégagez l’espace autour du chargeur et ses grilles.",
+   "Aérez le coffre et laissez refroidir."
+  ],
+  "workshop": "L’atelier contrôle la batterie si elle chauffe.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://www.dometic.com/externalassets/mca1215_71029.pdf#page=89"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Chargeur de batterie 230 V PerfectCharge (voyant du boîtier)",
+  "models": "PerfectCharge MCA1215, MCA1225, MCA1235, MCA1250, MCA1280, MCA2415, MCA2425, MCA2440",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Voyant rouge : 1 court puis 2 longs",
+  "aliases": [
+   "MCA rouge un court deux longs",
+   "double clignotement télécommande MCA"
+  ],
+  "meaning": "Le ventilateur du chargeur est en défaut.",
+  "steps": [
+   "Vérifiez que rien ne bouche les grilles, sans rien démonter."
+  ],
+  "workshop": "Le service après-vente remplace le ventilateur ou le chargeur.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.dometic.com/externalassets/mca1215_71029.pdf#page=86"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Chargeur de batterie 230 V PerfectCharge (voyant du boîtier)",
+  "models": "PerfectCharge MCA1215, MCA1225, MCA1235, MCA1250, MCA1280, MCA2415, MCA2425, MCA2440",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Voyant rouge : double clignotement lent",
+  "aliases": [
+   "MCA double clignotement rouge lent"
+  ],
+  "meaning": "Court-circuit sur la sortie de la batterie moteur.",
+  "steps": [
+   "Débranchez le câble de la borne."
+  ],
+  "workshop": "L’atelier contrôle le fil et le fusible qui vont à la batterie moteur.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Assortiment de fusibles de rechange pour camping-car",
+  "rdv": "energie",
+  "source": "https://www.dometic.com/externalassets/mca1215_71029.pdf#page=86"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Chargeur de batterie 230 V PerfectCharge (voyant du boîtier)",
+  "models": "PerfectCharge MCA1215, MCA1225, MCA1235, MCA1250, MCA1280, MCA2415, MCA2425, MCA2440",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Voyant orange",
+  "aliases": [
+   "MCA orange",
+   "PerfectCharge orange clignote"
+  ],
+  "meaning": "Tout va bien : la batterie est en charge. Orange rapide, lent puis fixe : ce sont les étapes 1, 2 et 3.",
+  "steps": [
+   "Laissez branché jusqu’au vert."
+  ],
+  "workshop": "",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.dometic.com/externalassets/mca1215_71029.pdf#page=86"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Chargeur de batterie 230 V PerfectCharge (voyant du boîtier)",
+  "models": "PerfectCharge MCA1215, MCA1225, MCA1235, MCA1250, MCA1280, MCA2415, MCA2425, MCA2440",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Voyant vert",
+  "aliases": [
+   "MCA vert fixe",
+   "MCA vert clignote lentement"
+  ],
+  "meaning": "Tout va bien : la batterie est chargée. Vert fixe : maintien de charge ; vert lent : entretien de longue durée.",
+  "steps": [
+   "Vous pouvez laisser branché."
+  ],
+  "workshop": "",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.dometic.com/externalassets/mca1215_71029.pdf#page=86"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Chargeur de batterie 230 V PerfectCharge (voyant du boîtier)",
+  "models": "MCA avec télécommande MCA-RC1",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Télécommande : orange fixe",
+  "aliases": [
+   "MCA-RC1 orange",
+   "télécommande MCA orange fixe"
+  ],
+  "meaning": "Le chargeur est en mode veille : charge réduite et silencieuse.",
+  "steps": [
+   "Appuyez sur la télécommande pour revenir à la pleine charge."
+  ],
+  "workshop": "",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.dometic.com/externalassets/mca1215_71029.pdf#page=86"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Onduleur 12 V / 230 V SinePower (voyant du boîtier)",
+  "models": "SinePower DSP612, DSP624, DSP1012, DSP1024, DSP1512, DSP1524, DSP2012, DSP2024",
+  "kind": "energie",
+  "eq": [
+   "onduleur"
+  ],
+  "code": "Voyant clignote vite",
+  "aliases": [
+   "DSP clignote vite",
+   "SinePower clignote rapidement"
+  ],
+  "meaning": "La tension de la batterie est trop basse (sous 10 V) ou trop haute (plus de 16 V).",
+  "steps": [
+   "Éteignez l’onduleur.",
+   "Mesurez la batterie et rechargez-la si elle est basse.",
+   "Vérifiez que les cosses de la batterie sont propres et serrées."
+  ],
+  "workshop": "L’atelier contrôle les câbles et teste la batterie.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.dometic.com/externalassets/dsp612_9600003597_97736.pdf#page=54"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Onduleur 12 V / 230 V SinePower (voyant du boîtier)",
+  "models": "SinePower DSP612, DSP624, DSP1012, DSP1024, DSP1512, DSP1524, DSP2012, DSP2024",
+  "kind": "energie",
+  "eq": [
+   "onduleur"
+  ],
+  "code": "Voyant allumé 2 secondes puis s’éteint",
+  "aliases": [
+   "DSP allumé 2 s puis coupure",
+   "SinePower surchauffe"
+  ],
+  "meaning": "L’onduleur est trop chaud ou trop chargé.",
+  "steps": [
+   "Éteignez-le et débranchez les appareils 230 V.",
+   "Attendez 5 à 10 minutes et aérez autour.",
+   "Rallumez avec moins d’appareils."
+  ],
+  "workshop": "L’atelier contrôle l’aération et la puissance nécessaire.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://www.dometic.com/externalassets/dsp612_9600003597_97736.pdf#page=54"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Onduleur 12 V / 230 V SinePower (voyant du boîtier)",
+  "models": "SinePower DSP612, DSP624, DSP1012, DSP1024, DSP1512, DSP1524, DSP2012, DSP2024",
+  "kind": "energie",
+  "eq": [
+   "onduleur"
+  ],
+  "code": "Voyant éteint",
+  "aliases": [
+   "DSP éteint",
+   "SinePower voyant éteint"
+  ],
+  "meaning": "L’onduleur ne donne plus rien : autre panne.",
+  "steps": [
+   "Vérifiez l’interrupteur, le coupe-batterie et le gros fusible de la batterie."
+  ],
+  "workshop": "Si tout est bon, voyez le service après-vente.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Assortiment de fusibles de rechange pour camping-car",
+  "rdv": "energie",
+  "source": "https://www.dometic.com/externalassets/dsp612_9600003597_97736.pdf#page=54"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Onduleur 12 V / 230 V SinePower (voyant du boîtier)",
+  "models": "SinePower DSP612, DSP624, DSP1012, DSP1024, DSP1512, DSP1524, DSP2012, DSP2024",
+  "kind": "energie",
+  "eq": [
+   "onduleur"
+  ],
+  "code": "Voyant clignote 4 fois",
+  "aliases": [
+   "DSP clignote 4 fois",
+   "SinePower économie d’énergie"
+  ],
+  "meaning": "Tout va bien : l’onduleur est en économie d’énergie.",
+  "steps": [
+   "Il se réveille quand vous branchez un appareil assez puissant.",
+   "Un petit appareil qui ne le réveille pas : désactivez ce mode dans les réglages."
+  ],
+  "workshop": "",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.dometic.com/externalassets/dsp612_9600003597_97736.pdf#page=54"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Onduleur 12 V / 230 V DPSI (voyant du boîtier)",
+  "models": "DPSI612, DPSI1012",
+  "kind": "energie",
+  "eq": [
+   "onduleur"
+  ],
+  "code": "Voyant orange",
+  "aliases": [
+   "DPSI orange"
+  ],
+  "meaning": "Avertissement : tension de la batterie trop haute ou trop basse, ou début de panne.",
+  "steps": [
+   "Mesurez la batterie et rechargez-la si elle est basse.",
+   "Débranchez les gros appareils 230 V."
+  ],
+  "workshop": "L’atelier contrôle l’onduleur si l’orange reste avec une bonne batterie.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://dometic.com/externalassets/08-0805-080529-080529001_9620017418_118775.pdf#page=59"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Onduleur 12 V / 230 V DPSI (voyant du boîtier)",
+  "models": "DPSI612, DPSI1012",
+  "kind": "energie",
+  "eq": [
+   "onduleur"
+  ],
+  "code": "Voyant rouge",
+  "aliases": [
+   "DPSI rouge"
+  ],
+  "meaning": "Plus de sortie 230 V : trop d’appareils, trop chaud, court-circuit ou tension de batterie anormale.",
+  "steps": [
+   "Éteignez et débranchez tous les appareils 230 V.",
+   "Laissez refroidir et aérez.",
+   "Contrôlez la charge de la batterie, puis rallumez sans rien brancher."
+  ],
+  "workshop": "S’il reste rouge, un professionnel agréé contrôle son fusible interne.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://dometic.com/externalassets/08-0805-080529-080529001_9620017418_118775.pdf#page=59"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Onduleur 12 V / 230 V DPSI (voyant du boîtier)",
+  "models": "DPSI612, DPSI1012",
+  "kind": "energie",
+  "eq": [
+   "onduleur"
+  ],
+  "code": "Voyant éteint",
+  "aliases": [
+   "DPSI éteint"
+  ],
+  "meaning": "L’onduleur n’est plus alimenté, ou son fusible interne a sauté après plusieurs courts-circuits.",
+  "steps": [
+   "Vérifiez le coupe-batterie et le gros fusible de la batterie."
+  ],
+  "workshop": "Le fusible interne se change seulement par un professionnel.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Assortiment de fusibles de rechange pour camping-car",
+  "rdv": "energie",
+  "source": "https://dometic.com/externalassets/08-0805-080529-080529001_9620017418_118775.pdf#page=60"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Booster de charge en roulant PerfectCharge DCC (voyant bleu)",
+  "models": "DCC1212-10, DCC1212-20, DCC1212-40, DCC1224, DCC2412, DCC2424",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant bleu éteint",
+  "aliases": [
+   "DCC1212 éteint",
+   "DCC voyant éteint",
+   "booster Dometic éteint"
+  ],
+  "meaning": "Le booster ne travaille pas : il n’est pas alimenté ou ne reçoit pas l’ordre de démarrer.",
+  "steps": [
+   "Faites tourner le moteur : le booster ne marche qu’en roulant.",
+   "Regardez les fusibles près de la batterie moteur et de la batterie cellule."
+  ],
+  "workshop": "Les raccords et le signal de démarrage se contrôlent à l’atelier. Si tout est bon, l’appareil part au service après-vente.",
+  "safety": "",
+  "product": "Assortiment de fusibles de rechange pour camping-car",
+  "rdv": "energie",
+  "source": "https://www.dometic.com/externalassets/dcc1212-10_100277.pdf#page=69"
+ },
+ {
+  "brand": "Büttner Elektronik",
+  "appliance": "Booster de charge en roulant MT-LB (voyants du boîtier)",
+  "models": "MT-LB 30, MT-LB 24/25, MT-LB 24/45",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant Batt. I clignote",
+  "aliases": [
+   "Batt. I blinkt Büttner",
+   "MT-LB Batt I clignote"
+  ],
+  "meaning": "La batterie cellule est trop chaude (plus de 50 °C) ou, en lithium, trop froide (sous -20 °C) : la charge est coupée.",
+  "steps": [
+   "Aérez le coffre de la batterie, ou chauffez la cellule en hiver.",
+   "La charge reprend seule quand la température redevient normale."
+  ],
+  "workshop": "L’atelier contrôle la batterie et sa sonde si le voyant reste.",
+  "safety": "",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://www.campingplus.de/media/c6/90/e3/1706611715/322497-2.pdf#page=12"
+ },
+ {
+  "brand": "Büttner Elektronik",
+  "appliance": "Booster de charge en roulant MT-LB (voyants du boîtier)",
+  "models": "MT-LB 30, MT-LB 24/25, MT-LB 24/45",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Batt. I s’éteint toutes les 2 s",
+  "aliases": [
+   "MT-LB lithium froid"
+  ],
+  "meaning": "La batterie lithium est sous 0 °C : la charge est réduite pour la protéger.",
+  "steps": [
+   "Chauffez la cellule : la charge normale reprend au-dessus de 0 °C."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Batterie lithium avec chauffage intégré",
+  "rdv": "energie",
+  "source": "https://www.campingplus.de/media/c6/90/e3/1706611715/322497-2.pdf#page=12"
+ },
+ {
+  "brand": "Büttner Elektronik",
+  "appliance": "Booster de charge en roulant MT-LB (voyants du boîtier)",
+  "models": "MT-LB 30, MT-LB 24/25, MT-LB 24/45",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant Batt. I éteint",
+  "aliases": [
+   "MT-LB Batt I éteint"
+  ],
+  "meaning": "La batterie est séparée du booster par sécurité.",
+  "steps": [
+   "Coupez le contact, attendez et redémarrez le moteur."
+  ],
+  "workshop": "Si le voyant reste éteint moteur tournant, contrôle à l’atelier.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.campingplus.de/media/c6/90/e3/1706611715/322497-2.pdf#page=12"
+ },
+ {
+  "brand": "Büttner Elektronik",
+  "appliance": "Booster de charge en roulant MT-LB (voyants du boîtier)",
+  "models": "MT-LB 30, MT-LB 24/25, MT-LB 24/45",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant Battery Full clignote",
+  "aliases": [
+   "MT-LB Battery Full blinkt"
+  ],
+  "meaning": "Tout va bien : la batterie est en fin de charge.",
+  "steps": [
+   "Laissez rouler jusqu’au voyant fixe."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.campingplus.de/media/c6/90/e3/1706611715/322497-2.pdf#page=12"
+ },
+ {
+  "brand": "Büttner Elektronik",
+  "appliance": "Booster de charge en roulant MT-LB (voyants du boîtier)",
+  "models": "MT-LB 30, MT-LB 24/25, MT-LB 24/45",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant Main Charging clignote",
+  "aliases": [
+   "MT-LB Main Charging blinkt"
+  ],
+  "meaning": "La sonde de la batterie lithium manque, ou un autre chargeur monte à plus de 15,5 V.",
+  "steps": [
+   "Débranchez la borne et regardez si le voyant s’arrête."
+  ],
+  "workshop": "L’atelier vérifie la sonde de température et les autres chargeurs.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.campingplus.de/media/c6/90/e3/1706611715/322497-2.pdf#page=13"
+ },
+ {
+  "brand": "Büttner Elektronik",
+  "appliance": "Booster de charge en roulant MT-LB (voyants du boîtier)",
+  "models": "MT-LB 30, MT-LB 24/25, MT-LB 24/45",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant Batt. II clignote",
+  "aliases": [
+   "MT-LB Batt. II blinkt"
+  ],
+  "meaning": "La batterie moteur est trop basse : le booster réduit la charge.",
+  "steps": [
+   "Roulez un peu plus longtemps.",
+   "Éteignez les phares inutiles, le siège chauffant et la clim avant."
+  ],
+  "workshop": "Si cela revient souvent, l’atelier contrôle l’alternateur, la batterie moteur et la section des câbles.",
+  "safety": "",
+  "product": "Contrôleur de batterie (testeur de tension 12 V)",
+  "rdv": "energie",
+  "source": "https://www.campingplus.de/media/c6/90/e3/1706611715/322497-2.pdf#page=13"
+ },
+ {
+  "brand": "Büttner Elektronik",
+  "appliance": "Booster de charge en roulant MT-LB (voyants du boîtier)",
+  "models": "MT-LB 30, MT-LB 24/25, MT-LB 24/45",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant Power clignote",
+  "aliases": [
+   "MT-LB Power blinkt"
+  ],
+  "meaning": "Sécurité du booster : charge trop longue (15 h), surchauffe, ou batterie branchée à l’envers.",
+  "steps": [
+   "Éteignez les appareils 12 V qui consomment en roulant.",
+   "Coupez le contact, attendez que l’appareil refroidisse et redémarrez."
+  ],
+  "workshop": "L’atelier teste la batterie cellule et le branchement si le voyant revient.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.campingplus.de/media/c6/90/e3/1706611715/322497-2.pdf#page=13"
+ },
+ {
+  "brand": "ECTIVE",
+  "appliance": "Booster de charge en roulant BB / SBB (voyants du boîtier)",
+  "models": "BB25, BB30, BB50, BB60, BB30 Compact, SBB30, SBB50",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant Board I clignote lentement",
+  "aliases": [
+   "ECTIVE Board I lent"
+  ],
+  "meaning": "Tout va bien : la batterie cellule est normale (un éclat toutes les 5 secondes).",
+  "steps": [
+   "Rien à faire."
+  ],
+  "workshop": "",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://womoshopping.com/mediafiles/Sonstiges/ECTIVE/ective2025/ECTIVE-BB-SBB-Manual-DE.pdf#page=12"
+ },
+ {
+  "brand": "ECTIVE",
+  "appliance": "Booster de charge en roulant BB / SBB (voyants du boîtier)",
+  "models": "BB25, BB30, BB50, BB60, BB30 Compact, SBB30, SBB50",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant Board I clignote vite",
+  "aliases": [
+   "ECTIVE Board I rapide",
+   "Board I surtension"
+  ],
+  "meaning": "La tension de la batterie cellule est trop haute.",
+  "steps": [
+   "Débranchez la borne et arrêtez les autres chargeurs.",
+   "Vérifiez que le type de batterie réglé est le bon."
+  ],
+  "workshop": "L’atelier contrôle les réglages et la batterie.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Contrôleur de batterie (testeur de tension 12 V)",
+  "rdv": "energie",
+  "source": "https://womoshopping.com/mediafiles/Sonstiges/ECTIVE/ective2025/ECTIVE-BB-SBB-Manual-DE.pdf#page=12"
+ },
+ {
+  "brand": "ECTIVE",
+  "appliance": "Booster de charge en roulant BB / SBB (voyants du boîtier)",
+  "models": "BB25, BB30, BB50, BB60, BB30 Compact, SBB30, SBB50",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant Board I fixe",
+  "aliases": [
+   "ECTIVE Board I rouge fixe"
+  ],
+  "meaning": "La batterie cellule est trop basse.",
+  "steps": [
+   "Éteignez les appareils 12 V et roulez ou branchez la borne."
+  ],
+  "workshop": "L’atelier teste la batterie si elle ne remonte pas.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://womoshopping.com/mediafiles/Sonstiges/ECTIVE/ective2025/ECTIVE-BB-SBB-Manual-DE.pdf#page=12"
+ },
+ {
+  "brand": "ECTIVE",
+  "appliance": "Booster de charge en roulant BB / SBB (voyants du boîtier)",
+  "models": "BB25, BB30, BB50, BB60, BB30 Compact, SBB30, SBB50",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant Charge : éclat toutes les 2 s",
+  "aliases": [
+   "ECTIVE Charge lithium froid"
+  ],
+  "meaning": "La batterie lithium est sous 0 °C : la charge est arrêtée.",
+  "steps": [
+   "Chauffez la cellule : la charge reprend au-dessus de 0 °C."
+  ],
+  "workshop": "",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Batterie lithium avec chauffage intégré",
+  "rdv": "energie",
+  "source": "https://womoshopping.com/mediafiles/Sonstiges/ECTIVE/ective2025/ECTIVE-BB-SBB-Manual-DE.pdf#page=12"
+ },
+ {
+  "brand": "ECTIVE",
+  "appliance": "Booster de charge en roulant BB / SBB (voyants du boîtier)",
+  "models": "BB25, BB30, BB50, BB60, BB30 Compact, SBB30, SBB50",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant Charge clignote vite",
+  "aliases": [
+   "ECTIVE Charge rapide",
+   "ECTIVE surchauffe"
+  ],
+  "meaning": "Le booster est trop chaud.",
+  "steps": [
+   "Dégagez l’espace autour du booster.",
+   "Laissez-le refroidir."
+  ],
+  "workshop": "L’atelier améliore l’aération ou l’emplacement.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://womoshopping.com/mediafiles/Sonstiges/ECTIVE/ective2025/ECTIVE-BB-SBB-Manual-DE.pdf#page=12"
+ },
+ {
+  "brand": "ECTIVE",
+  "appliance": "Booster de charge en roulant BB / SBB (voyants du boîtier)",
+  "models": "BB25, BB30, BB50, BB60, BB30 Compact, SBB30, SBB50",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant Charge : 4 s allumé, 1 s éteint",
+  "aliases": [
+   "ECTIVE charge réduite"
+  ],
+  "meaning": "La batterie est trop chaude (plus de 50 °C) ou trop froide (sous -20 °C) : charge réduite.",
+  "steps": [
+   "Aérez le coffre, ou chauffez la cellule en hiver."
+  ],
+  "workshop": "L’atelier contrôle la sonde si la température est normale.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://womoshopping.com/mediafiles/Sonstiges/ECTIVE/ective2025/ECTIVE-BB-SBB-Manual-DE.pdf#page=12"
+ },
+ {
+  "brand": "ECTIVE",
+  "appliance": "Booster de charge en roulant BB / SBB (voyants du boîtier)",
+  "models": "BB25, BB30, BB50, BB60, BB30 Compact, SBB30, SBB50",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant Charge éteint",
+  "aliases": [
+   "ECTIVE Charge éteint",
+   "ECTIVE ne charge pas"
+  ],
+  "meaning": "Le booster ne charge pas.",
+  "steps": [
+   "Vérifiez que le moteur tourne.",
+   "Regardez les fusibles de la batterie moteur et de la batterie cellule."
+  ],
+  "workshop": "L’atelier contrôle le signal de démarrage et les câbles.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Assortiment de fusibles de rechange pour camping-car",
+  "rdv": "energie",
+  "source": "https://womoshopping.com/mediafiles/Sonstiges/ECTIVE/ective2025/ECTIVE-BB-SBB-Manual-DE.pdf#page=12"
+ },
+ {
+  "brand": "ECTIVE",
+  "appliance": "Booster de charge en roulant BB / SBB (voyants du boîtier)",
+  "models": "BB25, BB30, BB50, BB60, BB30 Compact, SBB30, SBB50",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant Start II éteint",
+  "aliases": [
+   "ECTIVE Start II éteint",
+   "ECTIVE pas de D+"
+  ],
+  "meaning": "Le booster ne reçoit pas le signal « moteur tournant ».",
+  "steps": [
+   "Démarrez le moteur et attendez une minute."
+  ],
+  "workshop": "Le fil de signal (D+) se contrôle à l’atelier.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://womoshopping.com/mediafiles/Sonstiges/ECTIVE/ective2025/ECTIVE-BB-SBB-Manual-DE.pdf#page=12"
+ },
+ {
+  "brand": "ECTIVE",
+  "appliance": "Booster de charge en roulant BB / SBB (voyants du boîtier)",
+  "models": "BB25, BB30, BB50, BB60, BB30 Compact, SBB30, SBB50",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant Start II : éclat toutes les 5 s",
+  "aliases": [
+   "ECTIVE Start II lent",
+   "ECTIVE batterie moteur basse"
+  ],
+  "meaning": "La batterie moteur est trop basse : le booster se coupe pour garder le démarrage.",
+  "steps": [
+   "Roulez un moment : la charge reprend quand la batterie moteur remonte."
+  ],
+  "workshop": "Si cela revient, contrôle de l’alternateur et de la batterie moteur.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Contrôleur de batterie (testeur de tension 12 V)",
+  "rdv": "energie",
+  "source": "https://womoshopping.com/mediafiles/Sonstiges/ECTIVE/ective2025/ECTIVE-BB-SBB-Manual-DE.pdf#page=12"
+ },
+ {
+  "brand": "ECTIVE",
+  "appliance": "Booster de charge en roulant BB / SBB (voyants du boîtier)",
+  "models": "BB25, BB30, BB50, BB60, BB30 Compact, SBB30, SBB50",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant Start II clignote vite",
+  "aliases": [
+   "ECTIVE Start II rapide"
+  ],
+  "meaning": "La tension côté moteur est trop haute (plus de 16 V).",
+  "steps": [
+   "Arrêtez-vous et coupez le moteur dès que possible."
+  ],
+  "workshop": "L’alternateur est à contrôler au garage.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://womoshopping.com/mediafiles/Sonstiges/ECTIVE/ective2025/ECTIVE-BB-SBB-Manual-DE.pdf#page=12"
+ },
+ {
+  "brand": "ECTIVE",
+  "appliance": "Booster de charge en roulant BB / SBB (voyants du boîtier)",
+  "models": "SBB30, SBB50 (avec entrée solaire)",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant Solar clignote lentement",
+  "aliases": [
+   "ECTIVE Solar lent"
+  ],
+  "meaning": "Le panneau solaire ne donne pas assez de tension.",
+  "steps": [
+   "Nettoyez le panneau et cherchez une ombre (arbre, antenne)."
+  ],
+  "workshop": "L’atelier contrôle le panneau et ses câbles s’il est en plein soleil.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Produit de nettoyage pour panneaux solaires",
+  "rdv": "energie",
+  "source": "https://womoshopping.com/mediafiles/Sonstiges/ECTIVE/ective2025/ECTIVE-BB-SBB-Manual-DE.pdf#page=12"
+ },
+ {
+  "brand": "ECTIVE",
+  "appliance": "Booster de charge en roulant BB / SBB (voyants du boîtier)",
+  "models": "SBB30, SBB50 (avec entrée solaire)",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant Solar clignote vite",
+  "aliases": [
+   "ECTIVE Solar rapide",
+   "ECTIVE surtension panneau"
+  ],
+  "meaning": "La tension des panneaux est trop haute (plus de 50 V).",
+  "steps": [
+   "Couvrez les panneaux en attendant.",
+   "Si vous avez ajouté un panneau, débranchez-le."
+  ],
+  "workshop": "L’atelier change le branchement des panneaux.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Régulateur solaire MPPT adapté à vos panneaux",
+  "rdv": "energie",
+  "source": "https://womoshopping.com/mediafiles/Sonstiges/ECTIVE/ective2025/ECTIVE-BB-SBB-Manual-DE.pdf#page=12"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (voyants et code)",
+  "models": "XTRA-N 10 A à 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "E001",
+  "aliases": [
+   "E 001",
+   "E001 EPEVER",
+   "Load short circuit"
+  ],
+  "meaning": "Court-circuit sur la sortie « appareils » du régulateur.",
+  "steps": [
+   "Débranchez l’appareil branché sur cette sortie.",
+   "Regardez si son câble est abîmé.",
+   "Éteignez puis rallumez le régulateur, ou attendez le lendemain : il réessaie seul après une nuit."
+  ],
+  "workshop": "Si le code revient sans rien de branché, le régulateur ou le câble est à contrôler.",
+  "safety": "",
+  "product": "Assortiment de fusibles de rechange pour camping-car",
+  "rdv": "energie",
+  "source": "https://epever.com/wp-content/uploads/2021/04/XTRA-N-Manual-EN-V4.6.pdf#page=42"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (voyants et code)",
+  "models": "XTRA-N 10 A à 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "E002",
+  "aliases": [
+   "E 002",
+   "E002 EPEVER",
+   "Load overload"
+  ],
+  "meaning": "Trop d’appareils sur la sortie du régulateur.",
+  "steps": [
+   "Débranchez les appareils les plus gourmands.",
+   "Éteignez puis rallumez le régulateur, ou attendez le lendemain : il réessaie seul après une nuit."
+  ],
+  "workshop": "L’atelier branche les gros appareils directement sur la batterie, avec un fusible.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://epever.com/wp-content/uploads/2021/04/XTRA-N-Manual-EN-V4.6.pdf#page=42"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (voyants et code)",
+  "models": "XTRA-N 10 A à 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Voyant batterie vert clignote vite",
+  "aliases": [
+   "EPEVER batterie vert vite",
+   "EPEVER surtension batterie"
+  ],
+  "meaning": "La tension de la batterie est trop haute.",
+  "steps": [
+   "Arrêtez les autres chargeurs (borne, moteur).",
+   "Vérifiez le type de batterie réglé."
+  ],
+  "workshop": "L’atelier contrôle la batterie et les chargeurs.",
+  "safety": "",
+  "product": "Contrôleur de batterie (testeur de tension 12 V)",
+  "rdv": "energie",
+  "source": "https://epever.com/wp-content/uploads/2021/04/XTRA-N-Manual-EN-V4.6.pdf#page=41"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (voyants et code)",
+  "models": "XTRA-N 10 A à 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Voyant batterie orange fixe",
+  "aliases": [
+   "EPEVER batterie orange"
+  ],
+  "meaning": "La batterie est basse.",
+  "steps": [
+   "Éteignez des appareils et rechargez."
+  ],
+  "workshop": "L’atelier teste la batterie si elle ne remonte pas.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://epever.com/wp-content/uploads/2021/04/XTRA-N-Manual-EN-V4.6.pdf#page=16"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (voyants et code)",
+  "models": "XTRA-N 10 A à 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Voyant batterie rouge fixe",
+  "aliases": [
+   "EPEVER batterie rouge"
+  ],
+  "meaning": "La batterie est trop déchargée : les appareils sont coupés.",
+  "steps": [
+   "Rechargez au plus vite : borne ou route.",
+   "Mesurez la batterie au repos."
+  ],
+  "workshop": "L’atelier teste la batterie si elle ne remonte pas.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://epever.com/wp-content/uploads/2021/04/XTRA-N-Manual-EN-V4.6.pdf#page=41"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (voyants et code)",
+  "models": "XTRA-N 10 A à 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Voyant batterie rouge clignote",
+  "aliases": [
+   "EPEVER batterie rouge clignote"
+  ],
+  "meaning": "La batterie est trop chaude, ou trop froide si elle est au lithium.",
+  "steps": [
+   "Aérez le coffre en été, chauffez la cellule en hiver.",
+   "La charge reprend seule."
+  ],
+  "workshop": "L’atelier contrôle la sonde si la température est normale.",
+  "safety": "",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://epever.com/wp-content/uploads/2021/04/XTRA-N-Manual-EN-V4.6.pdf#page=41"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (voyants et code)",
+  "models": "XTRA-N 10 A à 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Tous les voyants clignotent vite",
+  "aliases": [
+   "EPEVER tous les voyants clignotent",
+   "EPEVER surchauffe"
+  ],
+  "meaning": "Le régulateur est trop chaud (plus de 85 °C) : il s’arrête.",
+  "steps": [
+   "Dégagez l’espace autour et aérez.",
+   "Il repart seul quand il a refroidi."
+  ],
+  "workshop": "L’atelier contrôle l’emplacement du régulateur.",
+  "safety": "",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://epever.com/wp-content/uploads/2021/04/XTRA-N-Manual-EN-V4.6.pdf#page=41"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (voyants et code)",
+  "models": "XTRA-N 10 A à 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Voyant de charge vert clignote vite",
+  "aliases": [
+   "EPEVER charge vert vite",
+   "EPEVER surtension panneau"
+  ],
+  "meaning": "La tension des panneaux est trop haute.",
+  "steps": [
+   "Si vous avez ajouté un panneau, débranchez-le."
+  ],
+  "workshop": "L’atelier change le branchement des panneaux ou pose un régulateur adapté.",
+  "safety": "",
+  "product": "Régulateur solaire MPPT adapté à vos panneaux",
+  "rdv": "energie",
+  "source": "https://epever.com/wp-content/uploads/2021/04/XTRA-N-Manual-EN-V4.6.pdf#page=41"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (voyants et code)",
+  "models": "XTRA-N 10 A à 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Voyant de charge éteint en plein jour",
+  "aliases": [
+   "EPEVER voyant charge éteint"
+  ],
+  "meaning": "Le régulateur ne voit pas le panneau.",
+  "steps": [
+   "Regardez si un câble de panneau est débranché ou abîmé.",
+   "Vérifiez le fusible du panneau s’il y en a un."
+  ],
+  "workshop": "L’atelier contrôle le panneau et ses connecteurs.",
+  "safety": "",
+  "product": "Connecteurs étanches pour panneau solaire",
+  "rdv": "energie",
+  "source": "https://epever.com/wp-content/uploads/2021/04/XTRA-N-Manual-EN-V4.6.pdf#page=41"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (voyants et code)",
+  "models": "XTRA-N 10 A à 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Écran éteint",
+  "aliases": [
+   "EPEVER écran noir",
+   "EPEVER rien ne s’allume"
+  ],
+  "meaning": "La batterie est sous 8 V, ou le régulateur n’est plus relié à la batterie.",
+  "steps": [
+   "Vérifiez le fusible entre la batterie et le régulateur.",
+   "Rechargez la batterie par la borne."
+  ],
+  "workshop": "L’atelier contrôle la batterie et les câbles.",
+  "safety": "",
+  "product": "Assortiment de fusibles de rechange pour camping-car",
+  "rdv": "energie",
+  "source": "https://epever.com/wp-content/uploads/2021/04/XTRA-N-Manual-EN-V4.6.pdf#page=41"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (voyants)",
+  "models": "Tracer-AN 50 A à 100 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Voyant de panne rouge fixe",
+  "aliases": [
+   "Tracer rouge fixe"
+  ],
+  "meaning": "La batterie est trop déchargée.",
+  "steps": [
+   "Éteignez les appareils et rechargez au plus vite."
+  ],
+  "workshop": "L’atelier teste la batterie si elle ne remonte pas.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.epever.com/wp-content/uploads/2021/05/Tracer-AN50-100A-Manual-EN-V3.4.pdf#page=17"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (voyants)",
+  "models": "Tracer-AN 50 A à 100 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Voyant de panne rouge clignote",
+  "aliases": [
+   "Tracer rouge clignote"
+  ],
+  "meaning": "Tension trop haute, batterie trop chaude, régulateur trop chaud ou tension (12/24 V) mal reconnue.",
+  "steps": [
+   "Lisez l’écran : l’icône batterie qui clignote désigne la batterie.",
+   "Arrêtez les autres chargeurs et aérez le coffre.",
+   "Vérifiez que le régulateur est bien réglé sur 12 V."
+  ],
+  "workshop": "L’atelier contrôle le régulateur et la batterie si le voyant reste.",
+  "safety": "",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://www.epever.com/wp-content/uploads/2021/05/Tracer-AN50-100A-Manual-EN-V3.4.pdf#page=17"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (icônes qui clignotent)",
+  "models": "Tracer-AN G3",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Cadre batterie et icône panne clignotent",
+  "aliases": [
+   "Tracer G3 batterie clignote",
+   "battery frame blink"
+  ],
+  "meaning": "Problème de batterie : trop haute, trop déchargée ou trop chaude.",
+  "steps": [
+   "Mesurez la batterie : au-dessus de 15 V, arrêtez les autres chargeurs ; sous 11 V, rechargez-la vite.",
+   "Si elle est chaude, aérez : la charge reprend sous 55 °C."
+  ],
+  "workshop": "L’atelier teste la batterie si cela revient.",
+  "safety": "",
+  "product": "Contrôleur de batterie (testeur de tension 12 V)",
+  "rdv": "energie",
+  "source": "https://www.epever.com/wp-content/uploads/2024/08/Tracer-AN-G3-Manual-EN-V2.2.pdf#page=33"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (icônes qui clignotent)",
+  "models": "Tracer-AN G3",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Icônes appareils et panne clignotent",
+  "aliases": [
+   "Tracer G3 load clignote",
+   "load and fault icon blink"
+  ],
+  "meaning": "Trop d’appareils ou court-circuit sur la sortie du régulateur.",
+  "steps": [
+   "Débranchez les appareils de cette sortie.",
+   "Appuyez sur le bouton du régulateur pour effacer la panne, ou redémarrez-le.",
+   "Rebranchez les appareils un par un."
+  ],
+  "workshop": "L’atelier contrôle le câble si la panne revient à vide.",
+  "safety": "",
+  "product": "Assortiment de fusibles de rechange pour camping-car",
+  "rdv": "energie",
+  "source": "https://www.epever.com/wp-content/uploads/2024/08/Tracer-AN-G3-Manual-EN-V2.2.pdf#page=33"
+ },
+ {
+  "brand": "CTEK",
+  "appliance": "Chargeur double entrée : route et solaire (voyant ERROR)",
+  "models": "D250SE, D250SA",
+  "kind": "energie",
+  "eq": [
+   "b2b",
+   "mppt"
+  ],
+  "code": "ERROR clignote avec seulement POWER",
+  "aliases": [
+   "CTEK D250 error power",
+   "D250SE surchauffe"
+  ],
+  "meaning": "La batterie est trop chaude (plus de 65 °C) : la charge est arrêtée.",
+  "steps": [
+   "Aérez le coffre et laissez refroidir : la charge reprend seule."
+  ],
+  "workshop": "L’atelier teste la batterie si elle chauffe sans raison.",
+  "safety": "",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://help.ctek.com/en/D250SE/The-Error-LED-on-my-D250-is-flashing-what-does-it-mean-1fc4"
+ },
+ {
+  "brand": "CTEK",
+  "appliance": "Chargeur double entrée : route et solaire (voyant ERROR)",
+  "models": "D250SE, D250SA",
+  "kind": "energie",
+  "eq": [
+   "b2b",
+   "mppt"
+  ],
+  "code": "ERROR clignote avec Alternator ou Solar",
+  "aliases": [
+   "CTEK D250 error alternator",
+   "CTEK D250 error solar"
+  ],
+  "meaning": "Problème de branchement sur l’entrée allumée (route ou panneau solaire).",
+  "steps": [
+   "Notez quel voyant est allumé.",
+   "Regardez les fusibles et si un câble est débranché ou abîmé."
+  ],
+  "workshop": "L’atelier corrige le branchement.",
+  "safety": "",
+  "product": "Assortiment de fusibles de rechange pour camping-car",
+  "rdv": "energie",
+  "source": "https://help.ctek.com/en/D250SE/The-Error-LED-on-my-D250-is-flashing-what-does-it-mean-1fc4"
+ },
+ {
+  "brand": "CTEK",
+  "appliance": "Répartiteur de charge SMARTPASS 120 (voyants d’erreur 1 à 4)",
+  "models": "SMARTPASS 120, SMARTPASS 120S",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Erreur 1",
+  "aliases": [
+   "SMARTPASS LED 1",
+   "SMARTPASS error 1"
+  ],
+  "meaning": "Problème côté batterie cellule : trop de courant ou trop chaud.",
+  "steps": [
+   "Éteignez les gros appareils et aérez : l’appareil réessaie seul."
+  ],
+  "workshop": "Après 5 essais, l’appareil reste bloqué : l’atelier le remet à zéro et cherche la cause.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://help.ctek.com/de/smartpass-120/The-error-LED-is-lit-on-my-SMARTPASS-what-has-happened-5d17"
+ },
+ {
+  "brand": "CTEK",
+  "appliance": "Répartiteur de charge SMARTPASS 120 (voyants d’erreur 1 à 4)",
+  "models": "SMARTPASS 120, SMARTPASS 120S",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Erreur 2",
+  "aliases": [
+   "SMARTPASS LED 2",
+   "SMARTPASS error 2"
+  ],
+  "meaning": "Problème sur la sortie des appareils côté batterie moteur.",
+  "steps": [
+   "Éteignez les appareils branchés de ce côté : l’appareil réessaie seul."
+  ],
+  "workshop": "Après 5 essais, l’appareil reste bloqué : l’atelier le remet à zéro et cherche la cause.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://help.ctek.com/de/smartpass-120/The-error-LED-is-lit-on-my-SMARTPASS-what-has-happened-5d17"
+ },
+ {
+  "brand": "CTEK",
+  "appliance": "Répartiteur de charge SMARTPASS 120 (voyants d’erreur 1 à 4)",
+  "models": "SMARTPASS 120, SMARTPASS 120S",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Erreur 3",
+  "aliases": [
+   "SMARTPASS LED 3",
+   "SMARTPASS error 3"
+  ],
+  "meaning": "Problème sur l’entretien de la batterie moteur.",
+  "steps": [
+   "Coupez le contact et attendez un nouvel essai."
+  ],
+  "workshop": "Après 5 essais, l’appareil reste bloqué : l’atelier le remet à zéro et cherche la cause.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://help.ctek.com/de/smartpass-120/The-error-LED-is-lit-on-my-SMARTPASS-what-has-happened-5d17"
+ },
+ {
+  "brand": "CTEK",
+  "appliance": "Répartiteur de charge SMARTPASS 120 (voyants d’erreur 1 à 4)",
+  "models": "SMARTPASS 120, SMARTPASS 120S",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Erreur 4",
+  "aliases": [
+   "SMARTPASS LED 4",
+   "SMARTPASS error 4"
+  ],
+  "meaning": "Sortie des appareils de la cellule coupée : trop de courant ou batterie trop basse.",
+  "steps": [
+   "Éteignez les gros appareils (convertisseur).",
+   "Rechargez la batterie cellule."
+  ],
+  "workshop": "Après 5 essais, l’appareil reste bloqué : l’atelier le remet à zéro et cherche la cause.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://help.ctek.com/de/smartpass-120/The-error-LED-is-lit-on-my-SMARTPASS-what-has-happened-5d17"
+ },
+ {
+  "brand": "CTEK",
+  "appliance": "Répartiteur de charge SMARTPASS 120 (voyants d’erreur 1 à 4)",
+  "models": "SMARTPASS 120, SMARTPASS 120S",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Erreurs 1, 3 et 4 ensemble",
+  "aliases": [
+   "SMARTPASS LED 1 3 4"
+  ],
+  "meaning": "La batterie cellule est trop chaude (plus de 65 °C).",
+  "steps": [
+   "Arrêtez la charge et aérez le coffre."
+  ],
+  "workshop": "L’atelier teste la batterie.",
+  "safety": "",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://help.ctek.com/de/smartpass-120/The-error-LED-is-lit-on-my-SMARTPASS-what-has-happened-5d17"
+ },
+ {
+  "brand": "Sterling Power",
+  "appliance": "Booster de charge en roulant Pro Batt Ultra (numéros des voyants imprimés sur le boîtier)",
+  "models": "Pro Batt Ultra BB1230, BB1260, BBW1212, BBWS",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant 16 rouge clignote",
+  "aliases": [
+   "Sterling LED 16 clignote"
+  ],
+  "meaning": "La tension côté moteur est trop haute (plus de 19 V).",
+  "steps": [
+   "Arrêtez le moteur dès que possible."
+  ],
+  "workshop": "L’alternateur est à contrôler au garage.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.outbackmarine.com.au/assets/files/Manufacturers/Sterling/BBW_Instructions_09-22.pdf#page=18"
+ },
+ {
+  "brand": "Sterling Power",
+  "appliance": "Booster de charge en roulant Pro Batt Ultra (numéros des voyants imprimés sur le boîtier)",
+  "models": "Pro Batt Ultra BB1230, BB1260, BBW1212, BBWS",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant 16 rouge fixe",
+  "aliases": [
+   "Sterling LED 16 fixe"
+  ],
+  "meaning": "La tension de sortie est trop haute (plus de 16 V).",
+  "steps": [
+   "Débranchez la borne et arrêtez les autres chargeurs."
+  ],
+  "workshop": "L’atelier contrôle le booster et les réglages.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Contrôleur de batterie (testeur de tension 12 V)",
+  "rdv": "energie",
+  "source": "https://www.outbackmarine.com.au/assets/files/Manufacturers/Sterling/BBW_Instructions_09-22.pdf#page=18"
+ },
+ {
+  "brand": "Sterling Power",
+  "appliance": "Booster de charge en roulant Pro Batt Ultra (numéros des voyants imprimés sur le boîtier)",
+  "models": "Pro Batt Ultra BB1230, BB1260, BBW1212, BBWS",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant 17 rouge clignote",
+  "aliases": [
+   "Sterling LED 17"
+  ],
+  "meaning": "Le booster est trop chaud.",
+  "steps": [
+   "Dégagez l’espace autour et laissez refroidir."
+  ],
+  "workshop": "L’atelier contrôle l’emplacement et le ventilateur.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://www.outbackmarine.com.au/assets/files/Manufacturers/Sterling/BBW_Instructions_09-22.pdf#page=18"
+ },
+ {
+  "brand": "Sterling Power",
+  "appliance": "Booster de charge en roulant Pro Batt Ultra (numéros des voyants imprimés sur le boîtier)",
+  "models": "Pro Batt Ultra BB1230, BB1260, BBW1212, BBWS",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant 21 jaune clignote",
+  "aliases": [
+   "Sterling LED 21"
+  ],
+  "meaning": "Trop de perte dans les câbles (plus de 1,5 V) : câbles trop fins ou raccord desserré.",
+  "steps": [
+   "Regardez si une cosse de batterie est desserrée ou oxydée."
+  ],
+  "workshop": "L’atelier contrôle ou remplace les câbles du booster.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.outbackmarine.com.au/assets/files/Manufacturers/Sterling/BBW_Instructions_09-22.pdf#page=18"
+ },
+ {
+  "brand": "Sterling Power",
+  "appliance": "Booster de charge en roulant Pro Batt Ultra (numéros des voyants imprimés sur le boîtier)",
+  "models": "Pro Batt Ultra BB1230, BB1260, BBW1212, BBWS",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant 22 jaune",
+  "aliases": [
+   "Sterling LED 22",
+   "Sterling demi-puissance",
+   "Sterling mode nuit"
+  ],
+  "meaning": "Le booster marche à demi-puissance : trop chaud, ou mode nuit choisi.",
+  "steps": [
+   "Si le mode nuit est activé, c’est normal.",
+   "Sinon, aérez autour du booster."
+  ],
+  "workshop": "L’atelier contrôle l’aération si cela revient souvent.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://www.outbackmarine.com.au/assets/files/Manufacturers/Sterling/BBW_Instructions_09-22.pdf#page=18"
+ },
+ {
+  "brand": "Sterling Power",
+  "appliance": "Booster de charge en roulant Pro Batt Ultra (numéros des voyants imprimés sur le boîtier)",
+  "models": "Pro Batt Ultra BB1230, BB1260, BBW1212, BBWS",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant 23 clignote",
+  "aliases": [
+   "Sterling LED 23 clignote"
+  ],
+  "meaning": "La tension d’entrée est trop basse : la batterie moteur n’est pas assez chargée.",
+  "steps": [
+   "Roulez un moment, moteur tournant."
+  ],
+  "workshop": "L’atelier contrôle la batterie moteur, l’alternateur et les câbles.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Contrôleur de batterie (testeur de tension 12 V)",
+  "rdv": "energie",
+  "source": "https://www.outbackmarine.com.au/assets/files/Manufacturers/Sterling/BBW_Instructions_09-22.pdf#page=18"
+ },
+ {
+  "brand": "Sterling Power",
+  "appliance": "Booster de charge en roulant Pro Batt Ultra (numéros des voyants imprimés sur le boîtier)",
+  "models": "Pro Batt Ultra BB1230, BB1260, BBW1212, BBWS",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant 23 fixe",
+  "aliases": [
+   "Sterling LED 23 fixe"
+  ],
+  "meaning": "La batterie cellule est très basse, sans doute usée.",
+  "steps": [
+   "Éteignez les appareils 12 V et rechargez par la borne.",
+   "Mesurez-la ensuite au repos."
+  ],
+  "workshop": "L’atelier teste la batterie et la remplace si besoin.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Batterie cellule neuve adaptée à votre camping-car",
+  "rdv": "energie",
+  "source": "https://www.outbackmarine.com.au/assets/files/Manufacturers/Sterling/BBW_Instructions_09-22.pdf#page=18"
+ },
+ {
+  "brand": "Sterling Power",
+  "appliance": "Booster de charge en roulant Pro Batt Ultra (numéros des voyants imprimés sur le boîtier)",
+  "models": "Pro Batt Ultra BB1230, BB1260, BBW1212, BBWS",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant 24 rouge clignote",
+  "aliases": [
+   "Sterling LED 24"
+  ],
+  "meaning": "La batterie est trop chaude (plus de 55 °C).",
+  "steps": [
+   "Arrêtez la charge et aérez le coffre."
+  ],
+  "workshop": "L’atelier teste la batterie.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://www.outbackmarine.com.au/assets/files/Manufacturers/Sterling/BBW_Instructions_09-22.pdf#page=18"
+ },
+ {
+  "brand": "Sterling Power",
+  "appliance": "Booster de charge en roulant Pro Batt Ultra (numéros des voyants imprimés sur le boîtier)",
+  "models": "BBWS (avec entrée solaire)",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant 28",
+  "aliases": [
+   "Sterling LED 28"
+  ],
+  "meaning": "La tension du panneau solaire est trop haute (plus de 32 V).",
+  "steps": [
+   "Couvrez le panneau en attendant."
+  ],
+  "workshop": "L’atelier change le branchement des panneaux.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Régulateur solaire MPPT adapté à vos panneaux",
+  "rdv": "energie",
+  "source": "https://www.outbackmarine.com.au/assets/files/Manufacturers/Sterling/BBW_Instructions_09-22.pdf#page=18"
+ },
+ {
+  "brand": "Sterling Power",
+  "appliance": "Booster de charge en roulant Pro Batt Ultra (numéros des voyants imprimés sur le boîtier)",
+  "models": "Pro Batt Ultra BB1230, BB1260, BBW1212, BBWS",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "Voyant 15 clignote",
+  "aliases": [
+   "Sterling LED 15"
+  ],
+  "meaning": "Tout va bien : le booster est en veille, il attend le moteur.",
+  "steps": [
+   "Démarrez le moteur : il se met en route seul."
+  ],
+  "workshop": "",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.outbackmarine.com.au/assets/files/Manufacturers/Sterling/BBW_Instructions_09-22.pdf#page=18"
+ },
+ {
+  "brand": "Sterling Power",
+  "appliance": "Booster de charge pour caravane (voyant FAULT rouge)",
+  "models": "BBC1225",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "FAULT fixe",
+  "aliases": [
+   "BBC1225 fault fixe"
+  ],
+  "meaning": "La tension du véhicule tracteur est trop haute (plus de 19,5 V).",
+  "steps": [
+   "Arrêtez le moteur dès que possible."
+  ],
+  "workshop": "L’alternateur est à contrôler au garage.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://cdn.shopify.com/s/files/1/0658/7343/files/BBC1225_caravan_model.pdf#page=9"
+ },
+ {
+  "brand": "Sterling Power",
+  "appliance": "Booster de charge pour caravane (voyant FAULT rouge)",
+  "models": "BBC1225",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "FAULT clignote sans arrêt",
+  "aliases": [
+   "BBC1225 fault clignote"
+  ],
+  "meaning": "La tension de sortie est trop haute (plus de 15,5 V).",
+  "steps": [
+   "Arrêtez les autres chargeurs."
+  ],
+  "workshop": "L’atelier contrôle le booster et la batterie.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Contrôleur de batterie (testeur de tension 12 V)",
+  "rdv": "energie",
+  "source": "https://cdn.shopify.com/s/files/1/0658/7343/files/BBC1225_caravan_model.pdf#page=9"
+ },
+ {
+  "brand": "Sterling Power",
+  "appliance": "Booster de charge pour caravane (voyant FAULT rouge)",
+  "models": "BBC1225",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "FAULT 2 clignotements",
+  "aliases": [
+   "BBC1225 fault 2"
+  ],
+  "meaning": "Le booster est trop chaud (plus de 90 °C).",
+  "steps": [
+   "Dégagez l’espace autour et laissez refroidir."
+  ],
+  "workshop": "L’atelier contrôle l’emplacement et l’aération.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://cdn.shopify.com/s/files/1/0658/7343/files/BBC1225_caravan_model.pdf#page=9"
+ },
+ {
+  "brand": "Sterling Power",
+  "appliance": "Booster de charge pour caravane (voyant FAULT rouge)",
+  "models": "BBC1225",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "FAULT 3 clignotements",
+  "aliases": [
+   "BBC1225 fault 3"
+  ],
+  "meaning": "Le booster est trop chaud (plus de 90 °C).",
+  "steps": [
+   "Dégagez l’espace autour et laissez refroidir."
+  ],
+  "workshop": "L’atelier contrôle l’emplacement et l’aération.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://cdn.shopify.com/s/files/1/0658/7343/files/BBC1225_caravan_model.pdf#page=9"
+ },
+ {
+  "brand": "Sterling Power",
+  "appliance": "Booster de charge pour caravane (voyant FAULT rouge)",
+  "models": "BBC1225",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "FAULT 4 clignotements",
+  "aliases": [
+   "BBC1225 fault 4"
+  ],
+  "meaning": "La batterie est trop chaude (plus de 55 °C).",
+  "steps": [
+   "Arrêtez la charge et aérez le coffre."
+  ],
+  "workshop": "L’atelier teste la batterie.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://cdn.shopify.com/s/files/1/0658/7343/files/BBC1225_caravan_model.pdf#page=9"
+ },
+ {
+  "brand": "Sterling Power",
+  "appliance": "Booster de charge pour caravane (voyant FAULT rouge)",
+  "models": "BBC1225",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "FAULT 5 clignotements",
+  "aliases": [
+   "BBC1225 fault 5"
+  ],
+  "meaning": "La protection de la batterie lithium a demandé l’arrêt de la charge.",
+  "steps": [
+   "Regardez l’application de la batterie : trop froide, pleine ou en défaut."
+  ],
+  "workshop": "L’atelier contrôle la batterie lithium si le message revient.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://cdn.shopify.com/s/files/1/0658/7343/files/BBC1225_caravan_model.pdf#page=9"
+ },
+ {
+  "brand": "Sterling Power",
+  "appliance": "Booster de charge pour caravane (voyant FAULT rouge)",
+  "models": "BBC1225",
+  "kind": "energie",
+  "eq": [
+   "b2b"
+  ],
+  "code": "FAULT 6 clignotements",
+  "aliases": [
+   "BBC1225 fault 6"
+  ],
+  "meaning": "La batterie est trop basse (sous 10,5 V) : le booster se protège.",
+  "steps": [
+   "Rechargez la batterie avec un chargeur jusqu’à plus de 12,6 V."
+  ],
+  "workshop": "L’atelier teste la batterie.",
+  "safety": "Ne touchez pas au câblage du booster : c’est le travail de l’atelier.",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://cdn.shopify.com/s/files/1/0658/7343/files/BBC1225_caravan_model.pdf#page=9"
+ },
+ {
+  "brand": "Mastervolt",
+  "appliance": "Chargeur de batterie 230 V ChargeMaster Plus (voyants du boîtier)",
+  "models": "ChargeMaster Plus 12/75-3, 12/100-3, 24/40-3, 24/60-3",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Voyant MODE rouge clignote vite",
+  "aliases": [
+   "Mastervolt rouge clignote vite",
+   "ChargeMaster erreur"
+  ],
+  "meaning": "Le chargeur signale une erreur : les autres voyants disent laquelle.",
+  "steps": [
+   "Appuyez brièvement sur MODE, plusieurs fois, jusqu’au menu d’erreur (premier voyant rouge).",
+   "Notez le numéro du voyant rouge suivant et cherchez-le ici."
+  ],
+  "workshop": "L’atelier ou le service après-vente si l’erreur revient.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.marathonleisure.co.uk/media/sebwite/productdownloads/1/0/10000015468_05-manualchargemasterplusiii_en.pdf#page=17"
+ },
+ {
+  "brand": "Mastervolt",
+  "appliance": "Chargeur de batterie 230 V ChargeMaster Plus (voyants du boîtier)",
+  "models": "ChargeMaster Plus 12/75-3, 12/100-3, 24/40-3, 24/60-3",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Voyant 2 rouge",
+  "aliases": [
+   "Mastervolt LED 2",
+   "Reverse polarity Mastervolt"
+  ],
+  "meaning": "Les fils de la batterie sont inversés.",
+  "steps": [
+   "Débranchez le câble de la borne et ne touchez plus à rien."
+  ],
+  "workshop": "L’atelier remet les fils en ordre et contrôle les fusibles.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Assortiment de fusibles de rechange pour camping-car",
+  "rdv": "energie",
+  "source": "https://www.marathonleisure.co.uk/media/sebwite/productdownloads/1/0/10000015468_05-manualchargemasterplusiii_en.pdf#page=17"
+ },
+ {
+  "brand": "Mastervolt",
+  "appliance": "Chargeur de batterie 230 V ChargeMaster Plus (voyants du boîtier)",
+  "models": "ChargeMaster Plus 12/75-3, 12/100-3, 24/40-3, 24/60-3",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Voyant 3 rouge",
+  "aliases": [
+   "Mastervolt LED 3",
+   "AC error Mastervolt"
+  ],
+  "meaning": "La tension ou la fréquence de la borne n’est pas bonne.",
+  "steps": [
+   "Essayez une autre borne et déroulez tout l’enrouleur."
+  ],
+  "workshop": "Si l’erreur apparaît partout, contrôle du chargeur.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Testeur de prise de camping (polarité et tension)",
+  "rdv": "energie",
+  "source": "https://www.marathonleisure.co.uk/media/sebwite/productdownloads/1/0/10000015468_05-manualchargemasterplusiii_en.pdf#page=17"
+ },
+ {
+  "brand": "Mastervolt",
+  "appliance": "Chargeur de batterie 230 V ChargeMaster Plus (voyants du boîtier)",
+  "models": "ChargeMaster Plus 12/75-3, 12/100-3, 24/40-3, 24/60-3",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Voyant 4 rouge",
+  "aliases": [
+   "Mastervolt LED 4",
+   "battery voltage error Mastervolt"
+  ],
+  "meaning": "La tension de la batterie est anormale.",
+  "steps": [
+   "Mesurez la batterie, chargeur arrêté.",
+   "Vérifiez que le type de batterie réglé est le bon."
+  ],
+  "workshop": "L’atelier teste la batterie.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Contrôleur de batterie (testeur de tension 12 V)",
+  "rdv": "energie",
+  "source": "https://www.marathonleisure.co.uk/media/sebwite/productdownloads/1/0/10000015468_05-manualchargemasterplusiii_en.pdf#page=17"
+ },
+ {
+  "brand": "Mastervolt",
+  "appliance": "Chargeur de batterie 230 V ChargeMaster Plus (voyants du boîtier)",
+  "models": "ChargeMaster Plus 12/75-3, 12/100-3, 24/40-3, 24/60-3",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Voyant 5 rouge",
+  "aliases": [
+   "Mastervolt LED 5",
+   "TS error",
+   "Bat. temp. error"
+  ],
+  "meaning": "La sonde de température est en défaut, ou la batterie est trop chaude ou trop froide.",
+  "steps": [
+   "Aérez le coffre et vérifiez que la sonde est bien fixée sur la batterie."
+  ],
+  "workshop": "L’atelier remplace la sonde si besoin.",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://www.marathonleisure.co.uk/media/sebwite/productdownloads/1/0/10000015468_05-manualchargemasterplusiii_en.pdf#page=17"
+ },
+ {
+  "brand": "Mastervolt",
+  "appliance": "Chargeur de batterie 230 V ChargeMaster Plus (voyants du boîtier)",
+  "models": "ChargeMaster Plus 12/75-3, 12/100-3, 24/40-3, 24/60-3",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Voyant MODE rouge fixe",
+  "aliases": [
+   "Mastervolt rouge fixe",
+   "ChargeMaster veille"
+  ],
+  "meaning": "Le chargeur est en veille.",
+  "steps": [
+   "Appuyez sur la touche marche/arrêt (ou sur la télécommande) pour le rallumer."
+  ],
+  "workshop": "",
+  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.marathonleisure.co.uk/media/sebwite/productdownloads/1/0/10000015468_05-manualchargemasterplusiii_en.pdf#page=13"
+ },
+ {
+  "brand": "LiTime",
+  "appliance": "Batterie lithium (message dans l’application ou batterie coupée)",
+  "models": "Batteries LiFePO4 12 V LiTime",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "Batterie à 0 V",
+  "aliases": [
+   "LiTime 0 V",
+   "LiTime BMS coupé",
+   "batterie lithium morte"
+  ],
+  "meaning": "La protection interne a coupé la batterie : ce n’est pas forcément une panne.",
+  "steps": [
+   "Débranchez les appareils et attendez 30 minutes à 1 heure.",
+   "Mesurez à nouveau la tension.",
+   "Rechargez avec un chargeur lithium qui sait réveiller une batterie à 0 V."
+  ],
+  "workshop": "Si elle reste à 0 V après cette charge, voyez le vendeur ou l’atelier.",
+  "safety": "N’ouvrez jamais une batterie lithium.",
+  "product": "Chargeur de batterie compatible lithium (LiFePO4)",
+  "rdv": "energie",
+  "source": "https://au.litime.com/pages/litime-lithium-battery-user-manual"
+ },
+ {
+  "brand": "LiTime",
+  "appliance": "Batterie lithium (message dans l’application ou batterie coupée)",
+  "models": "Batteries LiFePO4 12 V LiTime",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "OVP",
+  "aliases": [
+   "Over voltage protection",
+   "surtension OVP"
+  ],
+  "meaning": "La tension de charge est montée trop haut.",
+  "steps": [
+   "Arrêtez la charge : la batterie se remet seule quand la tension redescend.",
+   "Vérifiez que le chargeur est réglé sur lithium (LiFePO4)."
+  ],
+  "workshop": "L’atelier règle les chargeurs qui montent trop haut.",
+  "safety": "N’ouvrez jamais une batterie lithium.",
+  "product": "Chargeur de batterie compatible lithium (LiFePO4)",
+  "rdv": "energie",
+  "source": "https://au.litime.com/pages/litime-lithium-battery-user-manual"
+ },
+ {
+  "brand": "LiTime",
+  "appliance": "Batterie lithium (message dans l’application ou batterie coupée)",
+  "models": "Batteries LiFePO4 12 V LiTime",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "UVP",
+  "aliases": [
+   "Under voltage protection",
+   "sous-tension UVP"
+  ],
+  "meaning": "La batterie est vide : elle a coupé les appareils.",
+  "steps": [
+   "Éteignez tout et rechargez dès que possible."
+  ],
+  "workshop": "L’atelier cherche l’appareil qui la vide si cela revient.",
+  "safety": "N’ouvrez jamais une batterie lithium.",
+  "product": "Chargeur de batterie compatible lithium (LiFePO4)",
+  "rdv": "energie",
+  "source": "https://au.litime.com/pages/litime-lithium-battery-user-manual"
+ },
+ {
+  "brand": "LiTime",
+  "appliance": "Batterie lithium (message dans l’application ou batterie coupée)",
+  "models": "Batteries LiFePO4 12 V LiTime",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "OCP",
+  "aliases": [
+   "Over current protection",
+   "surintensité OCP"
+  ],
+  "meaning": "Un appareil demande trop de courant.",
+  "steps": [
+   "Éteignez les gros appareils (convertisseur, climatiseur).",
+   "Rebranchez-les un par un."
+  ],
+  "workshop": "L’atelier vérifie si la batterie est assez puissante pour vos appareils.",
+  "safety": "N’ouvrez jamais une batterie lithium.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://au.litime.com/pages/litime-lithium-battery-user-manual"
+ },
+ {
+  "brand": "LiTime",
+  "appliance": "Batterie lithium (message dans l’application ou batterie coupée)",
+  "models": "Batteries LiFePO4 12 V LiTime",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "OTP",
+  "aliases": [
+   "Over temperature protection",
+   "surchauffe OTP"
+  ],
+  "meaning": "La batterie est trop chaude.",
+  "steps": [
+   "Arrêtez la charge et aérez le coffre : elle repart une fois refroidie."
+  ],
+  "workshop": "Batterie chaude sans raison : faites-la contrôler.",
+  "safety": "N’ouvrez jamais une batterie lithium.",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://au.litime.com/pages/litime-lithium-battery-user-manual"
+ },
+ {
+  "brand": "LiTime",
+  "appliance": "Batterie lithium (message dans l’application ou batterie coupée)",
+  "models": "Batteries LiFePO4 12 V LiTime",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "UTP",
+  "aliases": [
+   "Under temperature protection",
+   "lithium trop froid UTP"
+  ],
+  "meaning": "La batterie est trop froide (sous 0 °C) : elle refuse la charge.",
+  "steps": [
+   "Chauffez la cellule : la charge reprend quand la batterie dépasse 5 °C.",
+   "Vous pouvez continuer à utiliser vos appareils."
+  ],
+  "workshop": "L’atelier peut poser une batterie avec chauffage.",
+  "safety": "N’ouvrez jamais une batterie lithium.",
+  "product": "Batterie lithium avec chauffage intégré",
+  "rdv": "energie",
+  "source": "https://www.litime.com/pages/faqs"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande de la cellule (code sur l’afficheur)",
+  "models": "NE274, CNR274",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "E 1",
+  "aliases": [
+   "E1 Nordelettronica",
+   "NE274 E1"
+  ],
+  "meaning": "Le tableau ne communique plus avec le boîtier électrique (fusibles).",
+  "steps": [
+   "Coupez le 12 V de la cellule, attendez une minute, rallumez.",
+   "Regardez si un connecteur est mal enfoncé, sans rien démonter."
+  ],
+  "workshop": "L’atelier contrôle le câble entre le tableau et le boîtier électrique.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.gesinternational.it/brochures/Manuale_uso_CNR274.pdf#page=5"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande de la cellule (code sur l’afficheur)",
+  "models": "NE274, CNR274",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "OPt",
+  "aliases": [
+   "Opt NE274",
+   "OPT température"
+  ],
+  "meaning": "Aucune sonde de température extérieure n’est montée : c’est une option.",
+  "steps": [
+   "Rien à réparer."
+  ],
+  "workshop": "L’atelier peut poser la sonde extérieure.",
+  "safety": "",
+  "product": "Thermomètre intérieur / extérieur pour camping-car",
+  "rdv": "energie",
+  "source": "https://www.gesinternational.it/brochures/Manuale_uso_CNR274.pdf#page=5"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande de la cellule (code sur l’afficheur)",
+  "models": "NE274, CNR274",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Tiret à la place de la température",
+  "aliases": [
+   "NE274 tiret température",
+   "sonde température Nordelettronica"
+  ],
+  "meaning": "La sonde de température est défaillante.",
+  "steps": [
+   "Notez si c’est la température intérieure ou extérieure."
+  ],
+  "workshop": "L’atelier remplace la sonde.",
+  "safety": "",
+  "product": "Thermomètre intérieur / extérieur pour camping-car",
+  "rdv": "energie",
+  "source": "https://www.gesinternational.it/brochures/Manuale_uso_CNR274.pdf#page=5"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande de la cellule (code sur l’afficheur)",
+  "models": "NE274, CNR274",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "- - -",
+  "aliases": [
+   "trois tirets réservoir NE274",
+   "--- eau NE274"
+  ],
+  "meaning": "La sonde du réservoir est mal raccordée.",
+  "steps": [
+   "Remplissez un peu le réservoir et regardez si l’affichage revient."
+  ],
+  "workshop": "L’atelier contrôle le connecteur et la sonde du réservoir.",
+  "safety": "",
+  "product": "Sonde de niveau pour réservoir",
+  "rdv": "energie",
+  "source": "https://www.gesinternational.it/brochures/Manuale_uso_CNR274.pdf#page=5"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande de la cellule (code sur l’afficheur)",
+  "models": "NE274, CNR274",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Bouton 12 V clignote et bip",
+  "aliases": [
+   "NE274 bip batterie",
+   "alarme batterie NE274"
+  ],
+  "meaning": "Une batterie est basse : cellule sous 10 V ou moteur sous 11,8 V.",
+  "steps": [
+   "Éteignez les appareils 12 V et rechargez.",
+   "Sous 10 V plus d’une minute, le tableau coupe tout seul.",
+   "Rechargez dans les 2 jours pour ne pas abîmer la batterie."
+  ],
+  "workshop": "L’atelier teste la batterie si elle retombe vite.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.gesinternational.it/brochures/Manuale_uso_CNR274.pdf#page=5"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande de la cellule (code sur l’afficheur)",
+  "models": "NE274, CNR274",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole réservoir clignote",
+  "aliases": [
+   "NE274 réservoir clignote"
+  ],
+  "meaning": "Le réservoir d’eau propre est vide, ou un réservoir d’eaux usées est plein.",
+  "steps": [
+   "Remplissez l’eau propre ou videz les eaux usées sur une aire de service.",
+   "Un appui de plus de 3 secondes coupe ou remet l’alarme."
+  ],
+  "workshop": "Si l’affichage reste faux, la sonde est à nettoyer ou à changer.",
+  "safety": "",
+  "product": "Produit d’entretien pour réservoir d’eaux usées",
+  "rdv": "energie",
+  "source": "https://www.gesinternational.it/brochures/Manuale_uso_CNR274.pdf#page=5"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande de la cellule (symboles sur l’écran)",
+  "models": "NE269, CNR269",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole fusible",
+  "aliases": [
+   "NE269 fusible",
+   "fusible grillé tableau NE269"
+  ],
+  "meaning": "Un fusible du boîtier électrique de la cellule est grillé.",
+  "steps": [
+   "Coupez le 12 V de la cellule.",
+   "Ouvrez le couvercle des fusibles et cherchez celui dont le fil est coupé.",
+   "Remplacez-le par un fusible de la même valeur (même couleur)."
+  ],
+  "workshop": "S’il grille encore, l’atelier cherche le court-circuit.",
+  "safety": "",
+  "product": "Assortiment de fusibles de rechange pour camping-car",
+  "rdv": "energie",
+  "source": "https://www.gesinternational.it/brochures/Manuale_uso_CNR269.pdf#page=5"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande de la cellule (symboles sur l’écran)",
+  "models": "NE269, CNR269",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Triangle « ! »",
+  "aliases": [
+   "NE269 triangle",
+   "NE269 attention"
+  ],
+  "meaning": "Le tableau ne communique plus avec le boîtier électrique.",
+  "steps": [
+   "Coupez le 12 V de la cellule, attendez une minute, rallumez."
+  ],
+  "workshop": "L’atelier contrôle le câble entre le tableau et le boîtier électrique.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.gesinternational.it/brochures/Manuale_uso_CNR269.pdf#page=5"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande de la cellule (symboles sur l’écran)",
+  "models": "NE269, CNR269",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "- - -",
+  "aliases": [
+   "trois tirets réservoir NE269"
+  ],
+  "meaning": "La sonde du réservoir est mal raccordée.",
+  "steps": [
+   "Remplissez un peu le réservoir et regardez si l’affichage revient."
+  ],
+  "workshop": "L’atelier contrôle le connecteur et la sonde du réservoir.",
+  "safety": "",
+  "product": "Sonde de niveau pour réservoir",
+  "rdv": "energie",
+  "source": "https://www.gesinternational.it/brochures/Manuale_uso_CNR269.pdf#page=5"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande de la cellule (symboles sur l’écran)",
+  "models": "NE269, CNR269",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Écran batterie avec triangle et bip",
+  "aliases": [
+   "alarme batterie NE269"
+  ],
+  "meaning": "Une batterie est basse : cellule sous 10,5 V ou moteur sous 11,8 V.",
+  "steps": [
+   "Éteignez les appareils 12 V et rechargez.",
+   "Sous 10,5 V plus d’une minute, le tableau coupe tout seul."
+  ],
+  "workshop": "L’atelier teste la batterie si elle retombe vite.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.gesinternational.it/brochures/Manuale_uso_CNR269.pdf#page=5"
+ },
+ {
+  "brand": "Schaudt",
+  "appliance": "Bloc électrique de la cellule (alarme et tensions à lire sur le tableau)",
+  "models": "EBL 501, EBL 502",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Sonnerie au démarrage du moteur",
+  "aliases": [
+   "Schaudt sonnerie démarrage",
+   "EBL 501 bip démarrage"
+  ],
+  "meaning": "Le câble de la borne est encore branché.",
+  "steps": [
+   "Coupez le moteur.",
+   "Débranchez le câble 230 V et rangez-le avant de partir."
+  ],
+  "workshop": "",
+  "safety": "Le bloc électrique contient du 230 V : ne l’ouvrez jamais.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.poessl-group.de/dokumente/bedienungsanleitungen_2025/Schaudt_Lippert/8110322_2025-10-28_ebl501ebl502_ba_de.pdf#page=7"
+ },
+ {
+  "brand": "Schaudt",
+  "appliance": "Bloc électrique de la cellule (alarme et tensions à lire sur le tableau)",
+  "models": "EBL 501, EBL 502",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Moins de 13,3 V, borne branchée",
+  "aliases": [
+   "Schaudt batterie ne charge pas borne",
+   "EBL ne charge pas"
+  ],
+  "meaning": "La batterie cellule n’est pas rechargée par la borne.",
+  "steps": [
+   "Vérifiez que la borne donne du courant.",
+   "Regardez le disjoncteur 230 V de la cellule ; réarmez-le une fois.",
+   "Éteignez les gros appareils 12 V et attendez une demi-heure."
+  ],
+  "workshop": "Si la tension ne monte pas, l’atelier contrôle le chargeur du bloc électrique.",
+  "safety": "Le bloc électrique contient du 230 V : ne l’ouvrez jamais.",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.poessl-group.de/dokumente/bedienungsanleitungen_2025/Schaudt_Lippert/8110322_2025-10-28_ebl501ebl502_ba_de.pdf#page=7"
+ },
+ {
+  "brand": "Schaudt",
+  "appliance": "Bloc électrique de la cellule (alarme et tensions à lire sur le tableau)",
+  "models": "EBL 501, EBL 502",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Plus de 14,5 V, borne branchée",
+  "aliases": [
+   "Schaudt surcharge",
+   "EBL tension trop haute"
+  ],
+  "meaning": "Le chargeur du bloc électrique monte trop haut : il est défectueux.",
+  "steps": [
+   "Débranchez la borne.",
+   "Ne rechargez plus par la borne avant le contrôle."
+  ],
+  "workshop": "Le bloc électrique est à réparer ou à remplacer par l’atelier.",
+  "safety": "Le bloc électrique contient du 230 V : ne l’ouvrez jamais.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.poessl-group.de/dokumente/bedienungsanleitungen_2025/Schaudt_Lippert/8110322_2025-10-28_ebl501ebl502_ba_de.pdf#page=7"
+ },
+ {
+  "brand": "Schaudt",
+  "appliance": "Bloc électrique de la cellule (alarme et tensions à lire sur le tableau)",
+  "models": "EBL 501, EBL 502",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Moins de 13 V en roulant",
+  "aliases": [
+   "Schaudt ne charge pas en roulant",
+   "EBL alternateur"
+  ],
+  "meaning": "La batterie cellule ne se recharge pas en roulant.",
+  "steps": [
+   "Vérifiez le fusible qui relie les deux batteries, près de la batterie moteur."
+  ],
+  "workshop": "L’atelier contrôle le fusible du signal moteur (D+), le booster et l’alternateur.",
+  "safety": "Le bloc électrique contient du 230 V : ne l’ouvrez jamais.",
+  "product": "Assortiment de fusibles de rechange pour camping-car",
+  "rdv": "energie",
+  "source": "https://www.poessl-group.de/dokumente/bedienungsanleitungen_2025/Schaudt_Lippert/8110322_2025-10-28_ebl501ebl502_ba_de.pdf#page=7"
+ },
+ {
+  "brand": "Schaudt",
+  "appliance": "Bloc électrique de la cellule (alarme et tensions à lire sur le tableau)",
+  "models": "EBL 501, EBL 502",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Plus de 14,3 V en roulant",
+  "aliases": [
+   "Schaudt surtension en roulant"
+  ],
+  "meaning": "La tension est trop haute quand le moteur tourne : l’alternateur est en cause.",
+  "steps": [
+   "Roulez le moins possible."
+  ],
+  "workshop": "L’alternateur est à contrôler au garage.",
+  "safety": "Le bloc électrique contient du 230 V : ne l’ouvrez jamais.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.poessl-group.de/dokumente/bedienungsanleitungen_2025/Schaudt_Lippert/8110322_2025-10-28_ebl501ebl502_ba_de.pdf#page=7"
+ },
+ {
+  "brand": "Schaudt",
+  "appliance": "Bloc électrique de la cellule (alarme et tensions à lire sur le tableau)",
+  "models": "EBL 501, EBL 502",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Plus de 12 V dans la cellule",
+  "aliases": [
+   "Schaudt pas de 12 V",
+   "EBL plus de 12 V"
+  ],
+  "meaning": "Le 12 V de la cellule est coupé.",
+  "steps": [
+   "Appuyez sur le bouton 12 V du tableau de commande.",
+   "Vérifiez l’interrupteur de la batterie sur le bloc électrique.",
+   "Regardez les fusibles du bloc électrique."
+  ],
+  "workshop": "L’atelier contrôle la batterie et le bloc si rien ne revient.",
+  "safety": "Le bloc électrique contient du 230 V : ne l’ouvrez jamais.",
+  "product": "Assortiment de fusibles de rechange pour camping-car",
+  "rdv": "energie",
+  "source": "https://www.poessl-group.de/dokumente/bedienungsanleitungen_2025/Schaudt_Lippert/8110322_2025-10-28_ebl501ebl502_ba_de.pdf#page=7"
+ },
+ {
+  "brand": "Schaudt",
+  "appliance": "Bloc électrique de la cellule (tensions à lire sur le tableau)",
+  "models": "EBL 99 G",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Moins de 13,3 V, borne branchée",
+  "aliases": [
+   "Schaudt batterie ne charge pas borne",
+   "EBL ne charge pas"
+  ],
+  "meaning": "La batterie cellule n’est pas rechargée par la borne.",
+  "steps": [
+   "Vérifiez que la borne donne du courant.",
+   "Regardez le disjoncteur 230 V de la cellule ; réarmez-le une fois.",
+   "Éteignez les gros appareils 12 V et attendez une demi-heure."
+  ],
+  "workshop": "Si la tension ne monte pas, l’atelier contrôle le chargeur du bloc électrique.",
+  "safety": "Le bloc électrique contient du 230 V : ne l’ouvrez jamais.",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.karavaanarit.fi/site/assets/files/647590/schaudt_electroblock_ebl99_g_ingles.pdf#page=9"
+ },
+ {
+  "brand": "Schaudt",
+  "appliance": "Bloc électrique de la cellule (tensions à lire sur le tableau)",
+  "models": "EBL 99 G",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Plus de 14,5 V, borne branchée",
+  "aliases": [
+   "Schaudt surcharge",
+   "EBL tension trop haute"
+  ],
+  "meaning": "Le chargeur du bloc électrique monte trop haut : il est défectueux.",
+  "steps": [
+   "Débranchez la borne.",
+   "Ne rechargez plus par la borne avant le contrôle."
+  ],
+  "workshop": "Le bloc électrique est à réparer ou à remplacer par l’atelier.",
+  "safety": "Le bloc électrique contient du 230 V : ne l’ouvrez jamais.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.karavaanarit.fi/site/assets/files/647590/schaudt_electroblock_ebl99_g_ingles.pdf#page=9"
+ },
+ {
+  "brand": "Schaudt",
+  "appliance": "Bloc électrique de la cellule (tensions à lire sur le tableau)",
+  "models": "EBL 99 G",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Moins de 13 V en roulant",
+  "aliases": [
+   "Schaudt ne charge pas en roulant",
+   "EBL alternateur"
+  ],
+  "meaning": "La batterie cellule ne se recharge pas en roulant.",
+  "steps": [
+   "Vérifiez le fusible qui relie les deux batteries, près de la batterie moteur."
+  ],
+  "workshop": "L’atelier contrôle le fusible du signal moteur (D+), le booster et l’alternateur.",
+  "safety": "Le bloc électrique contient du 230 V : ne l’ouvrez jamais.",
+  "product": "Assortiment de fusibles de rechange pour camping-car",
+  "rdv": "energie",
+  "source": "https://www.karavaanarit.fi/site/assets/files/647590/schaudt_electroblock_ebl99_g_ingles.pdf#page=9"
+ },
+ {
+  "brand": "Schaudt",
+  "appliance": "Bloc électrique de la cellule (tensions à lire sur le tableau)",
+  "models": "EBL 99 G",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Plus de 14,3 V en roulant",
+  "aliases": [
+   "Schaudt surtension en roulant"
+  ],
+  "meaning": "La tension est trop haute quand le moteur tourne : l’alternateur est en cause.",
+  "steps": [
+   "Roulez le moins possible."
+  ],
+  "workshop": "L’alternateur est à contrôler au garage.",
+  "safety": "Le bloc électrique contient du 230 V : ne l’ouvrez jamais.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.karavaanarit.fi/site/assets/files/647590/schaudt_electroblock_ebl99_g_ingles.pdf#page=9"
+ },
+ {
+  "brand": "Schaudt",
+  "appliance": "Bloc électrique de la cellule (tensions à lire sur le tableau)",
+  "models": "EBL 99 G",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Plus de 12 V dans la cellule",
+  "aliases": [
+   "Schaudt pas de 12 V",
+   "EBL plus de 12 V"
+  ],
+  "meaning": "Le 12 V de la cellule est coupé.",
+  "steps": [
+   "Appuyez sur le bouton 12 V du tableau de commande.",
+   "Vérifiez l’interrupteur de la batterie sur le bloc électrique.",
+   "Regardez les fusibles du bloc électrique."
+  ],
+  "workshop": "L’atelier contrôle la batterie et le bloc si rien ne revient.",
+  "safety": "Le bloc électrique contient du 230 V : ne l’ouvrez jamais.",
+  "product": "Assortiment de fusibles de rechange pour camping-car",
+  "rdv": "energie",
+  "source": "https://www.karavaanarit.fi/site/assets/files/647590/schaudt_electroblock_ebl99_g_ingles.pdf#page=9"
+ },
+ {
+  "brand": "Pössl / E-BOX",
+  "appliance": "Tableau de commande de la cellule (voyants qui clignotent)",
+  "models": "E-BOX avec panneaux D100, D110, D200, D201 (Pössl, Clever, Globecar)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Bip au démarrage, voyant 230 V clignote",
+  "aliases": [
+   "E-BOX bip démarrage",
+   "E-BOX 230 V clignote"
+  ],
+  "meaning": "Le câble de la borne est encore branché alors que le moteur tourne.",
+  "steps": [
+   "Coupez le moteur.",
+   "Débranchez le câble 230 V avant de partir."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://poesslforum.de/media/kunena/attachments/7549/b-ebox.pdf#page=11"
+ },
+ {
+  "brand": "Pössl / E-BOX",
+  "appliance": "Tableau de commande de la cellule (voyants qui clignotent)",
+  "models": "E-BOX avec panneaux D100, D110, D200, D201 (Pössl, Clever, Globecar)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Touche batterie cellule rouge clignote",
+  "aliases": [
+   "E-BOX batterie rouge clignote"
+  ],
+  "meaning": "La batterie cellule est faible : les appareils 12 V vont se couper seuls.",
+  "steps": [
+   "Éteignez les appareils inutiles et rechargez.",
+   "Après la coupure, le chauffage et le marchepied restent alimentés."
+  ],
+  "workshop": "L’atelier teste la batterie si elle se vide vite.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://poesslforum.de/media/kunena/attachments/7549/b-ebox.pdf#page=12"
+ },
+ {
+  "brand": "Pössl / E-BOX",
+  "appliance": "Tableau de commande de la cellule (voyants qui clignotent)",
+  "models": "E-BOX avec panneaux D100, D110, D200, D201 (Pössl, Clever, Globecar)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Touche batterie moteur clignote",
+  "aliases": [
+   "E-BOX batterie moteur clignote"
+  ],
+  "meaning": "La batterie moteur est faible.",
+  "steps": [
+   "Roulez pour la recharger, ou branchez un chargeur."
+  ],
+  "workshop": "Le garage teste la batterie moteur si cela revient.",
+  "safety": "",
+  "product": "Chargeur de maintien pour batterie moteur",
+  "rdv": "energie",
+  "source": "https://poesslforum.de/media/kunena/attachments/7549/b-ebox.pdf#page=12"
+ },
+ {
+  "brand": "Pössl / E-BOX",
+  "appliance": "Tableau de commande de la cellule (voyants qui clignotent)",
+  "models": "E-BOX avec panneaux D100, D110, D200, D201 (Pössl, Clever, Globecar)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Touche eau propre rouge clignote",
+  "aliases": [
+   "E-BOX eau propre clignote"
+  ],
+  "meaning": "Le réservoir d’eau propre est presque vide : la pompe se coupe seule.",
+  "steps": [
+   "Remplissez le réservoir : la pompe se remet en marche."
+  ],
+  "workshop": "Si le réservoir est plein, la sonde est à contrôler.",
+  "safety": "",
+  "product": "Sonde de niveau pour réservoir",
+  "rdv": "energie",
+  "source": "https://poesslforum.de/media/kunena/attachments/7549/b-ebox.pdf#page=14"
+ },
+ {
+  "brand": "Pössl / E-BOX",
+  "appliance": "Tableau de commande de la cellule (voyants qui clignotent)",
+  "models": "E-BOX avec panneaux D100, D110, D200, D201 (Pössl, Clever, Globecar)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Voyant eaux usées rouge clignote",
+  "aliases": [
+   "E-BOX eaux usées clignote",
+   "E-BOX ! eaux usées"
+  ],
+  "meaning": "Le réservoir d’eaux usées est presque plein.",
+  "steps": [
+   "Videz-le sur une aire de service."
+  ],
+  "workshop": "S’il est vide et que le voyant reste, la sonde est encrassée ou en panne.",
+  "safety": "",
+  "product": "Produit d’entretien pour réservoir d’eaux usées",
+  "rdv": "energie",
+  "source": "https://poesslforum.de/media/kunena/attachments/7549/b-ebox.pdf#page=14"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Smart BMS 12/200 (application VictronConnect et voyants)",
+  "models": "Smart BMS 12/200",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B30",
+  "aliases": [
+   "E B30",
+   "EB30"
+  ],
+  "meaning": "Panne interne : l’appareil a perdu son étalonnage.",
+  "steps": [
+   "Notez le code."
+  ],
+  "workshop": "Le gestionnaire est à remplacer par le revendeur.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Smart_BMS_12-200/fr/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Smart BMS 12/200 (application VictronConnect et voyants)",
+  "models": "Smart BMS 12/200",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B31",
+  "aliases": [
+   "E B31",
+   "EB31"
+  ],
+  "meaning": "Le gestionnaire a perdu ses réglages.",
+  "steps": [
+   "Dans VictronConnect : Paramètres, Plus d’options, réglages par défaut.",
+   "Demandez ensuite à l’installateur de refaire les réglages."
+  ],
+  "workshop": "L’installateur coupe toutes les alimentations 3 minutes et refait les réglages.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Smart_BMS_12-200/fr/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Smart BMS 12/200 (application VictronConnect et voyants)",
+  "models": "Smart BMS 12/200",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B32",
+  "aliases": [
+   "E B32",
+   "EB32"
+  ],
+  "meaning": "Un câble de communication entre la batterie et le gestionnaire est débranché ou abîmé.",
+  "steps": [
+   "Regardez si un petit connecteur rond de la batterie est mal vissé.",
+   "Batterie ancienne sans préalarme : désactivez l’option « préalarme » dans l’application."
+  ],
+  "workshop": "L’installateur remplace le câble abîmé.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Smart_BMS_12-200/fr/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Smart BMS 12/200 (application VictronConnect et voyants)",
+  "models": "Smart BMS 12/200",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B33",
+  "aliases": [
+   "E B33",
+   "EB33"
+  ],
+  "meaning": "Panne interne (tension de référence).",
+  "steps": [
+   "Notez le code."
+  ],
+  "workshop": "Le gestionnaire est à remplacer par le revendeur.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Smart_BMS_12-200/fr/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Smart BMS 12/200 (application VictronConnect et voyants)",
+  "models": "Smart BMS 12/200",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "A-A12",
+  "aliases": [
+   "A A12",
+   "AA12",
+   "short circuit BMS 12/200"
+  ],
+  "meaning": "Court-circuit, surcharge ou appareil qui tire trop au démarrage : tout est coupé.",
+  "steps": [
+   "Éteignez les gros appareils (convertisseur, climatiseur).",
+   "Rallumez-les un par un."
+  ],
+  "workshop": "L’atelier cherche le court-circuit et contrôle les câbles.",
+  "safety": "",
+  "product": "Assortiment de fusibles de rechange pour camping-car",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Smart_BMS_12-200/fr/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Smart BMS 12/200 (application VictronConnect et voyants)",
+  "models": "Smart BMS 12/200",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "A-B11",
+  "aliases": [
+   "A B11",
+   "AB11"
+  ],
+  "meaning": "La batterie est trop basse : elle n’autorise plus la décharge.",
+  "steps": [
+   "Éteignez les appareils et rechargez."
+  ],
+  "workshop": "L’atelier contrôle la charge si cela revient.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Smart_BMS_12-200/fr/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Smart BMS 12/200 (application VictronConnect et voyants)",
+  "models": "Smart BMS 12/200",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "A-B15",
+  "aliases": [
+   "A B15",
+   "AB15",
+   "voyant rouge BMS 12/200"
+  ],
+  "meaning": "Le gestionnaire est trop chaud (voyant rouge).",
+  "steps": [
+   "Aérez le coffre et laissez refroidir."
+  ],
+  "workshop": "L’atelier contrôle le calibre du fusible, le serrage et la section des câbles.",
+  "safety": "",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Smart_BMS_12-200/fr/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Smart BMS 12/200 (application VictronConnect et voyants)",
+  "models": "Smart BMS 12/200",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "W-B12",
+  "aliases": [
+   "W B12",
+   "WB12"
+  ],
+  "meaning": "La batterie est presque vide : la coupure est proche.",
+  "steps": [
+   "Éteignez des appareils et rechargez vite."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Smart_BMS_12-200/fr/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium NG (voyant rouge et code dans VictronConnect)",
+  "models": "smallBMS NG, VE.Bus BMS NG",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "Voyant rouge clignote",
+  "aliases": [
+   "smallBMS rouge clignote"
+  ],
+  "meaning": "Un avertissement est en cours : la coupure est proche si rien n’est fait.",
+  "steps": [
+   "Ouvrez VictronConnect et lisez le code.",
+   "En attendant, éteignez les gros appareils et rechargez."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/smallBMS_NG/en/monitoring-and-control.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium NG (voyant rouge et code dans VictronConnect)",
+  "models": "smallBMS NG, VE.Bus BMS NG",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "Voyant rouge fixe",
+  "aliases": [
+   "smallBMS rouge fixe"
+  ],
+  "meaning": "Une alarme ou une erreur a coupé la batterie.",
+  "steps": [
+   "Ouvrez VictronConnect et lisez le code."
+  ],
+  "workshop": "L’installateur Victron si vous ne pouvez pas lire le code.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/smallBMS_NG/en/monitoring-and-control.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium NG (voyant rouge et code dans VictronConnect)",
+  "models": "smallBMS NG, VE.Bus BMS NG",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "W-B01",
+  "aliases": [
+   "W B01",
+   "WB01"
+  ],
+  "meaning": "Un élément de la batterie est bas : la coupure est proche.",
+  "steps": [
+   "Rechargez ou éteignez des appareils."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/smallBMS_NG/en/monitoring-and-control.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium NG (voyant rouge et code dans VictronConnect)",
+  "models": "smallBMS NG, VE.Bus BMS NG",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "W-B05",
+  "aliases": [
+   "W B05",
+   "WB05"
+  ],
+  "meaning": "La communication avec la batterie est perdue.",
+  "steps": [
+   "Regardez si un petit câble entre la batterie et le gestionnaire est débranché."
+  ],
+  "workshop": "L’installateur contrôle ou remplace le câble.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/smallBMS_NG/en/monitoring-and-control.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium NG (voyant rouge et code dans VictronConnect)",
+  "models": "smallBMS NG, VE.Bus BMS NG",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "A-B05",
+  "aliases": [
+   "A B05",
+   "AB05"
+  ],
+  "meaning": "La communication avec la batterie est perdue.",
+  "steps": [
+   "Regardez si un petit câble entre la batterie et le gestionnaire est débranché."
+  ],
+  "workshop": "L’installateur contrôle ou remplace le câble.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/smallBMS_NG/en/monitoring-and-control.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium NG (voyant rouge et code dans VictronConnect)",
+  "models": "smallBMS NG, VE.Bus BMS NG",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "W-B07",
+  "aliases": [
+   "W B07",
+   "WB07"
+  ],
+  "meaning": "Le niveau de charge est bas.",
+  "steps": [
+   "Rechargez ou réduisez la consommation."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/smallBMS_NG/en/monitoring-and-control.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium NG (voyant rouge et code dans VictronConnect)",
+  "models": "smallBMS NG, VE.Bus BMS NG",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "W-B11",
+  "aliases": [
+   "W B11",
+   "WB11"
+  ],
+  "meaning": "Une partie du logiciel de la batterie n’a pas pu être mise à jour.",
+  "steps": [
+   "Notez le code."
+  ],
+  "workshop": "L’installateur suit la procédure de reprise du fabricant.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/smallBMS_NG/en/monitoring-and-control.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium NG (voyant rouge et code dans VictronConnect)",
+  "models": "smallBMS NG, VE.Bus BMS NG",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "A-B01",
+  "aliases": [
+   "A B01",
+   "AB01"
+  ],
+  "meaning": "Un élément est trop bas : les appareils sont coupés.",
+  "steps": [
+   "Rechargez : les appareils reviennent quand la batterie est assez remontée."
+  ],
+  "workshop": "L’atelier contrôle la batterie si cela revient.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/smallBMS_NG/en/monitoring-and-control.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium NG (voyant rouge et code dans VictronConnect)",
+  "models": "smallBMS NG, VE.Bus BMS NG",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "A-B07",
+  "aliases": [
+   "A B07",
+   "AB07"
+  ],
+  "meaning": "Niveau de charge trop bas : les appareils sont coupés.",
+  "steps": [
+   "Rechargez : ils se rallument seuls ensuite."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/smallBMS_NG/en/monitoring-and-control.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium NG (voyant rouge et code dans VictronConnect)",
+  "models": "smallBMS NG, VE.Bus BMS NG",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "A-B09",
+  "aliases": [
+   "A B09",
+   "AB09"
+  ],
+  "meaning": "La batterie est trop chaude pour être chargée.",
+  "steps": [
+   "Aérez le coffre et attendez."
+  ],
+  "workshop": "Batterie chaude sans raison : contrôle à l’atelier.",
+  "safety": "",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/smallBMS_NG/en/monitoring-and-control.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium NG (voyant rouge et code dans VictronConnect)",
+  "models": "smallBMS NG, VE.Bus BMS NG",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "A-B13",
+  "aliases": [
+   "A B13",
+   "AB13"
+  ],
+  "meaning": "La batterie est trop froide.",
+  "steps": [
+   "Chauffez la cellule : elle repart quand elle se réchauffe."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Batterie lithium avec chauffage intégré",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/smallBMS_NG/en/monitoring-and-control.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium NG (voyant rouge et code dans VictronConnect)",
+  "models": "smallBMS NG, VE.Bus BMS NG",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B01",
+  "aliases": [
+   "E B01",
+   "EB01"
+  ],
+  "meaning": "La configuration des batteries n’est pas valable, ou un câble manque.",
+  "steps": [
+   "Dans VictronConnect, ouvrez l’onglet « Batterie » pour voir laquelle est en cause."
+  ],
+  "workshop": "L’installateur contrôle les câbles entre les batteries.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/smallBMS_NG/en/monitoring-and-control.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium NG (voyant rouge et code dans VictronConnect)",
+  "models": "smallBMS NG, VE.Bus BMS NG",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B05",
+  "aliases": [
+   "E B05",
+   "EB05"
+  ],
+  "meaning": "La configuration des batteries n’est pas valable, ou un câble manque.",
+  "steps": [
+   "Dans VictronConnect, ouvrez l’onglet « Batterie » pour voir laquelle est en cause."
+  ],
+  "workshop": "L’installateur contrôle les câbles entre les batteries.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/smallBMS_NG/en/monitoring-and-control.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium NG (voyant rouge et code dans VictronConnect)",
+  "models": "smallBMS NG, VE.Bus BMS NG",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B09",
+  "aliases": [
+   "E B09",
+   "EB09"
+  ],
+  "meaning": "La tension de la batterie est hors limites (sous 9 V ou au-dessus de 60 V).",
+  "steps": [
+   "Mesurez la tension de la batterie.",
+   "Vérifiez le réglage 12 V dans l’application."
+  ],
+  "workshop": "L’installateur contrôle la batterie.",
+  "safety": "",
+  "product": "Contrôleur de batterie (testeur de tension 12 V)",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/smallBMS_NG/en/monitoring-and-control.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium NG (voyant rouge et code dans VictronConnect)",
+  "models": "smallBMS NG, VE.Bus BMS NG",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B11",
+  "aliases": [
+   "E B11",
+   "EB11"
+  ],
+  "meaning": "Panne interne du gestionnaire.",
+  "steps": [
+   "Notez le code et le numéro de série."
+  ],
+  "workshop": "Voyez le revendeur Victron.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/smallBMS_NG/en/monitoring-and-control.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium NG (voyant rouge et code dans VictronConnect)",
+  "models": "smallBMS NG, VE.Bus BMS NG",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B36",
+  "aliases": [
+   "E B36",
+   "EB36"
+  ],
+  "meaning": "Du courant passe alors que le gestionnaire a demandé l’arrêt : un chargeur ou un appareil lui échappe.",
+  "steps": [
+   "Éteignez puis rallumez le gestionnaire dans l’application pour effacer l’erreur."
+  ],
+  "workshop": "L’installateur vérifie que tous les chargeurs et appareils sont commandés par le gestionnaire.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/smallBMS_NG/en/monitoring-and-control.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium NG (voyant rouge et code dans VictronConnect)",
+  "models": "smallBMS NG, VE.Bus BMS NG",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B42",
+  "aliases": [
+   "E B42",
+   "EB42"
+  ],
+  "meaning": "Un élément est monté trop haut (plus de 3,8 V).",
+  "steps": [
+   "Arrêtez tous les chargeurs.",
+   "Éteignez puis rallumez le gestionnaire dans l’application."
+  ],
+  "workshop": "L’installateur cherche le chargeur qui a dépassé.",
+  "safety": "",
+  "product": "Chargeur de batterie compatible lithium (LiFePO4)",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/smallBMS_NG/en/monitoring-and-control.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium NG (voyant rouge et code dans VictronConnect)",
+  "models": "smallBMS NG, VE.Bus BMS NG",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B116",
+  "aliases": [
+   "E B116",
+   "EB116"
+  ],
+  "meaning": "L’appareil a perdu son étalonnage.",
+  "steps": [
+   "Notez le code."
+  ],
+  "workshop": "Voyez le revendeur Victron.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/smallBMS_NG/en/monitoring-and-control.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium NG (voyant rouge et code dans VictronConnect)",
+  "models": "smallBMS NG, VE.Bus BMS NG",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B119",
+  "aliases": [
+   "E B119",
+   "EB119"
+  ],
+  "meaning": "L’appareil a perdu ses réglages.",
+  "steps": [
+   "Dans VictronConnect, remettez les réglages par défaut."
+  ],
+  "workshop": "L’installateur refait les réglages.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/smallBMS_NG/en/monitoring-and-control.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Lynx Smart BMS (code dans VictronConnect ou sur l’écran GX)",
+  "models": "Lynx Smart BMS 500, 1000",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "W-B01",
+  "aliases": [
+   "W B01",
+   "WB01"
+  ],
+  "meaning": "Un élément de la batterie est bas : la coupure est proche.",
+  "steps": [
+   "Rechargez ou éteignez des appareils."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Lynx_Smart_BMS/en/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Lynx Smart BMS (code dans VictronConnect ou sur l’écran GX)",
+  "models": "Lynx Smart BMS 500, 1000",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "W-B02",
+  "aliases": [
+   "W B02",
+   "WB02"
+  ],
+  "meaning": "Le courant est trop fort.",
+  "steps": [
+   "Éteignez un ou deux gros appareils."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Lynx_Smart_BMS/en/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Lynx Smart BMS (code dans VictronConnect ou sur l’écran GX)",
+  "models": "Lynx Smart BMS 500, 1000",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "W-B03",
+  "aliases": [
+   "W B03",
+   "WB03"
+  ],
+  "meaning": "Le gestionnaire est trop chaud.",
+  "steps": [
+   "Aérez et écoutez si ses ventilateurs tournent."
+  ],
+  "workshop": "Ventilateurs arrêtés : voyez le revendeur Victron.",
+  "safety": "",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Lynx_Smart_BMS/en/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Lynx Smart BMS (code dans VictronConnect ou sur l’écran GX)",
+  "models": "Lynx Smart BMS 500, 1000",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "W-B04",
+  "aliases": [
+   "W B04",
+   "WB04"
+  ],
+  "meaning": "Le gros contacteur interne montre des signes de faiblesse.",
+  "steps": [
+   "Réduisez les gros appareils."
+  ],
+  "workshop": "Voyez vite le revendeur Victron.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Lynx_Smart_BMS/en/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Lynx Smart BMS (code dans VictronConnect ou sur l’écran GX)",
+  "models": "Lynx Smart BMS 500, 1000",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "W-B06",
+  "aliases": [
+   "W B06",
+   "WB06"
+  ],
+  "meaning": "Les appareils vont être coupés dans 30 secondes.",
+  "steps": [
+   "Éteignez les gros appareils et rechargez tout de suite."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Lynx_Smart_BMS/en/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Lynx Smart BMS (code dans VictronConnect ou sur l’écran GX)",
+  "models": "Lynx Smart BMS 500, 1000",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "W-B07",
+  "aliases": [
+   "W B07",
+   "WB07"
+  ],
+  "meaning": "Le niveau de charge est bas.",
+  "steps": [
+   "Rechargez ou réduisez la consommation."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Lynx_Smart_BMS/en/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Lynx Smart BMS (code dans VictronConnect ou sur l’écran GX)",
+  "models": "Lynx Smart BMS 500, 1000",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "W-B10",
+  "aliases": [
+   "W B10",
+   "WB10"
+  ],
+  "meaning": "La communication avec les autres appareils Victron est coupée.",
+  "steps": [
+   "Regardez si un câble réseau est débranché."
+  ],
+  "workshop": "L’installateur contrôle les câbles de communication.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Lynx_Smart_BMS/en/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Lynx Smart BMS (code dans VictronConnect ou sur l’écran GX)",
+  "models": "Lynx Smart BMS 500, 1000",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "A-B01",
+  "aliases": [
+   "A B01",
+   "AB01"
+  ],
+  "meaning": "Un élément est trop bas : les appareils sont coupés.",
+  "steps": [
+   "Rechargez : ils reviennent quand la batterie est remontée."
+  ],
+  "workshop": "L’atelier contrôle la batterie si cela revient.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Lynx_Smart_BMS/en/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Lynx Smart BMS (code dans VictronConnect ou sur l’écran GX)",
+  "models": "Lynx Smart BMS 500, 1000",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "A-B02",
+  "aliases": [
+   "A B02",
+   "AB02"
+  ],
+  "meaning": "Trop de courant : le système s’est protégé.",
+  "steps": [
+   "Éteignez des appareils : nouvel essai au bout de 5 minutes."
+  ],
+  "workshop": "L’installateur vérifie la puissance demandée.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Lynx_Smart_BMS/en/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Lynx Smart BMS (code dans VictronConnect ou sur l’écran GX)",
+  "models": "Lynx Smart BMS 500, 1000",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "A-B06",
+  "aliases": [
+   "A B06",
+   "AB06"
+  ],
+  "meaning": "Les appareils ont été coupés.",
+  "steps": [
+   "Rechargez la batterie sans attendre, sinon tout sera déconnecté."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Lynx_Smart_BMS/en/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Lynx Smart BMS (code dans VictronConnect ou sur l’écran GX)",
+  "models": "Lynx Smart BMS 500, 1000",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "A-B07",
+  "aliases": [
+   "A B07",
+   "AB07"
+  ],
+  "meaning": "Niveau de charge trop bas : les appareils sont coupés.",
+  "steps": [
+   "Rechargez : ils se rallument ensuite."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Lynx_Smart_BMS/en/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Lynx Smart BMS (code dans VictronConnect ou sur l’écran GX)",
+  "models": "Lynx Smart BMS 500, 1000",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B01",
+  "aliases": [
+   "E B01",
+   "EB01"
+  ],
+  "meaning": "Une batterie n’est pas bien reliée.",
+  "steps": [
+   "Regardez si un petit câble de batterie est débranché."
+  ],
+  "workshop": "L’installateur contrôle les liaisons entre batteries.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Lynx_Smart_BMS/en/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Lynx Smart BMS (code dans VictronConnect ou sur l’écran GX)",
+  "models": "Lynx Smart BMS 500, 1000",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B02",
+  "aliases": [
+   "E B02",
+   "EB02"
+  ],
+  "meaning": "Aucune batterie n’est reconnue.",
+  "steps": [
+   "Regardez si un petit câble de batterie est débranché."
+  ],
+  "workshop": "L’installateur contrôle la boucle de câbles.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Lynx_Smart_BMS/en/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Lynx Smart BMS (code dans VictronConnect ou sur l’écran GX)",
+  "models": "Lynx Smart BMS 500, 1000",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B05",
+  "aliases": [
+   "E B05",
+   "EB05"
+  ],
+  "meaning": "Le nombre de batteries reconnu n’est pas bon.",
+  "steps": [
+   "Regardez si un petit câble de batterie est débranché."
+  ],
+  "workshop": "L’installateur contrôle les liaisons.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Lynx_Smart_BMS/en/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Lynx Smart BMS (code dans VictronConnect ou sur l’écran GX)",
+  "models": "Lynx Smart BMS 500, 1000",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B09",
+  "aliases": [
+   "E B09",
+   "EB09"
+  ],
+  "meaning": "La tension de la batterie est hors limites.",
+  "steps": [
+   "Mesurez la batterie et vérifiez le réglage 12 V dans l’application."
+  ],
+  "workshop": "L’installateur contrôle la batterie.",
+  "safety": "",
+  "product": "Contrôleur de batterie (testeur de tension 12 V)",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Lynx_Smart_BMS/en/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Lynx Smart BMS (code dans VictronConnect ou sur l’écran GX)",
+  "models": "Lynx Smart BMS 500, 1000",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B11",
+  "aliases": [
+   "E B11",
+   "EB11"
+  ],
+  "meaning": "Panne interne du gestionnaire.",
+  "steps": [
+   "Notez le code et le numéro de série."
+  ],
+  "workshop": "Voyez le revendeur Victron.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Lynx_Smart_BMS/en/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Lynx Smart BMS (code dans VictronConnect ou sur l’écran GX)",
+  "models": "Lynx Smart BMS 500, 1000",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B25",
+  "aliases": [
+   "E B25",
+   "EB25"
+  ],
+  "meaning": "Un appareil tire trop au démarrage : le système ne s’enclenche pas.",
+  "steps": [
+   "Éteignez ou débranchez des appareils 12 V et réessayez."
+  ],
+  "workshop": "L’installateur cherche l’appareil ou le court-circuit.",
+  "safety": "",
+  "product": "Assortiment de fusibles de rechange pour camping-car",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Lynx_Smart_BMS/en/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Lynx Smart BMS (code dans VictronConnect ou sur l’écran GX)",
+  "models": "Lynx Smart BMS 500, 1000",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B26",
+  "aliases": [
+   "E B26",
+   "EB26"
+  ],
+  "meaning": "Le gros contacteur interne est en panne.",
+  "steps": [
+   "Notez le code."
+  ],
+  "workshop": "Voyez le revendeur Victron.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Lynx_Smart_BMS/en/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Lynx Smart BMS (code dans VictronConnect ou sur l’écran GX)",
+  "models": "Lynx Smart BMS 500, 1000",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B32",
+  "aliases": [
+   "E B32",
+   "EB32"
+  ],
+  "meaning": "Un câble de communication de batterie est en défaut.",
+  "steps": [
+   "Regardez si un petit connecteur rond est mal vissé."
+  ],
+  "workshop": "L’installateur remplace le câble.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Lynx_Smart_BMS/en/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Lynx Smart BMS (code dans VictronConnect ou sur l’écran GX)",
+  "models": "Lynx Smart BMS 500, 1000",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B34",
+  "aliases": [
+   "E B34",
+   "EB34"
+  ],
+  "meaning": "La tension du système est mal réglée.",
+  "steps": [
+   "Vérifiez le réglage 12 V dans l’application."
+  ],
+  "workshop": "L’installateur corrige le réglage.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Lynx_Smart_BMS/en/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Lynx Smart BMS (code dans VictronConnect ou sur l’écran GX)",
+  "models": "Lynx Smart BMS 500, 1000",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B35",
+  "aliases": [
+   "E B35",
+   "EB35"
+  ],
+  "meaning": "La mise en route a pris trop de temps : trop d’appareils branchés.",
+  "steps": [
+   "Éteignez ou débranchez des appareils 12 V et réessayez."
+  ],
+  "workshop": "L’installateur contrôle les gros convertisseurs.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Lynx_Smart_BMS/en/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Lynx Smart BMS (code dans VictronConnect ou sur l’écran GX)",
+  "models": "Lynx Smart BMS 500, 1000",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B36",
+  "aliases": [
+   "E B36",
+   "EB36"
+  ],
+  "meaning": "Un chargeur ou un appareil échappe à la commande du gestionnaire.",
+  "steps": [
+   "Notez ce qui était allumé."
+  ],
+  "workshop": "L’installateur contrôle les fils de commande.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Lynx_Smart_BMS/en/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Lynx Smart BMS (code dans VictronConnect ou sur l’écran GX)",
+  "models": "Lynx Smart BMS 500, 1000",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B116",
+  "aliases": [
+   "E B116",
+   "EB116"
+  ],
+  "meaning": "L’appareil a perdu son étalonnage.",
+  "steps": [
+   "Notez le code."
+  ],
+  "workshop": "Voyez le revendeur Victron.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Lynx_Smart_BMS/en/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Gestionnaire de batterie lithium Lynx Smart BMS (code dans VictronConnect ou sur l’écran GX)",
+  "models": "Lynx Smart BMS 500, 1000",
+  "kind": "energie",
+  "eq": [
+   "lith"
+  ],
+  "code": "E-B119",
+  "aliases": [
+   "E B119",
+   "EB119"
+  ],
+  "meaning": "L’appareil a perdu ses réglages.",
+  "steps": [
+   "Dans VictronConnect, remettez les réglages par défaut."
+  ],
+  "workshop": "L’installateur refait les réglages.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Lynx_Smart_BMS/en/appendix.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Chargeur de batterie 230 V étanche Blue Smart IP67 (voyants POWER vert et STATUS orange)",
+  "models": "Blue Smart IP67 12/7, 12/13, 12/17, 12/25",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Les deux voyants clignotent vite",
+  "aliases": [
+   "IP67 error",
+   "Blue Smart IP67 erreur"
+  ],
+  "meaning": "Le chargeur signale une erreur.",
+  "steps": [
+   "Ouvrez l’application VictronConnect : elle donne le numéro de l’erreur.",
+   "Débranchez la borne une minute, puis rebranchez."
+  ],
+  "workshop": "L’atelier contrôle le chargeur si l’erreur revient.",
+  "safety": "Ne démontez jamais un chargeur 230 V.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Blue_Smart_IP67_Charger_230V_manual/en/monitoring---bsc---psc.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Chargeur de batterie 230 V étanche Blue Smart IP67 (voyants POWER vert et STATUS orange)",
+  "models": "Blue Smart IP67 12/7, 12/13, 12/17, 12/25",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "POWER allumé, STATUS clignote vite",
+  "aliases": [
+   "IP67 bulk"
+  ],
+  "meaning": "Tout va bien : charge principale en cours.",
+  "steps": [
+   "Laissez branché."
+  ],
+  "workshop": "",
+  "safety": "Ne démontez jamais un chargeur 230 V.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Blue_Smart_IP67_Charger_230V_manual/en/monitoring---bsc---psc.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Chargeur de batterie 230 V étanche Blue Smart IP67 (voyants POWER vert et STATUS orange)",
+  "models": "Blue Smart IP67 12/7, 12/13, 12/17, 12/25",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "POWER allumé, STATUS clignote lentement",
+  "aliases": [
+   "IP67 absorption"
+  ],
+  "meaning": "Tout va bien : fin de charge en cours.",
+  "steps": [
+   "Laissez branché."
+  ],
+  "workshop": "",
+  "safety": "Ne démontez jamais un chargeur 230 V.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Blue_Smart_IP67_Charger_230V_manual/en/monitoring---bsc---psc.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Régulateur solaire MPPT (voyants bleu, jaune et vert du boîtier)",
+  "models": "SmartSolar et BlueSolar MPPT 75/10, 75/15, 100/15, 100/20",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Vert clignote seul",
+  "aliases": [
+   "MPPT vert clignote",
+   "charger temperature too high"
+  ],
+  "meaning": "Le régulateur est trop chaud.",
+  "steps": [
+   "Dégagez l’espace autour et aérez : il repart une fois refroidi."
+  ],
+  "workshop": "L’atelier contrôle l’emplacement et le serrage des câbles.",
+  "safety": "",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Manual_SmartSolar_MPPT_75-10_up_to_100-20/en/monitoring.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Régulateur solaire MPPT (voyants bleu, jaune et vert du boîtier)",
+  "models": "SmartSolar et BlueSolar MPPT 75/10, 75/15, 100/15, 100/20",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Bleu et vert clignotent",
+  "aliases": [
+   "MPPT bleu vert clignotent",
+   "charger over-current"
+  ],
+  "meaning": "Trop de courant dans le régulateur.",
+  "steps": [
+   "Si vous avez ajouté un panneau, débranchez-le.",
+   "Coupez et remettez le régulateur en route."
+  ],
+  "workshop": "L’atelier contrôle le régulateur et les panneaux.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Manual_SmartSolar_MPPT_75-10_up_to_100-20/en/monitoring.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Régulateur solaire MPPT (voyants bleu, jaune et vert du boîtier)",
+  "models": "SmartSolar et BlueSolar MPPT 75/10, 75/15, 100/15, 100/20",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Jaune et vert clignotent",
+  "aliases": [
+   "MPPT jaune vert clignotent",
+   "over-voltage MPPT"
+  ],
+  "meaning": "La tension de la batterie ou des panneaux est trop haute.",
+  "steps": [
+   "Couvrez les panneaux, arrêtez les autres chargeurs.",
+   "Mesurez la batterie : au-dessus de 15 V, n’insistez pas."
+  ],
+  "workshop": "L’atelier change le branchement des panneaux ou contrôle les chargeurs.",
+  "safety": "",
+  "product": "Régulateur solaire MPPT adapté à vos panneaux",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Manual_SmartSolar_MPPT_75-10_up_to_100-20/en/monitoring.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Régulateur solaire MPPT (voyants bleu, jaune et vert du boîtier)",
+  "models": "SmartSolar et BlueSolar MPPT 75/10, 75/15, 100/15, 100/20",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Jaune clignote seul",
+  "aliases": [
+   "MPPT jaune clignote",
+   "BMS issue MPPT"
+  ],
+  "meaning": "Problème de liaison entre le régulateur et les autres appareils Victron ou la batterie lithium.",
+  "steps": [
+   "Ouvrez VictronConnect pour lire le message.",
+   "Vérifiez que la batterie lithium est bien en marche."
+  ],
+  "workshop": "L’installateur refait la liaison.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Manual_SmartSolar_MPPT_75-10_up_to_100-20/en/monitoring.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Régulateur solaire MPPT (voyants bleu, jaune et vert du boîtier)",
+  "models": "SmartSolar et BlueSolar MPPT 75/10, 75/15, 100/15, 100/20",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Bleu et jaune clignotent",
+  "aliases": [
+   "MPPT bleu jaune clignotent",
+   "internal error MPPT"
+  ],
+  "meaning": "Erreur interne, réglages perdus ou capteur en défaut.",
+  "steps": [
+   "Ouvrez VictronConnect : l’application donne le numéro de l’erreur.",
+   "Remettez les réglages par défaut si elle le propose."
+  ],
+  "workshop": "Voyez le revendeur si l’erreur reste.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Manual_SmartSolar_MPPT_75-10_up_to_100-20/en/monitoring.html"
+ },
+ {
+  "brand": "Victron",
+  "appliance": "Régulateur solaire MPPT (voyants bleu, jaune et vert du boîtier)",
+  "models": "SmartSolar et BlueSolar MPPT 75/10, 75/15, 100/15, 100/20",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Bleu : un éclat toutes les 3 secondes",
+  "aliases": [
+   "MPPT bleu 3 secondes",
+   "not charging MPPT"
+  ],
+  "meaning": "Tout va bien : le régulateur attend assez de soleil pour charger.",
+  "steps": [
+   "En plein soleil, cherchez une ombre ou nettoyez le panneau."
+  ],
+  "workshop": "En plein soleil sans ombre, l’atelier contrôle le panneau.",
+  "safety": "",
+  "product": "Produit de nettoyage pour panneaux solaires",
+  "rdv": "energie",
+  "source": "https://www.victronenergy.com/media/pg/Manual_SmartSolar_MPPT_75-10_up_to_100-20/en/monitoring.html"
+ },
+ {
+  "brand": "Votronic",
+  "appliance": "Régulateur solaire MPP Duo Digital (voyants du boîtier)",
+  "models": "MPP 165, 250, 350, 430 Duo Digital",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "MPP clignote 3 fois par seconde",
+  "aliases": [
+   "Votronic MPP clignote vite",
+   "Votronic Charge clignote vite"
+  ],
+  "meaning": "Protection de la batterie : trop chaude (plus de 50 °C) ou tension trop haute.",
+  "steps": [
+   "Aérez le coffre de la batterie.",
+   "Arrêtez les autres chargeurs (borne, moteur).",
+   "La charge reprend seule. Sur le MPP 165, c’est le voyant Charge qui clignote."
+  ],
+  "workshop": "L’atelier teste la batterie et les autres chargeurs si cela revient.",
+  "safety": "",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://b2b.offgridtec.com/media/product_attachements/Bedienungsanleitung_MPP-250-Duo-Digital.pdf#page=6"
+ },
+ {
+  "brand": "Votronic",
+  "appliance": "Régulateur solaire MPP Duo Digital (voyants du boîtier)",
+  "models": "MPP 165, 250, 350, 430 Duo Digital",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "MPP s’éteint un instant toutes les 2 s",
+  "aliases": [
+   "Votronic MPP lithium froid"
+  ],
+  "meaning": "Batterie lithium sous 0 °C : la charge est très réduite.",
+  "steps": [
+   "Chauffez la cellule : la charge normale reprend au-dessus de 0 °C."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Batterie lithium avec chauffage intégré",
+  "rdv": "energie",
+  "source": "https://b2b.offgridtec.com/media/product_attachements/Bedienungsanleitung_MPP-250-Duo-Digital.pdf#page=6"
+ },
+ {
+  "brand": "Votronic",
+  "appliance": "Régulateur solaire MPP Duo Digital (voyants du boîtier)",
+  "models": "MPP 165, 250, 350, 430 Duo Digital",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "MPP : éclat court toutes les 2 s",
+  "aliases": [
+   "Votronic MPP nuit"
+  ],
+  "meaning": "Tout va bien : le régulateur attend le soleil.",
+  "steps": [
+   "En plein jour, cherchez une ombre et nettoyez le panneau."
+  ],
+  "workshop": "En plein soleil, l’atelier contrôle le panneau et son fusible.",
+  "safety": "",
+  "product": "Produit de nettoyage pour panneaux solaires",
+  "rdv": "energie",
+  "source": "https://b2b.offgridtec.com/media/product_attachements/Bedienungsanleitung_MPP-250-Duo-Digital.pdf#page=6"
+ },
+ {
+  "brand": "Votronic",
+  "appliance": "Régulateur solaire MPP Duo Digital (voyants du boîtier)",
+  "models": "MPP 165, 250, 350, 430 Duo Digital",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Batt. Low jaune allumé",
+  "aliases": [
+   "Votronic Batt Low",
+   "Votronic batterie basse"
+  ],
+  "meaning": "La batterie cellule est basse.",
+  "steps": [
+   "Éteignez les appareils et rechargez au plus vite."
+  ],
+  "workshop": "L’atelier teste la batterie si elle ne remonte pas.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://b2b.offgridtec.com/media/product_attachements/Bedienungsanleitung_MPP-250-Duo-Digital.pdf#page=7"
+ },
+ {
+  "brand": "Votronic",
+  "appliance": "Régulateur solaire MPP Duo Digital (voyants du boîtier)",
+  "models": "MPP 165, 250, 350, 430 Duo Digital",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Tous les voyants clignotent",
+  "aliases": [
+   "Votronic tous les voyants clignotent"
+  ],
+  "meaning": "Le type de batterie est mal choisi sur les petits interrupteurs : le régulateur s’est arrêté.",
+  "steps": [
+   "Si vous venez de changer le réglage, remettez-le comme avant."
+  ],
+  "workshop": "Le magasin ou l’atelier règle le bon type de batterie.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://b2b.offgridtec.com/media/product_attachements/Bedienungsanleitung_MPP-250-Duo-Digital.pdf#page=7"
+ },
+ {
+  "brand": "Votronic",
+  "appliance": "Régulateur solaire MPP Duo Digital (voyants du boîtier)",
+  "models": "MPP 250, 350, 430 Duo Digital",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "AES allumé",
+  "aliases": [
+   "Votronic AES"
+  ],
+  "meaning": "Tout va bien : il y a trop de soleil, le régulateur peut faire marcher le frigo en 12 V.",
+  "steps": [
+   "Rien à faire."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://b2b.offgridtec.com/media/product_attachements/Bedienungsanleitung_MPP-250-Duo-Digital.pdf#page=6"
+ },
+ {
+  "brand": "Votronic",
+  "appliance": "Régulateur solaire SR Duo Digital (voyants du boîtier)",
+  "models": "SR 140, 220, 330, 530 Duo Digital",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Charge clignote sans arrêt",
+  "aliases": [
+   "Votronic SR Charge clignote"
+  ],
+  "meaning": "Batterie trop chaude ou trop froide, régulateur trop chaud ou erreur à l’auto-contrôle.",
+  "steps": [
+   "Aérez le coffre en été, chauffez la cellule en hiver.",
+   "La charge reprend seule quand la température redevient normale."
+  ],
+  "workshop": "L’atelier contrôle le régulateur si le voyant clignote encore.",
+  "safety": "",
+  "product": "Grille d’aération pour coffre",
+  "rdv": "energie",
+  "source": "https://www.offgridtec.com/media/product_attachements/Bedienungsanleitung_SR-140-Duo-Digital.pdf#page=7"
+ },
+ {
+  "brand": "Votronic",
+  "appliance": "Régulateur solaire SR Duo Digital (voyants du boîtier)",
+  "models": "SR 140, 220, 330, 530 Duo Digital",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Charge clignote 1 fois",
+  "aliases": [
+   "Votronic SR surtension panneau"
+  ],
+  "meaning": "Le panneau solaire envoie une tension trop haute : le régulateur se met en veille.",
+  "steps": [
+   "Si vous avez ajouté un panneau, débranchez-le."
+  ],
+  "workshop": "L’atelier mesure la tension des panneaux et change leur branchement.",
+  "safety": "",
+  "product": "Régulateur solaire MPPT adapté à vos panneaux",
+  "rdv": "energie",
+  "source": "https://www.offgridtec.com/media/product_attachements/Bedienungsanleitung_SR-140-Duo-Digital.pdf#page=7"
+ },
+ {
+  "brand": "Votronic",
+  "appliance": "Régulateur solaire SR Duo Digital (voyants du boîtier)",
+  "models": "SR 140, 220, 330, 530 Duo Digital",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Batt. Low jaune allumé",
+  "aliases": [
+   "Votronic SR Batt Low"
+  ],
+  "meaning": "La batterie cellule est basse.",
+  "steps": [
+   "Éteignez les appareils et rechargez au plus vite."
+  ],
+  "workshop": "L’atelier teste la batterie si elle ne remonte pas.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.offgridtec.com/media/product_attachements/Bedienungsanleitung_SR-140-Duo-Digital.pdf#page=7"
+ },
+ {
+  "brand": "EFOY",
+  "appliance": "Pile à combustible (voyant de couleur sur l’appareil)",
+  "models": "EFOY 80, EFOY 150",
+  "kind": "energie",
+  "eq": [
+   "pile_comb"
+  ],
+  "code": "Voyant rouge fixe",
+  "aliases": [
+   "EFOY rouge fixe",
+   "EFOY error LED red"
+  ],
+  "meaning": "Une erreur arrête la pile à combustible.",
+  "steps": [
+   "Lisez le message dans l’application EFOY ou sur le panneau de commande.",
+   "Le site EFOY explique chaque numéro d’erreur."
+  ],
+  "workshop": "Voyez l’atelier ou l’assistance EFOY avec le numéro de série de l’appareil.",
+  "safety": "Le méthanol est toxique et s’enflamme : pas de flamme, cartouche fermée hors de portée des enfants.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://toplicht.imgbolt.de/media/14/e8/21/1731329065/4339-008-Instruction%20for%20use%2080-150.pdf#page=36"
+ },
+ {
+  "brand": "EFOY",
+  "appliance": "Pile à combustible (voyant de couleur sur l’appareil)",
+  "models": "EFOY 80, EFOY 150",
+  "kind": "energie",
+  "eq": [
+   "pile_comb"
+  ],
+  "code": "Voyant rouge clignote",
+  "aliases": [
+   "EFOY rouge clignote"
+  ],
+  "meaning": "La pile à combustible a une information pour vous (un éclat par seconde).",
+  "steps": [
+   "Lisez le message dans l’application EFOY ou sur le panneau de commande."
+  ],
+  "workshop": "Voyez l’atelier ou l’assistance EFOY avec le numéro de série de l’appareil.",
+  "safety": "Le méthanol est toxique et s’enflamme : pas de flamme, cartouche fermée hors de portée des enfants.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://toplicht.imgbolt.de/media/14/e8/21/1731329065/4339-008-Instruction%20for%20use%2080-150.pdf#page=36"
+ },
+ {
+  "brand": "EFOY",
+  "appliance": "Pile à combustible (voyant de couleur sur l’appareil)",
+  "models": "EFOY 80, EFOY 150",
+  "kind": "energie",
+  "eq": [
+   "pile_comb"
+  ],
+  "code": "Voyant jaune fixe",
+  "aliases": [
+   "EFOY jaune"
+  ],
+  "meaning": "La cartouche de méthanol est vide.",
+  "steps": [
+   "Fermez et remplacez la cartouche par une neuve d’origine."
+  ],
+  "workshop": "",
+  "safety": "Le méthanol est toxique et s’enflamme : pas de flamme, cartouche fermée hors de portée des enfants.",
+  "product": "Cartouche de méthanol pour pile à combustible",
+  "rdv": "energie",
+  "source": "https://toplicht.imgbolt.de/media/14/e8/21/1731329065/4339-008-Instruction%20for%20use%2080-150.pdf#page=36"
+ },
+ {
+  "brand": "EFOY",
+  "appliance": "Pile à combustible (voyant de couleur sur l’appareil)",
+  "models": "EFOY 80, EFOY 150",
+  "kind": "energie",
+  "eq": [
+   "pile_comb"
+  ],
+  "code": "Voyant bleu fixe",
+  "aliases": [
+   "EFOY bleu",
+   "EFOY antigel"
+  ],
+  "meaning": "Tout va bien : la protection contre le gel est en marche.",
+  "steps": [
+   "Laissez une cartouche pleine et la batterie branchée."
+  ],
+  "workshop": "",
+  "safety": "Le méthanol est toxique et s’enflamme : pas de flamme, cartouche fermée hors de portée des enfants.",
+  "product": "Cartouche de méthanol pour pile à combustible",
+  "rdv": "energie",
+  "source": "https://toplicht.imgbolt.de/media/14/e8/21/1731329065/4339-008-Instruction%20for%20use%2080-150.pdf#page=36"
+ },
+ {
+  "brand": "EFOY",
+  "appliance": "Pile à combustible (voyant de couleur sur l’appareil)",
+  "models": "EFOY 80, EFOY 150",
+  "kind": "energie",
+  "eq": [
+   "pile_comb"
+  ],
+  "code": "Voyant blanc fixe",
+  "aliases": [
+   "EFOY blanc",
+   "EFOY antifreeze error"
+  ],
+  "meaning": "La protection contre le gel est en erreur, ou la protection de transport est en cours.",
+  "steps": [
+   "Mettez l’appareil au chaud, avec une batterie chargée et une cartouche pleine.",
+   "Lisez le message dans l’application."
+  ],
+  "workshop": "Voyez l’atelier ou l’assistance EFOY avec le numéro de série de l’appareil.",
+  "safety": "Le méthanol est toxique et s’enflamme : pas de flamme, cartouche fermée hors de portée des enfants.",
+  "product": "Cartouche de méthanol pour pile à combustible",
+  "rdv": "energie",
+  "source": "https://toplicht.imgbolt.de/media/14/e8/21/1731329065/4339-008-Instruction%20for%20use%2080-150.pdf#page=36"
+ },
+ {
+  "brand": "EFOY",
+  "appliance": "Pile à combustible (voyant de couleur sur l’appareil)",
+  "models": "EFOY 80, EFOY 150",
+  "kind": "energie",
+  "eq": [
+   "pile_comb"
+  ],
+  "code": "Voyant vert fixe",
+  "aliases": [
+   "EFOY vert fixe"
+  ],
+  "meaning": "Tout va bien : la batterie se charge. En mode veille : protection contre la décharge profonde.",
+  "steps": [
+   "Rien à faire."
+  ],
+  "workshop": "",
+  "safety": "Le méthanol est toxique et s’enflamme : pas de flamme, cartouche fermée hors de portée des enfants.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://toplicht.imgbolt.de/media/14/e8/21/1731329065/4339-008-Instruction%20for%20use%2080-150.pdf#page=36"
+ },
+ {
+  "brand": "EFOY",
+  "appliance": "Pile à combustible (voyant de couleur sur l’appareil)",
+  "models": "EFOY 80, EFOY 150",
+  "kind": "energie",
+  "eq": [
+   "pile_comb"
+  ],
+  "code": "Voyant vert : éclat toutes les 5 s",
+  "aliases": [
+   "EFOY vert clignote lentement"
+  ],
+  "meaning": "Tout va bien : l’appareil surveille la batterie et attend.",
+  "steps": [
+   "Rien à faire."
+  ],
+  "workshop": "",
+  "safety": "Le méthanol est toxique et s’enflamme : pas de flamme, cartouche fermée hors de portée des enfants.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://toplicht.imgbolt.de/media/14/e8/21/1731329065/4339-008-Instruction%20for%20use%2080-150.pdf#page=36"
+ },
+ {
+  "brand": "EFOY",
+  "appliance": "Pile à combustible (voyant de couleur sur l’appareil)",
+  "models": "EFOY 80, EFOY 150",
+  "kind": "energie",
+  "eq": [
+   "pile_comb"
+  ],
+  "code": "Voyant rouge et vert en alternance",
+  "aliases": [
+   "EFOY rouge vert"
+  ],
+  "meaning": "La protection de transport est active : l’appareil ne démarre pas.",
+  "steps": [
+   "Désactivez la protection de transport dans l’application ou sur le panneau de commande."
+  ],
+  "workshop": "Voyez l’atelier ou l’assistance EFOY avec le numéro de série de l’appareil.",
+  "safety": "Le méthanol est toxique et s’enflamme : pas de flamme, cartouche fermée hors de portée des enfants.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://toplicht.imgbolt.de/media/14/e8/21/1731329065/4339-008-Instruction%20for%20use%2080-150.pdf#page=36"
+ },
+ {
+  "brand": "EFOY",
+  "appliance": "Pile à combustible (voyant de couleur sur l’appareil)",
+  "models": "EFOY 80, EFOY 150",
+  "kind": "energie",
+  "eq": [
+   "pile_comb"
+  ],
+  "code": "Voyant bleu clignote vite",
+  "aliases": [
+   "EFOY mise à jour"
+  ],
+  "meaning": "Une mise à jour est en cours.",
+  "steps": [
+   "Ne coupez rien avant la fin."
+  ],
+  "workshop": "",
+  "safety": "Le méthanol est toxique et s’enflamme : pas de flamme, cartouche fermée hors de portée des enfants.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://toplicht.imgbolt.de/media/14/e8/21/1731329065/4339-008-Instruction%20for%20use%2080-150.pdf#page=37"
+ },
+ {
+  "brand": "EFOY",
+  "appliance": "Pile à combustible (voyant de couleur sur l’appareil)",
+  "models": "EFOY 80, EFOY 150",
+  "kind": "energie",
+  "eq": [
+   "pile_comb"
+  ],
+  "code": "Voyant magenta",
+  "aliases": [
+   "EFOY rose",
+   "EFOY violet"
+  ],
+  "meaning": "La mise à jour a échoué.",
+  "steps": [
+   "Relancez la mise à jour depuis l’application, téléphone tout près."
+  ],
+  "workshop": "Voyez l’atelier ou l’assistance EFOY avec le numéro de série de l’appareil.",
+  "safety": "Le méthanol est toxique et s’enflamme : pas de flamme, cartouche fermée hors de portée des enfants.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://toplicht.imgbolt.de/media/14/e8/21/1731329065/4339-008-Instruction%20for%20use%2080-150.pdf#page=37"
+ },
+ {
+  "brand": "EFOY",
+  "appliance": "Pile à combustible (voyant de couleur sur l’appareil)",
+  "models": "EFOY 80, EFOY 150",
+  "kind": "energie",
+  "eq": [
+   "pile_comb"
+  ],
+  "code": "Voyant éteint",
+  "aliases": [
+   "EFOY éteinte",
+   "EFOY ne démarre pas"
+  ],
+  "meaning": "L’appareil est en veille, ou la batterie est vide ou mal branchée.",
+  "steps": [
+   "Passez en mode automatique dans l’application.",
+   "Vérifiez que la batterie est chargée et ses cosses propres et serrées."
+  ],
+  "workshop": "L’atelier contrôle le câble de la batterie.",
+  "safety": "Le méthanol est toxique et s’enflamme : pas de flamme, cartouche fermée hors de portée des enfants.",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://toplicht.imgbolt.de/media/14/e8/21/1731329065/4339-008-Instruction%20for%20use%2080-150.pdf#page=33"
+ },
+ {
+  "brand": "EFOY",
+  "appliance": "Pile à combustible EFOY Pro (code sur le panneau de commande)",
+  "models": "EFOY Pro 800, Pro 2400, versions Duo",
+  "kind": "energie",
+  "eq": [
+   "pile_comb"
+  ],
+  "code": "1",
+  "aliases": [
+   "EFOY Pro 1",
+   "code 1",
+   "Service is required"
+  ],
+  "meaning": "L’appareil a besoin d’un passage au service après-vente.",
+  "steps": [
+   "Mettez-le à l’abri du gel.",
+   "Notez le code et le numéro de série."
+  ],
+  "workshop": "Voyez l’atelier ou l’assistance EFOY avec le numéro de série de l’appareil.",
+  "safety": "Le méthanol est toxique et s’enflamme : pas de flamme, cartouche fermée hors de portée des enfants.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://downloads.psl.noaa.gov/Projects/MOSAiC/documents/manuals/EFOY/manuals/01%20-%20SFC%20User%20Manual_EFOY%20Pro%20800_2400%20Duo_v1612.pdf#page=71"
  }
 ]
