@@ -437,7 +437,7 @@
    "Condition : une formation d'au moins 7 heures et/ou une épreuve, au choix de chaque pays.",
    "Preuve : le code 96.02 ajouté sur le permis.",
    "Calendrier européen : loi nationale au plus tard le 26 novembre 2028, application le 26 novembre 2029.",
-   "En France : une mise en place dès novembre 2027 avait été annoncée, puis abandonnée en décembre 2026 selon la presse spécialisée."
+   "En France : la date n'est pas fixée. Des articles de l'automne 2026 annonçaient novembre 2027 ; Camping-car.com (14 décembre 2026) parle d'un report. Au plus tard : le 26 novembre 2029."
   ],
   "solutions": [
    {
@@ -488,6 +488,11 @@
    {
     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2827",
     "titre": "Service-Public.fr — Permis B (page vérifiée le 09/03/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.campingcarlesite.com/achat-camping-car/77545-reforme-permis-b-pour-conduire-camping-car-poids-lourds-ptac-plus-de-3500-kg",
+    "titre": "Camping-Car le Site — réforme du permis B (25/11/2026)",
     "langue": "fr"
    }
   ],
@@ -777,7 +782,7 @@
    "camping-car 4 tonnes",
    "péage classe 3"
   ],
-  "reponse": "Au-dessus de 3,5 tonnes, un camping-car sans remorque est limité à 110 km/h sur autoroute, 100 km/h sur les routes à deux chaussées séparées et 80 km/h ailleurs. Avec une remorque, c'est 90 km/h sur autoroute.",
+  "reponse": "Au-dessus de 3,5 tonnes (et jusqu'à 12 tonnes), un camping-car sans remorque est limité à 110 km/h sur autoroute, 100 km/h sur les routes prioritaires à deux chaussées séparées, 80 km/h ailleurs et 50 km/h en ville. Avec une remorque, si l'ensemble dépasse 3,5 tonnes, c'est 90 km/h sur autoroute.",
   "verifier": [
    {
     "quoi": "Le poids officiel",
@@ -815,10 +820,10 @@
    }
   ],
   "chiffres": [
-   "110 / 100 / 80 km/h au-dessus de 3,5 t (Camping-car.com)",
-   "Certaines sources, dont un assureur, indiquent encore 90 km/h : en cas de doute, la limite la plus basse vous protège"
+   "110 / 100 / 80 km/h de 3,5 à 12 t : article R413-8-1 du Code de la route, et disques de vitesse fixés par l'arrêté du 23 novembre 1992",
+   "Certains sites écrivent encore 90 km/h : c'est la règle des camions, et celle d'un camping-car avec remorque au-dessus de 3,5 t"
   ],
-  "attention": "Nous n'avons pas pu ouvrir le texte officiel (Légifrance) : faites confirmer la limite par une préfecture ou une auto-école si votre PV en dépend.",
+  "attention": "Sur une route à 90 km/h pour les voitures, votre limite reste 80 km/h.",
   "astuce": "",
   "voir": [
    "permis-c1",
@@ -834,6 +839,11 @@
    {
     "url": "https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE12581.pdf",
     "titre": "Assemblée nationale — réponse n° 12581 sur les ensembles de plus de 3,5 t",
+    "langue": "fr"
+   },
+   {
+    "url": "https://kohenavocats.com/vitesse-camping-car-poids-lourd-limite-3-5-tonnes-flashe-que-faire/",
+    "titre": "Analyse d'un avocat des articles R413-8 et R413-8-1 (textes au 20/12/2026)",
     "langue": "fr"
    }
   ],

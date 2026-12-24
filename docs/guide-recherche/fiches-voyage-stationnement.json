@@ -1,0 +1,1472 @@
+[
+ {
+  "id": "dormir-gratuit-france",
+  "theme": "stationnement",
+  "type": "vie",
+  "titre": "Où dormir gratuitement et légalement en France ?",
+  "mots": [
+   "dormir gratuit",
+   "où dormir gratuitement",
+   "nuit gratuite",
+   "aire gratuite",
+   "spot gratuit",
+   "dormir sans payer",
+   "bivouac gratuit",
+   "dormir légalement",
+   "camping sauvage",
+   "coin tranquille",
+   "où passer la nuit"
+  ],
+  "reponse": "Vous avez quatre solutions sans payer : une aire communale gratuite, un parking où aucun panneau ne l’interdit (sans rien sortir), une ferme ou un vigneron d’un réseau d’accueil, ou le terrain d’un particulier avec son accord. Prévoyez toujours un plan B à moins de 20 km.",
+  "verifier": [
+   {
+    "quoi": "Le panneau à l’entrée",
+    "comment": "Lisez-le en entier : camping-cars, durée, heures, hauteur.",
+    "si": "Panneau « interdit aux camping-cars » ou « camping interdit » : le premier vous concerne, le second vise ceux qui déballent table, auvent ou cales."
+   },
+   {
+    "quoi": "L’endroit",
+    "comment": "Regardez s’il s’agit d’une forêt, d’un bord de plage, d’un parc naturel ou du voisinage d’un monument.",
+    "si": "Ces lieux ont presque toujours une règle plus sévère : cherchez ailleurs."
+   },
+   {
+    "quoi": "Votre réserve d’eau et votre cassette",
+    "comment": "Contrôlez les niveaux avant d’arriver.",
+    "si": "Un lieu gratuit n’a souvent ni eau ni vidange : passez à une borne avant."
+   }
+  ],
+  "etapes": [
+   "Choisissez l’étape l’après-midi, pas à la nuit tombée : arrivez avant 16 h en saison.",
+   "Regardez d’abord les aires communales gratuites, puis les réseaux d’accueil chez les producteurs.",
+   "Lisez les commentaires récents de l’appli : une aire peut avoir fermé ou changé de règle.",
+   "Garez-vous sur vos quatre roues, rien dehors, sans bruit.",
+   "Repartez le matin en laissant la place propre."
+  ],
+  "solutions": [
+   {
+    "nom": "Aire communale gratuite",
+    "pour": "Une nuit simple",
+    "plus": "Autorisée, souvent avec vidange",
+    "moins": "Vite pleine l’été",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Parking sans interdiction",
+    "pour": "Une halte discrète",
+    "plus": "Partout",
+    "moins": "Aucun service, à la merci d’un arrêté",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Réseau d’accueil à la ferme",
+    "pour": "Nuits au calme",
+    "plus": "Environ 2 200 hôtes en France",
+    "moins": "Il faut être autonome",
+    "budget": "Autour de 33 € par an",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Aire payante à barrière",
+    "pour": "Eau, vidange et courant d’un coup",
+    "plus": "Place vue en ligne",
+    "moins": "Payant",
+    "budget": "10 à 15 € les 24 h",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "5 730 aires acceptent les camping-cars en France (Camping-Car Magazine, 01/2024)",
+   "Au-delà de 7 jours au même endroit, le stationnement est abusif : 35 €"
+  ],
+  "attention": "« Gratuit » ne veut pas dire « toléré partout » : c’est le panneau et l’arrêté du maire qui décident.",
+  "astuce": "Une vidange payée 5 € dans un village vaut mieux qu’un détour : regroupez eau, vidange et courses au même arrêt.",
+  "voir": [
+   "stationner-ou-camper",
+   "parking-nuit",
+   "france-passion-europe",
+   "applis-stationnement",
+   "complet-ete",
+   "aires-types"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/29316-camping-car-magazine-enquete-tout-savoir-sur-le-stationnement-en-camping-car/",
+    "titre": "Camping-Car Magazine — Tout savoir sur le stationnement (15/01/2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.senat.fr/questions/base/2024/qSEQ241001232.html",
+    "titre": "Sénat — Réponse du ministre sur le stationnement des camping-cars (07/08/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34212",
+    "titre": "Service-Public.fr — Stationnement gênant, dangereux ou abusif (vérifié le 20/05/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.france-passion.com/camping-caristes/faq-camping-cariste/",
+    "titre": "France Passion — Questions des camping-caristes",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "stationner-ou-camper",
+  "theme": "stationnement",
+  "type": "admin",
+  "titre": "Quelle est la différence entre stationner et camper ?",
+  "mots": [
+   "stationner ou camper",
+   "différence stationner camper",
+   "ai-je le droit de sortir la table",
+   "sortir le store",
+   "cales interdites",
+   "déballer",
+   "auvent sur parking",
+   "chaises dehors",
+   "vérins",
+   "camping interdit",
+   "dormir dedans est-ce permis"
+  ],
+  "reponse": "Dormir dans un camping-car garé sur une place permise, c’est stationner. Dès que quelque chose dépasse (store, table, chaises, marchepied, cales, tuyau qui coule), c’est camper, et c’est interdit hors des lieux prévus.",
+  "verifier": [
+   {
+    "quoi": "Autour du véhicule",
+    "comment": "Faites le tour : seuls les pneus doivent toucher le sol.",
+    "si": "Cales, vérins, table, linge : vous « campez » aux yeux d’un agent."
+   },
+   {
+    "quoi": "Sous le véhicule",
+    "comment": "Vérifiez que la vanne des eaux grises est bien fermée.",
+    "si": "Un filet d’eau au sol suffit à vous faire verbaliser et fâche tout le monde."
+   },
+   {
+    "quoi": "Le panneau",
+    "comment": "Lisez : « stationnement interdit » ou « camping interdit » ?",
+    "si": "« Camping interdit » n’empêche pas de se garer ; « stationnement interdit » empêche tout."
+   }
+  ],
+  "etapes": [
+   "Sur un parking ou dans la rue : volets fermés, rien dehors, marchepied rentré.",
+   "Pour déballer, allez dans un camping, une aire qui l’autorise ou chez un particulier.",
+   "Besoin d’être à plat ? Cherchez une place plate plutôt que de sortir les cales."
+  ],
+  "solutions": [
+   {
+    "nom": "Rester sur ses roues",
+    "pour": "Parking, rue, aire de repos",
+    "plus": "Permis sauf panneau",
+    "moins": "Pas de table dehors",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Camping",
+    "pour": "Déballer, rester plusieurs jours",
+    "plus": "Tout est permis",
+    "moins": "Payant, fermé l’hiver",
+    "budget": "Selon le lieu",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Terrain privé avec accord",
+    "pour": "Déballer au calme",
+    "plus": "Souvent gratuit ou peu cher",
+    "moins": "Moins de 3 mois par an au total",
+    "budget": "0 à 35 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Vous pouvez rester jusqu’à 7 jours au même endroit sur la voie publique, moins si un arrêté le dit"
+  ],
+  "attention": "En Espagne les cales de sécurité sont permises depuis le 1er octobre 2026 ; ailleurs, non. La règle change d’un pays à l’autre.",
+  "astuce": "",
+  "voir": [
+   "dormir-gratuit-france",
+   "parking-nuit",
+   "sept-jours",
+   "amende-stationnement",
+   "p_niveau"
+  ],
+  "sources": [
+   {
+    "url": "https://www.senat.fr/questions/base/2024/qSEQ241001232.html",
+    "titre": "Sénat — Réponse du ministre sur le stationnement des camping-cars (07/08/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.matmut.fr/assurance/camping-car/conseils/reglementation-stationner-camping-car",
+    "titre": "Matmut — Stationner en camping-car : la réglementation (08/2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.inc-conso.fr/content/camping-cars-que-dit-la-loi",
+    "titre": "Institut national de la consommation — Camping-cars : que dit la loi ? (07/08/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://kohenavocats.fr/2026/11/29/interdiction-stationnement-camping-car-loi-arrete-maire-contester-amende/",
+    "titre": "Cabinet d’avocats — Interdiction de stationner, arrêté du maire, contester l’amende (29/11/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "parking-nuit",
+  "theme": "stationnement",
+  "type": "savoir-faire",
+  "titre": "Puis-je passer la nuit sur un parking ?",
+  "mots": [
+   "dormir sur un parking",
+   "parking de nuit",
+   "parking public",
+   "parking de gare",
+   "parking de cimetière",
+   "parking de salle des fêtes",
+   "nuit en ville",
+   "parking randonnée",
+   "stationnement de nuit",
+   "parking complet"
+  ],
+  "reponse": "Oui, si aucun panneau ne l’interdit et si vous ne sortez rien. Un arrêté du maire peut limiter la nuit, la durée ou la taille des véhicules : il doit alors être affiché par un panneau.",
+  "verifier": [
+   {
+    "quoi": "Le panneau d’entrée",
+    "comment": "Cherchez les heures (souvent 22 h à 8 h), la longueur, la hauteur et le pictogramme de camping-car.",
+    "si": "Rien d’écrit : le stationnement est permis comme pour une voiture."
+   },
+   {
+    "quoi": "Le lendemain",
+    "comment": "Demandez-vous : marché, école, cérémonie, livraison ?",
+    "si": "Un arrêté temporaire affiché sur une barrière compte aussi : risque de fourrière."
+   },
+   {
+    "quoi": "La sortie",
+    "comment": "Regardez si vous pourrez repartir quand le parking sera plein.",
+    "si": "Garez-vous le nez vers la sortie."
+   }
+  ],
+  "etapes": [
+   "Choisissez une place qui ne prend pas la vue ni l’entrée d’un voisin.",
+   "Évitez les parkings isolés connus des touristes et ceux où il y a du verre par terre.",
+   "Payez l’horodateur si la place est payante, même la nuit quand c’est indiqué.",
+   "Restez une nuit, deux au plus."
+  ],
+  "solutions": [
+   {
+    "nom": "Parking calme de village",
+    "pour": "Halte simple",
+    "plus": "Commerces à pied",
+    "moins": "Aucun service",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Parking de nuit réservé",
+    "pour": "Ville touristique",
+    "plus": "Autorisé clairement",
+    "moins": "Peu de places",
+    "budget": "0 à 15 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Aire à barrière",
+    "pour": "Arrivée tardive en saison",
+    "plus": "Place vue en ligne",
+    "moins": "Payant",
+    "budget": "10 à 15 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Gênant : 35 € ; sur trottoir, piste cyclable ou juste avant un passage piéton : 135 €"
+  ],
+  "attention": "Ne dormez jamais sur une place « personne handicapée », de livraison ou de recharge.",
+  "astuce": "Un avis récent dans l’appli dit mieux qu’une photo si la gendarmerie passe.",
+  "voir": [
+   "stationner-ou-camper",
+   "gendarme-partir",
+   "plat-et-calme",
+   "voisins-bruyants",
+   "deux-places-parking"
+  ],
+  "sources": [
+   {
+    "url": "https://www.senat.fr/questions/base/2024/qSEQ241001232.html",
+    "titre": "Sénat — Réponse du ministre sur le stationnement des camping-cars (07/08/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34212",
+    "titre": "Service-Public.fr — Stationnement gênant, dangereux ou abusif (vérifié le 20/05/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.matmut.fr/assurance/camping-car/conseils/reglementation-stationner-camping-car",
+    "titre": "Matmut — Stationner en camping-car : la réglementation (08/2024)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "aires-types",
+  "theme": "stationnement",
+  "type": "savoir-faire",
+  "titre": "Aire de services, aire d’accueil, aire à barrière : quelles différences ?",
+  "mots": [
+   "aire de camping-car",
+   "aire de services",
+   "aire d’étape",
+   "aire municipale",
+   "halte camping-car",
+   "différence entre les aires",
+   "aire privée",
+   "réseau d’aires",
+   "badge",
+   "carte d’aire",
+   "qipeo",
+   "camping car park avis",
+   "aire payante arnaque"
+  ],
+  "reponse": "L’aire de services sert à vider et remplir. L’aire d’accueil (ou d’étape) sert à dormir, souvent 24 à 48 h. L’aire à barrière fait les deux, contre paiement, avec une place garantie.",
+  "verifier": [
+   {
+    "quoi": "Le mot sur le panneau",
+    "comment": "« Services », « étape » ou « stationnement » ?",
+    "si": "« Services » seul : faites le plein et partez, on n’y dort pas."
+   },
+   {
+    "quoi": "Le moyen de paiement",
+    "comment": "Regardez avant : carte bancaire, pièces, jeton, badge, appli.",
+    "si": "Jeton : il s’achète souvent à l’office de tourisme ou chez un commerçant, fermé le soir."
+   },
+   {
+    "quoi": "La taille des places",
+    "comment": "Comparez avec votre longueur, porte-vélos compris.",
+    "si": "Beaucoup de places font 8 m sur 5 m : au-delà de 7,50 m, appelez avant."
+   }
+  ],
+  "etapes": [
+   "Repérez la veille l’aire de services sur votre route : une tous les 2 à 3 jours suffit.",
+   "Dormez sur l’aire d’étape la plus proche du village.",
+   "Dans un réseau à barrière, créez le compte et chargez la carte avant de partir : devant la borne, sous la pluie, c’est plus long."
+  ],
+  "solutions": [
+   {
+    "nom": "Aire communale",
+    "pour": "Tous",
+    "plus": "Gratuite ou petite somme",
+    "moins": "Places limitées",
+    "budget": "0 à 10 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Réseau d’aires à barrière",
+    "pour": "Ceux qui veulent eau, courant et vidange",
+    "plus": "Plus de 800 aires, place vue en ligne, arrivée à toute heure",
+    "moins": "Pas de toilettes en général",
+    "budget": "10 à 15 € les 24 h, carte à 5 € une fois pour toutes",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Halte de quelques heures",
+    "pour": "Vider, recharger, prendre l’eau",
+    "plus": "Moins cher qu’une nuit",
+    "moins": "Environ 5 h au plus",
+    "budget": "Autour de 5 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Petit camping municipal",
+    "pour": "Douche et machine à laver",
+    "plus": "Services complets",
+    "moins": "Fermé l’hiver",
+    "budget": "Selon la commune",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Réseau à barrière le plus connu : plus de 800 aires en France, Belgique, Espagne, Portugal et Allemagne (10/2026)",
+   "Option de réservation : 29 € par an"
+  ],
+  "attention": "Un prix « 24 h » court souvent à partir de l’heure d’arrivée : notez-la.",
+  "astuce": "La carte d’un réseau ne sert à rien si vous dormez surtout dans la nature : attendez d’en avoir besoin deux ou trois fois.",
+  "voir": [
+   "borne-services",
+   "camping-ou-aire",
+   "aires-fermees-hiver",
+   "plus-7m",
+   "applis-stationnement"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/le-reseau-des-aires-de-camping-car-park",
+    "titre": "Wikicampers — Le réseau Camping-Car Park (26/10/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/tourisme/actus-des-aires/31343-camping-car-park-fait-evoluer-la-qualite-de-ses-aires-en-2026/",
+    "titre": "Camping-Car Magazine — Camping-Car Park fait évoluer ses aires (24/03/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.inc-conso.fr/content/camping-cars-que-dit-la-loi",
+    "titre": "Institut national de la consommation — Camping-cars : que dit la loi ? (07/08/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/29316-camping-car-magazine-enquete-tout-savoir-sur-le-stationnement-en-camping-car/",
+    "titre": "Camping-Car Magazine — Tout savoir sur le stationnement (15/01/2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/tourisme/actus-des-aires/25622-comment-bien-utiliser-une-aire-de-services-pour-camping-car/",
+    "titre": "Camping-Car Magazine — Bien utiliser une aire de services (10/06/2020)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "borne-services",
+  "theme": "stationnement",
+  "type": "savoir-faire",
+  "titre": "Comment utiliser une borne de services sans se tromper ?",
+  "mots": [
+   "borne camping-car",
+   "borne flot bleu",
+   "borne euro relais",
+   "jeton borne",
+   "vidanger",
+   "faire le plein d’eau",
+   "raccord robinet",
+   "première vidange",
+   "borne en panne",
+   "borne ne marche pas",
+   "vidange eaux grises",
+   "vider les toilettes",
+   "borne qui avale la carte"
+  ],
+  "reponse": "Placez-vous au-dessus de la grille, videz les eaux grises, puis la cassette à l’endroit prévu, rincez, et finissez par l’eau propre avec un tuyau propre. Regardez le moyen de paiement avant de vous placer.",
+  "verifier": [
+   {
+    "quoi": "Le paiement",
+    "comment": "Lisez la borne : carte, pièces de 2 €, jeton, badge ?",
+    "si": "Jeton : achetez-le avant de bloquer la file."
+   },
+   {
+    "quoi": "Les deux robinets",
+    "comment": "Cherchez « eau potable » et « rinçage cassette ».",
+    "si": "Le robinet de rinçage n’est jamais pour le réservoir d’eau propre."
+   },
+   {
+    "quoi": "Le raccord",
+    "comment": "Vissez votre embout à la main.",
+    "si": "Il ne va pas : essayez un autre diamètre de votre jeu d’embouts ou l’embout universel."
+   },
+   {
+    "quoi": "Le courant",
+    "comment": "Le temps payé est court.",
+    "si": "Branchez en arrivant : les batteries prennent un peu de charge pendant les vidanges."
+   }
+  ],
+  "etapes": [
+   "Reculez guidé par quelqu’un, sortie des eaux grises à l’aplomb de la grille.",
+   "Ouvrez la vanne : 100 litres partent en une dizaine de minutes.",
+   "Pendant ce temps, videz la cassette dans le regard prévu, sans la lever d’un coup, un doigt sur le bouton d’air.",
+   "Rincez-la avec le robinet de rinçage, remettez le produit et un peu d’eau.",
+   "Lavez-vous les mains, puis remplissez l’eau propre jusqu’au trop-plein.",
+   "Fermez vanne, bouchon et trappes, et faites le tour avant de partir."
+  ],
+  "solutions": [
+   {
+    "nom": "Tuyau alimentaire de 10 m et jeu d’embouts",
+    "pour": "Tous",
+    "plus": "Se branche partout",
+    "moins": "À vider et ranger sec",
+    "budget": "20 à 50 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Embout universel pour robinet sans filetage",
+    "pour": "Robinet de cimetière ou de ferme",
+    "plus": "Dépanne",
+    "moins": "Peut sauter : tenez-le",
+    "budget": "Moins de 15 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Bidon ou arrosoir de 10 à 15 litres",
+    "pour": "Robinet loin du véhicule",
+    "plus": "Marche toujours",
+    "moins": "Plusieurs voyages",
+    "budget": "10 à 20 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Compter 15 à 20 minutes pour l’ensemble"
+  ],
+  "attention": "Ne confondez pas la trappe d’eau et celle du carburant : cela arrive, même aux habitués.",
+  "astuce": "Branchez la rallonge d’abord côté camping-car, puis côté borne.",
+  "voir": [
+   "aires-types",
+   "aires-fermees-hiver",
+   "oubli-depart",
+   "c_tank_vidange",
+   "h_wc",
+   "p_eaupotable"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/tourisme/actus-des-aires/25622-comment-bien-utiliser-une-aire-de-services-pour-camping-car/",
+    "titre": "Camping-Car Magazine — Bien utiliser une aire de services (10/06/2020)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "camping-ou-aire",
+  "theme": "stationnement",
+  "type": "vie",
+  "titre": "Camping, aire ou nature : que choisir ce soir ?",
+  "mots": [
+   "camping ou aire",
+   "camping trop cher",
+   "aller au camping",
+   "faut-il aller au camping",
+   "avantage camping",
+   "aire ou camping",
+   "dormir où",
+   "acsi",
+   "carte de réduction camping"
+  ],
+  "reponse": "L’aire pour une étape d’une nuit, le camping dès que vous restez deux nuits, qu’il fait très chaud ou très froid, ou qu’il faut laver et recharger. Alterner les deux coûte moins et repose plus.",
+  "verifier": [
+   {
+    "quoi": "Vos besoins du jour",
+    "comment": "Batterie, eau, linge, douche, enfants, chien au frais ?",
+    "si": "Deux besoins ou plus : le camping se rentabilise."
+   },
+   {
+    "quoi": "La saison",
+    "comment": "Basse saison ou juillet-août ?",
+    "si": "Hors saison, une carte de réduction fait souvent tomber la nuit au prix d’une aire équipée."
+   },
+   {
+    "quoi": "La durée",
+    "comment": "Combien de nuits ?",
+    "si": "Une seule nuit et rien à recharger : l’aire suffit."
+   }
+  ],
+  "etapes": [
+   "Faites 2 à 4 nuits d’aires ou de fermes, puis 1 nuit de camping pour tout remettre à niveau.",
+   "Comparez le prix complet : emplacement, électricité, taxe de séjour, chien, enfant.",
+   "Demandez le tarif « étape camping-car » : arrivée tardive et départ matinal."
+  ],
+  "solutions": [
+   {
+    "nom": "Aire d’étape",
+    "pour": "Une nuit",
+    "plus": "Près du village, simple",
+    "moins": "Pas de table dehors",
+    "budget": "0 à 15 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Camping municipal ou petit camping",
+    "pour": "Deux nuits, linge, enfants",
+    "plus": "Douche, ombre, table dehors",
+    "moins": "Fermé de l’automne au printemps",
+    "budget": "Selon la commune",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Camping avec carte de réduction",
+    "pour": "Hors juillet-août",
+    "plus": "Prix fixe bas",
+    "moins": "Carte annuelle à acheter",
+    "budget": "Carte autour de 20 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Ferme ou particulier",
+    "pour": "Calme et rencontre",
+    "plus": "Peu de monde",
+    "moins": "Autonomie obligatoire",
+    "budget": "0 à 35 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Chez un particulier : 5 à 35 € la nuit en général"
+  ],
+  "attention": "",
+  "astuce": "Un camping au milieu du voyage coûte moins cher qu’une batterie abîmée ou une nuit blanche à 30 °C.",
+  "voir": [
+   "aires-types",
+   "chez-habitant",
+   "canicule-voyage",
+   "camping-electricite",
+   "camping-reservation"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/le-reseau-des-aires-de-camping-car-park",
+    "titre": "Wikicampers — Le réseau Camping-Car Park (26/10/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/camping-chez-l-habitant-avec-campspace",
+    "titre": "Wikicampers — Camping chez l’habitant : prix et règles",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.banquedesterritoires.fr/le-camping-car-un-tourisme-decale-en-croissance-et-qui-penche-louest",
+    "titre": "Banque des Territoires — Le camping-car, un tourisme décalé (10/06/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "france-passion-europe",
+  "theme": "stationnement",
+  "type": "savoir-faire",
+  "titre": "France Passion et les réseaux de fermes : comment ça marche ?",
+  "mots": [
+   "france passion",
+   "dormir à la ferme",
+   "dormir chez un vigneron",
+   "dormir chez un producteur",
+   "brit stops",
+   "landvergnügen",
+   "fattore amico",
+   "agricamper",
+   "nortrip",
+   "pintrip",
+   "espana discovery",
+   "accueil à la ferme",
+   "étape gratuite chez l’agriculteur"
+  ],
+  "reponse": "Vous achetez le guide de l’année, vous vous présentez à l’hôte, et vous dormez gratuitement une nuit sur son terrain. Il faut être totalement autonome (eau, toilettes, électricité) et il n’y a aucune obligation d’acheter.",
+  "verifier": [
+   {
+    "quoi": "Votre véhicule",
+    "comment": "Avez-vous toilettes, eau et réserve d’eaux usées à bord ?",
+    "si": "Sans toilettes intérieures, le réseau ne vous est pas ouvert."
+   },
+   {
+    "quoi": "La vignette",
+    "comment": "Est-elle de l’année en cours et sur le pare-brise ?",
+    "si": "Périmée : l’hôte peut refuser."
+   },
+   {
+    "quoi": "La fiche de l’hôte",
+    "comment": "Lisez nombre de places, heures, chien, accès aux grands véhicules.",
+    "si": "Hôte avec une seule place : gardez un plan B."
+   }
+  ],
+  "etapes": [
+   "Arrivez pendant les heures indiquées, jamais à la nuit.",
+   "Allez saluer l’hôte avant de vous installer, il vous montre la place.",
+   "Restez 24 h au plus, chien tenu, sans feu ni linge dehors.",
+   "Allez dire au revoir : c’est la règle la plus importante."
+  ],
+  "solutions": [
+   {
+    "nom": "France Passion",
+    "pour": "France",
+    "plus": "Environ 2 200 hôtes, 91 départements",
+    "moins": "Pas de service, 24 h",
+    "budget": "33 € par an",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Landvergnügen",
+    "pour": "Allemagne, Autriche, Suisse",
+    "plus": "Environ 2 100 hôtes",
+    "moins": "Il faut appeler avant",
+    "budget": "69,90 € par an",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Brit Stops",
+    "pour": "Royaume-Uni et Irlande",
+    "plus": "Pubs et fermes, 1 200 à 1 300 lieux",
+    "moins": "Consommer est bien vu",
+    "budget": "Autour de 35 à 44 £",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Agricamper Italia",
+    "pour": "Italie",
+    "plus": "Fermes et caves",
+    "moins": "Moins dense dans le Sud",
+    "budget": "39,90 € par an",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Nortrip, Pintrip, España Discovery",
+    "pour": "Norvège-Suède, Danemark, Espagne",
+    "plus": "Même principe",
+    "moins": "Réseaux plus petits",
+    "budget": "Selon le pays",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Guide français 2026 valable du 1er mars 2026 au 31 mars 2027"
+  ],
+  "attention": "Interdits : lessive, vidange, tente de toit, caravane. L’hôte peut fermer sans prévenir.",
+  "astuce": "Achetez un produit si cela vous plaît, pas par obligation : une bouteille, un fromage, et la porte reste ouverte aux suivants.",
+  "voir": [
+   "dormir-gratuit-france",
+   "route-des-vins",
+   "chez-habitant",
+   "savoir-vivre"
+  ],
+  "sources": [
+   {
+    "url": "https://www.france-passion.com/camping-caristes/les-regles-d-or/",
+    "titre": "France Passion — Les règles d’or",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.france-passion.com/camping-caristes/faq-camping-cariste/",
+    "titre": "France Passion — Questions des camping-caristes",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.france-passion.com/camping-caristes/adhesion/",
+    "titre": "France Passion — Adhésion et guide 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.france-passion.com/france-passion/reseaux-etrangers/",
+    "titre": "France Passion — Réseaux étrangers",
+    "langue": "fr"
+   },
+   {
+    "url": "https://phototravellers.de/landvergnuegen/",
+    "titre": "Phototravellers — Landvergnügen, avis et règles (08/11/2026)",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "chez-habitant",
+  "theme": "stationnement",
+  "type": "vie",
+  "titre": "Puis-je dormir dans le jardin d’un particulier ?",
+  "mots": [
+   "chez l’habitant",
+   "jardin de particulier",
+   "gamping",
+   "homecamper",
+   "campspace",
+   "louer un bout de terrain",
+   "dormir dans un champ",
+   "demander au propriétaire",
+   "terrain d’un ami",
+   "chez des amis"
+  ],
+  "reponse": "Oui, avec son accord. Vous pouvez demander sur place ou réserver sur un site qui met en relation : comptez 5 à 35 € la nuit selon les services.",
+  "verifier": [
+   {
+    "quoi": "L’accès",
+    "comment": "Demandez largeur du portail, branches basses, pente et sol.",
+    "si": "Herbe et pluie annoncée : refusez poliment ou prenez vos plaques."
+   },
+   {
+    "quoi": "L’électricité",
+    "comment": "Demandez quelle prise et quel ampérage.",
+    "si": "Prise de maison : une seule machine à la fois, rallonge adaptée et déroulée."
+   },
+   {
+    "quoi": "Les frais du site",
+    "comment": "Regardez la commission avant de payer.",
+    "si": "Environ 5 € de frais fixes par réservation chez l’un d’eux."
+   }
+  ],
+  "etapes": [
+   "Envoyez vos dimensions exactes, poids compris.",
+   "Mettez-vous d’accord sur l’eau, la vidange, le chien et l’heure de départ.",
+   "Ne videz rien chez lui sans son accord : les eaux noires jamais dans une fosse septique, le produit la tue."
+  ],
+  "solutions": [
+   {
+    "nom": "Demande directe",
+    "pour": "Village, campagne",
+    "plus": "Souvent gratuit",
+    "moins": "Il faut oser",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Site de réservation",
+    "pour": "Saison, week-end",
+    "plus": "Avis et assurance",
+    "moins": "Commission",
+    "budget": "5 à 35 € la nuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Réseau de fermes",
+    "pour": "Tournée de plusieurs semaines",
+    "plus": "Gratuit la nuit",
+    "moins": "Guide à acheter",
+    "budget": "33 € par an",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Pour l’hôte : un voyageur pour une nuit ne pose pas de problème ; en accueillir toute l’année demande une démarche en mairie.",
+  "astuce": "Laissez un mot de remerciement : c’est comme cela qu’on est réinvité.",
+  "voir": [
+   "terrain-prive",
+   "france-passion-europe",
+   "enlise"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/camping-chez-l-habitant-avec-campspace",
+    "titre": "Wikicampers — Camping chez l’habitant : prix et règles",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/location-de-jardins-entre-particuliers",
+    "titre": "Wikicampers — Location de jardins entre particuliers",
+    "langue": "fr"
+   },
+   {
+    "url": "https://kohenavocats.fr/2026/12/11/accueillir-camping-cars-terrain-mise-en-demeure-maire-astreinte/",
+    "titre": "Cabinet d’avocats — Accueillir des camping-cars sur son terrain (11/12/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "foret-dormir",
+  "theme": "stationnement",
+  "type": "admin",
+  "titre": "Puis-je dormir en forêt avec mon camping-car ?",
+  "mots": [
+   "dormir en forêt",
+   "parking forestier",
+   "chemin forestier",
+   "forêt domaniale",
+   "onf",
+   "bois",
+   "sous-bois",
+   "piste forestière",
+   "barrière forêt",
+   "bivouac forêt"
+  ],
+  "reponse": "Non, sauf sur un parking où c’est autorisé. En forêt, un véhicule ne circule et ne s’arrête que sur les routes ouvertes et les parkings prévus. Sur un chemin, l’amende peut aller jusqu’à 1 500 €.",
+  "verifier": [
+   {
+    "quoi": "La voie",
+    "comment": "Est-elle goudronnée ou signalée comme ouverte ?",
+    "si": "Barrière, même ouverte, ou panneau rond à bord rouge : demi-tour."
+   },
+   {
+    "quoi": "La place",
+    "comment": "Est-ce un parking ou une place de retournement pour camions de bois ?",
+    "si": "Place de retournement : interdit et dangereux, les camions arrivent avant l’aube."
+   },
+   {
+    "quoi": "La saison",
+    "comment": "Risque de feu affiché ?",
+    "si": "L’été dans le Sud, des massifs entiers ferment."
+   }
+  ],
+  "etapes": [
+   "Garez-vous sur un parking d’accueil, repartez le soir si un panneau limite la nuit.",
+   "Pas de feu ni de barbecue à moins de 200 m d’un bois.",
+   "Tenez le chien en laisse hors des allées du 15 avril au 30 juin."
+  ],
+  "solutions": [
+   {
+    "nom": "Aire du village le plus proche",
+    "pour": "Balade le lendemain",
+    "plus": "Permis et calme",
+    "moins": "Quelques kilomètres",
+    "budget": "0 à 15 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Parking d’accueil forestier sans interdiction",
+    "pour": "Une nuit discrète",
+    "plus": "Au plus près des sentiers",
+    "moins": "À la merci d’un arrêté",
+    "budget": "0 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Véhicule hors des voies ouvertes : jusqu’à 1 500 € (ONF)",
+   "Feu interdit : 135 € ; chien sans laisse au printemps : 135 €"
+  ],
+  "attention": "Ne vous garez jamais devant une barrière de pompiers.",
+  "astuce": "",
+  "voir": [
+   "parc-naturel",
+   "dormir-gratuit-france",
+   "enlise"
+  ],
+  "sources": [
+   {
+    "url": "https://mairiedesallues.fr/wp-content/uploads/2024/08/charte-du-promeneur-en-smb.pdf",
+    "titre": "Mairie des Allues et ONF — Charte du promeneur en forêt (08/2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.echodumardi.com/actualite/promenade-en-foret-lonf-rappelle-les-bons-gestes-a-adopter/?print=pdf",
+    "titre": "L’Écho du mardi — L’ONF rappelle les bons gestes en forêt (05/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "bord-de-mer-stationner",
+  "theme": "stationnement",
+  "type": "admin",
+  "titre": "Où me garer au bord de la mer ?",
+  "mots": [
+   "bord de mer",
+   "dormir face à la mer",
+   "plage camping-car",
+   "parking de plage",
+   "littoral",
+   "front de mer interdit",
+   "vue mer",
+   "dune",
+   "côte interdite aux camping-cars"
+  ],
+  "reponse": "Le rivage lui-même est interdit au camping, et beaucoup de communes limitent la nuit sur les parkings de plage. Le plus simple est de dormir à 2 ou 5 km dans les terres et de venir le matin avant 9 h 30.",
+  "verifier": [
+   {
+    "quoi": "Le panneau du parking",
+    "comment": "Heures, longueur, hauteur ?",
+    "si": "Souvent interdit de 21 h ou 22 h à 7 h ou 8 h en saison."
+   },
+   {
+    "quoi": "La date",
+    "comment": "Quand l’interdiction s’applique-t-elle ?",
+    "si": "Beaucoup ne valent que de mai ou juin à septembre."
+   },
+   {
+    "quoi": "Le sol",
+    "comment": "Marchez dessus.",
+    "si": "Le talon s’enfonce : n’y allez pas, même si d’autres y sont."
+   }
+  ],
+  "etapes": [
+   "Cherchez l’aire communale : le bord de mer touristique en a presque toujours une, parfois en retrait.",
+   "Venez hors juillet-août : mêmes plages, moins d’interdictions.",
+   "Garez-vous face au vent la nuit et rentrez le store."
+  ],
+  "solutions": [
+   {
+    "nom": "Aire en retrait et vélo",
+    "pour": "Été",
+    "plus": "Place et calme",
+    "moins": "5 à 15 minutes de vélo",
+    "budget": "0 à 15 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Camping à la plage",
+    "pour": "Familles",
+    "plus": "Table dehors, douche",
+    "moins": "Cher et complet en août",
+    "budget": "Selon le lieu",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Hors saison",
+    "pour": "Ceux qui peuvent",
+    "plus": "Beaucoup plus libre",
+    "moins": "Eau parfois coupée l’hiver",
+    "budget": "0 à 15 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Arrêtés jugés valables : Royan front de mer (2026), Biscarrosse la nuit du 1er mai au 30 septembre (2023), Utah Beach 21 h à 8 h (2024)"
+  ],
+  "attention": "Après un séjour près de l’eau, rincez châssis, porte-vélos et marchepied à l’eau douce : le sel ronge.",
+  "astuce": "",
+  "voir": [
+   "contester-arrete",
+   "complet-ete",
+   "vent-nuit",
+   "enlise",
+   "p_lavage"
+  ],
+  "sources": [
+   {
+    "url": "https://kohenavocats.fr/2026/11/29/interdiction-stationnement-camping-car-loi-arrete-maire-contester-amende/",
+    "titre": "Cabinet d’avocats — Interdiction de stationner, arrêté du maire, contester l’amende (29/11/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.senat.fr/questions/base/2024/qSEQ241001232.html",
+    "titre": "Sénat — Réponse du ministre sur le stationnement des camping-cars (07/08/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.banquedesterritoires.fr/le-camping-car-un-tourisme-decale-en-croissance-et-qui-penche-louest",
+    "titre": "Banque des Territoires — Le camping-car, un tourisme décalé (10/06/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "montagne-stationner",
+  "theme": "stationnement",
+  "type": "savoir-faire",
+  "titre": "Où dormir en montagne ?",
+  "mots": [
+   "dormir en montagne",
+   "dormir sur un col",
+   "parking d’altitude",
+   "alpage",
+   "parking de randonnée",
+   "nuit en altitude",
+   "col camping-car",
+   "station l’été"
+  ],
+  "reponse": "Sur les parkings des stations l’été, les aires des villages, ou un parking de départ de randonnée sans interdiction. Évitez les cols exposés au vent, les lits de torrent et le pied des pentes.",
+  "verifier": [
+   {
+    "quoi": "Le ciel",
+    "comment": "Regardez l’alerte orages et vent du soir.",
+    "si": "Orage annoncé : redescendez au village, loin d’un cours d’eau."
+   },
+   {
+    "quoi": "La route",
+    "comment": "Cherchez la limite de longueur, de largeur et de poids au pied du col.",
+    "si": "Vous dépassez : prenez l’autre versant."
+   },
+   {
+    "quoi": "La nuit",
+    "comment": "Comptez environ 6 °C de moins par 1 000 m.",
+    "si": "Gel possible dès septembre : propane, chauffage prêt, eaux grises vides."
+   }
+  ],
+  "etapes": [
+   "Montez tôt, la place est plus facile avant 10 h.",
+   "Garez-vous à l’horizontale, une vitesse engagée et frein serré.",
+   "Demandez avant de vous mettre dans un pré : c’est l’outil de travail de l’éleveur.",
+   "Gardez le chien en laisse près des troupeaux et de leurs chiens de protection."
+  ],
+  "solutions": [
+   {
+    "nom": "Parking de station en été",
+    "pour": "Nuit au frais",
+    "plus": "Grand, plat, peu de monde",
+    "moins": "Parfois interdit ou payant",
+    "budget": "0 à 10 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Aire de village",
+    "pour": "Tous",
+    "plus": "Services",
+    "moins": "Moins haut",
+    "budget": "0 à 15 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Mont-Dore : nuit de 22 h à 7 h et véhicules de plus de 5,50 m interdits sur certains parkings, arrêté validé en 2018"
+  ],
+  "attention": "Dans les parcs nationaux, dormir dans le véhicule est souvent interdit dans le cœur du parc.",
+  "astuce": "",
+  "voir": [
+   "parc-naturel",
+   "alpes-ete",
+   "station-ski",
+   "p_froid"
+  ],
+  "sources": [
+   {
+    "url": "https://kohenavocats.fr/2026/11/29/interdiction-stationnement-camping-car-loi-arrete-maire-contester-amende/",
+    "titre": "Cabinet d’avocats — Interdiction de stationner, arrêté du maire, contester l’amende (29/11/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://cevennes-parcnational.fr/sites/cevennes-parcnational.fr/files/2024-07/Depliant_99x150_CampingCar_FR.pdf",
+    "titre": "Parc national des Cévennes — Dépliant camping-cars (07/2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.senat.fr/questions/base/2024/qSEQ241001232.html",
+    "titre": "Sénat — Réponse du ministre sur le stationnement des camping-cars (07/08/2025)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "parc-naturel",
+  "theme": "stationnement",
+  "type": "admin",
+  "titre": "Puis-je dormir dans un parc national ou naturel ?",
+  "mots": [
+   "parc national",
+   "parc naturel régional",
+   "réserve naturelle",
+   "cœur de parc",
+   "bivouac parc",
+   "calanques",
+   "cévennes",
+   "mercantour",
+   "vanoise",
+   "écrins",
+   "site classé",
+   "zone protégée"
+  ],
+  "reponse": "Dans le cœur d’un parc national, en général non : la nuit dans un véhicule y est interdite, même garé. Dans un parc naturel régional, ce sont les règles ordinaires de la commune qui comptent.",
+  "verifier": [
+   {
+    "quoi": "Le type de parc",
+    "comment": "« National » ou « naturel régional » ?",
+    "si": "National : règles strictes dans le cœur. Régional : parkings et aires des communes."
+   },
+   {
+    "quoi": "La limite du cœur",
+    "comment": "Cherchez le panneau du parc et la carte de son site.",
+    "si": "Hors du cœur, les villages ont souvent une aire."
+   },
+   {
+    "quoi": "La réserve ou le site classé",
+    "comment": "Lisez les pictogrammes à l’entrée.",
+    "si": "Camping, feu et chien sont souvent interdits ensemble."
+   }
+  ],
+  "etapes": [
+   "Garez-vous le jour sur les parkings autorisés, dormez dans un village en bordure.",
+   "Demandez à la maison du parc la liste des aires : elle existe presque toujours.",
+   "Tenez compte des règles pour le chien : souvent interdit, même en laisse."
+  ],
+  "solutions": [
+   {
+    "nom": "Aire ou camping en bordure",
+    "pour": "Plusieurs jours de balade",
+    "plus": "Autorisé",
+    "moins": "Navette ou vélo",
+    "budget": "0 à 25 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Navette du parc",
+    "pour": "Vallées fermées aux véhicules",
+    "plus": "Pas de route étroite",
+    "moins": "Horaires",
+    "budget": "Quelques euros",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Parc des Cévennes : stationnement permis le jour, campement dans un véhicule interdit dans le cœur (arrêté de 2016)"
+  ],
+  "attention": "Dans les Calanques, dormir en véhicule est interdit, y compris au bord des routes.",
+  "astuce": "",
+  "voir": [
+   "foret-dormir",
+   "montagne-stationner",
+   "chien-voyage"
+  ],
+  "sources": [
+   {
+    "url": "https://cevennes-parcnational.fr/sites/cevennes-parcnational.fr/files/2024-07/Depliant_99x150_CampingCar_FR.pdf",
+    "titre": "Parc national des Cévennes — Dépliant camping-cars (07/2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://calanques-parcnational.fr/fr/node/10643/printable/print",
+    "titre": "Parc national des Calanques — Bivouac et camping interdits",
+    "langue": "fr"
+   },
+   {
+    "url": "https://kohenavocats.fr/2026/11/29/interdiction-stationnement-camping-car-loi-arrete-maire-contester-amende/",
+    "titre": "Cabinet d’avocats — Interdiction de stationner, arrêté du maire, contester l’amende (29/11/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "ville-stationner",
+  "theme": "stationnement",
+  "type": "savoir-faire",
+  "titre": "Comment visiter une grande ville en camping-car ?",
+  "mots": [
+   "visiter une ville",
+   "dormir en ville",
+   "garer en ville",
+   "centre-ville camping-car",
+   "paris camping-car",
+   "parking relais",
+   "zfe",
+   "crit’air",
+   "métro parking",
+   "tramway parking"
+  ],
+  "reponse": "Ne rentrez pas dans le centre. Laissez le camping-car dans un camping, une aire ou un parking surveillé près d’un arrêt de tram ou de métro, et allez en ville sans lui.",
+  "verifier": [
+   {
+    "quoi": "Les zones à faibles émissions",
+    "comment": "Vérifiez la règle de la ville la veille : elle change souvent, en France et ailleurs.",
+    "si": "Zone active : vignette ou inscription à prendre avant, même pour un étranger."
+   },
+   {
+    "quoi": "La hauteur",
+    "comment": "Un parking relais a souvent une barre à 1,90 m ou 2 m.",
+    "si": "Appelez, ou cherchez l’emplacement « bus et camping-cars »."
+   },
+   {
+    "quoi": "Le retour",
+    "comment": "Dernier tram, dernier bus ?",
+    "si": "Notez-le avant de partir, et l’adresse du parking."
+   }
+  ],
+  "etapes": [
+   "Arrivez le dimanche ou en milieu de journée, jamais aux heures de pointe.",
+   "Prenez le vélo ou le tram.",
+   "Ne laissez rien de visible et fermez les stores avant de partir, pas en partant devant tout le monde."
+  ],
+  "solutions": [
+   {
+    "nom": "Camping près d’une ligne de transport",
+    "pour": "Deux jours ou plus",
+    "plus": "Sûr, services",
+    "moins": "Plus cher, à réserver",
+    "budget": "Selon la ville",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Aire surveillée",
+    "pour": "Une journée",
+    "plus": "Proche du centre",
+    "moins": "Rare",
+    "budget": "10 à 25 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Halte en périphérie puis train",
+    "pour": "Très grande ville",
+    "plus": "Gratuit",
+    "moins": "Trajet plus long",
+    "budget": "Prix du train",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Paris et Nice interdisent par arrêté de passer la nuit dans un véhicule sur la voie publique (L’argus, 2025)"
+  ],
+  "attention": "Les vols se font surtout sur les parkings de visite, en plein jour, en moins de dix minutes.",
+  "astuce": "",
+  "voir": [
+   "parking-nuit",
+   "deux-places-parking",
+   "zfe-europe",
+   "applis-stationnement"
+  ],
+  "sources": [
+   {
+    "url": "https://www.largus.fr/actualite-automobile/info-ou-intox-on-peut-dormir-dans-sa-voiture-n-importe-ou-et-sans-risquer-l-amende-30043009.html",
+    "titre": "L’argus — Peut-on dormir dans sa voiture n’importe où ? (19/08/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.senat.fr/questions/base/2024/qSEQ241001232.html",
+    "titre": "Sénat — Réponse du ministre sur le stationnement des camping-cars (07/08/2025)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "autoroute-dormir",
+  "theme": "stationnement",
+  "type": "savoir-faire",
+  "titre": "Puis-je dormir sur une aire d’autoroute ?",
+  "mots": [
+   "dormir autoroute",
+   "aire d’autoroute",
+   "aire de repos nuit",
+   "nuit sur l’autoroute",
+   "vol autoroute",
+   "gazage",
+   "gaz soporifique",
+   "cambriolé pendant la nuit",
+   "aire de repos dangereuse"
+  ],
+  "reponse": "C’est permis pour se reposer, sur vos quatre roues et sans rien sortir. Mais c’est l’endroit où l’on se fait le plus voler : sortez de l’autoroute et dormez dans le premier village, à 5 ou 10 minutes.",
+  "verifier": [
+   {
+    "quoi": "Votre fatigue",
+    "comment": "Yeux qui piquent, bâillements ?",
+    "si": "Arrêtez-vous tout de suite, même là, et dormez 20 minutes."
+   },
+   {
+    "quoi": "Les alentours",
+    "comment": "Lumière, station ouverte, familles ?",
+    "si": "Coin sombre ou voitures qui tournent : repartez."
+   },
+   {
+    "quoi": "Le ticket de péage",
+    "comment": "Il est en général valable 24 h.",
+    "si": "Au-delà, vous payez le trajet le plus long."
+   }
+  ],
+  "etapes": [
+   "Prévoyez la sortie et l’aire de village avant de rouler.",
+   "Si vous restez : près de la station, portes et lanterneaux fermés, clés et papiers près de vous.",
+   "Ne descendez pas si on frappe : allumez, démarrez ou appelez le 17 ou le 112."
+  ],
+  "solutions": [
+   {
+    "nom": "Aire de village à moins de 10 km",
+    "pour": "Toutes les nuits",
+    "plus": "Calme et gratuit",
+    "moins": "Petit détour",
+    "budget": "0 à 15 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Alarme de cellule et verrous de cabine",
+    "pour": "Ceux qui roulent beaucoup",
+    "plus": "Dissuade",
+    "moins": "Ne remplace pas le bon choix du lieu",
+    "budget": "50 à 600 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Une pause toutes les 2 heures",
+   "Vidange interdite sur l’autoroute hors des bornes prévues, gratuites sur certaines aires"
+  ],
+  "attention": "Des voyageurs racontent avoir été endormis par un gaz ; aucune preuve n’a été trouvée dans nos lectures. Le vol pendant le sommeil, lui, est bien réel.",
+  "astuce": "",
+  "voir": [
+   "p_detecteur",
+   "plat-et-calme",
+   "km-par-jour"
+  ],
+  "sources": [
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/conseils/securite/camping-cars-reussir-votre-pause-sur-autoroute/",
+    "titre": "Vinci Autoroutes — Camping-cars : réussir sa pause",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/27962-stationne-sur-une-aire-dautoroute-le-camping-car-est-cambriole/",
+    "titre": "Camping-Car Magazine — Cambriolage sur une aire d’autoroute (21/09/2022)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.largus.fr/actualite-automobile/info-ou-intox-on-peut-dormir-dans-sa-voiture-n-importe-ou-et-sans-risquer-l-amende-30043009.html",
+    "titre": "L’argus — Peut-on dormir dans sa voiture n’importe où ? (19/08/2025)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "supermarche-dormir",
+  "theme": "stationnement",
+  "type": "savoir-faire",
+  "titre": "Puis-je dormir sur un parking de supermarché ?",
+  "mots": [
+   "parking supermarché",
+   "dormir super u",
+   "dormir leclerc",
+   "dormir intermarché",
+   "parking lidl",
+   "parking centre commercial",
+   "parking magasin nuit",
+   "barrière supermarché"
+  ],
+  "reponse": "C’est un terrain privé : c’est le magasin qui décide. Demandez à l’accueil. Beaucoup acceptent une nuit pour un client, certains ont même des places et une borne, d’autres ferment le parking ou l’interdisent.",
+  "verifier": [
+   {
+    "quoi": "Le panneau",
+    "comment": "Cherchez un pictogramme ou des heures de fermeture.",
+    "si": "Barrière la nuit : vous seriez enfermé."
+   },
+   {
+    "quoi": "L’accueil",
+    "comment": "Demandez « une nuit, je repars avant l’ouverture ».",
+    "si": "Un oui oral suffit ; notez le prénom de la personne."
+   },
+   {
+    "quoi": "La place",
+    "comment": "Regardez où passent les camions.",
+    "si": "Loin des quais : les livraisons commencent vers 4 ou 5 h."
+   }
+  ],
+  "etapes": [
+   "Faites vos courses et le plein.",
+   "Garez-vous au bout, sans prendre les places près de l’entrée.",
+   "Partez avant l’ouverture."
+  ],
+  "solutions": [
+   {
+    "nom": "Magasin avec aire dédiée",
+    "pour": "Étape courses, vidange, carburant",
+    "plus": "Tout au même endroit",
+    "moins": "Pas joli, un peu bruyant",
+    "budget": "0 à 5 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Aire du village",
+    "pour": "Dormir vraiment",
+    "plus": "Calme",
+    "moins": "Un détour",
+    "budget": "0 à 15 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Exemple en Bretagne : 3 places réservées et une vidange sur le parking d’un magasin"
+  ],
+  "attention": "À Trégastel, un magasin a fini par interdire la nuit après des abus, avec passage de la gendarmerie : ne sortez rien.",
+  "astuce": "",
+  "voir": [
+   "parking-nuit",
+   "barre-hauteur",
+   "savoir-vivre"
+  ],
+  "sources": [
+   {
+    "url": "https://www.campercontact.com/fr/france/bretagne/pleurtuit/25268/parking-super-u.md",
+    "titre": "Campercontact — Exemple d’un parking de supermarché avec places réservées",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/27034-tregastel-le-parking-du-super-u-cree-des-tensions/",
+    "titre": "Camping-Car Magazine — Le parking du supermarché de Trégastel crée des tensions",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ }
+]
