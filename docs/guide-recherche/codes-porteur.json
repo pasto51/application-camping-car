@@ -4353,5 +4353,1134 @@
   "safety": "",
   "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
   "source": "https://www.carwhere.com/obd-codes/p20ee"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P242F",
+  "aliases": [
+   "fap cendres",
+   "cendres",
+   "dpf ash"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "sur courte distance, jusqu'au garage",
+  "meaning": "Le filtre à particules est plein de cendres. Un trajet sur autoroute n’y changera rien : les cendres ne brûlent pas.",
+  "steps": [
+   "Limitez les trajets, évitez la charge lourde et la remorque.",
+   "Demandez au garage de contrôler d’abord le capteur de pression et ses petites durites.",
+   "Comparez le prix d’un nettoyage professionnel et d’un remplacement."
+  ],
+  "workshop": "Contrôle du capteur et du logiciel, puis nettoyage professionnel ou remplacement du filtre.",
+  "safety": "",
+  "product": "Lecteur de codes défaut OBD (prise diagnostic) compatible avec votre véhicule",
+  "source": "https://www.carwhere.com/obd-codes/p242f"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P204F",
+  "aliases": [
+   "adblue pression",
+   "scr"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le système AdBlue ne tient pas sa pression. Un compte à rebours avant blocage du démarrage peut suivre.",
+  "steps": [
+   "Contrôlez le niveau d’AdBlue.",
+   "S’il gèle, laissez le véhicule se réchauffer avant de conclure.",
+   "Notez les kilomètres restants affichés."
+  ],
+  "workshop": "Recherche de cristaux dans les conduites et l’injecteur, contrôle de la pompe, mise à jour du logiciel.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://www.carwhere.com/obd-codes/p204f"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P20E8",
+  "aliases": [
+   "adblue pompe",
+   "adblue désamorcé"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "La pression de l’AdBlue est trop basse : air dans les conduites après un long arrêt, fuite, cristaux ou réservoir gelé.",
+  "steps": [
+   "Contrôlez le niveau d’AdBlue et complétez-le.",
+   "Regardez sous le véhicule s’il y a des traces blanches de cristaux.",
+   "Avant un hivernage, laissez le réservoir d’AdBlue plein.",
+   "Notez les kilomètres restants affichés."
+  ],
+  "workshop": "Réamorçage, contrôle de la pompe, des conduites et de l’injecteur d’AdBlue.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://www.carwhere.com/obd-codes/p20e8"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P203F",
+  "aliases": [
+   "niveau adblue"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "oui",
+  "meaning": "Le réservoir d’AdBlue est vu comme trop bas.",
+  "steps": [
+   "Complétez le réservoir avec de l’AdBlue neuf.",
+   "Par grand froid, laissez dégeler avant de conclure.",
+   "Si le code revient réservoir plein, le capteur de niveau est en cause : garage."
+  ],
+  "workshop": "Contrôle du capteur de niveau ou du réservoir.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://www.carwhere.com/obd-codes/p203f"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P2BAD",
+  "aliases": [
+   "nox"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Les gaz polluants (NOx) dépassent la limite, sans que le véhicule sache dire quelle pièce est fautive.",
+  "steps": [
+   "Demandez la liste de tous les autres codes présents : c’est eux qu’il faut traiter d’abord.",
+   "Contrôlez le niveau d’AdBlue.",
+   "Notez les kilomètres restants avant blocage du démarrage, s’ils s’affichent."
+  ],
+  "workshop": "Réparation des codes associés (capteur NOx, injecteur d’AdBlue), puis mise à jour du logiciel.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://www.carwhere.com/obd-codes/p2bad"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P2201",
+  "aliases": [
+   "capteur nox",
+   "sonde nox"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le capteur de gaz polluants (NOx) placé avant le système AdBlue donne une valeur incohérente.",
+  "steps": [
+   "Faites contrôler dans les jours qui viennent, sans attendre un éventuel compte à rebours.",
+   "Demandez si une mise à jour du logiciel existe avant de payer un capteur."
+  ],
+  "workshop": "Contrôle du capteur NOx, de son câble et du logiciel.",
+  "safety": "",
+  "product": "Lecteur de codes défaut OBD (prise diagnostic) compatible avec votre véhicule",
+  "source": "https://www.carwhere.com/obd-codes/p2201"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro B (2014-2019), cousin du Renault Trafic 3",
+  "kind": "porteur",
+  "code": "Arrêter le moteur (STOP)",
+  "aliases": [
+   "stop",
+   "voyant stop"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Panne grave. Il s’allume avec un autre voyant (batterie, huile, freins) et un signal sonore.",
+  "steps": [
+   "Arrêtez-vous dès que c’est possible et coupez le moteur.",
+   "Regardez quel autre voyant est allumé : il donne la cause.",
+   "Appelez l’assistance."
+  ],
+  "workshop": "Recherche selon le voyant associé.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_B/2014_2019/2016_5/manual_user/om_vivaro_kta-2769_3-fr_eu_my16_ed0216_6_fr_fr_online%5B_vivaro%5D.pdf#page=96"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro B (2014-2019), cousin du Renault Trafic 3",
+  "kind": "porteur",
+  "code": "Prochain entretien du véhicule (clé)",
+  "aliases": [
+   "service",
+   "clé",
+   "entretien"
+  ],
+  "couleur": "jaune",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Un défaut ou un message est à lire à l’écran. Souvent allumé avec un autre voyant.",
+  "steps": [
+   "Lisez le message affiché.",
+   "Roulez avec prudence.",
+   "Prenez rendez-vous rapidement."
+  ],
+  "workshop": "Lecture du défaut à la prise diagnostic.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_B/2014_2019/2016_5/manual_user/om_vivaro_kta-2769_3-fr_eu_my16_ed0216_6_fr_fr_online%5B_vivaro%5D.pdf#page=95"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro B (2014-2019), cousin du Renault Trafic 3",
+  "kind": "porteur",
+  "code": "Système de charge",
+  "aliases": [
+   "batterie",
+   "alternateur",
+   "défaillance de charge de batterie"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "La batterie du moteur n’est plus rechargée. La direction, le freinage et le refroidissement peuvent être touchés.",
+  "steps": [
+   "Arrêtez-vous et coupez le moteur.",
+   "Ne repartez pas : appelez l’assistance."
+  ],
+  "workshop": "Contrôle de la courroie, de l’alternateur et de la batterie.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_B/2014_2019/2016_5/manual_user/om_vivaro_kta-2769_3-fr_eu_my16_ed0216_6_fr_fr_online%5B_vivaro%5D.pdf#page=95"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro B (2014-2019), cousin du Renault Trafic 3",
+  "kind": "porteur",
+  "code": "Témoin de dysfonctionnement (moteur)",
+  "aliases": [
+   "voyant moteur",
+   "check engine"
+  ],
+  "couleur": "jaune",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Fixe : défaut d’antipollution. Clignotant : risque d’abîmer le catalyseur.",
+  "steps": [
+   "S’il clignote, levez le pied jusqu’à ce qu’il devienne fixe.",
+   "Prenez rendez-vous tout de suite au garage."
+  ],
+  "workshop": "Lecture des codes et réparation.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_B/2014_2019/2016_5/manual_user/om_vivaro_kta-2769_3-fr_eu_my16_ed0216_6_fr_fr_online%5B_vivaro%5D.pdf#page=95"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro B (2014-2019), cousin du Renault Trafic 3",
+  "kind": "porteur",
+  "code": "Système de freinage",
+  "aliases": [
+   "frein",
+   "liquide de frein"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Frein à main serré, ou niveau de liquide de frein trop bas, ou panne des freins si le bip et STOP s’ajoutent.",
+  "steps": [
+   "Desserrez complètement le frein à main.",
+   "S’il reste allumé : arrêtez-vous et ne repartez pas."
+  ],
+  "workshop": "Contrôle du circuit de freinage.",
+  "safety": "Freins : ne démontez rien, faites remorquer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_B/2014_2019/2016_5/manual_user/om_vivaro_kta-2769_3-fr_eu_my16_ed0216_6_fr_fr_online%5B_vivaro%5D.pdf#page=96"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro B (2014-2019), cousin du Renault Trafic 3",
+  "kind": "porteur",
+  "code": "Antiblocage de sécurité (ABS)",
+  "aliases": [
+   "abs"
+  ],
+  "couleur": "jaune",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "L’ABS ne fonctionne plus. Les freins marchent toujours, mais les roues peuvent se bloquer.",
+  "steps": [
+   "Roulez doucement et gardez vos distances.",
+   "Si le voyant de frein et STOP s’allument aussi : arrêtez-vous."
+  ],
+  "workshop": "Contrôle des capteurs de roue et du système ABS.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_B/2014_2019/2016_5/manual_user/om_vivaro_kta-2769_3-fr_eu_my16_ed0216_6_fr_fr_online%5B_vivaro%5D.pdf#page=96"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro B (2014-2019), cousin du Renault Trafic 3",
+  "kind": "porteur",
+  "code": "Electronic Stability Program (ESP)",
+  "aliases": [
+   "esp",
+   "antipatinage"
+  ],
+  "couleur": "jaune",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Clignotant : le système vous aide, c’est normal. Fixe en roulant : il est en panne.",
+  "steps": [
+   "Clignotant : ralentissez, la route glisse.",
+   "Fixe : roulez doucement jusqu’au garage."
+  ],
+  "workshop": "Lecture du défaut.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_B/2014_2019/2016_5/manual_user/om_vivaro_kta-2769_3-fr_eu_my16_ed0216_6_fr_fr_online%5B_vivaro%5D.pdf#page=96"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro B (2014-2019), cousin du Renault Trafic 3",
+  "kind": "porteur",
+  "code": "Température de liquide de refroidissement",
+  "aliases": [
+   "surchauffe",
+   "voyant bleu température"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Bleu : moteur froid. Rouge moteur tournant : le moteur surchauffe.",
+  "steps": [
+   "Arrêtez-vous et coupez le moteur.",
+   "Laissez refroidir longtemps avant d’ouvrir quoi que ce soit.",
+   "Moteur froid, contrôlez le niveau et complétez.",
+   "Attendez que le voyant redevienne bleu avant de repartir ; si le niveau était bon, appelez un atelier."
+  ],
+  "workshop": "Recherche de fuite, thermostat, ventilateur, pompe à eau.",
+  "safety": "N’ouvrez jamais le bouchon moteur chaud : risque de brûlure.",
+  "product": "Liquide de refroidissement conforme à la notice du véhicule",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_B/2014_2019/2016_5/manual_user/om_vivaro_kta-2769_3-fr_eu_my16_ed0216_6_fr_fr_online%5B_vivaro%5D.pdf#page=97"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro B (2014-2019), cousin du Renault Trafic 3",
+  "kind": "porteur",
+  "code": "Préchauffage",
+  "aliases": [
+   "bougies",
+   "ressort"
+  ],
+  "couleur": "jaune",
+  "rouler": "oui",
+  "meaning": "Le moteur diesel se prépare à démarrer par temps froid.",
+  "steps": [
+   "Attendez que le voyant s’éteigne, puis démarrez."
+  ],
+  "workshop": "Contrôle du préchauffage si le démarrage reste difficile à froid.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_B/2014_2019/2016_5/manual_user/om_vivaro_kta-2769_3-fr_eu_my16_ed0216_6_fr_fr_online%5B_vivaro%5D.pdf#page=97"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro B (2014-2019), cousin du Renault Trafic 3",
+  "kind": "porteur",
+  "code": "AdBlue",
+  "aliases": [
+   "urée",
+   "démarrage bloqué",
+   "0 km"
+  ],
+  "couleur": "jaune",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Seul : niveau d’AdBlue bas. Avec le voyant d’entretien : panne du système. Dans les deux cas, le démarrage peut finir par être bloqué.",
+  "steps": [
+   "Voyant seul : faites le plein d’AdBlue rapidement, sans mélange ni additif.",
+   "Mettez au moins 10 litres si le démarrage est déjà bloqué, et jamais de petits appoints de moins de 5 litres : le véhicule pourrait ne pas les voir.",
+   "Par grand froid, garez-vous à un endroit plus chaud si l’appoint n’est pas reconnu.",
+   "Avec le voyant d’entretien : garage sans attendre."
+  ],
+  "workshop": "Diagnostic du système antipollution.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_B/2014_2019/2016_5/manual_user/om_vivaro_kta-2769_3-fr_eu_my16_ed0216_6_fr_fr_online%5B_vivaro%5D.pdf#page=97"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro B (2014-2019), cousin du Renault Trafic 3",
+  "kind": "porteur",
+  "code": "AdBlue : autonomie 1100 km avant blocage",
+  "aliases": [
+   "0 km",
+   "blocage redémarrage",
+   "1100 km"
+  ],
+  "couleur": "jaune",
+  "rouler": "oui",
+  "meaning": "Première alerte à 1 100 km, puis rappel tous les 100 km. À 0 km, le moteur ne redémarrera plus une fois coupé. C’est une obligation légale.",
+  "steps": [
+   "Faites le plein d’AdBlue dès le premier message.",
+   "À 0 km : ne coupez pas le moteur avant d’être à un endroit où vous pouvez ajouter 10 litres."
+  ],
+  "workshop": "Contrôle si le message reste après le plein.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_B/2014_2019/2016_5/manual_user/om_vivaro_kta-2769_3-fr_eu_my16_ed0216_6_fr_fr_online%5B_vivaro%5D.pdf#page=138"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro B (2014-2019), cousin du Renault Trafic 3",
+  "kind": "porteur",
+  "code": "Surveillance de la pression des pneus",
+  "aliases": [
+   "tpms",
+   "pneu"
+  ],
+  "couleur": "jaune",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Fixe : un pneu perd de l’air. Clignotant puis fixe : le système est en panne, ou une roue n’a pas de capteur (roue de secours).",
+  "steps": [
+   "Fixe : arrêtez-vous et contrôlez les pneus.",
+   "Remettez la pression indiquée pour votre charge.",
+   "Clignotant : contrôlez quand même les pressions à la main, puis garage."
+  ],
+  "workshop": "Contrôle des capteurs de roue.",
+  "safety": "",
+  "product": "Compresseur 12 V avec manomètre, pour pneus de camping-car",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_B/2014_2019/2016_5/manual_user/om_vivaro_kta-2769_3-fr_eu_my16_ed0216_6_fr_fr_online%5B_vivaro%5D.pdf#page=98"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro B (2014-2019), cousin du Renault Trafic 3",
+  "kind": "porteur",
+  "code": "Pression d’huile moteur",
+  "aliases": [
+   "huile",
+   "burette"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Le moteur n’est plus graissé : il peut se détruire et bloquer les roues.",
+  "steps": [
+   "Mettez au point mort, garez-vous vite et coupez le contact.",
+   "Contrôlez le niveau d’huile sur sol plat.",
+   "Ne redémarrez pas : appelez l’assistance."
+  ],
+  "workshop": "Mesure de la pression d’huile, recherche de fuite.",
+  "safety": "",
+  "product": "Huile moteur de la norme indiquée dans la notice du véhicule, en bidon d’appoint",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_B/2014_2019/2016_5/manual_user/om_vivaro_kta-2769_3-fr_eu_my16_ed0216_6_fr_fr_online%5B_vivaro%5D.pdf#page=98"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro B (2014-2019), cousin du Renault Trafic 3",
+  "kind": "porteur",
+  "code": "Rétracteurs de ceinture et airbags",
+  "aliases": [
+   "airbag"
+  ],
+  "couleur": "jaune",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Les airbags ou les ceintures peuvent ne pas fonctionner en cas d’accident.",
+  "steps": [
+   "Faites réparer tout de suite.",
+   "Ne touchez pas aux prises sous les sièges."
+  ],
+  "workshop": "Réservé à l’atelier.",
+  "safety": "Système d’airbag : ne démontez rien, ne branchez rien.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_B/2014_2019/2016_5/manual_user/om_vivaro_kta-2769_3-fr_eu_my16_ed0216_6_fr_fr_online%5B_vivaro%5D.pdf#page=94"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro B (2014-2019), cousin du Renault Trafic 3",
+  "kind": "porteur",
+  "code": "Clignotant qui bat trop vite",
+  "aliases": [
+   "clignotant rapide",
+   "ampoule grillée"
+  ],
+  "couleur": "vert",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Une ampoule de clignotant ou son fusible est grillé.",
+  "steps": [
+   "Allumez les feux de détresse et faites le tour du véhicule.",
+   "Remplacez l’ampoule grillée, puis contrôlez le fusible."
+  ],
+  "workshop": "Contrôle du porte-ampoule et du câblage.",
+  "safety": "",
+  "product": "Coffret d’ampoules et de fusibles de rechange pour votre véhicule",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_B/2014_2019/2016_5/manual_user/om_vivaro_kta-2769_3-fr_eu_my16_ed0216_6_fr_fr_online%5B_vivaro%5D.pdf#page=94"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro B (2014-2019), cousin du Renault Trafic 3",
+  "kind": "porteur",
+  "code": "VÉRIFIER INJECTION",
+  "aliases": [
+   "injection",
+   "check injection"
+  ],
+  "couleur": "jaune",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Défaut du système d’injection, affiché avec le voyant d’entretien.",
+  "steps": [
+   "Roulez doucement jusqu’au garage.",
+   "Effacer le message avec le bouton de l’essuie-glace ne répare rien : le défaut reste en mémoire."
+  ],
+  "workshop": "Lecture du défaut à la prise diagnostic.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_B/2014_2019/2016_5/manual_user/om_vivaro_kta-2769_3-fr_eu_my16_ed0216_6_fr_fr_online%5B_vivaro%5D.pdf#page=101"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro B (2014-2019), cousin du Renault Trafic 3",
+  "kind": "porteur",
+  "code": "DÉFAILLANCE DE CHARGE DE BATTERIE",
+  "aliases": [
+   "charge batterie"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "La batterie n’est plus rechargée. Le message disparaît seul quand la cause est réparée.",
+  "steps": [
+   "Arrêtez-vous et coupez le moteur.",
+   "Appelez l’assistance."
+  ],
+  "workshop": "Contrôle de l’alternateur, de la courroie et de la batterie.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_B/2014_2019/2016_5/manual_user/om_vivaro_kta-2769_3-fr_eu_my16_ed0216_6_fr_fr_online%5B_vivaro%5D.pdf#page=101"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Movano",
+  "models": "Movano C (depuis 2021), cousin du Fiat Ducato série 8",
+  "kind": "porteur",
+  "code": "Prochain entretien (point d’exclamation)",
+  "aliases": [
+   "avertissement général"
+  ],
+  "couleur": "jaune",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Seul : petit défaut. Avec un message à l’écran : défaut important.",
+  "steps": [
+   "Lisez le message affiché.",
+   "Avec un message : prenez rendez-vous tout de suite."
+  ],
+  "workshop": "Lecture du défaut à la prise diagnostic.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Movano_C/2021_2026/2023_02/manual_user/ID-OMVCOLSE2302-fr_6_online.pdf#page=60"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Movano",
+  "models": "Movano C (depuis 2021), cousin du Fiat Ducato série 8",
+  "kind": "porteur",
+  "code": "Système de charge",
+  "aliases": [
+   "batterie",
+   "alternateur"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "La batterie du moteur n’est plus rechargée ; direction, freins et refroidissement peuvent être touchés.",
+  "steps": [
+   "Arrêtez-vous et coupez le moteur.",
+   "Appelez l’assistance."
+  ],
+  "workshop": "Courroie, alternateur, batterie.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Movano_C/2021_2026/2023_02/manual_user/ID-OMVCOLSE2302-fr_6_online.pdf#page=60"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Movano",
+  "models": "Movano C (depuis 2021), cousin du Fiat Ducato série 8",
+  "kind": "porteur",
+  "code": "Témoin de dysfonctionnement (moteur)",
+  "aliases": [
+   "voyant moteur"
+  ],
+  "couleur": "jaune",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Défaut du système d’antipollution.",
+  "steps": [
+   "Arrêtez le véhicule dès que possible et lisez le message.",
+   "Faites réparer sans attendre : un compte à rebours avant blocage peut commencer."
+  ],
+  "workshop": "Lecture des codes, réparation.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Movano_C/2021_2026/2023_02/manual_user/ID-OMVCOLSE2302-fr_6_online.pdf#page=60"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Movano",
+  "models": "Movano C (depuis 2021), cousin du Fiat Ducato série 8",
+  "kind": "porteur",
+  "code": "Système de freinage",
+  "aliases": [
+   "frein"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Liquide de frein trop bas. Avec le voyant ABS : panne du freinage.",
+  "steps": [
+   "Arrêtez-vous et ne repartez pas.",
+   "Appelez l’assistance."
+  ],
+  "workshop": "Contrôle complet des freins.",
+  "safety": "Freins : ne démontez rien.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Movano_C/2021_2026/2023_02/manual_user/ID-OMVCOLSE2302-fr_6_online.pdf#page=61"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Movano",
+  "models": "Movano C (depuis 2021), cousin du Fiat Ducato série 8",
+  "kind": "porteur",
+  "code": "Usure des garnitures de frein",
+  "aliases": [
+   "plaquettes"
+  ],
+  "couleur": "jaune",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Les plaquettes de frein avant sont usées.",
+  "steps": [
+   "Roulez doucement et prenez rendez-vous cette semaine."
+  ],
+  "workshop": "Remplacement des plaquettes, contrôle des disques.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Movano_C/2021_2026/2023_02/manual_user/ID-OMVCOLSE2302-fr_6_online.pdf#page=61"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Movano",
+  "models": "Movano C (depuis 2021), cousin du Fiat Ducato série 8",
+  "kind": "porteur",
+  "code": "Suspension pneumatique",
+  "aliases": [
+   "coussins d’air"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "La suspension pneumatique d’origine est en panne.",
+  "steps": [
+   "Contrôlez que le véhicule n’est pas affaissé d’un côté.",
+   "Roulez doucement jusqu’au garage."
+  ],
+  "workshop": "Recherche de fuite, compresseur, capteur de hauteur.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Movano_C/2021_2026/2023_02/manual_user/ID-OMVCOLSE2302-fr_6_online.pdf#page=61"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Movano",
+  "models": "Movano C (depuis 2021), cousin du Fiat Ducato série 8",
+  "kind": "porteur",
+  "code": "Direction assistée",
+  "aliases": [
+   "volant dur"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "L’aide à la direction est en panne : le volant devient dur.",
+  "steps": [
+   "Roulez doucement, à vitesse modérée.",
+   "Allez directement au garage."
+  ],
+  "workshop": "Contrôle de la direction assistée.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Movano_C/2021_2026/2023_02/manual_user/ID-OMVCOLSE2302-fr_6_online.pdf#page=61"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Movano",
+  "models": "Movano C (depuis 2021), cousin du Fiat Ducato série 8",
+  "kind": "porteur",
+  "code": "Électronique de stabilité (ESC)",
+  "aliases": [
+   "esp",
+   "esc"
+  ],
+  "couleur": "jaune",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Clignotant : le système travaille, c’est normal. Fixe : il est en panne.",
+  "steps": [
+   "Fixe : roulez doucement et faites contrôler."
+  ],
+  "workshop": "Lecture du défaut.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Movano_C/2021_2026/2023_02/manual_user/ID-OMVCOLSE2302-fr_6_online.pdf#page=62"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Movano",
+  "models": "Movano C (depuis 2021), cousin du Fiat Ducato série 8",
+  "kind": "porteur",
+  "code": "Température de liquide de refroidissement",
+  "aliases": [
+   "surchauffe"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Le moteur surchauffe.",
+  "steps": [
+   "Arrêtez-vous et coupez le moteur.",
+   "Attendez qu’il refroidisse, puis contrôlez le niveau.",
+   "Niveau bon mais voyant allumé : ne repartez pas."
+  ],
+  "workshop": "Fuite, thermostat, ventilateur, pompe à eau.",
+  "safety": "N’ouvrez pas le bouchon moteur chaud.",
+  "product": "Liquide de refroidissement conforme à la notice du véhicule",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Movano_C/2021_2026/2023_02/manual_user/ID-OMVCOLSE2302-fr_6_online.pdf#page=62"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Movano",
+  "models": "Movano C (depuis 2021), cousin du Fiat Ducato série 8",
+  "kind": "porteur",
+  "code": "Filtre à particules",
+  "aliases": [
+   "fap",
+   "régénération"
+  ],
+  "couleur": "jaune",
+  "rouler": "oui",
+  "meaning": "Le filtre se nettoie : il faut laisser le nettoyage aller au bout.",
+  "steps": [
+   "Roulez à plus de 60 km/h, moteur vers 2 000 tours, jusqu’à l’extinction du voyant : 15 minutes au plus.",
+   "Ne coupez pas le moteur pendant ce temps.",
+   "N’essayez pas de finir le nettoyage à l’arrêt.",
+   "Si le voyant et le message restent : garage."
+  ],
+  "workshop": "Nettoyage forcé, contrôle du capteur de pression.",
+  "safety": "",
+  "product": "Additif de nettoyage pour filtre à particules diesel",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Movano_C/2021_2026/2023_02/manual_user/ID-OMVCOLSE2302-fr_6_online.pdf#page=102"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Movano",
+  "models": "Movano C (depuis 2021), cousin du Fiat Ducato série 8",
+  "kind": "porteur",
+  "code": "AdBlue : 2400 km puis 600 km",
+  "aliases": [
+   "urée",
+   "adblue"
+  ],
+  "couleur": "jaune",
+  "rouler": "oui",
+  "meaning": "À 2 400 km d’autonomie, premier message. Dès 600 km, le rappel revient tous les 50 km. Réservoir vide : le moteur ne redémarre plus.",
+  "steps": [
+   "Faites le plein d’AdBlue dès le premier message.",
+   "Si le démarrage est bloqué, remplissez complètement le réservoir."
+  ],
+  "workshop": "Contrôle si le message reste après le plein.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Movano_C/2021_2026/2023_02/manual_user/ID-OMVCOLSE2302-fr_6_online.pdf#page=103"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Movano",
+  "models": "Movano C (depuis 2021), cousin du Fiat Ducato série 8",
+  "kind": "porteur",
+  "code": "Défaut d’antipollution avec compte à rebours",
+  "aliases": [
+   "compte à rebours",
+   "blocage démarrage"
+  ],
+  "couleur": "jaune",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Première alerte : vous roulez sans limite et le message peut disparaître seul au trajet suivant. S’il est confirmé, il revient toutes les 30 secondes avec les kilomètres restants, puis le démarrage est bloqué.",
+  "steps": [
+   "Contrôlez le niveau d’AdBlue.",
+   "Prenez rendez-vous dès que les kilomètres restants s’affichent.",
+   "Ne comptez pas sur un effacement du code : le blocage est une obligation légale."
+  ],
+  "workshop": "Diagnostic du système AdBlue et des capteurs.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Movano_C/2021_2026/2023_02/manual_user/ID-OMVCOLSE2302-fr_6_online.pdf#page=104"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Movano",
+  "models": "Movano C (depuis 2021), cousin du Fiat Ducato série 8",
+  "kind": "porteur",
+  "code": "Pression des pneus",
+  "aliases": [
+   "tpms"
+  ],
+  "couleur": "jaune",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Un pneu perd de l’air. Avec le point d’exclamation : un capteur est en panne.",
+  "steps": [
+   "Arrêtez-vous et contrôlez les pressions.",
+   "Regonflez à la valeur prévue pour votre charge."
+  ],
+  "workshop": "Réparation du pneu ou remplacement du capteur.",
+  "safety": "",
+  "product": "Compresseur 12 V avec manomètre, pour pneus de camping-car",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Movano_C/2021_2026/2023_02/manual_user/ID-OMVCOLSE2302-fr_6_online.pdf#page=63"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Movano",
+  "models": "Movano C (depuis 2021), cousin du Fiat Ducato série 8",
+  "kind": "porteur",
+  "code": "Pression d’huile moteur",
+  "aliases": [
+   "huile",
+   "vidange"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Rouge fixe : le moteur n’est plus graissé. Clignotant : l’huile est usée et il faut faire la vidange au plus vite.",
+  "steps": [
+   "Rouge fixe : arrêtez-vous, coupez le moteur, contrôlez le niveau, faites remorquer.",
+   "Clignotant : prenez rendez-vous pour une vidange."
+  ],
+  "workshop": "Mesure de pression, ou vidange avec remise à zéro.",
+  "safety": "",
+  "product": "Huile moteur de la norme indiquée dans la notice du véhicule, en bidon d’appoint",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Movano_C/2021_2026/2023_02/manual_user/ID-OMVCOLSE2302-fr_6_online.pdf#page=63"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Movano",
+  "models": "Movano C (depuis 2021), cousin du Fiat Ducato série 8",
+  "kind": "porteur",
+  "code": "Purge du filtre à carburant (eau dans le gazole)",
+  "aliases": [
+   "eau dans le gazole"
+  ],
+  "couleur": "jaune",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le filtre à gazole contient de l’eau : les injecteurs peuvent être abîmés.",
+  "steps": [
+   "Roulez le moins possible.",
+   "Faites purger ou remplacer le filtre au garage.",
+   "Notez la station de votre dernier plein."
+  ],
+  "workshop": "Purge ou remplacement du filtre à gazole.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Movano_C/2021_2026/2023_02/manual_user/ID-OMVCOLSE2302-fr_6_online.pdf#page=63"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Movano",
+  "models": "Movano C (depuis 2021), cousin du Fiat Ducato série 8",
+  "kind": "porteur",
+  "code": "Blocage de démarrage (clé)",
+  "aliases": [
+   "antidémarrage",
+   "clé non reconnue",
+   "code"
+  ],
+  "couleur": "jaune",
+  "rouler": "oui",
+  "meaning": "La clé n’est pas reconnue. S’il reste allumé une dizaine de secondes au contact : l’alarme s’est déclenchée pendant votre absence.",
+  "steps": [
+   "Essayez avec la deuxième clé.",
+   "Écartez les autres clés et badges du contact.",
+   "Faites contrôler la clé défectueuse."
+  ],
+  "workshop": "Contrôle de la clé et de l’antidémarrage.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Movano_C/2021_2026/2023_02/manual_user/ID-OMVCOLSE2302-fr_6_online.pdf#page=64"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro C et Zafira Life (depuis 2019)",
+  "kind": "porteur",
+  "code": "STOP",
+  "aliases": [
+   "voyant stop"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Panne grave, signalée avec un autre voyant, un bip et un message.",
+  "steps": [
+   "Arrêtez-vous tout de suite et coupez le moteur.",
+   "Appelez l’assistance."
+  ],
+  "workshop": "Selon le voyant associé.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_C/2020_2025/2022_04/manual_user/ID-OVICOLSE2204-fr_9_online.pdf#page=124"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro C et Zafira Life (depuis 2019)",
+  "kind": "porteur",
+  "code": "Contrôle du système (moteur + STOP)",
+  "aliases": [
+   "panne moteur"
+  ],
+  "couleur": "jaune",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Une panne majeure du moteur a été détectée.",
+  "steps": [
+   "Coupez le moteur dès que possible.",
+   "Appelez l’assistance."
+  ],
+  "workshop": "Diagnostic du moteur.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_C/2020_2025/2022_04/manual_user/ID-OVICOLSE2204-fr_9_online.pdf#page=124"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro C et Zafira Life (depuis 2019)",
+  "kind": "porteur",
+  "code": "SERVICE",
+  "aliases": [
+   "service",
+   "clé"
+  ],
+  "couleur": "jaune",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Un défaut est à lire à l’écran.",
+  "steps": [
+   "Lisez le message affiché.",
+   "Prenez rendez-vous rapidement."
+  ],
+  "workshop": "Lecture du défaut.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_C/2020_2025/2022_04/manual_user/ID-OVICOLSE2204-fr_9_online.pdf#page=124"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro C et Zafira Life (depuis 2019)",
+  "kind": "porteur",
+  "code": "Niveau d’huile (clignotant ou message)",
+  "aliases": [
+   "huile"
+  ],
+  "couleur": "à l’écran",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le niveau d’huile est bas, ou la mesure est en panne.",
+  "steps": [
+   "Garez-vous à plat, moteur arrêté.",
+   "Contrôlez avec la jauge et complétez si besoin.",
+   "Si la jauge est bonne : la mesure électronique est à contrôler."
+  ],
+  "workshop": "Contrôle du capteur, recherche d’une consommation d’huile.",
+  "safety": "",
+  "product": "Huile moteur de la norme indiquée dans la notice du véhicule, en bidon d’appoint",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_C/2020_2025/2022_04/manual_user/ID-OVICOLSE2204-fr_9_online.pdf#page=121"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro C et Zafira Life (depuis 2019)",
+  "kind": "porteur",
+  "code": "Entretien dans moins de 3 000 km",
+  "aliases": [
+   "vidange",
+   "entretien"
+  ],
+  "couleur": "à l’écran",
+  "rouler": "oui",
+  "meaning": "Rappel d’entretien. Il clignote à moins de 1 000 km, puis reste allumé quand la date est dépassée.",
+  "steps": [
+   "Prenez rendez-vous pour la vidange.",
+   "Demandez au garage de remettre le compteur à zéro."
+  ],
+  "workshop": "Entretien et remise à zéro.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_C/2020_2025/2022_04/manual_user/ID-OVICOLSE2204-fr_9_online.pdf#page=121"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro C et Zafira Life (depuis 2019)",
+  "kind": "porteur",
+  "code": "Frein de stationnement électrique",
+  "aliases": [
+   "frein à main"
+  ],
+  "couleur": "rouge ou jaune",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Rouge fixe : il est serré. Rouge clignotant : il ne se serre ou ne se desserre pas bien. Jaune : il est en panne.",
+  "steps": [
+   "Rouge clignotant : calez les roues et ne quittez pas le véhicule en pente.",
+   "Faites réparer sans attendre."
+  ],
+  "workshop": "Contrôle du frein électrique.",
+  "safety": "Freins : ne démontez rien.",
+  "product": "Cales de roue homologuées pour camping-car",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_C/2020_2025/2022_04/manual_user/ID-OVICOLSE2204-fr_9_online.pdf#page=125"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro C et Zafira Life (depuis 2019)",
+  "kind": "porteur",
+  "code": "Filtre d’échappement",
+  "aliases": [
+   "fap",
+   "additif"
+  ],
+  "couleur": "jaune",
+  "rouler": "oui",
+  "meaning": "Temporaire : le filtre commence à se boucher. Permanent : le niveau d’additif du filtre est bas.",
+  "steps": [
+   "Roulez à 60 km/h au moins jusqu’à l’extinction du voyant.",
+   "S’il reste allumé : garage, pour l’additif du filtre."
+  ],
+  "workshop": "Remplissage de l’additif, nettoyage du filtre.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_C/2020_2025/2022_04/manual_user/ID-OVICOLSE2204-fr_9_online.pdf#page=126"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro C et Zafira Life (depuis 2019)",
+  "kind": "porteur",
+  "code": "Faire l’appoint d’additif d’émissions : démarrage empêché dans 2400 km",
+  "aliases": [
+   "adblue",
+   "2400 km"
+  ],
+  "couleur": "jaune",
+  "rouler": "oui",
+  "meaning": "Il reste 2 400 km d’AdBlue. Alerte tous les 100 km sous 800 km, tous les 10 km sous 100 km.",
+  "steps": [
+   "Faites le plein d’AdBlue tranquillement dès ce premier message."
+  ],
+  "workshop": "Contrôle si le message reste après le plein.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_C/2020_2025/2022_04/manual_user/ID-OVICOLSE2204-fr_9_online.pdf#page=184"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro C et Zafira Life (depuis 2019)",
+  "kind": "porteur",
+  "code": "Faire l’appoint d’additif d’émissions : Démarrage empêché",
+  "aliases": [
+   "démarrage empêché",
+   "adblue vide"
+  ],
+  "couleur": "jaune clignotant",
+  "rouler": "oui",
+  "meaning": "Le réservoir d’AdBlue est vide : le moteur ne redémarre plus. C’est une obligation légale.",
+  "steps": [
+   "Ajoutez au moins 5 litres d’AdBlue.",
+   "Attendez un peu, mettez le contact, puis démarrez."
+  ],
+  "workshop": "Contrôle si le démarrage reste bloqué.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_C/2020_2025/2022_04/manual_user/ID-OVICOLSE2204-fr_9_online.pdf#page=185"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro C et Zafira Life (depuis 2019)",
+  "kind": "porteur",
+  "code": "Défaillance d’émissions",
+  "aliases": [
+   "antipollution"
+  ],
+  "couleur": "jaune",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Défaut de l’antipollution. La première fois, il peut disparaître seul au trajet suivant.",
+  "steps": [
+   "Contrôlez le niveau d’AdBlue.",
+   "Si le message revient, prenez rendez-vous."
+  ],
+  "workshop": "Lecture des codes, contrôle du système AdBlue.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_C/2020_2025/2022_04/manual_user/ID-OVICOLSE2204-fr_9_online.pdf#page=185"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro C et Zafira Life (depuis 2019)",
+  "kind": "porteur",
+  "code": "Défaillance d’émissions : démarrage empêché dans 1100 km",
+  "aliases": [
+   "uréa",
+   "1100 km",
+   "compte à rebours"
+  ],
+  "couleur": "jaune",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "La panne d’antipollution est confirmée : il vous reste 1 100 km avant que le moteur refuse de redémarrer.",
+  "steps": [
+   "Prenez rendez-vous tout de suite au garage.",
+   "Notez les kilomètres restants.",
+   "Demandez la prise en charge prévue par la marque pour les pannes d’AdBlue."
+  ],
+  "workshop": "Réservoir, pompe, injecteur ou capteurs d’AdBlue.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_C/2020_2025/2022_04/manual_user/ID-OVICOLSE2204-fr_9_online.pdf#page=185"
+ },
+ {
+  "brand": "Opel",
+  "appliance": "Tableau de bord Vivaro",
+  "models": "Vivaro C et Zafira Life (depuis 2019)",
+  "kind": "porteur",
+  "code": "Panne sèche : purger le gazole",
+  "aliases": [
+   "panne sèche",
+   "plus de gazole"
+  ],
+  "couleur": "sans voyant",
+  "rouler": "oui",
+  "meaning": "Après une panne sèche, il y a de l’air dans le circuit de gazole : le moteur ne repart pas tout seul.",
+  "steps": [
+   "Remettez au moins 5 litres de gazole.",
+   "Mettez le contact, attendez 1 minute, puis coupez (l’attente change selon le moteur : voir la notice).",
+   "Essayez de démarrer ; recommencez si besoin."
+  ],
+  "workshop": "Purge par l’atelier si le moteur ne repart pas.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://public-servicebox.opel.com/OVddb/OV/fr_FR/Vivaro_C/2020_2025/2022_04/manual_user/ID-OVICOLSE2204-fr_9_online.pdf#page=265"
  }
 ]

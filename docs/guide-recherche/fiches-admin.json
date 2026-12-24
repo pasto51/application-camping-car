@@ -1,0 +1,4929 @@
+[
+ {
+  "id": "permis-b-35",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "J'ai le permis B, quel camping-car puis-je conduire ?",
+  "mots": [
+   "permis b",
+   "3,5 tonnes",
+   "3500 kg",
+   "quel permis camping-car",
+   "case F2",
+   "PTAC",
+   "poids lourd"
+  ],
+  "reponse": "Avec le permis B, vous conduisez tout camping-car dont le PTAC (le poids maximal chargé) ne dépasse pas 3 500 kg, avec 9 places au plus. C'est le chiffre écrit sur la carte grise qui compte, pas la taille du véhicule.",
+  "verifier": [
+   {
+    "quoi": "Le PTAC de la carte grise",
+    "comment": "Lisez la case F.2 du certificat d'immatriculation.",
+    "si": "3 500 ou moins : le permis B suffit. Plus de 3 500 : il faut le permis C1, sauf si votre permis B date d'avant le 20 janvier 1975."
+   },
+   {
+    "quoi": "Le nombre de places",
+    "comment": "Lisez la case S.1.",
+    "si": "Jusqu'à 9 places conducteur compris, le permis B convient."
+   },
+   {
+    "quoi": "La remorque",
+    "comment": "Lisez le PTAC de la remorque (case F.2 de sa carte grise ou sa plaque).",
+    "si": "750 kg ou moins : permis B. Plus de 750 kg : le permis B suffit encore si les deux PTAC additionnés ne dépassent pas 3 500 kg. Entre 3 500 et 4 250 kg à deux : formation B96. Au-delà : permis BE."
+   },
+   {
+    "quoi": "La validité du permis",
+    "comment": "Regardez la date de fin sur la carte et les éventuels codes au dos.",
+    "si": "Permis expiré ou codes non respectés : l'assurance peut refuser de couvrir vos propres dégâts."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Formation B96 (7 heures, sans examen)",
+    "pour": "Tirer une remorque lourde quand l'ensemble fait de 3 500 à 4 250 kg",
+    "plus": "Une seule journée, pas d'épreuve",
+    "moins": "Il faut ensuite faire ajouter la mention sur le permis",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Permis BE",
+    "pour": "Ensemble de plus de 4 250 kg avec un camping-car de 3,5 t au plus",
+    "plus": "Couvre presque toutes les remorques de loisirs",
+    "moins": "Examen à passer",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Permis C1",
+    "pour": "Camping-car de plus de 3,5 t",
+    "plus": "Ouvre l'accès aux gros intégraux jusqu'à 7,5 t",
+    "moins": "Examen et visite médicale",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Permis B : 3 500 kg de PTAC et 9 places au maximum (Service-Public.fr, 09/03/2026)",
+   "Remorque : 750 kg sans condition avec le permis B"
+  ],
+  "attention": "Le camping-car peut être sous 3 500 kg sur le papier et au-dessus sur la balance une fois chargé : le permis reste bon, mais vous êtes en surcharge et verbalisable.",
+  "astuce": "Avant d'acheter, demandez une photo de la carte grise : la case F.2 règle la question du permis en deux secondes.",
+  "voir": [
+   "permis-c1",
+   "permis-425",
+   "permis-b-avant-1975",
+   "peser-camping-car",
+   "permis-remorque"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2827",
+    "titre": "Service-Public.fr — Permis B (page vérifiée le 09/03/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2845",
+    "titre": "Service-Public.fr — Permis BE (page vérifiée le 10/08/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "permis-remorque",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Je veux tirer une remorque ou une voiture derrière mon camping-car",
+  "mots": [
+   "remorque",
+   "tracter",
+   "porte-moto",
+   "petite voiture",
+   "B96",
+   "BE",
+   "C1E",
+   "PTRA",
+   "attelage"
+  ],
+  "reponse": "Il faut vérifier deux choses : votre permis (B, B96, BE ou C1E selon les poids) et ce que le camping-car a le droit de tirer, écrit sur sa carte grise.",
+  "verifier": [
+   {
+    "quoi": "Ce que le camping-car peut tirer",
+    "comment": "Sur la carte grise, prenez la case F.3 (poids maximal de l'ensemble roulant) et retirez la case F.2 (PTAC).",
+    "si": "Le résultat est la charge que vous pouvez tirer avec un camping-car plein. Si F.3 est égal à F.2 ou vide, ce véhicule ne peut rien tirer."
+   },
+   {
+    "quoi": "Le PTAC de la remorque",
+    "comment": "Lisez sa plaque ou sa carte grise.",
+    "si": "750 kg ou moins : le permis du camping-car suffit (B ou C1)."
+   },
+   {
+    "quoi": "La somme des deux PTAC",
+    "comment": "Additionnez F.2 du camping-car et F.2 de la remorque.",
+    "si": "Jusqu'à 3 500 kg : B. De 3 500 à 4 250 kg : B96. Au-delà : BE. Avec un camping-car de plus de 3,5 t et une remorque de plus de 750 kg : C1E, ensemble limité à 12 t."
+   },
+   {
+    "quoi": "La vitesse",
+    "comment": "Regardez si F.3 dépasse 3 500 kg.",
+    "si": "Avec une remorque et un ensemble autorisé au-dessus de 3,5 t, la vitesse est limitée à 90 km/h sur autoroute."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Formation B96",
+    "pour": "Ensemble de 3 500 à 4 250 kg",
+    "plus": "7 heures, sans examen",
+    "moins": "Mention à faire ajouter sur le permis",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Attelage posé et inscrit dans les règles",
+    "pour": "Camping-car sans attelage",
+    "plus": "Pose contrôlée, charge respectée",
+    "moins": "Le porte-à-faux arrière charge l'essieu : vérifiez le poids par essieu",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Ensemble de plus de 3,5 t avec remorque : 90 km/h sur autoroute (réponse ministérielle n° 12581, 2018)",
+   "C1E : ensemble de 12 t au plus"
+  ],
+  "attention": "Le poids posé sur la boule d'attelage compte dans le poids du camping-car et surtout dans celui de l'essieu arrière.",
+  "astuce": "",
+  "voir": [
+   "permis-b-35",
+   "peser-camping-car",
+   "vitesse-plus-35t"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2827",
+    "titre": "Service-Public.fr — Permis B et remorque (page vérifiée le 09/03/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31124",
+    "titre": "Service-Public.fr — Permis C1E (page vérifiée le 01/01/2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE12581.pdf",
+    "titre": "Assemblée nationale — réponse à la question n° 12581, vitesse des ensembles de plus de 3,5 t",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/reglementation/20984-poids-dun-camping-car",
+    "titre": "Camping-car.com — Poids d'un camping-car (13/02/2018)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "permis-b-avant-1975",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "J'ai mon permis B depuis avant 1975, ai-je droit au poids lourd ?",
+  "mots": [
+   "permis avant 1975",
+   "20 janvier 1975",
+   "code 79",
+   "B79",
+   "vieux permis",
+   "camping-car plus de 3,5 tonnes"
+  ],
+  "reponse": "Oui : un permis B délivré avant le 20 janvier 1975 permet de conduire un camping-car de plus de 3,5 tonnes. Pour rouler à l'étranger, faites inscrire le code 79 sur votre permis.",
+  "verifier": [
+   {
+    "quoi": "La date de délivrance du B",
+    "comment": "Regardez la date en face de la catégorie B sur votre permis.",
+    "si": "Avant le 20 janvier 1975 : vous avez ce droit. Après, même d'un jour : non."
+   },
+   {
+    "quoi": "L'histoire de votre permis",
+    "comment": "Demandez-vous si votre permis a été annulé ou invalidé, puis repassé, ou obtenu par échange d'un permis étranger.",
+    "si": "Dans ces cas, le droit ancien est perdu si la nouvelle date est postérieure au 20 janvier 1975."
+   },
+   {
+    "quoi": "La mention au dos",
+    "comment": "Cherchez le code 79 en face du B.",
+    "si": "Absent : cela ne bloque pas en France, mais il doit figurer sur le permis pour conduire à l'étranger."
+   }
+  ],
+  "etapes": [
+   "Créez ou ouvrez votre compte sur le site des titres sécurisés (ANTS, France Titres).",
+   "Demandez le renouvellement ou la mise à jour du permis en signalant le code 79.",
+   "Imprimez l'attestation de dépôt et gardez l'ancien permis jusqu'à l'arrivée du nouveau.",
+   "Contrôlez que le code 79 figure bien sur la nouvelle carte avant de partir à l'étranger."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Date limite : permis B délivré avant le 20 janvier 1975 (Service-Public.fr, page vérifiée le 09/03/2026)",
+   "Le permis rose à trois volets reste valable jusqu'au 19 janvier 2033"
+  ],
+  "attention": "Ce droit concerne la conduite du camping-car. Vérifiez votre vue et votre forme : aucune visite médicale n'est imposée par cette règle, mais la prudence l'est.",
+  "astuce": "Faites la demande plusieurs mois avant un grand voyage : c'est à l'étranger que l'absence du code pose problème.",
+  "voir": [
+   "permis-c1",
+   "validite-permis",
+   "vitesse-plus-35t"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2827",
+    "titre": "Service-Public.fr — Permis B (page vérifiée le 09/03/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31133",
+    "titre": "Service-Public.fr — Durée de validité du permis de conduire (page vérifiée le 02/02/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "permis-c1",
+  "theme": "admin",
+  "type": "projet",
+  "titre": "Je veux un camping-car de plus de 3,5 tonnes, comment passer le permis C1 ?",
+  "mots": [
+   "permis C1",
+   "poids lourd",
+   "7,5 tonnes",
+   "visite médicale",
+   "code 97",
+   "gros intégral",
+   "prix permis C1"
+  ],
+  "reponse": "Le permis C1 permet de conduire un camping-car de 3,5 à 7,5 tonnes. Il faut avoir 18 ans, le permis B, un avis médical favorable d'un médecin agréé, puis réussir une épreuve hors circulation et une épreuve sur route.",
+  "verifier": [
+   {
+    "quoi": "Le poids visé",
+    "comment": "Regardez la case F.2 du véhicule que vous voulez acheter.",
+    "si": "Entre 3 500 et 7 500 kg : C1. Au-dessus de 7 500 kg : il faut le permis C."
+   },
+   {
+    "quoi": "Le code de la route",
+    "comment": "Cherchez la date de votre dernier permis obtenu.",
+    "si": "Dernière catégorie obtenue depuis plus de 5 ans : le code est à repasser."
+   },
+   {
+    "quoi": "Votre santé",
+    "comment": "Prenez rendez-vous chez un médecin agréé par le préfet (pas votre médecin traitant).",
+    "si": "L'avis favorable est indispensable avant l'examen, puis à chaque renouvellement."
+   }
+  ],
+  "etapes": [
+   "Visite chez un médecin agréé avec le formulaire médical (cerfa n° 14880).",
+   "Inscription en ligne sur le site ANTS, seul ou par l'auto-école.",
+   "Code de la route si votre dernier permis a plus de 5 ans.",
+   "Formation, puis épreuve hors circulation et épreuve en circulation.",
+   "En attendant la carte, le certificat d'examen permet de conduire 4 mois, en France seulement."
+  ],
+  "solutions": [
+   {
+    "nom": "Formation C1 en auto-école poids lourd",
+    "pour": "Conduire toute l'année un véhicule de plus de 3,5 t",
+    "plus": "Droit complet, valable dans toute l'Union européenne",
+    "moins": "Visites médicales régulières à vie",
+    "budget": "environ 1 500 € en moyenne (presse spécialisée, 05/2024)",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "C1 version « camping-car seulement » (code 97)",
+    "pour": "Vous ne conduirez que votre camping-car",
+    "plus": "Formation allégée, sans la partie professionnelle",
+    "moins": "Ne permet pas de conduire un camion soumis au chronotachygraphe",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Choisir un camping-car de 3,5 t",
+    "pour": "Vous ne voulez pas repasser de permis",
+    "plus": "Rien à passer",
+    "moins": "Charge utile à vérifier de très près",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "C1 : de 3 500 à 7 500 kg, 9 places, remorque de 750 kg au plus",
+   "Visite médicale : tous les 5 ans avant 60 ans, tous les 2 ans de 60 à 76 ans, tous les ans ensuite (tableau Service-Public.fr, page du 24/02/2025)"
+  ],
+  "attention": "Dépasser la date de la visite médicale ne supprime pas le permis, mais il n'est plus valable tant que vous n'avez pas refait la visite.",
+  "astuce": "",
+  "voir": [
+   "permis-c1-visite-medicale",
+   "permis-425",
+   "vitesse-plus-35t",
+   "permis-b-avant-1975"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31121",
+    "titre": "Service-Public.fr — Permis C1 (page vérifiée le 01/01/2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1255",
+    "titre": "Service-Public.fr — Contrôle médical du permis (page vérifiée le 24/02/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/reglementation/29680-permis-c1-infos-prix-modalites-tout-savoir-sur-le-permis-de-conduire-pour-camping-cars-poids-lourds/",
+    "titre": "Camping-car.com — Permis C1 : durée, prix, code 97 (22/05/2024)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "permis-c1-visite-medicale",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Mon permis C1 arrive à la fin, que dois-je faire ?",
+  "mots": [
+   "renouveler C1",
+   "visite médicale permis",
+   "médecin agréé",
+   "permis poids lourd expiré",
+   "60 ans",
+   "76 ans"
+  ],
+  "reponse": "Le C1 se renouvelle après une visite chez un médecin agréé. La fréquence dépend de votre âge : 5 ans, puis 2 ans à partir de 60 ans, puis chaque année après 76 ans.",
+  "verifier": [
+   {
+    "quoi": "La date de fin du C1",
+    "comment": "Regardez la colonne de droite au dos de la carte, ligne C1.",
+    "si": "Date proche ou passée : prenez rendez-vous tout de suite."
+   },
+   {
+    "quoi": "Le bon médecin",
+    "comment": "Cherchez la liste des médecins agréés sur le site de votre préfecture.",
+    "si": "Votre médecin traitant ne peut pas faire cette visite."
+   }
+  ],
+  "etapes": [
+   "Remplissez la partie du formulaire médical (cerfa n° 14880) qui vous concerne.",
+   "Passez la visite chez le médecin agréé, dans votre département ou un autre.",
+   "Déposez la demande de renouvellement en ligne sur le site ANTS avec l'avis médical.",
+   "Gardez l'attestation de dépôt avec vous."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Moins de 55 ans : 5 ans ; de 55 à 60 ans : 5 ans ou jusqu'aux 60 ans ; de 60 à 76 ans : 2 ans ; après 76 ans : 1 an (Service-Public.fr, page du 24/02/2025)",
+   "Un portail en ligne d'aptitude à la conduite est en cours d'expérimentation (arrêté du 24 avril 2026)"
+  ],
+  "attention": "Rouler avec un C1 dont la date est dépassée expose à une amende et à un refus d'indemnisation de vos propres dégâts.",
+  "astuce": "Prenez rendez-vous trois mois avant l'échéance, surtout si vous partez l'hiver.",
+  "voir": [
+   "permis-c1",
+   "validite-permis"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1255",
+    "titre": "Service-Public.fr — Contrôle médical du permis de conduire (page vérifiée le 24/02/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31133",
+    "titre": "Service-Public.fr — Validité du permis (page vérifiée le 02/02/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "permis-425",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Peut-on conduire un camping-car de 4,25 tonnes avec le permis B ?",
+  "mots": [
+   "4,25 tonnes",
+   "4250 kg",
+   "réforme permis B",
+   "96.02",
+   "directive européenne permis",
+   "permis B 4t25",
+   "novembre 2027",
+   "novembre 2029"
+  ],
+  "reponse": "Pas encore : au 24 décembre 2026, le permis B reste limité à 3,5 tonnes en France. L'Europe a voté le passage à 4,25 tonnes pour les camping-cars, après une formation, mais la France a jusqu'au 26 novembre 2028 pour l'écrire dans ses lois et l'application est attendue au 26 novembre 2029.",
+  "verifier": [
+   {
+    "quoi": "Ce que dit le vendeur",
+    "comment": "S'il annonce « 4,25 tonnes avec le permis B », demandez-lui le texte français en vigueur.",
+    "si": "Il n'y en a pas à ce jour : n'achetez pas un véhicule de plus de 3,5 t en comptant dessus, sauf si vous avez le C1 ou un B d'avant 1975."
+   },
+   {
+    "quoi": "Le PTAC du véhicule",
+    "comment": "Lisez la case F.2 de la carte grise.",
+    "si": "Au-dessus de 3 500 kg : le permis B ordinaire ne suffit pas aujourd'hui."
+   },
+   {
+    "quoi": "Un châssis « lourd » vendu en 3,5 t",
+    "comment": "Demandez par écrit si le véhicule pourra repasser à 4,25 t, comment et à quel prix.",
+    "si": "Aucune procédure officielle n'est publiée : considérez cette promesse comme incertaine."
+   }
+  ],
+  "etapes": [
+   "Ce qui est décidé : camping-car de plus de 3 500 kg et jusqu'à 4 250 kg avec le permis B, ensemble avec remorque de 5 000 kg au plus.",
+   "Condition : une formation d'au moins 7 heures et/ou une épreuve, au choix de chaque pays.",
+   "Preuve : le code 96.02 ajouté sur le permis.",
+   "Calendrier européen : loi nationale au plus tard le 26 novembre 2028, application le 26 novembre 2029.",
+   "En France : une mise en place dès novembre 2027 avait été annoncée, puis abandonnée en décembre 2026 selon la presse spécialisée."
+  ],
+  "solutions": [
+   {
+    "nom": "Attendre et rester à 3,5 t",
+    "pour": "Vous n'êtes pas pressé",
+    "plus": "Rien à payer",
+    "moins": "Date encore susceptible de bouger",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Passer le permis C1 maintenant",
+    "pour": "Vous avez besoin de plus de 3,5 t avant 2029",
+    "plus": "Droit immédiat et jusqu'à 7,5 t",
+    "moins": "Examen et visites médicales",
+    "budget": "environ 1 500 € en moyenne (05/2024)",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Directive (UE) 2025/2205, article 6 : jusqu'à 4 250 kg pour les camping-cars, formation d'au moins 7 heures",
+   "L'avantage accordé en 2027 aux véhicules électriques ou au gaz de plus de 3,5 t ne vise pas les camping-cars (article 9)"
+  ],
+  "attention": "Conduire un camping-car de plus de 3,5 t avec un simple permis B est une conduite sans le bon permis : amende lourde, et l'assurance peut réclamer le remboursement des dommages.",
+  "astuce": "Refaites cette recherche avant tout achat : la règle peut avancer ou reculer. Le site Service-Public.fr fait foi.",
+  "voir": [
+   "permis-c1",
+   "permis-b-35",
+   "augmenter-ptac",
+   "surcharge-amende"
+  ],
+  "sources": [
+   {
+    "url": "https://eur-lex.europa.eu/eli/dir/2025/2205/oj/fra",
+    "titre": "Directive (UE) 2025/2205 du 22 octobre 2025 sur le permis de conduire (JO UE du 05/11/2025) — lue via publications.europa.eu, celex 32025L2205",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/reglementation/pourrons-nous-un-jour-conduire-un-camping-car-poids-lourd-avec-le-permis-b/",
+    "titre": "Camping-car.com — « Pourrons-nous un jour conduire un camping-car de plus de 3,5 t avec le permis B ? » (mise à jour du 14/12/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE14376",
+    "titre": "Assemblée nationale — réponse à la question n° 14376 (JO du 23/06/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2827",
+    "titre": "Service-Public.fr — Permis B (page vérifiée le 09/03/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "code78-boite-auto",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "J'ai passé mon permis sur boîte automatique, puis-je conduire un camping-car à boîte manuelle ?",
+  "mots": [
+   "code 78",
+   "boîte automatique",
+   "boîte manuelle",
+   "permis B78",
+   "location camping-car boite manuelle"
+  ],
+  "reponse": "Non, pas tant que le code 78 est sur votre permis. Il faut suivre une courte formation en auto-école pour le faire retirer, ou choisir un camping-car à boîte automatique.",
+  "verifier": [
+   {
+    "quoi": "Le code sur le permis",
+    "comment": "Au dos de la carte, cherchez « 78 » en face de la catégorie B.",
+    "si": "Présent : boîte automatique seulement. Absent : les deux boîtes sont permises."
+   },
+   {
+    "quoi": "Le véhicule loué ou acheté",
+    "comment": "Demandez au loueur la boîte exacte du modèle.",
+    "si": "Beaucoup de camping-cars d'occasion ont une boîte manuelle."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Formation de passage à la boîte manuelle",
+    "pour": "Vous voulez pouvoir tout conduire",
+    "plus": "Pas de nouvel examen",
+    "moins": "À suivre en auto-école, puis mise à jour du permis sur le site ANTS",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Camping-car à boîte automatique",
+    "pour": "Vous conduisez peu ou en montagne",
+    "plus": "Conduite plus reposante",
+    "moins": "Souvent plus cher et moins fréquent en occasion",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Rouler en boîte manuelle avec le code 78 est une infraction, et l'assurance peut refuser d'indemniser vos dégâts.",
+  "astuce": "",
+  "voir": [
+   "permis-b-35",
+   "louer-camping-car"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2827",
+    "titre": "Service-Public.fr — Permis B, codes et restrictions (page vérifiée le 09/03/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "validite-permis",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Mon permis est-il encore valable ?",
+  "mots": [
+   "permis rose",
+   "permis expiré",
+   "renouveler permis",
+   "2033",
+   "permis numérique",
+   "France Identité"
+  ],
+  "reponse": "Le permis format carte est valable 15 ans et se renouvelle en ligne, sans examen pour le B. L'ancien permis rose à trois volets reste valable jusqu'au 19 janvier 2033.",
+  "verifier": [
+   {
+    "quoi": "Le type de permis",
+    "comment": "Rose cartonné à trois volets, ou format carte bancaire ?",
+    "si": "Rose : valable jusqu'au 19 janvier 2033. Carte : date écrite en 4b sur le recto."
+   },
+   {
+    "quoi": "L'adresse et l'état",
+    "comment": "Vérifiez que la photo et les mentions sont lisibles.",
+    "si": "Abîmé ou illisible : demandez-en un neuf."
+   },
+   {
+    "quoi": "Le voyage prévu",
+    "comment": "Regardez si le pays demande un permis international.",
+    "si": "Hors d'Europe, il est souvent demandé en plus du permis français."
+   }
+  ],
+  "etapes": [
+   "Demandez le renouvellement sur le site ANTS (permis de conduire).",
+   "Joignez une photo-signature numérique et un justificatif de domicile.",
+   "En attendant, l'attestation de droits à conduire sécurisée est valable 4 mois, en France seulement."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Carte : 15 ans",
+   "Permis rose : jusqu'au 19 janvier 2033 (Service-Public.fr, 02/02/2026)",
+   "Le permis numérique de l'application France Identité est accepté lors des contrôles en France"
+  ],
+  "attention": "Les catégories lourdes (C1, C) ont leurs propres dates, liées à la visite médicale.",
+  "astuce": "",
+  "voir": [
+   "permis-c1-visite-medicale",
+   "papiers-controle-route"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31133",
+    "titre": "Service-Public.fr — Durée de validité du permis (page vérifiée le 02/02/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2794",
+    "titre": "Service-Public.fr — Documents à présenter lors d'un contrôle routier (page vérifiée le 02/02/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "papiers-controle-route",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Quels papiers dois-je avoir à bord ?",
+  "mots": [
+   "papiers obligatoires",
+   "contrôle gendarmerie",
+   "carte verte",
+   "vignette assurance",
+   "carte grise",
+   "amende papiers"
+  ],
+  "reponse": "En France, gardez à bord votre permis et la carte grise. La carte verte et la vignette d'assurance ne sont plus demandées depuis le 1er avril 2024, mais emportez l'attestation internationale pour l'étranger.",
+  "verifier": [
+   {
+    "quoi": "Le permis",
+    "comment": "Carte, permis rose, ou permis numérique dans l'application France Identité.",
+    "si": "En cas de perte : l'attestation de droits à conduire remplace le permis en France."
+   },
+   {
+    "quoi": "La carte grise",
+    "comment": "L'original, et celle de la remorque si elle en a une.",
+    "si": "Elle prouve aussi le contrôle technique grâce au timbre."
+   },
+   {
+    "quoi": "L'assurance",
+    "comment": "Rien à montrer en France : les forces de l'ordre consultent un fichier.",
+    "si": "À l'étranger, l'attestation internationale (l'ancienne carte verte) reste utile ou obligatoire selon le pays."
+   },
+   {
+    "quoi": "Les équipements",
+    "comment": "Un triangle et un gilet haute visibilité accessibles sans sortir.",
+    "si": "L'extincteur n'est pas imposé par la loi en France pour un camping-car, mais il est vivement conseillé."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Extincteur adapté aux véhicules de loisirs",
+    "pour": "Gaz et électricité à bord",
+    "plus": "Peut éteindre un départ de feu",
+    "moins": "À remplacer à la date indiquée",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Gilets pour tous les passagers",
+    "pour": "Panne sur autoroute",
+    "plus": "Obligatoire pour le conducteur, prudent pour tous",
+    "moins": "À ranger dans l'habitacle, pas dans la soute",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Papiers non présentés tout de suite : amende jusqu'à 38 €, avec 5 jours pour les montrer (Service-Public.fr, 02/02/2026)",
+   "Extincteur non obligatoire en France pour les camping-cars, quel que soit le poids (Camping-car.com, 25/08/2026)"
+  ],
+  "attention": "",
+  "astuce": "Gardez une photo des papiers sur votre téléphone, et l'original dans une pochette toujours au même endroit.",
+  "voir": [
+   "validite-permis",
+   "assurance-hors-europe",
+   "controle-technique"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2794",
+    "titre": "Service-Public.fr — Documents obligatoires lors d'un contrôle routier (page vérifiée le 02/02/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/reglementation/un-extincteur-bientot-obligatoire-dans-les-voitures-la-question-se-pose-aussi-pour-les-camping-cars/",
+    "titre": "Camping-car.com — Extincteur : ce que dit la loi (25/08/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "telephone-volant",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Que risque-t-on avec le téléphone tenu en main au volant ?",
+  "mots": [
+   "téléphone au volant",
+   "GPS téléphone",
+   "suspension permis téléphone",
+   "amende 135",
+   "octobre 2026"
+  ],
+  "reponse": "135 € d'amende et 3 points en moins, et depuis octobre 2026 une suspension du permis est possible sur décision du préfet. Fixez le téléphone sur un support et réglez l'itinéraire à l'arrêt.",
+  "verifier": [
+   {
+    "quoi": "Où est le téléphone",
+    "comment": "Il doit être posé dans un support, jamais dans la main.",
+    "si": "Tenu en main, même à un feu rouge, c'est une infraction."
+   },
+   {
+    "quoi": "Le guidage",
+    "comment": "Entrez l'adresse et cherchez l'aire d'étape avant de démarrer, ou laissez faire le passager.",
+    "si": "Un simple coup d'œil à une application téléphone en main suffit pour être sanctionné."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Support de téléphone solide",
+    "pour": "Guidage avec une application",
+    "plus": "Les deux mains restent libres",
+    "moins": "À fixer sans masquer la route",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "GPS spécial grand gabarit",
+    "pour": "Vous craignez les ponts bas et les rues étroites",
+    "plus": "Tient compte de la hauteur et du poids",
+    "moins": "Mises à jour des cartes à faire",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "135 € et 3 points",
+   "Suspension possible jusqu'à 6 mois, mesure étendue à toute la France au 5 octobre 2026 (Camping-car.com, 15/12/2026)"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "contester-amende"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/reglementation/telephone-au-volant-une-suspension-immediate-du-permis-desormais-applicable-a-toute-la-france/",
+    "titre": "Camping-car.com — Téléphone au volant et suspension du permis (15/12/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "vitesse-plus-35t",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Mon camping-car fait plus de 3,5 tonnes, à quelle vitesse puis-je rouler ?",
+  "mots": [
+   "vitesse poids lourd",
+   "110 autoroute",
+   "disque de vitesse",
+   "angles morts",
+   "camping-car 4 tonnes",
+   "péage classe 3"
+  ],
+  "reponse": "Au-dessus de 3,5 tonnes, un camping-car sans remorque est limité à 110 km/h sur autoroute, 100 km/h sur les routes à deux chaussées séparées et 80 km/h ailleurs. Avec une remorque, c'est 90 km/h sur autoroute.",
+  "verifier": [
+   {
+    "quoi": "Le poids officiel",
+    "comment": "Lisez la case F.2 de la carte grise (pas la balance).",
+    "si": "3 500 kg ou moins sans remorque : mêmes limites que les voitures."
+   },
+   {
+    "quoi": "Une remorque",
+    "comment": "Regardez la case F.3 du camping-car.",
+    "si": "Ensemble autorisé au-dessus de 3 500 kg : 90 km/h sur autoroute."
+   },
+   {
+    "quoi": "La longueur",
+    "comment": "Mesurez le véhicule, porte-vélos compris.",
+    "si": "Plus de 7 m : sur les routes à plus de deux voies dans le même sens, restez sur les deux voies de droite."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Disques de vitesse à l'arrière",
+    "pour": "Camping-car de plus de 3,5 t",
+    "plus": "Rappel visible, demandé pour cette catégorie",
+    "moins": "À poser bien visibles",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Autocollants « Angles morts »",
+    "pour": "Camping-car de plus de 3,5 t",
+    "plus": "Obligation des véhicules lourds en ville",
+    "moins": "À poser sur les côtés et à l'arrière",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "110 / 100 / 80 km/h au-dessus de 3,5 t (Camping-car.com)",
+   "Certaines sources, dont un assureur, indiquent encore 90 km/h : en cas de doute, la limite la plus basse vous protège"
+  ],
+  "attention": "Nous n'avons pas pu ouvrir le texte officiel (Légifrance) : faites confirmer la limite par une préfecture ou une auto-école si votre PV en dépend.",
+  "astuce": "",
+  "voir": [
+   "permis-c1",
+   "permis-remorque",
+   "contester-amende"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/reglementation/20985-regles-de-circulation-en-camping-car",
+    "titre": "Camping-car.com — Règles de circulation en camping-car (13/02/2018)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE12581.pdf",
+    "titre": "Assemblée nationale — réponse n° 12581 sur les ensembles de plus de 3,5 t",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "surcharge-amende",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Que risque-t-on en surcharge avec un camping-car ?",
+  "mots": [
+   "surcharge",
+   "trop lourd",
+   "amende poids",
+   "tolérance surcharge",
+   "immobilisation",
+   "PTAC dépassé",
+   "pesée gendarmerie"
+  ],
+  "reponse": "Dès le premier kilo au-dessus du PTAC vous êtes en infraction : 135 € par tranche de 500 kg de dépassement pour un camping-car de 3,5 t. Au-delà de 5 % (175 kg pour 3,5 t), le véhicule peut être immobilisé jusqu'à ce que vous l'ayez allégé.",
+  "verifier": [
+   {
+    "quoi": "Votre poids réel",
+    "comment": "Faites peser le camping-car prêt à partir : pleins, passagers et vélos compris.",
+    "si": "Au-dessus de la case F.2 : déchargez avant de rouler."
+   },
+   {
+    "quoi": "Le poids par essieu",
+    "comment": "Faites peser l'avant et l'arrière séparément, puis comparez à la plaque du constructeur.",
+    "si": "Un essieu trop chargé est une infraction, même si le total est bon."
+   },
+   {
+    "quoi": "L'eau embarquée",
+    "comment": "Regardez les jauges : 1 litre pèse 1 kg.",
+    "si": "Eau propre et eaux usées pleines ajoutent facilement 200 kg."
+   }
+  ],
+  "etapes": [
+   "Videz les eaux usées et la cassette avant de partir.",
+   "Roulez avec le minimum d'eau propre et remplissez à l'arrivée.",
+   "Retirez ce qui n'a pas servi au dernier voyage.",
+   "Placez les objets lourds en bas, entre les essieux.",
+   "Si cela ne suffit pas : pièces plus légères, puis étude d'une augmentation du PTAC."
+  ],
+  "solutions": [
+   {
+    "nom": "Bouteilles de gaz en composite ou aluminium",
+    "pour": "Gagner du poids sans rien perdre",
+    "plus": "Plusieurs kilos par bouteille, moins de rouille",
+    "moins": "Consigne ou achat plus cher",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Batterie lithium avec booster et chargeur compatibles",
+    "pour": "Batteries plomb lourdes et vieillissantes",
+    "plus": "Beaucoup plus légère à énergie égale",
+    "moins": "Demande un booster DC-DC et un chargeur adaptés",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Étude d'augmentation du PTAC",
+    "pour": "Le véhicule vide est déjà trop proche du maximum",
+    "plus": "Règle le problème durablement",
+    "moins": "Peut faire passer au permis C1",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Amende de 4e classe : 135 € au forfait, 90 € payée vite, 375 € si majorée",
+   "Une amende par tranche de 500 kg pour un véhicule de 3,5 t au plus ; par tranche de 1 000 kg au-dessus ; par tranche de 300 kg sur un essieu",
+   "Immobilisation possible au-delà de 5 % de dépassement (article R312-2)"
+  ],
+  "attention": "En surcharge, la distance de freinage s'allonge et les pneus chauffent : c'est une cause d'éclatement. En cas d'accident, l'assurance peut se retourner contre vous.",
+  "astuce": "La « tolérance de 5 % » dont on parle évite seulement l'immobilisation ; elle n'efface pas l'amende.",
+  "voir": [
+   "peser-camping-car",
+   "charge-utile-achat",
+   "augmenter-ptac",
+   "contester-amende"
+  ],
+  "sources": [
+   {
+    "url": "https://content.preventionbtp.fr/pdf/droit_de_la_prevention/article-r312-2-du-code-de-la-route-poids-et-dimensions-des-vehicules.pdf",
+    "titre": "Code de la route, article R312-2 (copie OPPBTP, version au 01/06/2022)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F18509",
+    "titre": "Service-Public.fr — Contester une amende forfaitaire (page vérifiée le 20/11/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/reglementation/20984-poids-dun-camping-car",
+    "titre": "Camping-car.com — Poids d'un camping-car (13/02/2018)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "peser-camping-car",
+  "theme": "admin",
+  "type": "savoir-faire",
+  "titre": "Comment savoir combien pèse vraiment mon camping-car ?",
+  "mots": [
+   "peser",
+   "pont bascule",
+   "pesée",
+   "balance camping-car",
+   "poids par essieu",
+   "déchetterie",
+   "ticket de pesée"
+  ],
+  "reponse": "Faites-le passer sur un pont-bascule : déchetterie, recycleur, coopérative agricole ou carrière. Pesez le véhicule entier, puis chaque essieu, prêt à partir en voyage.",
+  "verifier": [
+   {
+    "quoi": "Votre charge autorisée",
+    "comment": "Notez la case F.2 de la carte grise et les poids par essieu de la plaque du constructeur (souvent dans l'encadrement d'une porte ou sous le capot).",
+    "si": "Ce sont les trois chiffres à ne pas dépasser."
+   },
+   {
+    "quoi": "Votre état de chargement",
+    "comment": "Venez avec les pleins, les passagers, les vélos et les provisions.",
+    "si": "Une pesée à vide ne dit rien du départ en vacances."
+   }
+  ],
+  "etapes": [
+   "Téléphonez avant : demandez si les particuliers sont acceptés et le prix.",
+   "Pesez le véhicule entier, tout le monde à bord.",
+   "Avancez pour ne laisser que l'essieu arrière sur la balance et notez le poids.",
+   "Faites la même chose avec l'essieu avant.",
+   "Comparez : total avec la case F.2, essieux avec la plaque.",
+   "Gardez le ticket, il sert aussi pour un dossier d'homologation."
+  ],
+  "solutions": [
+   {
+    "nom": "Pont-bascule d'une entreprise ou d'une collectivité",
+    "pour": "Connaître le poids total",
+    "plus": "Précis",
+    "moins": "Certains refusent les particuliers",
+    "budget": "prix libre, parfois gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Pesée par un concessionnaire ou un centre poids lourds",
+    "pour": "Poids par essieu et conseils",
+    "plus": "Lecture expliquée",
+    "moins": "Sur rendez-vous",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Balances portables sous les roues",
+    "pour": "Vérifier souvent, sans se déplacer",
+    "plus": "Donne le poids roue par roue",
+    "moins": "Sol plat obligatoire, précision variable",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Comptez 75 kg par personne et 1 kg par litre d'eau",
+   "Pour un dossier officiel : carburant plein, eau propre pleine, bouteille de gaz pleine, personne à bord (consigne DREAL Pays de la Loire)"
+  ],
+  "attention": "",
+  "astuce": "Pesez une fois à vide et une fois en charge : la différence vous dit exactement ce que vous transportez.",
+  "voir": [
+   "surcharge-amende",
+   "charge-utile-achat",
+   "augmenter-ptac",
+   "homologuer-fourgon"
+  ],
+  "sources": [
+   {
+    "url": "https://www.pays-de-la-loire.developpement-durable.gouv.fr/IMG/pdf/document_12_-_bulletins_de_pesee.pdf",
+    "titre": "DREAL Pays de la Loire — Bulletin de pesée (modèle de dossier, 2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/reglementation/20984-poids-dun-camping-car",
+    "titre": "Camping-car.com — Poids d'un camping-car (13/02/2018)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "charge-utile-achat",
+  "theme": "admin",
+  "type": "projet",
+  "titre": "Je ne sais pas si le camping-car que je veux acheter pourra porter mes affaires",
+  "mots": [
+   "charge utile",
+   "poids à vide",
+   "masse en ordre de marche",
+   "case G",
+   "options lourdes",
+   "porte-vélos",
+   "acheter trop lourd"
+  ],
+  "reponse": "Faites la soustraction case F.2 moins case G de la carte grise : c'est la charge théorique. Les options, le store, les vélos, les passagers et l'eau viennent ensuite la manger.",
+  "verifier": [
+   {
+    "quoi": "Le chiffre théorique",
+    "comment": "Sur la carte grise : F.2 (maximum) moins G (en ordre de marche).",
+    "si": "Plus le chiffre est petit, moins vous pourrez charger : comparez-le à la liste de vos affaires avant de signer."
+   },
+   {
+    "quoi": "Ce que compte la case G",
+    "comment": "Sachez qu'elle comprend le conducteur (75 kg), le carburant, un peu d'eau et le gaz, mais pas les options posées après.",
+    "si": "Store, panneaux, attelage, antenne, climatisation : à retirer de la charge utile."
+   },
+   {
+    "quoi": "La pesée réelle",
+    "comment": "Pour une occasion, demandez un ticket de pesée récent ou pesez avant de signer.",
+    "si": "Un écart important est un argument pour négocier ou renoncer."
+   }
+  ],
+  "etapes": [
+   "Notez F.2 et G.",
+   "Ajoutez 75 kg par passager en plus du conducteur.",
+   "Ajoutez les vélos et leur support, l'auvent, les provisions, l'eau complète.",
+   "Comparez au maximum. Gardez une marge."
+  ],
+  "solutions": [
+   {
+    "nom": "Exiger le poids réel écrit sur le bon de commande",
+    "pour": "Achat neuf avec options",
+    "plus": "Vous protège en cas de litige",
+    "moins": "À demander avant la signature",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Modèle plus court ou moins équipé",
+    "pour": "Couple qui charge beaucoup",
+    "plus": "Plus de marge, conduite plus facile",
+    "moins": "Moins d'espace",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Version au PTAC supérieur",
+    "pour": "Vous avez le C1 ou un B d'avant 1975",
+    "plus": "Vraie marge de chargement",
+    "moins": "Règles des plus de 3,5 t",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Charge utile minimale fixée par la règle européenne pour un camping-car : plus de 10 × (nombre de personnes + longueur en mètres), en kilos, sans compter les passagers (glossaire DREAL)",
+   "Exemple : 4 places et 7 m donnent un minimum de 110 kg seulement"
+  ],
+  "attention": "Un camping-car homologué 4 places peut être légal vide et en surcharge dès que 4 personnes montent avec leurs bagages.",
+  "astuce": "",
+  "voir": [
+   "surcharge-amende",
+   "peser-camping-car",
+   "choisir-type",
+   "verifier-occasion"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/reglementation/20984-poids-dun-camping-car",
+    "titre": "Camping-car.com — Poids d'un camping-car (13/02/2018)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.pays-de-la-loire.developpement-durable.gouv.fr/IMG/pdf/glossaire_van_amenage-2.pdf",
+    "titre": "DREAL Pays de la Loire — Glossaire van aménagé (charge utile minimale)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "augmenter-ptac",
+  "theme": "admin",
+  "type": "projet",
+  "titre": "Puis-je faire augmenter le PTAC de mon camping-car ?",
+  "mots": [
+   "augmenter PTAC",
+   "3650 kg",
+   "3850 kg",
+   "4250 kg",
+   "retarage",
+   "détarage",
+   "suspension renforcée",
+   "nouvelle plaque"
+  ],
+  "reponse": "Oui, si le constructeur du châssis donne son accord écrit. Le véhicule passe alors une réception auprès de la DREAL et la carte grise est refaite. Attention : au-dessus de 3 500 kg, il vous faudra le permis C1 ou un permis B d'avant 1975.",
+  "verifier": [
+   {
+    "quoi": "Votre permis",
+    "comment": "Regardez votre permis avant toute dépense.",
+    "si": "Permis B d'après 1975 : au-dessus de 3 500 kg vous ne pourrez plus conduire votre propre camping-car."
+   },
+   {
+    "quoi": "Les poids par essieu",
+    "comment": "Lisez la plaque du constructeur.",
+    "si": "Si l'avant et l'arrière additionnés dépassent nettement le PTAC, une marge existe peut-être."
+   },
+   {
+    "quoi": "Un camping-car « détaré »",
+    "comment": "Demandez au concessionnaire si le modèle existe aussi avec un PTAC supérieur.",
+    "si": "Si oui, le passage est souvent une affaire de papiers."
+   }
+  ],
+  "etapes": [
+   "Faites peser le camping-car par essieu.",
+   "Demandez au concessionnaire ou à la marque du châssis une attestation de PTAC supérieur.",
+   "Faites poser les pièces exigées (suspension, pneus, jantes) s'il y en a.",
+   "Constituez le dossier de réception à titre isolé et prenez rendez-vous à la DREAL.",
+   "Demandez la nouvelle carte grise en ligne dans le mois.",
+   "Prévenez votre assureur par écrit."
+  ],
+  "solutions": [
+   {
+    "nom": "Changement de PTAC sur attestation du constructeur",
+    "pour": "Modèle déjà prévu plus lourd",
+    "plus": "Peu ou pas de pièces à changer",
+    "moins": "Dépend entièrement de la marque",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Suspension renforcée ou pneumatique homologuée",
+    "pour": "Essieu arrière trop chargé",
+    "plus": "Meilleur confort et meilleure tenue",
+    "moins": "Une suspension seule n'augmente pas le PTAC sans papiers officiels",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Alléger au lieu d'augmenter",
+    "pour": "Vous n'avez que le permis B",
+    "plus": "Aucun dossier",
+    "moins": "Demande de trier",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Nouvelle carte grise à demander dans le mois suivant la transformation",
+   "Réception à titre isolé : 86,90 € pour un camping-car d'après la fiche DREAL Pays de la Loire"
+  ],
+  "attention": "Poser des ressorts ou des coussins d'air ne donne aucun droit à charger plus tant que la carte grise n'est pas modifiée.",
+  "astuce": "",
+  "voir": [
+   "surcharge-amende",
+   "permis-425",
+   "permis-c1",
+   "peser-camping-car"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/permis-conduire-camping-car",
+    "titre": "Wikicampers — Quel permis pour un camping-car (accord constructeur et réception DREAL)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1478",
+    "titre": "Service-Public.fr — Modifier la carte grise après transformation du véhicule (page vérifiée le 10/01/2025)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "controle-technique",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Quand dois-je passer le contrôle technique du camping-car ?",
+  "mots": [
+   "contrôle technique",
+   "CT",
+   "4 ans",
+   "tous les 2 ans",
+   "date limite",
+   "prix contrôle technique",
+   "133 points"
+  ],
+  "reponse": "Le premier contrôle se fait dans les 6 mois qui précèdent les 4 ans du véhicule, puis tous les 2 ans. Personne ne vous convoque : c'est à vous de surveiller la date.",
+  "verifier": [
+   {
+    "quoi": "La date de première mise en circulation",
+    "comment": "Case B de la carte grise.",
+    "si": "Moins de 4 ans : pas encore de contrôle, même pour vendre."
+   },
+   {
+    "quoi": "La date limite actuelle",
+    "comment": "Regardez le timbre sur la carte grise ou le dernier procès-verbal.",
+    "si": "Dépassée : prenez rendez-vous tout de suite, l'amende et l'immobilisation sont possibles."
+   },
+   {
+    "quoi": "La hauteur et le poids",
+    "comment": "Donnez-les au centre en prenant rendez-vous.",
+    "si": "Tous les centres n'ont pas une porte assez haute. Plus de 3,5 t : il faut un centre équipé."
+   }
+  ],
+  "etapes": [
+   "Faites le tour des feux, clignotants, essuie-glaces, plaques et pneus.",
+   "Regardez les voyants du tableau de bord : un voyant de sécurité allumé est un défaut.",
+   "Vérifiez sur le site de la marque du châssis si un rappel est en attente.",
+   "Fermez le gaz et videz les eaux usées avant de venir.",
+   "Gardez le procès-verbal avec la carte grise."
+  ],
+  "solutions": [
+   {
+    "nom": "Pré-contrôle dans un garage",
+    "pour": "Véhicule de plus de 8 ans ou qui a peu roulé",
+    "plus": "Évite la contre-visite",
+    "moins": "Coût en plus",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Comparateur officiel des prix du contrôle technique",
+    "pour": "Choisir un centre",
+    "plus": "Gratuit, prix déclarés par les centres",
+    "moins": "Vérifiez la hauteur par téléphone",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "133 points contrôlés (Service-Public.fr, 01/01/2026)",
+   "Prix courant : 80 à 120 € pour un véhicule léger (Groupama)",
+   "Défaut de contrôle : 135 € au forfait et immobilisation possible"
+  ],
+  "attention": "Le contrôle technique ne vérifie pas votre chauffage, votre installation de gaz ni l'étanchéité de la cellule. Ils se contrôlent à part.",
+  "astuce": "",
+  "voir": [
+   "contre-visite",
+   "ct-rappel-constructeur",
+   "ct-gaz-cellule",
+   "ct-fourgon-refuse",
+   "vendre-camping-car"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2878",
+    "titre": "Service-Public.fr — Contrôle technique d'une voiture particulière (page vérifiée le 01/01/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2880",
+    "titre": "Service-Public.fr — Contrôle technique d'un camping-car (page vérifiée le 23/01/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.groupama.fr/assurance-camping-car/conseils/controle-technique/",
+    "titre": "Groupama — Le contrôle technique du camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "contre-visite",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Mon camping-car est recalé au contrôle technique",
+  "mots": [
+   "contre-visite",
+   "défaillance majeure",
+   "défaillance critique",
+   "recalé",
+   "lettre S",
+   "lettre R",
+   "2 mois"
+  ],
+  "reponse": "Regardez la lettre sur le procès-verbal. Défaut majeur (S) : vous avez 2 mois pour réparer et repasser. Défaut critique (R) : vous ne pouvez plus rouler après minuit le jour même, sauf pour aller réparer.",
+  "verifier": [
+   {
+    "quoi": "La gravité",
+    "comment": "Lisez le résultat en haut du procès-verbal.",
+    "si": "A : favorable. S : contre-visite sous 2 mois. R : véhicule dangereux, à réparer tout de suite."
+   },
+   {
+    "quoi": "La liste des défauts",
+    "comment": "Séparez ce que vous pouvez faire (ampoule, balai, plaque) de ce qui va au garage (freins, direction, pneus, pollution).",
+    "si": "Demandez un devis écrit pour chaque ligne."
+   }
+  ],
+  "etapes": [
+   "Faites réparer les défauts majeurs et critiques.",
+   "Prenez rendez-vous pour la contre-visite, dans le même centre ou dans un autre centre agréé.",
+   "Apportez le premier procès-verbal.",
+   "Gardez les factures : elles rassureront un futur acheteur."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Contre-visite dans les 2 mois",
+   "Après contre-visite réussie : validité de 2 ans à partir du premier contrôle (Service-Public.fr, 01/01/2026)",
+   "Passé 2 mois, tout le contrôle est à refaire"
+  ],
+  "attention": "Un défaut critique touche la sécurité immédiate (freins, direction, airbag dangereux). Faites déplacer le véhicule par l'assistance si vous avez un doute.",
+  "astuce": "Vous n'êtes pas obligé de faire réparer dans le garage lié au centre de contrôle.",
+  "voir": [
+   "controle-technique",
+   "ct-rappel-constructeur",
+   "vendre-camping-car"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2878",
+    "titre": "Service-Public.fr — Contrôle technique : résultats et contre-visite (page vérifiée le 01/01/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "ct-rappel-constructeur",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Mon camping-car fait-il l'objet d'un rappel du constructeur ?",
+  "mots": [
+   "rappel constructeur",
+   "airbag Takata",
+   "stop drive",
+   "fuite carburant",
+   "Ducato rappel",
+   "VIN",
+   "rappel conso"
+  ],
+  "reponse": "Tapez le numéro de série du véhicule sur le site de la marque du châssis : c'est gratuit et immédiat. Depuis 2026, un rappel grave non fait vous fait recaler au contrôle technique.",
+  "verifier": [
+   {
+    "quoi": "La marque du châssis",
+    "comment": "Regardez le volant : c'est la marque du porteur, pas celle de la cellule.",
+    "si": "Les rappels moteur, freins et airbags viennent de cette marque."
+   },
+   {
+    "quoi": "Le numéro de série",
+    "comment": "Case E de la carte grise, 17 caractères.",
+    "si": "Saisissez-le seulement sur le site officiel de la marque."
+   },
+   {
+    "quoi": "La marque de la cellule",
+    "comment": "Demandez aussi à votre concessionnaire si la cellule, le gaz ou le chauffage ont un rappel.",
+    "si": "Il y a deux constructeurs, donc deux séries de rappels possibles."
+   }
+  ],
+  "etapes": [
+   "Consultez le site de la marque du châssis et le site public RappelConso.",
+   "Prenez rendez-vous dans le réseau de la marque : la réparation est gratuite.",
+   "Vérifiez que l'atelier peut accueillir la hauteur du camping-car.",
+   "Gardez l'attestation de réparation pour le contrôle technique et la revente."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Depuis le 1er janvier 2026, le contrôle technique vérifie les rappels graves ; un rappel avec interdiction de rouler est un défaut critique (Service-Public.fr)",
+   "Décembre 2026 : rappel de fourgons récents à moteur 2,2 L servant de base à de nombreux camping-cars, pour un risque de fuite de gazole (production de décembre 2025 à août 2026 selon les marques)"
+  ],
+  "attention": "Si le rappel porte la mention « ne plus rouler », laissez le véhicule sur place et appelez la marque : elle doit organiser la suite.",
+  "astuce": "Si vous avez acheté d'occasion, faites changer l'adresse de la carte grise : le courrier de rappel part à l'adresse enregistrée.",
+  "voir": [
+   "controle-technique",
+   "contre-visite",
+   "carte-grise-adresse"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2878",
+    "titre": "Service-Public.fr — Contrôle technique et rappels graves (page vérifiée le 01/01/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/fiabilite-quatre-porteurs-stellantis-au-rappel-pour-des-risques-dincendie/",
+    "titre": "Camping-car.com — Rappel de quatre porteurs, risque d'incendie (20/12/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/30936-scandale-des-airbags-takata-les-vehicules-de-loisirs-sont-ils-concernes/",
+    "titre": "Camping-car.com — Airbags Takata et véhicules de loisirs (11/10/2025)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "ct-gaz-cellule",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Le contrôle technique vérifie-t-il le gaz et la cellule ?",
+  "mots": [
+   "contrôle gaz",
+   "vérifier gaz camping-car",
+   "contrôle technique gaz",
+   "étanchéité gaz",
+   "chauffage contrôle"
+  ],
+  "reponse": "Non : le contrôle technique regarde le véhicule (freins, direction, éclairage, pollution), pas votre circuit de gaz, votre chauffage ni l'humidité de la cellule. Faites-les contrôler à part, par un atelier spécialisé.",
+  "verifier": [
+   {
+    "quoi": "La date des tuyaux de gaz",
+    "comment": "Lisez la date imprimée sur le tuyau souple et sur le détendeur.",
+    "si": "Date dépassée ou tuyau craquelé : fermez la bouteille et faites remplacer."
+   },
+   {
+    "quoi": "Le dernier contrôle de gaz",
+    "comment": "Cherchez une attestation ou une facture.",
+    "si": "Rien depuis des années, ou véhicule acheté d'occasion : demandez un contrôle."
+   },
+   {
+    "quoi": "Le dernier contrôle d'humidité",
+    "comment": "Regardez le carnet de la cellule.",
+    "si": "Pas de tampon récent : la garantie d'étanchéité est peut-être perdue."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Contrôle d'étanchéité du circuit de gaz",
+    "pour": "Chaque année ou après un achat d'occasion",
+    "plus": "Sécurité et tranquillité",
+    "moins": "Ce n'est pas obligatoire en France, donc à demander",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Contrôle d'humidité de la cellule",
+    "pour": "Chaque année si la cellule est sous garantie",
+    "plus": "Détecte tôt une infiltration",
+    "moins": "1 à 2 heures d'immobilisation",
+    "budget": "90 à 150 € selon la presse spécialisée",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Détecteur de gaz et de monoxyde de carbone",
+    "pour": "Protection de nuit",
+    "plus": "Alerte avant le malaise",
+    "moins": "À remplacer à sa date de fin",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Odeur de gaz : fermez la bouteille, aérez, ne touchez à aucun interrupteur et sortez.",
+  "astuce": "",
+  "voir": [
+   "controle-technique",
+   "garantie-etancheite",
+   "humidite-achat",
+   "attestation-gaz"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2878",
+    "titre": "Service-Public.fr — Contrôle technique : points vérifiés (page vérifiée le 01/01/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/25355-a-quoi-sert-le-test-dhumidite-sur-un-camping-car/",
+    "titre": "Camping-car.com — À quoi sert le test d'humidité (10/03/2020)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "ct-fourgon-refuse",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Le contrôle technique refuse mon fourgon aménagé",
+  "mots": [
+   "fourgon aménagé refusé",
+   "contrôle technique VASP",
+   "carte grise pas à jour",
+   "aménagement fixe",
+   "camionnette aménagée"
+  ],
+  "reponse": "Si votre aménagement est complet et fixé (sièges et table, lits, cuisine, rangements), la carte grise doit porter « VASP caravane ». Sinon, le centre peut relever que le véhicule ne correspond plus à ses papiers.",
+  "verifier": [
+   {
+    "quoi": "Ce qui est fixé",
+    "comment": "Comptez : sièges et table, couchage, coin cuisine, rangements, tous impossibles à enlever sans outil.",
+    "si": "Les quatre à la fois : il faut la mention VASP caravane. Une partie seulement : le ministère a rappelé que la mise en conformité ne doit pas être exigée."
+   },
+   {
+    "quoi": "La carte grise",
+    "comment": "Regardez les cases J.1 (genre) et J.3 (carrosserie).",
+    "si": "CTTE ou VP avec un aménagement complet : papiers à mettre à jour."
+   },
+   {
+    "quoi": "Le gaz",
+    "comment": "Y a-t-il une installation fixe ?",
+    "si": "Avec du gaz fixe, l'attestation d'un organisme est demandée pour l'homologation."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Rendre l'aménagement amovible",
+    "pour": "Meubles simples, sans gaz fixe",
+    "plus": "Pas de dossier",
+    "moins": "Tout doit pouvoir se retirer",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Homologuer en VASP",
+    "pour": "Aménagement complet",
+    "plus": "Papiers en règle, revente et assurance facilitées",
+    "moins": "Dossier et rendez-vous à la DREAL",
+    "budget": "450 à 800 € cités en ligne",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Passer par un aménageur professionnel",
+    "pour": "Vous ne voulez pas faire le dossier",
+    "plus": "Travaux et démarches ensemble",
+    "moins": "Plus cher",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Réponse ministérielle n° 9973 du 31 juillet 2018 : seuls les véhicules ayant tous les équipements fixes doivent être VASP caravane",
+   "Dossier déposé : une attestation de dépôt de moins d'un an est acceptée au contrôle technique (Service-Public.fr, 01/01/2026)"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "homologuer-fourgon",
+   "amenagement-amovible",
+   "controle-technique"
+  ],
+  "sources": [
+   {
+    "url": "https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE9973.pdf",
+    "titre": "Assemblée nationale — réponse n° 9973 (JO du 31/07/2018)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2878",
+    "titre": "Service-Public.fr — Contrôle technique (page vérifiée le 01/01/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "homologuer-fourgon",
+  "theme": "admin",
+  "type": "projet",
+  "titre": "Comment homologuer mon fourgon aménagé en camping-car (VASP) ?",
+  "mots": [
+   "VASP",
+   "homologation",
+   "DREAL",
+   "RTI",
+   "Qualigaz",
+   "Veritas",
+   "carte grise camping-car",
+   "fourgon aménagé",
+   "dossier van"
+  ],
+  "reponse": "Vous montez un dossier de réception à titre isolé, vous faites certifier le gaz et l'aération, puis vous présentez le véhicule à la DREAL de votre région. Ensuite, vous avez un mois pour demander la nouvelle carte grise.",
+  "verifier": [
+   {
+    "quoi": "Avant de percer",
+    "comment": "Lisez la fiche de votre DREAL et demandez l'accord du constructeur pour tout ce qui touche la structure, un toit relevable ou la suspension.",
+    "si": "Un accord manquant bloque le dossier à la fin des travaux."
+   },
+   {
+    "quoi": "Les sièges",
+    "comment": "Seuls des sièges et ceintures homologués et posés dans les règles donnent des places assises en roulant.",
+    "si": "Une banquette maison ne pourra pas servir en route."
+   },
+   {
+    "quoi": "Les vitres et le chauffage",
+    "comment": "Cherchez le marquage d'homologation (lettre E dans un cercle).",
+    "si": "Sans marquage : refus probable."
+   },
+   {
+    "quoi": "Le poids",
+    "comment": "Prévoyez la pesée, réservoirs pleins.",
+    "si": "La charge restante doit dépasser le minimum réglementaire."
+   }
+  ],
+  "etapes": [
+   "Dessinez un plan coté avec le poids maximal de chaque rangement.",
+   "Réunissez carte grise, certificat de conformité ou notice descriptive du constructeur, contrôle technique valable si le véhicule a plus de 4 ans.",
+   "Gardez toutes les notices et certificats : vitres, sièges, chauffage, frigo.",
+   "Faites contrôler gaz et ventilation par un organisme agréé si vous avez aménagé vous-même.",
+   "Faites peser le véhicule, total et par essieu.",
+   "Prenez des photos des aménagements et rédigez l'attestation de travaux.",
+   "Déposez le dossier et présentez le véhicule à la DREAL.",
+   "Demandez la nouvelle carte grise sur le site ANTS dans le mois.",
+   "Prévenez l'assureur par écrit."
+  ],
+  "solutions": [
+   {
+    "nom": "Faire le dossier soi-même",
+    "pour": "Aménagement simple et bien documenté",
+    "plus": "Le moins cher",
+    "moins": "Délais et allers-retours",
+    "budget": "450 à 800 € cités en ligne, contrôle gaz compris",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Confier travaux et homologation à un aménageur",
+    "pour": "Aménagement lourd",
+    "plus": "Dossier souvent plus fluide",
+    "moins": "Plus cher",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Réception par la DREAL : 86,90 € (fiche DREAL Pays de la Loire)",
+   "Contrôle gaz et ventilation : environ 300 à 400 € d'après plusieurs sites",
+   "15 pièces dans la liste de la DREAL Pays de la Loire",
+   "1 mois pour demander la nouvelle carte grise (Service-Public.fr, 10/01/2025)"
+  ],
+  "attention": "Les raccordements de gaz et de 230 V se font faire ou contrôler par un professionnel. Une erreur se paie en vies humaines.",
+  "astuce": "Appelez la DREAL avant de commencer : chaque région a sa liste de pièces et ses délais.",
+  "voir": [
+   "attestation-gaz",
+   "amenagement-amovible",
+   "ct-fourgon-refuse",
+   "peser-camping-car",
+   "malus-camping-car"
+  ],
+  "sources": [
+   {
+    "url": "https://www.pays-de-la-loire.developpement-durable.gouv.fr/IMG/pdf/fiche_constitutive_dossier_van_amenage.pdf",
+    "titre": "DREAL Pays de la Loire — Constitution du dossier van aménagé",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1478",
+    "titre": "Service-Public.fr — Changement de caractéristiques du véhicule (page vérifiée le 10/01/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.groupama.fr/assurance-camping-car/conseils/homologation-vasp/",
+    "titre": "Groupama — Homologation VASP (22/05/2023)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE12578.pdf",
+    "titre": "Assemblée nationale — réponse n° 12578 (19/02/2019)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "attestation-gaz",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Ai-je besoin d'une attestation pour le gaz de mon fourgon ?",
+  "mots": [
+   "Qualigaz",
+   "Bureau Veritas",
+   "certificat gaz",
+   "EN 1949",
+   "EN 721",
+   "ventilation",
+   "aération fourgon"
+  ],
+  "reponse": "Oui, si vous avez aménagé vous-même un fourgon et que vous voulez la carte grise camping-car : un organisme agréé contrôle le gaz et l'aération, puis délivre un certificat à joindre au dossier.",
+  "verifier": [
+   {
+    "quoi": "Le matériel",
+    "comment": "Vérifiez que tuyaux, détendeur et appareils sont prévus pour les véhicules de loisirs et encore dans leur date.",
+    "si": "Matériel de jardin ou de cuisine domestique : refus."
+   },
+   {
+    "quoi": "Le coffre à gaz",
+    "comment": "Il doit être fermé côté habitacle et ouvert vers l'extérieur en bas.",
+    "si": "Sinon, une fuite resterait dans la cellule."
+   },
+   {
+    "quoi": "Les aérations",
+    "comment": "Repérez les grilles basses et hautes et vérifiez que rien ne les bouche.",
+    "si": "Elles sont obligatoires, même sans gaz."
+   }
+  ],
+  "etapes": [
+   "Faites réaliser ou vérifier le circuit par un atelier spécialisé.",
+   "Demandez un rendez-vous à l'organisme agréé et la liste des points contrôlés.",
+   "Présentez le véhicule terminé, bouteille en place.",
+   "Corrigez les remarques puis récupérez le certificat."
+  ],
+  "solutions": [
+   {
+    "nom": "Installation de gaz posée par un atelier",
+    "pour": "Vous n'êtes pas du métier",
+    "plus": "Certificat facilité",
+    "moins": "Coût de la pose",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Aménagement tout électrique",
+    "pour": "Vous voulez éviter le gaz",
+    "plus": "Pas de certificat gaz",
+    "moins": "Demande beaucoup de batterie, de préférence au lithium avec booster et chargeur adaptés",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Normes citées par la DREAL : EN 1949 pour le gaz, EN 721 pour la ventilation",
+   "Prix relevés en ligne : 300 à 400 €"
+  ],
+  "attention": "Ne modifiez jamais vous-même un raccord de gaz après le contrôle : le certificat ne vaudrait plus rien.",
+  "astuce": "",
+  "voir": [
+   "homologuer-fourgon",
+   "ct-gaz-cellule"
+  ],
+  "sources": [
+   {
+    "url": "https://www.pays-de-la-loire.developpement-durable.gouv.fr/IMG/pdf/fiche_constitutive_dossier_van_amenage.pdf",
+    "titre": "DREAL Pays de la Loire — Pièces du dossier (certificats EN 1949 et EN 721)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.groupama.fr/assurance-camping-car/conseils/homologation-vasp/",
+    "titre": "Groupama — Homologation VASP (22/05/2023)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "amenagement-amovible",
+  "theme": "admin",
+  "type": "projet",
+  "titre": "Je veux aménager mon fourgon sans changer la carte grise",
+  "mots": [
+   "aménagement amovible",
+   "kit van",
+   "meuble amovible",
+   "sans homologation",
+   "CTTE",
+   "van sans VASP",
+   "caisson"
+  ],
+  "reponse": "C'est possible si l'aménagement se retire facilement, sans gaz fixe et sans toucher à la structure. Il est alors considéré comme un simple chargement.",
+  "verifier": [
+   {
+    "quoi": "Le démontage",
+    "comment": "Tout doit pouvoir sortir en peu de temps avec des outils simples.",
+    "si": "Si non : le véhicule sera vu comme un camping-car à homologuer."
+   },
+   {
+    "quoi": "Le gaz",
+    "comment": "Utilisez seulement un réchaud portable, dehors ou bien aéré.",
+    "si": "Dès qu'il y a une installation de gaz fixe : homologation."
+   },
+   {
+    "quoi": "La structure",
+    "comment": "Pas de toit relevable, pas de trou pour une fenêtre sans dossier.",
+    "si": "Ces travaux demandent l'accord du constructeur."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Kit ou caisson amovible du commerce",
+    "pour": "Week-ends et essais",
+    "plus": "Se retire pour le travail et le contrôle technique",
+    "moins": "Moins de confort",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Glacière à compression 12 V portable",
+    "pour": "Pas de frigo fixe",
+    "plus": "Rien à percer",
+    "moins": "Prend de la place",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Station d'énergie portable",
+    "pour": "Lumière, téléphone, ordinateur",
+    "plus": "Aucun câblage",
+    "moins": "Capacité limitée",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Repère donné par un assureur : démontable en 2 heures au plus (Matmut, mai 2025)"
+  ],
+  "attention": "Attachez les meubles aux points d'ancrage : en freinage, un caisson libre devient un projectile. Prévenez aussi votre assureur, même pour un kit.",
+  "astuce": "",
+  "voir": [
+   "homologuer-fourgon",
+   "ct-fourgon-refuse",
+   "assurance-accessoires"
+  ],
+  "sources": [
+   {
+    "url": "https://www.matmut.fr/assurance/auto/conseils/van-fourgon-amenagement-legislation",
+    "titre": "Matmut — Vans et fourgons aménagés : faut-il l'homologation VASP ? (mai 2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE9973.pdf",
+    "titre": "Assemblée nationale — réponse n° 9973 (31/07/2018)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "camping-car-collection",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Mon camping-car a plus de 30 ans, puis-je le passer en collection ?",
+  "mots": [
+   "collection",
+   "30 ans",
+   "FFVE",
+   "carte grise collection",
+   "ancien camping-car",
+   "ZFE collection",
+   "contrôle technique 5 ans"
+  ],
+  "reponse": "Oui, s'il a au moins 30 ans, n'est plus fabriqué et n'a pas été transformé. Vous demandez une attestation, puis la carte grise de collection. Le contrôle technique passe alors tous les 5 ans.",
+  "verifier": [
+   {
+    "quoi": "L'âge",
+    "comment": "Case B de la carte grise.",
+    "si": "30 ans révolus au minimum."
+   },
+   {
+    "quoi": "L'état d'origine",
+    "comment": "Moteur, châssis et cellule doivent être restés conformes à l'origine.",
+    "si": "Un vieil utilitaire que vous avez aménagé vous-même ne sera pas accepté."
+   },
+   {
+    "quoi": "Votre usage",
+    "comment": "Pensez à la location ou à l'usage professionnel.",
+    "si": "Ils ne sont plus permis en collection, et le retour en arrière n'est pas prévu."
+   }
+  ],
+  "etapes": [
+   "Demandez l'attestation au constructeur ou à la Fédération française des véhicules d'époque.",
+   "Remplissez la demande de certificat d'immatriculation (cerfa n° 13750).",
+   "Joignez le contrôle technique valable si le véhicule y est soumis.",
+   "Déposez la demande sur le site ANTS.",
+   "Prévenez l'assureur : l'assurance « collection » est une autre démarche, possible aussi avec une carte grise normale."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Attestation de la fédération : 60 €, 6 à 7 semaines (Camping-car.com, 27/01/2026)",
+   "Contrôle technique tous les 5 ans (Service-Public.fr, 01/01/2026) ; dispense avant 1960 ou au-dessus de 3,5 t"
+  ],
+  "attention": "Pour les zones à faibles émissions, la dérogation dépend de la ville : demandez à la mairie avant de circuler.",
+  "astuce": "",
+  "voir": [
+   "critair-zfe",
+   "controle-technique",
+   "assurance-choisir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1925",
+    "titre": "Service-Public.fr — Carte grise d'un véhicule de collection (page vérifiée le 19/06/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F328",
+    "titre": "Service-Public.fr — Contrôle technique d'un véhicule de collection (page vérifiée le 01/01/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/reglementation/31164-camping-car-de-collection-quel-definition-droits-et-obligations/",
+    "titre": "Camping-car.com — Camping-car de collection (27/01/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "choisir-type",
+  "theme": "admin",
+  "type": "projet",
+  "titre": "Profilé, intégral, capucine, fourgon ou van : lequel choisir ?",
+  "mots": [
+   "quel camping-car choisir",
+   "profilé",
+   "intégral",
+   "capucine",
+   "fourgon aménagé",
+   "van",
+   "premier achat"
+  ],
+  "reponse": "Partez de votre usage : nombre de personnes, durée des voyages, place pour se garer. Van et fourgon passent partout, le profilé est le compromis le plus courant, la capucine loge les enfants, l'intégral offre le plus de confort et coûte le plus cher.",
+  "verifier": [
+   {
+    "quoi": "Combien dorment et combien roulent",
+    "comment": "Comptez les couchages et les places avec ceinture (case S.1 de la carte grise).",
+    "si": "Il peut y avoir plus de lits que de places autorisées en roulant."
+   },
+   {
+    "quoi": "Où il dormira chez vous",
+    "comment": "Mesurez l'entrée, l'allée et la hauteur sous porche.",
+    "si": "Moins de 2 m de haut pour un van, souvent près de 3 m pour les autres."
+   },
+   {
+    "quoi": "Votre permis et la charge",
+    "comment": "Vérifiez la case F.2 et la charge utile.",
+    "si": "Avec un permis B, plus le véhicule est grand, moins il reste de poids pour vos affaires."
+   },
+   {
+    "quoi": "Vos étapes",
+    "comment": "Ville et petites routes, ou grandes étapes et hiver ?",
+    "si": "Fourgon pour bouger souvent, profilé ou intégral pour rester plusieurs jours."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Van (moins de 5 m, moins de 2 m de haut)",
+    "pour": "Seul ou en couple, usage de tous les jours",
+    "plus": "Se gare presque comme une voiture",
+    "moins": "Peu de rangements, douche rare",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Fourgon aménagé (environ 6 m)",
+    "pour": "Couple qui bouge beaucoup",
+    "plus": "Discret, facile à conduire",
+    "moins": "Cellule étroite, plus vite chaude ou froide",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Profilé",
+    "pour": "Couple, parfois avec un ou deux enfants",
+    "plus": "Bon équilibre confort et conduite, choix énorme en occasion",
+    "moins": "2,20 m de large ou plus",
+    "budget": "autour de 60 000 € neuf en moyenne (assureur, prix indicatif)",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Capucine",
+    "pour": "Famille avec enfants",
+    "plus": "Beaucoup de couchages, lit toujours prêt",
+    "moins": "Prise au vent, consommation, peu de modèles neufs",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Intégral",
+    "pour": "Longs séjours, hiver",
+    "plus": "Vue panoramique, volume, isolation souvent meilleure",
+    "moins": "Prix, pare-brise coûteux, poids",
+    "budget": "à partir de 70 000 € neuf (assureur, prix indicatif)",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Le profilé domine en France depuis plus de 25 ans ; la capucine fait moins de 3 % des ventes de neuf (Camping-car.com, 24/08/2024)"
+  ],
+  "attention": "",
+  "astuce": "Louez une semaine le type qui vous tente avant d'acheter, si possible hors saison et par temps de pluie : c'est le meilleur test.",
+  "voir": [
+   "louer-camping-car",
+   "neuf-ou-occasion",
+   "charge-utile-achat",
+   "permis-b-35"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/29870-guide-quel-type-de-camping-car-choisir/",
+    "titre": "Camping-car.com — Quel type de camping-car choisir ? (24/08/2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.matmut.fr/assurance/camping-car/conseils/criteres-achat-camping-car",
+    "titre": "Matmut — Critères d'achat d'un camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "neuf-ou-occasion",
+  "theme": "admin",
+  "type": "projet",
+  "titre": "Vaut-il mieux acheter neuf ou d'occasion ?",
+  "mots": [
+   "neuf ou occasion",
+   "décote",
+   "acheter occasion",
+   "garantie occasion",
+   "délai livraison neuf"
+  ],
+  "reponse": "Le neuf apporte les garanties longues et le choix des options, mais perd vite de sa valeur. L'occasion coûte moins cher, à condition de contrôler l'humidité, l'entretien et le poids. L'occasion chez un professionnel ajoute la garantie légale de 2 ans.",
+  "verifier": [
+   {
+    "quoi": "Votre budget complet",
+    "comment": "Ajoutez au prix : carte grise, assurance, premier entretien, pneus, batteries, accessoires.",
+    "si": "Une occasion pas chère avec 4 pneus, 2 batteries et une distribution à faire ne l'est plus."
+   },
+   {
+    "quoi": "La garantie restante",
+    "comment": "Pour une occasion récente, demandez le carnet d'étanchéité tamponné chaque année.",
+    "si": "Un tampon manquant peut avoir fait perdre la garantie."
+   },
+   {
+    "quoi": "Qui vend",
+    "comment": "Professionnel ou particulier ?",
+    "si": "Professionnel : garantie de conformité et vices cachés. Particulier : seulement les vices cachés, à vous de prouver."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Neuf en concession",
+    "pour": "Longue conservation, options précises",
+    "plus": "Garantie de 2 ans au moins, étanchéité plusieurs années",
+    "moins": "Décote, délai de livraison",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Occasion chez un professionnel",
+    "pour": "Premier achat",
+    "plus": "Garantie légale de 2 ans, atelier sur place",
+    "moins": "Un peu plus cher qu'entre particuliers",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Occasion entre particuliers",
+    "pour": "Vous vous y connaissez ou venez accompagné",
+    "plus": "Prix, historique raconté par l'utilisateur",
+    "moins": "Peu de recours, contrôles à faire soi-même",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Véhicule de location ou de démonstration",
+    "pour": "Récent à prix réduit",
+    "plus": "Souvent entretenu et sous garantie",
+    "moins": "Usure de l'intérieur, kilométrage",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "En occasion chez un professionnel, un défaut qui apparaît dans les 12 mois est présumé exister dès la vente (Service-Public.fr, 17/08/2026)",
+   "27 346 véhicules de loisirs neufs et 67 000 occasions vendus sur une saison (Camping-car.com, 03/06/2026)"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "verifier-occasion",
+   "humidite-achat",
+   "garantie-conformite",
+   "garantie-etancheite"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11094",
+    "titre": "Service-Public.fr — Garantie légale de conformité (page vérifiée le 17/08/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11007",
+    "titre": "Service-Public.fr — Garantie légale des vices cachés (page vérifiée le 25/11/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.matmut.fr/assurance/camping-car/conseils/criteres-achat-camping-car",
+    "titre": "Matmut — Acheter neuf ou d'occasion",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/31485-louer-son-camping-car-entre-particuliers-enfin-une-assurance-taillee-pour-ca/",
+    "titre": "Camping-car.com — chiffres du marché (03/06/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "verifier-occasion",
+  "theme": "admin",
+  "type": "savoir-faire",
+  "titre": "Que vérifier avant d'acheter un camping-car d'occasion ?",
+  "mots": [
+   "liste de contrôle",
+   "visite occasion",
+   "points à vérifier",
+   "acheter camping-car occasion",
+   "check-list",
+   "essai"
+  ],
+  "reponse": "Venez de jour, prenez deux heures, et contrôlez dans cet ordre : papiers, humidité, tous les appareils en marche, dessous et pneus, puis un essai sur route. Un vendeur pressé ou qui refuse un contrôle est un mauvais signe.",
+  "verifier": [
+   {
+    "quoi": "Les papiers",
+    "comment": "Carte grise au nom du vendeur, contrôle technique de moins de 6 mois, factures, carnet de la cellule, historique HistoVec.",
+    "si": "Nom différent, papiers manquants ou « à venir » : ne versez rien."
+   },
+   {
+    "quoi": "L'humidité",
+    "comment": "Sentez en entrant, appuyez sur les parois, ouvrez les placards hauts et les coffres.",
+    "si": "Odeur de moisi, taches, paroi molle : faites mesurer ou partez."
+   },
+   {
+    "quoi": "Les appareils, un par un",
+    "comment": "Frigo sur gaz, sur 12 V et sur 230 V, chauffage, eau chaude, plaques, pompe, WC, volets, moustiquaires, store.",
+    "si": "Un appareil « qui marchait l'an dernier » est un appareil en panne."
+   },
+   {
+    "quoi": "Les batteries",
+    "comment": "Coupez le 230 V, allumez tout pendant 15 minutes et regardez l'afficheur.",
+    "si": "Chute rapide : batterie à remplacer, à déduire du prix."
+   },
+   {
+    "quoi": "Les pneus",
+    "comment": "Lisez les 4 derniers chiffres DOT (semaine et année).",
+    "si": "Au-delà de 5 ans, prévoyez leur remplacement même s'ils semblent neufs."
+   },
+   {
+    "quoi": "Le dessous",
+    "comment": "Regardez châssis, plancher, réservoirs, traces d'huile, rouille.",
+    "si": "Rouille perforante ou plancher qui gonfle : renoncez."
+   },
+   {
+    "quoi": "L'essai sur route",
+    "comment": "À froid, ville puis voie rapide, freinage franc sur route vide.",
+    "si": "Vibration, voyant allumé, bruit au passage des vitesses : devis avant achat."
+   }
+  ],
+  "etapes": [
+   "La veille, demandez au vendeur de mettre le frigo sur gaz et de laisser de l'eau dans le réservoir.",
+   "Arrivez à froid : posez la main sur le capot.",
+   "Contrôlez cellule, puis porteur, puis papiers.",
+   "Faites l'essai routier.",
+   "Notez les défauts et chiffrez-les avant de parler du prix.",
+   "Ne payez que contre les papiers et les clés, de préférence dans une banque."
+  ],
+  "solutions": [
+   {
+    "nom": "Humidimètre pour véhicules de loisirs",
+    "pour": "Vous visitez plusieurs véhicules",
+    "plus": "Donne un chiffre objectif",
+    "moins": "Les modèles à pointes laissent des marques",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Contrôle d'humidité par un concessionnaire",
+    "pour": "Avant de signer",
+    "plus": "Rapport écrit",
+    "moins": "1 à 2 heures, à payer",
+    "budget": "90 à 150 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Expert ou inspection indépendante",
+    "pour": "Achat important ou loin de chez vous",
+    "plus": "Regard neutre, argument pour négocier",
+    "moins": "Coût en plus",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Contrôle technique de moins de 6 mois obligatoire pour un véhicule de plus de 4 ans vendu à un particulier",
+   "Au-dessus de 20 % d'humidité dans une paroi, le risque de dégradation est important (Camping-car.com, 10/03/2020)"
+  ],
+  "attention": "N'achetez jamais sans avoir vu le véhicule, et ne réservez pas avec un mandat, une carte cadeau ou un virement vers l'étranger.",
+  "astuce": "Photographiez la carte grise, la plaque constructeur et chaque étiquette d'appareil : vous retrouverez ainsi toutes les notices.",
+  "voir": [
+   "humidite-achat",
+   "kilometrage-histovec",
+   "papiers-achat",
+   "arnaque-achat",
+   "charge-utile-achat"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/achat-camping-car-controles-a-effectuer/",
+    "titre": "Wikicampers — Points à vérifier avant achat (24/03/2022)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/25355-a-quoi-sert-le-test-dhumidite-sur-un-camping-car/",
+    "titre": "Camping-car.com — Le test d'humidité (10/03/2020)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1707",
+    "titre": "Service-Public.fr — Vendre ou donner un véhicule (page vérifiée le 13/10/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://bretagne.dreets.gouv.fr/sites/bretagne.dreets.gouv.fr/IMG/pdf/fiches_pratique_dgccrf_vehicule-d-occasion.pdf",
+    "titre": "DGCCRF — Véhicule d'occasion (fiche pratique, juillet 2018)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "humidite-achat",
+  "theme": "admin",
+  "type": "savoir-faire",
+  "titre": "Comment savoir si un camping-car d'occasion prend l'eau ?",
+  "mots": [
+   "infiltration",
+   "humidité",
+   "humidimètre",
+   "test étanchéité",
+   "paroi molle",
+   "moisi",
+   "achat occasion humidité"
+  ],
+  "reponse": "Fiez-vous à votre nez, à vos mains, puis à un humidimètre. Au-dessus de 20 % dans une paroi, il y a un gros risque de bois ou d'isolant abîmé : faites démonter ou renoncez.",
+  "verifier": [
+   {
+    "quoi": "L'odeur",
+    "comment": "Entrez avant que le vendeur n'aère.",
+    "si": "Moisi ou désodorisant très fort : cherchez la fuite."
+   },
+   {
+    "quoi": "Les parois et le plancher",
+    "comment": "Appuyez avec le pouce autour des baies, des lanterneaux, dans les angles, sous la douche et près de l'entrée.",
+    "si": "Surface molle, qui gondole ou se décolle : infiltration ancienne."
+   },
+   {
+    "quoi": "Les cachettes",
+    "comment": "Ouvrez tous les placards hauts, la soute, sous les banquettes et sous les matelas.",
+    "si": "Auréoles, vis rouillées, taches noires : eau déjà passée."
+   },
+   {
+    "quoi": "Le toit",
+    "comment": "Demandez à voir les joints des lanterneaux, des panneaux et des antennes.",
+    "si": "Joints craquelés ou mastic rajouté partout : réparations faites à la hâte."
+   },
+   {
+    "quoi": "La mesure",
+    "comment": "20 à 30 points au moins, véhicule sec et aéré depuis plusieurs heures.",
+    "si": "Comparez les zones entre elles : un point nettement plus haut que les autres désigne la fuite."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Humidimètre sans pointes",
+    "pour": "Contrôle rapide sans abîmer",
+    "plus": "Aucune trace",
+    "moins": "Moins précis en profondeur",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Contrôle complet en concession",
+    "pour": "Avant de signer",
+    "plus": "Une à deux heures, rapport, véhicule levé",
+    "moins": "À prendre sur rendez-vous",
+    "budget": "90 à 150 €, jusqu'à 200 € pour un très grand modèle",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Seuil d'alerte cité par la presse spécialisée : 20 %",
+   "Durée d'un contrôle : 1 à 2 heures"
+  ],
+  "attention": "Une infiltration réparée en surface continue de pourrir à l'intérieur : exigez la facture d'un atelier et des photos du démontage.",
+  "astuce": "Demandez au vendeur l'accord pour un contrôle chez un concessionnaire à vos frais. Un refus vaut réponse.",
+  "voir": [
+   "verifier-occasion",
+   "garantie-etancheite",
+   "vice-cache",
+   "ct-gaz-cellule"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/25355-a-quoi-sert-le-test-dhumidite-sur-un-camping-car/",
+    "titre": "Camping-car.com — À quoi sert le test d'humidité (10/03/2020)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/achat-camping-car-controles-a-effectuer/",
+    "titre": "Wikicampers — Points à vérifier avant achat (24/03/2022)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "kilometrage-histovec",
+  "theme": "admin",
+  "type": "savoir-faire",
+  "titre": "Comment vérifier le kilométrage et l'histoire d'un camping-car ?",
+  "mots": [
+   "HistoVec",
+   "kilométrage",
+   "compteur trafiqué",
+   "historique véhicule",
+   "accidenté",
+   "nombre de propriétaires"
+  ],
+  "reponse": "Demandez au vendeur le rapport HistoVec : c'est gratuit et officiel. Comparez les kilomètres du rapport, des contrôles techniques, des factures et l'usure du volant et des pédales.",
+  "verifier": [
+   {
+    "quoi": "Le rapport HistoVec",
+    "comment": "Le vendeur le crée sur le site officiel et vous envoie le lien.",
+    "si": "Il montre propriétaires, gage, opposition, sinistres déclarés et relevés de compteur connus."
+   },
+   {
+    "quoi": "Les contrôles techniques",
+    "comment": "Relevez le kilométrage de chaque procès-verbal.",
+    "si": "Un chiffre qui baisse d'un contrôle à l'autre : compteur modifié."
+   },
+   {
+    "quoi": "L'usure",
+    "comment": "Regardez volant, pédales, siège conducteur, pommeau.",
+    "si": "Très usés pour un faible kilométrage : posez des questions."
+   },
+   {
+    "quoi": "L'annonce d'un professionnel",
+    "comment": "Cherchez « kilométrage non garanti ».",
+    "si": "Cette mention est permise seulement si le vendeur ne peut pas connaître le vrai chiffre."
+   }
+  ],
+  "etapes": [
+   "Demandez le lien HistoVec avant de vous déplacer.",
+   "Recopiez les kilomètres des factures dans l'ordre des dates.",
+   "Faites écrire le kilométrage sur le certificat de cession.",
+   "Gardez l'annonce : elle engage le vendeur."
+  ],
+  "solutions": [
+   {
+    "nom": "Rapport HistoVec",
+    "pour": "Tous les véhicules immatriculés en France",
+    "plus": "Gratuit, officiel",
+    "moins": "Peu d'informations sur l'étranger",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Lecture du calculateur en atelier",
+    "pour": "Doute sérieux sur le compteur",
+    "plus": "Peut montrer d'autres valeurs enregistrées",
+    "moins": "Pas toujours possible",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Certificat de situation administrative : moins de 15 jours le jour de la vente (Service-Public.fr, 13/10/2026)"
+  ],
+  "attention": "Un compteur modifié est une tromperie : vous pouvez demander l'annulation de la vente ou une baisse du prix, et porter plainte.",
+  "astuce": "",
+  "voir": [
+   "papiers-achat",
+   "verifier-occasion",
+   "vice-cache",
+   "plainte"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1707",
+    "titre": "Service-Public.fr — Vendre ou donner un véhicule (page vérifiée le 13/10/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://bretagne.dreets.gouv.fr/sites/bretagne.dreets.gouv.fr/IMG/pdf/fiches_pratique_dgccrf_vehicule-d-occasion.pdf",
+    "titre": "DGCCRF — Véhicule d'occasion (fiche pratique, juillet 2018)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.inc-conso.fr/content/acheter-une-voiture-doccasion-%C3%A0-partir-du-01-01-2022",
+    "titre": "Institut national de la consommation — Acheter une voiture d'occasion (à partir du 01/01/2022)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "papiers-achat",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Quels papiers exiger le jour de l'achat ?",
+  "mots": [
+   "papiers vente",
+   "certificat de cession",
+   "code de cession",
+   "carte grise barrée",
+   "certificat de non-gage",
+   "15776"
+  ],
+  "reponse": "Exigez la carte grise barrée et signée, le certificat de cession, le certificat de situation administrative de moins de 15 jours, le contrôle technique de moins de 6 mois et le code de cession.",
+  "verifier": [
+   {
+    "quoi": "L'identité",
+    "comment": "Comparez la pièce d'identité du vendeur et la carte grise.",
+    "si": "Plusieurs noms sur la carte grise : tous doivent signer."
+   },
+   {
+    "quoi": "Le certificat de situation administrative",
+    "comment": "Lisez s'il y a un gage ou une opposition.",
+    "si": "Gage : crédit à solder d'abord. Opposition : vous ne pourrez pas immatriculer."
+   },
+   {
+    "quoi": "Le contrôle technique",
+    "comment": "Date de moins de 6 mois, et moins de 2 mois si une contre-visite est demandée.",
+    "si": "Trop ancien : refusez de payer."
+   },
+   {
+    "quoi": "Le numéro de série",
+    "comment": "Comparez case E et plaque du véhicule.",
+    "si": "Différence : n'achetez pas."
+   }
+  ],
+  "etapes": [
+   "Remplissez ensemble le certificat de cession (cerfa n° 15776) avec la date et l'heure.",
+   "Faites barrer la carte grise « Vendu le… à … h » et signer.",
+   "Notez le code de cession.",
+   "Assurez le camping-car avant de démarrer.",
+   "Demandez la carte grise en ligne dans le mois."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "1 mois pour demander la carte grise à votre nom (Service-Public.fr, 06/02/2026)",
+   "Le certificat provisoire permet de rouler 1 mois, en France seulement"
+  ],
+  "attention": "Dès la minute de la vente, c'est vous le responsable : pas un mètre sans assurance.",
+  "astuce": "Demandez aussi les notices, le double des clés, les codes de l'autoradio et de l'alarme, les factures d'entretien et le carnet d'étanchéité.",
+  "voir": [
+   "carte-grise-achat",
+   "gage-opposition",
+   "kilometrage-histovec",
+   "assurance-obligatoire"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1707",
+    "titre": "Service-Public.fr — Vendre ou donner un véhicule (page vérifiée le 13/10/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1050",
+    "titre": "Service-Public.fr — Immatriculer un véhicule d'occasion (page vérifiée le 06/02/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16540",
+    "titre": "Service-Public.fr — Contrôle technique lors d'une vente (page vérifiée le 30/10/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1360",
+    "titre": "Service-Public.fr — Certificat de situation administrative (page vérifiée le 16/10/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "carte-grise-achat",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Comment faire la carte grise de mon camping-car, et combien ça coûte ?",
+  "mots": [
+   "carte grise",
+   "ANTS",
+   "immatriculation",
+   "prix carte grise",
+   "certificat provisoire",
+   "changement de propriétaire"
+  ],
+  "reponse": "La demande se fait en ligne sur le site ANTS, ou chez un professionnel habilité, dans le mois qui suit l'achat. Le prix dépend surtout de la puissance fiscale et de votre région.",
+  "verifier": [
+   {
+    "quoi": "La puissance fiscale",
+    "comment": "Case P.6 de la carte grise.",
+    "si": "Multipliez-la par le tarif du cheval fiscal de votre région."
+   },
+   {
+    "quoi": "Le genre",
+    "comment": "Case J.1.",
+    "si": "VASP : pas de malus. VP (certains vans) : le malus peut s'appliquer à la première immatriculation en France."
+   },
+   {
+    "quoi": "L'adresse",
+    "comment": "Saisissez-la complète, avec « chez » si vous êtes hébergé.",
+    "si": "Une erreur et la carte grise revient à l'expéditeur."
+   }
+  ],
+  "etapes": [
+   "Ouvrez le site officiel ANTS (France Titres) avec FranceConnect.",
+   "Saisissez le code de cession donné par le vendeur.",
+   "Joignez justificatif de domicile de moins de 6 mois, contrôle technique, assurance et permis.",
+   "Payez par carte et téléchargez le certificat provisoire.",
+   "Vérifiez la carte à la réception."
+  ],
+  "solutions": [
+   {
+    "nom": "Démarche en ligne sur le site officiel",
+    "pour": "Dossier simple",
+    "plus": "Pas de frais de service",
+    "moins": "Il faut scanner les papiers",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Garage ou professionnel habilité",
+    "pour": "Achat à l'étranger, dossier compliqué",
+    "plus": "S'occupe de tout",
+    "moins": "Frais de service, à demander avant",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Frais fixes : taxe de gestion 11 € et envoi 2,76 €, en plus de la taxe régionale (Service-Public.fr, 08/09/2026)",
+   "Changement d'adresse à déclarer en 1 mois, sinon 135 €"
+  ],
+  "attention": "Des sites privés imitent le site de l'État et facturent cher : passez par Service-Public.fr pour trouver le bon lien.",
+  "astuce": "",
+  "voir": [
+   "papiers-achat",
+   "malus-camping-car",
+   "carte-grise-adresse",
+   "sans-adresse-carte-grise"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1050",
+    "titre": "Service-Public.fr — Immatriculer un véhicule d'occasion (page vérifiée le 06/02/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19211",
+    "titre": "Service-Public.fr — Coût du certificat d'immatriculation (page vérifiée le 08/09/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1028",
+    "titre": "Service-Public.fr — Justifier de son domicile pour la carte grise (page vérifiée le 06/08/2025)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "carte-grise-adresse",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "J'ai déménagé, dois-je changer la carte grise ?",
+  "mots": [
+   "changement adresse carte grise",
+   "déménagement",
+   "étiquette adresse",
+   "135 euros",
+   "amende non reçue"
+  ],
+  "reponse": "Oui, dans le mois. La démarche est en ligne. Une mauvaise adresse, c'est 135 € d'amende possible, des contraventions majorées sans le savoir et des rappels de sécurité jamais reçus.",
+  "verifier": [
+   {
+    "quoi": "L'adresse écrite",
+    "comment": "Relisez-la mot par mot : bâtiment, étage, « chez ».",
+    "si": "Une simple faute dans la rue peut suffire à perdre le courrier."
+   }
+  ],
+  "etapes": [
+   "Allez sur le site ANTS, rubrique immatriculation, « changer l'adresse ».",
+   "Saisissez la nouvelle adresse complète.",
+   "Validez et gardez le certificat provisoire.",
+   "Collez l'étiquette reçue sur la carte grise, ou recevez une nouvelle carte selon le cas."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "1 mois pour déclarer, 135 € d'amende forfaitaire sinon (Service-Public.fr, 07/11/2025)"
+  ],
+  "attention": "",
+  "astuce": "Prévenez en même temps l'assureur, le badge de péage et les impôts.",
+  "voir": [
+   "ct-rappel-constructeur",
+   "amende-majoree",
+   "sans-adresse-carte-grise"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12118",
+    "titre": "Service-Public.fr — Changer l'adresse sur sa carte grise (page vérifiée le 06/03/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18603",
+    "titre": "Service-Public.fr — Adresse incorrecte sur la carte grise (07/11/2025)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "acheter-etranger",
+  "theme": "admin",
+  "type": "projet",
+  "titre": "Acheter un camping-car en Allemagne ou en Belgique, est-ce intéressant ?",
+  "mots": [
+   "acheter à l'étranger",
+   "Allemagne",
+   "importer camping-car",
+   "quitus fiscal",
+   "TVA",
+   "COC",
+   "plaques export"
+  ],
+  "reponse": "C'est possible et légal, mais il faut un quitus fiscal, un certificat de conformité et parfois une réception en France. S'il a moins de 6 mois ou moins de 6 000 km, il est « neuf » pour les impôts : la TVA se paie en France.",
+  "verifier": [
+   {
+    "quoi": "Neuf ou occasion au sens fiscal",
+    "comment": "Regardez la date de première mise en circulation et le compteur le jour de la livraison.",
+    "si": "6 mois ou moins, ou 6 000 km ou moins : TVA française de 20 % à payer."
+   },
+   {
+    "quoi": "Le certificat de conformité européen",
+    "comment": "Demandez-le au vendeur avant de payer.",
+    "si": "Absent : prévoyez une réception ou une attestation de la DREAL ou de la marque."
+   },
+   {
+    "quoi": "Les places et les poids",
+    "comment": "Vérifiez que les cases étrangères donnent bien 3 500 kg et le nombre de places voulu.",
+    "si": "Une erreur se corrige difficilement après l'achat."
+   },
+   {
+    "quoi": "La garantie",
+    "comment": "Demandez par écrit si la marque l'assure en France et dans quel réseau.",
+    "si": "Certains concessionnaires donnent la priorité à leurs propres clients."
+   }
+  ],
+  "etapes": [
+   "Demandez une photo des papiers et du certificat de conformité.",
+   "Payez par virement après avoir vu le véhicule, jamais avant.",
+   "Récupérez facture ou contrat, carte grise étrangère, contrôle technique de moins de 6 mois si plus de 4 ans.",
+   "Assurez le véhicule et vérifiez la validité des plaques d'exportation.",
+   "Demandez le quitus fiscal, puis la carte grise sur le site ANTS dans le mois."
+  ],
+  "solutions": [
+   {
+    "nom": "Faire les démarches seul",
+    "pour": "Vous lisez la langue et avez du temps",
+    "plus": "Économie",
+    "moins": "Délais, papiers à traduire",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Passer par un mandataire ou un importateur",
+    "pour": "Premier achat à l'étranger",
+    "plus": "Papiers faits, livraison",
+    "moins": "Commission, à choisir avec soin",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Véhicule neuf pour la TVA : moins de 6 mois ou moins de 6 000 km (article 298 sexies du code des impôts, rappelé par la Douane)",
+   "Service national unique des quitus à partir du 5 janvier 2027 (Service-Public.fr, 01/10/2026)",
+   "Le contrôle technique fait dans un pays de l'Union est accepté pour l'immatriculation"
+  ],
+  "attention": "Un prix très bas à l'étranger avec demande de virement d'avance est l'arnaque la plus classique.",
+  "astuce": "",
+  "voir": [
+   "arnaque-achat",
+   "carte-grise-achat",
+   "malus-camping-car"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F179",
+    "titre": "Service-Public.fr — Quitus fiscal (page vérifiée le 01/10/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F20992",
+    "titre": "Service-Public.fr — Obligations pour immatriculer un véhicule acheté à l'étranger (page vérifiée le 30/09/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.douane.gouv.fr/fiche/achat-dun-vehicule-dans-un-pays-de-lunion-europeenne",
+    "titre": "Douane — Achat d'un véhicule dans un pays de l'Union européenne",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16539",
+    "titre": "Service-Public.fr — Contrôle technique à l'étranger (page vérifiée le 29/04/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "arnaque-achat",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Cette annonce de camping-car est-elle une arnaque ?",
+  "mots": [
+   "arnaque",
+   "prix trop bas",
+   "faux vendeur",
+   "acompte",
+   "camping-car gratuit",
+   "annonce étranger",
+   "faux site",
+   "mandat"
+  ],
+  "reponse": "Prix cassé, vendeur loin ou à l'étranger, véhicule impossible à voir, demande d'acompte rapide : c'est une arnaque. Ne versez rien avant d'avoir vu le camping-car, la carte grise et le vendeur.",
+  "verifier": [
+   {
+    "quoi": "Le prix",
+    "comment": "Comparez avec dix annonces semblables.",
+    "si": "Beaucoup moins cher ou « donné contre frais de transport » : fuyez."
+   },
+   {
+    "quoi": "Les photos et le texte",
+    "comment": "Cherchez les photos sur internet et relisez le texte.",
+    "si": "Mêmes photos ailleurs, plaques floues, phrases bizarres : faux."
+   },
+   {
+    "quoi": "Le vendeur",
+    "comment": "Demandez un appel vidéo devant le véhicule avec la carte grise.",
+    "si": "Toujours une excuse : arnaque."
+   },
+   {
+    "quoi": "La société",
+    "comment": "Cherchez son numéro SIRET et appelez avec un numéro trouvé ailleurs que dans l'annonce.",
+    "si": "Société fermée ou adresse vide : ne payez pas."
+   },
+   {
+    "quoi": "Le moyen de paiement",
+    "comment": "Regardez ce qui est demandé.",
+    "si": "Mandat, coupons, cryptomonnaie, faux « site de séquestre » : jamais."
+   }
+  ],
+  "etapes": [
+   "Déjà payé ? Appelez votre banque immédiatement pour tenter de bloquer ou rappeler le virement.",
+   "Gardez annonce, messages, numéros et relevés.",
+   "Signalez l'annonce au site.",
+   "Déposez plainte (en ligne si vous ne connaissez pas l'auteur)."
+  ],
+  "solutions": [
+   {
+    "nom": "Payer dans une agence bancaire, véhicule présent",
+    "pour": "Achat entre particuliers",
+    "plus": "Sécurise les deux côtés",
+    "moins": "Il faut prendre rendez-vous",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Acheter chez un professionnel visité",
+    "pour": "Vous n'êtes pas à l'aise",
+    "plus": "Garantie légale, adresse réelle",
+    "moins": "Un peu plus cher",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Depuis le 9 octobre 2025, votre banque vérifie que le nom correspond à l'IBAN avant un virement en zone euro (INC, 10/10/2025)",
+   "Exemple connu : environ 30 000 € perdus par un acheteur sur un faux site (Camping-car.com, 30/09/2024)"
+  ],
+  "attention": "Si la banque affiche « le nom ne correspond pas », arrêtez tout et appelez-la : ne validez jamais quand même.",
+  "astuce": "",
+  "voir": [
+   "verifier-occasion",
+   "plainte",
+   "acheter-etranger",
+   "arnaque-vente"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/nos-actus/29976-arnaques-aux-camping-cars-protegez-vous-des-fraudes-en-ligne",
+    "titre": "Camping-car.com — Arnaques aux camping-cars (30/09/2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.inc-conso.fr/content/virements-bancaires-du-nouveau-le-9-octobre",
+    "titre": "INC — Vérification du bénéficiaire des virements (10/10/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1435",
+    "titre": "Service-Public.fr — Porter plainte (page vérifiée le 08/07/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "arnaque-vente",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Je vends mon camping-car, comment éviter les escrocs ?",
+  "mots": [
+   "faux chèque de banque",
+   "faux virement",
+   "acheteur étranger",
+   "arnaque vente",
+   "chèque volé",
+   "trop-perçu"
+  ],
+  "reponse": "Ne donnez ni clés ni papiers tant que l'argent n'est pas vraiment sur votre compte. Le plus sûr : signer en semaine dans votre banque ou celle de l'acheteur, pendant les heures d'ouverture.",
+  "verifier": [
+   {
+    "quoi": "Le chèque de banque",
+    "comment": "Cherchez vous-même le numéro de l'agence et appelez-la, devant l'acheteur.",
+    "si": "L'agence ne confirme pas, ou est fermée : pas de vente ce jour-là."
+   },
+   {
+    "quoi": "Le virement",
+    "comment": "Regardez votre compte dans votre application, pas la capture d'écran de l'acheteur.",
+    "si": "Tant que la somme n'est pas créditée, rien n'est payé."
+   },
+   {
+    "quoi": "L'acheteur",
+    "comment": "Pièce d'identité, justificatif de domicile, mêmes noms que sur le paiement.",
+    "si": "Un intermédiaire, un transporteur ou un trop-perçu à rembourser : arrêtez."
+   },
+   {
+    "quoi": "Le rendez-vous",
+    "comment": "De jour, à deux, avec votre permis et celui de l'acheteur contrôlés avant l'essai.",
+    "si": "Gardez les clés sur vous et restez à bord pendant l'essai."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Virement instantané constaté sur votre compte",
+    "pour": "Vente entre particuliers",
+    "plus": "Argent visible en quelques secondes",
+    "moins": "Plafond à faire relever par la banque de l'acheteur",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Chèque de banque remis dans l'agence",
+    "pour": "Grosse somme",
+    "plus": "L'agence confirme sur place",
+    "moins": "Horaires de bureau",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Reprise ou dépôt-vente",
+    "pour": "Vous ne voulez pas gérer",
+    "plus": "Aucun contact avec l'acheteur",
+    "moins": "Prix plus bas ou commission",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Un réseau a payé plus de quarante vendeurs de camping-cars avec des chèques volés et de faux virements : environ 1,2 million d'euros de préjudice"
+  ],
+  "attention": "Un chèque « crédité » peut être repris par la banque plusieurs semaines plus tard s'il est faux ou volé.",
+  "astuce": "Masquez la plaque et le numéro de série sur les photos de l'annonce.",
+  "voir": [
+   "vendre-camping-car",
+   "declarer-cession",
+   "plainte"
+  ],
+  "sources": [
+   {
+    "url": "https://econostrum.info/leboncoin-reseau-arnaque-camping-cars-demantele/",
+    "titre": "Econostrum — Réseau d'arnaque aux camping-cars démantelé",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.largus.fr/actualite-automobile/vente-dune-voiture-doccasion-les-7-arnaques-les-plus-courantes-5490379.html",
+    "titre": "L'argus — Les 7 arnaques les plus courantes à la vente (01/12/2014)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.inc-conso.fr/content/virements-bancaires-du-nouveau-le-9-octobre",
+    "titre": "INC — Virements : vérification du bénéficiaire (10/10/2025)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "vendre-camping-car",
+  "theme": "admin",
+  "type": "projet",
+  "titre": "Comment bien vendre mon camping-car ?",
+  "mots": [
+   "vendre",
+   "prix de vente",
+   "cote",
+   "reprise",
+   "dépôt-vente",
+   "annonce",
+   "meilleure période"
+  ],
+  "reponse": "Trois voies : la reprise (rapide, prix le plus bas), le dépôt-vente (sans souci, avec commission) ou la vente directe (meilleur prix, plus de travail). Dans tous les cas, préparez un dossier complet : c'est lui qui fait le prix.",
+  "verifier": [
+   {
+    "quoi": "Le dossier",
+    "comment": "Rassemblez factures, carnet d'étanchéité, contrôle technique, notices, double des clés.",
+    "si": "Un historique complet rassure et évite la négociation."
+   },
+   {
+    "quoi": "Le prix",
+    "comment": "Comparez au moins dix annonces du même modèle, année et kilométrage.",
+    "si": "Un prix trop haut fait vieillir l'annonce."
+   },
+   {
+    "quoi": "Le crédit en cours",
+    "comment": "Regardez si le véhicule est gagé ou en location avec option d'achat.",
+    "si": "En location : vous n'êtes pas propriétaire, il faut d'abord racheter le véhicule."
+   }
+  ],
+  "etapes": [
+   "Faites réviser les petites pannes et nettoyer l'intérieur.",
+   "Faites le contrôle technique (moins de 6 mois).",
+   "Faites un contrôle d'humidité récent et montrez-le.",
+   "Créez le rapport HistoVec et joignez le lien.",
+   "Prenez 20 photos de jour, dont les défauts.",
+   "Rédigez l'annonce avec poids, places et équipements réels.",
+   "Encaissez avant de donner les clés, puis déclarez la vente sous 15 jours."
+  ],
+  "solutions": [
+   {
+    "nom": "Reprise par un concessionnaire",
+    "pour": "Vous rachetez un autre véhicule",
+    "plus": "Immédiat, pas de contrôle technique exigé pour un professionnel",
+    "moins": "Prix le plus bas",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Dépôt-vente",
+    "pour": "Vous n'avez pas le temps",
+    "plus": "Le professionnel gère visites et papiers",
+    "moins": "Commission, délai incertain, véhicule immobilisé",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Vente entre particuliers",
+    "pour": "Vous voulez le meilleur prix",
+    "plus": "Vous gardez la main",
+    "moins": "Visites, risques d'arnaque, vices cachés à votre charge",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Contrôle technique : moins de 6 mois, ou 2 mois pour la contre-visite (Service-Public.fr, 30/10/2026)"
+  ],
+  "attention": "Dites les défauts par écrit : un défaut annoncé ne pourra plus vous être reproché comme vice caché.",
+  "astuce": "Le début du printemps est la période où les acheteurs sont les plus nombreux.",
+  "voir": [
+   "declarer-cession",
+   "arnaque-vente",
+   "gage-opposition",
+   "vice-cache"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1707",
+    "titre": "Service-Public.fr — Vendre ou donner un véhicule (page vérifiée le 13/10/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16540",
+    "titre": "Service-Public.fr — Contrôle technique lors de la vente (page vérifiée le 30/10/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/comment-vendre-son-camping-car-en-depot-vente",
+    "titre": "Wikicampers — Vendre en dépôt-vente",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "declarer-cession",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "J'ai vendu mon camping-car, que dois-je déclarer ?",
+  "mots": [
+   "déclaration de cession",
+   "15 jours",
+   "amende après vente",
+   "résilier assurance vente",
+   "code de cession"
+  ],
+  "reponse": "Déclarez la vente en ligne dans les 15 jours et prévenez votre assureur. Sans cela, les amendes et les accidents du nouveau propriétaire peuvent vous revenir.",
+  "verifier": [
+   {
+    "quoi": "L'enregistrement",
+    "comment": "Téléchargez l'accusé d'enregistrement de la cession sur le site ANTS.",
+    "si": "Pas d'accusé : la vente n'est pas enregistrée."
+   },
+   {
+    "quoi": "Le contrat d'assurance",
+    "comment": "Cherchez votre numéro de contrat.",
+    "si": "Il est suspendu à minuit le soir de la vente."
+   }
+  ],
+  "etapes": [
+   "Remplissez et signez le certificat de cession (cerfa n° 15776) avec la date et l'heure.",
+   "Barrez la carte grise « Vendu le… à… », signez, gardez une photo.",
+   "Déclarez la cession sur le site ANTS et donnez le code à l'acheteur.",
+   "Envoyez une lettre recommandée ou un envoi recommandé électronique à l'assureur, avec une copie du certificat.",
+   "Demandez le remboursement de la part de cotisation non utilisée.",
+   "Récupérez badge de péage, papiers et objets personnels."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "15 jours pour déclarer (Service-Public.fr, 13/10/2026)",
+   "Assurance : suspension à minuit, résiliation 10 jours après réception de la lettre (Service-Public.fr, 27/02/2025)"
+  ],
+  "attention": "Gardez précieusement le certificat de cession et l'accusé d'enregistrement : c'est votre preuve si une amende arrive.",
+  "astuce": "",
+  "voir": [
+   "vendre-camping-car",
+   "contester-amende"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1707",
+    "titre": "Service-Public.fr — Vendre ou donner un véhicule (page vérifiée le 13/10/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2664",
+    "titre": "Service-Public.fr — Résilier l'assurance après la vente (page vérifiée le 27/02/2025)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gage-opposition",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Le camping-car est gagé ou bloqué, peut-on le vendre ?",
+  "mots": [
+   "gage",
+   "non-gage",
+   "opposition",
+   "OTCI",
+   "crédit en cours",
+   "amende impayée",
+   "véhicule bloqué"
+  ],
+  "reponse": "Un gage (crédit non soldé) n'interdit pas la vente mais inquiète l'acheteur ; une opposition empêche de refaire la carte grise. Faites lever l'un ou l'autre avant de vendre.",
+  "verifier": [
+   {
+    "quoi": "Le certificat de situation administrative",
+    "comment": "Demandez-le en ligne, gratuitement, avec les informations de la carte grise.",
+    "si": "« Aucun gage ni opposition » : tout va bien."
+   },
+   {
+    "quoi": "Le type de blocage",
+    "comment": "Lisez l'origine de l'opposition.",
+    "si": "Amendes majorées, saisie, véhicule volé ou gravement endommagé : la solution n'est pas la même."
+   }
+  ],
+  "etapes": [
+   "Gage : remboursez le crédit et demandez à l'organisme la levée du gage.",
+   "Amendes : payez l'amende majorée et gardez le justificatif.",
+   "Saisie : voyez le commissaire de justice.",
+   "Véhicule gravement endommagé : faites réparer sous contrôle d'un expert.",
+   "Redemandez le certificat avant de signer la vente."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Certificat valable pour la vente s'il a moins de 15 jours"
+  ],
+  "attention": "Acheteur : n'acceptez pas la promesse « ce sera levé demain ». Sans levée, vous n'aurez pas de carte grise.",
+  "astuce": "",
+  "voir": [
+   "papiers-achat",
+   "amende-majoree",
+   "financement"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1360",
+    "titre": "Service-Public.fr — Certificat de situation administrative (page vérifiée le 16/10/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34107",
+    "titre": "Service-Public.fr — Faire lever un gage ou une opposition (page vérifiée le 19/08/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "salon-retractation",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "J'ai signé dans un salon ou en concession, puis-je annuler ?",
+  "mots": [
+   "annuler commande",
+   "rétractation salon",
+   "foire",
+   "bon de commande signé",
+   "changer d'avis",
+   "14 jours"
+  ],
+  "reponse": "En principe non : ni en concession, ni dans un salon ou une foire il n'y a de délai pour changer d'avis. Une seule vraie porte de sortie : si l'achat dépend d'un crédit, vous avez 14 jours pour renoncer au crédit, et la vente tombe.",
+  "verifier": [
+   {
+    "quoi": "Le financement",
+    "comment": "Regardez si le bon de commande mentionne un crédit.",
+    "si": "Oui : renoncez au crédit dans les 14 jours, ou la vente s'annule si le crédit est refusé."
+   },
+   {
+    "quoi": "Le lieu de signature",
+    "comment": "Concession, salon, ou à distance (internet, téléphone) ?",
+    "si": "À distance : 14 jours pour changer d'avis."
+   },
+   {
+    "quoi": "L'encadré obligatoire",
+    "comment": "En salon, le contrat doit porter un encadré disant que vous n'avez pas de droit de rétractation.",
+    "si": "Absent : signalez-le, c'est un argument."
+   },
+   {
+    "quoi": "La somme versée",
+    "comment": "Arrhes ou acompte ? Lisez le mot exact.",
+    "si": "Arrhes : vous les perdez mais vous êtes libre. Acompte : le vendeur peut exiger la vente."
+   }
+  ],
+  "etapes": [
+   "Écrivez tout de suite au vendeur, poliment, pour demander l'annulation.",
+   "Si crédit : envoyez le bordereau de rétractation en recommandé dans les 14 jours.",
+   "Pas d'accord : médiateur du professionnel, puis conciliateur."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Crédit affecté : 14 jours calendaires (Service-Public.fr, 25/06/2025)",
+   "Pas de rétractation en foire ou salon : article L. 224-59 du code de la consommation (INC)"
+  ],
+  "attention": "Une remise « valable seulement aujourd'hui » est faite pour vous empêcher de réfléchir : rentrez avec le devis.",
+  "astuce": "Faites écrire « sous réserve d'obtention du crédit » même si vous comptez payer comptant une partie.",
+  "voir": [
+   "acompte-arrhes",
+   "financement",
+   "mediation"
+  ],
+  "sources": [
+   {
+    "url": "https://www.inc-conso.fr/content/foires-et-salons-pas-de-droit-de-retractation",
+    "titre": "INC — Foires et salons : pas de droit de rétractation",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2434",
+    "titre": "Service-Public.fr — Crédit affecté (page vérifiée le 25/06/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F37911",
+    "titre": "Service-Public.fr — Réflexion et rétractation (page vérifiée le 22/08/2025)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "acompte-arrhes",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Le vendeur me demande un acompte, est-ce risqué ?",
+  "mots": [
+   "acompte",
+   "arrhes",
+   "avance",
+   "réservation",
+   "remboursement acompte",
+   "annuler achat"
+  ],
+  "reponse": "Le mot écrit change tout. Avec des arrhes, vous pouvez renoncer en les perdant. Avec un acompte, vous êtes engagé pour toute la vente. Si rien n'est précisé, ce sont des arrhes.",
+  "verifier": [
+   {
+    "quoi": "Le mot utilisé",
+    "comment": "Cherchez « arrhes » ou « acompte » sur le bon de commande.",
+    "si": "Rien d'écrit : la loi considère que ce sont des arrhes."
+   },
+   {
+    "quoi": "Les conditions",
+    "comment": "Vérifiez : prix, date de livraison, reprise, crédit, options, poids.",
+    "si": "Ce qui n'est pas écrit n'existe pas."
+   },
+   {
+    "quoi": "Le bénéficiaire",
+    "comment": "Le compte est-il au nom exact de la société ?",
+    "si": "Compte personnel ou à l'étranger : ne payez pas."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Payer un petit montant par carte bancaire",
+    "pour": "Réserver chez un professionnel",
+    "plus": "Trace claire",
+    "moins": "Plafond de carte",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Faire écrire « arrhes »",
+    "pour": "Vous hésitez encore",
+    "plus": "Vous restez libre de renoncer",
+    "moins": "Vous perdez la somme si vous renoncez",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Si c'est le professionnel qui renonce, il doit rembourser le double des arrhes (Service-Public.fr, 05/08/2025)",
+   "Après 3 mois, la somme versée d'avance produit des intérêts (Service-Public.fr, 05/08/2025)"
+  ],
+  "attention": "N'envoyez jamais d'acompte pour un véhicule que vous n'avez pas vu.",
+  "astuce": "",
+  "voir": [
+   "salon-retractation",
+   "retard-livraison",
+   "arnaque-achat"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31187",
+    "titre": "Service-Public.fr — Acompte, arrhes, avance et avoir (page vérifiée le 05/08/2025)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "retard-livraison",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Mon camping-car neuf n'est pas livré à la date prévue",
+  "mots": [
+   "retard livraison",
+   "livraison repoussée",
+   "mise en demeure",
+   "annuler commande",
+   "remboursement acompte",
+   "délai camping-car neuf"
+  ],
+  "reponse": "Envoyez une lettre recommandée qui fixe un nouveau délai raisonnable (8 à 15 jours). Sans livraison à cette date, vous pouvez annuler et être remboursé sous 14 jours.",
+  "verifier": [
+   {
+    "quoi": "La date sur le bon de commande",
+    "comment": "Cherchez le mois de livraison.",
+    "si": "Un mois précis engage le vendeur. « Courant » ou « environ » sans mois : date réputée absente."
+   },
+   {
+    "quoi": "Sans date écrite",
+    "comment": "Comptez 30 jours après la signature.",
+    "si": "Passé ce délai, le vendeur est en retard."
+   },
+   {
+    "quoi": "Votre intérêt",
+    "comment": "Voulez-vous encore le véhicule ?",
+    "si": "Si oui, négociez par écrit une nouvelle date et un geste (accessoire, remise, véhicule de prêt)."
+   }
+  ],
+  "etapes": [
+   "Relancez par écrit et gardez la réponse.",
+   "Envoyez la mise en demeure en recommandé avec un délai de 8 à 15 jours.",
+   "Sans livraison : seconde lettre pour annuler la commande.",
+   "Attendez le remboursement 14 jours au plus.",
+   "Refus : médiateur, puis tribunal."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Sans date : 30 jours au plus après la signature (articles L. 216-1 et suivants du code de la consommation)",
+   "Remboursement sous 14 jours, puis majoration de 10, 20 puis 50 % selon le retard"
+  ],
+  "attention": "Avec un crédit, le remboursement ne commence qu'à la livraison : prévenez l'organisme du retard et de l'annulation.",
+  "astuce": "Avant de signer, faites inscrire une date limite avec le mois, et une pénalité par semaine de retard.",
+  "voir": [
+   "acompte-arrhes",
+   "mediation",
+   "salon-retractation",
+   "financement"
+  ],
+  "sources": [
+   {
+    "url": "https://www.inc-conso.fr/content/le-vehicule-que-vous-avez-achete-nest-pas-livre-vous-adressez-une-mise-en-demeure-au-vendeur",
+    "titre": "INC — Véhicule non livré : mise en demeure (09/04/2019)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.inc-conso.fr/content/la-livraison",
+    "titre": "INC — La livraison : vos droits et recours",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2434",
+    "titre": "Service-Public.fr — Crédit affecté (page vérifiée le 25/06/2025)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "garantie-conformite",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Un appareil tombe en panne quelques mois après l'achat, qui paie ?",
+  "mots": [
+   "garantie légale",
+   "garantie conformité",
+   "2 ans",
+   "panne sous garantie",
+   "vendeur refuse",
+   "réparation gratuite"
+  ],
+  "reponse": "Si vous avez acheté à un professionnel, le vendeur doit réparer ou remplacer gratuitement pendant 2 ans, neuf comme occasion. Il ne peut pas vous renvoyer vers le fabricant de l'appareil : c'est le vendeur du camping-car qui répond.",
+  "verifier": [
+   {
+    "quoi": "Le vendeur",
+    "comment": "Professionnel ou particulier ?",
+    "si": "Particulier : cette garantie n'existe pas, voyez le vice caché."
+   },
+   {
+    "quoi": "La date de livraison",
+    "comment": "Comptez les mois depuis la remise des clés.",
+    "si": "Neuf : 24 mois sans rien à prouver. Occasion : 12 mois sans rien à prouver, puis à vous de prouver jusqu'à 24 mois."
+   },
+   {
+    "quoi": "L'origine du défaut",
+    "comment": "Usure normale, accident ou mauvais entretien ?",
+    "si": "Ces cas ne sont pas couverts."
+   }
+  ],
+  "etapes": [
+   "Arrêtez d'utiliser l'appareil et prenez photos et vidéos.",
+   "Écrivez au vendeur (e-mail puis recommandé) : défaut, date, réparation demandée.",
+   "Laissez-lui 30 jours pour réparer ou remplacer, sans frais pour vous.",
+   "Rien au bout de 30 jours : demandez une baisse du prix ou l'annulation de la vente.",
+   "Refus : SignalConso, médiateur, puis tribunal."
+  ],
+  "solutions": [
+   {
+    "nom": "Réparation par le vendeur",
+    "pour": "Panne réparable",
+    "plus": "Gratuite, et la garantie est prolongée de 12 mois",
+    "moins": "Il faut lui amener le véhicule",
+    "budget": "gratuit",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Remplacement de l'appareil",
+    "pour": "Réparation impossible ou trop chère",
+    "plus": "Appareil neuf",
+    "moins": "Le vendeur peut choisir la réparation si le remplacement coûte beaucoup plus",
+    "budget": "gratuit",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "2 ans de garantie ; présomption 24 mois (neuf) ou 12 mois (occasion) ; réparation sous 30 jours ; +12 mois après réparation (Service-Public.fr, 17/08/2026)",
+   "Remboursement sous 14 jours en cas d'annulation"
+  ],
+  "attention": "La garantie vaut aussi pour le deuxième propriétaire tant que les 2 ans ne sont pas passés : gardez la facture d'origine.",
+  "astuce": "Vous pouvez bloquer le solde du prix encore dû tant que le vendeur n'a pas réparé.",
+  "voir": [
+   "garantie-commerciale",
+   "vice-cache",
+   "reparation-qui-traine",
+   "mediation"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11094",
+    "titre": "Service-Public.fr — Garantie légale de conformité (page vérifiée le 17/08/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "garantie-commerciale",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "À quoi sert la garantie du constructeur ou l'extension de garantie ?",
+  "mots": [
+   "garantie constructeur",
+   "extension de garantie",
+   "garantie commerciale",
+   "garantie payante",
+   "exclusions garantie"
+  ],
+  "reponse": "C'est un contrat en plus, facultatif, qui ne remplace jamais la garantie légale de 2 ans. Avant de payer une extension, regardez ce qu'elle ajoute vraiment après ces 2 ans.",
+  "verifier": [
+   {
+    "quoi": "La durée réelle",
+    "comment": "Notez la date de début et de fin : l'extension démarre-t-elle après la garantie légale ?",
+    "si": "Si elle couvre les 2 premières années, vous payez pour rien."
+   },
+   {
+    "quoi": "La liste des pièces",
+    "comment": "Lisez ce qui est exclu : joints, usure, électronique, étanchéité, appareils de la cellule.",
+    "si": "Tout ce qui n'est pas listé n'est souvent pas couvert."
+   },
+   {
+    "quoi": "Les conditions",
+    "comment": "Entretien obligatoire, dans quel réseau, avec quelles factures ?",
+    "si": "Un entretien manqué peut faire perdre la garantie."
+   },
+   {
+    "quoi": "Le plafond",
+    "comment": "Montant maximum par panne et sur la durée, vétusté, franchise.",
+    "si": "Un plafond bas ne paiera pas une boîte de vitesses."
+   }
+  ],
+  "etapes": [
+   "Demandez le contrat écrit avant de signer.",
+   "Rangez toutes les factures d'entretien au même endroit.",
+   "En cas de panne, déclarez avant toute réparation."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Immobilisation d'au moins 7 jours en atelier sous garantie : ces jours s'ajoutent à la garantie commerciale (Service-Public.fr, 02/09/2025)"
+  ],
+  "attention": "Trois garanties coexistent sur un camping-car neuf : porteur (la marque du châssis), cellule (la marque du camping-car) et chaque appareil. Demandez les trois livrets.",
+  "astuce": "",
+  "voir": [
+   "garantie-conformite",
+   "garantie-etancheite",
+   "vice-cache"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11093",
+    "titre": "Service-Public.fr — Garantie commerciale (page vérifiée le 02/09/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11094",
+    "titre": "Service-Public.fr — Garantie légale de conformité (page vérifiée le 17/08/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "garantie-etancheite",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "La garantie d'étanchéité, comment ne pas la perdre ?",
+  "mots": [
+   "garantie étanchéité",
+   "contrôle annuel",
+   "contrôle d'humidité",
+   "infiltration sous garantie",
+   "carnet étanchéité"
+  ],
+  "reponse": "Elle dure plusieurs années, mais seulement si vous faites le contrôle d'humidité chaque année à la date prévue, chez un concessionnaire agréé, avec tampon ou rapport. Un seul contrôle oublié peut l'annuler.",
+  "verifier": [
+   {
+    "quoi": "Votre carnet",
+    "comment": "Cherchez la durée, la date anniversaire et la tolérance (quelques semaines).",
+    "si": "Contrôle manqué : appelez la marque avant d'attendre l'année suivante."
+   },
+   {
+    "quoi": "Ce qui est exclu",
+    "comment": "Lisez : chocs, joints, accessoires posés sur le toit, perçages.",
+    "si": "Un panneau solaire ou un lanterneau posé hors réseau peut faire tomber la garantie."
+   },
+   {
+    "quoi": "Le changement de propriétaire",
+    "comment": "Demandez si la garantie suit le véhicule.",
+    "si": "Souvent oui, si tous les contrôles sont faits."
+   }
+  ],
+  "etapes": [
+   "Notez la date anniversaire dans l'agenda, avec un rappel deux mois avant.",
+   "Prenez rendez-vous tôt au printemps : les ateliers sont pleins.",
+   "Demandez le relevé chiffré des points de mesure.",
+   "Rangez le rapport avec la facture."
+  ],
+  "solutions": [
+   {
+    "nom": "Contrôle annuel en concession",
+    "pour": "Garantie en cours",
+    "plus": "Garde la garantie, détecte tôt",
+    "moins": "À payer chaque année",
+    "budget": "90 à 150 € selon la presse spécialisée",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Contrôle volontaire après la garantie",
+    "pour": "Véhicule plus ancien",
+    "plus": "Une fuite prise tôt coûte bien moins cher",
+    "moins": "",
+    "budget": "90 à 150 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Exemples relevés en mars 2023 : Hymer 6 ans, Carado 7 ans, LMC 12 ans (Camping-car.com, 22/03/2023) ; vérifiez toujours votre livret"
+  ],
+  "attention": "Avant de percer le toit, demandez l'accord écrit du concessionnaire.",
+  "astuce": "",
+  "voir": [
+   "humidite-achat",
+   "garantie-commerciale",
+   "vice-cache"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/tendances/28371-bien-comprendre-la-garantie-etancheite-de-son-camping-car/",
+    "titre": "Camping-car.com — Bien comprendre la garantie étanchéité (22/03/2023)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/25355-a-quoi-sert-le-test-dhumidite-sur-un-camping-car/",
+    "titre": "Camping-car.com — Le test d'humidité (10/03/2020)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "vice-cache",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "J'ai découvert un gros défaut caché après l'achat, que faire ?",
+  "mots": [
+   "vice caché",
+   "infiltration cachée",
+   "annuler la vente",
+   "expertise",
+   "achat particulier",
+   "moteur hors service"
+  ],
+  "reponse": "Vous avez 2 ans après la découverte pour agir, contre un particulier comme contre un professionnel. Il faut prouver que le défaut existait avant la vente, était caché et rend le véhicule inutilisable ou presque : une expertise est presque toujours nécessaire.",
+  "verifier": [
+   {
+    "quoi": "Le défaut était-il visible ?",
+    "comment": "Relisez l'annonce, le contrôle technique et vos photos de visite.",
+    "si": "Visible ou annoncé : ce n'est pas un vice caché."
+   },
+   {
+    "quoi": "Est-il grave ?",
+    "comment": "L'auriez-vous acheté à ce prix en le sachant ?",
+    "si": "Un petit défaut ne suffit pas."
+   },
+   {
+    "quoi": "Existait-il avant ?",
+    "comment": "Faites constater par un atelier : ancienneté, réparations masquées.",
+    "si": "Du bois pourri depuis longtemps est un bon indice."
+   }
+  ],
+  "etapes": [
+   "Ne faites rien réparer avant le constat.",
+   "Écrivez au vendeur en recommandé et proposez un accord.",
+   "Vérifiez votre protection juridique (assurance auto, habitation, carte bancaire).",
+   "Faites faire une expertise, vendeur convoqué.",
+   "Choisissez : rendre le véhicule contre remboursement, ou le garder avec une baisse du prix.",
+   "Sans accord : conciliateur de justice, puis tribunal."
+  ],
+  "solutions": [
+   {
+    "nom": "Accord amiable écrit",
+    "pour": "Vendeur de bonne foi",
+    "plus": "Rapide, sans frais",
+    "moins": "Dépend de sa bonne volonté",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Expertise contradictoire",
+    "pour": "Désaccord",
+    "plus": "Preuve solide",
+    "moins": "À avancer, parfois prise en charge par la protection juridique",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "2 ans à partir de la découverte, 20 ans au plus après la vente (Service-Public.fr, 25/11/2025)"
+  ],
+  "attention": "La phrase « vendu en l'état » n'efface pas un défaut que le vendeur connaissait et vous a caché.",
+  "astuce": "Notez la date exacte de la découverte et gardez la première preuve : le délai part de là.",
+  "voir": [
+   "garantie-conformite",
+   "mediation",
+   "humidite-achat"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11007",
+    "titre": "Service-Public.fr — Garantie légale des vices cachés (page vérifiée le 25/11/2025)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "reparation-qui-traine",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Mon camping-car est bloqué à l'atelier depuis des semaines",
+  "mots": [
+   "réparation longue",
+   "attente pièce",
+   "immobilisation",
+   "SAV",
+   "concessionnaire ne répond pas",
+   "camping-car au garage",
+   "délai réparation"
+  ],
+  "reponse": "Sous garantie légale, le vendeur a 30 jours pour réparer. Au-delà, vous pouvez réclamer une baisse du prix ou l'annulation. Écrivez, avec des dates : le téléphone ne prouve rien.",
+  "verifier": [
+   {
+    "quoi": "La base de la réparation",
+    "comment": "Garantie légale, garantie du constructeur, assurance ou réparation payante ?",
+    "si": "Les délais et les droits changent selon le cas."
+   },
+   {
+    "quoi": "L'ordre de réparation",
+    "comment": "Relisez : date de dépôt, travaux, délai annoncé.",
+    "si": "Pas d'ordre de réparation : demandez-en un tout de suite."
+   },
+   {
+    "quoi": "La pièce",
+    "comment": "Demandez par écrit la référence de commande et la date prévue.",
+    "si": "Aucune commande passée : le retard vient de l'atelier."
+   }
+  ],
+  "etapes": [
+   "Demandez par e-mail une date de restitution.",
+   "Au bout de 30 jours, envoyez un recommandé avec un dernier délai.",
+   "Prévenez aussi la marque du camping-car : elle peut débloquer une pièce.",
+   "Demandez un dédommagement si vous perdez une location ou un séjour, avec les justificatifs.",
+   "Pas de réponse : médiateur."
+  ],
+  "solutions": [
+   {
+    "nom": "Récupérer le véhicule en attendant la pièce",
+    "pour": "Panne qui n'empêche pas de rouler",
+    "plus": "Vous partez quand même",
+    "moins": "À faire noter par écrit, avec l'accord de l'atelier",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Véhicule de prêt ou geste commercial",
+    "pour": "Vacances perdues",
+    "plus": "Limite les dégâts",
+    "moins": "Pas un droit, à négocier",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "30 jours pour réparer ou remplacer sous garantie légale (Service-Public.fr, 17/08/2026)",
+   "À partir de 7 jours d'immobilisation, la garantie commerciale est prolongée d'autant (Service-Public.fr, 02/09/2025)"
+  ],
+  "attention": "Le véhicule de prêt n'est pas obligatoire, sauf si le contrat le prévoit.",
+  "astuce": "Avant de déposer le véhicule, demandez si la pièce est déjà en stock : on ne l'immobilise que le jour où elle arrive.",
+  "voir": [
+   "garantie-conformite",
+   "facture-atelier",
+   "mediation"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11094",
+    "titre": "Service-Public.fr — Garantie légale de conformité (page vérifiée le 17/08/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11093",
+    "titre": "Service-Public.fr — Garantie commerciale (page vérifiée le 02/09/2025)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "facture-atelier",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "La facture de l'atelier est plus élevée que prévu",
+  "mots": [
+   "facture garage",
+   "travaux non demandés",
+   "devis",
+   "ordre de réparation",
+   "réparation mal faite",
+   "garagiste"
+  ],
+  "reponse": "Vous n'avez pas à payer des travaux que vous n'avez pas acceptés. Et si la panne revient juste après, l'atelier doit refaire le travail : il est tenu au résultat.",
+  "verifier": [
+   {
+    "quoi": "Ce que vous avez signé",
+    "comment": "Comparez devis ou ordre de réparation et facture, ligne par ligne.",
+    "si": "Ligne en plus sans votre accord : demandez son retrait."
+   },
+   {
+    "quoi": "La panne d'origine",
+    "comment": "Est-elle réglée ?",
+    "si": "Non : faites-le écrire sur la facture avant de partir."
+   },
+   {
+    "quoi": "Les pièces changées",
+    "comment": "Demandez à les voir ou à les reprendre.",
+    "si": "Refus : demandez pourquoi par écrit."
+   }
+  ],
+  "etapes": [
+   "Contestez sur place, calmement, puis par écrit.",
+   "Payez la partie non contestée et notez vos réserves.",
+   "Panne revenue : recommandé pour demander la reprise gratuite.",
+   "Médiateur du professionnel si rien ne bouge."
+  ],
+  "solutions": [
+   {
+    "nom": "Devis signé avant travaux",
+    "pour": "Toute réparation importante",
+    "plus": "Prix connu d'avance",
+    "moins": "Peut être payant, à demander avant",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Ordre de réparation détaillé",
+    "pour": "Dépôt du véhicule",
+    "plus": "Prouve ce que vous avez demandé",
+    "moins": "",
+    "budget": "gratuit",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Au-dessus de 1 500 €, la preuve d'une commande se fait par écrit (INC)"
+  ],
+  "attention": "L'atelier peut garder le véhicule tant que la facture due n'est pas payée : en cas de blocage, payez avec réserves écrites puis contestez.",
+  "astuce": "Écrivez sur l'ordre de réparation : « m'appeler avant tout travail au-delà de … € ».",
+  "voir": [
+   "reparation-qui-traine",
+   "mediation"
+  ],
+  "sources": [
+   {
+    "url": "https://www.inc-conso.fr/content/les-garagistes-en-20-questions-reponses",
+    "titre": "INC — Les garagistes en 20 questions-réponses",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R24072",
+    "titre": "Service-Public.fr — Lettre : refuser de payer des réparations non prévues (page vérifiée le 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R24071",
+    "titre": "Service-Public.fr — Lettre : demander de refaire une réparation mal faite (page vérifiée le 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "mediation",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Le concessionnaire ne veut rien entendre, à qui m'adresser ?",
+  "mots": [
+   "médiateur",
+   "litige concessionnaire",
+   "SignalConso",
+   "conciliateur",
+   "tribunal",
+   "réclamation",
+   "Mobilians"
+  ],
+  "reponse": "Dans l'ordre : réclamation écrite, médiateur (gratuit), conciliateur de justice (gratuit), puis tribunal. La plupart des concessions indiquent leur médiateur sur leurs documents.",
+  "verifier": [
+   {
+    "quoi": "Une réclamation écrite",
+    "comment": "Avez-vous envoyé un courrier ou un e-mail clair ?",
+    "si": "Non : c'est obligatoire avant le médiateur."
+   },
+   {
+    "quoi": "Le nom du médiateur",
+    "comment": "Cherchez-le sur le devis, la facture ou le site du professionnel.",
+    "si": "Absent : signalez-le sur SignalConso."
+   },
+   {
+    "quoi": "La date",
+    "comment": "Comptez depuis votre réclamation.",
+    "si": "Plus d'un an : le médiateur peut refuser."
+   }
+  ],
+  "etapes": [
+   "Résumez l'affaire en une page : dates, montants, demande précise.",
+   "Joignez facture, photos, échanges, expertise.",
+   "Saisissez le médiateur en ligne ou par courrier.",
+   "En parallèle, signalez le problème sur SignalConso.",
+   "Échec : conciliateur de justice en mairie, puis tribunal."
+  ],
+  "solutions": [
+   {
+    "nom": "Médiateur de la consommation",
+    "pour": "Litige avec un professionnel",
+    "plus": "Gratuit pour vous, réponse sous 90 jours en principe",
+    "moins": "Vous pouvez refuser la solution, lui aussi",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Conciliateur de justice",
+    "pour": "Professionnel ou particulier",
+    "plus": "Gratuit, proche de chez vous",
+    "moins": "Il faut l'accord des deux",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Protection juridique de vos assurances",
+    "pour": "Gros litige",
+    "plus": "Avocat et expertise parfois payés",
+    "moins": "À déclarer avant d'engager des frais",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Saisir le médiateur dans l'année qui suit la réclamation écrite",
+   "RéponseConso : 0809 540 550"
+  ],
+  "attention": "Le délai de 2 ans des garanties continue de courir : ne laissez pas la discussion durer.",
+  "astuce": "",
+  "voir": [
+   "garantie-conformite",
+   "vice-cache",
+   "facture-atelier"
+  ],
+  "sources": [
+   {
+    "url": "https://www.mediateur-mobilians.fr/userfiles/files/Comment%20saisir%20le%20mediateur%20de%20mobilians%2012072024.pdf",
+    "titre": "Médiateur Mobilians — Comment saisir le médiateur (07/2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11094",
+    "titre": "Service-Public.fr — Garantie légale de conformité (page vérifiée le 17/08/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://signal.conso.gouv.fr/",
+    "titre": "SignalConso — service public de signalement",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "financement",
+  "theme": "admin",
+  "type": "projet",
+  "titre": "Crédit ou location avec option d'achat : comment financer mon camping-car ?",
+  "mots": [
+   "crédit",
+   "LOA",
+   "leasing",
+   "prêt véhicule de loisirs",
+   "TAEG",
+   "mensualité",
+   "apport",
+   "financement"
+  ],
+  "reponse": "Comparez le coût total, pas la mensualité. Avec un crédit affecté, vous êtes propriétaire et protégé si le véhicule n'est pas livré. En location avec option d'achat, le véhicule reste au loueur : kilométrage et état sont contrôlés à la fin.",
+  "verifier": [
+   {
+    "quoi": "Le coût total",
+    "comment": "Demandez le TAEG et la somme de tout ce que vous paierez.",
+    "si": "Une petite mensualité sur 12 ans coûte souvent très cher."
+   },
+   {
+    "quoi": "La valeur dans quelques années",
+    "comment": "Comparez le reste à payer et le prix de revente probable.",
+    "si": "Vous pourriez devoir plus que la valeur du camping-car."
+   },
+   {
+    "quoi": "L'assurance du crédit",
+    "comment": "Est-elle facultative ? À quel prix ?",
+    "si": "Demandez l'offre sans elle pour comparer."
+   },
+   {
+    "quoi": "Si location",
+    "comment": "Kilomètres inclus, prix du kilomètre en plus, frais de remise en état, prix d'achat final.",
+    "si": "Voyages lointains prévus : le kilométrage peut coûter cher."
+   }
+  ],
+  "etapes": [
+   "Demandez au moins trois offres, dont votre banque.",
+   "Comparez à durée et apport égaux.",
+   "Faites écrire l'achat « sous réserve du crédit ».",
+   "Relisez pendant les 14 jours de rétractation.",
+   "Ne commencez à rembourser qu'à la livraison."
+  ],
+  "solutions": [
+   {
+    "nom": "Prêt personnel de votre banque",
+    "pour": "Achat à un particulier",
+    "plus": "Argent libre d'usage",
+    "moins": "Vente et prêt ne sont pas liés",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Crédit affecté",
+    "pour": "Achat chez un professionnel",
+    "plus": "Vente annulée si le crédit est refusé, remboursement après livraison",
+    "moins": "200 à 75 000 € au plus dans ce cadre protégé",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Location avec option d'achat",
+    "pour": "Envie de changer souvent",
+    "plus": "Mensualités connues, reprise prévue",
+    "moins": "Pas propriétaire, frais de restitution, tour du monde ou location à d'autres souvent interdits",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Rétractation : 14 jours calendaires (Service-Public.fr, 25/06/2025 et 12/06/2026)",
+   "Depuis le 20 novembre 2026, la location avec option d'achat est mieux encadrée : TAEG réel et comparaison avec le prix du véhicule"
+  ],
+  "attention": "En location avec option d'achat, vous n'avez pas le droit de vendre ni de transformer le véhicule sans l'accord du loueur : ni panneau solaire percé dans le toit, ni attelage.",
+  "astuce": "",
+  "voir": [
+   "salon-retractation",
+   "retard-livraison",
+   "gage-opposition"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2434",
+    "titre": "Service-Public.fr — Crédit affecté (page vérifiée le 25/06/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2437",
+    "titre": "Service-Public.fr — LOA et LLD (page vérifiée le 12/06/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.meilleurtaux.com/credit-consommation/actualites/2026-aout/auto-neuve-la-loa-encadree-des-le-20-novembre.html",
+    "titre": "Meilleurtaux — La LOA encadrée dès le 20 novembre (08/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "assurance-obligatoire",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Dois-je assurer mon camping-car même s'il ne roule pas ?",
+  "mots": [
+   "assurance obligatoire",
+   "hivernage",
+   "camping-car immobilisé",
+   "défaut d'assurance",
+   "suspendre assurance",
+   "remisage"
+  ],
+  "reponse": "Oui. Même garé tout l'hiver dans votre jardin, il doit être assuré au moins au tiers. Rouler sans assurance coûte 500 € d'amende forfaitaire, jusqu'à 3 750 € devant le tribunal.",
+  "verifier": [
+   {
+    "quoi": "L'état du véhicule",
+    "comment": "Peut-il rouler ?",
+    "si": "Seul un véhicule qui ne peut vraiment plus rouler (roues, batterie, réservoir retirés) échappe à l'obligation."
+   },
+   {
+    "quoi": "Votre preuve",
+    "comment": "Depuis avril 2024, la vignette verte n'est plus à coller.",
+    "si": "Vérifiez que votre camping-car figure bien au fichier des véhicules assurés."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Formule « hivernage » ou garantie réduite",
+    "pour": "Véhicule à l'arrêt plusieurs mois",
+    "plus": "Cotisation plus basse, vol et incendie gardés",
+    "moins": "Interdit de rouler pendant la période",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Assurance au kilomètre",
+    "pour": "Vous roulez peu",
+    "plus": "Prix adapté",
+    "moins": "Dépassement à déclarer",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Amende forfaitaire 500 €, maximum 3 750 € (Service-Public.fr, 10/04/2026)"
+  ],
+  "attention": "Avant la première sortie de printemps, vérifiez que la garantie complète est bien revenue.",
+  "astuce": "",
+  "voir": [
+   "assurance-choisir",
+   "papiers-controle-route"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F23499",
+    "titre": "Service-Public.fr — Assurer un véhicule immobilisé (page vérifiée le 21/08/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2628",
+    "titre": "Service-Public.fr — Défaut d'assurance (page vérifiée le 10/04/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "assurance-choisir",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Quelle assurance choisir pour mon camping-car ?",
+  "mots": [
+   "assurance camping-car",
+   "tous risques",
+   "au tiers",
+   "franchise",
+   "valeur à neuf",
+   "garantie",
+   "comparer assurance"
+  ],
+  "reponse": "Comparez cinq points avant le prix : contenu et accessoires, valeur remboursée, pays couverts, assistance dès 0 km, et usage déclaré. Un contrat « auto » classique oublie souvent la cellule.",
+  "verifier": [
+   {
+    "quoi": "La valeur remboursée",
+    "comment": "Demandez : valeur d'achat pendant combien de temps, puis valeur à dire d'expert ?",
+    "si": "Un véhicule de 60 000 € mal évalué, c'est vous qui payez la différence."
+   },
+   {
+    "quoi": "Le contenu",
+    "comment": "Vêtements, vélos, informatique, télévision : combien et où ?",
+    "si": "Souvent en option, et hors bijoux et espèces."
+   },
+   {
+    "quoi": "Les accessoires",
+    "comment": "Panneaux, batteries, store, antenne : déclarez-les avec les factures.",
+    "si": "Non déclarés : pas toujours remboursés."
+   },
+   {
+    "quoi": "L'assistance",
+    "comment": "0 km ou au-delà de 50 km ? Poids et hauteur acceptés ?",
+    "si": "Un véhicule de plus de 3,5 t peut être refusé."
+   },
+   {
+    "quoi": "L'usage",
+    "comment": "Vacances, vie à l'année, location, travail à bord ?",
+    "si": "Un usage non déclaré peut faire perdre l'indemnisation."
+   }
+  ],
+  "etapes": [
+   "Listez équipements et valeur.",
+   "Demandez trois devis avec la même franchise.",
+   "Lisez la page « ce qui n'est pas assuré ».",
+   "Faites écrire les réponses importantes par e-mail."
+  ],
+  "solutions": [
+   {
+    "nom": "Au tiers avec vol, incendie et bris de glace",
+    "pour": "Véhicule ancien",
+    "plus": "Prix",
+    "moins": "Vos propres dégâts non couverts",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Tous risques avec contenu et assistance 0 km",
+    "pour": "Véhicule récent ou à crédit",
+    "plus": "Tranquillité",
+    "moins": "Cotisation plus haute",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Contrat spécialisé camping-car",
+    "pour": "Équipement important, longs voyages",
+    "plus": "Prévu pour la cellule et les accessoires",
+    "moins": "À comparer avec soin",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Catastrophe naturelle : 380 € restent à votre charge (Service-Public.fr, 14/04/2025)",
+   "Après un an de contrat, vous pouvez changer quand vous voulez"
+  ],
+  "attention": "Deux refus d'assurance ? Le Bureau central de tarification peut obliger un assureur à vous couvrir au tiers.",
+  "astuce": "",
+  "voir": [
+   "assurance-contenu",
+   "assurance-annee",
+   "assurance-hors-europe",
+   "assistance"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2622",
+    "titre": "Service-Public.fr — Garanties facultatives (page vérifiée le 20/03/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2706",
+    "titre": "Service-Public.fr — Franchise d'assurance (page vérifiée le 14/04/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2660",
+    "titre": "Service-Public.fr — Refus d'assurance (page vérifiée le 13/03/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2659",
+    "titre": "Service-Public.fr — Résilier son assurance auto (page vérifiée le 01/07/2023)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.maif.fr/vehicule-mobilite/assurance-camping-car",
+    "titre": "MAIF — Assurance camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://passion.axa.fr/contents/dipa-cg/2024-11-dipa-mon-camping-car.pdf",
+    "titre": "AXA — Document d'information « Mon camping-car » (11/2024)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "assurance-contenu",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Mes affaires et mes accessoires sont-ils assurés dans le camping-car ?",
+  "mots": [
+   "contenu",
+   "vélos volés",
+   "panneau solaire assurance",
+   "objets de valeur",
+   "accessoires",
+   "vol à l'intérieur"
+  ],
+  "reponse": "Pas toujours. Le contenu est souvent une option avec un plafond, et les objets laissés dehors, les bijoux et l'argent sont généralement exclus. Déclarez les accessoires ajoutés et gardez les factures.",
+  "verifier": [
+   {
+    "quoi": "Le plafond",
+    "comment": "Cherchez le montant « contenu » ou « effets personnels ».",
+    "si": "Comparez avec la valeur réelle de vos affaires."
+   },
+   {
+    "quoi": "Les conditions",
+    "comment": "Vol avec effraction ? Antivol exigé ? Vélos sur le porte-vélos ?",
+    "si": "Vol sans trace d'effraction : souvent refusé."
+   },
+   {
+    "quoi": "Les accessoires",
+    "comment": "Lisez la définition : posés d'origine ou ajoutés ?",
+    "si": "Ajoutés : envoyez la facture à l'assureur."
+   }
+  ],
+  "etapes": [
+   "Photographiez chaque placard et chaque équipement.",
+   "Rangez factures et numéros de série hors du camping-car.",
+   "Envoyez la liste à l'assureur et demandez un accusé.",
+   "Regardez si votre assurance habitation couvre vos affaires en voyage."
+  ],
+  "solutions": [
+   {
+    "nom": "Option contenu",
+    "pour": "Vélos, informatique, matériel photo",
+    "plus": "Rembourse au-delà du véhicule",
+    "moins": "Plafond et exclusions",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Antivol de porte et coffre fixé au plancher",
+    "pour": "Réduire le risque",
+    "plus": "Dissuasif, parfois exigé",
+    "moins": "Poids et pose",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Exemple d'option contenu : 1 750 à 5 000 € selon la formule (MAIF)"
+  ],
+  "attention": "Chez certains assureurs, l'indemnité baisse de 30 % si les clés étaient restées dans le véhicule.",
+  "astuce": "",
+  "voir": [
+   "vol-camping-car",
+   "assurance-choisir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.maif.fr/vehicule-mobilite/assurance-camping-car",
+    "titre": "MAIF — Assurance camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://passion.axa.fr/contents/dipa-cg/2024-11-dipa-mon-camping-car.pdf",
+    "titre": "AXA — Document d'information « Mon camping-car » (11/2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://mfa.fr/wp-content/uploads/2021/09/Conditions_generales_MFA_CAMPING-CAR_janvier_2020.pdf",
+    "titre": "MFA — Conditions générales camping-car (01/2020)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "assurance-pret",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Puis-je prêter mon camping-car à mes enfants ou à un ami ?",
+  "mots": [
+   "prêter camping-car",
+   "conducteur occasionnel",
+   "prêt de volant",
+   "franchise prêt",
+   "jeune conducteur"
+  ],
+  "reponse": "Oui, si votre contrat l'accepte. Lisez la ligne « prêt de volant » : certains contrats l'interdisent ou ajoutent une forte franchise, surtout pour un jeune conducteur.",
+  "verifier": [
+   {
+    "quoi": "Le contrat",
+    "comment": "Cherchez « conducteur exclusif », « conducteur occasionnel », « prêt ».",
+    "si": "Conducteur exclusif : le prêt n'est pas couvert ou coûte une franchise."
+   },
+   {
+    "quoi": "Le permis de l'emprunteur",
+    "comment": "Regardez catégorie, dates et codes.",
+    "si": "PTAC au-dessus de 3 500 kg : permis C1 obligatoire."
+   },
+   {
+    "quoi": "L'expérience",
+    "comment": "A-t-il déjà conduit ce gabarit ?",
+    "si": "Faites un tour ensemble : hauteur, marche arrière, porte-à-faux."
+   }
+  ],
+  "etapes": [
+   "Demandez l'accord écrit de l'assureur, avec les dates.",
+   "Faites un état des lieux avec photos.",
+   "Montrez gaz, eau, électricité et vidange.",
+   "Laissez carte grise, attestation, numéro d'assistance et notices."
+  ],
+  "solutions": [
+   {
+    "nom": "Ajout temporaire d'un conducteur",
+    "pour": "Voyage de quelques semaines",
+    "plus": "Garanties complètes",
+    "moins": "Parfois payant",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "En cas d'accident responsable, c'est votre bonus qui baisse, pas le sien. Et la contravention arrive chez vous : il faudra désigner le conducteur.",
+  "astuce": "",
+  "voir": [
+   "louer-son-camping-car",
+   "assurance-choisir",
+   "permis-c1"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2632",
+    "titre": "Service-Public.fr — Prêter sa voiture : est-on assuré ? (page vérifiée le 28/02/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://passion.axa.fr/contents/dipa-cg/2024-11-dipa-mon-camping-car.pdf",
+    "titre": "AXA — Document d'information « Mon camping-car » (11/2024)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "louer-son-camping-car",
+  "theme": "admin",
+  "type": "projet",
+  "titre": "Puis-je louer mon camping-car à des particuliers pour amortir ?",
+  "mots": [
+   "louer son camping-car",
+   "location entre particuliers",
+   "revenus",
+   "impôts location",
+   "assurance location",
+   "plateforme"
+  ],
+  "reponse": "Oui, mais votre assurance personnelle ne couvre pas la location : il faut une assurance dédiée pour chaque location. Et les sommes gagnées se déclarent aux impôts.",
+  "verifier": [
+   {
+    "quoi": "Votre contrat d'assurance",
+    "comment": "Cherchez « location ».",
+    "si": "Presque toujours exclu : prévenez l'assureur."
+   },
+   {
+    "quoi": "Votre crédit",
+    "comment": "Location avec option d'achat ?",
+    "si": "Le loueur peut interdire la sous-location."
+   },
+   {
+    "quoi": "Le temps à y passer",
+    "comment": "Comptez ménage, état des lieux, mise en main, entretien.",
+    "si": "Une mise en main sérieuse prend au moins une heure."
+   }
+  ],
+  "etapes": [
+   "Choisissez une plateforme avec assurance, assistance et caution.",
+   "Faites l'entretien et le contrôle technique.",
+   "Écrivez un mode d'emploi simple et collez les consignes utiles.",
+   "Faites l'état des lieux avec photos, eau, gaz et kilométrage.",
+   "Gardez les justificatifs de frais et déclarez les revenus."
+  ],
+  "solutions": [
+   {
+    "nom": "Plateforme avec assurance incluse",
+    "pour": "Débuter",
+    "plus": "Contrat, caution, assistance fournis",
+    "moins": "Commission",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Assurance à la journée",
+    "pour": "Location à une connaissance",
+    "plus": "Votre bonus n'est pas touché",
+    "moins": "À prendre avant chaque départ",
+    "budget": "dès 27 € par jour (offre citée en 06/2026)",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Confier à un loueur professionnel",
+    "pour": "Vous manquez de temps",
+    "plus": "Tout est géré",
+    "moins": "Part importante des recettes",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Location habituelle : revenus imposés en bénéfices industriels et commerciaux (réponse ministérielle, 24/05/2016)",
+   "Régime simplifié : abattement de 50 % (Bercy, avril 2026, lu en extrait)"
+  ],
+  "attention": "Louer sans le dire à l'assureur, c'est risquer de payer seul un accident grave.",
+  "astuce": "",
+  "voir": [
+   "assurance-pret",
+   "assurance-choisir",
+   "financement"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/31485-louer-son-camping-car-entre-particuliers-enfin-une-assurance-taillee-pour-ca/",
+    "titre": "Camping-car.com — Assurance de la location entre particuliers (03/06/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE52946.pdf",
+    "titre": "Assemblée nationale — Réponse n° 52946 sur l'imposition de la location (24/05/2016)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "accident-sinistre",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "J'ai eu un accrochage avec mon camping-car, que faire ?",
+  "mots": [
+   "accident",
+   "constat",
+   "expert",
+   "sinistre",
+   "dégât",
+   "paroi enfoncée",
+   "store arraché",
+   "indemnisation"
+  ],
+  "reponse": "Remplissez un constat, prenez des photos larges et proches, et déclarez à l'assureur dans les 5 jours ouvrés. Ne faites rien réparer avant le passage de l'expert.",
+  "verifier": [
+   {
+    "quoi": "La sécurité",
+    "comment": "Gilets, triangle, véhicule à l'écart, gaz coupé à la bouteille.",
+    "si": "Odeur de gaz ou coffre à gaz enfoncé : éloignez-vous et appelez le 112."
+   },
+   {
+    "quoi": "La cellule",
+    "comment": "Regardez paroi, joints, baies, châssis arrière, plancher.",
+    "si": "Un petit choc sur une paroi peut laisser entrer l'eau : dites-le à l'expert."
+   },
+   {
+    "quoi": "L'indemnité proposée",
+    "comment": "Comparez avec des annonces du même modèle et vos factures d'accessoires.",
+    "si": "Trop basse : vous pouvez la refuser."
+   }
+  ],
+  "etapes": [
+   "Faites le constat à deux, avec croquis et témoins.",
+   "Protégez l'ouverture contre la pluie avec une bâche adaptée.",
+   "Déclarez en ligne ou par téléphone, puis envoyez les pièces.",
+   "Demandez un expert qui connaît les véhicules de loisirs.",
+   "Faites établir le devis par un atelier de camping-cars, pas seulement par un carrossier.",
+   "Désaccord : contre-expertise, réclamation, puis médiateur de l'assurance."
+  ],
+  "solutions": [
+   {
+    "nom": "Atelier spécialisé camping-car",
+    "pour": "Paroi, joints, baies",
+    "plus": "Sait refaire l'étanchéité",
+    "moins": "Délais plus longs",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Expert choisi par vous",
+    "pour": "Désaccord sur le montant",
+    "plus": "Défend votre intérêt",
+    "moins": "À payer, parfois pris en charge",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Réclamation à l'assureur : réponse sous 2 mois, puis médiateur (Service-Public.fr, 13/03/2025)"
+  ],
+  "attention": "Pour un vol, le délai est plus court : 2 jours ouvrés au moins selon le contrat.",
+  "astuce": "",
+  "voir": [
+   "vol-camping-car",
+   "assurance-choisir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31268",
+    "titre": "Service-Public.fr — Expertise du véhicule après un accident (page vérifiée le 22/04/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3052",
+    "titre": "Service-Public.fr — Litige avec l'assureur (page vérifiée le 13/03/2025)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "vol-camping-car",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "On m'a volé mon camping-car ou volé dedans, que faire ?",
+  "mots": [
+   "vol",
+   "cambriolage",
+   "effraction",
+   "porter plainte",
+   "camping-car volé",
+   "objets volés",
+   "vitre cassée"
+  ],
+  "reponse": "Appelez le 17 ou le 112, portez plainte tout de suite, puis déclarez à l'assureur sous 2 jours ouvrés. Ne touchez à rien avant les photos.",
+  "verifier": [
+   {
+    "quoi": "Est-ce vraiment un vol ?",
+    "comment": "Appelez la police : le véhicule est peut-être en fourrière.",
+    "si": "En fourrière : payez les frais et récupérez-le vite."
+   },
+   {
+    "quoi": "Les papiers volés",
+    "comment": "Carte grise, permis, cartes bancaires, clés de la maison.",
+    "si": "Bloquez les cartes et faites changer les serrures."
+   },
+   {
+    "quoi": "Votre traceur",
+    "comment": "Donnez la position à la police.",
+    "si": "N'allez jamais le récupérer vous-même."
+   }
+  ],
+  "etapes": [
+   "Photographiez l'effraction et faites la liste des objets avec factures.",
+   "Portez plainte (en ligne possible si l'auteur est inconnu) et gardez récépissé et copie.",
+   "Déclarez à l'assureur dans le délai du contrat.",
+   "Envoyez clés, carte grise et factures d'entretien demandées.",
+   "Demandez à l'assistance hébergement et retour."
+  ],
+  "solutions": [
+   {
+    "nom": "Antivol de porte de cabine et de cellule",
+    "pour": "Aire ou parking",
+    "plus": "Dissuade, visible",
+    "moins": "À mettre à chaque fois",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Alarme avec détection de cabine et de cellule",
+    "pour": "Véhicule récent",
+    "plus": "Prévient tout de suite",
+    "moins": "Pose par un professionnel",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Traceur",
+    "pour": "Retrouver le véhicule",
+    "plus": "Position sur le téléphone",
+    "moins": "Abonnement, batterie à surveiller",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Déclaration du vol : le contrat ne peut pas exiger moins de 2 jours ouvrés (Service-Public.fr, 26/11/2025)"
+  ],
+  "attention": "Clés laissées à bord : l'indemnité peut être réduite ou refusée.",
+  "astuce": "",
+  "voir": [
+   "plainte",
+   "assurance-contenu"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2692",
+    "titre": "Service-Public.fr — Vol du véhicule : assurance (page vérifiée le 25/02/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2685",
+    "titre": "Service-Public.fr — Délai de déclaration d'un sinistre (page vérifiée le 26/11/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1435",
+    "titre": "Service-Public.fr — Porter plainte (page vérifiée le 08/07/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://passion.axa.fr/contents/dipa-cg/2024-11-dipa-mon-camping-car.pdf",
+    "titre": "AXA — Document d'information « Mon camping-car » (11/2024)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "assurance-annee",
+  "theme": "admin",
+  "type": "vie",
+  "titre": "Je vis à l'année dans mon camping-car, suis-je bien assuré ?",
+  "mots": [
+   "résidence principale",
+   "assurance vie à l'année",
+   "fulltimer",
+   "vivre en camping-car assurance",
+   "nomade"
+  ],
+  "reponse": "Attention : plusieurs contrats refusent le camping-car utilisé comme résidence principale. Dites-le à l'assureur et obtenez un accord écrit, sinon un incendie ou un vol peut ne pas être payé.",
+  "verifier": [
+   {
+    "quoi": "La clause",
+    "comment": "Cherchez « résidence principale », « habitation permanente » dans les exclusions.",
+    "si": "Présente : changez de contrat avant de partir."
+   },
+   {
+    "quoi": "Le contenu",
+    "comment": "Tout ce que vous possédez est à bord : quel plafond ?",
+    "si": "Le plafond vacances est trop bas pour une vie entière."
+   },
+   {
+    "quoi": "La responsabilité civile privée",
+    "comment": "Sans logement, vous n'avez plus d'assurance habitation.",
+    "si": "Demandez une responsabilité civile « vie privée » à part."
+   }
+  ],
+  "etapes": [
+   "Écrivez à l'assureur : « le véhicule est mon habitation permanente ».",
+   "Attendez une réponse écrite.",
+   "En cas de refus, faites faire des devis par un courtier spécialisé.",
+   "Demandez : contenu, responsabilité vie privée, protection juridique, pays et durée de séjour."
+  ],
+  "solutions": [
+   {
+    "nom": "Contrat qui accepte l'habitation permanente",
+    "pour": "Vie à l'année",
+    "plus": "Vraiment couvert",
+    "moins": "Moins d'offres, cotisation plus haute",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Responsabilité civile vie privée seule",
+    "pour": "Plus de logement",
+    "plus": "Couvre les dégâts causés hors conduite",
+    "moins": "À ajouter au budget",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Exclusions constatées : AXA (document de 11/2024) et MFA (conditions de 01/2020)"
+  ],
+  "attention": "Ne cachez pas cet usage : une fausse déclaration peut annuler le contrat.",
+  "astuce": "",
+  "voir": [
+   "vivre-annee",
+   "domiciliation",
+   "assurance-choisir"
+  ],
+  "sources": [
+   {
+    "url": "https://passion.axa.fr/contents/dipa-cg/2024-11-dipa-mon-camping-car.pdf",
+    "titre": "AXA — Document d'information « Mon camping-car » (11/2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://mfa.fr/wp-content/uploads/2021/09/Conditions_generales_MFA_CAMPING-CAR_janvier_2020.pdf",
+    "titre": "MFA — Conditions générales camping-car (01/2020)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "assurance-hors-europe",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Mon assurance me suit-elle au Maroc, en Turquie ou au Royaume-Uni ?",
+  "mots": [
+   "assurance étranger",
+   "carte verte",
+   "Maroc",
+   "Tunisie",
+   "Turquie",
+   "Royaume-Uni",
+   "assurance frontière",
+   "pays rayé"
+  ],
+  "reponse": "Dans toute l'Union européenne, oui. Ailleurs, regardez votre carte internationale d'assurance : un pays rayé n'est pas couvert, et il faut une assurance à la frontière.",
+  "verifier": [
+   {
+    "quoi": "La carte internationale",
+    "comment": "Demandez-la à l'assureur avant de partir et lisez la liste des pays.",
+    "si": "Pays rayé ou absent : assurance locale obligatoire."
+   },
+   {
+    "quoi": "Les garanties",
+    "comment": "Vol, dommages et assistance sont-ils valables dans ce pays ?",
+    "si": "Souvent, seule la responsabilité envers les autres est couverte."
+   },
+   {
+    "quoi": "La durée",
+    "comment": "Cherchez « 90 jours » ou une autre limite.",
+    "si": "Grand voyage : demandez une prolongation écrite."
+   }
+  ],
+  "etapes": [
+   "Appelez l'assureur un mois avant avec la liste des pays et les dates.",
+   "Demandez le document et vérifiez plaque et dates.",
+   "Demandez la prise en charge du rapatriement du véhicule et des taxes de douane.",
+   "Gardez une version papier et une photo."
+  ],
+  "solutions": [
+   {
+    "nom": "Extension de territoire par votre assureur",
+    "pour": "Maroc, Tunisie, Turquie, Balkans",
+    "plus": "Même contrat",
+    "moins": "Parfois payante",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Assurance achetée à la frontière",
+    "pour": "Pays rayé",
+    "plus": "Permet d'entrer",
+    "moins": "Couverture minimale, seulement envers les autres",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Contrat voyage ou expatrié",
+    "pour": "Tour du monde",
+    "plus": "Longue durée",
+    "moins": "Plus cher",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Assurance française valable dans toute l'Union européenne (Service-Public.fr, 01/04/2024)"
+  ],
+  "attention": "Au Maroc et en Tunisie, le véhicule est inscrit à votre nom à la douane : volé ou détruit sur place, il peut entraîner des taxes. Demandez si l'assureur les prend en charge.",
+  "astuce": "",
+  "voir": [
+   "assurance-choisir",
+   "assistance",
+   "soins-etranger"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2694",
+    "titre": "Service-Public.fr — Assurance automobile à l'étranger (page vérifiée le 01/04/2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://passion.axa.fr/contents/dipa-cg/2024-11-dipa-mon-camping-car.pdf",
+    "titre": "AXA — Document d'information « Mon camping-car » (11/2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.maif.fr/vehicule-mobilite/assurance-camping-car",
+    "titre": "MAIF — Assurance camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "assistance",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Que couvre vraiment l'assistance de mon contrat ?",
+  "mots": [
+   "assistance",
+   "dépannage",
+   "remorquage",
+   "0 km",
+   "rapatriement",
+   "panne en voyage",
+   "hôtel",
+   "hauteur camping-car"
+  ],
+  "reponse": "Elle paie en général le remorquage jusqu'à l'atelier le plus proche et une aide pour l'hôtel ou le retour. Elle ne paie ni la réparation ni les pièces. Appelez-la avant de faire quoi que ce soit : ce que vous avancez seul est rarement remboursé.",
+  "verifier": [
+   {
+    "quoi": "La franchise en kilomètres",
+    "comment": "Cherchez « 0 km » ou « 50 km ».",
+    "si": "50 km : une panne devant chez vous n'est pas couverte."
+   },
+   {
+    "quoi": "Les limites de gabarit",
+    "comment": "Demandez poids, longueur et hauteur acceptés.",
+    "si": "Au-delà, il faut un dépanneur poids lourds, parfois à votre charge."
+   },
+   {
+    "quoi": "Les pannes de cellule",
+    "comment": "Chauffage, frigo, clé perdue, crevaison, erreur de carburant ?",
+    "si": "Souvent exclus ou en option."
+   },
+   {
+    "quoi": "Les personnes et les animaux",
+    "comment": "Rapatriement, chien à bord, durée maximale de séjour.",
+    "si": "Après 90 jours à l'étranger, certains contrats s'arrêtent."
+   }
+  ],
+  "etapes": [
+   "Enregistrez le numéro d'assistance et votre numéro de contrat dans le téléphone.",
+   "En panne, notez position, poids, hauteur et longueur du véhicule avant d'appeler.",
+   "Demandez un numéro de dossier et le nom de l'atelier.",
+   "Gardez les factures des frais acceptés."
+  ],
+  "solutions": [
+   {
+    "nom": "Assistance 0 km",
+    "pour": "Véhicule de plus de 5 ans",
+    "plus": "Aide même devant la maison",
+    "moins": "Supplément",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Assistance de la marque du porteur",
+    "pour": "Véhicule neuf ou suivi dans le réseau",
+    "plus": "Gratuite pendant la garantie ou après une révision",
+    "moins": "Ne couvre que le porteur",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Exemple MAIF : panne au-delà de 50 km du domicile, 0 km en option ; accident et vol sans condition de distance"
+  ],
+  "attention": "Sur autoroute, l'assistance ne peut pas envoyer son dépanneur : utilisez la borne orange, puis demandez le remboursement.",
+  "astuce": "",
+  "voir": [
+   "panne-autoroute",
+   "assurance-choisir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.maif.fr/vehicule-mobilite/assurance-camping-car",
+    "titre": "MAIF — Assurance camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11056",
+    "titre": "Service-Public.fr — Panne sur autoroute (page vérifiée le 01/01/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "panne-autoroute",
+  "theme": "admin",
+  "type": "savoir-faire",
+  "titre": "Je tombe en panne sur l'autoroute, combien ça coûte ?",
+  "mots": [
+   "panne autoroute",
+   "dépannage autoroute",
+   "remorquage prix",
+   "borne orange",
+   "tarif dépannage",
+   "voie express"
+  ],
+  "reponse": "Seul le dépanneur agréé de l'autoroute peut intervenir, à un tarif fixé par l'État. Mettez tout le monde derrière la glissière, puis appelez par la borne orange ou le 112.",
+  "verifier": [
+   {
+    "quoi": "La sécurité d'abord",
+    "comment": "Feux de détresse, gilets, sortie côté droit, tous derrière la barrière.",
+    "si": "N'essayez pas de réparer sur la bande d'arrêt d'urgence."
+   },
+   {
+    "quoi": "Votre poids",
+    "comment": "Dites le PTAC, la hauteur et la longueur.",
+    "si": "Au-dessus de 3,5 t, ce tarif fixe ne s'applique pas : demandez le prix avant."
+   }
+  ],
+  "etapes": [
+   "Avancez si possible jusqu'à une aire ou une sortie.",
+   "Alertez par la borne orange, elle vous localise.",
+   "Attendez le dépanneur, environ 30 minutes.",
+   "Demandez une facture détaillée.",
+   "Envoyez-la à votre assistance."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Dépannage sur place : 151 €, 226,50 € la nuit, le week-end et les jours fériés (Service-Public.fr, 01/01/2026)",
+   "Remorquage de 1,8 à 3,5 t : 186,72 €, ou 280,08 € la nuit et le week-end"
+  ],
+  "attention": "Le triangle ne se pose pas sur autoroute si cela vous met en danger.",
+  "astuce": "",
+  "voir": [
+   "assistance"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11056",
+    "titre": "Service-Public.fr — Panne sur autoroute : tarif du dépannage (page vérifiée le 01/01/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ }
+]

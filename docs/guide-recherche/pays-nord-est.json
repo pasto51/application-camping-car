@@ -885,7 +885,7 @@
   "eau_vidange": "Campings, haltes, ports et certaines stations. Eau du robinet excellente. Coupée dehors l’hiver.",
   "animaux": "Passeport européen, puce, rage (21 jours). CHIEN : vermifuge contre l’échinocoque par un vétérinaire 24 à 120 h avant l’entrée, noté au passeport (sauf en venant directement de Norvège, d’Irlande ou de Malte) ; ou traitement tous les 28 jours au plus.",
   "papiers": "Carte d’identité ou passeport valide, permis français, carte grise, assurance. Frontière avec la Russie fermée.",
-  "sante_urgences": "112. La carte européenne d’assurance maladie est acceptée (à demander au moins 15 jours avant le départ) ; elle ne paie pas le rapatriement : gardez une assistance. Tiques : encéphalite sur les côtes et dans l’archipel.",
+  "sante_urgences": "112 ; l’application officielle « Suomi 112 » envoie votre position aux secours. La carte européenne d’assurance maladie est acceptée (à demander au moins 15 jours avant le départ) ; elle ne paie pas le rapatriement : gardez une assistance. Tiques : encéphalite sur les côtes et dans l’archipel.",
   "argent": "Euro. Carte partout, espèces parfois refusées ; les prix sont arrondis aux 5 centimes.",
   "dangers": [
    "Rennes en liberté en Laponie, élans dans le Sud ; après un choc, appelez le 112",
@@ -1227,7 +1227,7 @@
  {
   "id": "irlande",
   "pays": "Irlande",
-  "nuit": "Aucun droit de camper librement. Beaucoup de communes interdisent la nuit sur les parkings de plage, de port et de ville (Galway, le Donegal, le comté de Cork ont leurs règlements) et mettent une amende ou un sabot. En pratique, une nuit discrète est parfois tolérée là où aucun panneau ne l’interdit, sans garantie. Terrains privés, dunes et réserves : jamais sans accord. Quelques communes et pubs proposent des haltes ; les campings ferment souvent d’octobre à mars.",
+  "nuit": "Aucun droit de camper librement. Chaque commune a son règlement. À Galway, par exemple, il est écrit noir sur blanc qu’un camping-car ne peut pas passer la nuit sur un parking public de la ville (règlement en vigueur depuis le 9 janvier 2026, amende de 40 € au dernier tarif affiché) ; le Donegal et le comté de Cork durcissent aussi leurs règles. Beaucoup de parkings de plage ont un panneau « No overnight parking ». En pratique, une nuit discrète est parfois tolérée là où aucun panneau ne l’interdit, sans garantie. Terrains privés, dunes et réserves : jamais sans accord. Quelques communes et pubs proposent des haltes ; les campings ferment souvent d’octobre à mars.",
   "camper_stationner": "Garé de jour sur une place permise : oui. Une barre de hauteur (2 m) barre l’accès à beaucoup de parkings de plage.",
   "vitesse": {
    "moins_3t5": {
@@ -1276,8 +1276,23 @@
   ],
   "sources": [
    {
-    "url": "https://openvan.camp/ireland",
-    "titre": "openvan.camp — Irlande, règles locales (source secondaire)",
+    "url": "https://www.galwaycity.ie/sites/default/files/2025-10/Galway%20City%20Council%20Parking%20Control%20Bye-Laws%202025.pdf",
+    "titre": "Ville de Galway — règlement de stationnement 2025 (articles sur les camping-cars)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.galwaycity.ie/services/roads-and-transport/roads-and-transport-services/parking-fines",
+    "titre": "Ville de Galway — amendes de stationnement",
+    "langue": "en"
+   },
+   {
+    "url": "https://openvan.camp/en/news/law/irish-motorhome-body-backs-bylaws-cork-curtail",
+    "titre": "openvan.camp — nouveaux règlements dans le comté de Cork (août 2026, reprise de presse)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.odo.ie/guides/motorhome-campervan-ireland",
+    "titre": "odo.ie — camping-car en Irlande, règles de nuit",
     "langue": "en"
    },
    {
@@ -1333,6 +1348,1334 @@
    {
     "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/irlande/conseils-aux-voyageurs-sante",
     "titre": "France Diplomatie — Irlande : santé (page du 15 septembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "moyenne"
+ },
+ {
+  "id": "pologne",
+  "pays": "Pologne",
+  "nuit": "CAMPER en liberté est interdit (ADAC). Mais aucune loi n’interdit de DORMIR dans un véhicule garé là où le stationnement est permis : c’est ce qui ressort de la presse automobile et de la réponse du ministère des Infrastructures à une députée (12 juin 2026), qui rappelle que le code de la route ne règle que l’arrêt et le stationnement. Interdits : la forêt (amende jusqu’à 500 zlotys pour entrer en véhicule sur un chemin forestier, 1 000 s’il y a des dégâts), les dunes, les plages, les parcs nationaux et les réserves. Le programme « Zanocuj w lesie » (dormir en forêt) est réservé aux tentes et hamacs, pas aux camping-cars. Conseil de sécurité : parkings gardés (« parking strzeżony »), campings, haltes.",
+  "camper_stationner": "Garé, fermé, sans rien dehors : stationné. Store, table, feu : camping, réservé aux lieux prévus. Sur le trottoir, seuls les véhicules de 2,5 t au plus peuvent se garer : presque tous les camping-cars en sont exclus. Un panneau « P » de parking n’accepte pas les caravanes sauf mention, mais les camping-cars oui.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "50 km/h",
+    "route": "90 km/h",
+    "voie_rapide": "100 km/h, 120 si les deux sens sont séparés",
+    "autoroute": "140 km/h"
+   },
+   "plus_3t5": {
+    "ville": "50 km/h",
+    "route": "70 km/h",
+    "voie_rapide": "80 km/h",
+    "autoroute": "80 km/h"
+   }
+  },
+  "peages": "Jusqu’à 3,5 t : autoroutes d’État gratuites ; restent payants à barrière l’A1 Gdańsk–Toruń, l’A2 (tronçons privés vers Świecko et Konin) et l’A4 Katowice–Cracovie (annoncée gratuite à partir du 16 mars 2027). PLUS DE 3,5 t : péage électronique e-TOLL obligatoire, camping-cars compris, avec l’application gratuite « e-TOLL PL » ou un boîtier : à régler AVANT de prendre l’autoroute.",
+  "villes_zones": "Zones de transport propre (« SCT ») : Varsovie (depuis 2026 : essence au moins Euro 3, diesel Euro 5) ; Cracovie depuis 2026 (essence Euro 4, diesel Euro 6) avec enregistrement obligatoire des véhicules étrangers, ou paiement pour entrer ; Katowice depuis juillet 2026. Faites la démarche en ligne avant d’entrer.",
+  "obligatoire": [
+   "Feux allumés toute la journée, toute l’année",
+   "Triangle",
+   "Gilet pour chaque personne qui sort du véhicule sur la route",
+   "Extincteur : obligatoire pour les véhicules polonais, vivement conseillé pour vous (évite les discussions)",
+   "Avertisseurs de radars interdits"
+  ],
+  "hiver": "Pas d’obligation de pneus hiver, mais conseillés de novembre à mars ; chaînes là où le panneau l’exige ; pneus cloutés interdits.",
+  "gaz": "GPL dans presque toutes les stations (raccord « dish »), très bon marché : parfait pour un réservoir fixe. Bouteilles locales : adaptateur nécessaire, pas d’échange des françaises.",
+  "electricite": "230 V, prises polonaises identiques aux nôtres (avec broche de terre). Camping : prise bleue CEE ou prise domestique : gardez l’adaptateur.",
+  "eau_vidange": "Campings, haltes et quelques stations. Les vraies aires sont encore peu nombreuses à l’est.",
+  "animaux": "Passeport européen, puce, vaccin contre la rage (au moins 21 jours avant). Laisse en ville. La rage existe encore dans la faune à l’est : vaccin à jour.",
+  "papiers": "Carte d’identité ou passeport valide, permis, carte grise originale ; si le véhicule n’est pas à votre nom, une autorisation écrite du propriétaire. Contrôles possibles aux frontières.",
+  "sante_urgences": "112. La carte européenne d’assurance maladie est acceptée (à demander au moins 15 jours avant le départ) ; elle ne paie pas le rapatriement : gardez une assistance. Tiques : vaccin contre l’encéphalite conseillé pour les séjours en forêt.",
+  "argent": "Zloty (1 € ≈ 4,4). Carte presque partout, espèces utiles à la campagne. Aux distributeurs, refusez toujours la « conversion en euros ».",
+  "dangers": [
+   "Vols de véhicules et dans les véhicules : parking gardé dans les grandes villes et près de la frontière",
+   "Alcool : 0,2 g/l seulement, contrôles fréquents même le matin",
+   "Bande frontière avec l’Ukraine et le Bélarus interdite (500 zlotys d’amende) ; frontière bélarusse sensible",
+   "Rouleurs rapides et dépassements osés sur les routes secondaires"
+  ],
+  "meilleure_periode": "Mai à septembre ; juillet-août chargé sur la Baltique et aux lacs de Mazurie.",
+  "bon_a_savoir": [
+   "Boire de l’alcool dans la rue ou un parc est interdit : amende",
+   "L’entrée dans les forêts peut être fermée l’été en cas de risque d’incendie"
+  ],
+  "arnaques_pieges": [
+   "Bars et clubs où l’addition gonfle (Varsovie, Cracovie) : payez vous-même au terminal",
+   "Prendre l’autoroute à plus de 3,5 t sans e-TOLL",
+   "Se garer sur un trottoir comme une voiture"
+  ],
+  "sources": [
+   {
+    "url": "https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTDV4HP9/i17011-o1.pdf",
+    "titre": "Ministère polonais des Infrastructures — réponse sur le stationnement des camping-cars (12 juin 2026)",
+    "langue": "pl"
+   },
+   {
+    "url": "https://motoryzacja.interia.pl/porady/przepisy-drogowe/news-spanie-w-aucie-na-wakacjach-gdzie-mozna-a-gdzie-grozi-za-to,nId,23501710",
+    "titre": "Interia — dormir dans sa voiture en vacances : où c’est permis (lu en résumé de recherche)",
+    "langue": "pl"
+   },
+   {
+    "url": "https://www.oeamtc.at/presse/oecc-wildcampen-kann-teuer-werden-diese-regeln-gelten-in-oesterreich-und-europa-88530073",
+    "titre": "Camping-club autrichien ÖCC / ÖAMTC — camping sauvage en Autriche et en Europe (30 juillet 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://avtokampi.si/novice/kje-izven-kampa-lahko-prenocite-z-avtodomom",
+    "titre": "avtokampi.si — dormir hors camping, pays par pays",
+    "langue": "sl"
+   },
+   {
+    "url": "https://www.mylpg.eu/adapters/",
+    "titre": "myLPG.eu — raccords GPL par pays et règles de remplissage",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/gasversorgung-im-ausland-diese-promobil-tipps-helfen-in-europa-und-marokko/",
+    "titre": "promobil — le gaz à l’étranger (adaptateurs)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/polen/fahrzeug/",
+    "titre": "ADAC (automobile club allemand) — règles de circulation et camping : Pologne",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/maut-vignette/polen/",
+    "titre": "ADAC — péages, vignettes et zones : Pologne",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/polen/einreise-zoll/",
+    "titre": "ADAC — entrée, douane et animaux : Pologne",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/polen/wissenswertes/",
+    "titre": "ADAC — courant, monnaie, numéros d’urgence : Pologne",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/pologne/conseils-aux-voyageurs-entree-sejour",
+    "titre": "France Diplomatie — Pologne : entrée et séjour (page du 25 novembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/pologne/conseils-aux-voyageurs-informations-utiles",
+    "titre": "France Diplomatie — Pologne : informations utiles (page du 25 novembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/pologne/conseils-aux-voyageurs-securite",
+    "titre": "France Diplomatie — Pologne : sécurité (page du 25 novembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/pologne/conseils-aux-voyageurs-sante",
+    "titre": "France Diplomatie — Pologne : santé (page du 25 novembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "moyenne"
+ },
+ {
+  "id": "republique-tcheque",
+  "pays": "République tchèque",
+  "nuit": "Le camping sauvage n’est pas permis, et l’avis général est que la nuit en camping-car hors campings et aires n’est pas autorisée. Se reposer quelques heures dans un véhicule garé en règle est en pratique toléré s’il n’y a pas de panneau « camping interdit ». Nous n’avons pas trouvé de texte officiel tchèque donnant une règle nationale ou un tarif d’amende : restez prudents, surtout dans les parcs nationaux (Šumava, Suisse tchèque, Monts des Géants), où c’est clairement interdit. Le pays a beaucoup de campings bon marché, ouverts surtout de mai à septembre.",
+  "camper_stationner": "Garé et fermé = stationné ; sortir du matériel = camper, interdit hors des lieux prévus.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "50 km/h",
+    "route": "90 km/h",
+    "voie_rapide": "110 km/h",
+    "autoroute": "130 km/h"
+   },
+   "plus_3t5": {
+    "ville": "50 km/h",
+    "route": "80 km/h",
+    "voie_rapide": "80 km/h",
+    "autoroute": "80 km/h"
+   }
+  },
+  "peages": "Jusqu’à 3,5 t : vignette électronique obligatoire sur autoroutes et voies rapides, liée à la plaque, à acheter sur le site officiel edalnice.cz. Prix 2026 : 1 jour 230 couronnes, 10 jours 300, 30 jours 480, un an 2 570. À partir de janvier 2027, la vignette d’un jour vaudra 24 heures (et non plus une journée de calendrier). Plus de 3,5 t : pas de vignette mais un boîtier « MYTO CZ » avec péage au kilomètre, à prendre à la frontière.",
+  "villes_zones": "Prague : les zones BLEUES sont réservées aux résidents (sabot ou fourrière) ; laissez le camping-car dans un camping ou un parking relais et prenez le tram.",
+  "obligatoire": [
+   "Feux allumés toute la journée, toute l’année",
+   "Triangle, gilet, trousse de secours",
+   "Avertisseurs de radars interdits"
+  ],
+  "hiver": "Du 1er novembre au 31 mars : pneus hiver obligatoires s’il y a neige ou verglas, ou si la température est sous 4 °C avec risque ; 4 mm de gomme jusqu’à 3,5 t, 6 mm sur l’essieu moteur au-dessus.",
+  "gaz": "GPL très répandu (raccord « dish »). Bouteilles tchèques : adaptateur ; les françaises ne s’échangent pas ; remplir une bouteille à la pompe est interdit. Un véhicule au GPL n’a pas accès à beaucoup de parkings souterrains.",
+  "electricite": "230 V, prises identiques aux nôtres (broche de terre). Camping : prise bleue CEE ou domestique.",
+  "eau_vidange": "Campings surtout ; peu d’aires avec borne.",
+  "animaux": "Passeport européen, puce, vaccin contre la rage (au moins 21 jours avant). Laisse et muselière selon la commune et dans les transports.",
+  "papiers": "Carte d’identité ou passeport valide, permis, carte grise, assurance. Séjour de plus de 30 jours : se déclarer à la police.",
+  "sante_urgences": "112. La carte européenne d’assurance maladie est acceptée (à demander au moins 15 jours avant le départ) ; elle ne paie pas le rapatriement : gardez une assistance. Tiques : encéphalite fréquente, vaccin conseillé.",
+  "argent": "Couronne tchèque (1 € ≈ 24,4). Aux distributeurs de type « Euronet » ou bureaux de change des quartiers touristiques, le taux est très mauvais : retirez dans une banque, en couronnes.",
+  "dangers": [
+   "Alcool : tolérance ZÉRO",
+   "Vols dans les véhicules à Prague : parking gardé",
+   "Si votre véhicule est déjà abîmé, ou après un choc, faites établir un document par la police : on peut vous le demander à la sortie"
+  ],
+  "meilleure_periode": "Mai à septembre ; décembre pour les marchés de Noël.",
+  "bon_a_savoir": [
+   "Achetez la vignette avant la frontière, elle est liée à la plaque : vérifiez chaque lettre"
+  ],
+  "arnaques_pieges": [
+   "Sites imitant edalnice.cz, avec des frais en plus",
+   "Change de rue et distributeurs avec « conversion garantie »",
+   "Zones bleues de Prague"
+  ],
+  "sources": [
+   {
+    "url": "https://edalnice.cz/en/",
+    "titre": "edalnice.cz — site officiel de la vignette électronique",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.oeamtc.at/presse/oecc-wildcampen-kann-teuer-werden-diese-regeln-gelten-in-oesterreich-und-europa-88530073",
+    "titre": "Camping-club autrichien ÖCC / ÖAMTC — camping sauvage en Autriche et en Europe (30 juillet 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://avtokampi.si/novice/kje-izven-kampa-lahko-prenocite-z-avtodomom",
+    "titre": "avtokampi.si — dormir hors camping, pays par pays",
+    "langue": "sl"
+   },
+   {
+    "url": "https://www.mylpg.eu/adapters/",
+    "titre": "myLPG.eu — raccords GPL par pays et règles de remplissage",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/gasversorgung-im-ausland-diese-promobil-tipps-helfen-in-europa-und-marokko/",
+    "titre": "promobil — le gaz à l’étranger (adaptateurs)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/tschechien/fahrzeug/",
+    "titre": "ADAC (automobile club allemand) — règles de circulation et camping : République tchèque",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/maut-vignette/tschechien/",
+    "titre": "ADAC — péages, vignettes et zones : République tchèque",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/tschechien/einreise-zoll/",
+    "titre": "ADAC — entrée, douane et animaux : République tchèque",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/tschechien/wissenswertes/",
+    "titre": "ADAC — courant, monnaie, numéros d’urgence : République tchèque",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-tcheque/conseils-aux-voyageurs-entree-sejour",
+    "titre": "France Diplomatie — République tchèque : entrée et séjour (page du 14 décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-tcheque/conseils-aux-voyageurs-informations-utiles",
+    "titre": "France Diplomatie — République tchèque : informations utiles (page du 14 décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-tcheque/conseils-aux-voyageurs-securite",
+    "titre": "France Diplomatie — République tchèque : sécurité (page du 14 décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-tcheque/conseils-aux-voyageurs-sante",
+    "titre": "France Diplomatie — République tchèque : santé (page du 14 décembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "moyenne"
+ },
+ {
+  "id": "slovaquie",
+  "pays": "Slovaquie",
+  "nuit": "Camping sauvage interdit, camping-cars compris ; les communes peuvent ajouter leurs règles, et les parcs nationaux (Tatras, Paradis slovaque) sont surveillés. Nous n’avons pas trouvé de texte officiel slovaque en ligne ni de tarif national : considérez qu’il faut un camping, une aire ou l’accord d’un propriétaire. Parkings de stations de ski ou d’hôtels : demandez, c’est souvent possible contre une petite somme.",
+  "camper_stationner": "Une pause garée et fermée est admise là où le stationnement est permis ; y passer la nuit pour le tourisme ne l’est pas officiellement.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "50 km/h",
+    "route": "90 km/h",
+    "voie_rapide": "90 à 130 km/h selon le panneau",
+    "autoroute": "130 km/h"
+   },
+   "plus_3t5": {
+    "ville": "50 km/h",
+    "route": "90 km/h",
+    "voie_rapide": "90 km/h",
+    "autoroute": "90 km/h"
+   }
+  },
+  "peages": "Vignette électronique pour TOUS les camping-cars, même au-dessus de 3,5 t (site officiel eznamka.sk). Prix 2026 : 1 jour 8,10 €, 10 jours 10,80 €, 30 jours 17,10 €, un an 90 €. Sans vignette : jusqu’à 500 € d’amende d’après France Diplomatie. Attention aux couleurs : autoroutes sur panneaux VERTS, routes nationales sur panneaux bleus.",
+  "villes_zones": "Pas de zone à vignette Crit’Air connue pour les camping-cars. Stationnement payant à Bratislava, réservé aux résidents dans plusieurs quartiers.",
+  "obligatoire": [
+   "Feux allumés toute la journée, toute l’année",
+   "Gilet réfléchissant, à porter hors du véhicule",
+   "Triangle, trousse de secours",
+   "Ampoules de rechange conseillées",
+   "Avertisseurs de radars interdits"
+  ],
+  "hiver": "Jusqu’à 3,5 t : pneus hiver dès que la route est enneigée ou verglacée (3 mm), en pratique du 15 novembre au 31 mars. Au-dessus de 3,5 t : pneus hiver du 15 novembre au 31 mars quel que soit le temps.",
+  "gaz": "GPL répandu (raccord « dish »). Bouteilles locales avec adaptateur ; pas d’échange des françaises.",
+  "electricite": "230 V, prises identiques aux nôtres (broche de terre). Camping : prise bleue CEE ou domestique.",
+  "eau_vidange": "Presque uniquement dans les campings.",
+  "animaux": "Passeport européen, puce, vaccin contre la rage (au moins 21 jours avant). Laisse en ville et dans les parcs nationaux.",
+  "papiers": "Passeport ou carte d’identité valide : la carte prolongée de 5 ans n’est pas officiellement reconnue. Véhicule prêté ou loué : autorisation écrite. Attestation d’assurance (carte verte) conseillée.",
+  "sante_urgences": "112. La carte européenne d’assurance maladie est acceptée (à demander au moins 15 jours avant le départ) ; elle ne paie pas le rapatriement : gardez une assistance. Tiques : encéphalite présente.",
+  "argent": "Euro. Espèces utiles à la campagne.",
+  "dangers": [
+   "Alcool : tolérance ZÉRO",
+   "Vitesse : 250 à 800 € sur place pour un gros excès, permis retenu jusqu’au paiement",
+   "Ours en montagne : ne laissez aucune nourriture dehors"
+  ],
+  "meilleure_periode": "Juin à septembre pour les montagnes ; décembre à mars pour le ski avec un véhicule bien isolé.",
+  "bon_a_savoir": [
+   "Laissez 1,50 m de passage aux piétons si vous mordez sur un trottoir et 3 m avant un passage piéton"
+  ],
+  "arnaques_pieges": [
+   "Sites revendeurs de vignettes avec frais",
+   "Suivre un panneau vert en croyant éviter l’autoroute"
+  ],
+  "sources": [
+   {
+    "url": "https://eznamka.sk/en",
+    "titre": "eznamka.sk — site officiel de la vignette électronique",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.oeamtc.at/presse/oecc-wildcampen-kann-teuer-werden-diese-regeln-gelten-in-oesterreich-und-europa-88530073",
+    "titre": "Camping-club autrichien ÖCC / ÖAMTC — camping sauvage en Autriche et en Europe (30 juillet 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://avtokampi.si/novice/kje-izven-kampa-lahko-prenocite-z-avtodomom",
+    "titre": "avtokampi.si — dormir hors camping, pays par pays",
+    "langue": "sl"
+   },
+   {
+    "url": "https://www.mylpg.eu/adapters/",
+    "titre": "myLPG.eu — raccords GPL par pays et règles de remplissage",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/gasversorgung-im-ausland-diese-promobil-tipps-helfen-in-europa-und-marokko/",
+    "titre": "promobil — le gaz à l’étranger (adaptateurs)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/slowakei/fahrzeug/",
+    "titre": "ADAC (automobile club allemand) — règles de circulation et camping : Slovaquie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/maut-vignette/slowakei/",
+    "titre": "ADAC — péages, vignettes et zones : Slovaquie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/slowakei/einreise-zoll/",
+    "titre": "ADAC — entrée, douane et animaux : Slovaquie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/slowakei/wissenswertes/",
+    "titre": "ADAC — courant, monnaie, numéros d’urgence : Slovaquie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/slovaquie/conseils-aux-voyageurs-entree-sejour",
+    "titre": "France Diplomatie — Slovaquie : entrée et séjour (page du 16 décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/slovaquie/conseils-aux-voyageurs-informations-utiles",
+    "titre": "France Diplomatie — Slovaquie : informations utiles (page du 16 décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/slovaquie/conseils-aux-voyageurs-securite",
+    "titre": "France Diplomatie — Slovaquie : sécurité (page du 16 décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/slovaquie/conseils-aux-voyageurs-sante",
+    "titre": "France Diplomatie — Slovaquie : santé (page du 16 décembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "moyenne"
+ },
+ {
+  "id": "hongrie",
+  "pays": "Hongrie",
+  "nuit": "Camping sauvage interdit (ADAC, ÖCC et site slovène avtokampi.si), y compris la nuit en camping-car hors des lieux prévus. Les communes du lac Balaton sont les plus strictes : sur certaines plages publiques, tente, camping et feu sont interdits du 20 mai au 15 septembre avec une amende allant jusqu’à 200 000 forints (environ 545 €). Une loi nationale unique avec un tarif n’a pas été trouvée. Solutions : campings, campings des bains thermaux (ouverts souvent toute l’année), vignerons qui accueillent avec leur accord.",
+  "camper_stationner": "Garé de jour là où c’est permis : oui. La nuit et l’installation : seulement aux endroits prévus.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "50 km/h",
+    "route": "90 km/h",
+    "voie_rapide": "110 km/h",
+    "autoroute": "130 km/h"
+   },
+   "plus_3t5": {
+    "ville": "50 km/h",
+    "route": "70 km/h",
+    "voie_rapide": "70 km/h",
+    "autoroute": "80 km/h"
+   }
+  },
+  "peages": "CHANGÉ en 2026 : les camping-cars de plus de 3,5 t n’ont plus besoin du système camion HU-GO, ils prennent une vignette électronique (« e-matrica ») de catégorie D2, comme les autres prennent la D1. Prix 2026 — jusqu’à 3,5 t (D1) : 1 jour 5 550 forints, 10 jours 6 900, 1 mois 11 170, un an 61 760. Plus de 3,5 t (D2) : 7 890 / 10 040 / 15 820 / 87 650. À acheter avant l’entrée sur l’autoroute, au plus tard dans les 60 minutes. Gardez le reçu : la plaque doit être exacte.",
+  "villes_zones": "À Budapest, en cas d’alerte pollution, les vieux véhicules peuvent être interdits quelques jours. Stationnement payant dans tout le centre.",
+  "obligatoire": [
+   "Feux allumés hors ville et sur autoroute",
+   "Gilet réfléchissant hors ville",
+   "Triangle, trousse de secours",
+   "Ampoules de rechange conseillées",
+   "Avertisseurs de radars interdits"
+  ],
+  "hiver": "Pas d’obligation générale de pneus hiver, mais des chaînes peuvent être exigées par panneau, et l’entrée refusée sans elles en cas de forte neige.",
+  "gaz": "GPL courant (raccord « dish »). Bouteilles locales avec adaptateur.",
+  "electricite": "230 V, prises de type allemand : la fiche française passe. Camping : prise bleue CEE ou domestique.",
+  "eau_vidange": "Campings surtout, y compris ceux des bains.",
+  "animaux": "Passeport européen, puce, vaccin contre la rage (au moins 21 jours avant). Laisse dans les lieux publics, muselière dans les transports. Chiens interdits de baignade dans le Balaton.",
+  "papiers": "Carte d’identité ou passeport valide. Véhicule qui n’est pas à votre nom : autorisation du propriétaire, avec traduction en hongrois. Un véhicule déjà abîmé à l’entrée : faites-le constater par la police, on peut vous bloquer à la sortie.",
+  "sante_urgences": "112. La carte européenne d’assurance maladie est acceptée (à demander au moins 15 jours avant le départ) ; elle ne paie pas le rapatriement : gardez une assistance. Tiques : encéphalite présente.",
+  "argent": "Forint (1 € ≈ 367). Carte courante, espèces utiles. Retirez en banque, refusez la conversion en euros.",
+  "dangers": [
+   "Alcool : tolérance ZÉRO",
+   "Passages à niveau parfois mal signalés",
+   "Bombe lacrymogène interdite"
+  ],
+  "meilleure_periode": "Avril à juin, septembre-octobre ; plein été très chaud.",
+  "bon_a_savoir": [
+   "En cas d’accident, appelez la police (112) et utilisez le constat européen",
+   "Bains thermaux : beaucoup ont une aire ou un camping à côté"
+  ],
+  "arnaques_pieges": [
+   "Faux sites de vignette : le site officiel est celui du service national de péage (nemzetiutdij.hu)",
+   "Se fier à d’anciens guides : plus de 3,5 t = HU-GO n’est plus vrai pour les camping-cars"
+  ],
+  "sources": [
+   {
+    "url": "https://www.penzcentrum.hu/utazas/20260617/mar-szorjak-a-200-ezeres-birsagokat-a-balatonnal-uj-tiltas-lepett-eletbe-2026-nyaran-erre-mindenki-figyeljen-1200629",
+    "titre": "Pénzcentrum — nouvelles interdictions et amendes au Balaton (17 juin 2026)",
+    "langue": "hu"
+   },
+   {
+    "url": "https://www.oeamtc.at/presse/oecc-wildcampen-kann-teuer-werden-diese-regeln-gelten-in-oesterreich-und-europa-88530073",
+    "titre": "Camping-club autrichien ÖCC / ÖAMTC — camping sauvage en Autriche et en Europe (30 juillet 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://avtokampi.si/novice/kje-izven-kampa-lahko-prenocite-z-avtodomom",
+    "titre": "avtokampi.si — dormir hors camping, pays par pays",
+    "langue": "sl"
+   },
+   {
+    "url": "https://www.mylpg.eu/adapters/",
+    "titre": "myLPG.eu — raccords GPL par pays et règles de remplissage",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/gasversorgung-im-ausland-diese-promobil-tipps-helfen-in-europa-und-marokko/",
+    "titre": "promobil — le gaz à l’étranger (adaptateurs)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/ungarn/fahrzeug/",
+    "titre": "ADAC (automobile club allemand) — règles de circulation et camping : Hongrie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/maut-vignette/ungarn/",
+    "titre": "ADAC — péages, vignettes et zones : Hongrie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/ungarn/einreise-zoll/",
+    "titre": "ADAC — entrée, douane et animaux : Hongrie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/ungarn/wissenswertes/",
+    "titre": "ADAC — courant, monnaie, numéros d’urgence : Hongrie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/hongrie/conseils-aux-voyageurs-entree-sejour",
+    "titre": "France Diplomatie — Hongrie : entrée et séjour (page du 15 septembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/hongrie/conseils-aux-voyageurs-informations-utiles",
+    "titre": "France Diplomatie — Hongrie : informations utiles (page du 15 septembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/hongrie/conseils-aux-voyageurs-securite",
+    "titre": "France Diplomatie — Hongrie : sécurité (page du 15 septembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/hongrie/conseils-aux-voyageurs-sante",
+    "titre": "France Diplomatie — Hongrie : santé (page du 15 septembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "moyenne"
+ },
+ {
+  "id": "slovenie",
+  "pays": "Slovénie",
+  "nuit": "En pratique : dormez dans un camping (une centaine) ou une aire (« PZA », une centaine aussi). La loi nationale sur l’ordre public a changé en janvier 2026 : elle ne punit plus en elle-même la nuit en véhicule, mais elle punit de 100 à 500 € celui qui dort dans un lieu public en gênant les autres, et laisse les COMMUNES fixer leurs règles. Onze communes des Alpes juliennes et de la vallée de la Soča (Bled, Bohinj, Bovec, Kranjska Gora, Tolmin…) appliquent depuis la saison 2026 une amende unique de 500 € (250 € si payée dans les 8 jours). Dans le parc national du Triglav : 500 € par personne. France Diplomatie rappelle qu’il est interdit de dormir dans son véhicule hors des endroits prévus.",
+  "camper_stationner": "Stationner le jour est permis là où un panneau l’autorise ; de nombreux parkings touristiques interdisent les camping-cars ou limitent la durée (12 h à Bovec par exemple).",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "50 km/h",
+    "route": "90 km/h",
+    "voie_rapide": "110 km/h",
+    "autoroute": "130 km/h"
+   },
+   "plus_3t5": {
+    "ville": "50 km/h",
+    "route": "80 km/h",
+    "voie_rapide": "80 km/h",
+    "autoroute": "80 km/h"
+   }
+  },
+  "peages": "Jusqu’à 3,5 t : vignette électronique (evinjeta.dars.si), liée à la plaque. Un VRAI camping-car (carte grise « VASP caravane » et équipements fixés) paie la catégorie 2A quelle que soit sa hauteur : 7 jours 16 €, 1 mois 32 €, un an 117,50 €. Un fourgon haut au-dessus de l’essieu avant, non enregistré camping-car, paie la 2B : le double. Sans vignette : 300 à 800 € d’amende, documents du véhicule retenus jusqu’au paiement. Plus de 3,5 t : péage au kilomètre avec le boîtier DarsGo. Tunnel des Karawanken (vers l’Autriche) : 9 €. Les routes rapides de la côte H5 et H6 sont sans vignette depuis janvier 2026.",
+  "villes_zones": "Règles de stationnement propres à Ljubljana, Bled, Piran… pas de vignette environnementale connue.",
+  "obligatoire": [
+   "Feux allumés toute la journée, toute l’année",
+   "Gilet, triangle, trousse de secours, ampoules de rechange (demandés par France Diplomatie)",
+   "Feux de détresse en reculant",
+   "Avertisseurs de radars interdits"
+  ],
+  "hiver": "Du 15 novembre au 15 mars, et dès que la route est enneigée : pneus hiver (3 mm) ou pneus été avec chaînes à bord. Cols de montagne parfois fermés : regardez l’état des routes avant de partir.",
+  "gaz": "GPL courant (raccord « dish »). Bouteilles locales avec adaptateur ; des centres remplissent parfois les bouteilles étrangères.",
+  "electricite": "230 V, prises de type allemand : la fiche française passe. Camping : prise bleue CEE.",
+  "eau_vidange": "Campings et aires PZA, bien équipées.",
+  "animaux": "Passeport européen, puce, vaccin contre la rage (au moins 21 jours avant). Laisse conseillée partout, obligatoire dans les parcs.",
+  "papiers": "Carte d’identité ou passeport valide, permis, carte grise, assurance.",
+  "sante_urgences": "112, police 113. La carte européenne d’assurance maladie est acceptée (à demander au moins 15 jours avant le départ) ; elle ne paie pas le rapatriement : gardez une assistance. Secours en montagne gratuit. Encéphalite à tiques très présente : vaccin conseillé.",
+  "argent": "Euro, carte presque partout.",
+  "dangers": [
+   "Cambriolages sur les aires d’autoroute",
+   "Ours dans le sud : pas de nourriture dehors",
+   "Routes de montagne étroites et sinueuses. Col de Vršič : nouveau système de barrières depuis 2026, et les places neuves du sommet (septembre 2026) sont prévues pour les voitures, motos et cars : n’espérez pas y garer un camping-car",
+   "Alcool : 0,5 g/l, zéro pour les moins de 21 ans et jeunes permis"
+  ],
+  "meilleure_periode": "Mai-juin et septembre ; juillet-août saturé à Bled et dans la Soča.",
+  "bon_a_savoir": [
+   "Panne sur autoroute : n’acceptez qu’un dépanneur agréé par la société d’autoroute ; club automobile AMZS : 1987"
+  ],
+  "arnaques_pieges": [
+   "Acheter la mauvaise catégorie de vignette pour un fourgon aménagé non enregistré camping-car",
+   "Croire que la nouvelle loi de 2026 autorise tout : ce sont les communes qui verbalisent"
+  ],
+  "sources": [
+   {
+    "url": "https://avtokampi.si/novice/zakon-javni-red-in-mir",
+    "titre": "avtokampi.si — nouvelle loi sur l’ordre public et nuit en véhicule (2026)",
+    "langue": "sl"
+   },
+   {
+    "url": "https://avtokampi.si/novice/nove-kazni-divje-kampiranje-gorenjska",
+    "titre": "avtokampi.si — amende unique de 500 € dans les Alpes juliennes (saison 2026)",
+    "langue": "sl"
+   },
+   {
+    "url": "https://www.gov.si/en/news/2026-08-10-new-parking-spaces-at-the-top-of-the-vrsic-pass-to-be-available-from-1-september-2026/",
+    "titre": "gov.si (État slovène) — col de Vršič, barrières et stationnement (10 août 2026)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.oeamtc.at/presse/oecc-wildcampen-kann-teuer-werden-diese-regeln-gelten-in-oesterreich-und-europa-88530073",
+    "titre": "Camping-club autrichien ÖCC / ÖAMTC — camping sauvage en Autriche et en Europe (30 juillet 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://avtokampi.si/novice/kje-izven-kampa-lahko-prenocite-z-avtodomom",
+    "titre": "avtokampi.si — dormir hors camping, pays par pays",
+    "langue": "sl"
+   },
+   {
+    "url": "https://www.mylpg.eu/adapters/",
+    "titre": "myLPG.eu — raccords GPL par pays et règles de remplissage",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/slowenien/fahrzeug/",
+    "titre": "ADAC (automobile club allemand) — règles de circulation et camping : Slovénie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/maut-vignette/slowenien/",
+    "titre": "ADAC — péages, vignettes et zones : Slovénie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/slowenien/einreise-zoll/",
+    "titre": "ADAC — entrée, douane et animaux : Slovénie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/slowenien/wissenswertes/",
+    "titre": "ADAC — courant, monnaie, numéros d’urgence : Slovénie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/slovenie/conseils-aux-voyageurs-entree-sejour",
+    "titre": "France Diplomatie — Slovénie : entrée et séjour (page du 17 décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/slovenie/conseils-aux-voyageurs-informations-utiles",
+    "titre": "France Diplomatie — Slovénie : informations utiles (page du 17 décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/slovenie/conseils-aux-voyageurs-securite",
+    "titre": "France Diplomatie — Slovénie : sécurité (page du 17 décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/slovenie/conseils-aux-voyageurs-sante",
+    "titre": "France Diplomatie — Slovénie : santé (page du 17 décembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "élevée"
+ },
+ {
+  "id": "croatie",
+  "pays": "Croatie",
+  "nuit": "INTERDIT partout hors des campings et aires autorisées, même garé et fermé, même dans une simple voiture (France Diplomatie, 15 septembre 2026). Contrôles tous les matins sur la côte l’été. Amendes selon la commune : 130 € sur place à Raša (juillet 2026), 200 € à Umag (moitié si payée tout de suite), et de 200 à 1 300 € d’après la presse croate. Dormir sur un terrain privé qui n’est pas un camping déclaré est aussi interdit. Réservez en juillet-août.",
+  "camper_stationner": "De jour, stationnement permis là où il n’est pas interdit ; de nombreuses villes côtières refusent les camping-cars dans leurs parkings. La nuit, aucune différence : camping obligatoire.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "50 km/h",
+    "route": "90 km/h",
+    "voie_rapide": "110 km/h",
+    "autoroute": "130 km/h"
+   },
+   "plus_3t5": {
+    "ville": "50 km/h",
+    "route": "80 km/h",
+    "voie_rapide": "80 km/h",
+    "autoroute": "90 km/h"
+   }
+  },
+  "peages": "Aujourd’hui : péage à barrière (carte, espèces ou badge ENC) ; un camping-car de plus de 1,90 m de haut est en classe 2, plus de 3,5 t en classe 3. À PARTIR DU 1er MARS 2027 : plus de barrières, péage numérique automatique ; il faudra enregistrer sa plaque AVANT de rouler (site ou application du nouveau système « Crolibertas », ou voies d’entrée équipées), étrangers compris ; plus de 3,5 t : boîtier obligatoire. Sans enregistrement, on annonce une surtaxe et une amende de plusieurs centaines d’euros. Vérifiez la date peu avant de partir. À part : tunnel de l’Učka en Istrie (6,20 €). Pas de vignette.",
+  "villes_zones": "Dubrovnik : inscription obligatoire pour les véhicules dans la zone de la vieille ville du 1er avril au 31 octobre ; laissez le camping-car au camping et prenez le bus. Vieilles villes de la côte fermées aux véhicules.",
+  "obligatoire": [
+   "Feux allumés le jour du 1er novembre au 31 mars",
+   "Gilet réfléchissant, à porter hors du véhicule",
+   "Triangle (deux avec une remorque)",
+   "Ampoules de rechange conseillées"
+  ],
+  "hiver": "Du 15 novembre au 15 avril : équipement d’hiver obligatoire sur les routes désignées (surtout Lika et Gorski Kotar) : pneus hiver au moins sur l’essieu moteur, 4 mm de gomme, et chaînes à bord.",
+  "gaz": "GPL courant (raccord « dish »). Remplissage de bouteilles étrangères parfois possible, mais la Croatie demande une épreuve de moins de 5 ans d’après promobil. Bouteilles locales avec adaptateur.",
+  "electricite": "230 V, prises de type allemand : la fiche française passe. Camping : prise bleue CEE.",
+  "eau_vidange": "Campings presque uniquement.",
+  "animaux": "Passeport européen, puce, vaccin contre la rage (au moins 21 jours avant). En arrivant d’un pays hors UE, passage par un poste-frontière autorisé ; retour d’Albanie ou de Turquie : analyse de sang (titrage de la rage) exigée.",
+  "papiers": "Carte d’identité ou passeport valide. Permis, carte grise, assurance ; gardez une attestation (carte verte) car vous sortez facilement de l’Union européenne (Bosnie, Monténégro). Files d’attente aux frontières extérieures.",
+  "sante_urgences": "112, police 192. La carte européenne d’assurance maladie est acceptée (à demander au moins 15 jours avant le départ) ; elle ne paie pas le rapatriement : gardez une assistance. Tiques : encéphalite dans le Nord et l’intérieur.",
+  "argent": "Euro. Espèces utiles dans les petits commerces et marchés.",
+  "dangers": [
+   "Vent « bora » très violent : le pont de Pag, celui de Krk et la route côtière sont alors interdits aux caravanes, fourgons hauts, ou à tous (bulletins du club HAK)",
+   "Mines : la Croatie s’est déclarée entièrement déminée en 2026 (France Diplomatie) ; l’ADAC conseille encore de rester sur les routes et chemins dans les anciennes zones de front",
+   "Alcool : 0,5 g/l, mais ZÉRO au volant d’un véhicule de plus de 3,5 t et pour les moins de 25 ans",
+   "Incendies de forêt l’été : aucun feu"
+  ],
+  "meilleure_periode": "Mai, juin et septembre.",
+  "bon_a_savoir": [
+   "Après un accident, appelez la police : son constat est demandé à la frontière",
+   "Le pont de Pelješac évite de traverser la Bosnie pour aller à Dubrovnik"
+  ],
+  "arnaques_pieges": [
+   "Compter sur une « nuit discrète » : la Croatie est le pays le plus contrôlé de la région",
+   "Rouler après le 1er mars 2027 sans avoir enregistré sa plaque",
+   "Terrains « chez l’habitant » non déclarés : l’amende est pour vous aussi"
+  ],
+  "sources": [
+   {
+    "url": "https://informator.hr/vijesti/novi-sustav-naplate-cestarine-u-punoj-funkciji-od-1-ozujka-2027",
+    "titre": "Informator.hr — nouveau péage à partir du 1er mars 2027",
+    "langue": "hr"
+   },
+   {
+    "url": "https://dnevnik.hr/vijesti/hrvatska/ilegalni-kampisti-puni-opravdanja-sve-dok-ne-dodju-komunalci-izdavanje-kazni---786688.html",
+    "titre": "Dnevnik.hr — amendes pour camping illégal (13 juin 2023)",
+    "langue": "hr"
+   },
+   {
+    "url": "https://n1info.si/novice/svet/kampisti-na-hrvaski-obali-parkirajo-tik-ob-morju-ko-jih-ujamejo-so-polni-izgovorov/",
+    "titre": "N1 Slovénie — contrôles à Umag (6 août 2025)",
+    "langue": "sl"
+   },
+   {
+    "url": "https://openvan.camp/en/news/law/ozon-brojni-kamperi-u-zasticenim-podrucjima-na",
+    "titre": "openvan.camp — amende de 130 € à Raša (juillet 2026, reprise de presse)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.tportal.hr/vijesti/clanak/vjetar-i-snijeg-stvaraju-probleme-zatvorena-dionica-a1-kamioni-ne-mogu-prema-dalmaciji-20250215",
+    "titre": "tportal.hr — routes fermées par la bora, bulletin HAK (15 février 2025)",
+    "langue": "hr"
+   },
+   {
+    "url": "https://www.oeamtc.at/presse/oecc-wildcampen-kann-teuer-werden-diese-regeln-gelten-in-oesterreich-und-europa-88530073",
+    "titre": "Camping-club autrichien ÖCC / ÖAMTC — camping sauvage en Autriche et en Europe (30 juillet 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mylpg.eu/adapters/",
+    "titre": "myLPG.eu — raccords GPL par pays et règles de remplissage",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/gasversorgung-im-ausland-diese-promobil-tipps-helfen-in-europa-und-marokko/",
+    "titre": "promobil — le gaz à l’étranger (adaptateurs)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/kroatien/fahrzeug/",
+    "titre": "ADAC (automobile club allemand) — règles de circulation et camping : Croatie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/maut-vignette/kroatien/",
+    "titre": "ADAC — péages, vignettes et zones : Croatie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/kroatien/einreise-zoll/",
+    "titre": "ADAC — entrée, douane et animaux : Croatie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/kroatien/wissenswertes/",
+    "titre": "ADAC — courant, monnaie, numéros d’urgence : Croatie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/croatie/conseils-aux-voyageurs-entree-sejour",
+    "titre": "France Diplomatie — Croatie : entrée et séjour (page du 15 septembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/croatie/conseils-aux-voyageurs-informations-utiles",
+    "titre": "France Diplomatie — Croatie : informations utiles (page du 15 septembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/croatie/conseils-aux-voyageurs-securite",
+    "titre": "France Diplomatie — Croatie : sécurité (page du 15 septembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/croatie/conseils-aux-voyageurs-sante",
+    "titre": "France Diplomatie — Croatie : santé (page du 15 septembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "élevée"
+ },
+ {
+  "id": "bosnie-herzegovine",
+  "pays": "Bosnie-Herzégovine",
+  "nuit": "Camping libre interdit (ADAC). Mais surtout, ne quittez JAMAIS les routes goudronnées et les chemins fréquentés : il reste des mines de la guerre, y compris dans des forêts et des villages abandonnés. Dormez dans un camping (nombreux petits campings familiaux autour de Mostar, Sarajevo, Jajce et le long de l’Una) ou chez un particulier avec son accord. Nous n’avons pas trouvé de texte officiel ni de montant d’amende.",
+  "camper_stationner": "Se garer de jour en ville : parkings payants, souvent gardés, à préférer. Aucune règle claire trouvée sur la simple nuit garée : à éviter hors camping.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "50 km/h",
+    "route": "80 km/h",
+    "voie_rapide": "100 km/h",
+    "autoroute": "130 km/h"
+   },
+   "plus_3t5": {
+    "ville": "50 km/h",
+    "route": "80 km/h",
+    "voie_rapide": "80 km/h",
+    "autoroute": "80 km/h"
+   }
+  },
+  "peages": "Autoroutes à péage classique, paiement en marks convertibles, par carte, souvent en euros. Pas de vignette.",
+  "villes_zones": "Pas de zone à vignette connue. Centre de Sarajevo et de Mostar étroits : garez-vous à l’extérieur.",
+  "obligatoire": [
+   "Feux allumés toute la journée, toute l’année",
+   "Gilet réfléchissant à porter hors du véhicule",
+   "Triangle, trousse de secours et ampoules de rechange (demandés par France Diplomatie)",
+   "Avertisseurs de radars interdits, y compris la fonction radars du GPS"
+  ],
+  "hiver": "Du 1er novembre au 1er avril : pneus hiver, ou pneus à 4 mm avec chaînes à bord. Beaucoup de cols restent fermés ou non déneigés.",
+  "gaz": "GPL dans beaucoup de stations (raccord « dish » d’après l’ADAC et myLPG). Bouteilles françaises non échangées : arrivez avec le plein ; en cas de besoin, bouteille locale avec le bon adaptateur, essai d’étanchéité compris.",
+  "electricite": "230 V (220 V affichés), prises rondes de type allemand : la fiche française passe d’après l’ADAC. Le courant des petits campings est parfois faible ou mal relié à la terre : un testeur de prise vendu en magasin est utile.",
+  "eau_vidange": "Campings seulement, vidange rare : videz avant d’entrer. France Diplomatie conseille l’eau en bouteille.",
+  "animaux": "Puce, passeport, rage (21 jours au moins). Retour dans l’Union européenne : pas d’analyse de sang exigée depuis la Bosnie. Chiens errants : gardez le vôtre près de vous.",
+  "papiers": "Passeport (encore valable 3 mois) ou carte d’identité NON prolongée. Attestation d’assurance internationale (« carte verte ») avec la mention BIH : la demander à votre assureur, sinon assurance à acheter à la frontière. Séjour de 3 jours ou plus : déclaration à la police dans les 48 h (l’hôtel ou le camping la fait).",
+  "sante_urgences": "112 dans la plupart des cas. La carte européenne d’assurance maladie n’est PAS valable ici : prenez une assurance santé et rapatriement avant de partir. Police 122, pompiers 123, ambulance 124.",
+  "argent": "Mark convertible (1 € = 1,956), euros souvent acceptés. Espèces utiles hors des villes.",
+  "dangers": [
+   "Mines hors des routes : panneaux rouges avec tête de mort, mais pas partout",
+   "Routes de montagne dégradées, conduite imprudente, animaux : évitez la nuit",
+   "Vols dans les véhicules l’été et pickpockets à Mostar",
+   "Alcool : 0,3 g/l"
+  ],
+  "meilleure_periode": "Mai, juin, septembre.",
+  "bon_a_savoir": [
+   "Files d’attente possibles aux frontières de l’Union européenne depuis le contrôle électronique des voyageurs non européens (système EES) : les Français n’ont pas à s’y inscrire, mais attendent aussi.",
+   "Hors des forfaits européens : le téléphone et l’internet peuvent coûter très cher, vérifiez avant la frontière",
+   "Amendes : à payer à la banque ou à la poste sous 8 jours, pas de la main à la main"
+  ],
+  "arnaques_pieges": [
+   "Amende réclamée en espèces par un agent : demandez le procès-verbal",
+   "Se fier au GPS qui propose une piste de montagne"
+  ],
+  "sources": [
+   {
+    "url": "https://avtokampi.si/novice/kje-izven-kampa-lahko-prenocite-z-avtodomom",
+    "titre": "avtokampi.si — dormir hors camping, pays par pays",
+    "langue": "sl"
+   },
+   {
+    "url": "https://www.oeamtc.at/presse/oecc-wildcampen-kann-teuer-werden-diese-regeln-gelten-in-oesterreich-und-europa-88530073",
+    "titre": "Camping-club autrichien ÖCC / ÖAMTC — camping sauvage en Autriche et en Europe (30 juillet 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mylpg.eu/adapters/",
+    "titre": "myLPG.eu — raccords GPL par pays et règles de remplissage",
+    "langue": "en"
+   },
+   {
+    "url": "https://food.ec.europa.eu/animals/movement-pets/eu-legislation/listing-territories-and-non-eu-countries_en",
+    "titre": "Commission européenne — pays hors UE dispensés du titrage de la rage",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/bosnien-herzegowina/fahrzeug/",
+    "titre": "ADAC (automobile club allemand) — règles de circulation et camping : Bosnie-Herzégovine",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/maut-vignette/bosnien-herzegowina/",
+    "titre": "ADAC — péages, vignettes et zones : Bosnie-Herzégovine",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/bosnien-herzegowina/einreise-zoll/",
+    "titre": "ADAC — entrée, douane et animaux : Bosnie-Herzégovine",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/bosnien-herzegowina/wissenswertes/",
+    "titre": "ADAC — courant, monnaie, numéros d’urgence : Bosnie-Herzégovine",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bosnie-herzegovine/conseils-aux-voyageurs-entree-sejour",
+    "titre": "France Diplomatie — Bosnie-Herzégovine : entrée et séjour (page du 10 décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bosnie-herzegovine/conseils-aux-voyageurs-informations-utiles",
+    "titre": "France Diplomatie — Bosnie-Herzégovine : informations utiles (page du 10 décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bosnie-herzegovine/conseils-aux-voyageurs-securite",
+    "titre": "France Diplomatie — Bosnie-Herzégovine : sécurité (page du 10 décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bosnie-herzegovine/conseils-aux-voyageurs-sante",
+    "titre": "France Diplomatie — Bosnie-Herzégovine : santé (page du 10 décembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "moyenne"
+ },
+ {
+  "id": "montenegro",
+  "pays": "Monténégro",
+  "nuit": "Camping libre interdit, avec des contrôles surtout dans les parcs nationaux, les réserves, sur les plages et la côte (ADAC). Possible chez un particulier avec son accord. En 2026, une association locale demandait des contrôles plus sévères des camping-cars dans les zones protégées. Le texte officiel et le tarif national n’ont pas été trouvés. Petits campings nombreux dans la baie de Kotor, à Ulcinj, autour du Durmitor et du lac de Skadar.",
+  "camper_stationner": "De jour, stationnement normal ; bouches de Kotor et Budva saturées l’été, avec peu de places à la taille d’un camping-car.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "50 km/h",
+    "route": "80 km/h",
+    "voie_rapide": "80 km/h (100 si panneau)",
+    "autoroute": "100 km/h ou plus si panneau"
+   },
+   "plus_3t5": {
+    "ville": "50 km/h",
+    "route": "80 km/h",
+    "voie_rapide": "80 km/h",
+    "autoroute": "80 km/h"
+   }
+  },
+  "peages": "Tunnel de Sozina entre le lac de Skadar et la côte (environ 5 € selon la classe). Autoroute A1 au nord de Podgorica à péage. Bac Kamenari–Lepetane pour éviter le tour de la baie de Kotor (payant). Pas de vignette.",
+  "villes_zones": "Vieilles villes fermées aux véhicules. Pas de zone à vignette connue.",
+  "obligatoire": [
+   "Feux allumés toute la journée, toute l’année",
+   "Gilet réfléchissant à bord, à porter hors du véhicule",
+   "Triangle ; ampoules de rechange conseillées",
+   "Plus de 3,5 t : petite pelle à neige du 15 novembre au 31 mars",
+   "Interdit de tourner à droite au feu rouge"
+  ],
+  "hiver": "Du 15 novembre à fin mars : pneus hiver et chaînes à bord, surtout au nord et à Žabljak.",
+  "gaz": "GPL dans beaucoup de stations (raccord « dish » d’après l’ADAC et myLPG). Bouteilles françaises non échangées : arrivez avec le plein ; en cas de besoin, bouteille locale avec le bon adaptateur, essai d’étanchéité compris.",
+  "electricite": "230 V (220 V affichés), prises rondes de type allemand : la fiche française passe d’après l’ADAC. Le courant des petits campings est parfois faible ou mal relié à la terre : un testeur de prise vendu en magasin est utile.",
+  "eau_vidange": "Campings seulement. Eau du robinet jugée bonne dans les grandes villes, moins sûre à la campagne et en plein été : l’eau en bouteille reste conseillée.",
+  "animaux": "Règles plus strictes que chez les voisins d’après l’ADAC : puce, rage, certificat vétérinaire récent, analyse de sang (titrage de la rage) et vermifuge. Appelez l’ambassade ou un vétérinaire des semaines avant. Retour vers l’Union européenne : analyse de sang non exigée depuis ce pays.",
+  "papiers": "Passeport, ou carte d’identité pour moins de 30 jours. Le CONDUCTEUR doit être le propriétaire du véhicule et montrer les ORIGINAUX (carte grise, assurance), sinon l’entrée peut être refusée. Hébergement privé : s’enregistrer dans les 24 h à l’office de tourisme (amende à partir de 60 €) ; le camping le fait pour vous. Demandez à votre assureur une attestation internationale.",
+  "sante_urgences": "112 dans la plupart des cas. La carte européenne d’assurance maladie n’est PAS valable ici : prenez une assurance santé et rapatriement avant de partir. Police 122, pompiers 123, ambulance 124. Certains médicaments sont introuvables : emportez vos traitements avec l’ordonnance.",
+  "argent": "Euro (le pays l’utilise sans être dans l’Union). Carte presque partout.",
+  "dangers": [
+   "Routes de corniche étroites, sans barrière, dépassements dangereux",
+   "Canyon du Tara et Durmitor : tunnels bas et non éclairés, vérifiez votre hauteur",
+   "Orages, inondations et chutes de pierres d’octobre à mars ; petits séismes",
+   "Alcool : 0,3 g/l"
+  ],
+  "meilleure_periode": "Mai-juin et septembre-octobre.",
+  "bon_a_savoir": [
+   "Files d’attente possibles aux frontières de l’Union européenne depuis le contrôle électronique des voyageurs non européens (système EES) : les Français n’ont pas à s’y inscrire, mais attendent aussi.",
+   "Hors des forfaits européens : coupez les données mobiles ou prenez une carte locale",
+   "Amendes payées à la poste ou à la banque sous 8 jours"
+  ],
+  "arnaques_pieges": [
+   "Venir avec le véhicule d’un ami ou d’un parent : refus possible à la frontière",
+   "Plage « tranquille » en réserve naturelle : contrôles et amendes"
+  ],
+  "sources": [
+   {
+    "url": "https://openvan.camp/en/montenegro",
+    "titre": "openvan.camp — Monténégro, actualités (2026)",
+    "langue": "en"
+   },
+   {
+    "url": "https://avtokampi.si/novice/kje-izven-kampa-lahko-prenocite-z-avtodomom",
+    "titre": "avtokampi.si — dormir hors camping, pays par pays",
+    "langue": "sl"
+   },
+   {
+    "url": "https://www.oeamtc.at/presse/oecc-wildcampen-kann-teuer-werden-diese-regeln-gelten-in-oesterreich-und-europa-88530073",
+    "titre": "Camping-club autrichien ÖCC / ÖAMTC — camping sauvage en Autriche et en Europe (30 juillet 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mylpg.eu/adapters/",
+    "titre": "myLPG.eu — raccords GPL par pays et règles de remplissage",
+    "langue": "en"
+   },
+   {
+    "url": "https://food.ec.europa.eu/animals/movement-pets/eu-legislation/listing-territories-and-non-eu-countries_en",
+    "titre": "Commission européenne — pays hors UE dispensés du titrage de la rage",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/montenegro/fahrzeug/",
+    "titre": "ADAC (automobile club allemand) — règles de circulation et camping : Monténégro",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/maut-vignette/montenegro/",
+    "titre": "ADAC — péages, vignettes et zones : Monténégro",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/montenegro/einreise-zoll/",
+    "titre": "ADAC — entrée, douane et animaux : Monténégro",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/montenegro/wissenswertes/",
+    "titre": "ADAC — courant, monnaie, numéros d’urgence : Monténégro",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/montenegro/conseils-aux-voyageurs-entree-sejour",
+    "titre": "France Diplomatie — Monténégro : entrée et séjour (page du 14 décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/montenegro/conseils-aux-voyageurs-informations-utiles",
+    "titre": "France Diplomatie — Monténégro : informations utiles (page du 14 décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/montenegro/conseils-aux-voyageurs-securite",
+    "titre": "France Diplomatie — Monténégro : sécurité (page du 14 décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/montenegro/conseils-aux-voyageurs-sante",
+    "titre": "France Diplomatie — Monténégro : santé (page du 14 décembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "moyenne"
+ },
+ {
+  "id": "albanie",
+  "pays": "Albanie",
+  "nuit": "Le pays le plus souple de la région, mais les sources ne sont pas toutes d’accord. L’ADAC écrit que camper est en principe permis, sauf dans les parcs nationaux et zones protégées où c’est interdit ou limité ; un site local cite 100 à 300 € d’amende dans le parc de Llogara. Renseignez-vous auprès de la commune et demandez toujours au propriétaire d’un terrain. Nous n’avons pas trouvé de loi officielle en ligne. Les campings sont nombreux, bon marché et accueillants : à préférer sur la côte l’été.",
+  "camper_stationner": "Se garer est rarement un problème ; demander au café ou au restaurant voisin suffit souvent. Ne vous installez pas dans les zones protégées ni sur les plages gérées.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "40 km/h (camping-car)",
+    "route": "70 km/h",
+    "voie_rapide": "70 km/h",
+    "autoroute": "90 km/h"
+   },
+   "plus_3t5": {
+    "ville": "40 km/h",
+    "route": "70 km/h",
+    "voie_rapide": "70 km/h",
+    "autoroute": "90 km/h"
+   }
+  },
+  "peages": "Trois péages connus : autoroute Thumanë–Kashar vers Tirana (environ 6 € pour un camping-car), tunnel de Kalimash vers le Kosovo (environ 11 €), tunnel de Llogara vers la côte sud (environ 10 €). Euros acceptés. Pas de vignette.",
+  "villes_zones": "Pas de zone à faibles émissions connue ; circulation très dense à Tirana : contournez.",
+  "obligatoire": [
+   "Feux allumés toute la journée",
+   "Triangle, trousse de secours, gilet conseillé",
+   "Chaînes à neige à bord du 1er novembre au 30 avril"
+  ],
+  "hiver": "Pas d’obligation générale de pneus hiver, mais chaînes à bord du 1er novembre au 30 avril. Routes de montagne du Nord souvent coupées.",
+  "gaz": "GPL dans beaucoup de stations (raccord « dish » d’après l’ADAC et myLPG). Bouteilles françaises non échangées : arrivez avec le plein ; en cas de besoin, bouteille locale avec le bon adaptateur, essai d’étanchéité compris.",
+  "electricite": "230 V (220 V affichés), prises rondes de type allemand : la fiche française passe d’après l’ADAC. Le courant des petits campings est parfois faible ou mal relié à la terre : un testeur de prise vendu en magasin est utile.",
+  "eau_vidange": "Campings, parfois stations de lavage de camions. Eau du robinet déconseillée pour boire : bouteille, ou filtre adapté du commerce.",
+  "animaux": "Puce, rage, certificat de santé du vétérinaire. ATTENTION AU RETOUR : l’Albanie est classée à risque pour la rage. Pour rentrer dans l’Union européenne, une ANALYSE DE SANG (titrage) est obligatoire ; faite en France avant le départ (au moins 30 jours après le vaccin) et notée au passeport, elle évite trois mois d’attente. Vaccinez à temps, ne laissez jamais le vaccin expirer.",
+  "papiers": "Passeport ou carte d’identité valable encore 3 mois après le retour ; la carte prolongée de 5 ans n’est pas acceptée. Attestation d’assurance internationale (« carte verte ») avec mention AL, sinon assurance à acheter à la frontière. Véhicule d’un autre : autorisation écrite.",
+  "sante_urgences": "112 dans la plupart des cas. La carte européenne d’assurance maladie n’est PAS valable ici : prenez une assurance santé et rapatriement avant de partir. Police 129, ambulance 127. Hôpitaux privés de Tirana à préférer.",
+  "argent": "Lek (1 € ≈ 90). Espèces indispensables ; euros acceptés sur la côte à un taux moins bon. Les distributeurs prennent des frais élevés.",
+  "dangers": [
+   "Conduite imprévisible, animaux, piétons et trous : ne roulez pas la nuit",
+   "Pistes de montagne (Theth, Valbona, Gjipe) : beaucoup sont impossibles en camping-car",
+   "Alcool : pratiquement zéro (0,1 g/l), retrait de permis",
+   "Accident avec blessé : le conducteur peut être gardé jusqu’à 48 h"
+  ],
+  "meilleure_periode": "Mai, juin, septembre et début octobre.",
+  "bon_a_savoir": [
+   "Beaucoup de stations-service ; le gazole y est plutôt cher (environ 2,1 € le litre selon l’ADAC)",
+   "Hors des forfaits européens : une carte locale coûte peu"
+  ],
+  "arnaques_pieges": [
+   "Oublier le titrage de la rage : l’animal peut être bloqué à la frontière grecque ou italienne",
+   "Distributeurs qui « convertissent » : refusez"
+  ],
+  "sources": [
+   {
+    "url": "https://himara.net/",
+    "titre": "himara.net — conseils aux campeurs, côte sud (blog local, source secondaire)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.oeamtc.at/presse/oecc-wildcampen-kann-teuer-werden-diese-regeln-gelten-in-oesterreich-und-europa-88530073",
+    "titre": "Camping-club autrichien ÖCC / ÖAMTC — camping sauvage en Autriche et en Europe (30 juillet 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mylpg.eu/adapters/",
+    "titre": "myLPG.eu — raccords GPL par pays et règles de remplissage",
+    "langue": "en"
+   },
+   {
+    "url": "https://food.ec.europa.eu/animals/movement-pets/eu-legislation/listing-territories-and-non-eu-countries_en",
+    "titre": "Commission européenne — pays hors UE dispensés du titrage de la rage",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/albanien/fahrzeug/",
+    "titre": "ADAC (automobile club allemand) — règles de circulation et camping : Albanie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/maut-vignette/albanien/",
+    "titre": "ADAC — péages, vignettes et zones : Albanie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/albanien/einreise-zoll/",
+    "titre": "ADAC — entrée, douane et animaux : Albanie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/albanien/wissenswertes/",
+    "titre": "ADAC — courant, monnaie, numéros d’urgence : Albanie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/albanie/conseils-aux-voyageurs-entree-sejour",
+    "titre": "France Diplomatie — Albanie : entrée et séjour (page du 15 septembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/albanie/conseils-aux-voyageurs-informations-utiles",
+    "titre": "France Diplomatie — Albanie : informations utiles (page du 15 septembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/albanie/conseils-aux-voyageurs-securite",
+    "titre": "France Diplomatie — Albanie : sécurité (page du 15 septembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/albanie/conseils-aux-voyageurs-sante",
+    "titre": "France Diplomatie — Albanie : santé (page du 15 septembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "moyenne"
+ },
+ {
+  "id": "macedoine-du-nord",
+  "pays": "Macédoine du Nord",
+  "nuit": "Camping libre interdit hors des lieux prévus ; possible sur un terrain privé avec l’accord du propriétaire (ADAC). Contrôles surtout autour du lac d’Ohrid et dans les parcs. Texte officiel et montant des amendes non trouvés. Peu de campings, parfois vieillissants : demandez à un restaurant ou à un hôtel, c’est l’usage.",
+  "camper_stationner": "Stationnement de jour normal. La nuit, camping ou accord du propriétaire.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "50 km/h",
+    "route": "80 km/h (camping-car)",
+    "voie_rapide": "80 km/h",
+    "autoroute": "80 km/h (camping-car, selon l’ADAC ; 120 à 130 pour les voitures)"
+   },
+   "plus_3t5": {
+    "ville": "50 km/h",
+    "route": "80 km/h",
+    "voie_rapide": "80 km/h",
+    "autoroute": "80 km/h"
+   }
+  },
+  "peages": "Autoroutes à péage à barrière : dinars (denars), euros ou carte. Un camping-car paie le plus souvent en classe supérieure à une voiture. Pas de vignette.",
+  "villes_zones": "Pas de zone à vignette connue. Skopje est très polluée l’hiver.",
+  "obligatoire": [
+   "Feux allumés toute la journée, toute l’année",
+   "Corde ou barre de remorquage À BORD",
+   "Gilet à porter la nuit hors ville",
+   "Triangle, trousse de secours, ampoules de rechange conseillées",
+   "Plus de 3,5 t : petite pelle à neige l’hiver"
+  ],
+  "hiver": "Du 15 novembre au 15 mars : pneus hiver à 4 mm, ou pneus été à 4 mm avec chaînes à bord ; au-dessus de 3,5 t, 6 mm.",
+  "gaz": "GPL dans beaucoup de stations (raccord « dish » d’après l’ADAC et myLPG). Bouteilles françaises non échangées : arrivez avec le plein ; en cas de besoin, bouteille locale avec le bon adaptateur, essai d’étanchéité compris.",
+  "electricite": "230 V (220 V affichés), prises rondes de type allemand : la fiche française passe d’après l’ADAC. Le courant des petits campings est parfois faible ou mal relié à la terre : un testeur de prise vendu en magasin est utile.",
+  "eau_vidange": "Presque aucune borne : videz avant d’entrer et dans les campings. Eau en bouteille conseillée.",
+  "animaux": "Puce, passeport, rage (21 jours). Une analyse de sang est demandée si l’animal vient d’un pays à risque comme l’Albanie. Retour vers l’Union européenne : analyse non exigée depuis ce pays.",
+  "papiers": "Passeport valable encore 6 mois, ou carte d’identité valide. « Carte verte » d’assurance avec mention MK EXIGÉE à l’entrée : à demander à votre assureur, sinon assurance à la frontière. Hébergement privé : se déclarer dans les 48 h.",
+  "sante_urgences": "112 dans la plupart des cas. La carte européenne d’assurance maladie n’est PAS valable ici : prenez une assurance santé et rapatriement avant de partir. Police 192, pompiers 193, ambulance 194.",
+  "argent": "Denar (1 € ≈ 61,5). Espèces utiles.",
+  "dangers": [
+   "Routes secondaires dégradées ; conduite de nuit à éviter",
+   "Accident : ne déplacez pas le véhicule, appelez la police, sans rapport officiel pas de remboursement",
+   "Zones de montagne proches du Kosovo : prudence",
+   "Alcool : 0,5 g/l"
+  ],
+  "meilleure_periode": "Mai à juin, septembre.",
+  "bon_a_savoir": [
+   "Hors des forfaits européens : vérifiez votre abonnement",
+   "Amendes à payer à la banque ou à la poste"
+  ],
+  "arnaques_pieges": [
+   "Entrer sans carte verte et payer une assurance chère à la frontière",
+   "Oublier la corde de remorquage lors d’un contrôle"
+  ],
+  "sources": [
+   {
+    "url": "https://avtokampi.si/novice/kje-izven-kampa-lahko-prenocite-z-avtodomom",
+    "titre": "avtokampi.si — dormir hors camping, pays par pays",
+    "langue": "sl"
+   },
+   {
+    "url": "https://www.oeamtc.at/presse/oecc-wildcampen-kann-teuer-werden-diese-regeln-gelten-in-oesterreich-und-europa-88530073",
+    "titre": "Camping-club autrichien ÖCC / ÖAMTC — camping sauvage en Autriche et en Europe (30 juillet 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mylpg.eu/adapters/",
+    "titre": "myLPG.eu — raccords GPL par pays et règles de remplissage",
+    "langue": "en"
+   },
+   {
+    "url": "https://food.ec.europa.eu/animals/movement-pets/eu-legislation/listing-territories-and-non-eu-countries_en",
+    "titre": "Commission européenne — pays hors UE dispensés du titrage de la rage",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/nordmazedonien/fahrzeug/",
+    "titre": "ADAC (automobile club allemand) — règles de circulation et camping : Macédoine du Nord",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/maut-vignette/nordmazedonien/",
+    "titre": "ADAC — péages, vignettes et zones : Macédoine du Nord",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/nordmazedonien/einreise-zoll/",
+    "titre": "ADAC — entrée, douane et animaux : Macédoine du Nord",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/nordmazedonien/wissenswertes/",
+    "titre": "ADAC — courant, monnaie, numéros d’urgence : Macédoine du Nord",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/macedoine-du-nord/conseils-aux-voyageurs-entree-sejour",
+    "titre": "France Diplomatie — Macédoine du Nord : entrée et séjour (page du 14 décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/macedoine-du-nord/conseils-aux-voyageurs-informations-utiles",
+    "titre": "France Diplomatie — Macédoine du Nord : informations utiles (page du 14 décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/macedoine-du-nord/conseils-aux-voyageurs-securite",
+    "titre": "France Diplomatie — Macédoine du Nord : sécurité (page du 14 décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/macedoine-du-nord/conseils-aux-voyageurs-sante",
+    "titre": "France Diplomatie — Macédoine du Nord : santé (page du 14 décembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "moyenne"
+ },
+ {
+  "id": "serbie",
+  "pays": "Serbie",
+  "nuit": "Camping libre interdit ; sur un terrain privé, il faut l’accord du propriétaire (ADAC). France Diplomatie conseille un parking surveillé pour la nuit. Texte officiel et tarif non trouvés. Campings peu nombreux : Belgrade, Danube, Voïvodine, Tara, Zlatibor ; en transit, motels d’autoroute avec parking gardé.",
+  "camper_stationner": "De jour : normal, payant dans les villes (paiement par SMS local, parfois impossible avec un numéro français : cherchez un parking à barrière).",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "50 km/h",
+    "route": "80 km/h",
+    "voie_rapide": "100 km/h",
+    "autoroute": "130 km/h"
+   },
+   "plus_3t5": {
+    "ville": "50 km/h",
+    "route": "80 km/h",
+    "voie_rapide": "80 km/h",
+    "autoroute": "80 km/h"
+   }
+  },
+  "peages": "Autoroutes à péage à barrière : dinars, euros ou carte. Attention aux radars de tronçon, calculés avec les tickets de péage. Pas de vignette.",
+  "villes_zones": "Pas de zone à vignette connue.",
+  "obligatoire": [
+   "Feux allumés toute la journée, toute l’année",
+   "Gilet à bord et à porter hors du véhicule",
+   "Corde ou barre de remorquage",
+   "Triangle (deux avec remorque), trousse de secours, ampoules conseillées",
+   "Lors d’un contrôle : tout le monde reste assis dans le véhicule"
+  ],
+  "hiver": "Du 1er novembre au 1er avril (France Diplomatie dit 30 avril) : pneus hiver à 4 mm si la route est enneigée ou verglacée, et chaînes dans le coffre.",
+  "gaz": "GPL dans beaucoup de stations (raccord « dish » d’après l’ADAC et myLPG). Bouteilles françaises non échangées : arrivez avec le plein ; en cas de besoin, bouteille locale avec le bon adaptateur, essai d’étanchéité compris.",
+  "electricite": "230 V (220 V affichés), prises rondes de type allemand : la fiche française passe d’après l’ADAC. Le courant des petits campings est parfois faible ou mal relié à la terre : un testeur de prise vendu en magasin est utile.",
+  "eau_vidange": "Campings seulement.",
+  "animaux": "Puce, passeport, rage, et d’après l’ADAC plusieurs autres vaccins à jour (chien : maladie de Carré, parvovirose, leptospirose… ; chat : typhus, coryza). Retour vers l’Union européenne : pas d’analyse de sang exigée. Voir le vétérinaire deux mois avant.",
+  "papiers": "Passeport ou carte d’identité valide. Assurance internationale avec mention SRB. Plaques provisoires (« WW ») refusées sans démarche en douane. Hébergement privé : déclaration à la police dans les 24 h. ORDONNANCE pour tous vos médicaments : contrôles stricts à la route l’été, certains médicaments français sont interdits.",
+  "sante_urgences": "112 dans la plupart des cas. La carte européenne d’assurance maladie n’est PAS valable ici : prenez une assurance santé et rapatriement avant de partir. Police 192, pompiers 193, ambulance 194. Cliniques privées conseillées.",
+  "argent": "Dinar (1 € ≈ 118), seule monnaie acceptée dans les commerces. Gardez des espèces.",
+  "dangers": [
+   "Alcool : 0,2 g/l selon l’ADAC, 0,5 selon France Diplomatie : visez zéro",
+   "Mines possibles près de la frontière du Kosovo",
+   "Bombe lacrymogène et pistolet d’alarme considérés comme des armes",
+   "Entrer au Kosovo depuis la Serbie, ou l’inverse, a des règles particulières : renseignez-vous"
+  ],
+  "meilleure_periode": "Mai à juin, septembre-octobre.",
+  "bon_a_savoir": [
+   "Files d’attente possibles aux frontières de l’Union européenne depuis le contrôle électronique des voyageurs non européens (système EES) : les Français n’ont pas à s’y inscrire, mais attendent aussi.",
+   "Amendes réglées sous 8 jours, jamais en liquide à l’agent"
+  ],
+  "arnaques_pieges": [
+   "Agent qui propose un « arrangement » en espèces : demandez le reçu",
+   "Oublier l’ordonnance de ses médicaments"
+  ],
+  "sources": [
+   {
+    "url": "https://avtokampi.si/novice/kje-izven-kampa-lahko-prenocite-z-avtodomom",
+    "titre": "avtokampi.si — dormir hors camping, pays par pays",
+    "langue": "sl"
+   },
+   {
+    "url": "https://www.oeamtc.at/presse/oecc-wildcampen-kann-teuer-werden-diese-regeln-gelten-in-oesterreich-und-europa-88530073",
+    "titre": "Camping-club autrichien ÖCC / ÖAMTC — camping sauvage en Autriche et en Europe (30 juillet 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mylpg.eu/adapters/",
+    "titre": "myLPG.eu — raccords GPL par pays et règles de remplissage",
+    "langue": "en"
+   },
+   {
+    "url": "https://food.ec.europa.eu/animals/movement-pets/eu-legislation/listing-territories-and-non-eu-countries_en",
+    "titre": "Commission européenne — pays hors UE dispensés du titrage de la rage",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/serbien/fahrzeug/",
+    "titre": "ADAC (automobile club allemand) — règles de circulation et camping : Serbie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/maut-vignette/serbien/",
+    "titre": "ADAC — péages, vignettes et zones : Serbie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/serbien/einreise-zoll/",
+    "titre": "ADAC — entrée, douane et animaux : Serbie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/serbien/wissenswertes/",
+    "titre": "ADAC — courant, monnaie, numéros d’urgence : Serbie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/serbie/conseils-aux-voyageurs-entree-sejour",
+    "titre": "France Diplomatie — Serbie : entrée et séjour (page du 5 octobre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/serbie/conseils-aux-voyageurs-informations-utiles",
+    "titre": "France Diplomatie — Serbie : informations utiles (page du 5 octobre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/serbie/conseils-aux-voyageurs-securite",
+    "titre": "France Diplomatie — Serbie : sécurité (page du 5 octobre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/serbie/conseils-aux-voyageurs-sante",
+    "titre": "France Diplomatie — Serbie : santé (page du 5 octobre 2026)",
     "langue": "fr"
    }
   ],
