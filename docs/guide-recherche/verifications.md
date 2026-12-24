@@ -12,3 +12,6 @@
 - France : aucun texte national n'interdit de dormir dans un véhicule bien garé ; 7 jours au plus au même endroit (moins si un arrêté le dit) ; le maire peut interdire par endroits ou par horaires, pas partout.
 - Rappel CBE CSB2 et CSB2-LT (risque d'incendie) : confirmé, date de 2022, appareils posés après le 01/06/2021. Page du fabricant : https://www.cbe.it/recall/ ; avis britannique officiel cité dans la fiche.
 - Rappel Ducato, Boxer, Jumper, Movano 2.2 diesel (fuite de gazole, risque d'incendie) : confirmé, fin octobre 2026, véhicules fabriqués entre décembre 2025 et août 2026 selon le modèle. Dire de vérifier avec le numéro du véhicule auprès de la marque.
+- Homologation d'un fourgon : dépôt en ligne (Octave2) confirmé par le ministère depuis le 20/07/2026 : https://www.ecologie.gouv.fr/politiques-publiques/deroulement-dune-reception-unitaire-vehicule ; le nombre exact de pièces dépend de la région (fiche nuancée).
+- Moteur allumé en stationnement : 135 €, confirmé (arrêté du 12/11/1963, article R318-1, presse sur la décision de 2022).
+- Voiture au chaud : 24 °C dehors, 40 °C dedans en 30 minutes, confirmé (canton de Fribourg) ; l'ombre et la vitre entrouverte ne suffisent pas.

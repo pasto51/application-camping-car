@@ -9496,7 +9496,7 @@
    "nuit au port",
    "tempête traversée"
   ],
-  "reponse": "Annulation : vous choisissez entre un autre départ sans supplément et le remboursement. Retard à l’arrivée : 25 à 50 % du prix du billet selon la durée, sauf tempête. Demandez-le par écrit.",
+  "reponse": "Annulation : vous choisissez entre un autre départ sans supplément et le remboursement. Retard à l’arrivée : 25 à 50 % du prix du billet selon la durée, sauf tempête. Écrivez à la compagnie dans les deux mois.",
   "verifier": [
    {
     "quoi": "Le trajet",
@@ -9510,15 +9510,15 @@
    },
    {
     "quoi": "Vos frais",
-    "comment": "Repas, nuit, carburant, péage ?",
-    "si": "Gardez tous les tickets : ils servent à négocier."
+    "comment": "Repas pendant l’attente, et nuit payée jusqu’à 80 € (3 nuits au plus), sauf mauvais temps.",
+    "si": "Gardez aussi les tickets de carburant et de péage : ils servent à négocier."
    }
   ],
   "etapes": [
    "Restez joignable : l’alerte arrive par SMS ou courriel.",
    "Demandez au guichet un papier qui dit la cause et l’heure.",
    "Lisez avant de signer une offre : bon d’achat ou argent ?",
-   "Écrivez à la compagnie dans les deux mois, avec billets et tickets.",
+   "Joignez billets et tickets à la réclamation ; la compagnie a deux mois au plus pour répondre.",
    "Sans réponse : médiateur ou organisme de contrôle du pays."
   ],
   "solutions": [],
@@ -9610,10 +9610,10 @@
    }
   ],
   "chiffres": [
-   "112 : urgence dans toute l’Union européenne, souvent avec un interprète ou en anglais"
+   "112 : numéro d’urgence gratuit dans toute l’Union européenne"
   ],
   "attention": "",
-  "astuce": "Mot magique : « panne » se comprend en allemand (Panne) et ressemble au néerlandais (pech, panne).",
+  "astuce": "« Panne » se dit pareil en allemand (Panne) ; en italien, dites « guasto ».",
   "voir": [
    "urgence-etranger",
    "panne-etranger",

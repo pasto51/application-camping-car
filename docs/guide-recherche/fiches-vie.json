@@ -977,8 +977,8 @@
    },
    {
     "quoi": "Votre électricité",
-    "comment": "Un cycle classique demande environ 750 Wh ; un petit modèle, 115 W pendant 15 minutes.",
-    "si": "Sur batterie, seul le petit modèle est raisonnable."
+    "comment": "Un cycle classique demande environ 750 Wh ; un petit modèle a besoin de 230 V et de 250 à 350 W, un petit cycle dure 15 minutes.",
+    "si": "Sur batterie, seul le petit modèle est raisonnable, avec un convertisseur assez fort."
    },
    {
     "quoi": "Votre rythme",
@@ -2493,7 +2493,7 @@
   ],
   "chiffres": [
    "Moyennes par jour entre particuliers (2026) : van 100 €, fourgon 109 €, profilé 116 €, capucine 119 €, intégral 122 €.",
-   "Caution : 500 à 2 500 € selon les loueurs."
+   "Dépôt de garantie : 800 à 1 100 € chez un loueur de vans, le plus souvent 2 000 à 3 000 € entre particuliers."
   ],
   "attention": "",
   "astuce": "",
@@ -2517,6 +2517,16 @@
    {
     "url": "https://generationvoyage.fr/louer-camping-car/",
     "titre": "Louer un camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/louer-son-camping-car-les-precautions-a-prendre",
+    "titre": "Louer son camping-car : précautions",
+    "langue": "fr"
+   },
+   {
+    "url": "https://roadsurfer.com/fr/faq/location-van-amenage/caution/",
+    "titre": "Dépôt de garantie d’un loueur",
     "langue": "fr"
    }
   ],
@@ -5711,6 +5721,11 @@
    {
     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F213",
     "titre": "Carte européenne d’assurance maladie",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34441",
+    "titre": "Carte européenne d’assurance maladie : la demander",
     "langue": "fr"
    },
    {
@@ -9469,6 +9484,11 @@
     "url": "https://www.autism.org.uk/advice-and-guidance/going-out-leisure-and-travel/going-on-holiday-tips-for-autistic-people-and-families",
     "titre": "Vacances et autisme : conseils",
     "langue": "en"
+   },
+   {
+    "url": "https://autismcenter.duke.edu/blog/travel-toolkit",
+    "titre": "Voyage et autisme : boîte à outils (université Duke)",
+    "langue": "en"
    }
   ],
   "confiance": "moyenne"
@@ -9987,9 +10007,19 @@
     "langue": "fr"
    },
    {
-    "url": "https://liverpool.ac.uk/veterinary-parasitology-diagnostics/lvpd-resources/travelling-with-pets",
-    "titre": "Maladies des animaux en voyage (université de Liverpool)",
-    "langue": "en"
+    "url": "https://www.douane.gouv.fr/demarche/vous-voyagez-avec-un-chien-chat-ou-furet",
+    "titre": "Vous voyagez avec un chien, un chat ou un furet (Douane)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.lesmre.com/fr/guides/voyager-avec-son-animal-maroc-chien-chat-formalites-mre",
+    "titre": "Chien et chat au Maroc : formalités",
+    "langue": "fr"
+   },
+   {
+    "url": "https://europa.eu/youreurope/citizens/travel/carry/pets-and-other-animals/index_fr.htm",
+    "titre": "Voyager avec des animaux dans l’UE (Your Europe)",
+    "langue": "fr"
    }
   ],
   "confiance": "élevée"
@@ -10519,6 +10549,11 @@
     "langue": "fr"
    },
    {
+    "url": "https://emmenetonchien.com/conseils/chenilles-processionnaires-quels-gestes-durgence-adopter/",
+    "titre": "Chenilles processionnaires : gestes d’urgence",
+    "langue": "fr"
+   },
+   {
     "url": "https://www.breizh-info.com/2024/03/28/231449/urgences-veterinaires-le-31-15-lappel-qui-peut-sauver-la-vie-de-votre-animal/",
     "titre": "Urgences vétérinaires : le 3115",
     "langue": "fr"
@@ -10809,7 +10844,7 @@
    "chien catégorie 2 camping",
    "race interdite pays"
   ],
-  "reponse": "En France, oui avec le permis de détention, l’assurance, la muselière et la laisse. À l’étranger, certains pays interdisent ces races, même en passage : demandez par écrit avant de partir. Beaucoup de campings les refusent aussi.",
+  "reponse": "En France, oui avec le permis de détention, l’assurance, la muselière et la laisse. À l’étranger, la règle change à chaque frontière : le Danemark, par exemple, interdit le séjour du pitbull et du tosa. Demandez par écrit au pays et au camping avant de partir.",
   "verifier": [
    {
     "quoi": "La catégorie",
@@ -10819,7 +10854,7 @@
    {
     "quoi": "Le camping",
     "comment": "Appelez avant de réserver, donnez la race.",
-    "si": "Refus : c’est leur droit, faites-vous confirmer l’accord par message."
+    "si": "Accord obtenu : gardez-le par écrit."
    }
   ],
   "etapes": [
@@ -10828,8 +10863,12 @@
    "Étranger : ambassade du pays, et pays traversés."
   ],
   "solutions": [],
-  "chiffres": [],
-  "attention": "Sans permis de détention, vous risquez une amende et le chien peut être retiré.",
+  "chiffres": [
+   "Catégorie 1, chien non inscrit à un livre des origines : son entrée en France est interdite. Pour un habitant de France, parlez-en à la douane avant de sortir du pays.",
+   "Danemark : pitbull et tosa peuvent traverser le pays s’ils ne quittent le véhicule que brièvement.",
+   "Détenir un chien de catégorie 1 sans en avoir le droit : jusqu’à 6 mois de prison et 7 500 € d’amende."
+  ],
+  "attention": "Sans papiers en règle, le chien peut être confisqué.",
   "astuce": "",
   "voir": [
    "chien-papiers",
@@ -10843,12 +10882,17 @@
     "langue": "fr"
    },
    {
-    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21374",
-    "titre": "Voyager à l’étranger avec son animal",
+    "url": "https://www.douane.gouv.fr/sites/default/files/2026-07/31/Fiche%20chiens%20de%20cat%C3%A9gorie%201%20et%202.pdf",
+    "titre": "Chiens de catégorie 1 et 2 (Douane)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://um.dk/frankrig/fr/consulat/disposition-veterinaires/",
+    "titre": "Voyager avec un animal au Danemark (ambassade)",
     "langue": "fr"
    }
   ],
-  "confiance": "moyenne"
+  "confiance": "élevée"
  },
  {
   "id": "autres-animaux",
@@ -10876,7 +10920,7 @@
    {
     "quoi": "L’espèce est-elle protégée ?",
     "comment": "Tortues et perroquets surtout.",
-    "si": "Il faut alors des papiers spéciaux, demandés longtemps avant."
+    "si": "Espèce protégée par la convention CITES : des conditions spéciales s’appliquent, demandez à la douane longtemps avant."
    }
   ],
   "etapes": [],
@@ -10908,11 +10952,21 @@
   ],
   "sources": [
    {
+    "url": "https://europa.eu/youreurope/citizens/travel/carry/pets-and-other-animals/index_fr.htm",
+    "titre": "Voyager avec des animaux dans l’UE (Your Europe)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.douane.gouv.fr/en/fiche/traveling-pet-legal-or-regulatory-bases",
+    "titre": "Voyager avec un animal : textes (Douane)",
+    "langue": "en"
+   },
+   {
     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21374",
     "titre": "Voyager à l’étranger avec son animal",
     "langue": "fr"
    }
   ],
-  "confiance": "faible"
+  "confiance": "moyenne"
  }
 ]
