@@ -1314,14 +1314,14 @@
     "pour": "Frigo électrique, longs séjours",
     "plus": "2 jours complets sans soleil",
     "moins": "Prévoir du solaire pour la remplir",
-    "budget": "950 à 1 370 €, hors chargeur et pose",
+    "budget": "950 à 1 430 €, hors chargeur et pose",
     "qui": "atelier"
    },
    {
     "nom": "Lithium chauffante",
     "pour": "Ski, Scandinavie, batterie en soute",
     "plus": "Se recharge même quand il gèle",
-    "moins": "Le réchauffage consomme un peu",
+    "moins": "Le réchauffage consomme un peu ; booster et chargeur compatibles aussi",
     "budget": "530 à 640 € les 100 Ah",
     "qui": "atelier"
    },
@@ -1532,7 +1532,7 @@
     "nom": "Batterie lithium chauffante",
     "pour": "Ski, Laponie, hivers entiers",
     "plus": "Se réchauffe seule avant de charger",
-    "moins": "Le réchauffage consomme",
+    "moins": "Le réchauffage consomme ; booster et chargeur compatibles obligatoires",
     "budget": "530 à 640 € les 100 Ah",
     "qui": "atelier"
    },
@@ -2726,63 +2726,65 @@
   "id": "rappel-separateur",
   "theme": "energie",
   "type": "panne",
-  "titre": "Y a-t-il un rappel de sécurité sur mon séparateur de batterie ?",
+  "titre": "Rappel de sécurité : le petit boîtier qui recharge la batterie moteur peut prendre feu",
   "mots": [
    "rappel cbe csb2",
    "csb2-lt",
    "séparateur qui chauffe",
+   "répartiteur de charge rappel",
    "coupleur séparateur brûlé",
    "rappel électrique camping car",
    "risque incendie séparateur"
   ],
-  "reponse": "Oui, un rappel existe : les séparateurs CBE CSB2 et CSB2-LT vendus ou posés après le 1er juin 2021 peuvent surchauffer et prendre feu. S'il y en a un chez vous, il faut le faire débrancher et échanger.",
+  "reponse": "Un rappel officiel vise les boîtiers CBE CSB2 et CSB2-LT vendus ou posés après le 1er juin 2021. Ils entretiennent la batterie moteur quand vous êtes à la borne ou au soleil. Ils peuvent surchauffer et prendre feu : faites-les débrancher et échanger.",
   "verifier": [
    {
     "quoi": "Le modèle",
-    "comment": "Lisez l'étiquette du petit boîtier placé entre les deux batteries, ou la facture d'achat.",
-    "si": "CSB2 ou CSB2-LT posé après juin 2021 : vous êtes concerné."
+    "comment": "Lisez l'étiquette du petit boîtier noir placé près des batteries ou du bloc électrique, ou la facture d'achat.",
+    "si": "CSB2 ou CSB2-LT, lot 05-21 à 02-22 : vous êtes concerné."
    },
    {
     "quoi": "Un doute",
     "comment": "Donnez marque, modèle et année du véhicule à votre concession.",
-    "si": "Elle voit si un échange a déjà été fait."
+    "si": "Elle voit si l'échange a déjà été fait."
    }
   ],
   "etapes": [
-   "Faites débrancher l'appareil au plus vite par un professionnel.",
-   "Contactez la concession ou le fabricant pour l'échange.",
-   "En attendant, la batterie cellule se recharge à la borne ou au soleil, pas en roulant."
+   "Faites débrancher l'appareil au plus vite par un professionnel : son fusible est retiré en premier.",
+   "Demandez l'échange au fabricant ou à la concession.",
+   "En attendant, la batterie moteur ne se recharge plus à la borne : roulez ou contrôlez-la chaque mois."
   ],
   "solutions": [
    {
-    "nom": "Échange du séparateur",
+    "nom": "Échange du boîtier",
     "pour": "Appareil concerné",
-    "plus": "Pris en charge par le fabricant",
+    "plus": "Prévu par le fabricant",
     "moins": "",
     "budget": "",
-    "qui": "atelier"
-   },
-   {
-    "nom": "Booster de charge à la place",
-    "pour": "Véhicule récent ou projet lithium",
-    "plus": "Meilleure charge en roulant",
-    "moins": "",
-    "budget": "109 à 360 €",
     "qui": "atelier"
    }
   ],
   "chiffres": [
-   "Rappel publié en octobre 2022"
+   "Rappel lancé en août 2022"
   ],
-  "attention": "Ne dormez pas à bord avec un séparateur concerné en service.",
+  "attention": "Ne laissez pas ce boîtier en service, ni en roulant, ni à l'arrêt.",
   "astuce": "",
   "voir": [
    "odeur-chaleur-couper",
-   "recharger-en-roulant",
-   "booster-choisir",
+   "batterie-moteur-vide",
    "ct-rappel-constructeur"
   ],
   "sources": [
+   {
+    "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-cbe-csb2-slash-csb2-lt-battery-chargers-2208-0209",
+    "titre": "Rappel de produit : systèmes de charge CSB2 et CSB2-LT",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.wohnmobil-und-caravan.ch/wuc/wohnmobil-und-reisen/branchennews/artikel/220930_rueckruf_al-ko_batterieladesysteme.php",
+    "titre": "Rappel pour risque d'incendie : CSB2 et CSB2-LT",
+    "langue": "de"
+   },
    {
     "url": "https://www.camping-car.com/actualites/toute-l-actualite/28045-cbe-lance-un-rappel-sur-les-appareils-csb2-et-csb2-lt-qui-equipent-certains-camping-cars/",
     "titre": "Rappel de sécurité : séparateurs de batterie",
@@ -2811,7 +2813,7 @@
   "verifier": [
    {
     "quoi": "Le frigo",
-    "comment": "Passez-le au gaz ou sur arrêt, roulez une heure, approchez la main du boîtier.",
+    "comment": "Éteignez-le, roulez une heure, puis approchez la main du boîtier.",
     "si": "Il reste froid : c'est bien le circuit du frigo."
    },
    {
@@ -4518,6 +4520,8 @@
    "batterie moteur se vide toute seule",
    "camping car ne démarre plus après hiver",
    "b1 faible",
+   "batterie b1 vide",
+   "batterie neuve mais voyant rouge",
    "maintenir la batterie moteur"
   ],
   "reponse": "Un véhicule récent consomme un peu en permanence : alarme, clés, calculateurs, traceur. En quelques semaines d'arrêt, le moteur peut ne plus démarrer. Il faut l'entretenir, ou trouver un courant anormal.",
@@ -4677,7 +4681,7 @@
     "pour": "Vous roulez tous les 2 ou 3 jours",
     "plus": "Couvre la plupart des hivers",
     "moins": "",
-    "budget": "environ 1 000 à 1 900 € posé",
+    "budget": "environ 1 100 à 1 800 € posé, avec 200 Ah",
     "qui": "atelier"
    },
    {
@@ -4704,7 +4708,6 @@
   "attention": "Le méthanol est toxique et inflammable : seulement les bidons du fabricant, bouchés, arrimés, hors de portée des enfants.",
   "astuce": "",
   "voir": [
-   "h_efoy",
    "solaire-hiver",
    "sans-se-brancher-hiver",
    "g_efoy"
@@ -5071,7 +5074,7 @@
     "pour": "Toutes les prises",
     "plus": "Bascule toute seule, la borne d'abord",
     "moins": "",
-    "budget": "environ 80 € l'inverseur, hors pose",
+    "budget": "à partir d'environ 30 € l'inverseur, hors pose",
     "qui": "atelier"
    },
    {
@@ -5191,7 +5194,7 @@
    "convertisseur-choisir",
    "passer-au-lithium",
    "borne-amperes",
-   "p_appareils"
+   "cuisine-cafe"
   ],
   "sources": [
    {
@@ -5370,6 +5373,7 @@
   "voir": [
    "convertisseur-choisir",
    "x_microondes",
+   "cuisine-microondes",
    "passer-au-lithium",
    "borne-amperes"
   ],
@@ -5462,7 +5466,7 @@
     "pour": "Gros budget",
     "plus": "4 à 6 h 30 de froid",
     "moins": "Recharge longue : solaire et booster aussi",
-    "budget": "plus de 1 500 € de matériel, hors pose",
+    "budget": "à partir d'environ 1 450 € de matériel, hors pose",
     "qui": "atelier"
    }
   ],
@@ -5475,7 +5479,6 @@
   "voir": [
    "h_clim",
    "convertisseur-choisir",
-   "x_picclim",
    "borne-amperes"
   ],
   "sources": [
@@ -5559,7 +5562,7 @@
     "nom": "Lithium de 200 à 300 Ah et convertisseur de 3 000 W",
     "pour": "Vivre sans gaz",
     "plus": "",
-    "moins": "Lourd en budget",
+    "moins": "Budget lourd, booster et chargeur compatibles obligatoires",
     "budget": "plus de 1 000 € de matériel, hors pose",
     "qui": "atelier"
    }
@@ -5571,6 +5574,7 @@
   "astuce": "",
   "voir": [
    "p_induction",
+   "cuisine-induction",
    "sans-gaz-tout-electrique",
    "convertisseur-choisir",
    "borne-amperes"
@@ -5661,12 +5665,17 @@
   "attention": "Une installation de gaz inutilisée doit être mise hors service par un professionnel.",
   "astuce": "",
   "voir": [
+   "gaz-tout-electrique",
    "induction-batterie",
    "chauffage-vide-batterie",
-   "passer-au-lithium",
-   "bilan-consommation"
+   "passer-au-lithium"
   ],
   "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/comment-etre-en-autonomie-complete-sans-gaz-en-camping-car/226830",
+    "titre": "Discussion : autonomie complète sans gaz",
+    "langue": "fr"
+   },
    {
     "url": "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/",
     "titre": "Vivre sans branchement : électricité, gaz, eau",
@@ -5759,8 +5768,8 @@
    {
     "nom": "Plus de solaire et de lithium",
     "pour": "Deux vélos, tous les jours",
-    "plus": "",
-    "moins": "",
+    "plus": "Recharge sans y penser",
+    "moins": "Booster et chargeur compatibles obligatoires",
     "budget": "",
     "qui": "atelier"
    }
@@ -5769,10 +5778,11 @@
    "Une charge complète dure 3 à 6 heures",
    "Une prise allume-cigare ne donne que 120 W environ"
   ],
-  "attention": "Chargez sous surveillance, sur une surface qui ne brûle pas, jamais devant la porte ni en dormant. Jamais une batterie tombée ou abîmée.",
+  "attention": "Chargez éveillé, avec le chargeur d'origine, sur une surface dure qui ne brûle pas, loin du lit et de la porte. Jamais une batterie gonflée ou tombée.",
   "astuce": "",
   "voir": [
    "h_vae",
+   "securite-batteries-velo-feu",
    "convertisseur-choisir",
    "bilan-consommation"
   ],
@@ -5798,8 +5808,8 @@
     "langue": "de"
    },
    {
-    "url": "https://www.economie.gouv.fr/dgccrf/actualites-dgccrf/les-neuf-regles-dor-de-la-securite-des-batteries-au-lithium",
-    "titre": "Les neuf règles d'or de la sécurité des batteries au lithium",
+    "url": "https://www.maif.fr/conseils-prevention/la-vie-quotidienne/maison/risques-batteries-lithium",
+    "titre": "Batteries lithium : risques et bons gestes",
     "langue": "fr"
    }
   ],
@@ -5833,7 +5843,7 @@
    }
   ],
   "etapes": [
-   "Demandez à votre médecin ou au prestataire si vous pouvez couper l'humidificateur ou le remplacer par un filtre humidificateur.",
+   "Prévenez votre prestataire du voyage et demandez-lui si vous pouvez couper l'humidificateur ou le remplacer par un filtre humidificateur.",
    "Utilisez l'adaptateur 12 V d'origine plutôt qu'un convertisseur."
   ],
   "solutions": [
@@ -5868,7 +5878,7 @@
   "attention": "Ne changez aucun réglage médical sans l'accord de votre prestataire ou du médecin.",
   "astuce": "Prévoyez une nuit d'avance : ne partez pas pour deux nuits avec une batterie qui en tient deux tout juste.",
   "voir": [
-   "voyage-sante",
+   "apnee-ppc",
    "convertisseur-choisir",
    "combien-de-jours",
    "station-ou-installation"
@@ -5880,21 +5890,2239 @@
     "langue": "en"
    },
    {
+    "url": "https://sante-respiratoire.com/wp-content/uploads/2023/08/SR_FicheP_ApneesPPC-23082023.pdf",
+    "titre": "Se déplacer avec sa machine à pression positive continue",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/apnee-du-sommeil-et-camping-car/490431",
+    "titre": "Discussion : apnée du sommeil et camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://elektronik-zeit.de/wohnmobil/wechselrichter/",
+    "titre": "Convertisseur en camping-car : puissances des appareils",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "ordinateur-teletravail",
+  "theme": "energie",
+  "type": "projet",
+  "titre": "Quelle installation pour travailler tous les jours sur ordinateur ?",
+  "mots": [
+   "télétravail batterie",
+   "macbook sur prise 12v",
+   "charger pc portable camping car",
+   "chargeur allume cigare pc",
+   "recharger ordinateur en 12v",
+   "électricité pour travailler en van",
+   "deux écrans camping car",
+   "solaire télétravail"
+  ],
+  "reponse": "Un portable de 60 W pendant 6 heures prend environ 360 Wh, soit 30 Ah. Avec internet par satellite et un frigo électrique, prévoyez 1 200 à 1 600 Wh par jour : 300 Ah de lithium, 300 à 400 W de panneaux et un booster.",
+  "verifier": [
+   {
+    "quoi": "La prise de l'ordinateur",
+    "comment": "Charge-t-il en USB-C ?",
+    "si": "Oui : une prise 12 V vers USB-C de 60 à 100 W suffit, sans convertisseur."
+   },
+   {
+    "quoi": "Votre journée",
+    "comment": "Ordinateur, écran, routeur, téléphone : watts × heures.",
+    "si": "Un second écran ajoute souvent autant que l'ordinateur."
+   },
+   {
+    "quoi": "Les jours sans soleil",
+    "comment": "Combien de jours de travail d'affilée au même endroit ?",
+    "si": "Plus de 2 : prévoyez borne, route ou batterie plus grande."
+   }
+  ],
+  "etapes": [
+   "Chargez l'ordinateur à midi quand le soleil donne, puis travaillez sur sa batterie.",
+   "Coupez routeur et antenne satellite la nuit."
+  ],
+  "solutions": [
+   {
+    "nom": "Prise encastrée 12 V vers USB-C de 100 W",
+    "pour": "Tout ordinateur récent",
+    "plus": "Peu de pertes, rien à poser de plus",
+    "moins": "",
+    "budget": "environ 19 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Convertisseur pur sinus de 300 W",
+    "pour": "Ordinateur sans USB-C",
+    "plus": "Prend le chargeur d'origine",
+    "moins": "10 % de pertes et plus",
+    "budget": "environ 100 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Une nuit au camping tous les 3 ou 4 jours",
+    "pour": "Télétravail d'été",
+    "plus": "Remet tout à plein",
+    "moins": "",
+    "budget": "prix de la nuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "300 Ah en lithium, 300 à 400 W de solaire et booster",
+    "pour": "Télétravail à l'année",
+    "plus": "Deux jours sans soleil",
+    "moins": "",
+    "budget": "environ 1 700 à 2 100 € de matériel, hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Un bloc 230 V sur convertisseur consomme environ 600 Wh pour le même travail, contre 360 en USB-C"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "p_recharge",
+   "teletravail-camping-car",
+   "internet-satellite-batterie",
+   "solaire-combien-watts",
+   "bilan-consommation"
+  ],
+  "sources": [
+   {
+    "url": "https://camperstyle.de/stromverbrauch-und-stromsparen-im-wohnmobil/",
+    "titre": "Consommation électrique et économies",
+    "langue": "de"
+   },
+   {
+    "url": "https://mon-camping-car.com/prise-chargeur-double-usb-c-pd-100w-20w-encastrable-avec-led-bleue.html",
+    "titre": "Fiche produit : prise encastrable USB-C 100 W",
+    "langue": "fr"
+   },
+   {
     "url": "https://elektronik-zeit.de/wohnmobil/wechselrichter/",
     "titre": "Convertisseur en camping-car : puissances des appareils",
     "langue": "de"
    },
    {
-    "url": "https://www.mon-camping-car.com/categorie-convertisseurs-pur-sinus-1.html",
-    "titre": "Prix relevés : convertisseurs pur sinus",
+    "url": "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/",
+    "titre": "Vivre sans branchement : électricité, gaz, eau",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-batterie-lithium-1.html",
+    "titre": "Prix relevés : batteries lithium",
     "langue": "fr"
    },
    {
-    "url": "https://www.ecoflow.com/fr/blog/batterie-nomade-pour-van",
-    "titre": "Batterie nomade ou installation fixe",
+    "url": "https://www.mon-camping-car.com/categorie-pack-complet-solaires-1.html",
+    "titre": "Prix relevés : kits solaires",
     "langue": "fr"
    }
   ],
   "confiance": "élevée"
+ },
+ {
+  "id": "internet-satellite-batterie",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Internet par satellite ou 4G : combien de batterie ?",
+  "mots": [
+   "starlink consommation",
+   "starlink sur batterie",
+   "routeur 4g consommation",
+   "starlink mini 12v",
+   "antenne internet vide la batterie",
+   "box 4g la nuit"
+  ],
+  "reponse": "Un routeur 4G ne prend presque rien : 45 à 95 Wh par jour. L'antenne satellite est un vrai consommateur : 20 à 40 W pour la petite, 75 à 100 W pour la grande. Laissée allumée jour et nuit, elle prend autant qu'un ou plusieurs frigos.",
+  "verifier": [
+   {
+    "quoi": "Votre modèle",
+    "comment": "Petite antenne qui accepte le 12 V ou l'USB-C, ou grande antenne en 230 V ?",
+    "si": "Grande en 230 V : ajoutez les pertes du convertisseur."
+   },
+   {
+    "quoi": "Les heures",
+    "comment": "Avez-vous besoin d'internet la nuit ?",
+    "si": "8 heures au lieu de 24 : trois fois moins."
+   }
+  ],
+  "etapes": [
+   "Coupez l'antenne dès que vous n'en avez plus besoin : même au repos, la petite prend environ 15 W.",
+   "Gardez le routeur 4G allumé la nuit seulement si l'alarme ou une caméra en dépend."
+  ],
+  "solutions": [
+   {
+    "nom": "Interrupteur ou programmateur 12 V",
+    "pour": "Oublis fréquents",
+    "plus": "Coupe tout la nuit",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Routeur 4G",
+    "pour": "Zones couvertes",
+    "plus": "Dix fois moins gourmand",
+    "moins": "Rien sans réseau",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Petite antenne satellite en 12 V",
+    "pour": "Zones sans réseau",
+    "plus": "Pas de convertisseur",
+    "moins": "Abonnement",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Petite antenne, 8 h : environ 240 Wh, 20 Ah. Grande antenne, 8 h : environ 770 Wh, 64 Ah"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "p_starlink",
+   "p_routeur",
+   "multimedia-starlink",
+   "bilan-consommation"
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecoflow.com/au/blog/how-much-power-does-starlink-use",
+    "titre": "Consommation de l'internet par satellite",
+    "langue": "en"
+   },
+   {
+    "url": "https://starlink.com/public-files/specification_sheet_mini2.pdf",
+    "titre": "Fabricant : fiche technique antenne satellite compacte",
+    "langue": "en"
+   },
+   {
+    "url": "https://wiki.teltonika-networks.com/view/RUT950_Power_Consumption",
+    "titre": "Fabricant : consommation d'un routeur 4G",
+    "langue": "en"
+   },
+   {
+    "url": "https://wiki.teltonika-networks.com/view/RUTX11_Power_Consumption",
+    "titre": "Fabricant : consommation d'un routeur 4G double SIM",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "telephones-tablettes",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Recharger téléphones et tablettes sans vider la batterie",
+  "mots": [
+   "prise usb camping car",
+   "chargeur téléphone 12v",
+   "tablette des enfants batterie",
+   "usb qui charge lentement",
+   "recharger téléphone sans borne"
+  ],
+  "reponse": "Ce n'est pas un problème pour la batterie : une charge complète de téléphone coûte environ 20 Wh, moins de 2 Ah. Utilisez une prise 12 V vers USB, pas le convertisseur, qui consomme plus que le téléphone.",
+  "verifier": [
+   {
+    "quoi": "La prise",
+    "comment": "Lisez les watts : une vieille prise USB donne 5 à 10 W.",
+    "si": "Charge très lente : c'est la prise, pas le téléphone."
+   },
+   {
+    "quoi": "La veille",
+    "comment": "Un petit voyant reste-t-il allumé en permanence ?",
+    "si": "Il consomme un peu tous les jours : choisissez une prise avec interrupteur."
+   }
+  ],
+  "etapes": [
+   "Rechargez tout en roulant ou à midi."
+  ],
+  "solutions": [
+   {
+    "nom": "Prise 12 V avec USB-C rapide",
+    "pour": "Remplacer une vieille prise",
+    "plus": "Charge rapide de deux appareils",
+    "moins": "",
+    "budget": "environ 19 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Batterie externe",
+    "pour": "Camping, randonnée",
+    "plus": "Se remplit en roulant",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "x_usb_lent",
+   "ajouter-prise-lit",
+   "p_recharge"
+  ],
+  "sources": [
+   {
+    "url": "https://camperstyle.de/stromverbrauch-und-stromsparen-im-wohnmobil/",
+    "titre": "Consommation électrique et économies",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.anker.com/fr/blogs/chargeur/usb-c-cigarette-lighter-charger",
+    "titre": "Chargeur USB-C sur prise 12 V",
+    "langue": "fr"
+   },
+   {
+    "url": "https://mon-camping-car.com/prise-chargeur-double-usb-c-pd-100w-20w-encastrable-avec-led-bleue.html",
+    "titre": "Fiche produit : prise encastrable USB-C 100 W",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "frigo-compresseur-batterie",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Un frigo à compresseur va-t-il vider ma batterie ?",
+  "mots": [
+   "frigo 12v consommation",
+   "frigo compresseur autonomie",
+   "frigo electrique batterie",
+   "frigo vide la batterie la nuit",
+   "frigo à compression ou absorption",
+   "combien de batterie pour un frigo"
+  ],
+  "reponse": "Oui, c'est le premier consommateur de bord : 270 Wh par jour pour 50 litres, 360 à 560 pour un grand modèle, presque le double par forte chaleur. Il faut du soleil ou de la route chaque jour, et au moins 100 Ah de lithium ou deux AGM.",
+  "verifier": [
+   {
+    "quoi": "La consommation réelle",
+    "comment": "Batterie pleine le soir, notez la tension ou les Ah, relevez 24 h plus tard sans recharge.",
+    "si": "Bien plus que la notice : frigo mal aéré, trop rempli de choses tièdes, ou porte qui ferme mal."
+   },
+   {
+    "quoi": "L'aération",
+    "comment": "L'air chaud sort-il derrière le frigo ?",
+    "si": "Non : il tourne sans arrêt."
+   },
+   {
+    "quoi": "La coupure",
+    "comment": "Le frigo s'arrête au petit matin et repart au soleil ?",
+    "si": "Sa protection de batterie basse fait son travail : la batterie manque de réserve."
+   }
+  ],
+  "etapes": [
+   "Refroidissez-le la veille à la borne et chargez-le de produits déjà froids.",
+   "Réglez-le un cran plus bas la nuit, un cran plus froid quand le soleil donne.",
+   "Garez le côté du frigo à l'ombre."
+  ],
+  "solutions": [
+   {
+    "nom": "Meilleurs réglages et ombre",
+    "pour": "D'abord",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "200 W de panneau solaire",
+    "pour": "Avril à septembre",
+    "plus": "Couvre le frigo et le reste",
+    "moins": "",
+    "budget": "200 à 220 € le kit",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Booster de charge",
+    "pour": "Vous roulez tous les 2 jours",
+    "plus": "",
+    "moins": "",
+    "budget": "109 à 220 €, hors pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Lithium de 100 à 200 Ah",
+    "pour": "Longs arrêts",
+    "plus": "Deux jours sans soleil",
+    "moins": "Booster et chargeur compatibles",
+    "budget": "320 à 1 070 €, hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Un vendeur conseille deux batteries de 95 Ah pour un frigo de 174 litres"
+  ],
+  "attention": "",
+  "astuce": "Un frigo à gaz sur 12 V, lui, n'est fait que pour rouler : moteur arrêté, il vide une batterie en quelques heures.",
+  "voir": [
+   "h_frigo",
+   "solaire-combien-watts",
+   "combien-de-jours",
+   "glaciere-batterie"
+  ],
+  "sources": [
+   {
+    "url": "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/",
+    "titre": "Vivre sans branchement : électricité, gaz, eau",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/frigo-a-absorption-ou-a-compression-lequel-choisir-pour-son-camping-car/",
+    "titre": "Frigo à absorption ou à compression ?",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/refrigerateurs-clim/ventilateurs-de-refrigerateurs/ventilateur-de-frigo-12v-9-cm-titan-7754.html",
+    "titre": "Fiche produit : ventilateur de frigo",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.dometic.com/externalassets/dometic-rm-8400_9500001551_64895.pdf",
+    "titre": "Fabricant : notice de frigo à absorption",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/accessoires-eau/accessoires-de-reservoirs-et-vannes-de-vidanges/resistance-antigel-pour-reservoir-12v-30-w-lilie-640.html",
+    "titre": "Fiche produit : résistance antigel de réservoir",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/strom-wohnwagen-wohnmobil-landstrom/",
+    "titre": "Se brancher à la borne",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "glaciere-batterie",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Ma glacière électrique vide la batterie",
+  "mots": [
+   "glacière 12v",
+   "glacière thermoélectrique",
+   "glacière à compresseur",
+   "glacière branchée la nuit",
+   "quelle glacière camping car"
+  ],
+  "reponse": "Tout dépend du type. Une glacière bon marché (thermoélectrique) prend jusqu'à 1 600 Wh en 24 heures : elle est faite pour la route. Une glacière à compresseur prend 120 à 280 Wh : elle peut rester sur batterie.",
+  "verifier": [
+   {
+    "quoi": "Le type",
+    "comment": "Bruit de petit frigo qui démarre et s'arrête : compresseur. Ventilateur qui tourne sans arrêt : thermoélectrique.",
+    "si": "Thermoélectrique : jamais sur la batterie la nuit."
+   },
+   {
+    "quoi": "Les ampères",
+    "comment": "Lisez l'étiquette.",
+    "si": "5 à 6 A sans arrêt : batterie AGM à plat en une nuit."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Couper à l'arrêt et garder fermée",
+    "pour": "Glacière thermoélectrique",
+    "plus": "Gratuit",
+    "moins": "Garde le froid quelques heures",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Mode économique",
+    "pour": "Si elle en a un",
+    "plus": "Environ six fois moins",
+    "moins": "Refroidit peu",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Glacière à compresseur",
+    "pour": "Séjours sans borne",
+    "plus": "Froid réglable, consommation réduite",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Glacière à compresseur de 35 litres à 32 °C dehors : environ 23 Ah par jour"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "p_glaciere",
+   "frigo-compresseur-batterie",
+   "economiser-courant"
+  ],
+  "sources": [
+   {
+    "url": "https://camperstyle.de/kompressor-kuehlbox-im-camper-so-viel-strom-und-volumen-brauchst-du-wirklich-424115/",
+    "titre": "Glacière à compresseur : consommation réelle",
+    "langue": "de"
+   },
+   {
+    "url": "https://techtest.org/?p=137733",
+    "titre": "Mesures sur 24 h : glacière thermoélectrique et à compresseur",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "chauffage-vide-batterie",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "L'hiver, le chauffage vide ma batterie en une ou deux nuits",
+  "mots": [
+   "chauffage gazole consomme batterie",
+   "chauffage gaz consommation électrique",
+   "ventilateur du chauffage",
+   "chauffage s'arrête la nuit batterie faible",
+   "webasto vide la batterie",
+   "truma consomme batterie",
+   "batterie vide à cause du chauffage"
+  ],
+  "reponse": "Le gaz ou le gazole fait la chaleur, mais le ventilateur marche sur la batterie : environ 170 Wh par jour au gaz, 260 à 400 Wh au gazole. S'y ajoutent des soirées plus longues et peu de soleil : une seule AGM ne tient que deux nuits.",
+  "verifier": [
+   {
+    "quoi": "La batterie",
+    "comment": "Tension le matin, chauffage coupé depuis 10 minutes.",
+    "si": "Sous 12,0 V après une seule nuit : batterie fatiguée ou mal chargée."
+   },
+   {
+    "quoi": "Le ventilateur",
+    "comment": "Tourne-t-il à fond toute la nuit ?",
+    "si": "Oui : fuite de chaleur, consigne trop haute ou bouches fermées."
+   },
+   {
+    "quoi": "Les résistances",
+    "comment": "Résistances de réservoir allumées ?",
+    "si": "30 W toute la nuit : elles prennent autant que le chauffage."
+   }
+  ],
+  "etapes": [
+   "Chauffez fort avant de dormir, puis baissez de quelques degrés plutôt que d'arrêter.",
+   "Posez les rideaux isolants : le ventilateur tournera moins.",
+   "Ne bouchez jamais les aérations.",
+   "Rechargez tous les 2 jours : route ou borne."
+  ],
+  "solutions": [
+   {
+    "nom": "Réglage de nuit et rideaux isolants",
+    "pour": "D'abord",
+    "plus": "Moins de courant et moins de gaz",
+    "moins": "",
+    "budget": "0 à 150 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Nuit à la borne une fois sur deux",
+    "pour": "Séjour au ski",
+    "plus": "",
+    "moins": "À réserver tôt",
+    "budget": "prix de la nuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Booster de charge",
+    "pour": "Trajets réguliers",
+    "plus": "Deux heures de route remettent environ 600 Wh",
+    "moins": "",
+    "budget": "109 à 220 €, hors pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Deuxième batterie AGM identique, ou lithium chauffante",
+    "pour": "Longs séjours",
+    "plus": "Quatre nuits au lieu de deux",
+    "moins": "Avec du lithium : booster et chargeur compatibles",
+    "budget": "165 à 640 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Consommation d'une journée d'hiver à deux : environ 480 Wh, soit 40 Ah"
+  ],
+  "attention": "Si le chauffage s'arrête en pleine nuit par grand froid, l'eau gèle : gardez une marge de batterie.",
+  "astuce": "",
+  "voir": [
+   "chauffage-batterie-nuit",
+   "sans-se-brancher-hiver",
+   "resistance-reservoir-batterie",
+   "chauffer-pas-cher"
+  ],
+  "sources": [
+   {
+    "url": "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/",
+    "titre": "Vivre sans branchement : électricité, gaz, eau",
+    "langue": "de"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0510/2800/0922/files/Air-heaters-flyer-rev.5.pdf",
+    "titre": "Fabricant : chauffages au gazole 2 et 4 kW",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/heizen-mit-diesel-im-wohnmobil-das-sollten-sie-im-winter-wissen/",
+    "titre": "Chauffage au gazole l'hiver",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/chauffer-son-camping-car.php",
+    "titre": "Chauffer son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/wohnmobil-tipps-tricks-wintercamping/",
+    "titre": "Camping d'hiver : conseils",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "resistance-reservoir-batterie",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "La résistance du réservoir a vidé la batterie",
+  "mots": [
+   "résistance eaux grises oubliée",
+   "résistance chauffante réservoir batterie",
+   "réservoir chauffant consommation",
+   "tank chauffant 12v",
+   "résistance bac d'eau sur batterie"
+  ],
+  "reponse": "Une résistance de 30 W prend 2,5 A : oubliée 24 heures, elle avale 720 Wh, plus que toute la réserve d'une AGM de 100 Ah. Elle est faite pour la route ou la borne, pas pour la nuit sur batterie.",
+  "verifier": [
+   {
+    "quoi": "Est-elle allumée ?",
+    "comment": "Cherchez son interrupteur et son voyant, souvent sur le tableau de commande.",
+    "si": "Allumée alors que vous n'êtes pas branché : coupez."
+   },
+   {
+    "quoi": "A-t-elle un thermostat ?",
+    "comment": "Lisez la notice : marche vers 5 °C, arrêt vers 10 °C.",
+    "si": "Sans thermostat : elle chauffe sans fin."
+   }
+  ],
+  "etapes": [
+   "Rechargez tout de suite la batterie, sans attendre le lendemain.",
+   "Laissez la vanne des eaux grises ouverte dans un seau quand le lieu le permet : la résistance devient inutile."
+  ],
+  "solutions": [
+   {
+    "nom": "Vider les eaux grises avant la nuit",
+    "pour": "Pas de borne",
+    "plus": "Aucune consommation",
+    "moins": "Dans un endroit prévu pour cela",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Résistance avec thermostat",
+    "pour": "La vôtre chauffe sans arrêt",
+    "plus": "Ne marche que s'il fait froid",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Relais : seulement moteur tournant ou à la borne",
+    "pour": "Oublis",
+    "plus": "Ne vide plus jamais la batterie",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "30 W pendant 12 heures : 360 Wh, 30 Ah. 55 W pendant 12 heures : 660 Wh, 55 Ah"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "eau-resistance-choisir",
+   "eau-empecher-gel",
+   "chauffage-vide-batterie",
+   "batterie-vide-matin"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/accessoires-eau/accessoires-de-reservoirs-et-vannes-de-vidanges/resistance-antigel-pour-reservoir-12v-30-w-lilie-640.html",
+    "titre": "Fiche produit : résistance antigel de réservoir",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/accessoires-eau/accessoires-de-reservoirs-et-vannes-de-vidanges/plaque-chauffante-pour-reservoir-110l-55w-lilie-11339.html",
+    "titre": "Fiche produit : plaque chauffante de réservoir",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/bordtechnik-einmaleins-einsteiger-tipps-fuer-den-campingurlaub/",
+    "titre": "Technique de bord pour débutants",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "ajouter-prise-lit",
+  "theme": "energie",
+  "type": "projet",
+  "titre": "Ajouter une prise USB ou 230 V près du lit",
+  "mots": [
+   "installer une prise 220",
+   "ajouter prise dans camping car",
+   "prise usb à la tête du lit",
+   "rajouter une prise 12v",
+   "pas assez de prises camping car",
+   "multiprise camping car"
+  ],
+  "reponse": "Une prise 12 V ou USB est un petit travail : un circuit protégé par un fusible et une prise encastrée. Une prise 230 V supplémentaire se fait à l'atelier, reliée au disjoncteur du véhicule.",
+  "verifier": [
+   {
+    "quoi": "Ce qu'il vous faut vraiment",
+    "comment": "Téléphone, liseuse, lampe : l'USB suffit.",
+    "si": "Seul un appareil en 230 V justifie une prise de maison."
+   },
+   {
+    "quoi": "Ce qui passe tout près",
+    "comment": "Une liseuse ou une lampe 12 V au-dessus du lit ?",
+    "si": "Son alimentation peut servir pour un petit port USB : demandez au magasin."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Batterie externe ou lampe rechargeable",
+    "pour": "Pas de travaux",
+    "plus": "Se recharge le jour",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Prise encastrée 12 V vers USB-C",
+    "pour": "Le plus utile",
+    "plus": "Marche partout, même sans borne",
+    "moins": "Un trou dans le meuble",
+    "budget": "environ 19 €, hors pose",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Prise 230 V supplémentaire",
+    "pour": "Appareil de maison",
+    "plus": "",
+    "moins": "Ne marche que branché, ou avec convertisseur",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Pas de multiprise à demeure derrière un matelas ou un coussin : elle chauffe sans qu'on la voie.",
+  "astuce": "Choisissez une prise avec interrupteur : le voyant ne gêne pas la nuit et ne consomme rien.",
+  "voir": [
+   "telephones-tablettes",
+   "p_prise",
+   "convertisseur-choisir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/electricite-installer-une-prise-220-dans-un-camping-car/279263",
+    "titre": "Discussion : ajouter une prise 230 V",
+    "langue": "fr"
+   },
+   {
+    "url": "https://mon-camping-car.com/prise-chargeur-double-usb-c-pd-100w-20w-encastrable-avec-led-bleue.html",
+    "titre": "Fiche produit : prise encastrable USB-C 100 W",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-prises-males-1.html",
+    "titre": "Prix relevés : prises et adaptateurs",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/stromverbrauch-und-stromsparen-im-wohnmobil/",
+    "titre": "Consommation électrique et économies",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.anker.com/fr/blogs/chargeur/usb-c-cigarette-lighter-charger",
+    "titre": "Chargeur USB-C sur prise 12 V",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "brancher-borne",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Comment me brancher à la borne, et dans quel ordre ?",
+  "mots": [
+   "comment brancher mon camping car au 220",
+   "première fois à la borne",
+   "brancher électricité camping",
+   "ordre de branchement",
+   "bouton test différentiel",
+   "disjoncteur du camping car",
+   "se débrancher du 220",
+   "branché mais rien ne marche"
+  ],
+  "reponse": "On branche d'abord le côté camping-car, puis la borne ; on débranche d'abord la borne. Le disjoncteur du véhicule reste coupé pendant l'opération, et le câble est toujours déroulé en entier.",
+  "verifier": [
+   {
+    "quoi": "L'ampérage",
+    "comment": "Lisez-le sur la borne ou demandez à l'accueil : 3, 4, 6, 10 ou 16 A.",
+    "si": "Il décide de ce que vous pouvez allumer."
+   },
+   {
+    "quoi": "Est-ce que ça marche ?",
+    "comment": "Regardez le voyant du chargeur ou la tension de la batterie : elle dépasse 13 V.",
+    "si": "Rien : disjoncteur de la borne, jeton ou clé, puis disjoncteur du véhicule."
+   }
+  ],
+  "etapes": [
+   "Coupez le disjoncteur du camping-car et éteignez les gros appareils.",
+   "Déroulez tout le câble, sans faire de spires serrées.",
+   "Branchez côté camping-car, puis côté borne.",
+   "Remettez le disjoncteur du camping-car.",
+   "Appuyez sur le bouton « test » du différentiel : il doit couper. Réarmez.",
+   "Au départ : coupez le disjoncteur, débranchez la borne, puis le véhicule."
+  ],
+  "solutions": [
+   {
+    "nom": "Rallonge de camping de 25 m à fiches bleues",
+    "pour": "Indispensable",
+    "plus": "Atteint presque toutes les bornes",
+    "moins": "",
+    "budget": "34 à 51 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Adaptateur prise domestique vers prise bleue",
+    "pour": "Vieilles bornes",
+    "plus": "",
+    "moins": "",
+    "budget": "5 à 11 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Contrôle de l'installation 230 V",
+    "pour": "Tous les 3 ans, ou différentiel qui ne coupe pas au test",
+    "plus": "",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Le bouton test ne coupe rien : n'utilisez pas le 230 V et allez à l'atelier.",
+  "astuce": "",
+  "voir": [
+   "no230",
+   "borne-amperes",
+   "rallonge-choisir",
+   "nocharge",
+   "x_prise_borne"
+  ],
+  "sources": [
+   {
+    "url": "https://faq.carado.com/hc/da/article_attachments/27606915685149",
+    "titre": "Manuel d'utilisation constructeur (camping-cars, édition française)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/alimentation-electrique-sur-le-terrain-de-camping.php",
+    "titre": "L'alimentation électrique sur le terrain de camping",
+    "langue": "fr"
+   },
+   {
+    "url": "https://caravanclub.co.uk/overseas-holidays/useful-information/electricity-and-gas",
+    "titre": "Club de caravaning : électricité à l'étranger",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "borne-amperes",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Avec 3, 6 ou 10 ampères, que puis-je brancher en même temps ?",
+  "mots": [
+   "6 ampères ça suffit",
+   "borne 3a je peux mettre quoi",
+   "10a ou 16a camping",
+   "le courant du camping saute",
+   "ça disjoncte quand j'allume la bouilloire",
+   "la minuterie du camping coupe le courant",
+   "camping 4 ampères",
+   "mon camping car est en 16a et le camping en 6a",
+   "réducteur camping",
+   "compteur d'ampères borne",
+   "ça disjoncte quand je me branche",
+   "la borne saute",
+   "je fais sauter le courant du camping"
+  ],
+  "reponse": "Multipliez les ampères par 230 : 3 A donnent 690 W, 6 A 1 380 W, 10 A 2 300 W, 16 A 3 680 W. Additionnez ce que vous allumez. Se brancher sur moins que 16 A n'abîme rien : au pire, le disjoncteur saute.",
+  "verifier": [
+   {
+    "quoi": "Ce qui tourne tout seul",
+    "comment": "Frigo en 230 V (environ 175 W), chargeur de batterie (jusqu'à 250 W), chauffe-eau ou chauffage électrique (900 à 2 000 W).",
+    "si": "Ils mangent la moitié d'une borne de 6 A avant même la bouilloire."
+   },
+   {
+    "quoi": "Ce qui fait sauter",
+    "comment": "Rallumez les appareils un par un.",
+    "si": "Toujours le même : trop gourmand, ou en défaut s'il coupe même seul."
+   },
+   {
+    "quoi": "Dès le branchement, tout éteint",
+    "comment": "Le disjoncteur saute quand même ?",
+    "si": "Humidité dans la fiche ou défaut dans le véhicule : atelier."
+   }
+  ],
+  "etapes": [
+   "Mettez le frigo au gaz et le chauffe-eau sur le petit réglage ou au gaz avant d'allumer un gros appareil.",
+   "Un seul appareil qui chauffe à la fois : bouilloire, café, sèche-cheveux, plaque, radiateur.",
+   "Lancez la clim avant les autres appareils, pas après."
+  ],
+  "solutions": [
+   {
+    "nom": "S'organiser",
+    "pour": "Toujours",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Emplacement avec plus d'ampères",
+    "pour": "Clim, chauffage, induction",
+    "plus": "Tranquille",
+    "moins": "Souvent plus cher",
+    "budget": "selon le camping",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Bouilloire et sèche-cheveux de faible puissance",
+    "pour": "Bornes de 4 à 6 A",
+    "plus": "800 à 1 000 W au lieu de 2 000",
+    "moins": "Un peu plus lents",
+    "budget": "24 à 30 € la bouilloire",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Prise avec affichage des watts",
+    "pour": "Vous voulez savoir",
+    "plus": "Montre qui consomme",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "3 A : frigo, chargeur, télé. 6 A : plus un appareil de 800 W. 10 A : plus un appareil de 1 500 W"
+  ],
+  "attention": "Ne réarmez pas dix fois de suite. Si la borne est coincée, demandez à l'accueil : ne l'ouvrez pas.",
+  "astuce": "Certains campings facturent au compteur : le chauffage électrique y revient cher, le gaz peut être plus économique.",
+  "voir": [
+   "no230",
+   "camping-electricite",
+   "cuisine-borne-disjoncte",
+   "p_appoint",
+   "brancher-borne"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/alimentation-electrique-sur-le-terrain-de-camping.php",
+    "titre": "L'alimentation électrique sur le terrain de camping",
+    "langue": "fr"
+   },
+   {
+    "url": "https://caravanclub.co.uk/overseas-holidays/useful-information/electricity-and-gas",
+    "titre": "Club de caravaning : électricité à l'étranger",
+    "langue": "en"
+   },
+   {
+    "url": "https://en.alde.se/our-products/circulation-pump-kit/",
+    "titre": "Fabricant : circulateurs de chauffage à eau",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/1046-chauffage-radiateur-electrique-camping-car-et-fourgon",
+    "titre": "Chauffages électriques d'appoint",
+    "langue": "fr"
+   },
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Fabricant : notice de grand frigo à absorption",
+    "langue": "fr"
+   },
+   {
+    "url": "https://vancore.fr/wp-content/uploads/Notice-TRUMA-Gamme-Combi-.pdf",
+    "titre": "Fabricant : notice chauffage et chauffe-eau à gaz",
+    "langue": "fr"
+   },
+   {
+    "url": "https://faq.carado.com/hc/da/article_attachments/27606915685149",
+    "titre": "Manuel d'utilisation constructeur (camping-cars, édition française)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "rallonge-choisir",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Quelle rallonge électrique prendre pour le camping ?",
+  "mots": [
+   "rallonge camping car",
+   "câble électrique camping",
+   "enrouleur camping",
+   "dérouler entièrement la rallonge",
+   "rallonge qui chauffe",
+   "câble 25 m",
+   "section de câble 2,5",
+   "rallonge de maison camping"
+  ],
+  "reponse": "Une rallonge de camping de 25 mètres, en 3 fils de 2,5 mm², câble souple en caoutchouc prévu pour l'extérieur, avec une prise bleue à chaque bout. Déroulez-la toujours en entier : enroulée, elle chauffe et peut fondre.",
+  "verifier": [
+   {
+    "quoi": "Le marquage",
+    "comment": "Cherchez « H07RN-F 3G2,5 » imprimé sur le câble.",
+    "si": "1,5 mm² ou câble blanc de maison : pas pour le camping."
+   },
+   {
+    "quoi": "L'état",
+    "comment": "Passez la main sur toute la longueur, câble débranché, puis regardez les fiches.",
+    "si": "Coupure, gaine écrasée, broche brune : à remplacer, pas à réparer."
+   },
+   {
+    "quoi": "Elle chauffe ?",
+    "comment": "Après une heure de radiateur, touchez-la près des fiches.",
+    "si": "Tiède : normal. Chaude : coupez, déroulez, baissez la puissance."
+   }
+  ],
+  "etapes": [
+   "Posez-la hors du passage des roues et des gens, jamais dans l'eau.",
+   "Mettez les raccords à l'abri de la pluie, dans un boîtier de protection.",
+   "Une seule rallonge : n'en mettez pas deux ou trois bout à bout."
+  ],
+  "solutions": [
+   {
+    "nom": "Rallonge de 25 m, prises bleues",
+    "pour": "Tout le monde",
+    "plus": "Va presque partout, 16 A",
+    "moins": "Encombrante",
+    "budget": "34 à 51 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Boîtier de protection pour raccord",
+    "pour": "Pluie, neige",
+    "plus": "Garde les fiches au sec",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Enrouleur de camping",
+    "pour": "Rangement facile",
+    "plus": "Propre et rapide",
+    "moins": "Lourd, à dérouler en entier",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "25 mètres : longueur maximale autorisée dans certains pays"
+  ],
+  "attention": "Ne tirez jamais sur le câble pour le débrancher, et ne branchez pas une fiche mouillée.",
+  "astuce": "Une deuxième rallonge courte de 10 mètres, plus légère, sert neuf fois sur dix.",
+  "voir": [
+   "p_rallonge",
+   "brancher-borne",
+   "cable-glace",
+   "adaptateurs-prises"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/alimentation-electrique-sur-le-terrain-de-camping.php",
+    "titre": "L'alimentation électrique sur le terrain de camping",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/strom-wohnwagen-wohnmobil-landstrom/",
+    "titre": "Se brancher à la borne",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/strom-gas/sicherer-strom-beim-campen-1,5-oder-2,5-mm2-so-vermeidest-du-spannungsprobleme-und-ausfaelle/",
+    "titre": "Câble de camping : 1,5 ou 2,5 mm²",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-rallonge-1.html",
+    "titre": "Prix relevés : rallonges de camping",
+    "langue": "fr"
+   },
+   {
+    "url": "https://faq.carado.com/hc/da/article_attachments/27606915685149",
+    "titre": "Manuel d'utilisation constructeur (camping-cars, édition française)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "adaptateurs-prises",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "La prise du camping est différente de la mienne : quels adaptateurs emporter ?",
+  "mots": [
+   "adaptateur camping car",
+   "prise bleue",
+   "prise cee",
+   "adaptateur prise maison camping car",
+   "prise électrique étranger camping",
+   "adaptateur suisse italie",
+   "adaptateur prise p17",
+   "brancher sur prise normale"
+  ],
+  "reponse": "La prise bleue à trois broches est la norme dans environ 8 campings sur 10 en Europe. Pour les autres, emportez un adaptateur court « prise domestique vers prise bleue » : il suffit en France, Allemagne, Espagne, Portugal, Pays-Bas, Scandinavie. L'Italie, la Suisse et le Royaume-Uni ont parfois la leur.",
+  "verifier": [
+   {
+    "quoi": "Avant de partir",
+    "comment": "Regardez les photos ou téléphonez au camping.",
+    "si": "L'accueil prête ou loue souvent l'adaptateur."
+   },
+   {
+    "quoi": "L'adaptateur",
+    "comment": "Prise mâle de maison d'un côté, prise bleue femelle de l'autre, prévu pour l'extérieur.",
+    "si": "Pas de triplette, pas de multiprise d'intérieur."
+   },
+   {
+    "quoi": "La puissance",
+    "comment": "Une vieille prise de maison donne souvent peu.",
+    "si": "Restez sur frigo, chargeur et télé."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Adaptateur prise domestique vers prise bleue",
+    "pour": "À avoir toujours à bord",
+    "plus": "Couvre presque toute l'Europe",
+    "moins": "À protéger de la pluie",
+    "budget": "5 à 11 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Adaptateur italien ou suisse",
+    "pour": "Séjour dans ces pays",
+    "plus": "",
+    "moins": "Parfois prêté sur place",
+    "budget": "5 à 11 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Testeur de prise",
+    "pour": "Étranger, vieilles bornes",
+    "plus": "Montre terre absente et fils inversés",
+    "moins": "",
+    "budget": "environ 12 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Un adaptateur sans terre ne protège pas : refusez une prise à deux trous sans contact de terre.",
+  "astuce": "Certains constructeurs n'autorisent pas les adaptateurs : lisez la notice du véhicule.",
+  "voir": [
+   "x_prise_borne",
+   "x_polarite",
+   "polarite",
+   "brancher-borne",
+   "borne-amperes"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/wenn-der-cee-stecker-nicht-passt-diese-landstrom-adapter-bringen-camperinnen-durch-europa/",
+    "titre": "Adaptateurs de prise à travers l'Europe",
+    "langue": "de"
+   },
+   {
+    "url": "https://camperstyle.de/strom-wohnwagen-wohnmobil-landstrom/",
+    "titre": "Se brancher à la borne",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/alimentation-electrique-sur-le-terrain-de-camping.php",
+    "titre": "L'alimentation électrique sur le terrain de camping",
+    "langue": "fr"
+   },
+   {
+    "url": "https://caravanclub.co.uk/overseas-holidays/useful-information/electricity-and-gas",
+    "titre": "Club de caravaning : électricité à l'étranger",
+    "langue": "en"
+   },
+   {
+    "url": "https://faq.carado.com/hc/da/article_attachments/27606915685149",
+    "titre": "Manuel d'utilisation constructeur (camping-cars, édition française)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "cable-glace",
+  "theme": "energie",
+  "type": "panne",
+  "titre": "Mon câble électrique est pris dans la glace ou la neige",
+  "mots": [
+   "câble gelé",
+   "rallonge dans la glace",
+   "câble électrique neige",
+   "rallonge coincée ski",
+   "câble raide par le froid",
+   "chasse neige câble"
+  ],
+  "reponse": "Ne tirez pas : la gaine se fend. Coupez la borne, débranchez, et dégagez doucement ou attendez un redoux. Pour l'éviter, suspendez le câble au lieu de le poser au sol.",
+  "verifier": [
+   {
+    "quoi": "La gaine",
+    "comment": "Une fois dégagé, passez la main sur toute la longueur, débranché.",
+    "si": "Fente ou fil visible : câble à remplacer."
+   },
+   {
+    "quoi": "Les fiches",
+    "comment": "Givre ou eau dans la prise ?",
+    "si": "Séchez complètement à l'intérieur avant de rebrancher."
+   }
+  ],
+  "etapes": [
+   "Coupez d'abord le disjoncteur de la borne.",
+   "Cassez la neige à la main ou avec un outil en plastique, jamais avec une pelle.",
+   "Pas d'eau chaude : elle regèle et mouille les fiches."
+  ],
+  "solutions": [
+   {
+    "nom": "Suspendre le câble",
+    "pour": "Chaque nuit de gel",
+    "plus": "Beaucoup de campings d'hiver ont des fils prévus pour",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Câble caoutchouc prévu pour le froid",
+    "pour": "Ski régulier",
+    "plus": "Gaine plus souple et plus solide",
+    "moins": "",
+    "budget": "34 à 51 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Boîtier de protection du raccord",
+    "pour": "Neige",
+    "plus": "Garde les fiches sèches",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Un câble pris sous la neige disparaît : signalez-le, un engin de déneigement peut l'arracher.",
+  "astuce": "",
+  "voir": [
+   "rallonge-choisir",
+   "sans-se-brancher-hiver",
+   "brancher-borne"
+  ],
+  "sources": [
+   {
+    "url": "https://campingsverige.se/vintercamping",
+    "titre": "Camping d'hiver en Suède : conseils",
+    "langue": "sv"
+   },
+   {
+    "url": "https://caravanclub.se/content/uploads/FMC_NR_06_2020_201206.pdf",
+    "titre": "Revue d'un club suédois : conseils d'hiver",
+    "langue": "sv"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/strom-gas/sicherer-strom-beim-campen-1,5-oder-2,5-mm2-so-vermeidest-du-spannungsprobleme-und-ausfaelle/",
+    "titre": "Câble de camping : 1,5 ou 2,5 mm²",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/alimentation-electrique-sur-le-terrain-de-camping.php",
+    "titre": "L'alimentation électrique sur le terrain de camping",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "tension-borne",
+  "theme": "energie",
+  "type": "panne",
+  "titre": "La borne affiche plus de 250 V, ou le courant baisse tout le temps",
+  "mots": [
+   "252 volts au camping",
+   "tension trop haute",
+   "220 ou 230",
+   "borne 250v",
+   "à l'étranger le courant du camping est faible",
+   "tension irrégulière",
+   "maroc électricité camping",
+   "courant qui saute au maroc",
+   "protection surtension camping car"
+  ],
+  "reponse": "En Europe, la tension normale va de 207 à 253 V. Au-delà, ou si elle joue sans arrêt, débranchez-vous et roulez sur vos batteries. Vérifiez d'abord avec un second appareil : les petits afficheurs bon marché se trompent souvent.",
+  "verifier": [
+   {
+    "quoi": "Une deuxième mesure",
+    "comment": "Comparez avec un multimètre ou l'afficheur d'un voisin.",
+    "si": "Écart de 10 V ou plus : votre afficheur est faux."
+   },
+   {
+    "quoi": "À quel moment ?",
+    "comment": "Trop haute quand le camping est vide, trop basse le soir : regardez deux fois.",
+    "si": "Sous 207 V : coupez clim et frigo à compresseur en 230 V, ils forcent."
+   },
+   {
+    "quoi": "Les voisins",
+    "comment": "Leur courant fait-il pareil ?",
+    "si": "Oui : prévenez l'accueil."
+   }
+  ],
+  "etapes": [
+   "Débranchez les appareils fragiles en premier : télé, ordinateur, chargeurs.",
+   "Au Maroc et dans les pays où le courant varie, branchez-vous seulement pour recharger, puis débranchez."
+  ],
+  "solutions": [
+   {
+    "nom": "Afficheur de tension sur une prise",
+    "pour": "Voyage lointain",
+    "plus": "Un coup d'œil à l'arrivée",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Protection contre les tensions trop hautes ou trop basses",
+    "pour": "Voyages hors d'Europe",
+    "plus": "Coupe et remet le courant toute seule",
+    "moins": "Les modèles réglables sont meilleurs",
+    "budget": "environ 25 à 80 €, hors pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Solaire et batterie suffisants",
+    "pour": "Grands voyages",
+    "plus": "On se passe de la borne",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Une borne qui picote, grésille ou sent le chaud : ne vous branchez pas.",
+  "astuce": "",
+  "voir": [
+   "x_prise_borne",
+   "terre-differentiel",
+   "orage-borne",
+   "solaire-combien-watts"
+  ],
+  "sources": [
+   {
+    "url": "https://www.installation-renovation-electrique.com/glossaire-electricite/tension-reseau/",
+    "titre": "Tension du réseau : tolérances",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/252-volts-est-ce-dangereux-pour-mes-equipements-electriques/464158",
+    "titre": "Discussion : 252 V affichés à la borne",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camper.help/camping-in-marokko/",
+    "titre": "Campings au Maroc : tension du courant",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.lucampers.com/protection-contre-les-surtensions.html",
+    "titre": "Prix relevés : protections contre les surtensions",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "orage-borne",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Orage : faut-il se débrancher de la borne ?",
+  "mots": [
+   "foudre camping car",
+   "débrancher pendant l'orage",
+   "est ce dangereux l'orage en camping car",
+   "orage 230 volts",
+   "surtension orage camping"
+  ],
+  "reponse": "Oui, avant que l'orage soit là. Une surtension par le réseau du camping peut griller chargeur, frigo et télé. Débranchez le câble, enroulez-le, repliez l'antenne. Une fois l'orage au-dessus de vous, restez à l'intérieur.",
+  "verifier": [
+   {
+    "quoi": "Combien de temps avant ?",
+    "comment": "Regardez la vigilance météo et le radar de pluie.",
+    "si": "Orage à moins d'une heure : débranchez maintenant."
+   },
+   {
+    "quoi": "Après l'orage",
+    "comment": "Rebranchez, puis contrôlez chargeur, frigo, télé et régulateur solaire.",
+    "si": "Un appareil muet : fusible ou disjoncteur d'abord, puis déclaration à l'assurance."
+   }
+  ],
+  "etapes": [
+   "Coupez le disjoncteur du véhicule, débranchez la borne, puis le véhicule.",
+   "Rentrez l'antenne et le store.",
+   "Restez dans la cabine ou dans un bâtiment si votre cellule est en polyester sans métal."
+  ],
+  "solutions": [
+   {
+    "nom": "Se débrancher",
+    "pour": "Chaque orage",
+    "plus": "Gratuit et sûr",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Protection contre les surtensions",
+    "pour": "Véhicule laissé branché en votre absence",
+    "plus": "Limite les dégâts",
+    "moins": "N'arrête pas un coup de foudre direct",
+    "budget": "environ 25 à 80 €, hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne manipulez pas le câble quand l'orage est au-dessus de vous.",
+  "astuce": "Vous partez en excursion une journée d'été ? Débranchez avant de quitter le camping.",
+  "voir": [
+   "securite-orage-foudre",
+   "panneau-apres-orage",
+   "tension-borne"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/comportement-en-cas-d-orage-au-camping.php",
+    "titre": "Comportement en cas d'orage au camping",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/faut-il-debrancher-son-camping-car-du-reseau-electrique-les-jours-dorages/284663",
+    "titre": "Discussion : débrancher en cas d'orage",
+    "langue": "fr"
+   },
+   {
+    "url": "https://faq.carado.com/hc/da/article_attachments/27606915685149",
+    "titre": "Manuel d'utilisation constructeur (camping-cars, édition française)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.lucampers.com/protection-contre-les-surtensions.html",
+    "titre": "Prix relevés : protections contre les surtensions",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "polarite",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "À l'étranger, mon testeur dit que les fils sont inversés : c'est grave ?",
+  "mots": [
+   "polarité inversée",
+   "phase et neutre inversés",
+   "testeur de prise camping",
+   "polarité borne camping",
+   "inversion phase neutre espagne"
+  ],
+  "reponse": "Vos appareils marcheront normalement. Le danger est ailleurs : un appareil éteint par son interrupteur peut rester sous tension. Débranchez toujours la prise avant de toucher à un appareil.",
+  "verifier": [
+   {
+    "quoi": "Le testeur",
+    "comment": "Branchez-le dans une prise du véhicule dès que vous êtes relié.",
+    "si": "Il indique : correct, inversé ou terre absente."
+   },
+   {
+    "quoi": "Terre absente",
+    "comment": "Voyant de terre éteint ?",
+    "si": "C'est plus grave que l'inversion : débranchez-vous et changez de borne."
+   }
+  ],
+  "etapes": [
+   "Essayez une autre prise de la même borne.",
+   "Avec un adaptateur à deux broches rondes, retournez la fiche d'un demi-tour si la prise le permet et refaites le test."
+  ],
+  "solutions": [
+   {
+    "nom": "Testeur de prise",
+    "pour": "Voyages à l'étranger",
+    "plus": "Réponse en deux secondes",
+    "moins": "",
+    "budget": "environ 12 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Disjoncteur qui coupe les deux fils",
+    "pour": "Véhicule ancien",
+    "plus": "Coupe tout, même en cas d'inversion",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "N'inversez pas vous-même les fils d'une rallonge : à la borne suivante, elle deviendrait dangereuse.",
+  "astuce": "",
+  "voir": [
+   "x_polarite",
+   "terre-differentiel",
+   "adaptateurs-prises"
+  ],
+  "sources": [
+   {
+    "url": "https://caravanclub.co.uk/overseas-holidays/useful-information/electricity-and-gas",
+    "titre": "Club de caravaning : électricité à l'étranger",
+    "langue": "en"
+   },
+   {
+    "url": "https://camperstyle.de/strom-wohnwagen-wohnmobil-landstrom/",
+    "titre": "Se brancher à la borne",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/wenn-der-cee-stecker-nicht-passt-diese-landstrom-adapter-bringen-camperinnen-durch-europa/",
+    "titre": "Adaptateurs de prise à travers l'Europe",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "terre-differentiel",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Prise de terre : suis-je protégé sur une borne douteuse ou sur mon convertisseur ?",
+  "mots": [
+   "prise de terre camping car",
+   "je prends des châtaignes",
+   "risque électrocution",
+   "différentiel 30ma",
+   "terre sur convertisseur",
+   "borne sans terre",
+   "picotements carrosserie"
+  ],
+  "reponse": "À la borne, deux choses vous protègent : la terre et le différentiel 30 mA du véhicule. Testez le bouton du différentiel à chaque branchement. Sur convertisseur, la protection dépend du montage : c'est à l'atelier de le dire, pas à un forum.",
+  "verifier": [
+   {
+    "quoi": "Le différentiel",
+    "comment": "Branché, appuyez sur « test ».",
+    "si": "Il ne coupe pas : n'utilisez plus le 230 V."
+   },
+   {
+    "quoi": "La terre de la borne",
+    "comment": "Un testeur de prise le montre en deux secondes.",
+    "si": "Terre absente : changez de borne."
+   },
+   {
+    "quoi": "Un picotement",
+    "comment": "Vous sentez quelque chose en touchant la carrosserie, un évier, une poignée ?",
+    "si": "Coupez la borne tout de suite, ne touchez plus rien : c'est une urgence."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Testeur de prise",
+    "pour": "Tout le monde",
+    "plus": "",
+    "moins": "",
+    "budget": "environ 12 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Contrôle de l'installation 230 V",
+    "pour": "Véhicule d'occasion, convertisseur ajouté, tous les 3 ans",
+    "plus": "Terre, différentiel, serrages vérifiés",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Convertisseur posé selon sa notice, avec sa protection",
+    "pour": "Montage fait par un ancien propriétaire",
+    "plus": "",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Personne qui tremble ou reste collée à un appareil : coupez le courant avant de la toucher, puis appelez le 15 ou le 112.",
+  "astuce": "",
+  "voir": [
+   "p_picote",
+   "polarite",
+   "prises-230-partout",
+   "brancher-borne"
+  ],
+  "sources": [
+   {
+    "url": "https://faq.carado.com/hc/da/article_attachments/27606915685149",
+    "titre": "Manuel d'utilisation constructeur (camping-cars, édition française)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/camping-car-prise-de-terre-risques-et-efficacite/410771",
+    "titre": "Discussion : prise de terre et convertisseur",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/strom-wohnwagen-wohnmobil-landstrom/",
+    "titre": "Se brancher à la borne",
+    "langue": "de"
+   },
+   {
+    "url": "https://caravanclub.co.uk/overseas-holidays/useful-information/electricity-and-gas",
+    "titre": "Club de caravaning : électricité à l'étranger",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "borne-voiture-electrique",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Puis-je brancher mon camping-car sur une borne de voiture électrique ?",
+  "mots": [
+   "prise verte camping car",
+   "borne de recharge voiture camping car",
+   "adaptateur type 2",
+   "brancher camping car borne irve",
+   "borne voiture électrique adaptateur t2 vers prise bleue"
+  ],
+  "reponse": "Non, sauf accord de l'exploitant. Ces places sont réservées aux véhicules électriques en charge : y stationner sans recharger expose à une amende de 35 € et à la fourrière. Des adaptateurs se vendent, mais aucune règle claire trouvée ne les autorise.",
+  "verifier": [
+   {
+    "quoi": "La place",
+    "comment": "Lisez le panneau et le marquage au sol.",
+    "si": "Réservée à la recharge : n'y dormez pas."
+   },
+   {
+    "quoi": "Les prises d'à côté",
+    "comment": "Certaines bornes ont une prise domestique ouverte à tous.",
+    "si": "Demandez à la mairie ou à l'exploitant affiché sur la borne."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Aire avec bornes ou camping",
+    "pour": "Besoin de recharger",
+    "plus": "Prévu pour vous",
+    "moins": "",
+    "budget": "prix de la nuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Accord écrit de l'exploitant",
+    "pour": "Borne privée, parking d'un ami ou d'un commerce",
+    "plus": "Sans risque d'amende",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Un adaptateur bricolé peut supprimer les protections de la borne : ne l'utilisez pas.",
+  "astuce": "",
+  "voir": [
+   "borne-services",
+   "stationner-rue",
+   "camping-electricite"
+  ],
+  "sources": [
+   {
+    "url": "https://www.autosphere.fr/blog/voiture-thermique-bloque-borne-recharge/",
+    "titre": "Véhicule thermique garé sur une borne de recharge",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.automobile-propre.com/articles/recharge-stationnement-etc-ces-pv-particuliers-auxquels-sexposent-les-voitures-electriques/",
+    "titre": "Contraventions sur les places de recharge",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "brancher-maison",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Brancher le camping-car à la maison, et le laisser branché tout l'hiver ?",
+  "mots": [
+   "brancher camping car à la maison",
+   "laisser branché 24/24",
+   "laisser brancher tout l'hiver",
+   "ça abîme la batterie de rester branché",
+   "programmateur camping car hivernage",
+   "camping car branché dans le jardin"
+  ],
+  "reponse": "Oui, sur une prise extérieure protégée par un différentiel, avec un adaptateur vers la prise bleue. Un chargeur moderne passe tout seul en entretien et peut rester branché. S'il est ancien, ou dans le doute, branchez une journée toutes les deux à quatre semaines.",
+  "verifier": [
+   {
+    "quoi": "Votre chargeur",
+    "comment": "Batterie pleine depuis un jour, mesurez-la.",
+    "si": "13,2 à 13,8 V : il est en entretien. Plus de 14 V des jours durant : ne le laissez pas branché."
+   },
+   {
+    "quoi": "Batterie lithium",
+    "comment": "La notice.",
+    "si": "Beaucoup de fabricants préfèrent 60 à 80 % et tout éteint pour l'hiver."
+   },
+   {
+    "quoi": "La prise de la maison",
+    "comment": "Est-elle protégée par un différentiel 30 mA ?",
+    "si": "Sinon : faites passer un électricien."
+   }
+  ],
+  "etapes": [
+   "Déroulez toute la rallonge et mettez les raccords au sec.",
+   "Coupez chauffe-eau, frigo et chauffage : seul le chargeur doit travailler.",
+   "Débranchez si un orage est annoncé.",
+   "Passez voir une fois par mois : odeur, chaleur, niveau de batterie."
+  ],
+  "solutions": [
+   {
+    "nom": "Brancher une journée de temps en temps",
+    "pour": "Chargeur ancien",
+    "plus": "Aucun risque de surcharge",
+    "moins": "Il faut y penser",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Programmateur sur la prise",
+    "pour": "Chargeur ancien, hiver entier",
+    "plus": "Une ou deux heures par jour suffisent",
+    "moins": "Modèle d'extérieur",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Prise extérieure dédiée",
+    "pour": "Le véhicule dort toujours là",
+    "plus": "Sûr, pas de rallonge dans la porte",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Chargeur neuf à plusieurs étapes",
+    "pour": "L'ancien reste à plus de 14 V",
+    "plus": "Entretient sans abîmer",
+    "moins": "",
+    "budget": "100 à 200 €, hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Radiateur électrique dans un véhicule vide, sans surveillance : à éviter, c'est une cause de feu.",
+  "astuce": "",
+  "voir": [
+   "hivernage-batteries",
+   "brancher-borne",
+   "rallonge-choisir",
+   "x_batmot230"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/muss-die-wohnmobil-batterie-im-winter-wirklich-raus-batterie-ratgeber-fuer-die-winterpause/",
+    "titre": "Faut-il sortir la batterie en hiver ?",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/hivernage-a-domicile/28596",
+    "titre": "Discussion : laisser branché à la maison",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/faut-il-debrancher-son-camping-car-du-reseau-electrique-les-jours-dorages/284663",
+    "titre": "Discussion : débrancher en cas d'orage",
+    "langue": "fr"
+   },
+   {
+    "url": "https://faq.carado.com/hc/da/article_attachments/27606915685149",
+    "titre": "Manuel d'utilisation constructeur (camping-cars, édition française)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.hunyvers.com/blog/controler-entretenir-batterie-camping-car",
+    "titre": "Contrôler et entretenir ses batteries de camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "veille-depart",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "La veille du départ : batteries pleines et frigo froid",
+  "mots": [
+   "que faire la veille du départ",
+   "préparer l'électricité avant de partir",
+   "charger batterie avant départ",
+   "combien de temps avant brancher le camping car",
+   "refroidir le frigo avant de partir"
+  ],
+  "reponse": "Branchez le véhicule au 230 V 24 heures avant. La batterie fait le plein, et le frigo a le temps de descendre en température avec le courant de la maison plutôt qu'avec le vôtre.",
+  "verifier": [
+   {
+    "quoi": "Le matin du départ",
+    "comment": "Débranchez, attendez une heure, lisez la batterie.",
+    "si": "12,7 V ou plus au plomb, 13,3 V ou plus au lithium : prêt."
+   },
+   {
+    "quoi": "Le frigo",
+    "comment": "Un thermomètre dedans : environ 5 °C.",
+    "si": "Encore tiède : partez avec des accumulateurs de froid."
+   }
+  ],
+  "etapes": [
+   "Branchez 24 h avant et mettez le frigo sur 230 V, au plus froid.",
+   "Chargez téléphones, ordinateurs, batteries de vélo et lampes.",
+   "Le jour même, remplissez le frigo de produits déjà froids.",
+   "Juste avant de rouler : débranchez, rangez le câble et passez le frigo en 12 V ou au gaz selon votre appareil.",
+   "Vérifiez que l'essentiel est à bord : rallonge, adaptateur, fusibles, multimètre."
+  ],
+  "solutions": [
+   {
+    "nom": "Une nuit au camping la veille",
+    "pour": "Pas de prise chez vous",
+    "plus": "",
+    "moins": "",
+    "budget": "prix de la nuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Panneau solaire",
+    "pour": "Le véhicule dort dehors",
+    "plus": "Batterie pleine toute l'année, d'avril à septembre sans y penser",
+    "moins": "",
+    "budget": "163 à 220 € le kit",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Faites le tour du véhicule avant de démarrer : partir avec le câble branché arrache la prise.",
+  "astuce": "",
+  "voir": [
+   "brancher-maison",
+   "repartir-etape",
+   "fusible-trouver",
+   "economiser-courant"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/preparatifs/pannes-de-camping-car-et-depannage.php",
+    "titre": "Pannes de camping-car et dépannage",
+    "langue": "fr"
+   },
+   {
+    "url": "https://faq.carado.com/hc/da/article_attachments/27606915685149",
+    "titre": "Manuel d'utilisation constructeur (camping-cars, édition française)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/wohnmobil-tipps-tricks-wintercamping/",
+    "titre": "Camping d'hiver : conseils",
+    "langue": "de"
+   },
+   {
+    "url": "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/",
+    "titre": "Vivre sans branchement : électricité, gaz, eau",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "sans-se-brancher-ete",
+  "theme": "energie",
+  "type": "vie",
+  "titre": "Vivre sans jamais se brancher, du printemps à l'automne",
+  "mots": [
+   "autonomie électrique camping car",
+   "vivre en autonomie",
+   "combien de temps on tient sans 220",
+   "tenir sans branchement",
+   "rester plusieurs jours sans camping",
+   "camping sauvage électricité",
+   "ne jamais aller au camping",
+   "freestanding"
+  ],
+  "reponse": "C'est tout à fait possible, et sans dépenser beaucoup si votre frigo marche au gaz : 100 à 150 W de panneau et une batterie de 100 Ah couvrent un couple. Avec un frigo électrique, passez à 200 ou 300 W et à 100 ou 200 Ah de lithium.",
+  "verifier": [
+   {
+    "quoi": "Votre dépense",
+    "comment": "Faites le bilan d'une journée en Wh.",
+    "si": "130 Wh : simple. 300 à 480 : couple confort. 650 et plus : frigo électrique."
+   },
+   {
+    "quoi": "Votre recette",
+    "comment": "Production du lieu et du mois, divisée par 100, fois vos watts.",
+    "si": "Plus que la dépense : vous êtes autonome. Moins : il manque du panneau ou de la route."
+   },
+   {
+    "quoi": "Une vraie nuit d'essai",
+    "comment": "Trois jours au même endroit, sans borne, près de chez vous.",
+    "si": "Batterie à plus de 12,2 V chaque matin : vous êtes prêt."
+   }
+  ],
+  "etapes": [
+   "Garez le toit au soleil, le store à l'ombre.",
+   "Faites les grosses dépenses à midi : ordinateur, vélo, café.",
+   "Coupez veille, convertisseur, antenne et prises USB avant de dormir.",
+   "Après deux jours gris, roulez deux heures ou prenez une nuit au camping."
+  ],
+  "solutions": [
+   {
+    "nom": "Vivre un peu autrement",
+    "pour": "D'abord",
+    "plus": "LED, 12 V au lieu du 230 V, gaz pour cuisiner",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Kit solaire de 120 à 200 W",
+    "pour": "Frigo au gaz",
+    "plus": "Autonome d'avril à septembre",
+    "moins": "",
+    "budget": "163 à 220 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Booster de charge",
+    "pour": "On bouge tous les 2 ou 3 jours",
+    "plus": "Marche aussi sous la pluie",
+    "moins": "",
+    "budget": "109 à 220 €, hors pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "300 W, 200 Ah en lithium, booster",
+    "pour": "Frigo électrique, télétravail léger",
+    "plus": "Des semaines sans borne",
+    "moins": "",
+    "budget": "environ 1 220 à 1 880 € de matériel, hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "100 W à plat en juillet couvrent un couple avec frigo au gaz partout en France",
+   "L'eau et les cassettes vous feront bouger avant la batterie"
+  ],
+  "attention": "",
+  "astuce": "L'électricité est rarement ce qui arrête en premier : c'est l'eau propre, puis les toilettes.",
+  "voir": [
+   "bilan-consommation",
+   "solaire-combien-watts",
+   "economiser-courant",
+   "eau-tenir-longtemps",
+   "p_autonomie"
+  ],
+  "sources": [
+   {
+    "url": "https://power.larc.nasa.gov/",
+    "titre": "NASA POWER : ensoleillement moyen par lieu et par mois",
+    "langue": "en"
+   },
+   {
+    "url": "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/",
+    "titre": "Vivre sans branchement : électricité, gaz, eau",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.campercontact.com/fr/blog/panneaux-solaires-camping-car",
+    "titre": "Panneaux solaires pour camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/camping-autonome.php",
+    "titre": "TCS : rendre son camping-car autonome",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-pack-complet-solaires-1.html",
+    "titre": "Prix relevés : kits solaires",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-batterie-lithium-1.html",
+    "titre": "Prix relevés : batteries lithium",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-chargeur-booster-1.html",
+    "titre": "Prix relevés : boosters de charge",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "sans-se-brancher-hiver",
+  "theme": "energie",
+  "type": "vie",
+  "titre": "Tenir l'hiver sans se brancher",
+  "mots": [
+   "autonomie hiver camping car",
+   "hiver sans borne",
+   "ski sans branchement",
+   "batterie l'hiver sans soleil",
+   "passer l'hiver en autonomie",
+   "laponie sans électricité",
+   "vivre l'hiver dans son camping car électricité"
+  ],
+  "reponse": "L'hiver, on dépense plus (chauffage, lumière) et on reçoit presque rien du soleil. Comptez 2 nuits sur une AGM de 100 Ah, 3 à 4 sur une lithium de 100 Ah. La solution réaliste : rouler ou se brancher tous les 2 à 3 jours.",
+  "verifier": [
+   {
+    "quoi": "La dépense",
+    "comment": "Chauffage au gaz 170 Wh, au gazole 260 à 400 Wh, plus la lumière et la télé des longues soirées.",
+    "si": "Environ 480 Wh par jour pour un couple."
+   },
+   {
+    "quoi": "La recette solaire",
+    "comment": "Décembre, 100 W : 51 Wh à Lille, 83 à Lyon, 118 à Marseille, 174 à Séville, presque zéro en Laponie.",
+    "si": "Au nord, oubliez le panneau. Au sud de l'Espagne ou au Maroc, il redevient utile."
+   },
+   {
+    "quoi": "Le froid de la batterie",
+    "comment": "Est-elle dans un espace chauffé ?",
+    "si": "Lithium sous 0 °C : elle donne, mais ne se recharge pas."
+   }
+  ],
+  "etapes": [
+   "Chargez les deux batteries à fond avant de partir.",
+   "Réservez une place avec électricité au ski, longtemps à l'avance.",
+   "Posez les rideaux isolants dès la tombée du jour.",
+   "Gardez une réserve : chauffage arrêté, c'est l'eau qui gèle.",
+   "Laissez toujours les aérations ouvertes."
+  ],
+  "solutions": [
+   {
+    "nom": "Une nuit à la borne tous les 2 ou 3 jours",
+    "pour": "Séjour au ski",
+    "plus": "Le moins cher",
+    "moins": "À réserver",
+    "budget": "prix de la nuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Booster de 25 A",
+    "pour": "Voyage itinérant",
+    "plus": "2 heures de route remettent 600 Wh, plus d'une journée",
+    "moins": "",
+    "budget": "109 à 220 €, hors pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "200 Ah en lithium chauffante ou placée au chaud",
+    "pour": "Longs arrêts",
+    "plus": "5 à 6 jours de réserve pour 300 Wh par jour",
+    "moins": "Booster et chargeur compatibles",
+    "budget": "à partir de 790 €, hors pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Pile à combustible",
+    "pour": "L'hiver entier sans bouger",
+    "plus": "Produit jour et nuit",
+    "moins": "",
+    "budget": "3 100 à 5 100 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Descendre au sud",
+    "pour": "Vous êtes libre",
+    "plus": "Cinq fois plus de soleil à Agadir qu'à Lille en décembre",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Trois nuits de chauffage, lumière et télé : environ 1 450 Wh, soit 120 Ah"
+  ],
+  "attention": "Pas de barbecue, de réchaud ni de moteur qui tourne pour se chauffer : le monoxyde de carbone tue sans odeur.",
+  "astuce": "",
+  "voir": [
+   "chauffage-batterie-nuit",
+   "chauffage-vide-batterie",
+   "solaire-hiver",
+   "recharger-en-roulant",
+   "lithium-froid",
+   "station-ski"
+  ],
+  "sources": [
+   {
+    "url": "https://power.larc.nasa.gov/",
+    "titre": "NASA POWER : ensoleillement moyen par lieu et par mois",
+    "langue": "en"
+   },
+   {
+    "url": "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/",
+    "titre": "Vivre sans branchement : électricité, gaz, eau",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/wohnmobil-tipps-tricks-wintercamping/",
+    "titre": "Camping d'hiver : conseils",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/chauffer-son-camping-car.php",
+    "titre": "Chauffer son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/lade-booster-bordbatterie-wohnmobil/",
+    "titre": "Boosters de charge pour batterie de bord",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29573-20-ans-de-solutions-energetiques-autonomes-pour-les-camping-cars-avec-efoy/",
+    "titre": "Pile à combustible : modèles, prix et consommation",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.victronenergy.com/media/pg/Lithium_NG_battery_25,6_V/fr/operation.html",
+    "titre": "Notice fabricant : batterie lithium, fonctionnement",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "lumieres-clignotent",
+  "theme": "energie",
+  "type": "panne",
+  "titre": "Les lumières clignotent ou baissent quand la pompe tourne",
+  "mots": [
+   "lumière qui faiblit",
+   "led qui clignote",
+   "éclairage qui tremble",
+   "lumière baisse avec la pompe",
+   "spots qui scintillent",
+   "plusieurs lampes ne marchent plus"
+  ],
+  "reponse": "Si tout baisse en même temps, la batterie est faible ou une grosse connexion est mal serrée. Si une seule lampe clignote, c'est la lampe, son interrupteur ou son fil.",
+  "verifier": [
+   {
+    "quoi": "Tout ou une seule ?",
+    "comment": "Faites couler l'eau et regardez toutes les lampes.",
+    "si": "Toutes baissent : batterie ou connexion principale. Une seule : la lampe."
+   },
+   {
+    "quoi": "La batterie",
+    "comment": "Mesurez pompe arrêtée, puis pompe en marche.",
+    "si": "Plus de 0,5 V de chute : batterie fatiguée ou cosse desserrée."
+   },
+   {
+    "quoi": "À la borne",
+    "comment": "Branchez-vous et refaites l'essai.",
+    "si": "Plus rien ne bouge : la batterie est en cause."
+   }
+  ],
+  "etapes": [
+   "Regardez les cosses de la batterie, tout éteint : propres et bien serrées ?",
+   "Échangez la lampe douteuse avec une bonne pour savoir."
+  ],
+  "solutions": [
+   {
+    "nom": "Ampoule LED de bonne qualité, prévue pour 12 à 14,5 V",
+    "pour": "Une seule lampe clignote",
+    "plus": "",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Charge complète, puis test de la batterie",
+    "pour": "Tout baisse",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Recherche du mauvais contact",
+    "pour": "Toute une rangée en panne, batterie bonne",
+    "plus": "Souvent un fil commun à plusieurs lampes",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Une odeur de chaud près d'une lampe ou d'un interrupteur : coupez le 12 V.",
+  "astuce": "",
+  "voir": [
+   "p_lumiere",
+   "eclairage-led",
+   "batterie-fin-de-vie",
+   "no12v"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/probleme-eclairage-camping-car/219854",
+    "titre": "Discussion : éclairage qui fonctionne mal",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-eclairage.html",
+    "titre": "Prix relevés : éclairage",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/bordtechnik-einmaleins-einsteiger-tipps-fuer-den-campingurlaub/",
+    "titre": "Technique de bord pour débutants",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
  }
 ]

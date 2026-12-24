@@ -135,7 +135,7 @@
     "pour": "longue étape",
     "plus": "contrôle des entrées",
     "moins": "rare, à repérer avant",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    }
   ],
@@ -315,7 +315,7 @@
     "pour": "fourgons Ducato, Boxer, Jumper",
     "plus": "empêche le tournevis",
     "moins": "ne protège que la serrure",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "atelier"
    }
   ],
@@ -412,7 +412,7 @@
     "pour": "baies ouvrantes basses",
     "plus": "se bloque de l’intérieur",
     "moins": "peu de fabricants, à commander à la bonne longueur",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "magasin"
    },
    {
@@ -695,7 +695,7 @@
     "pour": "petit budget, en plus d’un autre",
     "plus": "sans abonnement, pile d’un an environ",
     "moins": "prévient le voleur, dépend des téléphones qui passent",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    },
    {
@@ -811,7 +811,7 @@
     "pour": "véhicule dans la rue",
     "plus": "loin des regards",
     "moins": "coût annuel, pas toujours surveillé",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    }
   ],
@@ -909,8 +909,7 @@
    }
   ],
   "chiffres": [
-   "Dans un test de l’ADAC, 5 % seulement des clés sans contact étaient bien protégées.",
-   "Deux petits boîtiers à une centaine d’euros suffisent aux voleurs."
+   "L’ADAC a testé 850 véhicules en dix ans : environ 30 % restent faciles à voler de cette façon."
   ],
   "attention": "",
   "astuce": "La nuit, rangez les clés loin de la porte d’entrée ou de la porte de cellule.",
@@ -920,9 +919,9 @@
   ],
   "sources": [
    {
-    "url": "https://www.largus.fr/actualite-automobile/vols-electroniques-seulement-5-des-cles-de-voitures-bien-protegees-10849402.html",
-    "titre": "L’argus : vols électroniques, étude de l’ADAC",
-    "langue": "fr"
+    "url": "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/assistenzsysteme/keyless/",
+    "titre": "ADAC : essais des clés sans contact",
+    "langue": "de"
    },
    {
     "url": "https://www.maif.fr/conseils-prevention/la-route/mon-vehicule/protection-vol.html",
@@ -969,7 +968,7 @@
     "pour": "véhicule recherché",
     "plus": "rend la revente difficile",
     "moins": "n’empêche pas la coupe",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "atelier"
    },
    {
@@ -985,7 +984,7 @@
     "pour": "gardiennage, rue",
     "plus": "sonne si on lève le véhicule",
     "moins": "réglage pour éviter les fausses alertes",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "atelier"
    }
   ],
@@ -1207,7 +1206,7 @@
     "pour": "si vous l’avez souscrite",
     "plus": "rembourse après environ 30 jours si rien n’est retrouvé",
     "moins": "franchise, clés et papiers demandés, valeur du contrat",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    }
   ],
@@ -1272,7 +1271,7 @@
     "pour": "objets volés dans le véhicule",
     "plus": "souvent vendue en option",
     "moins": "plafond, effraction à prouver, objets de valeur exclus parfois",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    }
   ],
@@ -1350,7 +1349,7 @@
     "pour": "campagne",
     "plus": "calme et un hôte sur place",
     "moins": "adhésion ou réservation selon le réseau",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    },
    {
@@ -1429,7 +1428,7 @@
     "pour": "tous",
     "plus": "fait souvent partir",
     "moins": "à penser côté porte et arrière",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "magasin"
    },
    {
@@ -1508,7 +1507,7 @@
     "pour": "tous",
     "plus": "légale, simple",
     "moins": "il faut l’avoir sous la main",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    },
    {
@@ -1755,9 +1754,19 @@
     "url": "https://www.tcs.ch/fr/camping-voyages/informations-touristiques/bon-a-savoir/conseils-voyages/arnaques-route.php",
     "titre": "TCS : les arnaques sur la route",
     "langue": "fr"
+   },
+   {
+    "url": "https://poliziadistato.it/articolo/pdf/24861",
+    "titre": "Police italienne : l’arnaque au rétroviseur",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.quotidianomotori.com/automobili/truffa-dello-specchietto-camperista/",
+    "titre": "Quotidiano Motori : un camping-cariste visé, escroc dénoncé",
+    "langue": "it"
    }
   ],
-  "confiance": "moyenne"
+  "confiance": "élevée"
  },
  {
   "id": "securite-faux-policiers",
@@ -1940,7 +1949,7 @@
     "pour": "petits pays, stations",
     "plus": "marche sans réseau",
     "moins": "montant limité",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    }
   ],
@@ -1959,6 +1968,11 @@
     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35460/0_2",
     "titre": "Service-Public : vol de sa carte bancaire",
     "langue": "fr"
+   },
+   {
+    "url": "https://www.lesclesdelabanque.com/particulier/lopposition-sur-carte-bancaire-en-cas-de-perte-ou-vol",
+    "titre": "Les clés de la banque : faire opposition",
+    "langue": "fr"
    }
   ],
   "confiance": "élevée"
@@ -1974,6 +1988,8 @@
    "camping-car qui brûle",
    "feu de casserole",
    "fumée dans la cellule",
+   "le moteur fume",
+   "le moteur prend feu en roulant",
    "évacuer",
    "plan d’évacuation",
    "sortir en cas de feu",
@@ -2038,11 +2054,6 @@
    {
     "url": "https://www.quechoisir.org/conseils-logement-bien-reagir-en-cas-d-incendie-n50848/",
     "titre": "UFC-Que Choisir : bien réagir en cas d’incendie",
-    "langue": "fr"
-   },
-   {
-    "url": "https://oise.gouv.fr/contenu/telechargement/69193/419709/file/Plaquette%20d%27information%20sur%20le%20risque%20d%27incendie%20domestique.pdf",
-    "titre": "Préfecture de l’Oise : plaquette incendie domestique",
     "langue": "fr"
    },
    {
@@ -2118,7 +2129,7 @@
     "pour": "en plus, jamais à la place",
     "plus": "léger, facile pour une personne fragile",
     "moins": "petite capacité",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    }
   ],
@@ -2332,7 +2343,7 @@
     "pour": "cabine (vitres en verre)",
     "plus": "sert aussi en cas d’inondation",
     "moins": "ne casse pas les baies en acrylique",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    },
    {
@@ -2340,7 +2351,7 @@
     "pour": "fourgon aménagé sans deuxième sortie",
     "plus": "vraie issue",
     "moins": "perçage : à confier à un pro",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "atelier"
    }
   ],
@@ -2362,8 +2373,8 @@
     "langue": "en"
    },
    {
-    "url": "https://oise.gouv.fr/contenu/telechargement/69193/419709/file/Plaquette%20d%27information%20sur%20le%20risque%20d%27incendie%20domestique.pdf",
-    "titre": "Préfecture de l’Oise : plaquette incendie domestique",
+    "url": "https://www.quechoisir.org/conseils-logement-bien-reagir-en-cas-d-incendie-n50848/",
+    "titre": "UFC-Que Choisir : bien réagir en cas d’incendie",
     "langue": "fr"
    }
   ],
@@ -2406,7 +2417,7 @@
     "pour": "camping avec branchement",
     "plus": "pas de fumée",
     "moins": "compte les ampères de la borne",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "magasin"
    },
    {
@@ -2485,7 +2496,7 @@
     "pour": "hiver",
     "plus": "le vrai gain de chaleur",
     "moins": "à ranger",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "magasin"
    },
    {
@@ -2493,7 +2504,7 @@
     "pour": "sous 8 °C environ, selon la notice",
     "plus": "prévus par le fabricant",
     "moins": "à retirer dès qu’il fait doux",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même|magasin"
    },
    {
@@ -2501,7 +2512,7 @@
     "pour": "courant d’air",
     "plus": "simple",
     "moins": "ne doit pas couvrir la grille basse",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    }
   ],
@@ -2572,7 +2583,7 @@
     "pour": "tous",
     "plus": "sûr",
     "moins": "prix",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "magasin"
    },
    {
@@ -2580,7 +2591,7 @@
     "pour": "charge en véhicule",
     "plus": "limite les projections",
     "moins": "n’arrête pas un vrai feu",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "magasin"
    },
    {
@@ -2778,7 +2789,7 @@
     "pour": "tous",
     "plus": "permet de sortir si la porte est bloquée",
     "moins": "ne marche pas sur l’acrylique des baies",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    }
   ],
@@ -3050,7 +3061,7 @@
     "pour": "novembre à mars en montagne",
     "plus": "obligatoires dans beaucoup de communes",
     "moins": "s’entraîner au sec",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "magasin"
    },
    {
@@ -3133,7 +3144,7 @@
     "pour": "tous",
     "plus": "complète",
     "moins": "dates de péremption",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    }
   ],
@@ -3174,7 +3185,7 @@
    "feu qui se propage",
    "serrés sur une aire"
   ],
-  "reponse": "Les clubs britanniques demandent 6 mètres entre deux véhicules habitables. Sur une aire serrée, gardez au moins de quoi ouvrir portes et soutes en grand, et une sortie en marche avant.",
+  "reponse": "Les pompiers britanniques demandent 6 mètres entre deux caravanes, tentes ou camping-cars. Sur une aire serrée, gardez au moins de quoi ouvrir portes et soutes en grand, et une sortie en marche avant.",
   "verifier": [
    {
     "quoi": "Votre côté sortie",
@@ -3200,12 +3211,22 @@
   ],
   "sources": [
    {
-    "url": "https://www.fireangel.co.uk/trade/knowledge-hub/what-alarms-for-caravans-to-install-to-ensure-your-site-is-fire-and-co-safe",
-    "titre": "FireAngel : quels détecteurs dans une caravane et où",
+    "url": "https://www.gov.uk/government/publications/fire-safety-outdoors/fire-safety-outdoors-accessible-version",
+    "titre": "Gouvernement britannique : sécurité incendie dehors",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.avonfire.gov.uk/safety/outdoors/camping/",
+    "titre": "Pompiers d’Avon : camping",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.dwfire.org.uk/business-fire-safety/fire-safety-guidance/advice-for-campsite-owners/",
+    "titre": "Pompiers de Dorset et Wiltshire : conseils aux campings",
     "langue": "en"
    }
   ],
-  "confiance": "moyenne"
+  "confiance": "élevée"
  },
  {
   "id": "securite-hivernage-alarme-traceur",
@@ -3254,7 +3275,7 @@
     "pour": "garage avec prise",
     "plus": "batterie toujours pleine",
     "moins": "prise nécessaire",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même|magasin"
    },
    {
@@ -3262,7 +3283,7 @@
     "pour": "panneau solaire sur le toit",
     "plus": "le soleil recharge aussi la batterie moteur",
     "moins": "inutile sous un hangar",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "magasin|atelier"
    },
    {
@@ -3422,7 +3443,7 @@
     "pour": "véhicule qui ne roule pas",
     "plus": "moins cher que la formule complète",
     "moins": "à demander par écrit",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    }
   ],
@@ -3492,7 +3513,7 @@
     "pour": "petit fourgon, peu de charge utile",
     "plus": "le plus léger",
     "moins": "plus long à monter",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    },
    {
@@ -3607,7 +3628,7 @@
     "nom": "Pose par la concession ou un magasin spécialisé",
     "pour": "cellule, store électrique, garantie en cours",
     "plus": "garantie de la paroi gardée",
-    "moins": "",
+    "moins": "—",
     "budget": "sur devis",
     "qui": "atelier"
    }
@@ -3689,7 +3710,7 @@
     "nom": "Plaques de pieds et piquets",
     "pour": "sol mou ou sableux",
     "plus": "le pied ne s’enfonce plus",
-    "moins": "",
+    "moins": "—",
     "budget": "15 à 22 €",
     "qui": "soi-même"
    },
@@ -3783,7 +3804,7 @@
     "pour": "taches, moisissures",
     "plus": "respecte l’enduit de la toile",
     "moins": "bien rincer",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    },
    {
@@ -3899,7 +3920,7 @@
     "nom": "Réglage ou réparation",
     "pour": "bras tordu, moteur",
     "plus": "règle la cause",
-    "moins": "",
+    "moins": "—",
     "budget": "sur devis",
     "qui": "atelier"
    }
@@ -3982,7 +4003,7 @@
     "nom": "Plaques d’ancrage",
     "pour": "store sur sol mou",
     "plus": "le pied ne s’enfonce pas",
-    "moins": "",
+    "moins": "—",
     "budget": "15 à 19 €",
     "qui": "soi-même"
    }
@@ -4241,7 +4262,7 @@
     "pour": "tous",
     "plus": "aucun fil",
     "moins": "à recharger",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    },
    {
@@ -4249,7 +4270,7 @@
     "pour": "véhicule avec lampe d’origine",
     "plus": "propre, commandée de l’intérieur",
     "moins": "collage soigné",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même|magasin"
    },
    {
@@ -4257,7 +4278,7 @@
     "pour": "store récent",
     "plus": "finition parfaite",
     "moins": "plus cher",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "magasin|atelier"
    }
   ],
@@ -4291,6 +4312,9 @@
    "porte-vélos hayon",
    "porte-vélos attelage",
    "vélos dans la soute",
+   "fixer un vélo dans la soute",
+   "deux vélos électriques",
+   "housse pour vélos",
    "porte-vélos portes battantes",
    "porte-vélos qui cache les feux",
    "Fahrradträger Wohnmobil",
@@ -4322,7 +4346,7 @@
     "pour": "grande soute",
     "plus": "à l’abri, rien ne dépasse",
     "moins": "fixation solide au sol ou à la paroi",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même|magasin"
    },
    {
@@ -4448,7 +4472,7 @@
     "pour": "deux vélos de 30 kg",
     "plus": "charge basse",
     "moins": "attelage à poser",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "atelier"
    },
    {
@@ -4456,7 +4480,7 @@
     "pour": "soute garage",
     "plus": "à l’abri du vol",
     "moins": "charge de la soute à vérifier",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    }
   ],
@@ -4542,7 +4566,7 @@
     "pour": "feux ou plaque cachés",
     "plus": "réglementaire",
     "moins": "prise électrique nécessaire",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "magasin"
    },
    {
@@ -4550,7 +4574,7 @@
     "pour": "voyage dans le sud",
     "plus": "Italie d’un côté, Espagne de l’autre",
     "moins": "à bien tendre et attacher",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    }
   ],
@@ -4621,8 +4645,8 @@
     "nom": "Protections de cadre",
     "pour": "cadres fins",
     "plus": "évite les rayures",
-    "moins": "",
-    "budget": "",
+    "moins": "—",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    },
    {
@@ -4630,7 +4654,7 @@
     "pour": "troisième vélo",
     "plus": "tient vraiment",
     "moins": "modèle de la marque du porte-vélos",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "magasin"
    },
    {
@@ -4638,7 +4662,7 @@
     "pour": "soute garage",
     "plus": "plus de pluie ni de vol",
     "moins": "place",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même|magasin"
    }
   ],
@@ -4675,6 +4699,11 @@
    "scooter dans la soute",
    "moto camping-car",
    "125 derrière camping-car",
+   "attacher un scooter",
+   "sangler un scooter",
+   "sabot de roue",
+   "rail moto",
+   "scooter qui tombe",
    "poids scooter essieu arrière",
    "remorque moto",
    "Motorradträger Wohnmobil",
@@ -4716,7 +4745,7 @@
     "pour": "moto lourde ou véhicule déjà chargé",
     "plus": "soulage l’essieu arrière",
     "moins": "péage, longueur, marche arrière",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "magasin"
    }
   ],
@@ -4801,7 +4830,7 @@
     "pour": "moto, matériel",
     "plus": "pas de formation",
     "moins": "vite atteinte",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    },
    {
@@ -4809,7 +4838,7 @@
     "pour": "ensemble jusqu’à 4 250 kg",
     "plus": "7 heures en centre agréé",
     "moins": "à payer",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    },
    {
@@ -4817,7 +4846,7 @@
     "pour": "voiture sur remorque",
     "plus": "tire bien plus lourd",
     "moins": "examen",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    }
   ],
@@ -4887,7 +4916,7 @@
     "pour": "quelques semaines par an",
     "plus": "ni poids ni péage en plus",
     "moins": "à réserver",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    },
    {
@@ -4895,7 +4924,7 @@
     "pour": "petites distances",
     "plus": "bien moins cher",
     "moins": "météo",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    },
    {
@@ -4903,7 +4932,7 @@
     "pour": "longs séjours, camping-car qui peut tirer lourd",
     "plus": "la solution légale",
     "moins": "permis BE, où la garer",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "magasin"
    },
    {
@@ -4911,7 +4940,7 @@
     "pour": "aucun usage en France",
     "plus": "",
     "moins": "interdit hors dépannage",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    }
   ],
@@ -4967,7 +4996,7 @@
    {
     "quoi": "Est-ce prévu ?",
     "comment": "Demandez à la concession si votre châssis a les points de fixation et quelle charge il accepte.",
-    "si": "« On va bricoler un support » : non, changez d’interlocuteur."
+    "si": "« On va adapter un support » : non, changez d’interlocuteur."
    },
    {
     "quoi": "La charge d’appui",
@@ -5043,7 +5072,11 @@
    "plus de place",
    "coffre sur porte-vélos",
    "manque de rangement extérieur",
-   "dachbox wohnmobil"
+   "dachbox wohnmobil",
+   "galerie qui fait du bruit",
+   "galerie qui fuit",
+   "porte-skis",
+   "barres de toit"
   ],
   "reponse": "Avant d’acheter de la place, pesez : souvent il manque du poids, pas du volume. Si vous avez la réserve : coffre souple sur le porte-vélos pour des affaires légères. Le toit, seulement pour du très léger.",
   "verifier": [
@@ -5448,7 +5481,7 @@
     "pour": "presque tous",
     "plus": "dans la soute",
     "moins": "à sécher avant de ranger",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    },
    {
@@ -5456,7 +5489,7 @@
     "pour": "fourgon avec points d’ancrage",
     "plus": "solide",
     "moins": "hauteur, chargement à l’échelle",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "magasin|atelier"
    },
    {
@@ -5464,7 +5497,7 @@
     "pour": "une ou deux sorties par an",
     "plus": "zéro transport",
     "moins": "prix à l’heure",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    }
   ],
@@ -5647,7 +5680,7 @@
     "pour": "utilise la bouteille du véhicule",
     "plus": "plus de cartouche",
     "moins": "prise à faire poser par un professionnel du gaz",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "atelier"
    },
    {
@@ -5655,7 +5688,7 @@
     "pour": "campings qui l’acceptent",
     "plus": "goût",
     "moins": "interdit l’été dans beaucoup d’endroits",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    }
   ],
@@ -5732,7 +5765,7 @@
     "pour": "camping avec arbres",
     "plus": "léger, se range",
     "moins": "pas toujours permis",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    },
    {
@@ -5740,7 +5773,7 @@
     "pour": "pas d’arbre",
     "plus": "partout",
     "moins": "encombrant",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    }
   ],
@@ -5885,7 +5918,7 @@
     "pour": "marche, pêche",
     "plus": "quelques euros",
     "moins": "chaud",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    },
    {
@@ -5893,7 +5926,7 @@
     "pour": "séjours en Écosse ou Scandinavie",
     "plus": "on peut ouvrir",
     "moins": "laisse passer moins d’air",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "magasin"
    },
    {
@@ -5901,7 +5934,7 @@
     "pour": "tous",
     "plus": "sur la peau",
     "moins": "âge minimum à lire sur l’étiquette",
-    "budget": "",
+    "budget": "selon le modèle",
     "qui": "soi-même"
    }
   ],
@@ -6354,7 +6387,8 @@
    "x_wifi_camping",
    "p_routeur",
    "multimedia-internet-choisir",
-   "multimedia-abonnements-etranger"
+   "multimedia-abonnements-etranger",
+   "multimedia-consommation-donnees"
   ],
   "sources": [
    {
@@ -6722,7 +6756,8 @@
    "p_starlink",
    "multimedia-itinerance-europe",
    "multimedia-hors-europe-telephone",
-   "multimedia-starlink"
+   "multimedia-starlink",
+   "multimedia-travailler-a-bord"
   ],
   "sources": [
    {
@@ -6921,7 +6956,8 @@
   "voir": [
    "p_internet",
    "p_routeur",
-   "multimedia-hors-europe-telephone"
+   "multimedia-hors-europe-telephone",
+   "multimedia-consommation-donnees"
   ],
   "sources": [
    {
@@ -7075,7 +7111,7 @@
    {
     "quoi": "Le courant",
     "comment": "25 à 35 W en marche pour le petit modèle, soit 600 à 840 Wh par jour s’il reste allumé.",
-    "si": "Pas de lithium ou peu de solaire : allumez-le seulement quand vous en avez besoin."
+    "si": "Petite batterie ou peu de solaire : allumez-le seulement quand vous en avez besoin."
    },
    {
     "quoi": "Le ciel",
@@ -7122,14 +7158,16 @@
   "chiffres": [
    "Au repos, le petit kit prend encore 5 à 10 W ; le modèle standard 50 à 75 W en marche.",
    "Après 100 Go, internet continue mais lentement.",
-   "Depuis 2026, 30 jours d’affilée au plus hors du pays ou de la région du compte."
+   "Depuis 2026, 30 jours d’affilée au plus hors du pays ou de la région du compte.",
+   "Pas encore ouvert en octobre 2026 : Andorre, Bosnie, Monténégro, Serbie, Turquie, Tunisie, Algérie, Mauritanie. Maroc : statut incertain."
   ],
   "attention": "Les prix et les règles par pays changent souvent : vérifiez-les sur le site officiel le jour de l’achat.",
   "astuce": "Éteignez-le la nuit : c’est ce qui économise le plus la batterie.",
   "voir": [
    "p_starlink",
    "p_internet",
-   "multimedia-internet-choisir"
+   "multimedia-internet-choisir",
+   "multimedia-travailler-a-bord"
   ],
   "sources": [
    {
@@ -7587,14 +7625,15 @@
    "caméra anti arnaque",
    "amende dashcam",
    "dashcam espagne",
+   "dashcam belgique",
    "enregistrer la route"
   ],
-  "reponse": "En France, aucune loi ne l’autorise ni ne l’interdit : elle est tolérée pour un usage privé, sans publier les images. Au Portugal, en Autriche, au Luxembourg et en Suisse, démontez-la avant la frontière.",
+  "reponse": "En France, aucune loi ne l’autorise ni ne l’interdit : elle est tolérée pour un usage privé, sans publier les images. En Belgique, au Luxembourg, en Suisse, au Portugal et en Autriche, n’en utilisez pas.",
   "verifier": [
    {
     "quoi": "Votre itinéraire",
     "comment": "Listez tous les pays traversés, même pour une heure.",
-    "si": "Un seul pays strict : enlevez la caméra et rangez-la, ou laissez-la à la maison."
+    "si": "Un seul pays strict : démontez-la et rangez-la avant la frontière. Pour le Portugal, laissez-la à la maison."
    },
    {
     "quoi": "Le réglage",
@@ -7635,6 +7674,7 @@
   ],
   "chiffres": [
    "Portugal : une caméra prête à filmer peut être sanctionnée même éteinte.",
+   "L’automobile-club allemand (ADAC) conseille de ne pas l’utiliser en Belgique, au Luxembourg, au Portugal et en Suisse.",
    "Autriche : amende possible jusqu’à environ 10 000 € selon la presse spécialisée ; en pratique bien moins pour une première fois."
   ],
   "attention": "Les règles changent : revérifiez avant chaque voyage, sur le site d’un club automobile.",
@@ -7958,6 +7998,913 @@
    {
     "url": "https://syskb.com/sos-satellite-randonnee/",
     "titre": "Syskb : téléphones avec SOS satellite en France (sept. 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "multimedia-travailler-a-bord",
+  "theme": "multimedia",
+  "type": "projet",
+  "titre": "Travailler à bord : quelle installation pour internet et l’ordinateur ?",
+  "mots": [
+   "télétravail camping car",
+   "visio en camping car",
+   "ordinateur portable 12v",
+   "charger mon ordinateur",
+   "digital nomade",
+   "bureau dans le van",
+   "réunion en visio",
+   "internet fiable",
+   "recharger pc portable",
+   "double carte sim",
+   "travailler en voyage",
+   "écran en plus"
+  ],
+  "reponse": "Prévoyez deux façons d’avoir internet et de quoi charger l’ordinateur sans branchement. Le reste (table, siège, lumière) coûte peu, mais c’est ce qui fait tenir des semaines.",
+  "verifier": [
+   {
+    "quoi": "Internet",
+    "comment": "La veille d’une réunion, faites un appel vidéo d’essai depuis l’endroit exact.",
+    "si": "Image hachée : changez de place ou visez un camping, un café, un espace de travail partagé."
+   },
+   {
+    "quoi": "Le chargeur",
+    "comment": "Votre ordinateur se charge-t-il par une prise USB-C ?",
+    "si": "Oui : un chargeur 12 V USB-C suffit, sans convertisseur."
+   },
+   {
+    "quoi": "Le courant",
+    "comment": "Lisez la puissance écrite sur le chargeur et multipliez par les heures d’usage.",
+    "si": "C’est ce que la batterie devra fournir en plus chaque jour."
+   }
+  ],
+  "etapes": [
+   "Prenez deux cartes de deux opérateurs différents, ou téléphone + routeur.",
+   "Chargez l’ordinateur en roulant et quand le soleil donne.",
+   "Bloquez vos heures de réunion les jours sans étape.",
+   "Prévenez votre employeur avant de partir à l’étranger : droit, impôts et sécurité sociale peuvent changer."
+  ],
+  "solutions": [
+   {
+    "nom": "Téléphone en partage + deuxième carte SIM",
+    "pour": "quelques heures par jour",
+    "plus": "presque gratuit",
+    "moins": "vide le téléphone",
+    "budget": "prix d’un forfait",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Chargeur USB-C 12 V",
+    "pour": "ordinateur récent",
+    "plus": "pas de convertisseur",
+    "moins": "puissance à vérifier",
+    "budget": "petit budget",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Routeur 4G avec antenne extérieure",
+    "pour": "tous les jours",
+    "plus": "réseau plus stable à l’intérieur",
+    "moins": "pose",
+    "budget": "à partir de 540 € environ, antenne en plus",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Internet par satellite en secours",
+    "pour": "coins isolés",
+    "plus": "marche sans réseau mobile",
+    "moins": "25 à 35 W, soit 200 à 280 Wh par journée de travail",
+    "budget": "kit dès 199 €, puis 45 ou 95 € par mois",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Plus de batterie et de solaire",
+    "pour": "travail loin des bornes",
+    "plus": "autonomie",
+    "moins": "budget",
+    "budget": "voir la fiche bilan de consommation",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Un appel vidéo utilise environ 700 Mo par heure."
+  ],
+  "attention": "Batterie lithium : toujours avec un booster de charge, et un chargeur et un régulateur solaire compatibles.",
+  "astuce": "",
+  "voir": [
+   "teletravail-camping-car",
+   "bilan-consommation",
+   "p_routeur",
+   "p_starlink",
+   "multimedia-internet-choisir",
+   "multimedia-starlink",
+   "multimedia-consommation-donnees"
+  ],
+  "sources": [
+   {
+    "url": "https://www.lebonroadtrip.fr/article/routeur-4g-camping-car-van-choisir-selon-profil",
+    "titre": "Le Bon Road Trip : quel routeur 4G choisir (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.campercontact.com/nl/blog/wonen-in-je-camper-praktische-tips",
+    "titre": "Campercontact : vivre et travailler à bord",
+    "langue": "nl"
+   },
+   {
+    "url": "https://www.pincamp.de/magazin/ratgeber/internet-im-wohnmobil",
+    "titre": "PiNCAMP (ADAC) : internet en camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.prodigemobile.com/actu/combien-temps-peut-on-naviguer-avec-1-go-internet-mobile/",
+    "titre": "Prodige Mobile : combien de temps avec 1 Go",
+    "langue": "fr"
+   },
+   {
+    "url": "https://bluettipower.com/blogs/knowledge/starlink-mini-power-consumption",
+    "titre": "Bluetti : consommation du Starlink Mini",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "multimedia-consommation-donnees",
+  "theme": "multimedia",
+  "type": "savoir-faire",
+  "titre": "Combien de gigas me faut-il par mois ?",
+  "mots": [
+   "combien de go",
+   "consommation données",
+   "forfait 100 go suffisant",
+   "film combien de go",
+   "youtube go",
+   "netflix go par heure",
+   "visio go",
+   "musique go",
+   "gps consomme",
+   "plus de gigas",
+   "forfait vidé",
+   "quel forfait"
+  ],
+  "reponse": "La vidéo mange presque tout : environ 1 Go par heure en qualité normale, 3 Go en haute définition. Messages, cartes et musique ne pèsent presque rien.",
+  "verifier": [
+   {
+    "quoi": "Votre vrai chiffre",
+    "comment": "Réglages du téléphone, « utilisation des données » : regardez votre plus gros mois.",
+    "si": "C’est la meilleure base, bien plus sûre qu’une moyenne."
+   },
+   {
+    "quoi": "Le coupable",
+    "comment": "Dans la même page, triez par application.",
+    "si": "Une application vidéo en tête : baissez sa qualité."
+   }
+  ],
+  "etapes": [
+   "Réglez les vidéos sur « économie de données ».",
+   "Interdisez les mises à jour et sauvegardes de photos hors Wi-Fi.",
+   "Coupez la lecture automatique des vidéos sur les réseaux sociaux.",
+   "Faites les mises à jour et téléchargements au camping ou à la maison."
+  ],
+  "solutions": [
+   {
+    "nom": "Régler les applications",
+    "pour": "tout le monde",
+    "plus": "gratuit, effet immédiat",
+    "moins": "image un peu moins fine",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Télécharger avant de partir",
+    "pour": "films, cartes, musique",
+    "plus": "rien à consommer sur place",
+    "moins": "à prévoir",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Forfait plus gros",
+    "pour": "télé par internet tous les soirs",
+    "plus": "tranquillité",
+    "moins": "vérifier la part utilisable à l’étranger",
+    "budget": "selon opérateur",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Par heure : musique 45 à 150 Mo, GPS environ 5 Mo, réseaux sociaux 90 à 160 Mo, visio environ 700 Mo.",
+   "Film ou série : 0,3 Go par heure au plus bas, 1 Go en standard, 3 Go en haute définition, 7 Go en 4K.",
+   "Un Français utilise en moyenne 18,4 Go par mois sur son mobile (2026)."
+  ],
+  "attention": "",
+  "astuce": "Deux heures de film chaque soir en qualité standard : environ 60 Go par mois.",
+  "voir": [
+   "p_internet",
+   "multimedia-streaming",
+   "multimedia-itinerance-europe",
+   "multimedia-internet-choisir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.ariase.com/mobile/dossiers/combien-de-gigas-internet-mobile",
+    "titre": "Ariase : combien de gigas par mois (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.prodigemobile.com/actu/combien-temps-peut-on-naviguer-avec-1-go-internet-mobile/",
+    "titre": "Prodige Mobile : combien de temps avec 1 Go",
+    "langue": "fr"
+   },
+   {
+    "url": "https://boutique.orange.fr/infos-conseils/forfaits-mobiles/reglette-conso-data-go.html",
+    "titre": "Un opérateur : estimer ses besoins en gigas",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "multimedia-musique-bruit",
+  "theme": "multimedia",
+  "type": "vie",
+  "titre": "Musique, télé, enceinte dehors : jusqu’où puis-je aller ?",
+  "mots": [
+   "bruit camping car",
+   "musique dehors",
+   "enceinte bluetooth",
+   "voisins qui se plaignent",
+   "tapage nocturne",
+   "heures de silence",
+   "télé trop forte",
+   "amende bruit",
+   "fête sur l’aire",
+   "bruit après 22h",
+   "voisin bruyant",
+   "aboiements"
+  ],
+  "reponse": "Entre 22 h et 7 h, tout bruit qui gêne les autres peut être puni. Mais même en journée, une enceinte dehors porte bien plus loin que vous ne le croyez : rentrez-la.",
+  "verifier": [
+   {
+    "quoi": "Le test",
+    "comment": "Faites dix pas autour du véhicule, portes fermées.",
+    "si": "Vous entendez les paroles : baissez."
+   },
+   {
+    "quoi": "Le règlement",
+    "comment": "Lisez celui du camping ou de l’aire.",
+    "si": "Il peut être plus strict, avec un silence l’après-midi."
+   }
+  ],
+  "etapes": [
+   "Son à l’intérieur, portes et baies fermées après 22 h.",
+   "Basses coupées : ce sont elles qui traversent les parois.",
+   "Voisin bruyant : allez lui parler calmement, puis le gardien, puis la police ou la gendarmerie."
+  ],
+  "solutions": [
+   {
+    "nom": "Baisser et rentrer l’enceinte",
+    "pour": "tous",
+    "plus": "gratuit",
+    "moins": "—",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Casque ou écouteurs",
+    "pour": "film tard le soir",
+    "plus": "chacun son horaire",
+    "moins": "un par personne",
+    "budget": "petit budget",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Changer de place",
+    "pour": "voisin qui ne veut rien entendre",
+    "plus": "règle tout de suite le problème",
+    "moins": "il faut bouger",
+    "budget": "0 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Tapage nocturne : amende jusqu’à 450 €, souvent réglée par un forfait de 68 € (180 € si on tarde plus de 45 jours)."
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "savoir-vivre",
+   "voisins-bruyants",
+   "dormir-bruit",
+   "securite-on-frappe-la-nuit"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F612",
+    "titre": "Service-Public : bruits de voisinage",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "multimedia-convoi-talkie",
+  "theme": "multimedia",
+  "type": "savoir-faire",
+  "titre": "Rouler à plusieurs : talkie-walkie, CB ou téléphone pour se parler ?",
+  "mots": [
+   "cibi camping car",
+   "cb camping car",
+   "talkie walkie",
+   "rouler en convoi",
+   "communiquer entre camping-cars",
+   "canal camping car",
+   "pmr446",
+   "on se perd de vue",
+   "parler en roulant",
+   "convoi sans réseau"
+  ],
+  "reponse": "Deux talkies-walkies sans licence suffisent pour se suivre, même sans réseau. Mais fixez surtout le prochain point d’arrêt : c’est ce qui évite de se perdre.",
+  "verifier": [
+   {
+    "quoi": "Le type",
+    "comment": "Cherchez « PMR446 » sur la boîte, 0,5 W au plus, antenne non démontable.",
+    "si": "C’est libre en France, sans licence ni déclaration."
+   },
+   {
+    "quoi": "La portée",
+    "comment": "Essayez sur un parking puis sur une vraie route.",
+    "si": "Dès qu’il y a un virage boisé ou une colline, la portée tombe à quelques centaines de mètres."
+   }
+  ],
+  "etapes": [
+   "Même canal pour tous, choisi avant de démarrer.",
+   "Le passager parle, jamais le conducteur.",
+   "Le premier annonce : demi-tour, pont bas, station.",
+   "Rendez-vous écrit à chaque étape, au cas où."
+  ],
+  "solutions": [
+   {
+    "nom": "Points de rendez-vous et groupe de messages",
+    "pour": "tous",
+    "plus": "gratuit",
+    "moins": "il faut du réseau",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Talkies PMR446",
+    "pour": "deux à cinq véhicules qui se suivent",
+    "plus": "simple, sans réseau, sert aussi pour les manœuvres",
+    "moins": "portée réelle courte, tout le monde peut écouter",
+    "budget": "petit budget",
+    "qui": "magasin"
+   },
+   {
+    "nom": "CB fixe avec antenne extérieure",
+    "pour": "gros rouleurs, longs convois",
+    "plus": "porte plus loin",
+    "moins": "pose, antenne",
+    "budget": "selon le modèle",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Les 10 ou 12 km de la boîte supposent un terrain sans aucun obstacle."
+  ],
+  "attention": "",
+  "astuce": "Le talkie est aussi le meilleur outil pour guider une marche arrière.",
+  "voir": [
+   "rouler-a-plusieurs",
+   "p_manoeuvre",
+   "multimedia-sans-reseau"
+  ],
+  "sources": [
+   {
+    "url": "https://syskb.com/talkies-walkies-pmr446-road-trip-randonnee/",
+    "titre": "Syskb : talkies-walkies en convoi",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "multimedia-chaleur-appareils",
+  "theme": "multimedia",
+  "type": "panne",
+  "titre": "Mon routeur, ma tablette ou mon téléphone chauffe et s’arrête",
+  "mots": [
+   "routeur surchauffe",
+   "appareil trop chaud",
+   "écran gps chaud",
+   "téléphone trop chaud",
+   "tablette au soleil",
+   "routeur dans le placard",
+   "internet coupe l’après-midi",
+   "box qui redémarre",
+   "téléphone sur le tableau de bord"
+  ],
+  "reponse": "Un appareil qui s’arrête seulement aux heures chaudes se protège de la chaleur. Mettez-le à l’ombre et à l’air avant de penser à une panne.",
+  "verifier": [
+   {
+    "quoi": "L’heure",
+    "comment": "Est-ce que ça coupe surtout l’après-midi ?",
+    "si": "Oui : c’est la chaleur."
+   },
+   {
+    "quoi": "La place",
+    "comment": "Touchez l’appareil et le fond du placard.",
+    "si": "Brûlant : sortez-le du placard et laissez-le refroidir éteint."
+   }
+  ],
+  "etapes": [
+   "Laissez un vide d’air tout autour du routeur, jamais posé sur un convertisseur ou un chargeur.",
+   "Ne laissez ni téléphone ni tablette sur le tableau de bord au soleil.",
+   "Mettez les rideaux isolants du pare-brise à l’arrêt."
+  ],
+  "solutions": [
+   {
+    "nom": "Déplacer l’appareil",
+    "pour": "tous",
+    "plus": "gratuit",
+    "moins": "—",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Aérer le placard (grille, petit ventilateur 12 V)",
+    "pour": "routeur fixe",
+    "plus": "durable",
+    "moins": "petit perçage",
+    "budget": "petit budget",
+    "qui": "magasin|atelier"
+   },
+   {
+    "nom": "Convertisseur 12 V stabilisé",
+    "pour": "routeur alimenté directement par la batterie",
+    "plus": "protège l’appareil des hausses de tension en charge",
+    "moins": "à brancher proprement",
+    "budget": "petit budget",
+    "qui": "magasin|atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Un téléphone ou une batterie nomade laissés en plein soleil peuvent devenir dangereux : retirez-les, ne les rechargez pas chauds.",
+  "astuce": "",
+  "voir": [
+   "p_routeur",
+   "multimedia-internet-choisir",
+   "securite-batteries-velo-feu"
+  ],
+  "sources": [
+   {
+    "url": "https://camper.help/campingequipment-fuer-marokko/",
+    "titre": "Camper.help : matériel pour le Maroc",
+    "langue": "de"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "exterieur-caler-neige",
+  "theme": "exterieur",
+  "type": "savoir-faire",
+  "titre": "Caler le camping-car sur la neige ou un sol gelé",
+  "mots": [
+   "cales sur la neige",
+   "roues prises dans la glace",
+   "vérins sur sol gelé",
+   "cales qui s’enfoncent",
+   "camping-car pas droit le matin neige",
+   "plaques sous les roues",
+   "frein à main gelé",
+   "piquets sol gelé",
+   "auvent sur la neige"
+  ],
+  "reponse": "Posez de larges plaques sous les cales, les béquilles et les roues : le poids s’étale et rien ne s’enfonce. Ne serrez pas le frein à main par grand froid si le terrain est plat et que le véhicule est calé.",
+  "verifier": [
+   {
+    "quoi": "Le sol",
+    "comment": "Enlevez la neige molle à la pelle jusqu’au dur.",
+    "si": "Glace vive : mettez du gravier ou une plaque qui accroche."
+   },
+   {
+    "quoi": "Le lendemain",
+    "comment": "Vérifiez le niveau chaque matin.",
+    "si": "La neige se tasse : remettez à niveau."
+   }
+  ],
+  "etapes": [
+   "Pelletez la place, puis posez les plaques.",
+   "Montez sur les cales doucement.",
+   "Engagez une vitesse (ou « P »), posez les cales de roue, puis desserrez le frein à main.",
+   "Dégagez la sortie d’échappement du chauffage et les aérations.",
+   "Avant de partir, libérez les roues à la pelle, jamais en faisant patiner."
+  ],
+  "solutions": [
+   {
+    "nom": "Plaques larges sous cales et béquilles",
+    "pour": "tous",
+    "plus": "pas cher, réutilisable",
+    "moins": "place dans la soute",
+    "budget": "petit budget",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Plaques de désenlisement",
+    "pour": "places de ski, chemins",
+    "plus": "servent aussi à repartir",
+    "moins": "encombrantes",
+    "budget": "selon le modèle",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Piquets spéciaux sol gelé",
+    "pour": "auvent d’hiver",
+    "plus": "tiennent vraiment",
+    "moins": "marteau solide",
+    "budget": "petit budget",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Jamais de pente avec le frein à main desserré : choisissez une autre place.",
+  "astuce": "",
+  "voir": [
+   "p_niveau",
+   "p_bequilles",
+   "enlise",
+   "exterieur-niveau-cales",
+   "laponie-hiver",
+   "securite-avalanche-neige"
+  ],
+  "sources": [
+   {
+    "url": "https://campingsverige.se/vintercamping",
+    "titre": "Camping Sverige : le camping d’hiver",
+    "langue": "sv"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "exterieur-accroche-parking",
+  "theme": "exterieur",
+  "type": "admin",
+  "titre": "On a accroché mon camping-car garé et la personne s’est enfuie",
+  "mots": [
+   "délit de fuite",
+   "accroché sur un parking",
+   "choc pendant mon absence",
+   "rayure parking",
+   "mot sur le pare-brise",
+   "coup dans la carrosserie",
+   "auteur inconnu",
+   "qui paie les réparations",
+   "coin arrière cassé",
+   "vandalisme camping car"
+  ],
+  "reponse": "Photos, témoins, plainte, puis déclaration à l’assurance dans les 5 jours ouvrés. Si personne n’est retrouvé, seule une assurance tous risques paie les dégâts, moins la franchise.",
+  "verifier": [
+   {
+    "quoi": "Les preuves",
+    "comment": "Cherchez morceaux de feu, traces de peinture, caméra de magasin, témoins, plaque.",
+    "si": "Une plaque relevée change tout : c’est l’assurance de l’autre qui paiera."
+   },
+   {
+    "quoi": "L’eau",
+    "comment": "Regardez si la paroi est fendue ou un joint ouvert.",
+    "si": "Oui : protégez l’endroit avec un produit d’étanchéité provisoire de magasin d’accessoires, et montrez-le vite à l’atelier."
+   }
+  ],
+  "etapes": [
+   "Photographiez tout avant de déplacer le véhicule.",
+   "Demandez au commerce ou à la mairie de garder les images des caméras.",
+   "Portez plainte et gardez le récépissé.",
+   "Remplissez un constat seul, envoyez-le avec la plainte et les photos.",
+   "Ne faites rien réparer avant l’accord de l’assurance."
+  ],
+  "solutions": [
+   {
+    "nom": "Assurance de l’auteur",
+    "pour": "plaque ou témoin",
+    "plus": "vous ne payez rien",
+    "moins": "il faut l’identifier",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Votre tous risques",
+    "pour": "auteur inconnu",
+    "plus": "dégâts payés, pas de malus si vous étiez bien garé",
+    "moins": "franchise",
+    "budget": "votre franchise",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Fonds de garantie",
+    "pour": "auteur inconnu et blessures",
+    "plus": "existe pour ces cas",
+    "moins": "dégâts seuls rarement pris en charge",
+    "budget": "0 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Fonds de garantie : 3 ans pour le saisir si le responsable est inconnu."
+  ],
+  "attention": "Si c’est vous qui touchez un véhicule vide, laissez votre nom et votre téléphone : partir est un délit.",
+  "astuce": "Garez-vous le côté le plus fragile contre un mur ou une haie, jamais en coin d’allée.",
+  "voir": [
+   "p_carrosserie",
+   "choc-branche",
+   "accident-sinistre",
+   "polyester-fendu",
+   "multimedia-dashcam"
+  ],
+  "sources": [
+   {
+    "url": "https://leocare.eu/fr/assurance-auto-en-ligne/sinistre/types/accident/delit-fuite/",
+    "titre": "Un assureur : l’auteur s’est enfui",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.maif.fr/vehicule-mobilite/guide-assurance-auto/accrochage-parking",
+    "titre": "MAIF : accrochage sur un parking",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.justice.fr/fiche/accident-route-indemnisation-fgao",
+    "titre": "Justice.fr : le fonds de garantie",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "securite-sud-maroc-pistes",
+  "theme": "securite",
+  "type": "savoir-faire",
+  "titre": "Sud du Maroc et Sahara : quelles zones éviter ?",
+  "mots": [
+   "mines sahara occidental",
+   "dakhla sécurité",
+   "route dakhla",
+   "piste maroc",
+   "désert camping car",
+   "frontière algérie",
+   "frontière mauritanie",
+   "guelmim",
+   "hors piste maroc",
+   "zone interdite maroc",
+   "contrôle police sud maroc"
+  ],
+  "reponse": "Restez sur la route goudronnée de la côte : des zones encore minées existent plus à l’est. Hors de cette route, il faut l’accord des autorités.",
+  "verifier": [
+   {
+    "quoi": "Avant de partir",
+    "comment": "Lisez la page « sécurité » du Maroc sur le site du ministère des Affaires étrangères, et sa date.",
+    "si": "Votre étape est en zone déconseillée : changez d’itinéraire, et vérifiez ce que couvre votre assurance."
+   },
+   {
+    "quoi": "Sur place",
+    "comment": "Une trace part dans le sable vers l’est ?",
+    "si": "Ne la suivez pas, même si d’autres traces y sont."
+   }
+  ],
+  "etapes": [
+   "Dites chaque soir à un proche où vous dormez.",
+   "Gardez des copies de vos papiers pour les nombreux contrôles.",
+   "Faites le plein d’eau et de gazole à chaque ville.",
+   "Pour une piste, prenez un guide local et signalez-vous à la gendarmerie."
+  ],
+  "solutions": [
+   {
+    "nom": "Route de la côte",
+    "pour": "tous les camping-cars",
+    "plus": "goudronnée, contrôles fréquents",
+    "moins": "longue, ventée",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Excursion avec un guide en 4x4",
+    "pour": "voir le désert sans risquer le véhicule",
+    "plus": "sûr, conseils locaux",
+    "moins": "payant",
+    "budget": "selon la durée",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Les règles et les zones changent : la page officielle du jour l’emporte sur ce guide.",
+  "astuce": "",
+  "voir": [
+   "assurance-hors-europe",
+   "multimedia-balise-satellite",
+   "multimedia-hors-europe-telephone",
+   "retour-plage-desert"
+  ],
+  "sources": [
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-securite",
+    "titre": "Ministère des Affaires étrangères : sécurité au Maroc",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camper.help/camping-in-marokko/",
+    "titre": "Camper.help : camper au Maroc",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "securite-places-ceintures",
+  "theme": "securite",
+  "type": "savoir-faire",
+  "titre": "Peut-on voyager assis à la table ou couché dans le lit en roulant ?",
+  "mots": [
+   "ceinture arrière",
+   "rouler dans la cellule",
+   "dormir en roulant",
+   "lit en roulant",
+   "enfant dans la capucine",
+   "banquette sans ceinture",
+   "places carte grise",
+   "passagers à l’arrière",
+   "siège auto dans la cellule",
+   "ceinture ventrale",
+   "places du salon en cas d’accident",
+   "se lever en roulant",
+   "isofix camping car"
+  ],
+  "reponse": "Non : personne ne voyage couché ni debout. Chaque passager est assis à une place prévue pour la route, ceinture attachée, et vous ne dépassez pas le nombre de places de la carte grise.",
+  "verifier": [
+   {
+    "quoi": "La carte grise",
+    "comment": "Case S.1 : nombre de places assises.",
+    "si": "C’est le maximum, même s’il y a plus de lits ou plus de ceintures."
+   },
+   {
+    "quoi": "Les sièges",
+    "comment": "Cherchez les places avec ceinture, face à la route de préférence.",
+    "si": "Banquette de côté sans ceinture : personne ne s’y assied en roulant."
+   },
+   {
+    "quoi": "Les enfants",
+    "comment": "Moins de 10 ans : siège adapté à la taille et au poids, à l’arrière.",
+    "si": "Essayez le siège auto avant l’achat : toutes les banquettes ne l’acceptent pas."
+   }
+  ],
+  "etapes": [
+   "Rangez et verrouillez tout avant de partir : une casserole devient dangereuse au freinage.",
+   "Attachez aussi les animaux.",
+   "Arrêtez-vous pour les toilettes, le café ou le frigo."
+  ],
+  "solutions": [
+   {
+    "nom": "Voyager à moins",
+    "pour": "places insuffisantes",
+    "plus": "gratuit, sûr",
+    "moins": "un deuxième véhicule",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Louer ou acheter un modèle avec plus de places",
+    "pour": "famille",
+    "plus": "ceintures d’origine",
+    "moins": "budget",
+    "budget": "selon le modèle",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Ajouter une place homologuée",
+    "pour": "véhicule qu’on garde",
+    "plus": "places légales",
+    "moins": "travaux, poids, papiers à refaire",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Le nombre de places peut être plus petit que le nombre de ceintures : il dépend aussi du poids que le véhicule peut porter."
+  ],
+  "attention": "Un siège ou une ceinture ajoutés sans atelier spécialisé ne protègent pas et ne sont pas en règle.",
+  "astuce": "",
+  "voir": [
+   "choisir-type",
+   "p_siege",
+   "homologuer-fourgon"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/reglementation/20985-regles-de-circulation-en-camping-car/",
+    "titre": "Camping-Car Magazine : règles de circulation",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/reglementation-camping-car",
+    "titre": "Wikicampers : la réglementation",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "securite-panne-isolee",
+  "theme": "securite",
+  "type": "savoir-faire",
+  "titre": "En panne loin de tout, par grand froid ou en pleine chaleur",
+  "mots": [
+   "panne isolée",
+   "panne dans la neige",
+   "panne désert",
+   "bloqué dans la neige",
+   "attendre les secours",
+   "kit de survie voiture",
+   "panne nuit hiver",
+   "coincé sans réseau",
+   "panne en montagne",
+   "panne en plein soleil"
+  ],
+  "reponse": "Mettez tout le monde en sécurité, appelez le 112, puis restez près du véhicule : il protège et se voit de loin. Vous avez un avantage : eau, lit, nourriture et chauffage à bord.",
+  "verifier": [
+   {
+    "quoi": "L’endroit",
+    "comment": "Êtes-vous visible et hors de la chaussée ?",
+    "si": "Non : feux de détresse, gilets, et passagers loin de la route avant tout."
+   },
+   {
+    "quoi": "Le chauffage",
+    "comment": "La sortie d’air brûlé est-elle dégagée ?",
+    "si": "Neige autour : dégagez-la avant de chauffer, puis toutes les heures."
+   }
+  ],
+  "etapes": [
+   "Appelez le 112 et votre assistance, donnez votre position exacte.",
+   "Froid : habillez-vous avant d’avoir froid, restez groupés, buvez chaud.",
+   "Chaleur : ombre à côté du véhicule, eau par petites gorgées, pas d’effort.",
+   "Économisez la batterie du téléphone : un seul appareil allumé.",
+   "Ne partez à pied que si vous voyez l’endroit où vous allez."
+  ],
+  "solutions": [
+   {
+    "nom": "Sac de secours prêt",
+    "pour": "tous",
+    "plus": "pas cher",
+    "moins": "à vérifier deux fois par an",
+    "budget": "petit budget",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Pelle, plaques et gilets",
+    "pour": "hiver, pistes",
+    "plus": "permet souvent de repartir seul",
+    "moins": "place",
+    "budget": "petit budget",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Balise ou messager satellite",
+    "pour": "voyages isolés",
+    "plus": "appel sans réseau",
+    "moins": "prix",
+    "budget": "voir la fiche balise",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "112 : gratuit, dans toute l’Union européenne, même avec le réseau d’un autre opérateur."
+  ],
+  "attention": "Ne laissez jamais tourner le moteur ou un réchaud pour vous chauffer si la sortie est bouchée ou la cellule fermée : le monoxyde de carbone tue sans odeur.",
+  "astuce": "",
+  "voir": [
+   "panne-route",
+   "panne-autoroute",
+   "securite-sac-secours",
+   "multimedia-sans-reseau",
+   "multimedia-balise-satellite",
+   "securite-monoxyde-barbecue"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
+    "titre": "Service-Public : 15, 17, 18, 112 et 114",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/sos-satellite-randonnee/",
+    "titre": "Syskb : téléphones avec SOS satellite en France (sept. 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://sante.gouv.fr/intoxications-au-monoxyde-de-carbone-adopter-les-bons-gestes-peut-sauver-des-vies",
+    "titre": "Ministère de la Santé : intoxications au monoxyde de carbone (2026)",
     "langue": "fr"
    }
   ],

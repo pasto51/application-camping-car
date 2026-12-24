@@ -4967,6 +4967,11 @@
     "si": "C’est ce chiffre qui compte, pas les 700 W de façade."
    },
    {
+    "quoi": "Les chiffres habituels",
+    "comment": "Un micro-ondes de 800 W au plat absorbe 1 200 à 1 500 W.",
+    "si": "Votre convertisseur doit les fournir en continu."
+   },
+   {
     "quoi": "Le convertisseur",
     "comment": "Lisez sa puissance en continu et le mot « pur sinus ».",
     "si": "Trop petit ou pas pur sinus : le plateau tourne et rien ne chauffe."
@@ -5028,6 +5033,11 @@
     "url": "https://www.camping-car-plus.com/chaud-froid-gaz/cuisson/four/four-micro-onde-mestic-mm-120-20l-11910.html",
     "titre": "Micro-ondes de camping 700 W (magasin d’accessoires)",
     "langue": "fr"
+   },
+   {
+    "url": "https://elektronik-zeit.de/wohnmobil/wechselrichter/",
+    "titre": "Convertisseur en camping-car : puissance des appareils",
+    "langue": "de"
    }
   ],
   "confiance": "moyenne"
@@ -5376,14 +5386,14 @@
    },
    {
     "quoi": "Autour de la plaque",
-    "comment": "Rideau, torchon, papier à moins de 50 cm ?",
+    "comment": "Rideau, torchon, papier tout près ?",
     "si": "À déplacer ou attacher avant d’allumer."
    }
   ],
   "etapes": [
    "Fermez le bouton du feu si vous pouvez l’atteindre sans vous brûler.",
    "Glissez un couvercle ou une couverture anti-feu sur la poêle, du bord vers le fond.",
-   "Laissez couvert jusqu’à refroidissement complet, 15 minutes au moins.",
+   "Laissez couvert jusqu’à ce que tout soit froid : soulever trop tôt relance le feu.",
    "Le feu gagne : sortez tous, fermez la porte derrière vous, éloignez-vous des bouteilles de gaz, appelez.",
    "Dites aux pompiers qu’il y a du gaz à bord et où il se trouve."
   ],
@@ -5399,7 +5409,7 @@
    {
     "nom": "Extincteur à poudre ABC de 1 kg",
     "pour": "Tous",
-    "plus": "Éteint aussi un départ de feu électrique ou de tissu",
+    "plus": "Pour les feux de tissu, de liquide et de gaz",
     "moins": "Salit beaucoup",
     "budget": "environ 23 € (12/2026)",
     "qui": "magasin"
@@ -5612,7 +5622,7 @@
    }
   ],
   "chiffres": [],
-  "attention": "Le « truc » du pot de terre posé sur un feu ou des bougies ne chauffe pas mieux et ajoute le risque d’incendie.",
+  "attention": "Les idées vues en vidéo (pot de terre, bougies, réchaud) ajoutent une flamme là où vous dormez : à oublier.",
   "astuce": "",
   "voir": [
    "p_froid",
@@ -5761,7 +5771,7 @@
    {
     "quoi": "La place",
     "comment": "Mesurez la soute.",
-    "si": "Un modèle de 30 cm de diamètre tient dans un seau de rangement."
+    "si": "Un modèle compact fait 32 cm de diamètre et 23 cm de haut."
    },
    {
     "quoi": "Le nombre",
@@ -5948,7 +5958,7 @@
    {
     "quoi": "Le froid",
     "comment": "Il marche l’été mais s’éteint près de 0 °C.",
-    "si": "C’est le butane. Prenez une cartouche avec propane ou gardez-la au chaud dans votre poche avant de cuisiner."
+    "si": "C’est le butane. Prenez une cartouche qui contient du propane."
    },
    {
     "quoi": "Le voyage",
@@ -5981,7 +5991,7 @@
    }
   ],
   "chiffres": [],
-  "attention": "Ne remplissez jamais une cartouche vide : c’est écrit dessus, et elle peut éclater. Ne posez pas une grande plaque ou un grand plat qui couvre la cartouche : elle chaufferait.",
+  "attention": "Ne remplissez jamais une cartouche vide : c’est écrit dessus, et elle peut éclater.",
   "astuce": "",
   "voir": [
    "p_dehors",
@@ -6183,5 +6193,3196 @@
    }
   ],
   "confiance": "moyenne"
+ },
+ {
+  "id": "cuisine-sans-frigo",
+  "theme": "cuisson",
+  "type": "vie",
+  "titre": "Que manger sans frigo, ou quand il est en panne ?",
+  "mots": [
+   "recettes sans frigo",
+   "repas sans frigo",
+   "manger sans réfrigérateur",
+   "frigo en panne que manger",
+   "conserver sans frigo",
+   "aliments sans froid",
+   "randonnée repas",
+   "bivouac van",
+   "courses sans frigo",
+   "aliments qui se gardent",
+   "no refrigeration meals"
+  ],
+  "reponse": "Conserves, légumes secs, pâtes, riz, œufs, fromages durs et légumes entiers tiennent des jours sans froid. On achète le frais le jour même et on finit tout ce qu’on ouvre.",
+  "verifier": [
+   {
+    "quoi": "La température dedans",
+    "comment": "Plus de 25 °C ?",
+    "si": "Fromage dur et œufs tiennent moins longtemps : mangez-les dans les deux jours."
+   },
+   {
+    "quoi": "Une boîte",
+    "comment": "Regardez-la avant d’ouvrir.",
+    "si": "Gonflée, rouillée ou qui fuit : à jeter."
+   }
+  ],
+  "etapes": [
+   "Petit-déjeuner : flocons d’avoine, lait longue conservation, fruits, pain.",
+   "Midi : salade de lentilles et thon, houmous en bocal, crudités.",
+   "Soir : pâtes à la tomate et aux sardines, riz et pois chiches au curry, semoule et légumes.",
+   "Légumes qui durent : pomme de terre, oignon, ail, carotte, courge, chou.",
+   "Fruits qui durent : pomme, orange, banane."
+  ],
+  "solutions": [
+   {
+    "nom": "Conserves et légumes secs",
+    "pour": "Tous",
+    "plus": "Des semaines de réserve, pas cher",
+    "moins": "Lourd : comptez la charge",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Glacière et pains de glace",
+    "pour": "Quelques jours",
+    "plus": "Garde le frais",
+    "moins": "À renouveler",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Aliments lyophilisés",
+    "pour": "Secours, randonnée",
+    "plus": "Très légers",
+    "moins": "Chers",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Riz, pâtes et viande cuits ne restent pas plus de 2 heures hors du froid : cuisez la juste quantité.",
+  "astuce": "",
+  "voir": [
+   "h_frigo",
+   "frigo-coupure-jeter",
+   "frigo-glaciere",
+   "cuisine-provisions",
+   "cuisine-hygiene"
+  ],
+  "sources": [
+   {
+    "url": "https://rvshare.com/blog/no-refrigeration-meals/",
+    "titre": "RVshare : repas sans réfrigérateur",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.pourquoidocteur.fr/Articles/Question-d-actu/33336-Comment-s-alimenter-vacances-itinerantes",
+    "titre": "Pourquoi Docteur : bien s’alimenter pendant des vacances itinérantes",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.campercontact.com/fr/blog/cuisiner-en-camping-car-essentiel",
+    "titre": "Campercontact : l’essentiel pour cuisiner en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.sante.fr/comment-garantir-lhygiene-des-aliments-dans-son-refrigerateur",
+    "titre": "Santé.fr : l’hygiène des aliments au réfrigérateur",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "cuisine-repas-idees",
+  "theme": "cuisson",
+  "type": "vie",
+  "titre": "Quoi manger en voyage ? Des idées de repas simples",
+  "mots": [
+   "idées repas camping car",
+   "recettes camping car",
+   "recette vanlife",
+   "menu semaine van",
+   "cuisiner simple",
+   "repas facile",
+   "que cuisiner",
+   "repas pas cher camping car",
+   "plat unique",
+   "one pot",
+   "courses camping car",
+   "repas enfants camping car",
+   "recettes roulotte",
+   "on mange toujours pareil"
+  ],
+  "reponse": "Choisissez cinq plats qui se font dans une seule casserole, et tournez. Gardez au placard de quoi en faire deux sans courses, et achetez le reste au marché du coin.",
+  "verifier": [
+   {
+    "quoi": "Vos courses",
+    "comment": "Regardez les menus avant d’acheter.",
+    "si": "Chaque produit frais doit servir à deux repas, sinon il finit à la poubelle."
+   },
+   {
+    "quoi": "Le poids",
+    "comment": "Bouteilles et conserves pèsent lourd.",
+    "si": "Achetez pour 3 à 4 jours, pas pour 15."
+   }
+  ],
+  "etapes": [
+   "Lundi : riz au curry, pois chiches et épinards.",
+   "Mardi : galettes garnies de viande hachée et légumes, à la poêle.",
+   "Mercredi : pâtes, tomate, thon, olives.",
+   "Jeudi : omelette aux pommes de terre et salade.",
+   "Vendredi : semoule, légumes et merguez à la plancha, dehors.",
+   "Week-end : la spécialité locale.",
+   "En réserve : lentilles en boîte et saucisses, soupe et croûtons."
+  ],
+  "solutions": [
+   {
+    "nom": "Boîte d’épices de base",
+    "pour": "Tous",
+    "plus": "Change tout sans place",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Four à poser sur le feu",
+    "pour": "Gratins, gâteaux",
+    "plus": "Varie les menus",
+    "moins": "",
+    "budget": "40 à 80 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "Préparez deux plats à la maison et congelez-les : ils refroidissent le frigo au départ et font le repas du premier soir.",
+  "voir": [
+   "cuisine-petit-espace",
+   "cuisine-provisions",
+   "cuisine-sans-frigo",
+   "cuisine-canicule",
+   "vivre-annee"
+  ],
+  "sources": [
+   {
+    "url": "https://roadsurfer.com/fr/blog/camping-conseils/recettes/",
+    "titre": "Roadsurfer : recettes de camping",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.campercontact.com/fr/blog/cuisiner-en-camping-car-essentiel",
+    "titre": "Campercontact : l’essentiel pour cuisiner en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.pourquoidocteur.fr/Articles/Question-d-actu/33336-Comment-s-alimenter-vacances-itinerantes",
+    "titre": "Pourquoi Docteur : bien s’alimenter pendant des vacances itinérantes",
+    "langue": "fr"
+   },
+   {
+    "url": "https://conseilsport.decathlon.fr/comment-cuisiner-en-camping-ou-en-van",
+    "titre": "Decathlon : comment cuisiner en camping ou en van",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "cuisine-ustensiles",
+  "theme": "cuisson",
+  "type": "savoir-faire",
+  "titre": "Quels ustensiles emporter, et lesquels laisser à la maison ?",
+  "mots": [
+   "batterie de cuisine camping car",
+   "casseroles empilables",
+   "poignée amovible",
+   "ustensiles camping car",
+   "liste cuisine camping car",
+   "quoi emporter cuisine",
+   "vaisselle camping car",
+   "matériel cuisine van",
+   "casseroles gigognes",
+   "liste équipement cuisine",
+   "que prendre dans la cuisine"
+  ],
+  "reponse": "Deux casseroles, une poêle, un bon couteau, une planche, une passoire pliante, un ouvre-boîte et un tire-bouchon : le reste est rarement utile. Prenez des modèles qui s’emboîtent, à manche amovible.",
+  "verifier": [
+   {
+    "quoi": "Le tri",
+    "comment": "Au retour du premier voyage, sortez ce qui n’a pas servi.",
+    "si": "Il reste à la maison."
+   },
+   {
+    "quoi": "Les feux",
+    "comment": "Posez vos deux casseroles ensemble.",
+    "si": "Elles tiennent à deux : bon diamètre."
+   },
+   {
+    "quoi": "L’induction",
+    "comment": "Aimant sous le fond.",
+    "si": "Il tient : vous pourrez passer à l’induction plus tard."
+   }
+  ],
+  "etapes": [
+   "Cuisson : 2 casseroles et 1 poêle empilables, 2 couvercles.",
+   "Préparation : couteau, planche, économe, passoire pliante, saladier.",
+   "Service : deux fois plus de couverts que de voyageurs, bols, verres.",
+   "À ne pas oublier : ouvre-boîte, tire-bouchon, allume-gaz, maniques, éponge."
+  ],
+  "solutions": [
+   {
+    "nom": "Batterie empilable à manche amovible",
+    "pour": "Tous",
+    "plus": "Tient dans un seul placard",
+    "moins": "Manche propre à la marque",
+    "budget": "environ 69 € les 5 pièces (12/2026)",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Autocuiseur de 3 à 4 litres",
+    "pour": "Cuisine de tous les jours",
+    "plus": "Gagne du temps et du gaz",
+    "moins": "Un peu lourd",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Casseroles de la maison",
+    "pour": "Un ou deux week-ends",
+    "plus": "Rien à acheter",
+    "moins": "Lourdes et bruyantes en route",
+    "budget": "0 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "cuisine-petit-espace",
+   "cuisine-autocuiseur",
+   "cuisine-vaisselle-bruit",
+   "p_rangement"
+  ],
+  "sources": [
+   {
+    "url": "https://www.mon-camping-car.com/categorie-casseroles-et-poeles-1.html",
+    "titre": "Casseroles et poêles pour camping-car (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/batterie-de-cuisine-5-pieces-elite-l-camp4.html",
+    "titre": "Batterie de cuisine empilable 5 pièces (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.campercontact.com/fr/blog/cuisiner-en-camping-car-essentiel",
+    "titre": "Campercontact : l’essentiel pour cuisiner en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.meilleurduchef.com/fr/dossier/5-ustensiles-de-cuisine-indispensables-pour-cuisiner-en-camping-car.html",
+    "titre": "Meilleur du Chef : 5 ustensiles pour cuisiner en camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "cuisine-hygiene",
+  "theme": "cuisson",
+  "type": "savoir-faire",
+  "titre": "Comment éviter une intoxication alimentaire en camping-car ?",
+  "mots": [
+   "hygiène aliments",
+   "intoxication alimentaire",
+   "malade en voyage",
+   "conserver la viande",
+   "combien de temps hors du frigo",
+   "frigo pas assez froid",
+   "restes de repas",
+   "chaîne du froid",
+   "courses surgelés",
+   "sac isotherme",
+   "laver les légumes",
+   "viande hachée camping car",
+   "tourista"
+  ],
+  "reponse": "Trois règles : frigo à 4 °C au plus, jamais plus de 2 heures hors du froid, mains propres. Un petit thermomètre dans le frigo évite presque toutes les mauvaises surprises.",
+  "verifier": [
+   {
+    "quoi": "La température du frigo",
+    "comment": "Mettez un thermomètre dans un verre d’eau au milieu, lisez le matin.",
+    "si": "0 à 4 °C : bien. 5 à 8 °C : mangez le frais le jour même. Plus : plus de viande ni de poisson."
+   },
+   {
+    "quoi": "Le temps hors du froid",
+    "comment": "Regardez l’heure en sortant du magasin.",
+    "si": "Plus de 2 heures : cuisez tout de suite ou jetez."
+   }
+  ],
+  "etapes": [
+   "Achetez le frais et le surgelé en dernier, dans un sac isotherme.",
+   "Rangez la viande crue dans une boîte fermée, à l’endroit le plus froid.",
+   "Une planche pour le cru, une pour le reste, ou lavez entre les deux.",
+   "Restes : au frigo dans les 2 heures, mangés sous 2 à 3 jours.",
+   "Lavez-vous les mains avant de cuisiner et après la viande crue."
+  ],
+  "solutions": [
+   {
+    "nom": "Thermomètre de frigo",
+    "pour": "Tous",
+    "plus": "On sait enfin",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Sac isotherme et pains de glace",
+    "pour": "Courses l’été",
+    "plus": "Garde le froid une à deux heures",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Planches de couleurs différentes",
+    "pour": "Viande et légumes",
+    "plus": "Pas de mélange",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Frigo : 0 à 4 °C",
+   "Hors du froid : 2 heures au plus"
+  ],
+  "attention": "Enfant, femme enceinte, personne âgée ou malade : pas de viande hachée rosée ni de lait cru en voyage. Vomissements avec fièvre ou qui durent : appelez un médecin.",
+  "astuce": "",
+  "voir": [
+   "frigo-coupure-jeter",
+   "frigo-ranger",
+   "cuisine-sans-frigo",
+   "eau-vaisselle"
+  ],
+  "sources": [
+   {
+    "url": "https://agriculture.gouv.fr/la-maison-les-bons-gestes-dhygiene-font-toute-la-difference",
+    "titre": "Ministère de l’Agriculture : les bons gestes d’hygiène à la maison",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.sante.fr/comment-garantir-lhygiene-des-aliments-dans-son-refrigerateur",
+    "titre": "Santé.fr : l’hygiène des aliments au réfrigérateur",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.energuide.be/fr/energie-chez-soi/installation-electrique/puis-je-encore-manger-le-contenu-de-mon-refrigerateur-et-de-mon-congelateur-apres-une-coupure-de-courant",
+    "titre": "Energuide : frigo et congélateur après une coupure",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "cuisine-buee",
+  "theme": "cuisson",
+  "type": "panne",
+  "titre": "Quand je cuisine l’hiver, l’eau coule des vitres et des murs",
+  "mots": [
+   "buée quand je cuisine",
+   "condensation cuisson",
+   "vapeur casserole",
+   "vitres mouillées",
+   "eau sur les murs",
+   "humidité cuisine camping car",
+   "ça goutte du lanterneau",
+   "condensation hiver",
+   "murs mouillés",
+   "buée pare brise cuisine"
+  ],
+  "reponse": "La vapeur des casseroles se dépose sur tout ce qui est froid. Couvercle, lanterneau ouvert de quelques centimètres et 5 minutes d’air en grand après le repas : l’essentiel est réglé.",
+  "verifier": [
+   {
+    "quoi": "L’humidité",
+    "comment": "Posez un petit hygromètre loin de la plaque.",
+    "si": "40 à 60 % : bien. Plus de 70 % : aérez, la moisissure s’installe."
+   },
+   {
+    "quoi": "L’endroit",
+    "comment": "L’eau revient toujours au même coin, même sans cuisiner ?",
+    "si": "C’est peut-être une fuite, pas de la buée : faites mesurer l’étanchéité."
+   }
+  ],
+  "etapes": [
+   "Couvrez toutes les casseroles, prenez l’autocuiseur.",
+   "Ouvrez le lanterneau AVANT d’allumer.",
+   "Laissez le chauffage allumé pendant que vous aérez : l’air chaud emporte l’eau.",
+   "Passez une raclette à vitres le matin et sortez l’eau."
+  ],
+  "solutions": [
+   {
+    "nom": "Raclette et absorbeur d’humidité",
+    "pour": "Tous",
+    "plus": "Petit prix",
+    "moins": "L’absorbeur ne remplace pas l’aération",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Volets isolants",
+    "pour": "Vitres et cabine",
+    "plus": "Moins de surfaces froides",
+    "moins": "À poser chaque soir",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Lanterneau avec ventilateur",
+    "pour": "Cuisine tous les jours l’hiver",
+    "plus": "Sort la vapeur vite",
+    "moins": "Pose au toit",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne bouchez jamais une grille d’aération pour avoir moins froid.",
+  "astuce": "",
+  "voir": [
+   "humid",
+   "p_buee",
+   "cuisine-autocuiseur",
+   "cuisine-aerer",
+   "cuisine-odeurs"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/moisissure-indesirable-dans-le-vehicule-de-camping.php",
+    "titre": "TCS : la moisissure dans le véhicule de camping",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/chauffer-son-camping-car.php",
+    "titre": "TCS : chauffer son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.lamaisonsaintgobain.fr/cuisines/conseils/penser-sa-cuisine/ventilation-et-cuisine-comment-eviter-les-odeurs-de-cuisine",
+    "titre": "La Maison Saint-Gobain : éviter les odeurs de cuisine",
+    "langue": "fr"
+   },
+   {
+    "url": "https://helpcenter.hymer.com/hc/fr-be/article_attachments/26537866619549",
+    "titre": "Mode d’emploi d’un camping-car Hymer (2024)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "cuisine-peu-eau",
+  "theme": "cuisson",
+  "type": "savoir-faire",
+  "titre": "Comment cuisiner et faire la vaisselle avec très peu d’eau ?",
+  "mots": [
+   "cuisiner avec peu d’eau",
+   "économiser l’eau cuisine",
+   "vaisselle avec peu d’eau",
+   "pâtes sans eau",
+   "eau de cuisson",
+   "faire la vaisselle en camping car",
+   "tenir plus longtemps en eau",
+   "cuisson vapeur",
+   "vaisselle sans eau"
+  ],
+  "reponse": "Cuisez dans juste ce qu’il faut d’eau, réutilisez l’eau de cuisson pour la vaisselle, et essuyez les assiettes avant de les laver. Une bassine remplace le robinet qui coule.",
+  "verifier": [],
+  "etapes": [
+   "Pâtes : couvrez à peine d’eau, remuez, la sauce épaissit toute seule.",
+   "Riz et semoule : l’eau est bue par la cuisson, rien à jeter.",
+   "Gardez l’eau chaude des légumes pour dégraisser la poêle.",
+   "Essuyez les assiettes à l’essuie-tout et jetez-le à la poubelle.",
+   "Lavez dans une petite bassine, rincez au vaporisateur."
+  ],
+  "solutions": [
+   {
+    "nom": "Bassine pliante et vaporisateur",
+    "pour": "Tous",
+    "plus": "Divise l’eau de vaisselle",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Autocuiseur",
+    "pour": "Légumes, pommes de terre",
+    "plus": "Un fond d’eau suffit",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "Les plats en une casserole économisent l’eau, le gaz et la place en même temps.",
+  "voir": [
+   "eau-vaisselle",
+   "eau-tenir-longtemps",
+   "p_eau",
+   "cuisine-petit-espace",
+   "cuisine-autocuiseur"
+  ],
+  "sources": [
+   {
+    "url": "https://conseilsport.decathlon.fr/comment-cuisiner-en-camping-ou-en-van",
+    "titre": "Decathlon : comment cuisiner en camping ou en van",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.meilleurduchef.com/fr/dossier/5-ustensiles-de-cuisine-indispensables-pour-cuisiner-en-camping-car.html",
+    "titre": "Meilleur du Chef : 5 ustensiles pour cuisiner en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.campercontact.com/fr/blog/cuisiner-en-camping-car-essentiel",
+    "titre": "Campercontact : l’essentiel pour cuisiner en camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "cuisine-pain-griller",
+  "theme": "cuisson",
+  "type": "savoir-faire",
+  "titre": "Comment faire du pain ou griller des tartines sans four ?",
+  "mots": [
+   "griller du pain camping car",
+   "grille pain camping",
+   "pain sans four",
+   "faire son pain",
+   "pain à la poêle",
+   "tartines",
+   "grille-pain gaz",
+   "toaster camping",
+   "réchauffer le pain",
+   "pain rassis",
+   "cuire du pain en camping car"
+  ],
+  "reponse": "Pour des tartines, une plaque à griller posée sur le feu suffit. Pour du vrai pain, le four à poser sur la plaque le cuit aussi longtemps qu’un four de maison, à feu doux.",
+  "verifier": [
+   {
+    "quoi": "Votre feu",
+    "comment": "Petit feu, flamme sous la plaque sans dépasser.",
+    "si": "Trop fort : le pain noircit avant de sécher."
+   }
+  ],
+  "etapes": [
+   "Tartines : plaque chaude, 1 à 2 minutes par face, sans quitter des yeux.",
+   "Pain de la veille : humectez la croûte, 3 minutes par face à feu doux.",
+   "Pain maison : moule rempli à moitié, laissez lever, couvrez, feu doux.",
+   "Pain plat : boule de pâte étalée, 2 minutes par face à la poêle."
+  ],
+  "solutions": [
+   {
+    "nom": "Plaque ou grille à griller pour gaz",
+    "pour": "Le petit-déjeuner",
+    "plus": "Minuscule, sans courant",
+    "moins": "À surveiller",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Four à poser sur le feu",
+    "pour": "Pain, brioche",
+    "plus": "Cuit aussi gratins et gâteaux",
+    "moins": "",
+    "budget": "40 à 80 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Grille-pain électrique",
+    "pour": "Au camping",
+    "plus": "Rapide",
+    "moins": "800 à 1 500 W : la borne doit suivre",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ouvrez le lanterneau : le pain grillé fait sonner le détecteur de fumée. Ne le débranchez pas pour autant.",
+  "astuce": "",
+  "voir": [
+   "cuisine-four-a-poser",
+   "cuisine-choisir-four",
+   "cuisine-borne-disjoncte"
+  ],
+  "sources": [
+   {
+    "url": "https://omniasweden.com/wp-content/uploads/2025/04/Manual_Omnia_Classic_2_3_L_FR.pdf",
+    "titre": "Mode d’emploi du four Omnia",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camper.help/campingequipment-fuer-marokko/",
+    "titre": "camper.help : l’équipement pour le Maroc",
+    "langue": "de"
+   },
+   {
+    "url": "https://planet.gys.fr/pdf/spdoc/fr/convertisseurs_brochure_web.pdf",
+    "titre": "GYS : guide des convertisseurs 12 V / 230 V",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "cuisine-provisions",
+  "theme": "cuisson",
+  "type": "manque",
+  "titre": "Où ranger mes provisions pour que rien ne vole ni ne moisisse ?",
+  "mots": [
+   "ranger provisions",
+   "ranger les courses",
+   "placard cuisine camping car",
+   "paquets ouverts",
+   "boîtes hermétiques",
+   "tout tombe en roulant",
+   "farine renversée",
+   "mites alimentaires",
+   "souris camping car",
+   "placard qui s’ouvre en roulant",
+   "stocker nourriture",
+   "vorräte wohnmobil"
+  ],
+  "reponse": "Tout va dans des boîtes carrées fermées, le lourd en bas, le léger en haut. Un tapis antidérapant et une boîte bien remplie empêchent les objets de bouger.",
+  "verifier": [
+   {
+    "quoi": "Le placard en roulant",
+    "comment": "Secouez la porte fermée.",
+    "si": "Elle s’ouvre : faites changer le loquet avant de rouler."
+   },
+   {
+    "quoi": "L’humidité",
+    "comment": "Regardez le fond du placard, côté paroi.",
+    "si": "Mouillé ou taché : laissez 2 cm d’air derrière et surveillez une fuite."
+   },
+   {
+    "quoi": "Le poids",
+    "comment": "Bouteilles et conserves dans les placards du haut ?",
+    "si": "À descendre : au freinage, elles tombent sur la tête."
+   }
+  ],
+  "etapes": [
+   "Videz les paquets dans des boîtes carrées, étiquetez avec la date.",
+   "Conserves et bouteilles : près du sol, entre les essieux si possible.",
+   "Fruits et légumes : filet suspendu, ils s’abîment moins.",
+   "Avant de rouler : un tour des loquets, rien sur le plan de travail."
+  ],
+  "solutions": [
+   {
+    "nom": "Boîtes carrées empilables à joint",
+    "pour": "Tous",
+    "plus": "Rien ne coule, pas d’insectes",
+    "moins": "Prendre les mesures du placard avant",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Tapis antidérapant",
+    "pour": "Tous les placards",
+    "plus": "Supprime presque tous les bruits",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Barres de retenue de placard",
+    "pour": "Placards profonds",
+    "plus": "Rien ne tombe à l’ouverture",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "p_rangement",
+   "p_bruits",
+   "p_insectes",
+   "cuisine-vaisselle-bruit",
+   "frigo-ranger"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/optimiser-la-place-dans-son-camping-car/",
+    "titre": "Wikicampers : optimiser la place dans son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://roadsurfer.com/fr/blog/astuces-pour-ranger-ton-camping-car/",
+    "titre": "Roadsurfer : ranger son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.campercontact.com/fr/blog/cuisiner-en-camping-car-essentiel",
+    "titre": "Campercontact : l’essentiel pour cuisiner en camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "cuisine-plan-travail",
+  "theme": "cuisson",
+  "type": "manque",
+  "titre": "Je n’ai pas de place pour préparer à manger",
+  "mots": [
+   "plan de travail trop petit",
+   "pas de plan de travail",
+   "rallonge plan de travail",
+   "tablette rabattable",
+   "petite cuisine fourgon",
+   "planche sur évier",
+   "où couper les légumes",
+   "agrandir la cuisine",
+   "weinig werkblad",
+   "arbeitsfläche wohnmobil"
+  ],
+  "reponse": "Couvrez l’évier avec une planche ajustée : c’est la place la plus facile à gagner. Ensuite seulement, une tablette rabattable au bout du meuble.",
+  "verifier": [
+   {
+    "quoi": "Ce que vous avez déjà",
+    "comment": "Évier, couvercle de plaque froide, table, marche-pied.",
+    "si": "Une planche à la bonne taille suffit souvent."
+   },
+   {
+    "quoi": "Le bout du meuble",
+    "comment": "Y a-t-il 30 cm libres quand la porte est ouverte ?",
+    "si": "Oui : une tablette rabattable tient. Non : table dehors."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Planche à découper à la taille de l’évier",
+    "pour": "Tous",
+    "plus": "Sans travaux",
+    "moins": "À ranger",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Tablette rabattable au bout du meuble",
+    "pour": "Fourgon, petite cuisine",
+    "plus": "30 à 40 cm de plus",
+    "moins": "Bien la fixer dans le bois, pas dans la paroi",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Table pliante dehors",
+    "pour": "Aux beaux jours",
+    "plus": "De la place pour deux",
+    "moins": "Interdit de la sortir sur un simple stationnement",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Rien ne se pose sur un couvercle de plaque encore chaud : le verre peut éclater.",
+  "astuce": "",
+  "voir": [
+   "cuisine-petit-espace",
+   "cuisine-couvercle-verre",
+   "stationner-ou-camper"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/optimiser-la-place-dans-son-camping-car/",
+    "titre": "Wikicampers : optimiser la place dans son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.meilleurduchef.com/fr/dossier/5-ustensiles-de-cuisine-indispensables-pour-cuisiner-en-camping-car.html",
+    "titre": "Meilleur du Chef : 5 ustensiles pour cuisiner en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://helpcenter.hymer.com/hc/fr-be/article_attachments/26537866619549",
+    "titre": "Mode d’emploi d’un camping-car Hymer (2024)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "cuisine-autocuiseur",
+  "theme": "cuisson",
+  "type": "savoir-faire",
+  "titre": "L’autocuiseur vaut-il le coup en camping-car ?",
+  "mots": [
+   "cocotte minute camping car",
+   "autocuiseur",
+   "cocotte minute van",
+   "économiser le gaz cuisson",
+   "cuire plus vite",
+   "petite cocotte minute",
+   "plats mijotés camping car",
+   "légumes secs"
+  ],
+  "reponse": "Oui, si vous cuisinez vraiment : il divise le temps de cuisson, donc le gaz et la vapeur. Un petit modèle suffit pour deux à quatre.",
+  "verifier": [
+   {
+    "quoi": "Vos plats",
+    "comment": "Pommes de terre, légumes secs, viande à mijoter ?",
+    "si": "Souvent : prenez-le. Surtout des pâtes et des grillades : une casserole avec couvercle suffit."
+   },
+   {
+    "quoi": "La taille",
+    "comment": "Mesurez entre la plaque et le placard du dessus.",
+    "si": "Il faut pouvoir le poser et l’ouvrir."
+   }
+  ],
+  "etapes": [
+   "Remplissez aux deux tiers au plus, à moitié pour les légumes secs.",
+   "Baissez le feu dès que la soupape siffle.",
+   "Laissez retomber la pression avant d’ouvrir.",
+   "Vérifiez le joint et la soupape avant chaque voyage."
+  ],
+  "solutions": [
+   {
+    "nom": "Autocuiseur de petite taille",
+    "pour": "Deux à quatre personnes",
+    "plus": "Moins de gaz, moins de buée",
+    "moins": "Un peu lourd",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Casserole à fond épais et couvercle",
+    "pour": "Cuisine simple",
+    "plus": "Déjà à bord",
+    "moins": "Plus long",
+    "budget": "0 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Lanterneau ouvert quand la vapeur sort, et jamais près du visage.",
+  "astuce": "",
+  "voir": [
+   "gaz-economiser",
+   "cuisine-buee",
+   "cuisine-ustensiles"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/gasverbrauch-im-reisemobil/",
+    "titre": "promobil : la consommation de gaz en camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.meilleurduchef.com/fr/dossier/5-ustensiles-de-cuisine-indispensables-pour-cuisiner-en-camping-car.html",
+    "titre": "Meilleur du Chef : 5 ustensiles pour cuisiner en camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "cuisine-patins-grille",
+  "theme": "cuisson",
+  "type": "panne",
+  "titre": "Les petits patins en caoutchouc de ma grille de plaque cassent ou se perdent",
+  "mots": [
+   "patins caoutchouc plaque",
+   "caoutchouc grille gaz",
+   "grille de plaque qui bouge",
+   "grille vibre en roulant",
+   "tampons caoutchouc cuisinière",
+   "plots de grille",
+   "bruit de grille en roulant",
+   "pieds de grille gaz",
+   "gummis gasherd"
+  ],
+  "reponse": "C’est l’usure la plus banale d’une plaque de camping-car, surtout sur mauvaises routes. Les patins se vendent au modèle exact et se changent à la main.",
+  "verifier": [
+   {
+    "quoi": "Le modèle",
+    "comment": "Photographiez l’étiquette de la plaque et un patin entier, mesurez la tige.",
+    "si": "Avec cela, le magasin trouve la bonne pièce."
+   },
+   {
+    "quoi": "La grille",
+    "comment": "Posez-la et appuyez sur chaque coin.",
+    "si": "Elle bascule : ne cuisinez pas dessus, une casserole peut se renverser."
+   }
+  ],
+  "etapes": [
+   "Plaque froide, gaz fermé, retirez la grille.",
+   "Tirez les restes du vieux patin, enfoncez le neuf.",
+   "Remettez la grille, vérifiez qu’elle ne bouge plus."
+  ],
+  "solutions": [
+   {
+    "nom": "Jeu de patins au bon modèle",
+    "pour": "Tous",
+    "plus": "Petite pièce, pose en 5 minutes",
+    "moins": "Bien relever le modèle",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Enlever ou caler la grille avant une piste",
+    "pour": "Voyages sur mauvaises routes",
+    "plus": "Évite la casse",
+    "moins": "À faire à chaque fois",
+    "budget": "0 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "plaque",
+   "p_bruits",
+   "cuisine-couvercle-verre"
+  ],
+  "sources": [
+   {
+    "url": "https://camper.help/campingequipment-fuer-marokko/",
+    "titre": "camper.help : l’équipement pour le Maroc",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "cuisine-couvercle-verre",
+  "theme": "cuisson",
+  "type": "savoir-faire",
+  "titre": "Puis-je fermer le couvercle en verre de ma plaque ?",
+  "mots": [
+   "couvercle en verre plaque",
+   "verre de gazinière éclaté",
+   "couvercle plaque cassé",
+   "fermer la plaque chaude",
+   "verre explose",
+   "couvercle cuisinière",
+   "vitre de plaque brisée",
+   "pare flamme plaque"
+  ],
+  "reponse": "Seulement quand tout est froid. Fermé sur un feu allumé ou encore chaud, le verre peut éclater en morceaux.",
+  "verifier": [
+   {
+    "quoi": "La chaleur",
+    "comment": "Approchez la main des grilles sans toucher.",
+    "si": "Encore chaud : laissez ouvert. Mettez une minuterie de 15 minutes si vous oubliez."
+   },
+   {
+    "quoi": "Les charnières",
+    "comment": "Ouvrez en grand et lâchez doucement.",
+    "si": "Le verre retombe : à réparer avant de cuisiner."
+   },
+   {
+    "quoi": "En roulant",
+    "comment": "Couvercle fermé et bloqué, rien dessus.",
+    "si": "Il claque : il manque un patin ou un loquet."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Laisser refroidir avant de fermer",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Couvercle neuf au bon modèle",
+    "pour": "Verre fêlé",
+    "plus": "Pièce d’origine",
+    "moins": "À commander",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Verre fêlé : ne cuisinez plus dessous et protégez-le avant de rouler.",
+  "astuce": "",
+  "voir": [
+   "plaque",
+   "cuisine-patins-grille",
+   "cuisine-feu-securite"
+  ],
+  "sources": [
+   {
+    "url": "https://helpcenter.hymer.com/hc/fr-be/article_attachments/26537866619549",
+    "titre": "Mode d’emploi d’un camping-car Hymer (2024)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "cuisine-vaisselle-bruit",
+  "theme": "cuisson",
+  "type": "manque",
+  "titre": "Comment transporter vaisselle et verres sans casse ni bruit ?",
+  "mots": [
+   "vaisselle qui fait du bruit",
+   "verres qui cassent",
+   "ranger la vaisselle",
+   "vaisselle mélamine",
+   "casseroles qui tapent",
+   "bruit de vaisselle en roulant",
+   "protège assiettes",
+   "verres incassables",
+   "ça tinte dans les placards",
+   "piatti che sbattono",
+   "louça autocaravana",
+   "vaisselle incassable"
+  ],
+  "reponse": "Le bruit vient de deux objets durs qui se touchent. Glissez une feuille de feutre ou de silicone entre chaque, posez le tout sur un tapis antidérapant et remplissez les vides.",
+  "verifier": [
+   {
+    "quoi": "D’où vient le bruit ?",
+    "comment": "Faites rouler quelqu’un d’autre et ouvrez l’oreille, ceinture attachée.",
+    "si": "Repérez le placard puis videz-le à moitié pour trouver le coupable."
+   },
+   {
+    "quoi": "Le vide",
+    "comment": "Une pile d’assiettes bouge-t-elle à la main ?",
+    "si": "Oui : ajoutez un range-assiettes ou un torchon plié entre la pile et la paroi."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Tapis antidérapant et intercalaires en feutre",
+    "pour": "Tous",
+    "plus": "Règle presque tout",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Vaisselle en mélamine",
+    "pour": "Familles",
+    "plus": "Légère, ne casse pas",
+    "moins": "Souvent interdite au micro-ondes : lisez le dessous",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Range-assiettes et porte-verres à fixer",
+    "pour": "Vous gardez votre vraie vaisselle",
+    "plus": "Tenue parfaite",
+    "moins": "Prend un peu de place",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "p_bruits",
+   "p_rangement",
+   "cuisine-ustensiles",
+   "cuisine-provisions"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/optimiser-la-place-dans-son-camping-car/",
+    "titre": "Wikicampers : optimiser la place dans son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://roadsurfer.com/fr/blog/astuces-pour-ranger-ton-camping-car/",
+    "titre": "Roadsurfer : ranger son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-casseroles-et-poeles-1.html",
+    "titre": "Casseroles et poêles pour camping-car (magasin d’accessoires)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "cuisine-electro-ranger",
+  "theme": "cuisson",
+  "type": "manque",
+  "titre": "Où mettre la machine à café, le grille-pain ou le micro-ondes pour qu’ils ne volent pas ?",
+  "mots": [
+   "ranger machine à café",
+   "petit électroménager camping car",
+   "fixer micro ondes",
+   "machine à café qui tombe",
+   "où mettre la cafetière",
+   "support machine à café",
+   "ranger grille pain",
+   "appareil qui vole en roulant",
+   "macchinetta del caffè"
+  ],
+  "reponse": "Au plus bas, dans un placard fermé, calé des deux côtés. Rien ne reste sur le plan de travail en roulant : au freinage, 4 kg deviennent un projectile.",
+  "verifier": [
+   {
+    "quoi": "Le placard",
+    "comment": "L’appareil touche-t-il les bords ?",
+    "si": "Il bouge : calez avec une mousse découpée."
+   },
+   {
+    "quoi": "L’utilité",
+    "comment": "Vous en êtes-vous servi à chaque voyage ?",
+    "si": "Non : il prend la place et le poids d’autre chose."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Caler dans un placard bas",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "À sortir à chaque fois",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Mousse de calage et sangle à boucle",
+    "pour": "Appareil lourd",
+    "plus": "Ne bouge plus",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Support fixe avec verrou, posé dans un meuble",
+    "pour": "Utilisé tous les jours",
+    "plus": "Toujours prêt",
+    "moins": "Percer le meuble",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Videz l’eau de la machine avant de rouler et avant le gel.",
+  "astuce": "",
+  "voir": [
+   "p_appareils",
+   "p_rangement",
+   "cuisine-cafe",
+   "cuisine-microondes"
+  ],
+  "sources": [
+   {
+    "url": "https://roadsurfer.com/fr/blog/astuces-pour-ranger-ton-camping-car/",
+    "titre": "Roadsurfer : ranger son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/cafetiere-pour-camping-car/9112",
+    "titre": "Forum Routard : cafetière pour camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://zelpio.com/fr/blog/best-coffee-machines-caravan-motorhome/",
+    "titre": "Machines à café pour caravane et camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "frigo-choisir",
+  "theme": "frigo",
+  "type": "projet",
+  "titre": "Frigo trimixte ou à compresseur : lequel choisir ?",
+  "mots": [
+   "trimixte ou compresseur",
+   "absorption ou compression",
+   "frigo 12v ou gaz",
+   "quel frigo choisir",
+   "frigo camping car avis",
+   "frigo trois énergies",
+   "frigo à compression",
+   "frigo pour le sud",
+   "frigo a compressore o trivalente",
+   "neveras a compresor",
+   "quel est le mieux",
+   "frigo trimixte c’est quoi"
+  ],
+  "reponse": "Compresseur : du vrai froid même à 35 °C et même penché, mais il vit sur la batterie. Trimixte (absorption) : silencieux et autonome des semaines au gaz, mais il souffre de la chaleur et de la pente.",
+  "verifier": [
+   {
+    "quoi": "Où vous dormez",
+    "comment": "Nature plusieurs jours sans rouler, ou camping et route tous les jours ?",
+    "si": "Plusieurs jours à l’ombre sans bouger : trimixte. Route, soleil ou camping : compresseur."
+   },
+   {
+    "quoi": "Vos étés",
+    "comment": "Sud, plus de 32 °C ?",
+    "si": "Compresseur : le trimixte n’abaisse la température que d’environ 25 °C."
+   },
+   {
+    "quoi": "Votre batterie",
+    "comment": "Sa capacité et votre panneau solaire.",
+    "si": "Moins de 100 Ah et pas de panneau : le compresseur la videra en un ou deux jours."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Frigo à compresseur",
+    "pour": "Fourgon, Sud, batterie et panneau",
+    "plus": "Froid en 5 heures, vrai congélateur, marche penché",
+    "moins": "Bruit la nuit, 30 à 50 Ah par jour",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Frigo trimixte",
+    "pour": "Longs arrêts sans soleil ni borne",
+    "plus": "Silence, gaz, tient des semaines",
+    "moins": "8 à 12 heures pour refroidir, à garer à plat",
+    "budget": "1 169 à 2 039 € prix publics (71 à 135 litres)",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Glacière à compresseur en plus",
+    "pour": "Garder son trimixte et passer l’été",
+    "plus": "Pas de travaux",
+    "moins": "Une place au sol, du courant",
+    "budget": "390 à 935 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "À 32 °C, essai de promobil : trimixte 5,7 kWh ou 520 g de gaz par jour, compresseur 1,35 kWh",
+   "Froid atteint : 5 heures au compresseur, 9 heures en 230 V, 15 heures au gaz",
+   "Taille conseillée : 80 litres en fourgon, 80 à 120 à deux, 120 et plus en famille"
+  ],
+  "attention": "Un trimixte ne se fait jamais marcher longtemps sur la batterie : en 12 V, il prend environ 170 W sans arrêt.",
+  "astuce": "",
+  "voir": [
+   "frigo-remplacer",
+   "frigo-consommation",
+   "frigo-quelle-energie",
+   "h_solaire",
+   "h_frigo"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/zubehoer/vergleich-absorberkuehlschrank-oder-kompressorkuehlschrank-wohnwagen/",
+    "titre": "promobil : absorption contre compresseur, mesures",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.campercontact.com/fr/blog/refrigerateur-camping-car",
+    "titre": "Campercontact : le réfrigérateur du camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/frigo-a-absorption-ou-a-compression-lequel-choisir-pour-son-camping-car/",
+    "titre": "Camping-car.com : absorption ou compression",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/30531-refrigerateur-camping-car-absorption-ou-compresseur-lequel-choisir/",
+    "titre": "Camping-car.com : quel réfrigérateur choisir",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2026/02/7.2_Thetford_Absorption-refrigerators_2026_FR_LR-1.pdf",
+    "titre": "Thetford : prix publics 2026 des frigos à absorption",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/camping-kuehlboxen-test/",
+    "titre": "promobil : test de glacières à compresseur",
+    "langue": "de"
+   },
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "frigo-quelle-energie",
+  "theme": "frigo",
+  "type": "savoir-faire",
+  "titre": "Gaz, 230 V, 12 V ou automatique : que choisir sur mon frigo ?",
+  "mots": [
+   "quelle énergie frigo",
+   "frigo gaz ou électricité",
+   "mode auto frigo",
+   "frigo trois énergies",
+   "bouton frigo",
+   "symbole frigo",
+   "frigo automatique",
+   "aes frigo",
+   "comment marche le frigo camping car",
+   "frigo sur 12v",
+   "frigo sur secteur",
+   "comment allumer le frigo"
+  ],
+  "reponse": "Branché au camping : 230 V. À l’arrêt sans borne : gaz. Moteur tournant : 12 V. L’automatique choisit seul, avec une pause de 15 minutes après l’arrêt du moteur.",
+  "verifier": [
+   {
+    "quoi": "Les symboles",
+    "comment": "Prise : 230 V. Batterie : 12 V. Flamme : gaz. Lettre A ou « Auto » : automatique.",
+    "si": "Le voyant dit quelle énergie sert en ce moment."
+   },
+   {
+    "quoi": "Il ne passe pas au gaz",
+    "comment": "Attendez 15 minutes moteur coupé.",
+    "si": "C’est voulu : cela évite une flamme à la station-service."
+   },
+   {
+    "quoi": "Le gaz ne s’allume pas",
+    "comment": "Bouteille ouverte ? Petit robinet du frigo ouvert ?",
+    "si": "Après un changement de bouteille, recommencez 3 ou 4 fois : l’air doit sortir."
+   }
+  ],
+  "etapes": [
+   "Avant de partir : une nuit sur le 230 V.",
+   "En route : 12 V, il garde le froid.",
+   "À l’étape sans borne : gaz, véhicule à plat.",
+   "Station-service : éteignez-le à la main si vous vous arrêtez longtemps."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "En 12 V : environ 170 W ; en 230 V : environ 250 W pour un 160 litres"
+  ],
+  "attention": "Le 12 V d’un trimixte ne doit servir que moteur tournant : à l’arrêt, il vide la batterie en quelques heures.",
+  "astuce": "Le gaz et le 230 V donnent le plus de froid. Le 12 V maintient, il ne refroidit guère.",
+  "voir": [
+   "h_frigo",
+   "frigo-en-roulant",
+   "frigo-convertisseur",
+   "gaz-rouler-ouvert",
+   "frigo-a-plat"
+  ],
+  "sources": [
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/09/UM_N4000_FR.pdf",
+    "titre": "Notice des réfrigérateurs Thetford N4000",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/technik-absorber-vs-kompressorkuehlschraenke/",
+    "titre": "promobil : technique des frigos à absorption et à compresseur",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/kuehlschrank-wohnmobil-gas-waehrend-fahrt/",
+    "titre": "promobil : frigo au gaz en roulant",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "frigo-regler",
+  "theme": "frigo",
+  "type": "savoir-faire",
+  "titre": "Sur combien régler mon frigo ?",
+  "mots": [
+   "régler le frigo",
+   "thermostat frigo",
+   "position frigo",
+   "frigo sur 3",
+   "frigo trop froid",
+   "frigo pas assez froid",
+   "température frigo camping car",
+   "bouton frigo 1 à 5",
+   "frigo qui gèle les légumes",
+   "réglage frigo été hiver",
+   "combien de degrés dans le frigo"
+  ],
+  "reponse": "Au milieu quand il fait 15 à 25 °C dehors, un cran de plus au-dessus. Visez 4 °C, lus sur un thermomètre posé dans le frigo. Régler au maximum ne le fait pas refroidir plus vite.",
+  "verifier": [
+   {
+    "quoi": "La vraie température",
+    "comment": "Thermomètre dans un verre d’eau, au milieu, lisez le matin.",
+    "si": "0 à 4 °C : parfait. Plus de 6 °C : un cran de plus. Des légumes gelés : un cran de moins."
+   },
+   {
+    "quoi": "L’endroit le plus froid",
+    "comment": "Déplacez le thermomètre en haut puis en bas.",
+    "si": "Mettez-y la viande et le poisson."
+   }
+  ],
+  "etapes": [
+   "Changez d’un seul cran, attendez une demi-journée avant de juger.",
+   "Au-dessus de 32 °C : réglage fort et ventilateurs.",
+   "Sous 10 °C dans la cellule : réglage bas et caches d’hiver, sinon le congélateur peut dégeler."
+  ],
+  "solutions": [
+   {
+    "nom": "Thermomètre de frigo",
+    "pour": "Tous",
+    "plus": "Le premier achat à faire",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Trimixte : réglage 3 sur 5 entre 15 et 25 °C dehors",
+   "Bon froid : 0 à 4 °C"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "frigo-ete",
+   "frigo-ranger",
+   "cuisine-hygiene",
+   "frigo-caches-hiver"
+  ],
+  "sources": [
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/09/UM_N4000_FR.pdf",
+    "titre": "Notice des réfrigérateurs Thetford N4000",
+    "langue": "fr"
+   },
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/vergleich-absorberkuehlschrank-oder-kompressorkuehlschrank-wohnwagen/",
+    "titre": "promobil : absorption contre compresseur, mesures",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.sante.fr/comment-garantir-lhygiene-des-aliments-dans-son-refrigerateur",
+    "titre": "Santé.fr : l’hygiène des aliments au réfrigérateur",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "frigo-a-plat",
+  "theme": "frigo",
+  "type": "savoir-faire",
+  "titre": "Pourquoi mon frigo à gaz doit-il être à plat ?",
+  "mots": [
+   "frigo penché",
+   "frigo de niveau",
+   "caler pour le frigo",
+   "frigo trimixte pente",
+   "angle frigo",
+   "frigo marche mal en pente",
+   "frigo terrain en pente",
+   "schräglage kühlschrank",
+   "mise à niveau camping car frigo",
+   "le frigo ne fait plus de froid penché"
+  ],
+  "reponse": "Dans un trimixte, le liquide circule tout seul par la pente des tuyaux, sans pompe. Penché de plus de 2 à 3 degrés, il ralentit puis s’arrête. En roulant, les secousses le remettent en route.",
+  "verifier": [
+   {
+    "quoi": "Le niveau",
+    "comment": "Posez un petit niveau à bulle sur le plancher du frigo, dans la longueur puis dans la largeur.",
+    "si": "Bulle entre les traits : bien. Dehors : calez."
+   },
+   {
+    "quoi": "Vous avez roulé penché toute la nuit",
+    "comment": "Remettez à plat et attendez 2 à 4 heures.",
+    "si": "Le froid revient : c’était la pente. Rien : voir la panne du frigo."
+   }
+  ],
+  "etapes": [
+   "Repère simple : si vous dormez à plat, le frigo est assez à plat.",
+   "Montez les roues basses sur des cales, frein serré.",
+   "Vérifiez le niveau AVANT de sortir la table."
+  ],
+  "solutions": [
+   {
+    "nom": "Cales de niveau",
+    "pour": "Tous",
+    "plus": "Règle le frigo, le lit et la douche",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Niveau à bulle double à coller",
+    "pour": "Se garer du premier coup",
+    "plus": "Se lit du volant",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Frigo à compresseur",
+    "pour": "Terrains toujours en pente",
+    "plus": "Ne craint pas l’inclinaison",
+    "moins": "Prix, batterie",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Limite donnée par un essai : environ 2,5 degrés"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "p_niveau",
+   "h_frigo",
+   "frigo-choisir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/technik-absorber-vs-kompressorkuehlschraenke/",
+    "titre": "promobil : technique des frigos à absorption et à compresseur",
+    "langue": "de"
+   },
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/09/UM_N4000_FR.pdf",
+    "titre": "Notice des réfrigérateurs Thetford N4000",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "frigo-ete",
+  "theme": "frigo",
+  "type": "savoir-faire",
+  "titre": "Mon frigo ne tient plus le froid dès qu’il fait 30 °C : que faire ?",
+  "mots": [
+   "frigo canicule",
+   "frigo pas assez froid l’été",
+   "frigo 15 degrés",
+   "frigo tiède",
+   "beurre fondu",
+   "frigo côté soleil",
+   "trimixte chaleur",
+   "frigo ne refroidit plus quand il fait chaud",
+   "la nevera no baja",
+   "kühlschrank hitze",
+   "frigo en rade l’été",
+   "frigo et 35 degrés"
+  ],
+  "reponse": "Un trimixte enlève environ 25 °C à la température de dehors : à 35 °C, il peine sous 10 °C. Mettez ses grilles à l’ombre, laissez passer l’air, puis ajoutez des ventilateurs.",
+  "verifier": [
+   {
+    "quoi": "L’ombre",
+    "comment": "Touchez la paroi autour des grilles extérieures.",
+    "si": "Brûlante : tournez le véhicule ou tendez un store à distance."
+   },
+   {
+    "quoi": "L’air",
+    "comment": "Regardez les deux grilles du frigo.",
+    "si": "Poussière, toiles, caches d’hiver oubliés, vélo devant : dégagez."
+   },
+   {
+    "quoi": "L’énergie",
+    "comment": "Sur quoi marche-t-il ?",
+    "si": "Sur le 12 V : passez au gaz ou au 230 V, ils font plus de froid."
+   },
+   {
+    "quoi": "La porte",
+    "comment": "Glissez une feuille de papier dans le joint, fermez, tirez.",
+    "si": "Elle vient toute seule : le joint laisse entrer le chaud."
+   }
+  ],
+  "etapes": [
+   "Garez les grilles côté nord ou est.",
+   "Mettez tout au frigo déjà froid, jamais tiède.",
+   "Ouvrez une fois, prenez tout, refermez.",
+   "Retirez les grilles extérieures à l’arrêt par grosse chaleur, et remettez-les avant de rouler ou s’il pleut.",
+   "Dégivrez dès 3 mm de glace."
+  ],
+  "solutions": [
+   {
+    "nom": "Ombre et grilles dégagées",
+    "pour": "Tous",
+    "plus": "Gratuit, souvent suffisant",
+    "moins": "Pas toujours de place à l’ombre",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Ventilateurs 12 V derrière les grilles",
+    "pour": "Été dans le Sud",
+    "plus": "Aide beaucoup",
+    "moins": "Un peu de courant et de bruit",
+    "budget": "environ 50 € avant pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Glacière à compresseur",
+    "pour": "Le frais de la semaine",
+    "plus": "Vrai froid à 40 °C",
+    "moins": "Place et courant",
+    "budget": "390 à 935 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Frigo à compresseur",
+    "pour": "Tous les étés au Sud",
+    "plus": "Règle le problème",
+    "moins": "Batterie et panneau à prévoir",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Trimixte : 25 à 27 °C de moins que dehors, au mieux"
+  ],
+  "attention": "Au-dessus de 8 °C plus de deux heures : viande, poisson et lait sont à jeter.",
+  "astuce": "",
+  "voir": [
+   "p_frigochaud",
+   "frigo-ventilateurs",
+   "frigo-givre",
+   "frigo-joint-porte",
+   "p_chaleur",
+   "frigo-glaciere"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/zubehoer/absorberkuehlschrank-test-kaelte-dometic/",
+    "titre": "promobil : test d’un frigo à absorption",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/wohnmobil-kuehlschrank-kuehlt-nicht-bei-hitze-6-tipps-die-helfen/",
+    "titre": "promobil : 6 conseils quand le frigo ne suit plus",
+    "langue": "de"
+   },
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/camping-car-ventilateurs-pour-refrigerateurs-vraiment-utiles-en-ete/323242",
+    "titre": "Forum Routard : ventilateurs de réfrigérateur en été",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/probleme-de-froid-refrigerateur-dometic-rm9435-neuf/241846",
+    "titre": "Forum Routard : froid insuffisant, contrôle du joint",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "frigo-ventilateurs",
+  "theme": "frigo",
+  "type": "projet",
+  "titre": "Ventilateurs de frigo : où les mettre et est-ce que ça marche ?",
+  "mots": [
+   "ventilateur frigo",
+   "kit ventilateur frigo",
+   "ventole frigo",
+   "ventiladores nevera",
+   "ventilateur grille frigo",
+   "où placer les ventilateurs",
+   "ventilateur 12v frigo",
+   "ventilateur haut ou bas",
+   "ventilateur frigo trimixte",
+   "refroidir le frigo l’été"
+  ],
+  "reponse": "Oui, c’est l’amélioration la plus rentable d’un trimixte en été. On les pose derrière la grille du haut pour chasser l’air chaud dehors, ou sous les ailettes pour pousser l’air vers le haut, avec une sonde qui les allume tout seuls.",
+  "verifier": [
+   {
+    "quoi": "Le besoin",
+    "comment": "Avez-vous déjà mis les grilles à l’ombre et enlevé la poussière ?",
+    "si": "Non : commencez par là. Oui et il fait encore 10 °C : posez les ventilateurs."
+   },
+   {
+    "quoi": "Le sens de l’air",
+    "comment": "Une fois posés, approchez une feuille légère de la grille du haut.",
+    "si": "L’air sort par le haut : c’est bon. L’air rentre par le haut : ils sont à l’envers."
+   }
+  ],
+  "etapes": [
+   "Coupez le 12 V et le frigo, laissez refroidir une heure.",
+   "Le kit se fixe derrière la grille ou sur les ailettes, jamais contre la cheminée du gaz.",
+   "La sonde va près de la partie la plus chaude, en haut.",
+   "Le branchement se fait sur le 12 V avec un fusible."
+  ],
+  "solutions": [
+   {
+    "nom": "Un ventilateur simple",
+    "pour": "Petit frigo",
+    "plus": "Peu cher",
+    "moins": "À allumer à la main",
+    "budget": "environ 50 € avant pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Kit de deux ventilateurs avec thermostat",
+    "pour": "Été dans le Sud",
+    "plus": "Démarre seul, plus d’air",
+    "moins": "Un peu de bruit la nuit",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Isoler et guider l’air derrière le frigo",
+    "pour": "Air qui tourne en rond",
+    "plus": "Améliore toute l’année",
+    "moins": "Frigo à sortir",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Derrière le frigo passent le gaz et le 230 V : si vous n’êtes pas à l’aise, faites poser. Aucune vis dans un tuyau.",
+  "astuce": "",
+  "voir": [
+   "p_frigochaud",
+   "frigo-ete",
+   "frigo-entretien"
+  ],
+  "sources": [
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/technikratgeber/kuehlschrankventilator-im-wohnwagen-und-wohnmobil-einbauen/",
+    "titre": "Fritz Berger : poser un ventilateur de frigo",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/absorberkuehlschrank-test-kaelte-dometic/",
+    "titre": "promobil : test d’un frigo à absorption",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/camping-car-ventilateurs-pour-refrigerateurs-vraiment-utiles-en-ete/323242",
+    "titre": "Forum Routard : ventilateurs de réfrigérateur en été",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/refrigerateurs-clim/ventilateurs-de-refrigerateurs/ventilateur-de-frigo-12v-14-cm-titan-7758.html",
+    "titre": "Ventilateur de frigo 12 V (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://mon-camping-car.com/kit-double-ventilateur-12v-pour-refrigerateur-de-camping-car-vento-ng-92.html",
+    "titre": "Double ventilateur 12 V pour frigo (magasin d’accessoires)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "frigo-caches-hiver",
+  "theme": "frigo",
+  "type": "savoir-faire",
+  "titre": "Quand faut-il mettre les caches d’hiver sur les grilles du frigo ?",
+  "mots": [
+   "cache grille frigo hiver",
+   "caches d’hiver frigo",
+   "couvercle hiver frigo",
+   "frigo et froid dehors",
+   "frigo marche mal en hiver",
+   "winterabdeckung kühlschrank",
+   "winterkap",
+   "tapas de invierno",
+   "quand mettre les caches",
+   "frigo hiver congélateur dégèle",
+   "frigo trimixte en hiver"
+  ],
+  "reponse": "Mettez-les quand il fait moins de 6 à 10 °C dehors (lisez la notice de votre frigo), et enlevez-les dès que ça remonte. Un trimixte trop froid derrière ne fait plus de froid devant.",
+  "verifier": [
+   {
+    "quoi": "La température dehors",
+    "comment": "Thermomètre.",
+    "si": "Moins de 10 °C chez une marque, moins de 6 °C chez l’autre : caches. Plus : retirez-les."
+   },
+   {
+    "quoi": "Le congélateur dégèle alors qu’il gèle dehors",
+    "comment": "Touchez la grille : pas de cache ?",
+    "si": "C’est le signe : posez-les."
+   },
+   {
+    "quoi": "Votre modèle",
+    "comment": "Mesurez la grille en largeur et hauteur, lisez le nom moulé dessus.",
+    "si": "Les caches se vendent à l’unité, par modèle."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Cache d’hiver prévu pour votre grille",
+    "pour": "Trimixte utilisé l’hiver",
+    "plus": "Se clipse en 10 secondes",
+    "moins": "Un par grille",
+    "budget": "24 à 30 € pièce",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Frigo à compresseur",
+    "pour": "Hivers réguliers",
+    "plus": "Pas besoin de cache en général",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Seulement les caches du fabricant : ils laissent un passage pour les fumées du gaz. Un carton ou un plastique peut boucher la cheminée.",
+  "astuce": "Notez « retirer les caches » au printemps dans le carnet : oubliés, ils font chauffer le frigo tout l’été.",
+  "voir": [
+   "p_froid",
+   "frigo-neige",
+   "frigo-grand-froid",
+   "frigo-regler"
+  ],
+  "sources": [
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/09/UM_N4000_FR.pdf",
+    "titre": "Notice des réfrigérateurs Thetford N4000",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/refrigerateurs-clim/grilles-refrigerateurs/cache-grille-thetford-gm-creme-4608.html",
+    "titre": "Cache d’hiver pour grille de frigo (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/accessoire-refrigerateur-de-camping-car/7857-10230-thetford-cache-hiver-pour-grilles-frigo.html",
+    "titre": "Cache d’hiver pour grille de frigo, petit modèle",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "frigo-neige",
+  "theme": "frigo",
+  "type": "panne",
+  "titre": "Il a neigé et mon frigo au gaz s’est arrêté",
+  "mots": [
+   "neige sur la grille du frigo",
+   "grille de frigo enneigée",
+   "cheminée frigo bouchée",
+   "frigo arrêté neige",
+   "frigo ne marche plus au ski",
+   "kühlschrankkamin zugeschneit",
+   "glace sur la grille",
+   "frigo gaz hiver",
+   "frigo éteint le matin"
+  ],
+  "reponse": "La neige a bouché une grille : la flamme n’a plus d’air et s’est éteinte. Dégagez les deux grilles et la petite sortie de fumée, attendez un peu, rallumez.",
+  "verifier": [
+   {
+    "quoi": "Les grilles",
+    "comment": "Faites le tour dehors.",
+    "si": "Neige ou glace dessus : brossez doucement, sans casser les lamelles."
+   },
+   {
+    "quoi": "La bouteille",
+    "comment": "Allumez un feu de la plaque.",
+    "si": "Pas de gaz non plus : bouteille ou détendeur gelé, ce n’est pas le frigo."
+   }
+  ],
+  "etapes": [
+   "Fermez le gaz du frigo.",
+   "Dégagez les grilles et la sortie de fumée.",
+   "Attendez 5 minutes, porte du frigo fermée.",
+   "Rallumez. S’il refuse trois fois, passez sur le 230 V et prenez rendez-vous."
+  ],
+  "solutions": [
+   {
+    "nom": "Brosse à neige avec manche",
+    "pour": "Chaque matin de neige",
+    "plus": "",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "230 V de la station",
+    "pour": "Séjour au ski",
+    "plus": "Pas de flamme, pas de souci",
+    "moins": "Il faut une borne",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Dégagez aussi la cheminée du chauffage et les aérations de la cellule : bouchées, elles rendent l’air dangereux.",
+  "astuce": "",
+  "voir": [
+   "h_frigo",
+   "frigo-caches-hiver",
+   "gaz-detendeur-givre",
+   "gaz-ski-preparer",
+   "p_froid",
+   "x_co_alarme"
+  ],
+  "sources": [
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/09/UM_N4000_FR.pdf",
+    "titre": "Notice des réfrigérateurs Thetford N4000",
+    "langue": "fr"
+   },
+   {
+    "url": "https://sante.gouv.fr/intoxications-par-le-monoxyde-de-carbone-adopter-les-bons-gestes-peut-sauver-des-vies",
+    "titre": "Ministère de la Santé : monoxyde de carbone, les bons gestes",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "frigo-grand-froid",
+  "theme": "frigo",
+  "type": "savoir-faire",
+  "titre": "Par −20 °C, mon frigo s’éteint : comment garder mes aliments ?",
+  "mots": [
+   "frigo grand froid",
+   "conduite de gaz gelée",
+   "frigo éteint laponie",
+   "frigo −25",
+   "glacière dehors",
+   "mettre la nourriture dehors",
+   "cap nord frigo hiver",
+   "aliments qui gèlent",
+   "frigo pole nord",
+   "conserver nourriture hiver"
+  ],
+  "reponse": "Par grand froid, on n’a presque plus besoin du frigo : une glacière fermée dans la soute ou la cabine garde 0 à 5 °C. Le risque devient le gel des aliments, pas la chaleur.",
+  "verifier": [
+   {
+    "quoi": "Où il fait 0 à 5 °C",
+    "comment": "Thermomètre dans la glacière, à plusieurs endroits.",
+    "si": "Soute non chauffée : souvent bon. Plus froid que −2 °C : rapprochez de la cellule."
+   }
+  ],
+  "etapes": [
+   "Videz le frigo au gaz, laissez la porte ouverte pour qu’il sèche.",
+   "Frais dans la glacière, surgelés dehors dans une boîte fermée, hors de portée des animaux.",
+   "Œufs, boissons et conserves : dans la cellule, ils éclatent au gel.",
+   "Bouteille de propane et résistance de détendeur pour garder le chauffage."
+  ],
+  "solutions": [
+   {
+    "nom": "Glacière isolée ordinaire",
+    "pour": "Quelques jours de grand froid",
+    "plus": "Aucun courant",
+    "moins": "À surveiller",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Frigo à compresseur",
+    "pour": "Hivers réguliers",
+    "plus": "Marche par grand froid et par chaleur",
+    "moins": "Batterie",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "gaz-nord",
+   "gaz-detendeur-givre",
+   "frigo-caches-hiver",
+   "p_froid",
+   "frigo-glaciere"
+  ],
+  "sources": [
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/8-tipps-fuers-wintercamping-mit-dem-wohnmobil-fit-in-den-winter/",
+    "titre": "promobil : 8 conseils pour l’hiver",
+    "langue": "de"
+   },
+   {
+    "url": "https://camperstyle.de/heizung-im-wohnmobil-oder-wohnwagen-bleibt-kalt-die-haeufigsten-ursachen-und-was-du-sofort-tun-kannst-424155/",
+    "titre": "CamperStyle : chauffage froid, les causes les plus fréquentes",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.sante.fr/comment-garantir-lhygiene-des-aliments-dans-son-refrigerateur",
+    "titre": "Santé.fr : l’hygiène des aliments au réfrigérateur",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "frigo-congelateur",
+  "theme": "frigo",
+  "type": "manque",
+  "titre": "Je veux des glaçons et un vrai congélateur en voyage",
+  "mots": [
+   "congélateur camping car",
+   "petit congélateur",
+   "congeler en voyage",
+   "glaçons camping car",
+   "congélateur dégèle",
+   "freezer camping car",
+   "surgelés camping car",
+   "congeler du poisson",
+   "ice maker",
+   "congélateur 12v",
+   "glaces camping car",
+   "frigo sans congélateur"
+  ],
+  "reponse": "Le petit freezer d’un trimixte garde du congelé, il n’en fabrique guère. Pour congeler vraiment, il faut un compresseur : glacière réglable à −18 °C ou frigo à compresseur.",
+  "verifier": [
+   {
+    "quoi": "Ce que fait le vôtre",
+    "comment": "Thermomètre dedans, une nuit sur le 230 V.",
+    "si": "−12 °C ou moins : il garde les surgelés. −6 °C : juste pour des glaçons."
+   },
+   {
+    "quoi": "Le trajet",
+    "comment": "Vos surgelés fondent-ils à l’arrivée ?",
+    "si": "En 12 V, un trimixte ne tient pas longtemps : pains de glace dedans, ou route plus courte."
+   }
+  ],
+  "etapes": [
+   "Congelez à la maison, chargez au dernier moment, freezer plein.",
+   "Remplissez les vides avec des pains de glace : un congélateur plein tient mieux.",
+   "N’ouvrez pas en route."
+  ],
+  "solutions": [
+   {
+    "nom": "Pains de glace congelés au camping",
+    "pour": "Tous",
+    "plus": "Souvent gratuit à l’accueil",
+    "moins": "À demander la veille",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Glacière à compresseur",
+    "pour": "Pêche, longs séjours",
+    "plus": "Congèle à −18 °C, marche en 12 V",
+    "moins": "Environ 24 Ah par jour en plein été, plus en congélateur",
+    "budget": "390 à 935 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Frigo à compresseur",
+    "pour": "Remplacer l’ancien",
+    "plus": "Un seul appareil",
+    "moins": "Travaux",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Étoiles d’un compartiment : une étoile −6 °C, deux −12 °C, trois −18 °C",
+   "Sans courant : un grand congélateur plein tient 48 heures, un petit compartiment de frigo quelques heures"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "frigo-glaciere",
+   "frigo-trop-petit",
+   "frigo-coupure-jeter",
+   "frigo-en-roulant"
+  ],
+  "sources": [
+   {
+    "url": "https://www.energuide.be/fr/energie-chez-soi/installation-electrique/puis-je-encore-manger-le-contenu-de-mon-refrigerateur-et-de-mon-congelateur-apres-une-coupure-de-courant",
+    "titre": "Energuide : frigo et congélateur après une coupure",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/vergleich-absorberkuehlschrank-oder-kompressorkuehlschrank-wohnwagen/",
+    "titre": "promobil : absorption contre compresseur, mesures",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/camping-kuehlboxen-test/",
+    "titre": "promobil : test de glacières à compresseur",
+    "langue": "de"
+   },
+   {
+    "url": "https://conseilsport.decathlon.fr/camping-comment-garder-ses-aliments-au-frais-dans-une-glaciere",
+    "titre": "Decathlon : garder ses aliments au frais dans une glacière",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/kompressor-kuehlbox-im-camper-so-viel-strom-und-volumen-brauchst-du-wirklich-424115/",
+    "titre": "CamperStyle : courant et volume d’une glacière à compresseur",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "frigo-en-roulant",
+  "theme": "frigo",
+  "type": "savoir-faire",
+  "titre": "Mon frigo est tiède à l’arrivée : comment le garder froid en roulant ?",
+  "mots": [
+   "frigo en roulant",
+   "frigo 12v en route",
+   "frigo tiède à l’arrivée",
+   "congélateur dégèle en roulant",
+   "glaces fondues à l’arrivée",
+   "frigo refroidit peu en roulant",
+   "frigo qui chauffe sur la route",
+   "kühlschrank 12 v fahrt",
+   "frigo s’arrête quand je roule",
+   "garder le froid pendant le trajet"
+  ],
+  "reponse": "En 12 V, un frigo trimixte ne fait que garder le froid. Il doit donc être bien froid AVANT le départ : une nuit sur le 230 V, aliments déjà froids, porte fermée.",
+  "verifier": [
+   {
+    "quoi": "Le voyant 12 V",
+    "comment": "Moteur tournant, regardez le frigo.",
+    "si": "Allumé : c’est normal qu’il tiédisse un peu sur longue route. Éteint : il n’est pas alimenté, voir la panne."
+   },
+   {
+    "quoi": "Les pauses",
+    "comment": "Moteur coupé, le frigo ne reçoit plus rien.",
+    "si": "Pause de midi longue : passez-le au gaz à la main, à plat, loin d’une station-service."
+   },
+   {
+    "quoi": "Votre véhicule est récent (Euro 6)",
+    "comment": "L’alternateur baisse sa charge en route.",
+    "si": "Le frigo reçoit moins de courant : demandez à l’atelier de contrôler la tension au frigo."
+   }
+  ],
+  "etapes": [
+   "La veille : 230 V, réglage du milieu.",
+   "Mettez deux pains de glace en haut.",
+   "Boissons du trajet dans une glacière : la porte reste fermée.",
+   "À l’arrivée : gaz ou 230 V tout de suite, véhicule à plat."
+  ],
+  "solutions": [
+   {
+    "nom": "Prérefroidir et pains de glace",
+    "pour": "Tous",
+    "plus": "Gratuit, règle la plupart des cas",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Glacière pour les boissons",
+    "pour": "Familles, été",
+    "plus": "Le frigo ne s’ouvre plus",
+    "moins": "Place",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Détendeur avec capteur de choc pour rouler au gaz",
+    "pour": "Véhicule de 2007 ou après",
+    "plus": "Le gaz fait bien plus de froid",
+    "moins": "Interdit en station et sur les ferrys",
+    "budget": "environ 120 à 220 € avant pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Frigo à compresseur",
+    "pour": "Beaucoup de route l’été",
+    "plus": "Même froid en route et à l’arrêt",
+    "moins": "Travaux",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Temps pour passer sous 10 °C, essai à 32 °C : 9 heures en 230 V, 10 en 12 V, 15 au gaz"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "h_frigo",
+   "gaz-rouler-ouvert",
+   "frigo-veille-depart",
+   "frigo-quelle-energie"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/zubehoer/vergleich-absorberkuehlschrank-oder-kompressorkuehlschrank-wohnwagen/",
+    "titre": "promobil : absorption contre compresseur, mesures",
+    "langue": "de"
+   },
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/kuehlschrank-wohnmobil-gas-waehrend-fahrt/",
+    "titre": "promobil : frigo au gaz en roulant",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/09/UM_N4000_FR.pdf",
+    "titre": "Notice des réfrigérateurs Thetford N4000",
+    "langue": "fr"
+   },
+   {
+    "url": "https://conseilsport.decathlon.fr/camping-comment-garder-ses-aliments-au-frais-dans-une-glaciere",
+    "titre": "Decathlon : garder ses aliments au frais dans une glacière",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "frigo-ferry",
+  "theme": "frigo",
+  "type": "savoir-faire",
+  "titre": "Longue traversée en ferry, frigo éteint : comment garder mes aliments ?",
+  "mots": [
+   "frigo éteint sur le bateau",
+   "ferry frigo",
+   "traversée de nuit congélateur",
+   "frigo ferry corse",
+   "frigo ferry maroc",
+   "gaz coupé ferry aliments",
+   "combien de temps tient le frigo éteint",
+   "frigo sur le bateau",
+   "camping car ferry nourriture"
+  ],
+  "reponse": "Un frigo bien froid et fermé tient 4 à 6 heures. Pour une nuit, ajoutez des pains de glace et partez presque vide. Le gaz est interdit à bord et le garage reste fermé.",
+  "verifier": [
+   {
+    "quoi": "La durée réelle",
+    "comment": "Attente au port plus traversée plus débarquement.",
+    "si": "Moins de 6 heures : rien à faire. Plus : ne gardez que ce qui ne craint rien."
+   },
+   {
+    "quoi": "Votre frigo",
+    "comment": "À compresseur ?",
+    "si": "Il peut tourner sur la batterie toute la nuit : vérifiez qu’elle est pleine. Trimixte : éteint, pas de 12 V moteur coupé."
+   },
+   {
+    "quoi": "Une prise à bord",
+    "comment": "Demandez à la compagnie.",
+    "si": "Quelques lignes en proposent : réservez."
+   }
+  ],
+  "etapes": [
+   "Deux jours avant : mangez la viande, le poisson et les surgelés.",
+   "La veille : frigo au plus froid sur le 230 V, pains de glace au congélateur.",
+   "Au port : éteignez, groupez tout au milieu, pains de glace au-dessus.",
+   "Médicaments : montez-les avec vous.",
+   "À la sortie : thermomètre. Plus de 4 °C depuis longtemps : jetez viande, lait et restes."
+  ],
+  "solutions": [
+   {
+    "nom": "Pains de glace",
+    "pour": "Tous",
+    "plus": "Double le temps de tenue",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Glacière passive de qualité",
+    "pour": "Deux jours et plus",
+    "plus": "Garde des jours",
+    "moins": "Prix, place",
+    "budget": "440 à 580 € pour les meilleures",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "x_ferry",
+   "gaz-ferry",
+   "frigo-coupure-jeter",
+   "frigo-medicaments"
+  ],
+  "sources": [
+   {
+    "url": "https://fr.netferry.com/blog/comment-prendre-le-ferry-en-camping-car-ou-a-moto",
+    "titre": "Netferry : prendre le ferry en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.quebec.ca/en/health/nutrition/food-safety-risk-prevention/food-safety/keep-throw-away-power-outage-flood",
+    "titre": "Gouvernement du Québec : aliments à garder ou à jeter après une coupure",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.energuide.be/fr/energie-chez-soi/installation-electrique/puis-je-encore-manger-le-contenu-de-mon-refrigerateur-et-de-mon-congelateur-apres-une-coupure-de-courant",
+    "titre": "Energuide : frigo et congélateur après une coupure",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/tourisme/balades-et-voyages/21365-ferries-bouteilles-de-gaz-et-camping-cars-la-loi-a-tranche/",
+    "titre": "Camping-car.com : ferries, bouteilles de gaz, la loi a tranché",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/qool-box-la-glaciere-sans-electricite-qui-tient-jusqu-a-10-jours/",
+    "titre": "Camping-car.com : une glacière sans électricité",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "frigo-givre",
+  "theme": "frigo",
+  "type": "panne",
+  "titre": "Mon frigo se couvre de givre et fait moins de froid",
+  "mots": [
+   "givre frigo",
+   "dégivrer frigo camping car",
+   "glace sur les ailettes",
+   "frigo givré",
+   "frigo plein de glace",
+   "frigo givre trop vite",
+   "comment dégivrer",
+   "glace au fond du frigo",
+   "congélateur plein de glace",
+   "frigo gelé"
+  ],
+  "reponse": "Le givre fait comme une couverture : dès 3 mm, le froid ne passe plus. On dégivre porte ouverte, sans rien gratter, puis on cherche par où entre l’air humide.",
+  "verifier": [
+   {
+    "quoi": "L’épaisseur",
+    "comment": "Mesurez à l’œil sur les ailettes.",
+    "si": "Plus de 3 mm : dégivrez."
+   },
+   {
+    "quoi": "Il revient en quelques jours",
+    "comment": "Test de la feuille de papier dans le joint, tout autour.",
+    "si": "Elle glisse à un endroit : le joint ou la porte laisse entrer l’air."
+   },
+   {
+    "quoi": "Vos habitudes",
+    "comment": "Aliments tièdes, boîtes sans couvercle ?",
+    "si": "Fermez les boîtes, refroidissez avant de ranger."
+   }
+  ],
+  "etapes": [
+   "Videz le frigo dans une glacière et éteignez-le.",
+   "Porte ouverte, serviettes au fond : 2 à 4 heures.",
+   "Essuyez, nettoyez avec un produit pour frigo, laissez sécher.",
+   "Rallumez vide, attendez qu’il soit froid, puis remplissez."
+  ],
+  "solutions": [
+   {
+    "nom": "Dégivrer soi-même",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "Une demi-journée",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Joint de porte neuf",
+    "pour": "Feuille qui glisse",
+    "plus": "Supprime la cause",
+    "moins": "À prendre au bon modèle",
+    "budget": "environ 69 € pour un modèle (12/2026)",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ni couteau, ni décapeur, ni sèche-cheveux : un trou dans le circuit, et le frigo est mort.",
+  "astuce": "",
+  "voir": [
+   "frigo-joint-porte",
+   "frigo-ete",
+   "frigo-moisissure",
+   "h_frigo"
+  ],
+  "sources": [
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/09/UM_N4000_FR.pdf",
+    "titre": "Notice des réfrigérateurs Thetford N4000",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/probleme-de-froid-refrigerateur-dometic-rm9435-neuf/241846",
+    "titre": "Forum Routard : froid insuffisant, contrôle du joint",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/joint-de-porte-aimantee-pour-porte-de-refrigerateur-dometic.html",
+    "titre": "Joint de porte aimanté de frigo (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.bosch-home.fr/nos-services/aide-en-ligne/refrigerateur-moisissure",
+    "titre": "Bosch : nettoyer et désinfecter un réfrigérateur",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "frigo-joint-porte",
+  "theme": "frigo",
+  "type": "panne",
+  "titre": "Comment savoir si la porte ou le joint de mon frigo ferme mal ?",
+  "mots": [
+   "joint de frigo",
+   "porte de frigo qui bâille",
+   "porte affaissée",
+   "joint frigo déchiré",
+   "porte frigo ferme mal",
+   "test du billet frigo",
+   "joint aimanté",
+   "frigo qui prend l’air",
+   "porte frigo tordue",
+   "charnière frigo",
+   "changer le joint du frigo",
+   "eau dans le frigo"
+  ],
+  "reponse": "Coincez une feuille de papier dans la porte et tirez : elle doit résister tout autour. Si elle glisse, le joint est sale, durci, ou la porte s’est affaissée sous le poids des bouteilles.",
+  "verifier": [
+   {
+    "quoi": "Le joint",
+    "comment": "Feuille de papier tous les 10 cm.",
+    "si": "Elle glisse à un seul endroit : joint. Elle glisse tout en haut côté poignée : porte affaissée."
+   },
+   {
+    "quoi": "Le poids",
+    "comment": "Combien de litres dans la porte ?",
+    "si": "Plus de 2 ou 3 litres : descendez-les dans le frigo, puis refaites le test."
+   },
+   {
+    "quoi": "Le loquet",
+    "comment": "Ouvrez, fermez, écoutez.",
+    "si": "Pas de clic franc : loquet usé."
+   }
+  ],
+  "etapes": [
+   "Nettoyez le joint et la surface où il se pose avec un produit pour frigo.",
+   "Joint déformé : réchauffez-le avec les mains et remettez-le en forme.",
+   "Porte affaissée : allégez-la, puis faites régler ou renforcer la charnière."
+  ],
+  "solutions": [
+   {
+    "nom": "Joint aimanté au bon modèle",
+    "pour": "Joint fendu ou dur",
+    "plus": "Redonne du froid tout de suite",
+    "moins": "Un modèle par frigo",
+    "budget": "environ 69 € pour un modèle (12/2026)",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Charnière ou loquet neufs",
+    "pour": "Porte qui tombe",
+    "plus": "Remet la porte droite",
+    "moins": "Bien relever la référence",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Réglage par l’atelier",
+    "pour": "Porte tordue",
+    "plus": "",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "Notez le modèle exact du frigo : il est sur une étiquette à l’intérieur, sur le côté.",
+  "voir": [
+   "p_frigoporte",
+   "frigo-givre",
+   "frigo-ete"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/probleme-de-froid-refrigerateur-dometic-rm9435-neuf/241846",
+    "titre": "Forum Routard : froid insuffisant, contrôle du joint",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/joint-de-porte-aimantee-pour-porte-de-refrigerateur-dometic.html",
+    "titre": "Joint de porte aimanté de frigo (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.rvtravel.com/rv-refrigerator-door-has-half-inch-gap-how-can-i-fix-it/",
+    "titre": "RVtravel : porte de frigo qui bâille",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "frigo-consommation",
+  "theme": "frigo",
+  "type": "savoir-faire",
+  "titre": "Combien consomme mon frigo, en gaz et en électricité ?",
+  "mots": [
+   "consommation frigo",
+   "frigo consomme combien",
+   "ampères frigo",
+   "frigo compression consommation",
+   "consommation frigo gaz",
+   "watts frigo camping car",
+   "ah par jour frigo",
+   "frigo 12v ah",
+   "combien de batterie pour un frigo",
+   "frigo et panneau solaire"
+  ],
+  "reponse": "Un trimixte brûle 270 à 520 g de gaz par jour. Un frigo à compresseur prend 30 à 50 ampères-heures par jour en temps normal, et plus du double en pleine canicule.",
+  "verifier": [
+   {
+    "quoi": "Votre modèle",
+    "comment": "Étiquette à l’intérieur : litres et kWh par 24 h.",
+    "si": "Divisez les wattheures par 12 : vous avez les ampères-heures par jour."
+   },
+   {
+    "quoi": "En vrai",
+    "comment": "Avec un contrôleur de batterie, notez le chiffre un soir et le lendemain.",
+    "si": "Bien plus que l’étiquette : chaleur, joint, ou frigo sans air derrière."
+   },
+   {
+    "quoi": "Votre réserve",
+    "comment": "Batterie de 100 Ah au plomb : 50 utilisables.",
+    "si": "Un seul jour de frigo à compresseur sans soleil."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Ombre, aération, porte fermée",
+    "pour": "Tous",
+    "plus": "Gratuit, baisse d’un quart",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Panneau solaire",
+    "pour": "Compresseur l’été",
+    "plus": "Couvre le frigo de jour",
+    "moins": "Peu l’hiver",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Batterie au lithium avec booster",
+    "pour": "Plusieurs jours sans soleil",
+    "plus": "Deux fois plus utilisable",
+    "moins": "Prix",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Compresseur 90 litres : 0,36 kWh par jour ; 138 litres : 0,50 ; 174 litres : 0,56",
+   "À 32 °C : 1,35 kWh pour un compresseur, 5,7 kWh ou 520 g de gaz pour un trimixte",
+   "Trimixte 71 litres : 2,6 kWh ou 270 g ; 135 litres : 4,5 kWh ou 468 g"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "h_solaire",
+   "h_lith",
+   "x_compstop",
+   "frigo-compresseur-batterie",
+   "gaz-duree-bouteille"
+  ],
+  "sources": [
+   {
+    "url": "https://www.thetford.com/app/uploads/2025/05/IM_T2000_EN_693097-0425-V02.pdf",
+    "titre": "Thetford : notice de pose des frigos T2000",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/09/UM_N4000_FR.pdf",
+    "titre": "Notice des réfrigérateurs Thetford N4000",
+    "langue": "fr"
+   },
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/vergleich-absorberkuehlschrank-oder-kompressorkuehlschrank-wohnwagen/",
+    "titre": "promobil : absorption contre compresseur, mesures",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/consommation-frigo-compression/270865",
+    "titre": "Forum Routard : consommation d’un frigo à compression",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "frigo-remplacer",
+  "theme": "frigo",
+  "type": "projet",
+  "titre": "Je veux remplacer mon trimixte par un frigo à compresseur",
+  "mots": [
+   "remplacer frigo trimixte",
+   "changer frigo camping car",
+   "frigo 12v à la place du gaz",
+   "cambio trivalente compresor",
+   "sostituire frigo trivalente",
+   "frigo mêmes dimensions",
+   "remplacer dometic par compression",
+   "frigo mort que mettre",
+   "prix frigo compresseur",
+   "supprimer le frigo à gaz"
+  ],
+  "reponse": "C’est faisable, souvent dans le même trou. Mais le frigo ne fait pas tout : il faut une batterie de plus de 110 Ah ou du lithium, au moins 100 W de panneau, un câble plus gros et l’arrivée de gaz bouchée.",
+  "verifier": [
+   {
+    "quoi": "Les dimensions",
+    "comment": "Largeur, hauteur, profondeur du trou, sens d’ouverture.",
+    "si": "Un modèle prévu pour remplacer le vôtre existe souvent."
+   },
+   {
+    "quoi": "La batterie",
+    "comment": "Type et capacité.",
+    "si": "110 Ah et plus ou lithium : bien. Moins : à prévoir dans le budget."
+   },
+   {
+    "quoi": "Le câble",
+    "comment": "Demandez à l’atelier de calculer la section.",
+    "si": "Trop fin : le frigo se coupe alors que la batterie est pleine."
+   }
+  ],
+  "etapes": [
+   "Demandez un devis complet : frigo, câble, fusible, bouchon de gaz, contrôle d’étanchéité, grilles.",
+   "Faites fermer ou isoler les anciennes grilles : plus de courant d’air l’hiver.",
+   "Prévoyez le panneau et le booster en même temps."
+  ],
+  "solutions": [
+   {
+    "nom": "Garder le trimixte et le réviser",
+    "pour": "Il marche encore",
+    "plus": "Le moins cher",
+    "moins": "Craint la chaleur",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Compresseur de mêmes dimensions",
+    "pour": "Trimixte mort",
+    "plus": "Peu de menuiserie",
+    "moins": "Batterie et câble",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Compresseur, lithium, booster et panneau",
+    "pour": "Voyages libres l’été",
+    "plus": "Tout tient ensemble",
+    "moins": "Le plus cher",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Batterie : plus de 110 Ah ; panneau : 100 W au moins (conseil d’un vendeur)"
+  ],
+  "attention": "Le bouchon sur l’arrivée de gaz et le contrôle d’étanchéité se font par un professionnel.",
+  "astuce": "",
+  "voir": [
+   "frigo-choisir",
+   "frigo-consommation",
+   "h_lith",
+   "h_solaire",
+   "gaz-controle",
+   "ammonia"
+  ],
+  "sources": [
+   {
+    "url": "https://www.h2r-equipements.com/content/256-remplacer-frigo-absorption-dometic-par-compression",
+    "titre": "Remplacer un frigo à absorption par un frigo à compression",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/30531-refrigerateur-camping-car-absorption-ou-compresseur-lequel-choisir/",
+    "titre": "Camping-car.com : quel réfrigérateur choisir",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/consommation-frigo-compression/270865",
+    "titre": "Forum Routard : consommation d’un frigo à compression",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2025/05/IM_T2000_EN_693097-0425-V02.pdf",
+    "titre": "Thetford : notice de pose des frigos T2000",
+    "langue": "en"
+   },
+   {
+    "url": "https://aida.ineris.fr/reglementation/arrete-070602-relatif-a-prevention-risques-dincendie-dexplosion-dasphyxie-vehicules",
+    "titre": "Arrêté du 7 juin 2002 : gaz dans les véhicules aménagés (INERIS)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "frigo-glaciere",
+  "theme": "frigo",
+  "type": "projet",
+  "titre": "Quelle glacière prendre : simple, électrique ou à compresseur ?",
+  "mots": [
+   "quelle glacière",
+   "glacière électrique",
+   "glacière à compresseur",
+   "glacière 12v",
+   "glacière thermoélectrique",
+   "deuxième frigo",
+   "glacière vide la batterie",
+   "frigo portable",
+   "glacière pour van",
+   "glacière camping car",
+   "pains de glace",
+   "glacière trimixte"
+  ],
+  "reponse": "À compresseur si vous voulez du froid tous les jours. Simple avec des pains de glace pour un week-end. L’électrique bon marché ne refroidit que d’une vingtaine de degrés et vide la batterie : seulement en route ou sur une borne.",
+  "verifier": [
+   {
+    "quoi": "Votre usage",
+    "comment": "Week-end, vacances ou toute l’année ?",
+    "si": "Week-end : simple. Vacances et plus : compresseur."
+   },
+   {
+    "quoi": "La prise",
+    "comment": "Allume-cigare ou ligne directe ?",
+    "si": "Sur l’allume-cigare, une glacière chauffe la prise et se coupe : faites poser une prise 12 V directe avec fusible."
+   },
+   {
+    "quoi": "La taille",
+    "comment": "Une bouteille d’1,5 litre tient-elle debout ?",
+    "si": "35 litres suffisent à deux."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Glacière simple et pains de glace",
+    "pour": "Week-end, boissons",
+    "plus": "Aucun courant",
+    "moins": "2 à 3 jours",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Glacière thermoélectrique",
+    "pour": "Trajets, camping branché",
+    "plus": "Pas chère, silencieuse",
+    "moins": "Jusqu’à 1 600 Wh par jour à fond",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Glacière à compresseur de 35 à 42 litres",
+    "pour": "Été, second frigo, congélateur",
+    "plus": "Vrai froid par toute chaleur",
+    "moins": "Prix, 12 à 20 kg à caser",
+    "budget": "390 à 935 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Glacière très isolée sans électricité",
+    "pour": "Longs séjours sans courant",
+    "plus": "Jusqu’à 10 jours annoncés",
+    "moins": "Il faut congeler ses blocs 12 h à −18 °C",
+    "budget": "440 à 580 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Compresseur de 35 litres en plein été : 20 à 25 Ah par jour",
+   "Thermoélectrique à fond : environ 135 Ah par jour"
+  ],
+  "attention": "",
+  "astuce": "Refroidissez la glacière la veille avec un pain de glace, et mettez les boissons dans une deuxième : celle de la nourriture s’ouvre moins.",
+  "voir": [
+   "p_glaciere",
+   "frigo-trop-petit",
+   "frigo-congelateur",
+   "h_lith"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/mam/Digital-Media/PDF/Booklets/Comparatif-de-syst-mes-de-glaci-res.pdf",
+    "titre": "TCS : comparatif des glacières",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/camping-kuehlboxen-test/",
+    "titre": "promobil : test de glacières à compresseur",
+    "langue": "de"
+   },
+   {
+    "url": "https://camperstyle.de/kompressor-kuehlbox-im-camper-so-viel-strom-und-volumen-brauchst-du-wirklich-424115/",
+    "titre": "CamperStyle : courant et volume d’une glacière à compresseur",
+    "langue": "de"
+   },
+   {
+    "url": "https://techtest.org/?p=137733",
+    "titre": "Mesures sur 24 h : glacière thermoélectrique et à compresseur",
+    "langue": "de"
+   },
+   {
+    "url": "https://conseilsport.decathlon.fr/camping-comment-garder-ses-aliments-au-frais-dans-une-glaciere",
+    "titre": "Decathlon : garder ses aliments au frais dans une glacière",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/qool-box-la-glaciere-sans-electricite-qui-tient-jusqu-a-10-jours/",
+    "titre": "Camping-car.com : une glacière sans électricité",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "frigo-bruit",
+  "theme": "frigo",
+  "type": "manque",
+  "titre": "Mon frigo fait du bruit la nuit",
+  "mots": [
+   "frigo bruyant",
+   "frigo à compresseur bruit",
+   "compresseur me réveille",
+   "frigorifero rumoroso",
+   "bourdonnement frigo",
+   "frigo gargouille",
+   "frigo craque",
+   "ventilateur frigo bruit",
+   "mode nuit frigo",
+   "dormir à côté du frigo",
+   "tac tac frigo",
+   "ronronnement frigo"
+  ],
+  "reponse": "Un bourdonnement par moments, un gargouillis ou un craquement sont normaux. Un ventilateur qui ne s’arrête jamais ou une vibration se corrigent : poussière, air bloqué ou objet qui touche.",
+  "verifier": [
+   {
+    "quoi": "Le type de bruit",
+    "comment": "Écoutez près du sol.",
+    "si": "Bourdonnement par à-coups : compresseur, normal. Tic-tic régulier : allumage du gaz. Vibration : quelque chose touche."
+   },
+   {
+    "quoi": "La main",
+    "comment": "Appuyez sur la porte, puis sur le meuble.",
+    "si": "Le bruit s’arrête : une pièce vibre à cet endroit."
+   },
+   {
+    "quoi": "Le temps de marche",
+    "comment": "Il tourne sans arrêt ?",
+    "si": "Trop chaud derrière, joint ouvert, ou réglage au maximum : baissez d’un cran."
+   }
+  ],
+  "etapes": [
+   "Le soir : mode nuit, ou un cran de moins.",
+   "Refroidissez fort l’après-midi, quand le soleil charge la batterie.",
+   "Rangez bouteilles et bocaux sans qu’ils se touchent.",
+   "Dépoussiérez la grille d’air du compresseur."
+  ],
+  "solutions": [
+   {
+    "nom": "Mode nuit et rangement",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Tapis antivibration sous une glacière",
+    "pour": "Glacière bruyante",
+    "plus": "Coupe la vibration au sol",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Fixation et habillage du frigo revus",
+    "pour": "Le meuble résonne",
+    "plus": "Règle la cause",
+    "moins": "Frigo à sortir",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne bouchez pas la grille du compresseur pour l’entendre moins : il chaufferait et consommerait plus.",
+  "astuce": "",
+  "voir": [
+   "x_bruitnuit",
+   "x_compstop",
+   "frigo-compresseur-batterie",
+   "p_bruits"
+  ],
+  "sources": [
+   {
+    "url": "https://www.quechoisir.org/conseils-refrigerateur-maitriser-le-bruit-de-son-frigo-n24383",
+    "titre": "Que Choisir : maîtriser le bruit de son frigo",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/cellula-abitativa/summit-600l-2026-frigorifero-rumorosissimo/274359",
+    "titre": "Forum CamperOnLine : frigo très bruyant",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/08/TS_compressor-refrigerator_T2000-series_FR.pdf",
+    "titre": "Thetford : dépannage des frigos à compresseur T2000",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "frigo-medicaments",
+  "theme": "frigo",
+  "type": "savoir-faire",
+  "titre": "Insuline et médicaments au frais : comment voyager sans risque ?",
+  "mots": [
+   "insuline camping car",
+   "médicaments frigo",
+   "insuline voyage",
+   "frigo pour insuline",
+   "médicament au froid",
+   "glacière insuline",
+   "garder l’insuline au frais",
+   "diabète camping car",
+   "vaccin au frais",
+   "pochette isotherme insuline",
+   "médicaments canicule",
+   "insuline congelée"
+  ],
+  "reponse": "Ne vous fiez pas au frigo du camping-car : ses fabricants écrivent qu’il n’est pas prévu pour les médicaments. Gardez-les dans un petit appareil réglable avec thermomètre, entre 2 et 8 °C, et jamais près des ailettes : gelée, l’insuline ne vaut plus rien.",
+  "verifier": [
+   {
+    "quoi": "La notice du médicament",
+    "comment": "Lisez la rubrique « conservation ».",
+    "si": "C’est elle qui décide. Un doute : demandez à votre pharmacien."
+   },
+   {
+    "quoi": "La température, jour et nuit",
+    "comment": "Thermomètre à mémoire (mini et maxi) à côté de la boîte.",
+    "si": "Moins de 2 °C ou plus de 8 °C : appelez le pharmacien avant de l’utiliser."
+   },
+   {
+    "quoi": "Le stylo entamé",
+    "comment": "Hors du frigo, souvent sous 25 à 30 °C selon la notice.",
+    "si": "Plus chaud dans la cellule : pochette isotherme."
+   }
+  ],
+  "etapes": [
+   "Demandez une ordonnance avec le nom de la molécule, gardez-la avec vous.",
+   "Emportez le double de la quantité, en deux endroits.",
+   "En ferry ou en avion : avec vous, jamais dans le garage ni en soute.",
+   "Panne de froid : pharmacie la plus proche, elle peut garder vos produits."
+  ],
+  "solutions": [
+   {
+    "nom": "Pochette isotherme sans courant",
+    "pour": "Stylo entamé, journée",
+    "plus": "Légère, pas de panne possible",
+    "moins": "Ne remplace pas un frigo",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Mini-frigo ou glacière à compresseur réglable",
+    "pour": "Réserve de plusieurs semaines",
+    "plus": "Température stable",
+    "moins": "Courant à prévoir nuit et jour",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Thermomètre à mémoire",
+    "pour": "Tous",
+    "plus": "Montre ce qui s’est passé la nuit",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Insuline non entamée : 2 à 8 °C, jamais gelée",
+   "Insuline entamée : 25 à 30 °C au plus selon la marque"
+  ],
+  "attention": "Une insuline qui a gelé ou chauffé peut avoir l’air normale et ne plus agir. En cas de doute, ne l’utilisez pas et demandez conseil. Malaise : le 15 ou le 112.",
+  "astuce": "",
+  "voir": [
+   "x_reveil",
+   "soins-etranger",
+   "frigo-glaciere",
+   "frigo-ferry"
+  ],
+  "sources": [
+   {
+    "url": "https://fr.lilly.com/diabete/assets/pdf/comment-dois-je-conserver-mon-insuline.pdf",
+    "titre": "Lilly : comment conserver son insuline",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.vidal.fr/sante/voyage/avant-voyage/preparer-voyager-diabetique/en-pratique.html",
+    "titre": "VIDAL : voyager quand on est diabétique",
+    "langue": "fr"
+   },
+   {
+    "url": "https://ansm.sante.fr/dossiers-thematiques/produits-de-sante-en-ete/impression/578",
+    "titre": "ANSM : les produits de santé en été",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.federationdesdiabetiques.org/export-pdf/15333",
+    "titre": "Fédération des diabétiques : conserver l’insuline",
+    "langue": "fr"
+   },
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/09/UM_N4000_FR.pdf",
+    "titre": "Notice des réfrigérateurs Thetford N4000",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "frigo-veille-depart",
+  "theme": "frigo",
+  "type": "savoir-faire",
+  "titre": "Combien de temps avant de partir faut-il allumer le frigo ?",
+  "mots": [
+   "prérefroidir le frigo",
+   "allumer le frigo la veille",
+   "combien de temps avant allumer le frigo",
+   "frigo met longtemps à refroidir",
+   "préparer le frigo",
+   "frigo pas froid au départ",
+   "quand mettre en route le frigo",
+   "brancher le camping car avant de partir"
+  ],
+  "reponse": "La veille : 12 heures pour un trimixte, 5 heures pour un compresseur. Branchez le camping-car sur une prise, et chargez le frigo d’aliments déjà froids.",
+  "verifier": [
+   {
+    "quoi": "Le matin",
+    "comment": "Thermomètre dans un verre d’eau.",
+    "si": "5 °C ou moins : chargez. Encore 10 °C : attendez, véhicule bien à plat."
+   }
+  ],
+  "etapes": [
+   "Véhicule à plat, 230 V branché, porte fermée.",
+   "Laissez-le vide, ou avec deux pains de glace : il refroidit plus vite.",
+   "Le matin, transférez les aliments de votre frigo de maison, sans traîner.",
+   "Ne tassez pas : l’air doit circuler.",
+   "En partant : débranchez et passez sur le 12 V ou l’automatique."
+  ],
+  "solutions": [
+   {
+    "nom": "Prise extérieure à la maison",
+    "pour": "Tous",
+    "plus": "Refroidit sans gaz et charge la batterie",
+    "moins": "Rallonge adaptée à prévoir",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Gaz, si pas de prise",
+    "pour": "Parking sans courant",
+    "plus": "Marche partout",
+    "moins": "15 heures et 300 g de gaz",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Notices : 8 heures (une marque), 12 heures (l’autre)",
+   "Essai à 32 °C : compresseur 5 h, 230 V 9 h, gaz 15 h"
+  ],
+  "attention": "",
+  "astuce": "Mettre le réglage au maximum ne fait pas gagner de temps. Partir avec un frigo tiède, si : il ne rattrapera jamais en route.",
+  "voir": [
+   "h_frigo",
+   "frigo-en-roulant",
+   "frigo-ranger",
+   "frigo-regler"
+  ],
+  "sources": [
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/09/UM_N4000_FR.pdf",
+    "titre": "Notice des réfrigérateurs Thetford N4000",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/vergleich-absorberkuehlschrank-oder-kompressorkuehlschrank-wohnwagen/",
+    "titre": "promobil : absorption contre compresseur, mesures",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/wohnmobil-kuehlschrank-ratgeber/",
+    "titre": "promobil : guide du frigo de camping-car",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
  }
 ]

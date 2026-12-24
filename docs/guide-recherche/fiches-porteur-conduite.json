@@ -1,6 +1,6 @@
 [
  {
-  "id": "panne-autoroute",
+  "id": "autoroute-panne-gestes",
   "theme": "porteur",
   "type": "savoir-faire",
   "titre": "Je tombe en panne sur l'autoroute : qui appeler et combien ça coûte ?",
@@ -172,6 +172,7 @@
   "attention": "Odeur de gazole, fumée ou odeur de brûlé : éloignez tout le monde et appelez le 112 ou le 18.",
   "astuce": "Rangez gilets, lampe frontale et triangle en cabine, pas dans la soute du côté de la route.",
   "voir": [
+   "autoroute-panne-gestes",
    "panne-autoroute",
    "remorquage-camping-car",
    "demarrer-cables",
@@ -271,9 +272,10 @@
    "Exemple d'un club autrichien : camping-cars acceptés jusqu'à 7,5 t, 7,50 m de long et 3,50 m de haut.",
    "Exemple d'un contrat français : véhicules jusqu'à 3,5 t seulement, remorquage pris en charge jusqu'à 250 €."
   ],
-  "attention": "Ne vous faites pas tirer par un autre véhicule avec une corde : sans moteur, freins et direction deviennent très durs. La notice Fiat interdit les câbles souples et demande de ne pas lancer le moteur pendant le remorquage.",
+  "attention": "Ne vous faites pas tirer par un autre véhicule avec une corde : sans moteur, freins et direction deviennent très durs. Le guide Citroën interdit cordes et sangles : barre homologuée seulement, et un professionnel dès qu'on est sur autoroute ou voie rapide.",
   "astuce": "Demandez au dépanneur d'attacher le camping-car par les roues ou les points prévus, et de contrôler le porte-à-faux arrière sur la rampe du plateau.",
   "voir": [
+   "autoroute-panne-gestes",
    "panne-autoroute",
    "panne-etranger",
    "porte-a-faux"
@@ -295,8 +297,8 @@
     "langue": "fr"
    },
    {
-    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
-    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
     "langue": "fr"
    }
   ],
@@ -441,8 +443,8 @@
     "nom": "Booster lithium portable",
     "pour": "Voyager seul",
     "plus": "Démarre sans autre véhicule",
-    "moins": "À garder chargé et à l'abri du gel ; viser au moins 1 000 A pour un diesel de 2,2 à 2,3 litres",
-    "budget": "60 à 290 €",
+    "moins": "À garder chargé et à l'abri du gel ; prenez un modèle prévu pour la cylindrée de votre diesel",
+    "budget": "",
     "qui": "soi-même"
    },
    {
@@ -466,7 +468,7 @@
    "Batterie au repos : plus de 12,70 V = 100 %, 12,55 V = 75 %, 12,32 V = 50 %, 12,18 V = 25 %.",
    "Moteur tournant, on doit lire entre 13,7 et 14,7 V : sinon l'alternateur ne charge pas."
   ],
-  "attention": "La batterie dégage un gaz qui peut exploser : ni flamme, ni cigarette, ni étincelle à côté. Ne reliez jamais les deux pôles « moins » entre eux et ne démarrez jamais en poussant ou en tirant : le pot catalytique peut être détruit.",
+  "attention": "Ne rechargez jamais une batterie gelée : elle peut exploser. La batterie dégage un gaz qui s'enflamme : ni flamme, ni cigarette, ni étincelle à côté. Ne reliez jamais les deux pôles « moins » entre eux et ne démarrez pas en poussant ou en tirant.",
   "astuce": "La batterie de la cellule n'est pas une batterie de démarrage : ne branchez pas un booster sur une batterie cellule au lithium.",
   "voir": [
    "start",
@@ -477,13 +479,8 @@
   ],
   "sources": [
    {
-    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
-    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
-    "langue": "fr"
-   },
-   {
-    "url": "https://www.futura-sciences.com/tech/comparatifs/meilleur-booster-de-batterie-comparatif",
-    "titre": "Futura : comparatif des boosters de démarrage",
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
     "langue": "fr"
    },
    {
@@ -572,7 +569,7 @@
   ],
   "chiffres": [
    "Le resserrage après 50 km est demandé par les notices.",
-   "Le cric d'origine d'un fourgon pèse environ 4,5 kg et ne sert qu'à changer une roue."
+   "Le cric d'origine ne sert qu'à changer une roue, et seulement aux points de levage prévus (guide Citroën)."
   ],
   "attention": "Ne passez jamais une partie du corps sous un véhicule posé sur un cric. Ne graissez pas les boulons. N'utilisez pas les vérins de stabilisation pour lever la roue.",
   "astuce": "Entraînez-vous une fois chez vous : vous saurez où est la clé, si le cric passe et si les boulons se desserrent.",
@@ -583,8 +580,8 @@
   ],
   "sources": [
    {
-    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
-    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
     "langue": "fr"
    },
    {
@@ -694,8 +691,8 @@
     "langue": "fr"
    },
    {
-    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
-    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
     "langue": "fr"
    },
    {
@@ -832,13 +829,13 @@
    },
    {
     "quoi": "L'indice de charge",
-    "comment": "C'est le nombre après la taille : 110 = 1 060 kg, 112 = 1 120 kg, 118 = 1 320 kg par pneu.",
+    "comment": "C'est le nombre après la taille : 110 = 1 060 kg, 112 = 1 120 kg, 116 = 1 250 kg, 118 = 1 320 kg par pneu.",
     "si": "Multipliez par deux et comparez avec le poids maximum de l'essieu (plaque du constructeur). Plus petit : pneus interdits pour vous."
    },
    {
     "quoi": "La valve",
     "comment": "Regardez si elle est en métal ou en caoutchouc.",
-    "si": "Au-dessus de 4,5 bars, il faut une valve métallique ou prévue pour la haute pression."
+    "si": "Une valve en caoutchouc ordinaire est limitée à 4,5 bars, une valve renforcée à 5,5 bars, une valve en métal va à 6 bars et plus."
    }
   ],
   "etapes": [],
@@ -881,23 +878,23 @@
   ],
   "sources": [
    {
+    "url": "https://www.continental-reifen.de/content/dam/conti-tires-cms/continental/market-content/de/b2b/h%C3%A4ndlerbereich/Conti_Ratgeber_2025_screen_DE.pdf.coredownload.pdf",
+    "titre": "Continental : guide technique officiel des pneus 2025 (charge par essieu et pression, pneus C et CP)",
+    "langue": "de"
+   },
+   {
     "url": "https://www.continental-tires.com/fr/fr/tire-knowledge/les-bons-pneus-pour-camping-car-securite/",
     "titre": "Continental : pneus de camping-car, choix, marquage CP et pression",
     "langue": "fr"
    },
    {
-    "url": "https://www.vroomly.com/blog/indice-de-charge-de-pneu-tout-ce-que-vous-devez-savoir/",
-    "titre": "Vroomly : tableau des indices de charge",
+    "url": "https://www.allopneus.com/guide-pratique/auto/conseils-pneu/indices-charge-vitesse",
+    "titre": "Allopneus : tableau des indices de charge et de vitesse",
     "langue": "fr"
    },
    {
     "url": "https://www.matmut.fr/assurance/camping-car/conseils/regles-obligations-conduite-camping-car",
     "titre": "Matmut : conduite en camping-car, les règles",
-    "langue": "fr"
-   },
-   {
-    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
-    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
     "langue": "fr"
    },
    {
@@ -954,8 +951,9 @@
   "etapes": [
    "Notez la pression de l'étiquette (porte conducteur, trappe à carburant ou notice).",
    "Faites peser chaque essieu, chargé comme en vacances.",
-   "Demandez au fabricant de vos pneus, ou à un spécialiste, la pression pour ce poids. Ajoutez une marge de 0,2 à 0,3 bar, sans dépasser le maximum écrit sur le pneu.",
-   "Règle du calcul : à taille égale, la pression baisse un peu plus vite que la charge. Exemple d'un manufacturier pour du 225/75 R16 C : 4,75 bars pour 2 490 kg sur l'essieu, 3,5 bars pour 1 950 kg.",
+   "Cherchez votre taille dans le tableau officiel de Continental (voyez notre tableau des pressions) ou demandez au fabricant de vos pneus. Ne descendez pas sous l'étiquette sans son accord.",
+   "Exemple officiel, 225/75 R16 CP (indice 116) : 2 220 kg sur l'essieu arrière demandent 4,75 bars, 2 405 kg demandent 5,25 bars, 2 500 kg demandent 5,5 bars.",
+   "Longue route bien chargé : le guide Citroën conseille 0,2 à 0,3 bar de plus que l'étiquette.",
    "En cas de doute, gardez la pression de l'étiquette : trop gonflé est inconfortable, pas assez gonflé est dangereux."
   ],
   "solutions": [
@@ -985,10 +983,10 @@
    }
   ],
   "chiffres": [
-   "Notice Fiat Ducato 2011 : 215/70 R15 CP = 5 bars avant, 5,5 arrière ; 225/75 R16 CP = 5,5 partout ; 225/75 R16 C sur camping-car = 5,2 partout.",
-   "Pneus C d'origine, même notice, 3 300 à 3 500 kg : 4,1 bars avant, 4,5 arrière.",
+   "Notice Hobby (fourgons Ducato aménagés, 2022) : pneus CP = 5,5 bars partout ; pneus C = 5,2 bars partout.",
+   "À poids égal, un pneu CP monté à l'arrière demande environ 0,75 bar de plus qu'à l'avant (tableau Continental).",
    "Un pneu perd 0,1 à 0,3 bar par mois tout seul.",
-   "Avec des pneus neige, + 0,2 bar (notice Fiat)."
+   "Continental conseille un contrôle tous les 14 jours, roue de secours comprise."
   ],
   "attention": "Un pneu trop peu gonflé chauffe et peut éclater. Ne descendez jamais sous la valeur du fabricant pour gagner en confort.",
   "astuce": "Collez les deux valeurs sur le pare-soleil : plus de recherche à la station.",
@@ -996,13 +994,19 @@
    "tyres",
    "f_pneus_gonfle",
    "p_tpms",
+   "peser-essieux",
    "peser-camping-car",
    "pneus-cp"
   ],
   "sources": [
    {
-    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
-    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "url": "https://www.continental-reifen.de/content/dam/conti-tires-cms/continental/market-content/de/b2b/h%C3%A4ndlerbereich/Conti_Ratgeber_2025_screen_DE.pdf.coredownload.pdf",
+    "titre": "Continental : guide technique officiel des pneus 2025 (charge par essieu et pression, pneus C et CP)",
+    "langue": "de"
+   },
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
     "langue": "fr"
    },
    {
@@ -1018,11 +1022,6 @@
    {
     "url": "https://www.promobil.de/weitere-ratgeber/optimaler-reifendruck-sicherheit-und-komfort-im-wohnmobil/",
     "titre": "promobil : la bonne pression des pneus",
-    "langue": "de"
-   },
-   {
-    "url": "https://poesslforum.de/media/kunena/attachments/19643/ReifenluftdruckPossl.pdf",
-    "titre": "Relevé d'un propriétaire d'après le guide technique Continental 2020-2021",
     "langue": "de"
    }
   ],
@@ -1046,7 +1045,7 @@
    "durée de vie pneu",
    "reifenalter"
   ],
-  "reponse": "Cherchez « DOT » sur le flanc : les quatre derniers chiffres donnent la semaine et l'année (2721 = 27e semaine de 2021). Un constructeur de camping-cars demande de changer à 6 ans, le TCS (automobile-club suisse) à 8 ans, Michelin à 10 ans au plus tard, même s'il reste du dessin.",
+  "reponse": "Cherchez « DOT » sur le flanc : les quatre derniers chiffres donnent la semaine et l'année (2721 = 27e semaine de 2021). Un constructeur de camping-cars demande de changer à 6 ans, le TCS (automobile-club suisse) à 8 ans, Continental à 10 ans au plus tard, roue de secours comprise, même s'il reste du dessin.",
   "verifier": [
    {
     "quoi": "La date",
@@ -1120,9 +1119,19 @@
     "langue": "fr"
    },
    {
-    "url": "https://africa.michelin.com/fr/auto/conseil/changer-pneus/combien-dure-un-pneu",
-    "titre": "Michelin : combien dure un pneu",
-    "langue": "fr"
+    "url": "https://www.continental-reifen.de/content/dam/conti-tires-cms/continental/market-content/de/b2b/h%C3%A4ndlerbereich/Conti_Ratgeber_2025_screen_DE.pdf.coredownload.pdf",
+    "titre": "Continental : guide technique officiel des pneus 2025 (charge par essieu et pression, pneus C et CP)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/sicherheitsrisiko-alte-reifen-reisemobil-campingbus/",
+    "titre": "promobil : vieux pneus sur un camping-car, quels risques",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/reifenkauf/reifenalter/",
+    "titre": "ADAC (automobile-club allemand) : âge des pneus",
+    "langue": "de"
    }
   ],
   "confiance": "élevée"
@@ -1143,7 +1152,7 @@
    "30000 km et 8 ans",
    "chaîne ou courroie"
   ],
-  "reponse": "Oui : elle vieillit même à l'arrêt. Une notice Fiat Ducato (moteurs à courroie) la fait changer tous les 5 ans quel que soit le kilométrage, et tous les 4 ans en usage dur. Si elle casse, le moteur est détruit.",
+  "reponse": "Oui : elle vieillit même à l'arrêt. Sur un Ducato à courroie, un grand réseau de garages conseille de la changer tous les 5 ans, même avec peu de kilomètres. Si elle casse, le moteur peut être détruit.",
   "verifier": [
    {
     "quoi": "Courroie ou chaîne ?",
@@ -1181,8 +1190,7 @@
    }
   ],
   "chiffres": [
-   "Notice Fiat Ducato 2011 : 5 ans maximum, 4 ans en conditions rudes (froid, ville, ralenti, poussière).",
-   "Un réseau de garages indique 100 000 à 120 000 km ou 5 ans."
+   "Fiat Ducato, réseau AD : 100 000 à 120 000 km ou 5 ans, à la première limite atteinte."
   ],
   "attention": "Ne démontez rien et ne laissez pas « tendre » une vieille courroie : elle se remplace.",
   "astuce": "À l'achat d'un camping-car d'occasion, une distribution faite récemment avec facture vous évite 600 à 1 000 € de travaux : demandez-la.",
@@ -1191,11 +1199,6 @@
    "choisir-garage"
   ],
   "sources": [
-   {
-    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
-    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
-    "langue": "fr"
-   },
    {
     "url": "https://www.ad.fr/guides/guide-conseil/distribution/courroie-de-distribution-fiat-ducato-quand-la-changer-et-a-quel-prix",
     "titre": "AD : courroie de distribution du Fiat Ducato, quand et à quel prix",
@@ -1270,7 +1273,7 @@
    }
   ],
   "chiffres": [
-   "Notice Fiat (arrêt de plus d'un mois) : + 0,5 bar, frein à main desserré, vitesse engagée, batterie contrôlée tous les 30 jours si elle reste branchée."
+   "Pneus : + 0,5 bar conseillé pour l'arrêt, et pression normale remise avant de repartir."
   ],
   "attention": "Écrivez « pneus à + 0,5 bar » et « frein desserré » sur un papier posé sur le volant.",
   "astuce": "Un tour de 30 km une fois par mois, moteur chaud, vaut mieux que tout : freins, clim, pneus et batterie en profitent.",
@@ -1283,8 +1286,8 @@
   ],
   "sources": [
    {
-    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
-    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
     "langue": "fr"
    },
    {
@@ -1349,8 +1352,8 @@
    {
     "nom": "Pneu CP ou C quatre saisons marqué 3PMSF",
     "pour": "Voyager toute l'année en Europe",
-    "plus": "Un seul jeu",
-    "moins": "Moins fort que l'été par grosse chaleur et que l'hiver dans la grosse neige",
+    "plus": "Un seul jeu, pas de changement deux fois par an",
+    "moins": "Un compromis : moins bon qu'un vrai pneu hiver sur neige",
     "budget": "200 à 225 € pièce en 16 pouces",
     "qui": "atelier"
    },
@@ -1358,8 +1361,8 @@
     "nom": "Pneus hiver sur les quatre roues",
     "pour": "Vivre ou skier en montagne",
     "plus": "La meilleure adhérence",
-    "moins": "Deux montages par an ; peu de modèles CP",
-    "budget": "sur devis",
+    "moins": "Deux changements de roues par an, environ 260 € en Allemagne",
+    "budget": "environ 1 400 € le jeu de roues complet (Allemagne)",
     "qui": "atelier"
    }
   ],
@@ -1398,9 +1401,14 @@
     "langue": "fr"
    },
    {
-    "url": "https://www.tyrepress.com/2025/06/year-round-travel-auto-bild-test-all-season-tyres-on-motorhomes/",
-    "titre": "Tyrepress : essai de pneus toutes saisons sur un véhicule de loisirs chargé",
-    "langue": "en"
+    "url": "https://www.promobil.de/zubehoer/allwetterreifen-fuers-wohnmobil-6-ganzjahresreifen-im-test/",
+    "titre": "promobil : pneus toutes saisons pour camping-car, coûts comparés (2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
+    "langue": "fr"
    }
   ],
   "confiance": "élevée"
@@ -1424,7 +1432,7 @@
    "tire d'un côté",
    "vibre entre 80 et 100"
   ],
-  "reponse": "Le volant tremble au-dessus de 80 à 90 km/h : équilibrage. Le véhicule tire d'un côté ou les pneus s'usent sur un bord : géométrie. Ça tremble seulement en freinant : disques de frein.",
+  "reponse": "Le volant tremble seulement à vitesse élevée : équilibrage. Le véhicule tire d'un côté ou les pneus s'usent sur un bord : géométrie. Ça tremble seulement en freinant : disques de frein.",
   "verifier": [
    {
     "quoi": "La pression des quatre pneus",
@@ -1434,7 +1442,7 @@
    {
     "quoi": "Quand ça vibre",
     "comment": "Notez la vitesse où cela commence.",
-    "si": "Disparaît sous 80 km/h : équilibrage. Présent à basse vitesse : pneu déformé, géométrie ou suspension. Au freinage seulement : disques."
+    "si": "Disparaît à basse vitesse : équilibrage. Présent à basse vitesse : pneu déformé, géométrie ou suspension. Au freinage seulement : disques."
    },
    {
     "quoi": "L'usure des pneus",
@@ -1483,7 +1491,7 @@
    }
   ],
   "chiffres": [
-   "Un défaut d'équilibrage se sent au-dessus de 90 km/h, avec un maximum souvent vers 110 km/h."
+   "Un défaut d'équilibrage se sent surtout à grande vitesse, souvent vers 110 km/h."
   ],
   "attention": "Un volant qui se met à trembler d'un coup : ralentissez, arrêtez-vous, regardez les pneus et les boulons de roue.",
   "astuce": "Faites la géométrie avec le véhicule chargé comme en vacances.",
@@ -1496,13 +1504,13 @@
   ],
   "sources": [
    {
-    "url": "https://www.idgarages.com/fr-fr/prestations/parallelisme/vibrations-du-volant-causes-et-solutions",
-    "titre": "idGarages : vibrations du volant, causes et solutions",
+    "url": "https://www.fiches-auto.fr/articles-auto/savoir-trouver-une-panne/s-274-volant-qui-tremble-.php",
+    "titre": "Fiches-auto : volant qui tremble, les causes",
     "langue": "fr"
    },
    {
-    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
-    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
     "langue": "fr"
    }
   ],
@@ -1586,9 +1594,9 @@
     "langue": "fr"
    },
    {
-    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
-    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
-    "langue": "fr"
+    "url": "https://www.continental-reifen.de/content/dam/conti-tires-cms/continental/market-content/de/b2b/h%C3%A4ndlerbereich/Conti_Ratgeber_2025_screen_DE.pdf.coredownload.pdf",
+    "titre": "Continental : guide technique officiel des pneus 2025 (charge par essieu et pression, pneus C et CP)",
+    "langue": "de"
    },
    {
     "url": "https://www.camping-car-plus.com/equipement-exterieur/exterieur-cabine-cellule/cales-et-stabilisation/",
@@ -1684,18 +1692,23 @@
   ],
   "sources": [
    {
+    "url": "https://www.continental-reifen.de/content/dam/conti-tires-cms/continental/market-content/de/b2b/h%C3%A4ndlerbereich/Conti_Ratgeber_2025_screen_DE.pdf.coredownload.pdf",
+    "titre": "Continental : guide technique officiel des pneus 2025 (charge par essieu et pression, pneus C et CP)",
+    "langue": "de"
+   },
+   {
     "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/pneumatiques-des-caravanes-et-des-camping-cars.php",
     "titre": "TCS : pneus des camping-cars, conseils d'un expert",
     "langue": "fr"
    },
    {
-    "url": "https://africa.michelin.com/fr/auto/conseil/changer-pneus/combien-dure-un-pneu",
-    "titre": "Michelin : combien dure un pneu",
-    "langue": "fr"
+    "url": "https://www.promobil.de/werkstatt/sicherheitsrisiko-alte-reifen-reisemobil-campingbus/",
+    "titre": "promobil : vieux pneus sur un camping-car, quels risques",
+    "langue": "de"
    },
    {
-    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
-    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
     "langue": "fr"
    },
    {
@@ -1747,15 +1760,15 @@
    {
     "quoi": "Le bidon",
     "comment": "Regardez la date et l'endroit où il était rangé.",
-    "si": "Plus d'un an, ou ouvert depuis plus de trois mois, ou resté au soleil : ne l'utilisez pas."
+    "si": "Date passée, ouvert depuis plus de trois mois, ou resté au soleil : ne l'utilisez pas."
    }
   ],
   "etapes": [
    "Véhicule à plat, moteur coupé, gants.",
    "Versez doucement, à la pompe pour voitures ou avec un bidon à bec verseur. Pas à ras bord s'il va geler.",
-   "Mettez plusieurs litres d'un coup : une petite dose ne suffit pas toujours à éteindre le message.",
-   "Refermez, essuyez, mettez le contact quelques instants, puis démarrez.",
-   "Le message peut rester un peu avant de partir."
+   "Versez au moins 5 litres : sur les Ducato, Jumper et Boxer récents, une dose plus petite n'est pas comptée. Au bidon, pas plus de 10 à 13 litres ; à la pompe, arrêtez au premier déclic.",
+   "Refermez, essuyez.",
+   "Si le réservoir était vide : attendez 5 minutes sans ouvrir la porte, mettez le contact, comptez 10 secondes, puis démarrez."
   ],
   "solutions": [
    {
@@ -1792,18 +1805,24 @@
    }
   ],
   "chiffres": [
-   "Gèle vers − 11 °C : le système se réchauffe seul et remarche en 20 minutes environ.",
-   "Se garde entre 0 et 30 °C, environ 12 mois fermé, 2 à 3 mois ouvert.",
-   "En moyenne 2 litres pour 1 000 km."
+   "Gèle vers − 11 °C : le véhicule réchauffe lui-même son réservoir, vous pouvez rouler.",
+   "Se garde au frais (il s'abîme au-dessus de 25 °C), environ un an fermé, 2 à 3 mois ouvert.",
+   "Guide Citroën Jumper 2021 : réservoir de 19 litres, première alerte environ 2 400 km avant le blocage.",
+   "Panne du système lui-même : le moteur ne redémarre plus après 400 km."
   ],
-  "attention": "De l'AdBlue dans le gazole, ou l'inverse : ne démarrez pas, appelez l'assistance. Ne le coupez avec rien.",
-  "astuce": "Avant l'hivernage, laissez de la place dans le réservoir et rangez le bidon à l'abri du gel.",
+  "attention": "De l'AdBlue dans le gazole, ou l'inverse : ne démarrez pas, appelez l'assistance. Ne le coupez jamais avec de l'eau.",
+  "astuce": "Ne gardez pas un bidon ouvert dans le véhicule : le guide Citroën déconseille même de l'y stocker. Achetez-le quand l'alerte arrive, il vous reste de la route.",
   "voir": [
    "p_adblue",
    "p_modedegrade",
    "erreur-carburant"
   ],
   "sources": [
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
+    "langue": "fr"
+   },
    {
     "url": "https://services.totalenergies.fr/faq/q/utilisation-adblue-en-hiver",
     "titre": "TotalEnergies : AdBlue en hiver",
@@ -1865,11 +1884,11 @@
   "etapes": [],
   "solutions": [
    {
-    "nom": "Un trajet de 30 à 40 minutes sur grande route, toutes les deux à trois semaines",
+    "nom": "Rouler à 60 km/h au moins, moteur au-dessus de 2 000 tours, environ 15 minutes, jusqu'à ce que le voyant s'éteigne",
     "pour": "Tous les diesels avec filtre",
-    "plus": "Bon aussi pour la batterie et les freins",
-    "moins": "Un peu de gazole",
-    "budget": "",
+    "plus": "C'est la méthode du guide constructeur",
+    "moins": "Ne coupez pas le moteur avant la fin",
+    "budget": "0 €",
     "qui": "soi-même"
    },
    {
@@ -1898,10 +1917,11 @@
    }
   ],
   "chiffres": [
+   "Guide Citroën : 60 km/h au moins, plus de 2 000 tours par minute, environ 15 minutes.",
    "La suie brûle vers 550 °C : impossible sur 5 km.",
    "Beaucoup de filtres sont pleins de cendres entre 120 000 et 200 000 km."
   ],
-  "attention": "Pendant et après un nettoyage, l'échappement est brûlant : ne vous arrêtez pas sur de l'herbe sèche ou des feuilles.",
+  "attention": "L'échappement devient brûlant : ne vous arrêtez pas sur de l'herbe sèche ou des feuilles.",
   "astuce": "Demandez à la vidange une huile prévue pour filtre à particules : une autre l'encrasse.",
   "voir": [
    "dash",
@@ -1921,8 +1941,8 @@
     "langue": "fr"
    },
    {
-    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
-    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
     "langue": "fr"
    }
   ],
@@ -1945,12 +1965,12 @@
    "mon moteur boit de l'huile",
    "voyant de pression d'huile"
   ],
-  "reponse": "Véhicule à plat, moteur arrêté depuis 5 à 10 minutes : le niveau doit être entre MIN et MAX sur la jauge. Entre les deux traits, il y a environ un litre. N'ajoutez que l'huile dont la norme est écrite dans votre notice.",
+  "reponse": "Véhicule à plat, moteur arrêté depuis 30 minutes : le niveau doit être entre les deux repères de la jauge. En ajouter un peu entre deux vidanges est normal. N'utilisez que l'huile dont la norme est écrite dans votre notice.",
   "verifier": [
    {
     "quoi": "Le niveau",
     "comment": "Sortez la jauge, essuyez-la, replongez-la à fond, ressortez-la.",
-    "si": "Sous MIN : ajoutez un demi-litre, attendez, contrôlez. Au-dessus de MAX : n'ajoutez rien, montrez-le à l'atelier."
+    "si": "Sous le repère bas : ajoutez un peu d'huile, attendez, contrôlez, avant de démarrer. Au-dessus du repère haut : ne démarrez pas, appelez l'atelier."
    },
    {
     "quoi": "Le voyant rouge en forme de burette",
@@ -1960,7 +1980,7 @@
    {
     "quoi": "La date de vidange",
     "comment": "Étiquette sous le capot ou facture.",
-    "si": "Beaucoup de ville : un an. Sinon : deux ans au plus (notice Fiat)."
+    "si": "Date ou kilométrage du plan d'entretien dépassé : à faire avant un long voyage, même si vous avez peu roulé."
    }
   ],
   "etapes": [],
@@ -1983,11 +2003,10 @@
    }
   ],
   "chiffres": [
-   "Entre MIN et MAX : environ 1 litre (notice Fiat).",
-   "Consommation maximale admise : 400 g d'huile pour 1 000 km (notice Fiat).",
-   "Vidange : au plus tard tous les 24 mois, 12 mois si surtout de la ville (notice Fiat)."
+   "Contrôle tous les 5 000 km au plus (guide Citroën), 2 000 km pour TotalEnergies.",
+   "Le filtre à huile se change à chaque vidange."
   ],
-  "attention": "Trop d'huile est aussi dangereux que pas assez. Moteur chaud : risque de brûlure.",
+  "attention": "Trop d'huile est aussi dangereux que pas assez. Aucun additif dans l'huile. Moteur chaud : risque de brûlure.",
   "astuce": "Photographiez l'étiquette de l'huile utilisée à la vidange : vous achèterez la même partout en Europe.",
   "voir": [
    "dash",
@@ -1996,13 +2015,13 @@
   ],
   "sources": [
    {
-    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
-    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
     "langue": "fr"
    },
    {
-    "url": "https://docs.campingcar-infos.com/docs/Hobby/Hobby%202022%20ModeEmploi%20Vans%20Vantana.pdf",
-    "titre": "Mode d'emploi fourgons Hobby Vantana 2022",
+    "url": "https://services.totalenergies.fr/faq/q/verifier-niveau-huile-moteur",
+    "titre": "TotalEnergies : vérifier le niveau d'huile",
     "langue": "fr"
    }
   ],
@@ -2085,8 +2104,8 @@
     "langue": "fr"
    },
    {
-    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
-    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
     "langue": "fr"
    },
    {
@@ -2175,14 +2194,14 @@
   ],
   "sources": [
    {
-    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
-    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
     "langue": "fr"
    },
    {
-    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/COMFORT-MATIC%20de%20Fiat%20Ducato.pdf",
-    "titre": "Notice Fiat : boîte Comfort-Matic du Ducato",
-    "langue": "fr"
+    "url": "https://www.promobil.de/werkstatt/ducato-comfort-matic-leser-berichten-von-teuren-pannen/",
+    "titre": "promobil : boîte Comfort-Matic du Ducato, pannes et bonne utilisation",
+    "langue": "de"
    },
    {
     "url": "https://www.camping-car-plus.com/equipement-exterieur/exterieur-cabine-cellule/cales-et-stabilisation/",
@@ -2255,7 +2274,7 @@
    }
   ],
   "chiffres": [
-   "Grand froid, notice Fiat : 60 % de liquide pour 40 % d'eau déminéralisée."
+   "Guide Citroën : contrôle tous les 5 000 km ou tous les 3 mois ; attendre au moins une heure moteur arrêté avant d'ouvrir."
   ],
   "attention": "N'ouvrez jamais le bouchon moteur chaud : le liquide brûlant jaillit. Aiguille dans le rouge : arrêt, moteur coupé, assistance. Mauvais liquide versé quelque part sous le capot : ne démarrez pas.",
   "astuce": "",
@@ -2267,8 +2286,8 @@
   ],
   "sources": [
    {
-    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
-    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
     "langue": "fr"
    },
    {
@@ -2340,9 +2359,9 @@
    {
     "nom": "Changement du liquide de frein",
     "pour": "Tous les deux ans",
-    "plus": "Un vieux liquide supporte moins la chaleur d'une longue descente",
+    "plus": "Un vieux liquide peut bouillir dans une longue descente, et la pédale ne freine plus",
     "moins": "",
-    "budget": "sur devis",
+    "budget": "60 à 130 € sur une voiture (Allemagne)",
     "qui": "atelier"
    },
    {
@@ -2355,7 +2374,7 @@
    }
   ],
   "chiffres": [
-   "Liquide de frein : tous les 24 mois, quel que soit le kilométrage (notice Fiat).",
+   "Liquide de frein : au plus tard tous les 2 ans, quel que soit le kilométrage (ADAC).",
    "De 100 km/h à l'arrêt : 34,4 m pour une voiture, 46,2 m pour un camping-car de 3,5 t (mesures promobil)."
   ],
   "attention": "Les freins ne se bricolent pas : regardez, écoutez, mais ne démontez rien.",
@@ -2369,19 +2388,19 @@
   ],
   "sources": [
    {
-    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
-    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "url": "https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/wartung-inspektion/bremsfluessigkeit/",
+    "titre": "ADAC : liquide de frein, quand le changer et à quel prix",
+    "langue": "de"
+   },
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
     "langue": "fr"
    },
    {
     "url": "https://www.promobil.de/tipps/bremsweg-vergleich-caravan-gespann-bremsen/",
     "titre": "promobil : distances de freinage comparées",
     "langue": "de"
-   },
-   {
-    "url": "https://www.idgarages.com/fr-fr/prestations/parallelisme/vibrations-du-volant-causes-et-solutions",
-    "titre": "idGarages : vibrations du volant, causes et solutions",
-    "langue": "fr"
    }
   ],
   "confiance": "élevée"
@@ -2404,7 +2423,7 @@
    "à-coups boîte robotisée",
    "rapport non disponible"
   ],
-  "reponse": "En ville et sur le plat, laissez-la faire. En longue descente, passez en manuel et descendez un ou deux rapports pour ne pas user les freins. En montée ou très chargé, utilisez la touche montagne ou UP si vous l'avez.",
+  "reponse": "En ville et sur le plat, laissez-la faire. En longue descente, passez en manuel et descendez un ou deux rapports pour ne pas user les freins. En montée ou très chargé, utilisez la touche montagne si vous l'avez.",
   "verifier": [
    {
     "quoi": "Quelle boîte ?",
@@ -2447,7 +2466,7 @@
    }
   ],
   "chiffres": [
-   "Comfort-Matic Fiat : niveau contrôlé tous les 45 000 km, liquide remplacé tous les 90 000 km ou 2 ans, par le réseau seulement."
+   "Deux propriétaires cités par promobil ont payé 4 300 et 4 900 € de réparation sur une Comfort-Matic, l'un pour un liquide jamais changé."
   ],
   "attention": "Ne descendez jamais au point mort. Panne : dites au dépanneur « boîte automatique » ou « robotisée », le remorquage n'est pas le même.",
   "astuce": "",
@@ -2458,9 +2477,9 @@
   ],
   "sources": [
    {
-    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/COMFORT-MATIC%20de%20Fiat%20Ducato.pdf",
-    "titre": "Notice Fiat : boîte Comfort-Matic du Ducato",
-    "langue": "fr"
+    "url": "https://www.promobil.de/werkstatt/ducato-comfort-matic-leser-berichten-von-teuren-pannen/",
+    "titre": "promobil : boîte Comfort-Matic du Ducato, pannes et bonne utilisation",
+    "langue": "de"
    },
    {
     "url": "https://www.campercontact.com/de/blog/mit-dem-wohnmobil-in-die-berge",
@@ -2468,8 +2487,8 @@
     "langue": "de"
    },
    {
-    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
-    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
     "langue": "fr"
    }
   ],
@@ -2661,8 +2680,8 @@
     "langue": "fr"
    },
    {
-    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
-    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
     "langue": "fr"
    }
   ],
@@ -2839,8 +2858,8 @@
     "langue": "fr"
    },
    {
-    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
-    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
     "langue": "fr"
    }
   ],
@@ -2907,7 +2926,7 @@
    }
   ],
   "chiffres": [
-   "Hauteurs courantes : fourgon 2,25 à 2,60 m, profilé 2,80 à 3 m, intégral plus de 3 m, capucine 3 à 3,20 m."
+   "Hauteurs courantes : fourgon 2,25 à 2,75 m, profilé 2,80 à 3 m, intégral plus de 3 m, capucine 3 à 3,20 m."
   ],
   "attention": "Auvent accroché : ne reculez pas d'un coup, faites descendre quelqu'un, prenez des photos et prévenez la station.",
   "astuce": "",
@@ -3247,5 +3266,1057 @@
    }
   ],
   "confiance": "moyenne"
+ },
+ {
+  "id": "amortisseurs",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Mon camping-car tangue et rebondit : faut-il changer les amortisseurs ?",
+  "mots": [
+   "amortisseurs",
+   "camping-car qui tangue",
+   "ça rebondit",
+   "ça secoue",
+   "amortisseurs usés",
+   "amortisseurs renforcés",
+   "tape dans les trous",
+   "sautille",
+   "tenue de route",
+   "stossdämpfer",
+   "plonge au freinage"
+  ],
+  "reponse": "Souvent oui, vers 100 000 km : on ne s'en rend pas compte, car ils s'usent lentement. Des amortisseurs prévus pour camping-car calment le tangage pour bien moins cher qu'une suspension à air.",
+  "verifier": [
+   {
+    "quoi": "Les kilomètres et la facture",
+    "comment": "Cherchez s'ils ont déjà été changés.",
+    "si": "100 000 à 150 000 km avec ceux d'origine : ils ont perdu une bonne partie de leur effet."
+   },
+   {
+    "quoi": "Les fuites",
+    "comment": "Regardez le tube derrière chaque roue avec une lampe, sans vous glisser dessous.",
+    "si": "Trace d'huile grasse : à changer, par paire."
+   },
+   {
+    "quoi": "Après un ralentisseur",
+    "comment": "Passez doucement.",
+    "si": "Le véhicule rebondit plusieurs fois : usé."
+   },
+   {
+    "quoi": "Les pneus",
+    "comment": "Passez la main sur la bande de roulement.",
+    "si": "Creux réguliers : la roue ne reste plus bien au sol."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Bonne pression des pneus",
+    "pour": "Toujours d'abord",
+    "plus": "Trop gonflé, tout tape",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Amortisseurs neufs, par essieu",
+    "pour": "Usure confirmée",
+    "plus": "Direction plus précise, moins de roulis",
+    "moins": "À faire poser",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Amortisseurs spécial camping-car",
+    "pour": "Véhicule lourd, routes abîmées",
+    "plus": "Plus de confort et de tenue",
+    "moins": "Réservés à certains porteurs",
+    "budget": "395 à 450 € l'arrière, 1 400 € l'avant avec ressorts, pose en plus",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Coussins d'air à l'arrière",
+    "pour": "Arrière bas en plus du tangage",
+    "plus": "Relèvent et stabilisent",
+    "moins": "Ne remplacent pas un amortisseur mort",
+    "budget": "à partir de 510 €, pose en plus",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Usure sensible vers 100 000 km, au plus tard vers 150 000 km (promobil)."
+  ],
+  "attention": "Des amortisseurs usés rendent les écarts brusques dangereux avec un véhicule haut.",
+  "astuce": "",
+  "voir": [
+   "roulis",
+   "coussins-air",
+   "equilibrage-geometrie",
+   "p_balan"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/werkstatt/einbau-bilstein-stossdaempfer-wohnmobile/",
+    "titre": "promobil : amortisseurs neufs, avant et après",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/21245-amortisseurs-koni-fsd-active-pour-camping-car/",
+    "titre": "Camping-car.com : amortisseurs pour camping-car, prix",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/exterieur-cabine-cellule/renforts-de-suspension/",
+    "titre": "Camping-car Plus : prix des renforts de suspension (décembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "roulis",
+  "theme": "porteur",
+  "type": "manque",
+  "titre": "Le camping-car penche dans les virages et flotte sur la route",
+  "mots": [
+   "roulis",
+   "ça penche",
+   "ça balance",
+   "camping-car instable",
+   "ça danse sur la route",
+   "barre stabilisatrice",
+   "barre anti-roulis",
+   "peur dans les ronds-points",
+   "élargisseurs de voie",
+   "flotte à 80",
+   "tangue"
+  ],
+  "reponse": "Commencez par ce qui est gratuit : pneus à la bonne pression, objets lourds en bas et entre les essieux, rien sur le toit, 10 km/h de moins. S'il penche encore : amortisseurs, puis coussins d'air.",
+  "verifier": [
+   {
+    "quoi": "Les pneus arrière",
+    "comment": "Pression à froid, véhicule chargé.",
+    "si": "Trop basse : c'est souvent une grande partie de l'explication."
+   },
+   {
+    "quoi": "Où est le poids",
+    "comment": "Listez ce qui est au-dessus de votre taille : placards, toit, lit de capucine.",
+    "si": "Tout ce qui est lourd doit redescendre."
+   },
+   {
+    "quoi": "Les amortisseurs",
+    "comment": "Plus de 100 000 km ?",
+    "si": "Faites-les contrôler avant d'acheter autre chose."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Ranger plus bas et mettre la bonne pression",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Amortisseurs spécial camping-car",
+    "pour": "Balancement qui dure après le virage",
+    "plus": "Le véhicule se calme plus vite",
+    "moins": "",
+    "budget": "395 à 1 850 €, pose en plus",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Coussins d'air arrière",
+    "pour": "Charge lourde à l'arrière, vent de côté",
+    "plus": "Moins de roulis, meilleure ligne droite",
+    "moins": "Pression à suivre",
+    "budget": "510 à 1 270 € le kit, pose en plus",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Élargisseurs de voie",
+    "pour": "Roues très rentrées sous la carrosserie",
+    "plus": "Assise un peu plus large",
+    "moins": "Effet surtout théorique d'après un spécialiste ; papiers d'homologation à demander avant",
+    "budget": "150 à 200 € la paire",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Barre anti-roulis renforcée",
+    "pour": "Fourgon ou capucine qui penche beaucoup",
+    "plus": "Agit directement sur le roulis",
+    "moins": "Un peu plus ferme sur les trous",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Un balancement qui apparaît d'un coup n'est pas normal : arrêtez-vous et regardez pneus et suspension.",
+  "astuce": "",
+  "voir": [
+   "amortisseurs",
+   "coussins-air",
+   "camion-aspire",
+   "vent",
+   "charger-camping-car"
+  ],
+  "sources": [
+   {
+    "url": "https://www.franssen-loisirs.fr/media/dunlop_ltraevcm.pdf",
+    "titre": "Notice Dunlop : coussins d'air pour camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/distanzscheiben-wohnmobil-optimieren-fahrstabilitaet/",
+    "titre": "promobil : élargisseurs de voie, pour et contre",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/einbau-bilstein-stossdaempfer-wohnmobile/",
+    "titre": "promobil : amortisseurs neufs, avant et après",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/21245-amortisseurs-koni-fsd-active-pour-camping-car/",
+    "titre": "Camping-car.com : amortisseurs pour camping-car, prix",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/exterieur-cabine-cellule/renforts-de-suspension/",
+    "titre": "Camping-car Plus : prix des renforts de suspension (décembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "essieu-arriere-surcharge",
+  "theme": "porteur",
+  "type": "manque",
+  "titre": "Mon essieu arrière est trop chargé alors que le poids total est bon",
+  "mots": [
+   "essieu arrière surchargé",
+   "trop lourd derrière",
+   "soute trop chargée",
+   "porte-moto surcharge",
+   "arrière trop bas",
+   "garage arrière poids",
+   "combien de kilos dans la soute",
+   "charge essieu",
+   "3500 kg mais essieu dépassé",
+   "achslast"
+  ],
+  "reponse": "C'est très courant, et c'est interdit même si le total est bon. Tout ce qui est derrière l'essieu arrière pèse plus que son poids, car cela fait bascule. Avancez les objets lourds entre les deux essieux.",
+  "verifier": [
+   {
+    "quoi": "Les deux maximums",
+    "comment": "Lisez la plaque du constructeur : ligne 1 = avant, ligne 2 = arrière.",
+    "si": "Notez-les : ce sont vos vraies limites."
+   },
+   {
+    "quoi": "Le poids réel de chaque essieu",
+    "comment": "Balance : d'abord l'avant seul, puis le véhicule entier. La différence, c'est l'arrière.",
+    "si": "Arrière au-dessus : déplacez ou enlevez avant de repartir."
+   },
+   {
+    "quoi": "Le bras de levier",
+    "comment": "Mesurez la distance entre l'essieu avant et l'objet, et entre les deux essieux.",
+    "si": "Poids sur l'arrière = poids de l'objet × distance depuis l'essieu avant ÷ distance entre les essieux."
+   }
+  ],
+  "etapes": [
+   "Videz les eaux usées et les toilettes avant de rouler.",
+   "Avancez boissons, outils et cales entre les essieux.",
+   "Vélos électriques : enlevez les batteries et rangez-les devant.",
+   "Repesez, et notez les deux chiffres."
+  ],
+  "solutions": [
+   {
+    "nom": "Déplacer la charge vers l'avant",
+    "pour": "Tous",
+    "plus": "Gratuit et immédiat",
+    "moins": "Demande de réorganiser les coffres",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Laisser le plus lourd à la maison",
+    "pour": "Marge faible",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Remorque pour scooter ou vélos lourds",
+    "pour": "Garage arrière trop plein",
+    "plus": "Libère l'essieu",
+    "moins": "Longueur, stationnement, permis à vérifier",
+    "budget": "sur devis",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Augmentation officielle de la charge de l'essieu",
+    "pour": "Dépassement que rien ne règle",
+    "plus": "En règle",
+    "moins": "Dossier, contrôle et parfois pneus ou ressorts",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Exemple : 100 kg placés 1 m derrière l'essieu arrière, essieux distants de 3,50 m : + 129 kg à l'arrière, − 29 kg à l'avant.",
+   "Amende en France : comptée par tranche de 300 kg de dépassement sur un essieu, en plus de celle du poids total."
+  ],
+  "attention": "Un essieu arrière trop chargé fatigue les pneus jusqu'à l'éclatement et allège l'avant : la direction et la traction s'en vont.",
+  "astuce": "",
+  "voir": [
+   "peser-essieux",
+   "charger-camping-car",
+   "essieu-avant-leger",
+   "surcharge-amende",
+   "augmenter-ptac",
+   "p_poids"
+  ],
+  "sources": [
+   {
+    "url": "https://www.pincamp.de/magazin/ratgeber/wohnmobil/wohnmobil-richtig-beladen",
+    "titre": "Pincamp (ADAC) : bien charger son camping-car, calcul par essieu",
+    "langue": "de"
+   },
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/surcharge-du-camping-car-ou-de-la-caravane.php",
+    "titre": "TCS : surcharge du camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.adac.de/fahrzeugwelt/magazin/reise-freizeit/gewicht-wohnmobil-tipps/",
+    "titre": "ADAC : poids du camping-car, conseils et amendes",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "essieu-avant-leger",
+  "theme": "porteur",
+  "type": "manque",
+  "titre": "L'avant est trop léger : mes roues patinent et la direction flotte",
+  "mots": [
+   "avant trop léger",
+   "roues avant qui patinent",
+   "patine en côte",
+   "traction avant camping-car",
+   "direction légère",
+   "ça patine au démarrage",
+   "patine sur l'herbe mouillée",
+   "traction ou propulsion"
+  ],
+  "reponse": "Trop de poids derrière l'essieu arrière soulève l'avant, où se trouvent souvent les roues motrices. Avancez la charge : c'est gratuit et cela change tout dans l'herbe mouillée, en côte et sur la neige.",
+  "verifier": [
+   {
+    "quoi": "Le poids de l'essieu avant",
+    "comment": "Avancez les roues avant seules sur la balance.",
+    "si": "Bien en dessous du maximum alors que l'arrière est au maximum : la charge est mal placée."
+   },
+   {
+    "quoi": "Vos pneus avant",
+    "comment": "Dessin et date.",
+    "si": "Moins de 4 mm l'hiver, ou très vieux : ils patinent même bien chargés."
+   },
+   {
+    "quoi": "L'aide au départ",
+    "comment": "Cherchez une touche T+ ou un dessin de voiture qui glisse.",
+    "si": "T+ (Fiat) : à activer à l'arrêt pour partir sur l'herbe ou la neige ; elle ne sert que sous 30 km/h."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Avancer la charge",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Plaques de désenlisement",
+    "pour": "Départ d'un pré ou d'une plage",
+    "plus": "Léger et réutilisable",
+    "moins": "",
+    "budget": "12 à 30 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Chaussettes ou chaînes sur les roues motrices",
+    "pour": "Neige, boue",
+    "plus": "Efficace tout de suite",
+    "moins": "Place dans la roue à vérifier",
+    "budget": "31 à 169 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Pneus quatre saisons ou hiver marqués 3PMSF",
+    "pour": "Herbe, pluie froide, neige",
+    "plus": "Meilleure traction",
+    "moins": "",
+    "budget": "200 à 225 € pièce en 16 pouces",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "100 kg placés 1 m derrière l'essieu arrière enlèvent environ 29 kg à l'avant (essieux distants de 3,50 m)."
+  ],
+  "attention": "Un avant léger, c'est aussi un véhicule qui tourne mal sous la pluie : ralentissez avant les virages.",
+  "astuce": "",
+  "voir": [
+   "essieu-arriere-surcharge",
+   "x_patine",
+   "boue",
+   "neige-conduite"
+  ],
+  "sources": [
+   {
+    "url": "https://www.pincamp.de/magazin/ratgeber/wohnmobil/wohnmobil-richtig-beladen",
+    "titre": "Pincamp (ADAC) : bien charger son camping-car, calcul par essieu",
+    "langue": "de"
+   },
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/sicher-fahren-winter-wind-wetter-wohnmobil/",
+    "titre": "promobil : conduire un camping-car l'hiver et par mauvais temps",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/exterieur-cabine-cellule/cales-et-stabilisation/",
+    "titre": "Camping-car Plus : prix des cales et plaques (décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/exterieur-cabine-cellule/chaines-neige/",
+    "titre": "Camping-car Plus : prix des chaînes et chaussettes (décembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "peser-essieux",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Comment peser mon camping-car essieu par essieu ?",
+  "mots": [
+   "balance publique",
+   "pont bascule",
+   "peser chaque essieu",
+   "où se peser",
+   "pesée déchetterie",
+   "ticket de pesée",
+   "pèse roue",
+   "marge de poids",
+   "wohnmobil wiegen"
+  ],
+  "reponse": "Il faut deux mesures : l'essieu avant seul, puis tout le véhicule. La différence donne l'arrière. Faites-le chargé comme pour partir : passagers, eau, gaz, gazole, vélos. Gardez ensuite une marge de 50 à 100 kg.",
+  "verifier": [
+   {
+    "quoi": "Où aller",
+    "comment": "Coopérative agricole, déchetterie avec pont, carrière.",
+    "si": "Il n'existe pas de liste toute faite : téléphonez avant pour l'heure, le prix et l'accès des particuliers."
+   },
+   {
+    "quoi": "Vos limites",
+    "comment": "Plaque du constructeur : poids total, maximum de l'essieu 1, maximum de l'essieu 2.",
+    "si": "Comparez les trois chiffres, pas seulement le total."
+   }
+  ],
+  "etapes": [
+   "Faites les pleins et chargez tout, passagers à bord.",
+   "Avancez l'essieu avant seul sur la balance. Notez.",
+   "Avancez le véhicule entier. Notez.",
+   "Si la place le permet, pesez aussi l'arrière seul : avant + arrière doit donner le total.",
+   "Écrivez le résultat dans le carnet, avec la liste de ce qui était à bord.",
+   "Recommencez quand vous ajoutez un gros équipement."
+  ],
+  "solutions": [
+   {
+    "nom": "Pont-bascule",
+    "pour": "Une fois par an",
+    "plus": "Précis, avec ticket",
+    "moins": "Il faut se déplacer",
+    "budget": "à demander sur place",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Balance de roue portable",
+    "pour": "Ceux qui chargent toujours au maximum",
+    "plus": "À la maison, quand on veut",
+    "moins": "Sol bien plat, une roue à la fois, erreur possible",
+    "budget": "sur devis",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "En Suisse, 3 % sont retirés pour l'erreur de mesure : le TCS rappelle que ce n'est pas une charge en plus.",
+   "Le poids « en ordre de marche » de la carte grise comprend un conducteur de 75 kg et 90 % du gazole, pas vos affaires."
+  ],
+  "attention": "La limite d'essieu se contrôle aussi : un total sous 3,5 t ne suffit pas.",
+  "astuce": "",
+  "voir": [
+   "peser-camping-car",
+   "p_poids",
+   "charger-camping-car",
+   "essieu-arriere-surcharge",
+   "surcharge-amende"
+  ],
+  "sources": [
+   {
+    "url": "https://www.pays-de-la-loire.developpement-durable.gouv.fr/IMG/pdf/document_04-2_bulletin-de-pesee.pdf",
+    "titre": "DREAL Pays de la Loire : où et comment peser essieu par essieu",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.pincamp.de/magazin/ratgeber/wohnmobil/wohnmobil-richtig-beladen",
+    "titre": "Pincamp (ADAC) : bien charger son camping-car, calcul par essieu",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/surcharge-du-camping-car-ou-de-la-caravane.php",
+    "titre": "TCS : surcharge du camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/economiser-du-poids-camping-car.php",
+    "titre": "TCS : charger son camping-car et réduire le poids",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "charger-camping-car",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Où ranger le lourd et le léger dans le camping-car ?",
+  "mots": [
+   "bien charger",
+   "répartir le poids",
+   "ranger le camping-car",
+   "où mettre les objets lourds",
+   "soute lourde",
+   "placards hauts",
+   "équilibrer gauche droite",
+   "arrimer la soute",
+   "beladung"
+  ],
+  "reponse": "Le lourd en bas, entre les deux essieux, et autant à gauche qu'à droite. Le moyen dans les meubles bas. Le léger seulement en haut. Et tout doit tenir : en cas de choc, une boîte de conserve devient un projectile.",
+  "verifier": [
+   {
+    "quoi": "L'équilibre gauche et droite",
+    "comment": "Sur sol plat, mesurez la hauteur des deux passages de roue arrière.",
+    "si": "Écart net : déplacez du poids."
+   },
+   {
+    "quoi": "Le coffre arrière",
+    "comment": "Lisez l'étiquette ou la notice : il a son propre maximum.",
+    "si": "Ce maximum ne garantit pas que l'essieu suit : pesez."
+   },
+   {
+    "quoi": "Les fixations",
+    "comment": "Tirez fort sur chaque objet de la soute.",
+    "si": "Ça bouge : sangle ou tapis antidérapant."
+   }
+  ],
+  "etapes": [
+   "Au plancher et entre les essieux : boissons, conserves, outils, cales.",
+   "Dans les meubles bas : casseroles, vaisselle, appareils.",
+   "En haut : vêtements, serviettes, paquets légers.",
+   "Dans la soute : le lourd contre la cloison avant, attaché aux rails.",
+   "Accessibles en dernier : gilets, triangle, câbles, gants, cales."
+  ],
+  "solutions": [
+   {
+    "nom": "Refaire le rangement une fois, tranquillement",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Sangles et anneaux de soute",
+    "pour": "Scooter, vélos, caisses",
+    "plus": "Rien ne part en virage",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Tapis antidérapant et séparateurs",
+    "pour": "Tiroirs et placards",
+    "plus": "Moins de bruit et de casse",
+    "moins": "",
+    "budget": "quelques euros",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Dans un essai de freinage de promobil, c'est la charge placée en hauteur qui a donné le plus mauvais résultat."
+  ],
+  "attention": "Pas d'objets lourds dans le lit de capucine ni sur le toit en roulant.",
+  "astuce": "Collez dans la soute un petit plan avec le poids de chaque caisse : le prochain départ ira deux fois plus vite.",
+  "voir": [
+   "alleger-camping-car",
+   "objets-qui-bougent",
+   "peser-essieux",
+   "essieu-arriere-surcharge"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/economiser-du-poids-camping-car.php",
+    "titre": "TCS : charger son camping-car et réduire le poids",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.pincamp.de/magazin/ratgeber/wohnmobil/wohnmobil-richtig-beladen",
+    "titre": "Pincamp (ADAC) : bien charger son camping-car, calcul par essieu",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/sicherheitsreport-bremsweg/",
+    "titre": "promobil : freinage et chargement",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/les-10-principales-erreurs-de-d-butants-chez-les-conducteurs-de-camping-car.php",
+    "titre": "TCS : 10 erreurs de débutants",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "alleger-camping-car",
+  "theme": "porteur",
+  "type": "manque",
+  "titre": "Je suis trop lourd : que laisser à la maison ?",
+  "mots": [
+   "trop lourd",
+   "surpoids",
+   "gagner du poids",
+   "alléger",
+   "perdre 100 kg",
+   "que faut-il emporter",
+   "charge utile dépassée",
+   "voyager léger",
+   "dépasse 3,5 tonnes à quatre",
+   "kilos en trop"
+  ],
+  "reponse": "Commencez par l'eau : rouler avec 20 litres au lieu de 120 fait gagner 100 kg d'un coup, gratuitement. Ensuite la deuxième bouteille de gaz, la roue de secours, les réserves de nourriture et les livres.",
+  "verifier": [
+   {
+    "quoi": "Ce que vous n'avez pas utilisé",
+    "comment": "Au retour d'un voyage, posez de côté tout ce qui n'a pas servi.",
+    "si": "Ces affaires restent à la maison, sauf sécurité et outils."
+   },
+   {
+    "quoi": "Le vrai poids",
+    "comment": "Pesez une caisse remplie sur un pèse-personne.",
+    "si": "Une caisse de boissons : environ 20 kg. Une caisse de provisions : environ 15 kg."
+   }
+  ],
+  "etapes": [
+   "Eau propre : 20 à 40 litres pour rouler, le plein à l'arrivée.",
+   "Eaux usées et cassette vides avant chaque départ.",
+   "Une seule bouteille de gaz si le chauffage ne sert pas.",
+   "Courses sur place plutôt que trois semaines de réserves.",
+   "Un seul jeu de draps par lit, vaisselle légère, liseuse."
+  ],
+  "solutions": [
+   {
+    "nom": "Rouler avec peu d'eau",
+    "pour": "Tous",
+    "plus": "Jusqu'à 100 kg",
+    "moins": "Remplir à l'arrivée",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Une seule bouteille de gaz",
+    "pour": "L'été",
+    "plus": "Environ 22 à 30 kg",
+    "moins": "Plus de réserve",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Kit anticrevaison à la place de la roue de secours",
+    "pour": "Voyages en Europe",
+    "plus": "Environ 30 kg",
+    "moins": "Moins sûr loin de tout",
+    "budget": "100 à 160 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Bouteilles de gaz légères",
+    "pour": "Deux bouteilles d'acier",
+    "plus": "Environ 22 kg pour deux en aluminium",
+    "moins": "Échange difficile dans certains pays",
+    "budget": "sur devis",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Batterie au lithium, avec booster et chargeur adaptés",
+    "pour": "Batterie au plomb à remplacer",
+    "plus": "Environ 12 kg, plus de courant utile",
+    "moins": "Prix ; pose par un professionnel",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "1 litre d'eau = 1 kg. Roue de secours : 30 kg. Store : 30 kg. Antenne satellite : 28 kg. Télévision et support : 13 kg.",
+   "Vêtements : environ 8 kg par adulte. Deux vélos ordinaires : 40 kg."
+  ],
+  "attention": "N'enlevez jamais : gilets, triangle, extincteur, trousse de secours, outils de roue.",
+  "astuce": "",
+  "voir": [
+   "peser-essieux",
+   "eau-en-roulant",
+   "charger-camping-car",
+   "augmenter-ptac",
+   "p_poids"
+  ],
+  "sources": [
+   {
+    "url": "https://images.ace.de/dokumente/reise/infografik-womo-zuladung-mit-qa.pdf",
+    "titre": "ACE (automobile-club) : ce que pèsent les bagages et les options",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/economiser-du-poids-camping-car.php",
+    "titre": "TCS : charger son camping-car et réduire le poids",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.adac.de/fahrzeugwelt/magazin/reise-freizeit/gewicht-wohnmobil-tipps/",
+    "titre": "ADAC : poids du camping-car, conseils et amendes",
+    "langue": "de"
+   },
+   {
+    "url": "https://camperstyle.de/zuladung-wohnmobil/",
+    "titre": "Camperstyle : charge utile, ce que pèsent les affaires",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-en-roulant",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Faut-il rouler avec le réservoir d'eau plein ou vide ?",
+  "mots": [
+   "rouler réservoir plein",
+   "eau en roulant",
+   "vider l'eau avant de partir",
+   "réservoir à moitié",
+   "position route 20 litres",
+   "robinet de trop plein",
+   "eaux usées en roulant",
+   "fahrstellung"
+  ],
+  "reponse": "Roulez avec peu : 20 à 40 litres pour les arrêts, puis le plein à l'arrivée. Rouler plein n'est pas interdit tant que ni le total ni un essieu ne dépasse la plaque. Les eaux usées et la cassette se vident toujours avant le départ.",
+  "verifier": [
+   {
+    "quoi": "Votre marge",
+    "comment": "Poids mesuré, réservoir vide.",
+    "si": "Marge plus grande que la contenance du réservoir : vous pouvez rouler plein. Sinon, non."
+   },
+   {
+    "quoi": "La place du réservoir",
+    "comment": "Entre les essieux ou à l'arrière ?",
+    "si": "À l'arrière : l'eau charge l'essieu qui l'est souvent déjà trop."
+   },
+   {
+    "quoi": "Le robinet « position route »",
+    "comment": "Certains réservoirs se vident seuls jusqu'à environ 20 litres.",
+    "si": "Le constructeur a calculé la charge permise avec cette petite quantité, pas avec le plein."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Remplir à l'arrivée",
+    "pour": "Tous",
+    "plus": "Gratuit, moins de gazole",
+    "moins": "Trouver un point d'eau",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Bidons ou poche souple de 10 à 20 litres",
+    "pour": "Point d'eau loin du véhicule",
+    "plus": "On remplit sans déplacer le camping-car",
+    "moins": "À porter",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "100 litres d'eau = 100 kg, plus qu'un passager."
+  ],
+  "attention": "L'hiver, ne roulez pas avec de l'eau si la cellule n'est pas chauffée.",
+  "astuce": "",
+  "voir": [
+   "eau-poids",
+   "alleger-camping-car",
+   "peser-essieux",
+   "x_gelcabine",
+   "eau-rouler-froid"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/werkstatt/fahrstellung-reduzierte-wassermenge-im-wohnmobil-halber-tank-hilft-dem-gesamtgewicht/",
+    "titre": "promobil : que veut dire « position route » du réservoir ?",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/economiser-du-poids-camping-car.php",
+    "titre": "TCS : charger son camping-car et réduire le poids",
+    "langue": "fr"
+   },
+   {
+    "url": "https://images.ace.de/dokumente/reise/infografik-womo-zuladung-mit-qa.pdf",
+    "titre": "ACE (automobile-club) : ce que pèsent les bagages et les options",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "bruit-cabine",
+  "theme": "porteur",
+  "type": "manque",
+  "titre": "Trop de bruit en cabine : comment rouler plus au calme ?",
+  "mots": [
+   "bruit en cabine",
+   "insonoriser",
+   "isolation phonique",
+   "on s'entend pas",
+   "bruit moteur ducato",
+   "bruit de roulement",
+   "bruit d'air portière",
+   "isoler le plancher",
+   "alubutyl",
+   "trop bruyant sur autoroute"
+  ],
+  "reponse": "Les trois gains : rouler à 100 km/h au lieu de 120, faire taire ce qui vibre dans la cellule, puis isoler les portes de la cabine. Un bruit nouveau n'est pas un problème d'isolation : cherchez la panne.",
+  "verifier": [
+   {
+    "quoi": "D'où vient le bruit ?",
+    "comment": "Laissez le volant à quelqu'un et promenez l'oreille : portes, passages de roue, lanterneaux, placards.",
+    "si": "Sifflement : air. Grondement : pneus. Bourdonnement qui suit le moteur : moteur. Cliquetis : placards."
+   },
+   {
+    "quoi": "Les joints de porte",
+    "comment": "Fermez la porte sur une feuille de papier et tirez.",
+    "si": "Elle glisse sans résistance : joint ou réglage de porte."
+   },
+   {
+    "quoi": "Un bruit apparu d'un coup",
+    "comment": "Change-t-il en virage, au freinage ou avec la vitesse ?",
+    "si": "Oui : atelier avant d'isoler quoi que ce soit."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Rouler 10 à 20 km/h moins vite",
+    "pour": "Autoroute",
+    "plus": "Gratuit, moins de gazole",
+    "moins": "Trajet un peu plus long",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Tapis antidérapant et cales de placard",
+    "pour": "Cliquetis de la cellule",
+    "plus": "Effet immédiat",
+    "moins": "",
+    "budget": "quelques euros",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Kit isolant pour les deux portes de cabine",
+    "pour": "Fourgon, profilé, capucine",
+    "plus": "Nettement mieux sur autoroute et sous la pluie",
+    "moins": "Garnitures fragiles : comptez 1 h 30 à 2 h par porte",
+    "budget": "environ 50 € le kit, 300 à 400 € de pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Isolant phonique de plancher ou de capot",
+    "pour": "Moteur bruyant",
+    "plus": "Agit sur le bruit du moteur",
+    "moins": "Matière résistante au feu près du moteur",
+    "budget": "17 à 48 € le morceau, 349 € une coque de capot",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Rien contre l'échappement, la courroie ou les entrées d'air. Pas de bouchons d'oreilles au volant.",
+  "astuce": "",
+  "voir": [
+   "bruit-nouveau",
+   "p_bruits",
+   "p_sifflement",
+   "objets-qui-bougent"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/ratgeber/akustikdaemmung-wohnmobil-optimieren/",
+    "titre": "promobil : isoler les portes de cabine contre le bruit",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/isolation-hivernage/isolation-thermique-phonique/",
+    "titre": "Camping-car Plus : prix des isolants (décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/kraftstoffsparend-fahren-spritpreise/",
+    "titre": "promobil : rouler en dépensant moins, mesures",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "siege-confort",
+  "theme": "porteur",
+  "type": "manque",
+  "titre": "J'ai mal au dos au volant : que changer sur mon siège ?",
+  "mots": [
+   "mal au dos",
+   "siège inconfortable",
+   "siège trop haut",
+   "siège ducato",
+   "coussin de siège",
+   "jambes qui pendent",
+   "siège pivotant trop haut",
+   "mal aux fesses",
+   "confort conduite",
+   "lombaires",
+   "mal après la route"
+  ],
+  "reponse": "Réglez avant d'acheter : fesses au fond, cuisses posées jusque près du genou, pieds bien à plat. Si vos pieds pendent, le siège est trop haut pour vous. Un coussin adapté coûte bien moins cher qu'un siège neuf.",
+  "verifier": [
+   {
+    "quoi": "La hauteur",
+    "comment": "Pieds à plat, moteur coupé.",
+    "si": "Talons en l'air : base plus basse."
+   },
+   {
+    "quoi": "La profondeur",
+    "comment": "Il reste deux ou trois doigts entre le siège et le creux du genou.",
+    "si": "Beaucoup plus de vide : assise trop courte, un coussin d'assise aide."
+   },
+   {
+    "quoi": "Le dossier",
+    "comment": "Glissez la main dans le creux des reins.",
+    "si": "Grand vide : il manque un soutien lombaire."
+   },
+   {
+    "quoi": "Les pédales et le volant",
+    "comment": "Pédale enfoncée à fond, jambe encore un peu pliée ; bras un peu pliés.",
+    "si": "Bras ou jambe tendus : avancez le siège."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Réglage complet, moteur coupé, puis pause toutes les deux heures",
+    "pour": "Tous",
+    "plus": "Gratuit et souvent suffisant",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Coussin lombaire ou d'assise pour siège de fourgon",
+    "pour": "Mal de reins, assise courte",
+    "plus": "S'enlève et change de véhicule",
+    "moins": "À bien fixer pour qu'il ne glisse pas",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Base de siège abaissée",
+    "pour": "Pieds qui pendent, tête près du toit",
+    "plus": "Environ 6 cm gagnés sur un Ducato",
+    "moins": "Impossible si un appareil est dessous ; à faire poser",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Base pivotante homologuée",
+    "pour": "Utiliser le siège au salon",
+    "plus": "Gagne une place assise",
+    "moins": "Vérifiez la hauteur obtenue",
+    "budget": "145 à 285 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Siège de confort réglable en inclinaison et en longueur d'assise",
+    "pour": "Longs voyages, dos fragile",
+    "plus": "La vraie solution",
+    "moins": "Prix ; ceinture et papiers à respecter",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne touchez pas aux fixations, aux ceintures ni aux fils jaunes sous le siège (coussins gonflables) : atelier.",
+  "astuce": "",
+  "voir": [
+   "p_siege",
+   "fatigue",
+   "premiers-kilometres"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/wohnmobil-ergonomie-sitz-und-schlafkomfort-verbessern/",
+    "titre": "promobil : bien s'asseoir dans un camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/technikratgeber/sitzkomfort-im-wohnmobil-optimieren/",
+    "titre": "Fritz Berger : améliorer les sièges de cabine",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/wohnmobil-fahren-lernen-tipps-7-dumme-fahrfehler-camping-anfaenger/",
+    "titre": "promobil : 7 erreurs de conduite de débutants",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-interieur/equipement-cabine-cellule/embases-pivotantes/",
+    "titre": "Camping-car Plus : prix des bases pivotantes (décembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
  }
 ]

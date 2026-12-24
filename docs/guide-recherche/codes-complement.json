@@ -1,0 +1,582 @@
+[
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Liquide de freins insuffisant / frein à main serré",
+  "aliases": [
+   "voyant frein rouge",
+   "point d’exclamation dans un rond rouge",
+   "liquide de frein bas",
+   "frein à main"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Soit le frein à main est serré, soit le liquide de freins est passé sous le minimum, peut-être à cause d’une fuite.",
+  "steps": [
+   "Vérifiez que le frein à main est bien desserré jusqu’en bas.",
+   "S’il est desserré et que le voyant reste allumé, arrêtez-vous tout de suite dans un endroit sûr.",
+   "Faites remorquer : ne repartez pas pour « finir l’étape »."
+  ],
+  "workshop": "Recherche de la fuite et contrôle du circuit de freins par le réseau Fiat.",
+  "safety": "Freins : ne démontez rien et n’essayez pas de rouler jusqu’au garage avec ce voyant.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=173"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Anomalie airbag",
+  "aliases": [
+   "voyant airbag rouge",
+   "coussin gonflable"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Les airbags ou les ceintures à tension automatique ont une panne : ils peuvent ne pas se déclencher lors d’un choc ou, plus rarement, se déclencher sans raison.",
+  "steps": [
+   "Au contact, ce voyant s’allume quelques secondes puis s’éteint : c’est normal.",
+   "S’il reste allumé, ou s’il ne s’allume pas du tout au contact, prenez rendez-vous sans attendre."
+  ],
+  "workshop": "Lecture du défaut et réparation du système par le réseau Fiat.",
+  "safety": "Ne débranchez rien sous les sièges ni derrière le volant.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=174"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Moteur trop chaud (liquide de refroidissement)",
+  "aliases": [
+   "surchauffe moteur",
+   "voyant thermomètre rouge",
+   "température excessive"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Le moteur est en surchauffe.",
+  "steps": [
+   "En conduite normale : arrêtez-vous et coupez le moteur.",
+   "En côte, chargé ou avec une remorque : ralentissez ; si le voyant reste allumé, arrêtez-vous et laissez le moteur tourner 2 à 3 minutes légèrement accéléré, puis coupez-le.",
+   "Laissez refroidir complètement, puis regardez le niveau dans le bocal : il doit être entre MIN et MAX.",
+   "S’il est bas, ouvrez le bouchon lentement, complétez, et regardez s’il y a une fuite sous le véhicule.",
+   "Si le voyant se rallume au démarrage suivant, faites remorquer."
+  ],
+  "workshop": "Recherche de la fuite ou de la panne de refroidissement.",
+  "safety": "N’ouvrez jamais le bouchon moteur chaud : le liquide brûlant peut jaillir.",
+  "product": "Liquide de refroidissement conforme à la notice du véhicule",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=174"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Charge de la batterie insuffisante",
+  "aliases": [
+   "voyant batterie rouge",
+   "alternateur",
+   "batterie moteur ne charge pas"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "La batterie du moteur n’est plus rechargée par le moteur (alternateur).",
+  "steps": [
+   "Au ralenti, le voyant peut mettre un court instant à s’éteindre après le démarrage : c’est normal.",
+   "S’il reste allumé, éteignez ce qui consomme et allez au garage le plus proche sans couper le moteur."
+  ],
+  "workshop": "Contrôle de l’alternateur, de sa courroie et de la batterie par le réseau Fiat.",
+  "safety": "",
+  "product": "Démarreur portable 12 V (booster de démarrage)",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=175"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Pression d’huile moteur insuffisante (voyant fixe)",
+  "aliases": [
+   "voyant huile rouge",
+   "burette rouge fixe"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "L’huile n’a plus assez de pression : le moteur peut casser très vite.",
+  "steps": [
+   "Coupez le moteur tout de suite, dès que vous êtes en sécurité.",
+   "Ne le redémarrez pas, même si le niveau d’huile paraît bon.",
+   "Appelez l’assistance pour un remorquage."
+  ],
+  "workshop": "Contrôle de la pression d’huile par le réseau Fiat.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=175"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Huile moteur dégradée (voyant clignotant)",
+  "aliases": [
+   "voyant huile qui clignote",
+   "burette rouge clignotante",
+   "vidange à faire"
+  ],
+  "couleur": "rouge clignotant",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "L’huile est usée et doit être changée. Ce n’est pas une panne, et ce n’est pas un manque d’huile (moteurs Multijet avec filtre à particules).",
+  "steps": [
+   "N’ajoutez surtout pas d’huile : cela ne règle rien.",
+   "Faites faire la vidange dès que possible, au plus tard 500 km après le premier allumage.",
+   "Si vous attendez, le moteur se limite à 3 000 tours par minute, puis à 1 500.",
+   "Pour que l’huile dure : évitez de couper le moteur pendant le nettoyage du filtre à particules."
+  ],
+  "workshop": "Vidange avec l’huile demandée par Fiat et remise à zéro du voyant.",
+  "safety": "",
+  "product": "Huile moteur de la norme indiquée dans la notice du véhicule",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=175"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Portes ou compartiment arrière mal fermés",
+  "aliases": [
+   "voyant porte ouverte",
+   "portes arrière"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous et fermez les portes",
+  "meaning": "Une porte de la cabine, la porte latérale ou une porte arrière n’est pas bien fermée. Un bip sonne si vous roulez.",
+  "steps": [
+   "Arrêtez-vous, puis ouvrez et refermez franchement chaque porte.",
+   "Regardez si une sangle, un tapis ou un joint gêne la fermeture."
+  ],
+  "workshop": "Réglage de la serrure ou contrôle du contact de porte si le voyant reste allumé.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=176"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Ceintures de sécurité non bouclées",
+  "aliases": [
+   "voyant ceinture",
+   "bip ceinture"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : bouclez d’abord les ceintures",
+  "meaning": "La ceinture du conducteur n’est pas bien bouclée (voyant fixe), ou une ceinture avant ne l’est pas en roulant (voyant qui clignote et bip).",
+  "steps": [
+   "Bouclez les ceintures avant jusqu’au clic."
+  ],
+  "workshop": "Contrôle de la boucle si le bip continue avec les ceintures bouclées.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=176"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Anomalie EBD (voyant frein rouge et ABS orange ensemble)",
+  "aliases": [
+   "EBD",
+   "voyant frein et ABS allumés",
+   "répartition de freinage"
+  ],
+  "couleur": "rouge + orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le système qui répartit le freinage entre l’avant et l’arrière est en panne : les roues arrière peuvent se bloquer trop tôt et le véhicule déraper.",
+  "steps": [
+   "Vérifiez d’abord que le frein à main est desserré.",
+   "Roulez doucement, laissez de grandes distances et freinez en douceur.",
+   "Allez tout de suite au garage le plus proche."
+  ],
+  "workshop": "Lecture du défaut de l’ABS et réparation par le réseau Fiat.",
+  "safety": "Freins : ne démontez rien.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=176"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Anomalie du système d’injection (voyant moteur)",
+  "aliases": [
+   "voyant moteur orange",
+   "moteur jaune",
+   "EOBD"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "L’alimentation du moteur en gazole a un défaut : moins de puissance, consommation plus forte, conduite moins souple.",
+  "steps": [
+   "Vous pouvez rouler, sans forcer le moteur et sans vitesse élevée.",
+   "Prenez rendez-vous rapidement, même si le voyant finit par s’éteindre."
+  ],
+  "workshop": "Lecture du défaut à la valise et réparation.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=177"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Airbag passager désactivé",
+  "aliases": [
+   "voyant airbag passager",
+   "airbag passager off"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "L’airbag du passager avant est coupé. C’est normal si vous l’avez coupé exprès ; si le voyant clignote, il signale une panne des airbags.",
+  "steps": [
+   "Si un adulte voyage devant, réactivez l’airbag passager avec le menu du tableau de bord.",
+   "Si le voyant clignote au-delà de 4 secondes après le contact, faites contrôler le système tout de suite."
+  ],
+  "workshop": "Lecture du défaut des airbags si le voyant clignote.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=177"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Anomalie du système ABS",
+  "aliases": [
+   "voyant ABS orange"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "L’antiblocage des roues ne marche plus. Le freinage normal reste bon, mais les roues peuvent se bloquer si vous freinez fort.",
+  "steps": [
+   "Roulez prudemment et gardez de grandes distances, surtout sous la pluie.",
+   "Allez au garage rapidement."
+  ],
+  "workshop": "Contrôle des capteurs de roue et du bloc ABS.",
+  "safety": "Freins : ne démontez rien.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=177"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Réserve de carburant",
+  "aliases": [
+   "voyant pompe à essence",
+   "réserve gazole"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "Il reste environ 10 à 12 litres de gazole (10 litres avec le petit réservoir de 60 litres). Si le voyant clignote, c’est la jauge qui est en panne.",
+  "steps": [
+   "Faites le plein sans attendre.",
+   "Si le voyant clignote, ne vous fiez plus à la jauge : comptez les kilomètres et faites-la contrôler."
+  ],
+  "workshop": "Contrôle de la jauge si le voyant clignote.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=178"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Préchauffage des bougies",
+  "aliases": [
+   "voyant ressort",
+   "voyant tortillon orange",
+   "bougies de préchauffage"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "Fixe au contact : les bougies chauffent avant le démarrage, c’est normal. Clignotant : le préchauffage est en panne.",
+  "steps": [
+   "Mettez le contact, attendez que le voyant s’éteigne, puis démarrez aussitôt.",
+   "S’il clignote, prenez rendez-vous vite : par temps froid, le moteur risque de ne plus démarrer."
+  ],
+  "workshop": "Contrôle des bougies et de leur commande.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=178"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Présence d’eau dans le filtre à gazole",
+  "aliases": [
+   "eau dans le gazole",
+   "voyant filtre à gazole"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Il y a de l’eau dans le filtre à gazole. Elle peut abîmer gravement l’injection et faire ratatouiller le moteur.",
+  "steps": [
+   "Le voyant s’allume juste après un plein ? Coupez le moteur tout de suite et appelez l’assistance : il y a peut-être de l’eau dans le réservoir. Gardez le ticket.",
+   "Sinon, allez au garage au plus vite pour faire purger le filtre."
+  ],
+  "workshop": "Purge ou remplacement du filtre à gazole, contrôle du réservoir.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=178"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Anomalie de la protection Fiat CODE",
+  "aliases": [
+   "antidémarrage",
+   "voyant clé",
+   "clé non reconnue"
+  ],
+  "couleur": "orange",
+  "rouler": "oui, si le moteur tourne",
+  "meaning": "L’antidémarrage a un souci : clé mal reconnue, ou tentative de vol pendant que l’alarme était en marche (le voyant s’éteint alors après 10 secondes).",
+  "steps": [
+   "Coupez le contact, puis remettez-le.",
+   "Essayez avec le double de la clé.",
+   "S’il clignote moteur en marche, le véhicule n’est plus protégé contre le démarrage : faites enregistrer toutes les clés."
+  ],
+  "workshop": "Mémorisation des clés ou réparation de l’antidémarrage par le réseau Fiat.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=179"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Anomalie des feux extérieurs",
+  "aliases": [
+   "voyant ampoule",
+   "ampoule grillée"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Un feu ne marche plus : position, stop, antibrouillard arrière, clignotant ou recul.",
+  "steps": [
+   "Allumez les feux et faites le tour du véhicule ; demandez à quelqu’un d’appuyer sur le frein.",
+   "Remplacez l’ampoule grillée par le même modèle.",
+   "Si l’ampoule est bonne, regardez le fusible de ce feu."
+  ],
+  "workshop": "Contrôle du câblage si l’ampoule et le fusible sont bons.",
+  "safety": "",
+  "product": "Coffret d’ampoules et de fusibles pour le véhicule",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=179"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Anomalie générique (point d’exclamation)",
+  "aliases": [
+   "voyant triangle orange",
+   "anomalie générique",
+   "signalisation d’anomalie"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Un défaut sans voyant à lui : capteur de pression d’huile, coupure de gazole après un choc, capteur de pluie, radar de recul ou feux de jour.",
+  "steps": [
+   "Lisez le message sur l’écran : il dit de quoi il s’agit.",
+   "Après un choc ou un gros nid-de-poule, le gazole peut avoir été coupé : si vous sentez ou voyez du gazole, ne redémarrez pas.",
+   "Sans message clair, prenez rendez-vous rapidement : le capteur d’huile est peut-être en cause."
+  ],
+  "workshop": "Lecture du défaut et réparation du capteur en cause.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=179"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Nettoyage du filtre à particules en cours (DPF)",
+  "aliases": [
+   "DPF",
+   "FAP",
+   "filtre à particules",
+   "régénération"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "Le filtre à particules se nettoie en roulant. Ce n’est pas une panne et cela ne demande pas de garage.",
+  "steps": [
+   "Continuez de rouler jusqu’à ce que le voyant s’éteigne : environ 15 minutes.",
+   "L’idéal : autour de 60 km/h, moteur au-dessus de 2 000 tours par minute, dans le respect des limites.",
+   "Évitez de couper le moteur avant la fin : à force, l’huile s’abîme.",
+   "N’essayez pas de terminer le nettoyage à l’arrêt."
+  ],
+  "workshop": "Si le voyant revient sans cesse ou ne s’éteint plus, faites contrôler le filtre.",
+  "safety": "",
+  "product": "Additif de nettoyage pour filtre à particules diesel, si vous faites surtout de petits trajets",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=180"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Antidérapage ESP / ASR ou aide en côte",
+  "aliases": [
+   "ESP",
+   "ASR",
+   "Traction Plus",
+   "Hill Holder",
+   "voyant voiture qui glisse"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Clignotant en roulant : l’ESP vous aide à tenir la route, c’est normal. Fixe : l’antidérapage ou l’aide au démarrage en côte est en panne.",
+  "steps": [
+   "S’il clignote, ralentissez : la route glisse.",
+   "S’il reste fixe, conduisez en douceur et prenez rendez-vous.",
+   "En côte, gardez le pied sur le frein puis servez-vous du frein à main : l’aide peut ne plus marcher."
+  ],
+  "workshop": "Lecture du défaut ESP par le réseau Fiat.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=181"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Usure des plaquettes de frein",
+  "aliases": [
+   "plaquettes usées",
+   "voyant plaquettes"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Les plaquettes de frein avant sont usées.",
+  "steps": [
+   "Faites-les remplacer dès que possible.",
+   "En attendant, gardez de grandes distances et évitez les longues descentes chargé."
+  ],
+  "workshop": "Remplacement des plaquettes et contrôle des disques.",
+  "safety": "Freins : ce travail se fait au garage.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=181"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Anomalie de la direction assistée",
+  "aliases": [
+   "voyant volant rouge",
+   "direction dure"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "La direction n’est plus assistée : le volant devient beaucoup plus dur à tourner, surtout à petite vitesse.",
+  "steps": [
+   "Si le voyant revient, conduisez lentement et tenez fermement le volant à deux mains, jusqu’au garage le plus proche.",
+   "Si vous n’avez pas la force de tourner le volant, ne roulez pas : appelez l’assistance."
+  ],
+  "workshop": "Contrôle de l’assistance de direction par le réseau Fiat.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=182"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Anomalie de la boîte automatique",
+  "aliases": [
+   "boîte robotisée",
+   "Comfort-Matic",
+   "huile de boîte trop chaude"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Clignotant : la boîte automatique a une panne. Fixe : l’huile de la boîte est trop chaude.",
+  "steps": [
+   "Voyant fixe : arrêtez-vous et laissez refroidir la boîte.",
+   "Voyant clignotant : roulez en douceur et allez au garage le plus proche."
+  ],
+  "workshop": "Lecture du défaut de la boîte par le réseau Fiat.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=183"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Anomalie des suspensions à réglage automatique",
+  "aliases": [
+   "suspension pneumatique",
+   "suspension à air"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "La suspension qui règle toute seule la hauteur du véhicule a un problème.",
+  "steps": [
+   "Regardez si le véhicule penche ou s’il est anormalement bas.",
+   "S’il est droit, roulez doucement jusqu’au garage ; s’il touche presque les roues, ne roulez pas."
+  ],
+  "workshop": "Contrôle du compresseur et des coussins d’air.",
+  "safety": "Ne mettez jamais la main ni la tête dans le passage de roue : le véhicule peut monter ou descendre tout seul.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=182"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 Euro 5 (notice Fiat de mai 2013)",
+  "kind": "porteur",
+  "code": "Verglas possible (température qui clignote)",
+  "aliases": [
+   "flocon",
+   "température extérieure clignote",
+   "3 °C"
+  ],
+  "couleur": "affichage qui clignote",
+  "rouler": "oui, en ralentissant",
+  "meaning": "Il fait 3 °C ou moins dehors : la route peut être verglacée. Ce n’est pas une panne.",
+  "steps": [
+   "Ralentissez, augmentez les distances et évitez les gestes brusques.",
+   "Méfiez-vous des ponts et des zones à l’ombre.",
+   "Contrôlez l’état et le type de vos pneus avant une région froide."
+  ],
+  "workshop": "Aucun passage à l’atelier nécessaire.",
+  "safety": "",
+  "product": "Chaînes à neige à la taille de vos pneus, pour les régions froides",
+  "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=183"
+ }
+]

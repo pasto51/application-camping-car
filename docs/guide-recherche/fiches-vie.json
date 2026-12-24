@@ -1030,7 +1030,7 @@
   "attention": "Videz l’eau de lavage dans le réservoir d’eaux grises, jamais au sol.",
   "astuce": "",
   "voir": [
-   "linge-mouille",
+   "secher-linge",
    "eau-machine-a-laver",
    "p_eau",
    "eau-combien-par-jour",
@@ -1051,7 +1051,7 @@
   "confiance": "élevée"
  },
  {
-  "id": "linge-mouille",
+  "id": "secher-linge",
   "theme": "vie",
   "type": "savoir-faire",
   "titre": "Où faire sécher le linge et les affaires mouillées ?",
@@ -1128,7 +1128,6 @@
   "astuce": "",
   "voir": [
    "laver-linge",
-   "secher-linge",
    "p_buee",
    "p_humide",
    "p_tapis"
@@ -3723,7 +3722,7 @@
   "attention": "Alerte pluie ou orage : quittez les bords de rivière et les fonds de vallée sans attendre.",
   "astuce": "",
   "voir": [
-   "linge-mouille",
+   "secher-linge",
    "p_buee",
    "p_humide",
    "enlise",
@@ -8869,7 +8868,7 @@
   "voir": [
    "p_froid",
    "hiver-a-bord",
-   "linge-mouille",
+   "secher-linge",
    "gelure",
    "yeux-neige"
   ],
@@ -8891,5 +8890,2029 @@
    }
   ],
   "confiance": "moyenne"
+ },
+ {
+  "id": "senior-confort",
+  "theme": "famille",
+  "type": "manque",
+  "titre": "Avec l’âge, monter, dormir et vider devient difficile",
+  "mots": [
+   "senior camping-car",
+   "vieillir en camping-car",
+   "marche trop haute",
+   "mal aux genoux camping-car",
+   "monter dans le lit difficile",
+   "cassette trop lourde",
+   "perte d’équilibre camping-car",
+   "accessoires retraités",
+   "arthrose camping-car"
+  ],
+  "reponse": "Réglez dans l’ordre : la marche d’entrée, la lumière la nuit, la douche, puis le port de la cassette et du gaz. Pour moins de 200 €, on gagne souvent plusieurs années de voyage.",
+  "verifier": [
+   {
+    "quoi": "La marche d’entrée",
+    "comment": "Montez dix fois de suite, un sac à la main.",
+    "si": "Vous tirez sur la porte ou le genou fait mal : marchepied plus large et poignée."
+   },
+   {
+    "quoi": "La nuit",
+    "comment": "Faites le trajet lit–toilettes sans allumer.",
+    "si": "Vous cherchez le mur : lumière au sol."
+   },
+   {
+    "quoi": "La cassette",
+    "comment": "Pesez-la pleine : environ 20 kg.",
+    "si": "Trop lourde : videz-la à moitié, plus souvent, avec un chariot."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Marchepied large et stable",
+    "pour": "Tous",
+    "plus": "Aide immédiate",
+    "moins": "À rentrer avant de rouler",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Lumière automatique au sol",
+    "pour": "Tous",
+    "plus": "Peu cher",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Tapis de douche antidérapant et poignée à ventouse",
+    "pour": "Douche lisse",
+    "plus": "Sans percer",
+    "moins": "La ventouse se contrôle avant chaque appui",
+    "budget": "environ 13 € et 30 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Surmatelas",
+    "pour": "Lit dur, douleurs au réveil",
+    "plus": "",
+    "moins": "Hauteur du lit",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Marche électrique plus basse, barre d’entrée fixée",
+    "pour": "Genoux ou hanches fragiles",
+    "plus": "Confort durable",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Réservoir de gaz fixe",
+    "pour": "Bouteilles trop lourdes",
+    "plus": "Plus de port",
+    "moins": "Prix, pose par un professionnel",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "step",
+   "p_marche",
+   "p_cassette",
+   "enjamber-conjoint",
+   "accident-domestique",
+   "arreter-camping-car",
+   "senior-conduire"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/zubehoer/15-zubehoerteile-fuer-rentnerinnen-rentner-komfortabel-sicher/",
+    "titre": "Accessoires utiles aux retraités",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/guter-schlaf-im-wohnmobil-erfahrungen-und-tipps/",
+    "titre": "Bien dormir en camping-car : conseils de lecteurs",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "senior-conduire",
+  "theme": "famille",
+  "type": "vie",
+  "titre": "Jusqu’à quel âge peut-on conduire un camping-car ?",
+  "mots": [
+   "conduire à 75 ans camping-car",
+   "âge limite camping-car",
+   "visite médicale permis senior",
+   "vue de nuit",
+   "permis à vie fini",
+   "permis poids lourd après 60 ans",
+   "arrêter de conduire",
+   "réflexes moins bons",
+   "auto-évaluation permis"
+  ],
+  "reponse": "En France, il n’y a pas d’âge limite avec le permis B, et pas de visite médicale obligatoire aujourd’hui. La nouvelle règle européenne en prévoit une, mais le gouvernement a annoncé en octobre 2026 qu’il préfère une auto-évaluation, à mettre en place d’ici fin novembre 2029.",
+  "verifier": [
+   {
+    "quoi": "La vue",
+    "comment": "Contrôle chez l’ophtalmologue, une fois par an.",
+    "si": "Gêné par les phares ou les panneaux lus trop tard : ne roulez plus de nuit, faites corriger."
+   },
+   {
+    "quoi": "Les petits signes",
+    "comment": "Rayures nouvelles, sorties manquées, peur des insertions, proches inquiets ?",
+    "si": "Deux signes ou plus : faites un trajet d’essai avec un moniteur."
+   },
+   {
+    "quoi": "Vos médicaments",
+    "comment": "Regardez le dessin de voiture sur les boîtes.",
+    "si": "Orange ou rouge : parlez-en au médecin."
+   },
+   {
+    "quoi": "Au-dessus de 3,5 t",
+    "comment": "Regardez la date de votre visite médicale de permis C1 ou C.",
+    "si": "Dépassée : vous ne pouvez plus conduire le véhicule, même en bonne forme."
+   }
+  ],
+  "etapes": [
+   "Roulez de jour, hors des heures de pointe, deux heures au plus.",
+   "Pause toutes les heures et demie.",
+   "Faites un trajet d’essai avec un moniteur, pour le plaisir de savoir.",
+   "Prévoyez qui conduit si vous ne pouvez plus."
+  ],
+  "solutions": [
+   {
+    "nom": "Stage de remise à niveau pour seniors",
+    "pour": "Tous",
+    "plus": "Souvent gratuit chez certains assureurs, une demi-journée",
+    "moins": "Peu de dates",
+    "budget": "souvent gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Caméra de recul, capteurs, rétroviseur d’angle mort",
+    "pour": "Cou raide",
+    "plus": "Moins de torsion",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Véhicule plus court, boîte automatique",
+    "pour": "Fatigue de conduite",
+    "plus": "On continue plus longtemps",
+    "moins": "Prix",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "permis-c1-visite-medicale",
+   "validite-permis",
+   "medicaments-conduite",
+   "peur-de-conduire",
+   "arreter-camping-car",
+   "conducteur-malade"
+  ],
+  "sources": [
+   {
+    "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE17202",
+    "titre": "Permis : réponse du ministère de l’Intérieur (octobre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18566",
+    "titre": "Réforme européenne du permis de conduire",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.matmut.fr/assurance/auto/service/stage-conduite-seniors-matmut",
+    "titre": "Stage gratuit « Code et conduite » pour assurés",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/rueckmeldefahrten-erhoehen-fahrsicherheit-mit-dem-wohmobil/",
+    "titre": "Seniors : trajet d’essai avec un moniteur",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "handicap-vehicule",
+  "theme": "famille",
+  "type": "projet",
+  "titre": "Quel camping-car avec un fauteuil roulant ou une mobilité réduite ?",
+  "mots": [
+   "camping-car handicapé",
+   "PMR",
+   "fauteuil roulant camping-car",
+   "lève-personne",
+   "douche PMR",
+   "rampe camping-car",
+   "élévateur fauteuil",
+   "monter les marches",
+   "camping-car adapté",
+   "conduire au volant handicap"
+  ],
+  "reponse": "Commencez par louer un modèle adapté une semaine : c’est le seul moyen de vérifier l’entrée, la douche et le lit. Un véhicule adapté se construit chez un spécialiste, et l’aide se demande avant l’achat.",
+  "verifier": [
+   {
+    "quoi": "L’entrée",
+    "comment": "Mesurez largeur du fauteuil, hauteur du plancher, poids fauteuil + personne.",
+    "si": "Le poids décide : une plateforme supporte par exemple jusqu’à 200 kg, vérifiez le vôtre."
+   },
+   {
+    "quoi": "Le passage",
+    "comment": "Allée, porte de la salle d’eau, demi-tour devant le lit.",
+    "si": "Vérifiez avec le fauteuil réel, pas sur un plan."
+   },
+   {
+    "quoi": "Les transferts",
+    "comment": "Hauteur du lit, des toilettes et du siège, comparée au fauteuil.",
+    "si": "Écart important : il faut un lève-personne ou un siège pivotant."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Rampe pliante ou marchepied et barre d’appui",
+    "pour": "Marche difficile, fauteuil léger",
+    "plus": "Le moins cher",
+    "moins": "Pente raide, aide nécessaire",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Plateforme élévatrice",
+    "pour": "Fauteuil électrique",
+    "plus": "Entrée sans effort",
+    "moins": "Poids, électricité, entretien",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Siège pivotant, commandes au volant, boîte automatique",
+    "pour": "Conducteur ou passager à mobilité réduite",
+    "plus": "Autonomie",
+    "moins": "Permis à faire adapter",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Camping-car construit pour le handicap",
+    "pour": "Usage régulier",
+    "plus": "Douche et lit pensés pour",
+    "moins": "Prix, délai, poids",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "handicap-aides",
+   "handicap-stationnement",
+   "handicap-camping",
+   "permis-c1",
+   "charge-utile-achat"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/pmr-et-accessibilite-au-camping-car",
+    "titre": "Camping-car et mobilité réduite",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.pincamp.de/magazin/ratgeber/wohnmobil-camper-van/behindertengerechte-wohnmobile-tipps-zum-barrierefreien-campingurlaub",
+    "titre": "Camping-cars adaptés au handicap",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.caravanclub.co.uk/advice-and-training/technical-advice/disabilities-and-special-requirements/",
+    "titre": "Voyager avec un handicap (Caravan Club)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/31176-handicap-et-voyage-pourquoi-maxime-nuellas-a-investi-dans-un-camping-car-pmr/",
+    "titre": "Un voyageur paraplégique et son camping-car adapté",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "handicap-aides",
+  "theme": "famille",
+  "type": "admin",
+  "titre": "Handicap : quelles aides pour adapter un camping-car ?",
+  "mots": [
+   "PCH véhicule",
+   "aide MDPH camping-car",
+   "aménagement véhicule handicap aide",
+   "financement camping-car handicapé",
+   "prestation de compensation",
+   "permis adapté handicap",
+   "aides véhicule adapté"
+  ],
+  "reponse": "La prestation de compensation du handicap (PCH) peut payer l’adaptation du véhicule, pas le véhicule lui-même : jusqu’à 10 000 € sur dix ans. Déposez le dossier avant de signer un devis ou une commande.",
+  "verifier": [
+   {
+    "quoi": "Conducteur ou passager ?",
+    "comment": "Les deux peuvent être aidés, avec des conditions différentes.",
+    "si": "Conducteur : le permis doit porter la mention du poste adapté."
+   }
+  ],
+  "etapes": [
+   "Demandez un dossier à la maison départementale des personnes handicapées (MDPH).",
+   "Faites faire deux devis d’adaptation.",
+   "Si vous conduisez : faites inscrire l’aménagement sur le permis.",
+   "Attendez la décision avant les travaux.",
+   "Gardez factures et preuves de paiement.",
+   "Demandez aussi à la caisse de retraite, à la mutuelle et aux associations."
+  ],
+  "solutions": [
+   {
+    "nom": "Location d’un véhicule adapté",
+    "pour": "En attendant la décision",
+    "plus": "Essai réel",
+    "moins": "Peu de modèles",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Adaptation du véhicule : 100 % jusqu’à 1 500 €, puis 75 %, dans la limite de 10 000 € pour dix ans."
+  ],
+  "attention": "Travaux commencés avant l’accord : l’aide peut être refusée.",
+  "astuce": "",
+  "voir": [
+   "handicap-vehicule",
+   "handicap-stationnement",
+   "financement"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14202",
+    "titre": "Prestation de compensation du handicap (PCH)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/pmr-et-accessibilite-au-camping-car",
+    "titre": "Camping-car et mobilité réduite",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "handicap-stationnement",
+  "theme": "famille",
+  "type": "admin",
+  "titre": "Carte de stationnement handicapé : est-elle valable en camping-car et en Europe ?",
+  "mots": [
+   "carte handicapé camping-car",
+   "CMI stationnement",
+   "place PMR camping-car",
+   "carte européenne de stationnement",
+   "stationner handicapé étranger",
+   "carte mobilité inclusion",
+   "place handicapé trop petite",
+   "macaron GIG GIC"
+  ],
+  "reponse": "Oui : elle est attachée à la personne, pas au véhicule. En France, le stationnement est gratuit et sans limite de durée sur les places publiques, sauf si la commune fixe une durée, d’au moins 12 heures. Elle est reconnue dans l’Union européenne, avec les règles de chaque pays.",
+  "verifier": [
+   {
+    "quoi": "La carte",
+    "comment": "Regardez le modèle et la date.",
+    "si": "Ancienne carte européenne bleue : valable au plus tard jusqu’au 31 décembre 2026. Demandez la nouvelle maintenant, comptez environ quatre mois."
+   },
+   {
+    "quoi": "La taille de la place",
+    "comment": "Votre camping-car dépasse-t-il sur la chaussée ou le trottoir ?",
+    "si": "La carte ne le permet pas : cherchez une place plus longue."
+   }
+  ],
+  "etapes": [
+   "Faites la demande à la MDPH.",
+   "Posez la carte visible derrière le pare-brise, recto lisible.",
+   "À l’étranger : imprimez la notice européenne dans la langue du pays.",
+   "Regardez les règles locales : zones, durée, inscription dans certaines villes."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Une nouvelle carte européenne commune est prévue pour 2028."
+  ],
+  "attention": "La carte ne sert que si la personne concernée est dans le véhicule, à l’aller ou au retour.",
+  "astuce": "",
+  "voir": [
+   "handicap-vehicule",
+   "stationner-rue",
+   "critair-zfe",
+   "handicap-camping"
+  ],
+  "sources": [
+   {
+    "url": "https://www.monparcourshandicap.gouv.fr/actualite/voyager-en-europe-avec-une-cmi-stationnement-et-couverture-sante",
+    "titre": "Voyager en Europe avec une CMI stationnement",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.monparcourshandicap.gouv.fr/glossaire/carte-europeenne-de-stationnement",
+    "titre": "Carte européenne de stationnement",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "handicap-camping",
+  "theme": "famille",
+  "type": "savoir-faire",
+  "titre": "Trouver un camping ou une aire vraiment accessible",
+  "mots": [
+   "camping PMR",
+   "aire accessible fauteuil",
+   "sanitaires handicapés camping",
+   "accessibilité camping-car",
+   "camping avec fauteuil roulant",
+   "plage accessible fauteuil",
+   "handicap et vacances camping"
+  ],
+  "reponse": "Ne vous fiez pas au logo : téléphonez et posez quatre questions précises (sol, sanitaires, distance, pente), puis demandez des photos. Réservez l’emplacement, pas seulement une nuit.",
+  "verifier": [],
+  "etapes": [
+   "Le sol de l’emplacement est-il dur et plat ?",
+   "Largeur de la porte des sanitaires, siège de douche, barres : peut-on m’envoyer une photo ?",
+   "Combien de mètres entre l’emplacement et les sanitaires, avec quelle pente ?",
+   "L’accueil, le magasin et la plage sont-ils accessibles ?",
+   "Demandez l’emplacement le plus proche et faites-le confirmer par écrit."
+  ],
+  "solutions": [
+   {
+    "nom": "Plaques de roulage ou tapis dur devant la porte",
+    "pour": "Herbe, gravier",
+    "plus": "Le fauteuil ne s’enfonce plus",
+    "moins": "Encombrant",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Sanitaires adaptés à bord",
+    "pour": "Voyages fréquents",
+    "plus": "Indépendance",
+    "moins": "Place, prix",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "handicap-vehicule",
+   "handicap-stationnement",
+   "camping-reservation"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/pmr-et-accessibilite-au-camping-car",
+    "titre": "Camping-car et mobilité réduite",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/31176-handicap-et-voyage-pourquoi-maxime-nuellas-a-investi-dans-un-camping-car-pmr/",
+    "titre": "Un voyageur paraplégique et son camping-car adapté",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "autisme-voyage",
+  "theme": "famille",
+  "type": "savoir-faire",
+  "titre": "Voyager avec un enfant ou un adulte autiste",
+  "mots": [
+   "autisme camping-car",
+   "enfant autiste voyage",
+   "TSA vacances",
+   "trouble autistique camping-car",
+   "enfant qui ne supporte pas le changement",
+   "surcharge sensorielle",
+   "crise en voyage",
+   "TDAH voyage"
+  ],
+  "reponse": "Le camping-car a un avantage : sa chambre voyage avec lui. Montrez tout avant (photos, plan de la journée), gardez les mêmes objets et les mêmes heures, et prévoyez peu de choses par jour.",
+  "verifier": [
+   {
+    "quoi": "Les signes de fatigue",
+    "comment": "Il se bouche les oreilles, tourne, se tait ?",
+    "si": "Temps calme tout de suite, à l’intérieur."
+   }
+  ],
+  "etapes": [
+   "Avant : une nuit dans le camping-car devant la maison, puis un week-end près de chez vous.",
+   "Montrez des photos de chaque étape et du trajet.",
+   "Affichez le programme du jour, avec un seul imprévu possible.",
+   "Un coin à lui, avec casque, lumière douce et objets connus.",
+   "Prévenez l’accueil du camping, demandez une place calme.",
+   "Prévoyez toujours une sortie : on peut partir quand on veut."
+  ],
+  "solutions": [
+   {
+    "nom": "Casque antibruit",
+    "pour": "Bruits, foule",
+    "plus": "Immédiat",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Alarme ou loquet de porte en hauteur",
+    "pour": "Enfant qui sort seul",
+    "plus": "Rassure la nuit",
+    "moins": "La porte doit rester facile à ouvrir en cas de feu",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Médaille ou bracelet avec votre téléphone",
+    "pour": "Risque de fugue",
+    "plus": "Aide à le ramener",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "siege-auto",
+   "occuper-enfants",
+   "chercher-ou-dormir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.autism.org.uk/advice-and-guidance/going-out-leisure-and-travel/going-on-holiday-tips-for-autistic-people-and-families",
+    "titre": "Vacances et autisme : conseils",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "memoire-voyage",
+  "theme": "famille",
+  "type": "vie",
+  "titre": "Mon conjoint perd la mémoire : peut-on encore voyager ?",
+  "mots": [
+   "Alzheimer camping-car",
+   "perte de mémoire voyage",
+   "démence camping-car",
+   "conjoint désorienté",
+   "il se lève la nuit",
+   "fugue personne âgée",
+   "aidant en voyage",
+   "Alzheimer vacances"
+  ],
+  "reponse": "Au début de la maladie, souvent oui, avec des étapes connues, des journées simples et un deuxième adulte. La personne malade ne conduit plus sans avis du médecin.",
+  "verifier": [
+   {
+    "quoi": "Il ou elle se lève, sort, cherche « la maison » ?",
+    "comment": "Notez l’heure et la fréquence.",
+    "si": "Toutes les nuits : raccourcissez le voyage et parlez-en au médecin."
+   }
+  ],
+  "etapes": [
+   "Demandez l’avis du médecin, sur le voyage et sur la conduite.",
+   "Revenez dans des lieux déjà connus.",
+   "Mêmes heures, mêmes gestes, une seule sortie par jour.",
+   "La nuit : lumière des toilettes allumée, chaussures rangées, clé cachée.",
+   "Un papier avec nom, téléphone et lieu du jour dans sa poche.",
+   "Prévoyez du repos pour vous, l’aidant."
+  ],
+  "solutions": [
+   {
+    "nom": "Bracelet avec téléphone, ou traceur",
+    "pour": "Risque de se perdre",
+    "plus": "Rassure",
+    "moins": "À recharger, à expliquer",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Alarme d’ouverture de porte",
+    "pour": "Sorties la nuit",
+    "plus": "Vous réveille",
+    "moins": "La porte doit rester ouvrable en cas de feu",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Voyage à deux véhicules avec des proches",
+    "pour": "Aidant fatigué",
+    "plus": "Relais",
+    "moins": "Organisation",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Coupez gaz et plaque la nuit, et ne laissez pas la personne seule dans le véhicule.",
+  "astuce": "",
+  "voir": [
+   "senior-conduire",
+   "conducteur-malade",
+   "rouler-a-plusieurs",
+   "arreter-camping-car"
+  ],
+  "sources": [
+   {
+    "url": "https://www.dementia.org.au/resources/travelling-with-dementia",
+    "titre": "Voyager avec une maladie de la mémoire",
+    "langue": "en"
+   },
+   {
+    "url": "https://ansm.sante.fr/dossiers-thematiques/medicaments-et-conduite",
+    "titre": "Médicaments et conduite (ANSM)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "voyager-seul",
+  "theme": "famille",
+  "type": "projet",
+  "titre": "Voyager seul(e) en camping-car : par où commencer ?",
+  "mots": [
+   "voyager seul camping-car",
+   "solo camping-car",
+   "partir seul en van",
+   "seul à tout faire",
+   "reculer seul",
+   "peur de partir seul",
+   "veuf camping-car",
+   "homme seul camping-car",
+   "célibataire",
+   "manœuvrer sans aide"
+  ],
+  "reponse": "Commencez par trois nuits près de chez vous, puis une semaine. Tout ce qui se fait à deux a une solution seul : la caméra pour reculer, une liste pour ne rien oublier, un proche qui sait où vous êtes.",
+  "verifier": [
+   {
+    "quoi": "Votre plus grande peur",
+    "comment": "Panne, solitude, nuit, manœuvre ?",
+    "si": "Écrivez pour chacune ce que vous ferez : la plupart ont déjà une réponse."
+   }
+  ],
+  "etapes": [
+   "Apprenez les gestes seul : vidange, câble, gaz, roue, assistance.",
+   "Descendez toujours regarder avant de reculer.",
+   "Envoyez chaque soir votre position à la même personne.",
+   "Choisissez des lieux où d’autres dorment.",
+   "Deux heures de route au plus, arrivée de jour.",
+   "Gardez téléphone et clés sur vous, même pour les sanitaires."
+  ],
+  "solutions": [
+   {
+    "nom": "Caméra de recul de bonne qualité",
+    "pour": "Manœuvres",
+    "plus": "Remplace une partie de l’aide",
+    "moins": "Ne montre pas le toit",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Batterie externe pour téléphone, cartes hors ligne",
+    "pour": "Tous",
+    "plus": "Jamais coupé",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Assistance avec chauffeur de remplacement",
+    "pour": "Aucun autre conducteur",
+    "plus": "Le véhicule rentre",
+    "moins": "Selon contrat",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Fourgon de 5,4 à 6 m",
+    "pour": "Prochain achat",
+    "plus": "Se gare partout seul",
+    "moins": "Moins de place",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "solitude-voyage",
+   "femme-seule",
+   "peur-de-conduire",
+   "conducteur-malade",
+   "p_camera",
+   "clubs-rencontres"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/touren/solo-im-camper-unterwegs-so-ueberwinden-sie-diese-7-aengste-sorgen/",
+    "titre": "Seul en camping-car : 7 peurs et leurs solutions",
+    "langue": "de"
+   },
+   {
+    "url": "https://blog.ypocamp.fr/communaute/temoignage-voyage-solo-femme",
+    "titre": "Voyager seule : témoignage et conseils de sécurité",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "femme-seule",
+  "theme": "famille",
+  "type": "vie",
+  "titre": "Femme seule en camping-car : comment me sentir en sécurité ?",
+  "mots": [
+   "femme seule camping-car",
+   "voyager seule van",
+   "partir seule",
+   "sécurité femme seule",
+   "peur seule la nuit",
+   "fille seule en van",
+   "agression camping-car",
+   "seule sur un parking"
+  ],
+  "reponse": "Beaucoup de femmes voyagent seules sans problème, avec une règle : au premier malaise, on part, sans se justifier. Dormez là où d’autres dorment, garée prête à repartir, et prévenez une personne chaque soir.",
+  "verifier": [
+   {
+    "quoi": "Quelqu’un insiste",
+    "comment": "Fermez, allumez, klaxonnez, démarrez.",
+    "si": "Danger : 112. Si vous ne pouvez pas parler : 114 par message."
+   }
+  ],
+  "etapes": [
+   "Lisez les avis récents écrits par d’autres femmes.",
+   "Arrivez de jour et faites le tour du lieu.",
+   "Avant garé vers la sortie, siège conducteur libre.",
+   "Rideaux fermés avant d’allumer.",
+   "Ne dites pas que vous êtes seule ; ne publiez pas votre position en direct.",
+   "Portes verrouillées, téléphone et clés près du lit."
+  ],
+  "solutions": [
+   {
+    "nom": "Camping, ferme ou aire fréquentée",
+    "pour": "Premières nuits",
+    "plus": "Du monde autour",
+    "moins": "Prix",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Alarme personnelle sonore",
+    "pour": "Marche, sanitaires la nuit",
+    "plus": "Petite, légale",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Verrous supplémentaires",
+    "pour": "Fourgons",
+    "plus": "Vraiment dissuasif",
+    "moins": "Pose propre",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Groupes de voyageuses",
+    "pour": "Première fois",
+    "plus": "Conseils, rendez-vous",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "peur-la-nuit",
+   "voyager-seul",
+   "chercher-ou-dormir",
+   "p_alarme",
+   "solitude-voyage"
+  ],
+  "sources": [
+   {
+    "url": "https://blog.ypocamp.fr/communaute/temoignage-voyage-solo-femme",
+    "titre": "Voyager seule : témoignage et conseils de sécurité",
+    "langue": "fr"
+   },
+   {
+    "url": "https://roadsurfer.com/fr/blog/camping-conseils/partir-seule-en-voyage/",
+    "titre": "Partir seule en van",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/ou-dormir-en-securite-en-camping-car",
+    "titre": "Où dormir en sécurité en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.arcep.fr/demarches-et-services/utilisateurs/je-cherche-la-liste-des-numeros-durgence.html",
+    "titre": "Liste des numéros d’urgence",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "chien-attacher",
+  "theme": "famille",
+  "type": "savoir-faire",
+  "titre": "Où et comment attacher mon chien en roulant ?",
+  "mots": [
+   "attacher chien camping-car",
+   "caisse chien",
+   "harnais ceinture chien",
+   "chien sans ceinture amende",
+   "chien qui bouge en roulant",
+   "chien projectile",
+   "couchage chien camping-car",
+   "chien à l’avant"
+  ],
+  "reponse": "Harnais relié à une ceinture ou caisse fixée, toujours, même pour dix minutes. À 50 km/h, un chien libre devient un projectile. Un collier ne suffit pas : il blesse le cou.",
+  "verifier": [
+   {
+    "quoi": "Le point d’attache",
+    "comment": "Tirez fort sur la boucle ou l’anneau.",
+    "si": "Il doit tenir au siège ou au châssis, pas à un meuble."
+   },
+   {
+    "quoi": "La longueur",
+    "comment": "Il peut se coucher et se lever, pas atteindre le conducteur.",
+    "si": "Trop long : raccourcissez."
+   }
+  ],
+  "etapes": [
+   "Habituez-le à l’arrêt, avec une friandise, une semaine avant.",
+   "Sortez-le avant de partir.",
+   "Pause toutes les deux heures, eau, laisse attachée avant d’ouvrir la porte.",
+   "Repas léger plusieurs heures avant la route."
+  ],
+  "solutions": [
+   {
+    "nom": "Harnais de sécurité et attache de ceinture",
+    "pour": "Chien moyen ou grand",
+    "plus": "Pas cher, peu encombrant",
+    "moins": "À la bonne taille",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Caisse de transport sanglée",
+    "pour": "Petit chien, chien agité",
+    "plus": "Très sûre, devient sa niche",
+    "moins": "Place",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Caisse sur mesure sous banquette ou en soute aérée et reliée à la cellule",
+    "pour": "Grands voyageurs",
+    "plus": "Ne gêne plus",
+    "moins": "Jamais une soute fermée ou non chauffée",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Animal qui gêne le conducteur : 35 € d’amende."
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "p_chien",
+   "chien-chaleur",
+   "mal-transports",
+   "chien-abime"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/28794-voyager-en-camping-car-avec-son-animal/",
+    "titre": "Voyager en camping-car avec son animal",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/amenagement-camping-car-pour-chien",
+    "titre": "Aménager le camping-car pour un chien",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/conseils/securite/voyage-voiture-animal/",
+    "titre": "Voyager en voiture avec un animal",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "chien-chaleur",
+  "theme": "famille",
+  "type": "savoir-faire",
+  "titre": "Puis-je laisser mon chien dans le camping-car quand il fait chaud ?",
+  "mots": [
+   "chien seul camping-car",
+   "chaleur chien",
+   "coup de chaleur chien",
+   "laisser le chat dans le van",
+   "surveiller température chien",
+   "clim pour chien",
+   "visite interdite aux chiens",
+   "chien enfermé voiture",
+   "fenêtre entrouverte chien"
+  ],
+  "reponse": "Non dès qu’il fait un peu chaud. Avec 20 °C dehors, un véhicule fermé au soleil peut atteindre 46 °C en une heure, et une vitre entrouverte ne suffit pas. Visitez chacun votre tour ou prenez une garderie.",
+  "verifier": [
+   {
+    "quoi": "Le test",
+    "comment": "Laissez un thermomètre une heure dans le véhicule, à votre place prévue.",
+    "si": "Plus de 25 °C : le chien n’y reste pas."
+   },
+   {
+    "quoi": "Les signes chez le chien",
+    "comment": "Halète très fort, bave, titube, vomit ?",
+    "si": "Coup de chaleur : ombre, eau fraîche sur les pattes et le ventre, vétérinaire tout de suite."
+   }
+  ],
+  "etapes": [
+   "Garez à l’ombre de toute l’après-midi, pas seulement du matin.",
+   "Eau, lanterneaux ouverts, occultants extérieurs.",
+   "Revenez au bout de quinze minutes la première fois.",
+   "Laissez un numéro visible derrière le pare-brise."
+  ],
+  "solutions": [
+   {
+    "nom": "Se relayer ou garderie à la journée",
+    "pour": "Visites, plages",
+    "plus": "Sûr",
+    "moins": "Prix",
+    "budget": "environ 15 à 40 € par jour",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Alarme de température avec message sur téléphone",
+    "pour": "Absences courtes, temps doux",
+    "plus": "Vous prévient",
+    "moins": "Aide seulement : il faut du réseau et revenir vite",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Climatisation sur branchement",
+    "pour": "Camping, avec l’alarme de température",
+    "plus": "Vrai froid",
+    "moins": "Si la borne coupe, la chaleur revient en 15 à 20 minutes",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Loi française : 750 € d’amende pour mauvais traitement ; acte de cruauté : jusqu’à 3 ans de prison et 45 000 € d’amende."
+  ],
+  "attention": "",
+  "astuce": "Vous voyez un chien enfermé en détresse ? Cherchez le maître, puis appelez la police ou la gendarmerie, avec deux témoins.",
+  "voir": [
+   "p_chaleur",
+   "p_ombre",
+   "chien-gardiennage",
+   "chaleur-malaise"
+  ],
+  "sources": [
+   {
+    "url": "https://www.adac.de/gesundheit/gesund-unterwegs/reisen-mit-dem-tier/hund-auto-hitze/",
+    "titre": "Chien et chaleur en voiture (ADAC)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.santevet.com/?p=34896",
+    "titre": "Chien enfermé dans une voiture en pleine chaleur",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31859",
+    "titre": "Maltraitance animale : signaler, sanctions",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.harvesthosts.com/blog/rv-pet-safety-why-a-cellular-temperature-monitor-is-a-must-have-on-the-road",
+    "titre": "Surveiller la température à distance pour un animal",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "chien-papiers",
+  "theme": "famille",
+  "type": "admin",
+  "titre": "Quels papiers et vaccins pour emmener mon chien ou mon chat à l’étranger ?",
+  "mots": [
+   "passeport chien",
+   "vaccin rage chien",
+   "chien Norvège",
+   "chien Maroc retour",
+   "titrage rage",
+   "puce chien",
+   "chat à l’étranger",
+   "vermifuge échinocoque",
+   "douane animaux",
+   "chien Angleterre",
+   "emmener son chat en Espagne"
+  ],
+  "reponse": "Dans l’Union européenne : puce, passeport européen et vaccin contre la rage fait depuis au moins 21 jours. Pour le Maroc ou la Turquie, le retour demande en plus une prise de sang préparée des mois avant.",
+  "verifier": [
+   {
+    "quoi": "La date du rappel",
+    "comment": "Regardez « valable jusqu’au » dans le passeport.",
+    "si": "Dépassée d’un seul jour : les 21 jours recommencent."
+   },
+   {
+    "quoi": "Le nombre",
+    "comment": "Plus de cinq animaux ?",
+    "si": "D’autres règles s’appliquent."
+   }
+  ],
+  "etapes": [
+   "Vétérinaire deux à quatre mois avant le départ.",
+   "Puce lisible, puis vaccin contre la rage (à partir de 12 semaines), puis 21 jours d’attente.",
+   "Faites remplir le passeport : traitement, dates, signature.",
+   "Finlande, Irlande, Malte, Norvège : vermifuge noté par un vétérinaire entre 24 et 120 heures avant l’entrée.",
+   "Maroc, Turquie : analyse de sang contre la rage faite avant de partir, avec le délai du laboratoire.",
+   "Vérifiez la règle du pays sur le site de son ambassade."
+  ],
+  "solutions": [],
+  "chiffres": [],
+  "attention": "Sans l’analyse de sang, l’animal peut être bloqué à la frontière au retour du Maroc.",
+  "astuce": "",
+  "voir": [
+   "chien-categorie",
+   "chien-ferry",
+   "vaccins-voyage",
+   "grand-voyage-preparer",
+   "chien-maladies-sud"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21374",
+    "titre": "Voyager à l’étranger avec son animal",
+    "langue": "fr"
+   },
+   {
+    "url": "https://liverpool.ac.uk/veterinary-parasitology-diagnostics/lvpd-resources/travelling-with-pets",
+    "titre": "Maladies des animaux en voyage (université de Liverpool)",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "chien-maladies-sud",
+  "theme": "famille",
+  "type": "savoir-faire",
+  "titre": "Protéger mon chien des maladies dans le Sud de l’Europe",
+  "mots": [
+   "leishmaniose",
+   "phlébotome",
+   "chien Espagne maladies",
+   "ver du cœur",
+   "piroplasmose",
+   "tique chien sud",
+   "collier anti moustique chien",
+   "chien malade retour Espagne",
+   "vaccin leishmaniose",
+   "chien Portugal"
+  ],
+  "reponse": "En Espagne, au Portugal, en Italie, en Grèce et dans le sud de la France, de petits insectes du soir transmettent la leishmaniose, une maladie grave. Voyez le vétérinaire plusieurs semaines avant : collier ou pipette adaptés, et traitement contre le ver du cœur.",
+  "verifier": [
+   {
+    "quoi": "Les signes, même des mois après",
+    "comment": "Il maigrit, perd ses poils autour des yeux, a des croûtes, des urines foncées ou de la fièvre ?",
+    "si": "Vétérinaire, en disant où vous étiez."
+   }
+  ],
+  "etapes": [
+   "Rendez-vous un à deux mois avant, avec les pays et les dates.",
+   "Mettez le produit avant le départ, selon la notice.",
+   "Rentrez le chien avant le coucher du soleil, dormez moustiquaires fermées.",
+   "Cherchez les tiques chaque soir et retirez-les avant 24 heures.",
+   "Au retour : prise de sang si le vétérinaire le conseille."
+  ],
+  "solutions": [
+   {
+    "nom": "Collier ou pipette contre phlébotomes et tiques",
+    "pour": "Tous",
+    "plus": "Protège plusieurs semaines",
+    "moins": "Tous ne protègent pas des phlébotomes : demandez",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Vaccin contre la leishmaniose",
+    "pour": "Séjours répétés",
+    "plus": "Protection de plus",
+    "moins": "Plusieurs injections, prise de sang avant",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Un produit pour chien contenant de la perméthrine est mortel pour un chat.",
+  "astuce": "",
+  "voir": [
+   "chien-papiers",
+   "tique",
+   "p_moustiques",
+   "chien-malade"
+  ],
+  "sources": [
+   {
+    "url": "https://www.esccap.fr/maladies-vectorielles/leishmaniose.html",
+    "titre": "La leishmaniose du chien (ESCCAP France)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.esccap.fr/maladies-vectorielles/dirofilariose-filaires-ver-coeur.html",
+    "titre": "Le ver du cœur (ESCCAP France)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.futura-sciences.com/planete/actualites/chat-anti-puces-votre-chien-peut-tuer-votre-chat-38215/",
+    "titre": "L’antipuces du chien peut tuer le chat (rappel de l’Anses)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://liverpool.ac.uk/veterinary-parasitology-diagnostics/lvpd-resources/travelling-with-pets",
+    "titre": "Maladies des animaux en voyage (université de Liverpool)",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "chien-plage-parc",
+  "theme": "famille",
+  "type": "savoir-faire",
+  "titre": "Où mon chien a-t-il le droit d’aller : plage, parc, montagne ?",
+  "mots": [
+   "chien plage interdite",
+   "plage chien autorisée",
+   "chien parc national",
+   "chien en montagne",
+   "amende chien plage",
+   "randonnée avec chien",
+   "chien en laisse",
+   "Calanques chien",
+   "patous et chien"
+  ],
+  "reponse": "Sur la plage, c’est le maire qui décide : souvent interdit l’été, permis tôt le matin ou hors saison. Dans le cœur des parcs nationaux, c’est interdit même en laisse, presque partout.",
+  "verifier": [
+   {
+    "quoi": "Le panneau à l’entrée",
+    "comment": "Lisez dates, heures et laisse.",
+    "si": "Rien d’affiché : regardez le site de la mairie ou de l’office de tourisme."
+   },
+   {
+    "quoi": "Parc national ou parc régional ?",
+    "comment": "Le parc national a un « cœur » protégé, dessiné sur la carte.",
+    "si": "Cœur de parc national : le chien reste dehors. Parc régional : souvent permis en laisse."
+   }
+  ],
+  "etapes": [
+   "Choisissez l’étape selon le chien : lac, forêt, plage hors saison.",
+   "Laisse et sac toujours sur vous.",
+   "Troupeau et chiens de protection : contournez loin, sans courir, chien en laisse."
+  ],
+  "solutions": [
+   {
+    "nom": "Plage signalée pour chiens",
+    "pour": "Été",
+    "plus": "Autorisé",
+    "moins": "Peu nombreuses",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Garderie du village ou d’un camping",
+    "pour": "Journée en parc national",
+    "plus": "Tranquille",
+    "moins": "",
+    "budget": "environ 15 à 40 € par jour",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "chien-gardiennage",
+   "parc-naturel",
+   "chien-chaleur"
+  ],
+  "sources": [
+   {
+    "url": "https://www.santevet.com/articles/plages-autorisees-aux-chiens-en-france",
+    "titre": "Plages autorisées aux chiens",
+    "langue": "fr"
+   },
+   {
+    "url": "https://emmenetonchien.com/conseils/parcs-nationaux-et-reserves-naturelles-reglementation-concernant-les-chiens/",
+    "titre": "Chiens dans les parcs et réserves",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.france.fr/fr/article/votre-chien-vous-accompagne-en-vacances/",
+    "titre": "Votre chien vous accompagne en vacances",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "chien-perdu",
+  "theme": "famille",
+  "type": "panne",
+  "titre": "Mon chien ou mon chat s’est enfui : que faire ?",
+  "mots": [
+   "chien perdu",
+   "chat perdu en vacances",
+   "mon chat s’est échappé",
+   "animal fugué",
+   "I-CAD perdu",
+   "fourrière",
+   "chat camping-car disparu",
+   "retrouver son chien",
+   "collier GPS"
+  ],
+  "reponse": "Restez sur place le plus longtemps possible : un animal perdu revient souvent à l’endroit qu’il connaît. Déclarez la perte au fichier I-CAD tout de suite, puis prévenez mairie, fourrière, vétérinaires et gendarmerie.",
+  "verifier": [
+   {
+    "quoi": "La puce",
+    "comment": "Le numéro de téléphone enregistré est-il le bon ?",
+    "si": "Beaucoup sont vieux : corrigez-le avant chaque grand voyage."
+   }
+  ],
+  "etapes": [
+   "Cherchez en cercles, calmement, avec son bruit de gamelle.",
+   "Laissez son panier et un vêtement à vous près de la porte, la nuit.",
+   "Chat : cherchez sous les véhicules et dans les cachettes à moins de cent mètres, surtout la nuit.",
+   "Déclarez la perte à I-CAD avec un numéro où l’on vous joint.",
+   "Affiches et photo : camping, commerces, groupes locaux.",
+   "Vous devez repartir : laissez un contact sur place."
+  ],
+  "solutions": [
+   {
+    "nom": "Médaille avec téléphone",
+    "pour": "Tous",
+    "plus": "Quelques euros",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Collier avec traceur",
+    "pour": "Chat aventureux, chien fugueur",
+    "plus": "On le voit sur la carte",
+    "moins": "Batterie, abonnement, réseau",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Moustiquaire renforcée ou barrière de porte",
+    "pour": "Chat, chien rapide",
+    "plus": "Évite la fuite",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "chat-voyage",
+   "chien-attacher",
+   "chien-papiers"
+  ],
+  "sources": [
+   {
+    "url": "https://www.justice.fr/fiche/faire-cas-perte-animal-compagnie",
+    "titre": "Perte d’un animal de compagnie",
+    "langue": "fr"
+   },
+   {
+    "url": "https://blog.ypocamp.fr/voyage-securite-animal-de-compagnie",
+    "titre": "Voyager en sécurité avec son animal",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.groupama.fr/assurance-chat/conseils/voyager/",
+    "titre": "Voyager avec son chat (voiture, van, camping-car)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "chien-gardiennage",
+  "theme": "famille",
+  "type": "savoir-faire",
+  "titre": "Faire garder mon chien ou mon chat, en route ou à la maison",
+  "mots": [
+   "garde chien vacances",
+   "pension chien",
+   "dog sitter",
+   "garderie chien voyage",
+   "faire garder son chat",
+   "famille d’accueil chien",
+   "gardien à domicile animaux",
+   "chien pendant une visite"
+  ],
+  "reponse": "Pour une journée, demandez au camping ou à l’office de tourisme ; pour une semaine, une famille d’accueil ou un gardien chez vous. Faites toujours un essai d’une demi-journée avant.",
+  "verifier": [
+   {
+    "quoi": "Le lieu",
+    "comment": "Visitez : ombre, eau, clôture, combien d’animaux.",
+    "si": "Refus de visite : cherchez ailleurs."
+   }
+  ],
+  "etapes": [
+   "Carnet de vaccination à jour, parfois vaccin contre la toux de chenil.",
+   "Écrivez : repas, médicaments, vétérinaire, téléphone.",
+   "Donnez un accord écrit pour les soins urgents, avec un montant.",
+   "Laissez une couverture qui sent la maison."
+  ],
+  "solutions": [
+   {
+    "nom": "Famille d’accueil",
+    "pour": "Chien sociable",
+    "plus": "Vie de famille",
+    "moins": "Choisir avec soin",
+    "budget": "environ 15 € par jour",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Garde chez vous",
+    "pour": "Chat, animal âgé",
+    "plus": "Il garde ses habitudes",
+    "moins": "Confiance, clés",
+    "budget": "environ 100 € par semaine",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Garderie à la journée",
+    "pour": "Visite d’un site interdit aux chiens",
+    "plus": "Pas d’attente au chaud",
+    "moins": "À réserver l’été",
+    "budget": "environ 15 à 40 € par jour",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "chien-chaleur",
+   "chien-plage-parc",
+   "maison-vide"
+  ],
+  "sources": [
+   {
+    "url": "https://www.santevet.com/articles/comment-fonctionne-la-garde-d-un-chien-a-domicile",
+    "titre": "La garde d’un chien : fonctionnement et tarifs",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/amenagement-camping-car-pour-chien",
+    "titre": "Aménager le camping-car pour un chien",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "chien-ferry",
+  "theme": "famille",
+  "type": "savoir-faire",
+  "titre": "Prendre le ferry avec mon chien ou mon chat",
+  "mots": [
+   "chien ferry",
+   "chat ferry",
+   "chien Corse bateau",
+   "cabine avec chien",
+   "laisser le chien dans le camping-car en ferry",
+   "chenil bateau",
+   "muselière ferry",
+   "traversée avec un animal"
+  ],
+  "reponse": "Réservez tôt une cabine acceptant les animaux : il y en a peu. Presque toutes les compagnies interdisent de rester dans le véhicule ; pour l’animal, la règle change d’une compagnie à l’autre, demandez-la par écrit.",
+  "verifier": [
+   {
+    "quoi": "S’il doit rester dans le véhicule",
+    "comment": "Demandez : pont ouvert ou fermé, température, visite possible ?",
+    "si": "L’été, sur un pont chaud : choisissez une autre compagnie ou une traversée de nuit."
+   }
+  ],
+  "etapes": [
+   "Avant de payer : cabine, chenil ou véhicule ? prix ? laisse et muselière ?",
+   "Papiers à portée de main : passeport, vaccins, muselière.",
+   "Longue promenade avant l’embarquement, repas léger.",
+   "Emportez eau, tapis, sacs, essuie-tout.",
+   "Repérez le pont où il peut sortir.",
+   "Mal de mer : demandez au vétérinaire avant."
+  ],
+  "solutions": [
+   {
+    "nom": "Cabine acceptant les animaux",
+    "pour": "Traversée de plus de 4 heures",
+    "plus": "Avec vous",
+    "moins": "Peu nombreuses, chères",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Caisse connue de l’animal",
+    "pour": "Chat, petit chien",
+    "plus": "Le rassure partout",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "chien-papiers",
+   "x_ferry",
+   "chat-voyage",
+   "chien-attacher"
+  ],
+  "sources": [
+   {
+    "url": "https://emmenetonchien.com/conseils/prendre-ferry-chien/",
+    "titre": "Prendre le ferry avec son chien",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21374",
+    "titre": "Voyager à l’étranger avec son animal",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "chien-malade",
+  "theme": "famille",
+  "type": "panne",
+  "titre": "Mon chien ou mon chat est malade en voyage : qui appeler ?",
+  "mots": [
+   "vétérinaire de garde",
+   "urgence vétérinaire",
+   "chien malade en vacances",
+   "chat malade voyage",
+   "chien a mangé quelque chose",
+   "3115",
+   "trouver un vétérinaire",
+   "chien qui vomit",
+   "chien mordu par une vipère"
+  ],
+  "reponse": "Appelez d’abord un vétérinaire, même fermé : son répondeur donne le numéro de garde. En France, le 3115, gratuit et ouvert jour et nuit, met aussi en relation avec un vétérinaire de garde, dans une partie des départements.",
+  "verifier": [
+   {
+    "quoi": "Est-ce une urgence ?",
+    "comment": "Il respire mal, a le ventre gonflé, saigne, convulse, ne tient plus debout, a mangé un poison ?",
+    "si": "Partez tout de suite chez le vétérinaire, en l’appelant sur la route."
+   },
+   {
+    "quoi": "Vomissement ou diarrhée simple",
+    "comment": "Il boit et reste joueur ?",
+    "si": "Eau en petites quantités, repas sauté ; pas mieux en 24 heures : vétérinaire."
+   }
+  ],
+  "etapes": [
+   "Notez : âge, poids, ce qu’il a mangé, depuis quand.",
+   "Prenez l’emballage du produit avalé.",
+   "Ne lui donnez aucun médicament pour humain.",
+   "Muselière ou serviette : un animal qui a mal peut mordre."
+  ],
+  "solutions": [
+   {
+    "nom": "Assurance santé animale",
+    "pour": "Longs voyages",
+    "plus": "Grosse facture limitée",
+    "moins": "Délai avant d’être couvert, étranger à vérifier",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Petite trousse (tire-tique, compresses, sérum)",
+    "pour": "Tous",
+    "plus": "",
+    "moins": "À composer avec le vétérinaire",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Le 3115 couvrait 45 départements en 2024."
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "chien-maladies-sud",
+   "chenilles",
+   "chien-chaleur",
+   "trousse-pharmacie"
+  ],
+  "sources": [
+   {
+    "url": "https://www.breizh-info.com/2024/03/28/231449/urgences-veterinaires-le-31-15-lappel-qui-peut-sauver-la-vie-de-votre-animal/",
+    "titre": "Urgences vétérinaires : le 3115",
+    "langue": "fr"
+   },
+   {
+    "url": "https://liverpool.ac.uk/veterinary-parasitology-diagnostics/lvpd-resources/travelling-with-pets",
+    "titre": "Maladies des animaux en voyage (université de Liverpool)",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "chenilles",
+  "theme": "famille",
+  "type": "panne",
+  "titre": "Mon chien a touché des chenilles processionnaires",
+  "mots": [
+   "chenille processionnaire chien",
+   "langue gonflée chien",
+   "chenilles pin",
+   "nid blanc dans les pins",
+   "chien bave langue",
+   "poils urticants",
+   "chenille chêne",
+   "chat chenille"
+  ],
+  "reponse": "C’est une urgence : vétérinaire tout de suite, chaque minute compte pour la langue. En attendant, rincez la gueule à l’eau, longtemps et sans frotter, avec des gants.",
+  "verifier": [
+   {
+    "quoi": "Avant de vous garer",
+    "comment": "Regardez les pins et les chênes : boules blanches comme du coton ?",
+    "si": "Allez plus loin, surtout de janvier à mai pour les pins, d’avril à août pour les chênes."
+   },
+   {
+    "quoi": "Les signes",
+    "comment": "Bave, langue gonflée, se frotte la gueule, vomit ?",
+    "si": "Même sans avoir vu de chenille : vétérinaire."
+   }
+  ],
+  "etapes": [
+   "Éloignez-le des chenilles, tenez-le en laisse.",
+   "Mettez des gants : les poils piquent aussi la peau humaine.",
+   "Rincez à l’eau claire, longtemps, tête vers le bas.",
+   "Ne frottez pas : les poils se cassent et piquent davantage.",
+   "Appelez le vétérinaire et partez."
+  ],
+  "solutions": [],
+  "chiffres": [],
+  "attention": "Personne touchée aux yeux, ou qui respire mal : 15 ou 112.",
+  "astuce": "",
+  "voir": [
+   "chien-malade",
+   "appeler-secours",
+   "foret-dormir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.zooplus.fr/magazine/chien/sante-et-bien-etre-du-chien/chenille-processionnaire-chien",
+    "titre": "Chenille processionnaire et chien",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.breizh-info.com/2024/03/28/231449/urgences-veterinaires-le-31-15-lappel-qui-peut-sauver-la-vie-de-votre-animal/",
+    "titre": "Urgences vétérinaires : le 3115",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "chat-voyage",
+  "theme": "famille",
+  "type": "savoir-faire",
+  "titre": "Voyager avec un chat en camping-car",
+  "mots": [
+   "chat camping-car",
+   "chat en van",
+   "litière camping-car",
+   "mon chat a peur en roulant",
+   "chat qui miaule en route",
+   "harnais chat",
+   "chat d’appartement voyage",
+   "emmener son chat en vacances",
+   "chat d’extérieur camping-car"
+  ],
+  "reponse": "Un chat d’intérieur s’habitue souvent mieux qu’un chat qui a l’habitude de sortir. En roulant : caisse fermée et attachée. À l’arrêt : portes et moustiquaires fermées, harnais dehors, et une litière toujours à la même place.",
+  "verifier": [
+   {
+    "quoi": "Son caractère",
+    "comment": "Après deux nuits d’essai, mange-t-il et utilise-t-il la litière ?",
+    "si": "Non : il sera mieux gardé à la maison."
+   },
+   {
+    "quoi": "Les cachettes",
+    "comment": "Sous les sièges, derrière le frigo, sous le lit.",
+    "si": "Bouchez les trous vers la cabine et les gaines avant de rouler."
+   }
+  ],
+  "etapes": [
+   "Un mois avant : laissez-le explorer le camping-car à l’arrêt, avec ses repas.",
+   "Habituez-le à la caisse et au harnais, à la maison.",
+   "Faites trois petits trajets avant le grand.",
+   "Repas léger trois à quatre heures avant la route.",
+   "Pause toutes les deux heures : portes fermées, eau, litière.",
+   "Ne le laissez pas sortir seul : il cherche à rentrer chez lui, pas au camping-car."
+  ],
+  "solutions": [
+   {
+    "nom": "Caisse rigide attachée par la ceinture",
+    "pour": "En roulant",
+    "plus": "Sûre",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Litière fermée à place fixe",
+    "pour": "Petit espace",
+    "plus": "Moins de grains et d’odeurs",
+    "moins": "À vider chaque jour",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Moustiquaire renforcée ou barrière de porte",
+    "pour": "À l’arrêt",
+    "plus": "Il voit dehors sans sortir",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Harnais et longue laisse",
+    "pour": "Promenades",
+    "plus": "Il sort en sécurité",
+    "moins": "Attache au harnais, jamais au collier",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Gardien à la maison",
+    "pour": "Chat craintif ou âgé",
+    "plus": "Il garde ses habitudes",
+    "moins": "",
+    "budget": "environ 100 € par semaine",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Jamais seul dans le véhicule en été. Jamais de produit antipuces pour chien sur un chat.",
+  "astuce": "",
+  "voir": [
+   "chien-papiers",
+   "chien-perdu",
+   "chien-chaleur",
+   "chien-gardiennage",
+   "chien-ferry"
+  ],
+  "sources": [
+   {
+    "url": "https://camperstyle.de/campen-reisen-katzen-wohnmobil-68452/",
+    "titre": "Camper avec un chat",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.groupama.fr/assurance-chat/conseils/voyager/",
+    "titre": "Voyager avec son chat (voiture, van, camping-car)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/conseils/securite/voyage-voiture-animal/",
+    "titre": "Voyager en voiture avec un animal",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.futura-sciences.com/planete/actualites/chat-anti-puces-votre-chien-peut-tuer-votre-chat-38215/",
+    "titre": "L’antipuces du chien peut tuer le chat (rappel de l’Anses)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "chien-abime",
+  "theme": "famille",
+  "type": "vie",
+  "titre": "Mon chien aboie, griffe ou salit tout",
+  "mots": [
+   "chien aboie dans le camping-car",
+   "griffe les sièges",
+   "poils partout",
+   "chien peur du camping-car",
+   "chien qui pleure seul",
+   "chien stressé en voyage",
+   "odeur de chien camping-car",
+   "chien réveille le camping"
+  ],
+  "reponse": "Un chien qui aboie ou abîme est presque toujours un chien stressé ou fatigué trop peu. Une longue promenade à l’arrivée, une place à lui, et des absences de cinq minutes qu’on allonge peu à peu : cela marche mieux que tous les accessoires.",
+  "verifier": [
+   {
+    "quoi": "Quand cela arrive",
+    "comment": "Dès que vous partez, la nuit, ou au passage des gens ?",
+    "si": "Au départ : peur d’être seul, faites de très petites absences. Au passage : fermez les stores côté allée."
+   }
+  ],
+  "etapes": [
+   "Son tapis de la maison, à la même place à chaque étape.",
+   "Promenade avant d’installer le camping-car.",
+   "Essuyez pattes et poils à l’entrée.",
+   "Demandez une place au calme, loin de l’aire de jeux."
+  ],
+  "solutions": [
+   {
+    "nom": "Housses lavables et tapis amovibles",
+    "pour": "Tous",
+    "plus": "Protège les tissus",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Niche ou caisse ouverte sous la table",
+    "pour": "Chien inquiet",
+    "plus": "Un coin à lui",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Éducateur canin",
+    "pour": "Peur ou aboiements forts",
+    "plus": "Règle la cause",
+    "moins": "Prix",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "chien-attacher",
+   "chien-gardiennage",
+   "menage-bord",
+   "voisins-bruyants"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/amenagement-camping-car-pour-chien",
+    "titre": "Aménager le camping-car pour un chien",
+    "langue": "fr"
+   },
+   {
+    "url": "https://blog.ypocamp.fr/voyage-securite-animal-de-compagnie",
+    "titre": "Voyager en sécurité avec son animal",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "grand-chien",
+  "theme": "famille",
+  "type": "projet",
+  "titre": "Quel camping-car avec un grand chien, ou plusieurs ?",
+  "mots": [
+   "grand chien camping-car",
+   "deux chiens camping-car",
+   "couchage grand chien",
+   "chien 40 kg van",
+   "monter grand chien camping-car",
+   "rampe chien",
+   "chien âgé marche camping-car"
+  ],
+  "reponse": "Regardez trois choses : une place où il dort sans bloquer l’allée, un vrai point d’attache près de lui, et une entrée basse. Comptez son poids, sa nourriture et sa caisse dans la charge utile.",
+  "verifier": [
+   {
+    "quoi": "La place au sol",
+    "comment": "Couchez-le sur une couverture, chez vous, et mesurez.",
+    "si": "Emportez cette mesure au salon."
+   },
+   {
+    "quoi": "L’entrée",
+    "comment": "Monte-t-il sans sauter ?",
+    "si": "Vieux ou lourd : rampe ou marche large, sinon son dos souffre."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Rampe ou marche large antidérapante",
+    "pour": "Chien âgé ou lourd",
+    "plus": "Protège son dos et le vôtre",
+    "moins": "À ranger",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Place aménagée sous la banquette ou à l’arrière",
+    "pour": "Vie à l’année",
+    "plus": "Libère l’allée",
+    "moins": "Aérée et chauffée, avec point d’attache solide",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Profilé à grande entrée, ou fourgon à porte latérale",
+    "pour": "Prochain achat",
+    "plus": "Entrée facile",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "chien-attacher",
+   "charge-utile-achat",
+   "camping-car-famille",
+   "step"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/amenagement-camping-car-pour-chien",
+    "titre": "Aménager le camping-car pour un chien",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/1er-achat-de-camping-car-pour-famille-de-5-avec-un-chien/270730",
+    "titre": "Forum : camping-car pour une famille de cinq",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "chien-categorie",
+  "theme": "famille",
+  "type": "admin",
+  "titre": "Chien de catégorie 1 ou 2 : puis-je voyager avec ?",
+  "mots": [
+   "pitbull camping-car",
+   "rottweiler voyage",
+   "chien dangereux vacances",
+   "american staff étranger",
+   "permis de détention chien",
+   "muselière obligatoire",
+   "chien catégorie 2 camping",
+   "race interdite pays"
+  ],
+  "reponse": "En France, oui avec le permis de détention, l’assurance, la muselière et la laisse. À l’étranger, certains pays interdisent ces races, même en passage : demandez par écrit avant de partir. Beaucoup de campings les refusent aussi.",
+  "verifier": [
+   {
+    "quoi": "La catégorie",
+    "comment": "Elle est écrite sur les papiers du chien ou l’attestation du vétérinaire.",
+    "si": "Catégorie 1 : interdit dans les transports en commun et les lieux publics fermés."
+   },
+   {
+    "quoi": "Le camping",
+    "comment": "Appelez avant de réserver, donnez la race.",
+    "si": "Refus : c’est leur droit, faites-vous confirmer l’accord par message."
+   }
+  ],
+  "etapes": [
+   "Permis de détention, attestation d’assurance, vaccin contre la rage, identification : originaux à bord.",
+   "Muselière et laisse tenues par un adulte sur la voie publique.",
+   "Étranger : ambassade du pays, et pays traversés."
+  ],
+  "solutions": [],
+  "chiffres": [],
+  "attention": "Sans permis de détention, vous risquez une amende et le chien peut être retiré.",
+  "astuce": "",
+  "voir": [
+   "chien-papiers",
+   "chien-ferry",
+   "chien-plage-parc"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1839",
+    "titre": "Chiens de catégorie : les règles",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21374",
+    "titre": "Voyager à l’étranger avec son animal",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "autres-animaux",
+  "theme": "famille",
+  "type": "savoir-faire",
+  "titre": "Lapin, perroquet, furet, poules : puis-je les emmener ?",
+  "mots": [
+   "lapin camping-car",
+   "perroquet voyage",
+   "furet camping-car",
+   "cochon d’inde vacances",
+   "oiseau en voyage",
+   "tortue frontière",
+   "NAC voyage",
+   "hamster camping-car",
+   "poule camping-car"
+  ],
+  "reponse": "En France, oui, avec une cage fixée, au calme, loin de la cuisine et du soleil. Pour passer une frontière, chaque pays a ses règles pour ces animaux : demandez au vétérinaire et à l’ambassade, car le passeport des chiens et chats ne vaut pas pour eux (sauf le furet).",
+  "verifier": [
+   {
+    "quoi": "La place de la cage",
+    "comment": "Thermomètre dedans, une journée.",
+    "si": "Il y fait chaud ou il y a du courant d’air : changez de place, et demandez au vétérinaire la température qui convient à l’espèce."
+   },
+   {
+    "quoi": "L’espèce est-elle protégée ?",
+    "comment": "Tortues et perroquets surtout.",
+    "si": "Il faut alors des papiers spéciaux, demandés longtemps avant."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Cage de transport attachée",
+    "pour": "En roulant",
+    "plus": "Pas de choc",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Garde chez un particulier ou un vétérinaire",
+    "pour": "Voyage à l’étranger, été",
+    "plus": "Moins de stress",
+    "moins": "À réserver",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Jamais de cage près de la plaque de cuisson, ni dans un véhicule au soleil.",
+  "astuce": "",
+  "voir": [
+   "chien-papiers",
+   "chien-gardiennage",
+   "chien-chaleur"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21374",
+    "titre": "Voyager à l’étranger avec son animal",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
  }
 ]

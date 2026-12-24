@@ -370,7 +370,6 @@
   "voir": [
    "gaz-combien-hiver",
    "couper-chauffage-absence",
-   "linge-mouille",
    "stationner-gel",
    "neige-toit",
    "cheminee-neige",
@@ -5594,7 +5593,7 @@
    "choisir-clim",
    "chaleur-malaise",
    "chaleur-batterie",
-   "frigo-canicule"
+   "p_frigochaud"
   ],
   "sources": [
    {
@@ -5688,7 +5687,7 @@
    {
     "nom": "Petit ventilateur 12 V ou à batterie orientable",
     "pour": "Tous",
-    "plus": "Près du lit, 1 A ou moins, silencieux",
+    "plus": "Près du lit, très peu de courant",
     "moins": "Inutile au-dessus de 35 à 40 °C",
     "budget": "environ 19 à 80 €",
     "qui": "magasin"
@@ -5951,7 +5950,7 @@
    "canicule",
    "fraicheur-altitude",
    "p_ombre",
-   "frigo-canicule",
+   "p_frigochaud",
    "securite-orage-foudre",
    "isolant-interieur-exterieur"
   ],
@@ -6108,7 +6107,7 @@
    {
     "nom": "Petit ventilateur 12 V ou à batterie à pince",
     "pour": "Capucine et pavillon",
-    "plus": "Air sur le corps, moins de 1 A",
+    "plus": "Air sur le corps, très peu de courant",
     "moins": "",
     "budget": "environ 19 à 50 €",
     "qui": "magasin"
@@ -6448,5 +6447,1496 @@
    }
   ],
   "confiance": "élevée"
+ },
+ {
+  "id": "choisir-clim",
+  "theme": "climat",
+  "type": "projet",
+  "titre": "Quelle climatisation choisir : toit, coffre, mobile ou rafraîchisseur ?",
+  "mots": [
+   "quelle clim choisir",
+   "clim camping car",
+   "clim de toit",
+   "clim de soute",
+   "clim sous banquette",
+   "climatiseur",
+   "climatiseur mobile",
+   "clim portable",
+   "combien coûte une clim",
+   "clim silencieuse",
+   "clim réversible",
+   "poids clim de toit",
+   "Klimaanlage Wohnmobil",
+   "airco camper",
+   "aire acondicionado autocaravana",
+   "condizionatore camper"
+  ],
+  "reponse": "Clim de toit si vous dormez souvent branché et avez de la charge libre : c'est la plus simple et la plus efficace. Clim de coffre si vous tenez à vos lanterneaux. Clim mobile pour quelques nuits par an. Le rafraîchisseur à eau n'aide vraiment qu'en air sec.",
+  "verifier": [
+   {
+    "quoi": "Vos nuits",
+    "comment": "Comptez les nuits branchées en été.",
+    "si": "Presque toujours branché : clim de toit ou de coffre. Jamais branché : ventilateur de toit d'abord."
+   },
+   {
+    "quoi": "La charge",
+    "comment": "Pesez le véhicule plein, passagers à bord.",
+    "si": "Il reste peu de kilos : une clim de toit en prend 27 à 39, plus les accessoires de pose."
+   },
+   {
+    "quoi": "La hauteur et la place",
+    "comment": "Mesurez la hauteur totale et le lanterneau que vous acceptez de perdre.",
+    "si": "Ouverture de 40 × 40 cm : pose directe. Sinon, découpe et renfort."
+   },
+   {
+    "quoi": "Le bruit",
+    "comment": "Écoutez l'appareil à petite vitesse avant d'acheter.",
+    "si": "Vos voisins l'entendent aussi : au camping, coupez-la quand on vous le demande."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Rafraîchisseur à eau portable",
+    "pour": "Air sec, budget serré",
+    "plus": "1,7 à 2,5 A en 12 V",
+    "moins": "Rend l'air humide, inutile par temps lourd",
+    "budget": "environ 270 à 490 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Climatiseur mobile",
+    "pour": "Quelques nuits par an, location, fourgon",
+    "plus": "Rien à percer, 16 à 22 kg",
+    "moins": "Encombrant, tuyaux par la fenêtre, refroidit un coin",
+    "budget": "environ 900 à 1 200 €, 1 500 à 2 000 € avec batterie",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Climatiseur de coffre ou de banquette",
+    "pour": "Garder les lanterneaux et le toit libre",
+    "plus": "Poids en bas, air conduit au lit ou au salon",
+    "moins": "Prend un coffre, pose plus longue",
+    "budget": "environ 1 500 à 1 600 €, hors pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Climatiseur de toit",
+    "pour": "Nuits branchées, famille",
+    "plus": "L'air froid descend partout, chauffe aussi selon modèle",
+    "moins": "27 à 39 kg en hauteur, perd un lanterneau",
+    "budget": "environ 1 600 à 3 150 €, hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Une clim refroidit en une demi-heure environ. Un ventilateur de toit ne passe jamais sous la température du dehors.",
+   "Clim de toit posée : souvent 2 000 € et plus."
+  ],
+  "attention": "La pose touche au toit, au 230 V et au poids : c'est un travail d'atelier.",
+  "astuce": "Demandez un modèle à vitesse variable : moins de bruit la nuit et démarrage plus doux pour la borne.",
+  "voir": [
+   "clim-batterie",
+   "clim-mobile",
+   "rafraichisseur-ou-clim",
+   "clim-borne-disjoncte",
+   "ventilateur-toit",
+   "h_clim",
+   "canicule"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/zubehoer/klimaanlagen-wohnmobil-tipps-kaufberatung/",
+    "titre": "Climatisations : conseils d’achat",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29490-selection-de-climatiseurs-et-rafraichisseurs-pour-camping-cars/",
+    "titre": "Sélection de climatiseurs et rafraîchisseurs (prix)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.autobild.de/artikel/klimaanlage-im-wohnmobil-nachruesten-20595541.html",
+    "titre": "Ajouter une climatisation : toit ou coffre",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/wohnmobil-ohne-landstrom-kuehlen-mobile-akku-klimaanlagen-als-alternative-fuer-camper/",
+    "titre": "Climatiseurs mobiles à batterie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/kuehlen-im-wohnmobil-luefter-klimaanlage/",
+    "titre": "Essai : ventilateur de toit contre climatisation",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "rafraichisseur-ou-clim",
+  "theme": "climat",
+  "type": "savoir-faire",
+  "titre": "Le rafraîchisseur à eau : vraiment efficace ou gadget ?",
+  "mots": [
+   "rafraîchisseur",
+   "rafraîchisseur d'air",
+   "clim à eau",
+   "climatiseur évaporatif",
+   "rafraîchisseur 12v avis",
+   "le rafraîchisseur ne sert à rien",
+   "rafraîchisseur bord de mer",
+   "évaporateur",
+   "clim 12v à eau",
+   "Verdunster",
+   "raffrescatore"
+  ],
+  "reponse": "Les deux, selon l'air. En air sec, à l'intérieur de l'Espagne par exemple, il fait gagner quelques degrés pour très peu de courant. Au bord de la mer ou par temps lourd, il ajoute de l'humidité et vous serez moins bien.",
+  "verifier": [
+   {
+    "quoi": "L'humidité du dehors",
+    "comment": "Regardez la météo ou un hygromètre.",
+    "si": "Sec : le rafraîchisseur aide. Lourd et moite : ventilateur seul, ou vraie clim."
+   },
+   {
+    "quoi": "L'aération",
+    "comment": "Une baie doit rester entrouverte quand il marche.",
+    "si": "Tout fermé : l'air se charge d'eau et l'effet disparaît."
+   },
+   {
+    "quoi": "Le filtre humide",
+    "comment": "Sentez-le, regardez-le.",
+    "si": "Odeur ou taches : à changer, en général chaque année."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Rafraîchisseur portable 12 V",
+    "pour": "Un lit, une table",
+    "plus": "1,7 à 2,5 A, moins de 2 kg",
+    "moins": "Très local",
+    "budget": "environ 270 à 490 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Rafraîchisseur de toit",
+    "pour": "Voyages en pays secs, sans borne",
+    "plus": "Marche aussi en roulant",
+    "moins": "Tuyau d'eau à passer jusqu'au réservoir, filtre à changer",
+    "budget": "environ 1 500 €, hors pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Climatiseur à compresseur",
+    "pour": "Temps lourd, vraie canicule",
+    "plus": "Refroidit et assèche",
+    "moins": "230 V ou très grosse batterie",
+    "budget": "environ 1 600 à 3 150 €, hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Gain moyen annoncé par un assureur : environ 5 °C."
+  ],
+  "attention": "Vidangez et séchez l'appareil avant de le ranger : de l'eau qui stagne se souille vite.",
+  "astuce": "",
+  "voir": [
+   "x_rafraich",
+   "choisir-clim",
+   "ventilateur-toit",
+   "courant-d-air"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/zubehoer/klimaanlagen-wohnmobil-tipps-kaufberatung/",
+    "titre": "Climatisations : conseils d’achat",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.matmut.fr/assurance/camping-car/conseils/lutter-chaleur-camping-car",
+    "titre": "Lutter contre la chaleur en camping-car (assureur)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.caravanascruz.es/en/blog/102-operacion-calor-como-mantener-tu-autocaravana-fresca-este",
+    "titre": "Garder son camping-car frais l’été (concessionnaire espagnol)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29490-selection-de-climatiseurs-et-rafraichisseurs-pour-camping-cars/",
+    "titre": "Sélection de climatiseurs et rafraîchisseurs (prix)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "clim-mobile",
+  "theme": "climat",
+  "type": "manque",
+  "titre": "Mon climatiseur mobile refroidit mal dans le camping-car",
+  "mots": [
+   "clim mobile refroidit mal",
+   "clim portable avec tuyau",
+   "climatiseur monobloc",
+   "clim à batterie avis",
+   "clim portable camping-car efficace",
+   "tuyau par la fenêtre",
+   "pingouin",
+   "clim qui aspire l'air chaud",
+   "autonomie clim portable",
+   "aire acondicionado portátil"
+  ],
+  "reponse": "Un appareil à un seul tuyau rejette dehors l'air de la cellule : de l'air chaud rentre alors par toutes les fentes. Prenez un modèle à deux tuyaux, bouchez bien le passage, et refroidissez un seul coin, celui du lit.",
+  "verifier": [
+   {
+    "quoi": "Le nombre de tuyaux",
+    "comment": "Comptez-les : un ou deux ?",
+    "si": "Un seul : refroidissement limité, c'est normal."
+   },
+   {
+    "quoi": "Le passage du tuyau",
+    "comment": "Passez la main autour.",
+    "si": "L'air chaud entre : posez un panneau prévu pour la baie."
+   },
+   {
+    "quoi": "Le volume à refroidir",
+    "comment": "Fermez le rideau entre cabine et cellule, et la porte de la chambre.",
+    "si": "L'air devient frais : gardez cette zone fermée."
+   }
+  ],
+  "etapes": [
+   "Allumez avant que la cellule soit brûlante.",
+   "Tuyaux courts, sans coude, jamais écrasés.",
+   "Videz l'eau récupérée si l'appareil n'a pas d'écoulement."
+  ],
+  "solutions": [
+   {
+    "nom": "Panneau de baie pour les tuyaux",
+    "pour": "Tous",
+    "plus": "Le plus gros gain",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Modèle à deux tuyaux, avec ou sans batterie",
+    "pour": "Fourgons, quelques nuits",
+    "plus": "Pas de trou dans le toit",
+    "moins": "Tient 6 à 8 h seulement au régime le plus bas",
+    "budget": "environ 900 à 2 000 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Climatiseur de toit ou de coffre",
+    "pour": "Usage chaque été",
+    "plus": "Bien plus efficace",
+    "moins": "",
+    "budget": "environ 1 500 à 3 150 €, hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "44 à 46 dB annoncés en mode nuit.",
+   "Poids : 16 à 22 kg, à attacher en roulant."
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "choisir-clim",
+   "clim-batterie",
+   "cabine-froide",
+   "clim-borne-disjoncte"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/zubehoer/wohnmobil-ohne-landstrom-kuehlen-mobile-akku-klimaanlagen-als-alternative-fuer-camper/",
+    "titre": "Climatiseurs mobiles à batterie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29490-selection-de-climatiseurs-et-rafraichisseurs-pour-camping-cars/",
+    "titre": "Sélection de climatiseurs et rafraîchisseurs (prix)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.caradisiac.com/canicule-et-vanlife-pourquoi-la-climatisation-est-une-utopie-a-moins-de-s-installer-dans-un-camping-222316.htm",
+    "titre": "Canicule et van : la climatisation en autonomie",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "clim-12v-pas-chere",
+  "theme": "climat",
+  "type": "projet",
+  "titre": "Clim 12 V pas chère sur internet : bonne ou mauvaise affaire ?",
+  "mots": [
+   "clim 12v",
+   "clim 12 volts chinoise",
+   "climatiseur 12v pas cher",
+   "clim de camion",
+   "clim sans convertisseur",
+   "clim 12v batterie",
+   "aire acondicionado 12v chino",
+   "condizionatore 12v",
+   "Standklimaanlage 12V"
+  ],
+  "reponse": "Le 12 V évite le convertisseur, pas la consommation. Un appareil annoncé à 400 W vide une batterie de 100 Ah en deux ou trois heures. Avant le prix, regardez le courant réel, le gaz utilisé et qui assurera la recharge.",
+  "verifier": [
+   {
+    "quoi": "Le courant en ampères",
+    "comment": "Cherchez-le dans la notice, au régime maximal.",
+    "si": "Au-dessus de 30 A : une nuit demande plus de 200 Ah de lithium, et de gros câbles."
+   },
+   {
+    "quoi": "Le gaz réfrigérant",
+    "comment": "Nom et quantité sur l'étiquette ou la notice.",
+    "si": "Absents ou gaz ancien : personne ne voudra la recharger."
+   },
+   {
+    "quoi": "Le vendeur",
+    "comment": "Adresse en Europe, notice en français, garantie écrite.",
+    "si": "Rien de tout cela : passez votre chemin."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Ventilateur de toit d'abord",
+    "pour": "Petit parc de batteries",
+    "plus": "Cent fois moins de courant à petite vitesse",
+    "moins": "Pas plus frais que dehors",
+    "budget": "environ 250 à 550 €, hors pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Clim 12 V à vitesse variable, de marque suivie en France",
+    "pour": "Gros parc lithium, nuits sans borne",
+    "plus": "Pas de convertisseur",
+    "moins": "31 kg, fusible de 100 A, câbles courts",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Clim 230 V classique",
+    "pour": "Nuits branchées",
+    "plus": "Choix, pièces, dépannage",
+    "moins": "",
+    "budget": "environ 1 600 à 3 150 €, hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Un modèle 12 V du commerce : 14 à 56 A selon le régime, 53 dB, 31 kg."
+  ],
+  "attention": "Un gros courant en 12 V chauffe les câbles : pose et fusible par l'atelier. Batterie lithium : toujours avec booster de charge et chargeur compatibles.",
+  "astuce": "",
+  "voir": [
+   "clim-batterie",
+   "choisir-clim",
+   "passer-au-lithium",
+   "combien-de-jours"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/refrigerateurs-clim/climatisations-rafraichisseurs/climatiseur-12v-mestic-rta-2000-inverter-12485.html",
+    "titre": "Climatiseur de toit 12 V : consommation",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/accessori/condizionatore-12v/274776",
+    "titre": "Climatiseur 12 V bon marché : avis d’utilisateurs",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/klimaanlage-im-wohnmobil-autark-betreiben-so-geht-s/",
+    "titre": "Faire marcher la climatisation sur batterie",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/ouvertures-portes/lanterneaux/lanterneau-thule-vent-40-blanc-avec-ventilateur-12v-7084.html",
+    "titre": "Lanterneau avec ventilateur 12 V : consommation et prix",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "clim-borne-disjoncte",
+  "theme": "climat",
+  "type": "panne",
+  "titre": "La borne du camping saute quand j'allume la clim",
+  "mots": [
+   "clim disjoncte",
+   "clim fait sauter la borne",
+   "clim 6 ampères",
+   "clim sur 10 ampères",
+   "clim et chauffe-eau",
+   "borne saute clim",
+   "combien d'ampères pour une clim",
+   "disjoncteur camping clim",
+   "Klimaanlage 6 Ampere"
+  ],
+  "reponse": "Au démarrage, une clim demande un court instant bien plus de courant qu'en marche. Éteignez tous les autres gros appareils, puis allumez-la seule, au petit régime. Sur 6 A, c'est souvent juste : demandez 10 A.",
+  "verifier": [
+   {
+    "quoi": "L'ampérage de la borne",
+    "comment": "Lisez-le sur la borne ou demandez à l'accueil.",
+    "si": "6 A : 1 380 W en tout. 10 A : 2 300 W."
+   },
+   {
+    "quoi": "Ce qui tourne déjà",
+    "comment": "Chauffe-eau, chauffage électrique, bouilloire, frigo sur 230 V, chargeur.",
+    "si": "Coupez-les, passez le frigo au gaz, puis réessayez."
+   },
+   {
+    "quoi": "Le type de clim",
+    "comment": "Ancienne à vitesse fixe, ou à vitesse variable ?",
+    "si": "Vitesse fixe : fort appel de courant à chaque démarrage."
+   },
+   {
+    "quoi": "La borne seule",
+    "comment": "Débranchez le véhicule, réarmez.",
+    "si": "Elle saute encore sans rien : ce n'est pas vous, prévenez l'accueil."
+   }
+  ],
+  "etapes": [
+   "Allumez la clim en premier et seule.",
+   "Attendez qu'elle tourne régulièrement, puis ajoutez un appareil à la fois.",
+   "Le matin, coupez-la avant de lancer la bouilloire."
+  ],
+  "solutions": [
+   {
+    "nom": "Emplacement 10 ou 16 A",
+    "pour": "Tous",
+    "plus": "Simple",
+    "moins": "Petit supplément",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Démarrage progressif ajouté",
+    "pour": "Clim ancienne en bon état",
+    "plus": "Appel de courant adouci",
+    "moins": "Selon modèle",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Clim à vitesse variable",
+    "pour": "Remplacement",
+    "plus": "Démarre en douceur, plus silencieuse",
+    "moins": "",
+    "budget": "environ 1 600 à 3 150 €, hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "En marche, une clim de 1 700 à 2 200 W de froid prend 3 à 4,5 A ; les grosses, environ 7 A. Au démarrage : parfois plus de 20 A un bref instant."
+  ],
+  "attention": "Elle saute même seule, ou le différentiel de votre tableau tombe : arrêtez et faites contrôler par l'atelier.",
+  "astuce": "",
+  "voir": [
+   "no230",
+   "h_clim",
+   "borne-amperes",
+   "choisir-clim",
+   "cuisine-borne-disjoncte"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/zubehoer/klimaanlagen-wohnmobil-tipps-kaufberatung/",
+    "titre": "Climatisations : conseils d’achat",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29490-selection-de-climatiseurs-et-rafraichisseurs-pour-camping-cars/",
+    "titre": "Sélection de climatiseurs et rafraîchisseurs (prix)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/sind-6-ampere-strom-auf-dem-campingplatz-genug/",
+    "titre": "6 ampères au camping, est-ce assez ?",
+    "langue": "de"
+   },
+   {
+    "url": "https://camper.help/heizluefter-rowenta/",
+    "titre": "Chauffage électrique d’appoint en camping-car : mesures",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "clim-quand-allumer",
+  "theme": "climat",
+  "type": "savoir-faire",
+  "titre": "Quand allumer la clim, et à quelle température pour bien dormir ?",
+  "mots": [
+   "heure clim",
+   "clim la nuit",
+   "réglage clim",
+   "clim trop froide",
+   "combien de degrés clim",
+   "clim malade",
+   "clim qui tourne sans arrêt",
+   "clim bruit voisins",
+   "faut-il laisser la clim la nuit",
+   "température idéale clim"
+  ],
+  "reponse": "Une à deux heures avant le coucher, réglée vers 24 °C, tout fermé : elle refroidit aussi le matelas et les murs. Ensuite, laissez-la au petit régime avec un ventilateur. Plus froid ne sert à rien, sauf à tomber malade et à gêner les voisins.",
+  "verifier": [
+   {
+    "quoi": "L'écart avec le dehors",
+    "comment": "Thermomètre dehors et dedans.",
+    "si": "Plus de 7 °C d'écart : remontez le réglage. Jamais moins de 21 °C."
+   },
+   {
+    "quoi": "Le souffle froid",
+    "comment": "Il arrive sur le visage ou le cou ?",
+    "si": "Tournez les volets vers le plafond."
+   },
+   {
+    "quoi": "Les filtres",
+    "comment": "Ouvrez la grille intérieure, selon la notice.",
+    "si": "Gris de poussière : nettoyez-les, le débit revient."
+   }
+  ],
+  "etapes": [
+   "Avant : aérez à fond si l'air du dehors est plus frais.",
+   "Fermez baies, lanterneaux, rideau de cabine.",
+   "Baissez les stores côté soleil.",
+   "Réglez vers 24 °C, puis petit régime ou mode nuit.",
+   "Au matin, coupez et aérez."
+  ],
+  "solutions": [
+   {
+    "nom": "Clim à 27 °C avec un ventilateur sur le corps",
+    "pour": "Tous",
+    "plus": "Même confort que 4 °C de moins, moins de courant",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Isolant extérieur et rideau de cabine",
+    "pour": "Clim qui tourne sans arrêt",
+    "plus": "Le froid ne part plus par la cabine",
+    "moins": "",
+    "budget": "environ 120 à 540 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Écart conseillé : 5 à 7 °C sous la température du dehors."
+  ],
+  "attention": "Ne comptez jamais sur la clim pour laisser un enfant ou un animal seul : une borne qui saute, et la cellule redevient un four.",
+  "astuce": "",
+  "voir": [
+   "dormir-30-degres",
+   "choisir-clim",
+   "clim-borne-disjoncte",
+   "cabine-froide",
+   "h_clim"
+  ],
+  "sources": [
+   {
+    "url": "https://www.caravanascruz.es/en/blog/102-operacion-calor-como-mantener-tu-autocaravana-fresca-este",
+    "titre": "Garder son camping-car frais l’été (concessionnaire espagnol)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.matmut.fr/assurance/camping-car/conseils/lutter-chaleur-camping-car",
+    "titre": "Lutter contre la chaleur en camping-car (assureur)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.who.int/ar/news-room/fact-sheets/detail/climate-change-heat-and-health",
+    "titre": "OMS : chaleur et santé",
+    "langue": "ar"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-interieur/equipement-cabine-cellule/volets-isolants-interieurs/rideau-isolation-cabine-interieur-universel-en-kit-8553.html",
+    "titre": "Rideau isolant de cabine en kit (prix)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "clim-moteur-arret",
+  "theme": "climat",
+  "type": "admin",
+  "titre": "Puis-je laisser tourner le moteur pour avoir la clim ou le chauffage à l'arrêt ?",
+  "mots": [
+   "moteur allumé pour la clim",
+   "clim cabine à l'arrêt",
+   "moteur au ralenti stationnement",
+   "amende moteur qui tourne",
+   "dormir moteur allumé",
+   "laisser tourner le moteur chauffage",
+   "moteur tournant 135 euros",
+   "clim en stationnement",
+   "parking moteur allumé"
+  ],
+  "reponse": "Non, en France c'est interdit en stationnement et l'amende forfaitaire est de 135 €. La clim de cabine rafraîchit surtout les sièges avant, et les gaz d'échappement peuvent entrer dans la cellule. Pour dormir : une borne, ou de l'altitude.",
+  "verifier": [
+   {
+    "quoi": "La règle",
+    "comment": "Le véhicule est stationné, moteur allumé pour le confort ?",
+    "si": "Verbalisable : la Cour de cassation l'a confirmé en mars 2022."
+   },
+   {
+    "quoi": "Si vous roulez",
+    "comment": "Clim de cabine en route, rideau vers la cellule fermé.",
+    "si": "C'est là qu'elle sert : faites la route aux heures les plus chaudes et arrivez le soir."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Rouler l'après-midi, s'arrêter le soir",
+    "pour": "Sans clim de cellule",
+    "plus": "La clim de cabine est déjà payée",
+    "moins": "Carburant",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Place branchée",
+    "pour": "Clim de cellule",
+    "plus": "Légal et sans fumée",
+    "moins": "",
+    "budget": "prix de la nuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Chauffage à gazole autonome",
+    "pour": "Se chauffer moteur coupé",
+    "plus": "Prévu pour cela",
+    "moins": "",
+    "budget": "dès 500 à 600 € sans la pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Seule exception du texte : la nécessité, par exemple la mise en route à froid."
+  ],
+  "attention": "Jamais de nuit moteur tournant : le monoxyde de carbone ne se sent pas et tue pendant le sommeil.",
+  "astuce": "",
+  "voir": [
+   "route-canicule",
+   "chauffage-securite-co",
+   "intoxication-co",
+   "clim-batterie",
+   "p_climcabine"
+  ],
+  "sources": [
+   {
+    "url": "https://mobiliteclub.fr/?p=50470",
+    "titre": "Moteur allumé à l’arrêt : ce que dit la loi",
+    "langue": "fr"
+   },
+   {
+    "url": "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE11873.pdf",
+    "titre": "Assemblée nationale : réponse sur le moteur tournant à l’arrêt",
+    "langue": "fr"
+   },
+   {
+    "url": "https://sante.gouv.fr/intoxications-au-monoxyde-de-carbone-adopter-les-bons-gestes-peut-sauver-des-vies",
+    "titre": "Ministère de la Santé : monoxyde de carbone",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.caradisiac.com/canicule-et-vanlife-pourquoi-la-climatisation-est-une-utopie-a-moins-de-s-installer-dans-un-camping-222316.htm",
+    "titre": "Canicule et van : la climatisation en autonomie",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "route-canicule",
+  "theme": "climat",
+  "type": "savoir-faire",
+  "titre": "Longue route en pleine canicule : quand partir et que surveiller ?",
+  "mots": [
+   "rouler par 40 degrés",
+   "longue route canicule",
+   "conduire avec la chaleur",
+   "partir en vacances canicule",
+   "7 heures de route à 40 degrés",
+   "moteur chauffe canicule",
+   "enfants derrière chaleur",
+   "faire la route de nuit",
+   "voyage canicule",
+   "préparer camping-car été"
+  ],
+  "reponse": "Partez tôt et visez une étape à l'ombre ou branchée avant 13 h : la pause en plein soleil est plus dure que la route. Avant le départ, regardez quatre choses : pneus à froid, liquide de refroidissement, freins et clim de cabine.",
+  "verifier": [
+   {
+    "quoi": "Les pneus",
+    "comment": "Pression à froid, le matin, à la charge du jour.",
+    "si": "Un pneu sous-gonflé chauffe et peut éclater."
+   },
+   {
+    "quoi": "Le liquide de refroidissement",
+    "comment": "Niveau entre mini et maxi, moteur froid.",
+    "si": "Bas : complétez, puis cherchez la fuite. Jamais le bouchon à chaud."
+   },
+   {
+    "quoi": "La batterie du moteur",
+    "comment": "Son âge.",
+    "si": "Plus de 4 ans : faites-la tester avant l'été."
+   },
+   {
+    "quoi": "La clim de cabine",
+    "comment": "Air froid en quelques minutes ?",
+    "si": "Tiède : recharge par un professionnel, en général tous les deux ans."
+   }
+  ],
+  "etapes": [
+   "Eau fraîche à portée de main, casquettes, pare-soleil.",
+   "Clim de cabine réglée doucement, rideau ouvert vers les passagers arrière attachés.",
+   "Une pause toutes les deux heures, à l'ombre.",
+   "Longues montées : baissez la vitesse, regardez l'aiguille de température.",
+   "Repérez sur la route un lieu climatisé pour la mi-journée."
+  ],
+  "solutions": [
+   {
+    "nom": "Pare-soleil et rideaux de vitres latérales",
+    "pour": "Cabine et enfants",
+    "plus": "Moins de soleil direct",
+    "moins": "Rien sur les vitres avant en roulant",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Contrôle d'avant été",
+    "pour": "Véhicule de plus de 5 ans",
+    "plus": "Clim, freins, liquides, pneus d'un coup",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Voyant rouge ou aiguille dans le rouge : arrêtez-vous en sécurité, coupez le moteur, sortez tout le monde à l'ombre, attendez.",
+  "astuce": "",
+  "voir": [
+   "pneu-eclate-chaleur",
+   "x_surchauffe",
+   "liquide-refroidissement",
+   "clim-moteur-arret",
+   "chaleur-malaise",
+   "p_climcabine"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/canicule-et-camping-car-les-7-verifications-a-faire-avant-de-prendre-la-route/",
+    "titre": "Canicule : 7 vérifications avant de rouler",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/faire-recharger-sa-clim-cabine-de-camping-car-comment-et-pourquoi/",
+    "titre": "Faire recharger la climatisation de cabine",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camperonline.it/forum/varie/altro-sui-camper/guidare-tante-ore-con-il-caldo-estremo/267240",
+    "titre": "Conduire des heures par très forte chaleur",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.caradisiac.com/canicule-et-vanlife-pourquoi-la-climatisation-est-une-utopie-a-moins-de-s-installer-dans-un-camping-222316.htm",
+    "titre": "Canicule et van : la climatisation en autonomie",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "chien-coup-chaleur",
+  "theme": "climat",
+  "type": "savoir-faire",
+  "titre": "Mon chien ou mon chat a trop chaud : reconnaître l'urgence et agir",
+  "mots": [
+   "coup de chaleur chien",
+   "chien halète",
+   "chat qui halète",
+   "chien trop chaud camping-car",
+   "chien malade chaleur",
+   "golden canicule",
+   "bouledogue chaleur",
+   "chien qui bave",
+   "chien enfermé voiture",
+   "alerte température chien",
+   "golpe de calor perro",
+   "Hitzschlag Hund"
+  ],
+  "reponse": "Halètement très fort, bave, vomissements, démarche titubante : c'est une urgence. Mettez-le à l'ombre, mouillez-le peu à peu à l'eau fraîche, jamais glacée, ventilez, et partez chez le vétérinaire même s'il va mieux.",
+  "verifier": [
+   {
+    "quoi": "Sa température, si vous savez la prendre",
+    "comment": "Thermomètre rectal, à deux personnes.",
+    "si": "Normale : 38 à 39 °C environ. Plus de 40,5 °C : urgence vitale."
+   },
+   {
+    "quoi": "Son profil",
+    "comment": "Nez écrasé, âgé, gros, malade du cœur ?",
+    "si": "Il craque bien plus tôt que les autres : jamais de sortie en plein soleil."
+   }
+  ],
+  "etapes": [
+   "Sortez-le du véhicule, à l'ombre ou au frais.",
+   "Mouillez progressivement tout le corps, ventilez.",
+   "Proposez de l'eau, sans forcer.",
+   "Appelez le vétérinaire en route : il vous dira quoi faire.",
+   "Jamais de bain glacé d'un coup : il refroidit moins bien."
+  ],
+  "solutions": [
+   {
+    "nom": "Emmener l'animal ou rester à deux",
+    "pour": "Tous",
+    "plus": "La seule vraie sécurité",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Tapis rafraîchissant et gamelle antidébordement",
+    "pour": "Voyage d'été",
+    "plus": "",
+    "moins": "Ne remplace pas l'ombre",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Lanterneau ventilé avec thermostat",
+    "pour": "Absences courtes par temps doux",
+    "plus": "Se déclenche seul",
+    "moins": "Ne protège pas en canicule",
+    "budget": "environ 550 €, hors pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Thermomètre qui alerte votre téléphone",
+    "pour": "En plus d'une personne proche",
+    "plus": "Prévient vite",
+    "moins": "Dépend du réseau",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "24 °C dehors : 40 °C dans une voiture en 30 minutes, même à l'ombre et vitres entrouvertes.",
+   "29 °C dehors : le chien atteint 42 °C en 20 à 50 minutes. Une fois sur deux, il meurt."
+  ],
+  "attention": "Ne laissez pas un animal seul dans le camping-car dès qu'il fait chaud, même « cinq minutes », même avec la clim.",
+  "astuce": "",
+  "voir": [
+   "p_chien",
+   "canicule",
+   "ventilateur-toit",
+   "clim-quand-allumer"
+  ],
+  "sources": [
+   {
+    "url": "https://www.santevet.com/articles/coup-de-chaleur-chez-le-chien-une-urgence-veterinaire",
+    "titre": "Coup de chaleur chez le chien",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.fr.ch/vie-quotidienne/animaux-de-compagnie/actualites/chaleur-dans-les-vehicules-danger-de-mort-pour-les-animaux",
+    "titre": "Canton de Fribourg : chaleur dans les véhicules et animaux",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.sante.fr/fortes-chaleurs-et-canicule-se-proteger-et-proteger-ses-proches",
+    "titre": "Santé.fr : fortes chaleurs et canicule",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "enfants-chaleur",
+  "theme": "climat",
+  "type": "vie",
+  "titre": "Canicule avec un bébé ou des enfants à bord : comment les garder au frais ?",
+  "mots": [
+   "bébé canicule",
+   "enfant chaleur camping-car",
+   "bébé trop chaud",
+   "enfants ont chaud la nuit",
+   "poussette soleil",
+   "bébé 30 degrés",
+   "coucher bébé chaleur",
+   "enfant seul voiture",
+   "nourrisson canicule",
+   "bébé camping-car été"
+  ],
+  "reponse": "Faites boire souvent sans attendre qu'ils réclament, gardez-les en couche ou sous-vêtements, dans l'endroit le plus frais du véhicule. Si la cellule dépasse la température du dehors, sortez. Et jamais un enfant seul à bord, même une minute.",
+  "verifier": [
+   {
+    "quoi": "La cellule",
+    "comment": "Thermomètre à la hauteur du lit de l'enfant.",
+    "si": "Plus chaud que dehors : sortez à l'ombre ou allez quelques heures dans un lieu climatisé."
+   },
+   {
+    "quoi": "Le bébé",
+    "comment": "Somnolent, boit mal, couches peu mouillées, fièvre ?",
+    "si": "Appelez le 15 ou le 112 sans attendre."
+   },
+   {
+    "quoi": "La poussette",
+    "comment": "Un tissu sec posé dessus ?",
+    "si": "Retirez-le : il emprisonne la chaleur. Préférez l'ombre et une ombrelle."
+   }
+  ],
+  "etapes": [
+   "Sorties avant 11 h ou après 21 h.",
+   "Eau sur le visage et les bras, bain tiède sous surveillance.",
+   "Le soir, couchez-les en bas, jamais dans la capucine.",
+   "En route, gardez de l'eau en réserve à portée de main."
+  ],
+  "solutions": [
+   {
+    "nom": "Petit ventilateur à batterie, hors de portée, sans le diriger sur le bébé",
+    "pour": "Sieste et nuit",
+    "plus": "Air qui bouge",
+    "moins": "",
+    "budget": "environ 28 à 50 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Camping branché avec clim, ou altitude",
+    "pour": "Bébé, canicule",
+    "plus": "Nuit fraîche",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Toile d'ombrage et pare-soleil latéraux",
+    "pour": "Voyage et campement",
+    "plus": "",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Canicule info service : 0 800 06 66 66."
+  ],
+  "attention": "Ne laissez jamais un enfant dans un véhicule fermé ou mal aéré, même pour une course courte. Vérifiez les places arrière à chaque arrêt.",
+  "astuce": "",
+  "voir": [
+   "bebe-voyage",
+   "chaleur-malaise",
+   "fraicheur-altitude",
+   "capucine-etuve",
+   "clim-quand-allumer"
+  ],
+  "sources": [
+   {
+    "url": "https://sante.fr/comment-proteger-votre-sante-et-celle-de-vos-enfants-en-cas-de-fortes-chaleurs",
+    "titre": "Santé.fr : protéger vos enfants de la chaleur",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.sante.fr/fortes-chaleurs-et-canicule-se-proteger-et-proteger-ses-proches",
+    "titre": "Santé.fr : fortes chaleurs et canicule",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.who.int/ar/news-room/fact-sheets/detail/climate-change-heat-and-health",
+    "titre": "OMS : chaleur et santé",
+    "langue": "ar"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "chauffage-premiere-fois",
+  "theme": "chauffage",
+  "type": "savoir-faire",
+  "titre": "Comment allumer mon chauffage la première fois ?",
+  "mots": [
+   "allumer le chauffage",
+   "mettre en route le chauffage",
+   "comment marche le truma",
+   "mode été hiver",
+   "démarrer chauffage camping car",
+   "chauffer l'eau sans chauffer",
+   "cp plus comment faire",
+   "bouton chauffage",
+   "premier allumage",
+   "j'ai changé de bouteille et ça ne démarre pas",
+   "chauffage location",
+   "symbole soleil flocon"
+  ],
+  "reponse": "Dans l'ordre : cheminée dégagée, 12 V allumé, gaz ouvert ou gazole au-dessus de la réserve, énergie choisie sur la commande, température demandée plus haute que celle de la cellule. Après un changement de bouteille, il faut souvent deux ou trois essais.",
+  "verifier": [
+   {
+    "quoi": "La cheminée",
+    "comment": "Regardez dehors, sur le côté ou le toit.",
+    "si": "Cache, neige, feuilles : dégagez avant d'allumer. Baie ouverte juste au-dessus : fermez-la."
+   },
+   {
+    "quoi": "Le 12 V",
+    "comment": "Tableau de bord de la cellule allumé, lampes qui éclairent.",
+    "si": "Rien ne s'allume : coupe-batterie ou batterie vide."
+   },
+   {
+    "quoi": "Le combustible",
+    "comment": "Gaz : bouteille ouverte et robinet du chauffage ouvert. Gazole : jauge bien au-dessus de la réserve, sinon il se coupe exprès.",
+    "si": "La cuisinière s'allume : le gaz arrive bien."
+   },
+   {
+    "quoi": "Le mode",
+    "comment": "Été : eau chaude seulement. Hiver : chauffage, avec ou sans eau chaude.",
+    "si": "Pas d'air chaud alors que l'eau chauffe : vous êtes en mode été."
+   }
+  ],
+  "etapes": [
+   "Choisissez l'énergie : gaz, gazole, électricité, ou les deux ensemble.",
+   "Demandez 22 °C et le petit régime de ventilation.",
+   "Attendez quelques minutes : l'appareil s'allume, puis souffle tiède, puis chaud.",
+   "Voyant qui clignote en vert : il travaille. Rouge : lisez le code et cherchez-le dans l'appli.",
+   "Eau chaude : environ 40 °C en mode économique, 60 °C en mode chaud."
+  ],
+  "solutions": [
+   {
+    "nom": "La notice de votre modèle",
+    "pour": "Tous",
+    "plus": "Dessins des symboles",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Révision et contrôle d'étanchéité",
+    "pour": "Occasion, chauffage jamais essayé, longue immobilisation",
+    "plus": "Sécurité",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Détecteur de monoxyde de carbone",
+    "pour": "Tous",
+    "plus": "Prévient avant le malaise",
+    "moins": "À remplacer à la date écrite dessus",
+    "budget": "environ 20 à 70 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Réglage habituel : 5 à 30 °C sur une commande numérique."
+  ],
+  "attention": "Éteignez avant de faire le plein, dans un garage, un parking fermé ou un ferry, et coupez aussi la mise en marche programmée ou à distance.",
+  "astuce": "Faites cet essai en septembre, pas le premier soir de gel.",
+  "voir": [
+   "heater",
+   "prechauffer-avant-depart",
+   "chauffage-odeur",
+   "chauffage-souffle-froid",
+   "h_trumacodes",
+   "chauffage-securite-co"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/allumer-chauffage-camping-car",
+    "titre": "Comment allumer le chauffage dans un camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.campingcarfrance.com/wp-content/uploads/2022/03/truma-heating-cp-plus-operating-instructions-FR.pdf",
+    "titre": "Notice d’une commande de chauffage numérique (fabricant)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/6-tipps-truma-combi-heizung/",
+    "titre": "10 conseils pour un chauffage combiné",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/f-12177-notice_technique.pdf",
+    "titre": "Notice d’un chauffage au gaz à air pulsé (fabricant)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/chauffages-de-camping-car",
+    "titre": "Les chauffages de camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "poele-a-bois",
+  "theme": "chauffage",
+  "type": "projet",
+  "titre": "Installer un poêle à bois ou à granulés dans un fourgon : bonne idée ?",
+  "mots": [
+   "poêle à bois",
+   "poêle à bois van",
+   "poêle à granulés camping-car",
+   "chauffage au bois camion",
+   "petit poêle",
+   "poêle fourgon homologation",
+   "poêle à bois assurance",
+   "wood burner campervan",
+   "Holzofen Wohnmobil",
+   "estufa de leña furgoneta"
+  ],
+  "reponse": "Pour un véhicule qui roule, non dans la plupart des cas : il est difficile, voire impossible, de le faire accepter au passage en véhicule aménagé, et l'assureur peut refuser de vous couvrir. Un chauffage à gazole ou à gaz posé par un atelier donne la même chaleur sans ce risque.",
+  "verifier": [
+   {
+    "quoi": "La carte grise",
+    "comment": "Le véhicule doit-il passer ou garder l'homologation VASP ?",
+    "si": "Demandez l'avis de l'organisme de contrôle par écrit avant tout achat."
+   },
+   {
+    "quoi": "L'assurance",
+    "comment": "Posez la question par écrit.",
+    "si": "Refus ou silence : n'installez pas."
+   },
+   {
+    "quoi": "L'usage",
+    "comment": "Vous roulez souvent, ou le véhicule reste sur un terrain ?",
+    "si": "Souvent : bois à transporter, cendres, poêle à refroidir avant de partir, fumée pour les voisins."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Chauffage à gazole à air",
+    "pour": "Fourgon, vie à l'année",
+    "plus": "Réservoir du véhicule, chauffe en roulant",
+    "moins": "Petit bruit, entretien",
+    "budget": "dès 500 à 600 € sans la pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Chauffage au gaz",
+    "pour": "Courts séjours, très silencieux",
+    "plus": "",
+    "moins": "Bouteilles à changer",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Chauffage à eau",
+    "pour": "Gros budget, vie à l'année",
+    "plus": "Chaleur douce, silence",
+    "moins": "Poids, prix",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Dans un volume si petit, un feu mal éteint ou un conduit bouché suffit à tuer par monoxyde de carbone. Un détecteur est indispensable.",
+  "astuce": "",
+  "voir": [
+   "choisir-chauffage",
+   "ajouter-chauffage-gazole",
+   "chauffage-securite-co",
+   "intoxication-co"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/chauffages-de-camping-car",
+    "titre": "Les chauffages de camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/poele-a-bois-camping-car/404900",
+    "titre": "Poêle à bois en camping-car : avis d’utilisateurs",
+    "langue": "fr"
+   },
+   {
+    "url": "https://sante.gouv.fr/intoxications-au-monoxyde-de-carbone-adopter-les-bons-gestes-peut-sauver-des-vies",
+    "titre": "Ministère de la Santé : monoxyde de carbone",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "chauffer-cuisiniere",
+  "theme": "chauffage",
+  "type": "savoir-faire",
+  "titre": "Puis-je me chauffer avec la cuisinière, le four ou un petit réchaud ?",
+  "mots": [
+   "se chauffer avec la gazinière",
+   "feux de cuisson pour chauffer",
+   "réchaud pour chauffer",
+   "four ouvert pour chauffer",
+   "chauffage d'appoint gaz",
+   "chauffage catalytique",
+   "chauffage à pétrole camping-car",
+   "bougies pour chauffer",
+   "poêle à pétrole",
+   "barbecue dans l'auvent",
+   "Kocher zum Heizen"
+  ],
+  "reponse": "Non, jamais. Ces flammes prennent l'air que vous respirez, rejettent beaucoup d'eau et peuvent produire du monoxyde de carbone, un gaz sans odeur qui tue en dormant. En attendant une réparation : prise 230 V et radiateur électrique, ou une nuit ailleurs.",
+  "verifier": [
+   {
+    "quoi": "Des maux de tête, des nausées, plusieurs personnes fatiguées ?",
+    "comment": "Tout de suite.",
+    "si": "Éteignez si vous le pouvez, sortez tout le monde, appelez le 15, le 18 ou le 112."
+   },
+   {
+    "quoi": "La vapeur",
+    "comment": "Les vitres ruissellent pendant que la flamme brûle ?",
+    "si": "C'est l'eau de la combustion : l'air se charge aussi de gaz brûlés."
+   }
+  ],
+  "etapes": [
+   "Mettez-vous tous dans la même zone, rideau de cabine fermé.",
+   "Couettes, bonnet, bouillotte bien fermée, vêtements secs.",
+   "Cherchez un camping ouvert : une prise change tout.",
+   "Appelez l'assistance avant la nuit, pas à 3 heures du matin."
+  ],
+  "solutions": [
+   {
+    "nom": "Petit radiateur électrique avec coupure en cas de chute",
+    "pour": "Camping, borne",
+    "plus": "Chauffe tout de suite",
+    "moins": "Attention à l'ampérage",
+    "budget": "dès 15 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Détecteur de monoxyde de carbone",
+    "pour": "Tous",
+    "plus": "",
+    "moins": "",
+    "budget": "environ 20 à 70 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Réparer ou remplacer le chauffage",
+    "pour": "Panne qui revient",
+    "plus": "",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Barbecue, brasero et chauffage à pétrole : jamais dedans, ni dans l'auvent, ni pour « tiédir » après usage.",
+  "astuce": "",
+  "voir": [
+   "chauffage-panne-nuit",
+   "chauffage-securite-co",
+   "intoxication-co",
+   "securite-monoxyde-barbecue",
+   "chauffage-electrique-seul"
+  ],
+  "sources": [
+   {
+    "url": "https://sante.gouv.fr/intoxications-au-monoxyde-de-carbone-adopter-les-bons-gestes-peut-sauver-des-vies",
+    "titre": "Ministère de la Santé : monoxyde de carbone",
+    "langue": "fr"
+   },
+   {
+    "url": "https://nidirect.gov.uk/news/carbon-monoxide-dangers-if-camping-caravanning-or-boating",
+    "titre": "Service public d’Irlande du Nord : monoxyde de carbone en camping",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.campingandcaravanningclub.co.uk/helpandadvice/camping-safety/",
+    "titre": "Camping and Caravanning Club : sécurité",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/tipps-und-tricks-zum-heizen-und-lueften-wohlfuehlklima",
+    "titre": "Bien chauffer et bien aérer",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "pluie-bruit-toit",
+  "theme": "climat",
+  "type": "vie",
+  "titre": "Le bruit de la pluie sur le toit m'empêche de dormir",
+  "mots": [
+   "pluie sur le toit",
+   "bruit gouttes camping car",
+   "insonoriser le toit",
+   "tambour quand il pleut",
+   "isolation phonique",
+   "bruit de pluie fourgon",
+   "goutte sur le lanterneau",
+   "ça tape sur le toit",
+   "bruit grêle",
+   "Regen auf dem Dach"
+  ],
+  "reponse": "Regardez d'abord où tombent les gouttes : un arbre qui s'égoutte ou un lanterneau tambour font bien plus de bruit que la pluie elle-même. Déplacez-vous de deux mètres. Si la tôle résonne partout, un isolant phonique collé sous le plafond la calme.",
+  "verifier": [
+   {
+    "quoi": "Une goutte régulière",
+    "comment": "Écoutez : une grosse goutte toujours au même endroit ?",
+    "si": "Arbre ou bord de toit : déplacez le véhicule."
+   },
+   {
+    "quoi": "Le lanterneau",
+    "comment": "Posez la main dessus pendant l'averse.",
+    "si": "Il vibre : un isolant de lanterneau amortit le bruit et garde la chaleur."
+   },
+   {
+    "quoi": "La tôle",
+    "comment": "Tapez doucement le plafond entre deux renforts.",
+    "si": "Son de tambour : surface à traiter. Son sourd : déjà isolé."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Changer de place, bouchons d'oreilles",
+    "pour": "Tous",
+    "plus": "Tout de suite",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Isolant de lanterneau",
+    "pour": "Gouttes au-dessus du lit",
+    "plus": "Moins de bruit, de froid et de soleil",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Bandes phoniques sous la tôle du toit",
+    "pour": "Fourgon, au moment d'isoler",
+    "plus": "Une partie de chaque panneau suffit souvent",
+    "moins": "Poids à compter, plafond à déposer",
+    "budget": "environ 12 à 57 € la bande ou le rouleau",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Une goutte qui tombe à l'intérieur n'est pas un bruit de pluie : c'est une infiltration à traiter sans attendre.",
+  "astuce": "",
+  "voir": [
+   "dormir-bruit",
+   "lanterneau-soleil",
+   "lant",
+   "x_bruitnuit"
+  ],
+  "sources": [
+   {
+    "url": "https://mon-camping-car.com/categorie-arma-comfort-et-isolant-phonique-1.html",
+    "titre": "Isolants phoniques pour camping-car (prix)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/lanterneau-mini-heki-air-40-x-40-blanc-creme-avec-aeration-permanente-pour-toit-de-25-a-50-mm-camping-car-fourgon-van-caravane-dometic.html",
+    "titre": "Lanterneau à aération permanente : consignes d’usage",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "cuisiner-chaleur",
+  "theme": "climat",
+  "type": "vie",
+  "titre": "Cuisiner en pleine chaleur sans transformer la cellule en four",
+  "mots": [
+   "cuisiner canicule",
+   "repas froid",
+   "cuisiner dehors",
+   "cuisson chauffe la cellule",
+   "manger quand il fait chaud",
+   "hotte camping-car",
+   "four en été",
+   "vapeur cuisine",
+   "repas sans cuisson"
+  ],
+  "reponse": "Mangez froid aux heures chaudes, et cuisinez tôt le matin ou dehors. Si vous devez cuire dedans : lanterneau grand ouvert, ventilateur ou hotte en marche, couvercle sur la casserole, et jamais le four.",
+  "verifier": [
+   {
+    "quoi": "Le lanterneau de la cuisine",
+    "comment": "Ouvert en grand avant d'allumer ?",
+    "si": "Sinon la chaleur et la vapeur restent sous le plafond."
+   },
+   {
+    "quoi": "Le lieu",
+    "comment": "Avez-vous le droit de cuisiner dehors ?",
+    "si": "Sur un parking, restez dedans. En camping ou en aire, regardez le règlement et l'interdiction de feu."
+   }
+  ],
+  "etapes": [
+   "Cuisez pour deux repas le matin.",
+   "Eau chaude dans une bouteille isotherme pour la journée.",
+   "Mettez à refroidir dehors, à l'ombre, avant de ranger au frigo."
+  ],
+  "solutions": [
+   {
+    "nom": "Repas froids, cuisson du matin",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Cuisson dehors sur un appareil stable",
+    "pour": "Camping",
+    "plus": "Rien ne chauffe dedans",
+    "moins": "Loin des toiles et des herbes sèches",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Prise de gaz extérieure",
+    "pour": "Séjours fixes",
+    "plus": "Une seule bouteille",
+    "moins": "Pose par un professionnel",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Un litre d'eau bouilli 15 minutes sans couvercle : environ un demi-litre de vapeur dans l'air."
+  ],
+  "attention": "Aliment resté longtemps au chaud : jetez-le au moindre doute.",
+  "astuce": "",
+  "voir": [
+   "canicule",
+   "p_frigochaud",
+   "gaz-prise-exterieure",
+   "taux-humidite"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/31493-dans-votre-camping-car-comment-garder-la-tete-froide-quand-il-fait-trop-chaud/",
+    "titre": "Garder la tête froide quand il fait trop chaud",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camper.help/entfeuchter/",
+    "titre": "Déshumidificateurs en camping-car : calculs et mesures",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/tipps-und-tricks-zum-heizen-und-lueften-wohlfuehlklima",
+    "titre": "Bien chauffer et bien aérer",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
  }
 ]
