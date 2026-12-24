@@ -1363,7 +1363,7 @@
    "Une pause toutes les 2 heures",
    "Vidange interdite sur l’autoroute hors des bornes prévues, gratuites sur certaines aires"
   ],
-  "attention": "Des voyageurs racontent avoir été endormis par un gaz ; aucune preuve n’a été trouvée dans nos lectures. Le vol pendant le sommeil, lui, est bien réel.",
+  "attention": "Des voyageurs racontent avoir été endormis par un gaz : cela n’a jamais été prouvé. Le vol pendant le sommeil, lui, est bien réel.",
   "astuce": "",
   "voir": [
    "p_detecteur",
@@ -4099,7 +4099,7 @@
    "Hors Union : 200 cigarettes ; 4 L de vin, 16 L de bière et 1 L d’alcool de plus de 22° (ou 2 L à 22° au plus)",
    "Hors Union : achats jusqu’à 300 € par voyageur en véhicule, 430 € en bateau, 150 € avant 15 ans",
    "Carburant : réservoir et 10 litres en bidon",
-   "Dans l’Union, repères : 90 L de vin, 110 L de bière, 10 L d’alcool de plus de 22°"
+   "Dans l’Union, repères par personne : 800 cigarettes ; 90 L de vin (dont 60 L de pétillant), 110 L de bière, 20 L d’alcool à 22° au plus, 10 L au-dessus"
   ],
   "attention": "Faux sacs, fausses lunettes : la contrefaçon est punie, même pour un seul objet.",
   "astuce": "",
@@ -4114,6 +4114,16 @@
    {
     "url": "https://www.douane.gouv.fr/fiche/franchises-douanieres-et-fiscales-en-quantites-et-en-valeurs",
     "titre": "Douane française — Franchises en quantités et en valeurs",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F812",
+    "titre": "Service-Public.fr — Rapporter de l’alcool de l’étranger",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F804",
+    "titre": "Service-Public.fr — Rapporter du tabac de l’étranger",
     "langue": "fr"
    }
   ],
@@ -4317,9 +4327,10 @@
    }
   ],
   "chiffres": [
-   "Seuil : 10 000 €"
+   "Seuil : 10 000 €, additionné pour un couple ou une famille",
+   "Non déclaré : amende de 50 % de la somme, et l’argent peut être confisqué"
   ],
-  "attention": "Ne pas déclarer coûte très cher : la douane peut retenir l’argent et appliquer une lourde amende.",
+  "attention": "À partir de 50 000 €, la douane demande la preuve de l’origine de l’argent.",
   "astuce": "",
   "voir": [
    "cartes-et-change",
@@ -4331,9 +4342,14 @@
     "url": "https://www.douane.gouv.fr/demarche/vous-voyagez-avec-de-largent-liquide-especes-instruments-negociables-au-porteur-or-0",
     "titre": "Douane française — Voyager avec de l’argent liquide",
     "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F794",
+    "titre": "Service-Public.fr — Transporter de l’argent hors de France",
+    "langue": "fr"
    }
   ],
-  "confiance": "moyenne"
+  "confiance": "élevée"
  },
  {
   "id": "drone",
@@ -5003,7 +5019,9 @@
     "qui": "soi-même"
    }
   ],
-  "chiffres": [],
+  "chiffres": [
+   "Croatie : péage sans barrière annoncé pour le 1er mars 2027, plaque à enregistrer avant de rouler — à vérifier avant le départ"
+  ],
   "attention": "On vous réclame un péage jamais pris ? Contestez en ligne avec vos dates et lieux.",
   "astuce": "",
   "voir": [
@@ -5013,6 +5031,7 @@
    "norvege",
    "italie",
    "slovenie",
+   "croatie",
    "plus-35t-europe",
    "peages-france"
   ],
@@ -5692,7 +5711,7 @@
    "vent-nuit",
    "gazole-hiver",
    "station-ski",
-   "incendie-inondation"
+   "securite-crue-inondation"
   ],
   "sources": [
    {
@@ -5779,6 +5798,8 @@
   "astuce": "",
   "voir": [
    "oubli-depart",
+   "premier-week-end",
+   "erreurs-debutant",
    "p_manoeuvre",
    "borne-services",
    "trop-de-bagages",
@@ -6245,7 +6266,7 @@
    "camping-car -20",
    "gazole qui gèle"
   ],
-  "reponse": "Oui, avec un véhicule bien isolé et préparé, de fin février à mars : plus de lumière, froid un peu moins dur. Il faut réchauffer l’eau propre ET l’eau grise, rouler au propane, avec du gazole de grand froid et de vrais pneus d’hiver.",
+  "reponse": "Oui, avec un véhicule bien isolé et préparé, de fin février à mars : plus de lumière, froid un peu moins dur. Il faut réchauffer l’eau propre ET l’eau grise, se chauffer au propane, avec du gazole de grand froid et de vrais pneus d’hiver.",
   "verifier": [
    {
     "quoi": "Les réservoirs",
@@ -6322,6 +6343,7 @@
    "finlande",
    "norvege",
    "suede",
+   "grand-froid-preparer",
    "eau-resistance-choisir",
    "eau-isoler-reservoir",
    "eau-hiver-sans-eau",
@@ -6978,6 +7000,8 @@
   "attention": "Aération du chauffage bouchée par la neige : risque d’intoxication au monoxyde de carbone. Un détecteur de monoxyde de carbone à bord est indispensable.",
   "astuce": "",
   "voir": [
+   "ski-montagne",
+   "cheminee-neige",
    "p_froid",
    "winter",
    "c_tank_gel",
@@ -7664,7 +7688,7 @@
    "corse",
    "ferry-reserver",
    "p_scooter",
-   "incendie-inondation"
+   "securite-feu-de-foret"
   ],
   "sources": [
    {
@@ -7860,6 +7884,9 @@
   "attention": "Jamais un enfant, une personne fragile ou un animal seul dans un véhicule fermé, même dix minutes.",
   "astuce": "",
   "voir": [
+   "fraicheur-altitude",
+   "dormir-30-degres",
+   "canicule",
    "chaud",
    "p_chaleur",
    "p_ombre",

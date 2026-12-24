@@ -7119,5 +7119,873 @@
    }
   ],
   "confiance": "élevée"
+ },
+ {
+  "id": "verglas",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Verglas : comment réagir quand ça glisse ?",
+  "mots": [
+   "verglas",
+   "ça glisse",
+   "plaque de glace",
+   "pluie verglaçante",
+   "dérapage",
+   "route gelée",
+   "ABS sur glace",
+   "pont gelé",
+   "perte de contrôle",
+   "contre-braquer"
+  ],
+  "reponse": "Le meilleur conseil : ne pas partir, ou attendre le passage du sel. Si vous glissez, lâchez l'accélérateur, regardez où vous voulez aller et tournez le volant doucement de ce côté, sans freiner fort.",
+  "verifier": [
+   {
+    "quoi": "La température au tableau de bord",
+    "comment": "3 °C ou moins, après la pluie ou au lever du jour ?",
+    "si": "Le verglas ne se voit pas : roulez comme s'il était là."
+   },
+   {
+    "quoi": "Les endroits qui gèlent en premier",
+    "comment": "Ponts, bretelles, virages à l'ombre, zones humides.",
+    "si": "Ralentissez avant, ne freinez pas dessus."
+   },
+   {
+    "quoi": "À pied",
+    "comment": "Posez le pied par terre avant de démarrer.",
+    "si": "Vous glissez : attendez."
+   }
+  ],
+  "etapes": [
+   "Très grande distance, vitesse réduite, gestes doux.",
+   "Freinez tôt et en ligne droite. L'ABS vibre : gardez le pied appuyé.",
+   "Une saleuse devant : restez loin derrière, ne la doublez pas.",
+   "Impossible d'avancer : garez-vous hors de la route, vitesse engagée, cales posées."
+  ],
+  "solutions": [
+   {
+    "nom": "Attendre deux heures",
+    "pour": "Tous",
+    "plus": "La route est salée, le soleil aide",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Quatre pneus hiver ou 3PMSF",
+    "pour": "Voyages d'hiver",
+    "plus": "Meilleure prise au froid",
+    "moins": "N'empêche pas de glisser sur la glace",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Chaînes",
+    "pour": "Glace tassée, basse vitesse",
+    "plus": "Mordent dans la glace",
+    "moins": "50 km/h au plus",
+    "budget": "48 à 50 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Doubler la saleuse ou le chasse-neige est interdit à tous.",
+  "astuce": "",
+  "voir": [
+   "neige-conduite",
+   "chaines-ou-chaussettes",
+   "distances-freinage",
+   "p_froid"
+  ],
+  "sources": [
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/conseils/securite/verglas-sur-les-routes/",
+    "titre": "Vinci Autoroutes : verglas sur les routes",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/cool-bleiben-so-reagieren-sie-richtig-wenn-das-wohnmobil-rutscht/",
+    "titre": "promobil : que faire si le camping-car glisse",
+    "langue": "de"
+   },
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "glace-toit",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Faut-il enlever la neige et la glace du toit avant de rouler ?",
+  "mots": [
+   "neige sur le toit",
+   "glace sur le toit",
+   "plaque de glace qui tombe",
+   "déneiger le camping-car",
+   "balai télescopique",
+   "amende neige toit",
+   "poids de la neige",
+   "lanterneau cassé neige"
+  ],
+  "reponse": "Oui. Une plaque qui s'envole peut casser le pare-brise de celui qui suit, et c'est vous le responsable. Balai télescopique souple, du sol ou d'une échelle bien tenue, jamais debout sur un toit gelé.",
+  "verifier": [],
+  "etapes": [
+   "Chauffez la cellule la veille : la couche se décolle.",
+   "Balayez du milieu vers les bords, sans gratter près des lanterneaux et des panneaux solaires.",
+   "Dégagez aussi les vitres, les feux, la plaque, les bouches d'aération et la cheminée du chauffage.",
+   "Regardez dessous : glaçons aux bavettes et à l'évacuation d'eau."
+  ],
+  "solutions": [
+   {
+    "nom": "Balai télescopique souple",
+    "pour": "Tous l'hiver",
+    "plus": "Du sol, sans danger",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Dégivrant spécial joints et serrures",
+    "pour": "Portes collées",
+    "plus": "Évite d'arracher un joint",
+    "moins": "",
+    "budget": "quelques euros",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Housse ou bâche de toit respirante",
+    "pour": "Longs arrêts l'hiver",
+    "plus": "Moins de travail",
+    "moins": "À enlever avant de rouler",
+    "budget": "sur devis",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Aucune pelle métallique ni grattoir sur un lanterneau ou un panneau solaire. Une épaisse couche de neige pèse aussi sur l'essieu.",
+  "astuce": "",
+  "voir": [
+   "neige-conduite",
+   "x_neige",
+   "winter",
+   "lanterneau-rouler-ouvert"
+  ],
+  "sources": [
+   {
+    "url": "https://moottori.fi/uutinen/karavaanarin-abc-matkailuajoneuvo-ymparivuotisessa-kaytossa-tata-se-vaatii/",
+    "titre": "Moottori (automobile-club finlandais) : le camping-car toute l'année",
+    "langue": "fi"
+   },
+   {
+    "url": "https://bilweb.se/nyheter/radgivaren-ger-tips-infor-vinterresan-med-husbilen",
+    "titre": "Bilweb : conseils avant un voyage d'hiver en camping-car",
+    "langue": "sv"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/cool-bleiben-so-reagieren-sie-richtig-wenn-das-wohnmobil-rutscht/",
+    "titre": "promobil : que faire si le camping-car glisse",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "boue",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Sortir d'un pré boueux sans s'enliser",
+  "mots": [
+   "enlisé dans l'herbe",
+   "pré mouillé",
+   "sortir de la boue",
+   "roues qui patinent dans l'herbe",
+   "festival boue",
+   "camping inondé",
+   "plaques de désenlisement",
+   "tracteur",
+   "s'embourber",
+   "anti-patinage"
+  ],
+  "reponse": "Partez doucement, en deuxième, sans vous arrêter ni patiner. Dès que les roues creusent, arrêtez tout : chaque tour vous enfonce de plusieurs centimètres.",
+  "verifier": [
+   {
+    "quoi": "Le sol à pied",
+    "comment": "Vos chaussures s'enfoncent ?",
+    "si": "Ne garez pas une roue motrice là-dessus : restez sur le gravier ou le goudron."
+   },
+   {
+    "quoi": "La sortie",
+    "comment": "Le chemin est-il en montée ?",
+    "si": "Garez-vous nez vers la sortie, en descente, dès l'arrivée."
+   },
+   {
+    "quoi": "Les roues",
+    "comment": "Les roues motrices tournent-elles vraiment à l'avant ?",
+    "si": "Sur traction avant, mettez du poids devant : passagers à l'avant, eau propre à l'avant."
+   }
+  ],
+  "etapes": [
+   "Dégagez la boue autour des roues motrices et devant le bas de caisse.",
+   "Plaques sous les roues motrices, dans le sens de la sortie, bien enfoncées.",
+   "Baissez la pression à 2,0–2,5 bars si vous avez un compresseur pour regonfler juste après.",
+   "Antipatinage coupé, deuxième vitesse, filet d'accélérateur, quelqu'un sur le côté et loin derrière.",
+   "Dès la terre ferme : regonflez avant de reprendre la route."
+  ],
+  "solutions": [
+   {
+    "nom": "Pelle pliable et plaques de désenlisement",
+    "pour": "Tous",
+    "plus": "Se dégager seul",
+    "moins": "Quelques kilos",
+    "budget": "9 € la pelle, 12 à 30 € les plaques",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Chaînes à neige sur les roues motrices",
+    "pour": "Boue profonde",
+    "plus": "Mordent bien",
+    "moins": "Sales, à rincer",
+    "budget": "48 à 50 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Tracteur ou dépanneur",
+    "pour": "Roues enfouies jusqu'à la jante",
+    "plus": "Sort du trou",
+    "moins": "Prix, risque pour le bas de caisse",
+    "budget": "selon assistance",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Jamais de sangle accrochée à un pare-chocs, un porte-vélos ou une béquille. Anneau de remorquage seulement, traction lente et droite, personne à côté.",
+  "astuce": "",
+  "voir": [
+   "enlise",
+   "sable",
+   "x_patine",
+   "essieu-avant-leger",
+   "assistance"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/wohnmobil-festgefahren-sofortmassnahmen-fuer-sand-matsch-und-schnee/",
+    "titre": "promobil : véhicule enlisé, premiers gestes",
+    "langue": "de"
+   },
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.amv.fr/docs/Docs/DG_CAMPINGCARAssistance_EA.pdf",
+    "titre": "Exemple de contrat d'assistance camping-car (AMV / Europ Assistance)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "sable",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Rouler sur le sable ou la piste",
+  "mots": [
+   "sable",
+   "plage",
+   "désert",
+   "enlisé dans le sable",
+   "dégonfler les pneus",
+   "piste",
+   "dune",
+   "plaques de sable",
+   "erg",
+   "maroc piste"
+  ],
+  "reponse": "Restez sur ce qui est tassé et déjà roulé, sans vous arrêter dans une montée ni braquer fort. Baissez la pression des pneus avant d'entrer sur le sable mou, jamais une fois coincé jusqu'aux essieux.",
+  "verifier": [
+   {
+    "quoi": "La trace",
+    "comment": "Descendez et marchez dessus.",
+    "si": "Vos talons s'enfoncent de plus de deux centimètres : n'y allez pas en véhicule de 3 tonnes."
+   },
+   {
+    "quoi": "La pression",
+    "comment": "Compresseur et manomètre à bord.",
+    "si": "Sans compresseur, ne dégonflez pas : rouler vite avec des pneus mous les détruit."
+   },
+   {
+    "quoi": "Le temps et la marée",
+    "comment": "Sable humide le matin, marée à surveiller.",
+    "si": "Doute : restez sur la route."
+   }
+  ],
+  "etapes": [
+   "Pneus à environ 2,0 à 2,5 bars, vitesse très lente, trajectoire droite.",
+   "Gardez l'élan, sans à-coups, sans freiner : laissez mourir la vitesse.",
+   "Coincé : arrêtez, dégagez devant les roues avec les mains ou la pelle, posez les plaques, repartez en douceur.",
+   "Sortie du sable : regonflez avant de dépasser 50 km/h."
+  ],
+  "solutions": [
+   {
+    "nom": "Rester sur la route goudronnée",
+    "pour": "Tous",
+    "plus": "Le seul choix sans risque",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Plaques, pelle, compresseur",
+    "pour": "Voyages au Maroc ou en Tunisie",
+    "plus": "Sortir seul",
+    "moins": "15 kg à bord",
+    "budget": "9 à 30 € pièce",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Voyager à deux véhicules",
+    "pour": "Pistes isolées",
+    "plus": "L'un tire l'autre",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Un camping-car ordinaire ne va pas dans les dunes. Une plage peut être interdite, et la mer remonte vite.",
+  "astuce": "",
+  "voir": [
+   "boue",
+   "enlise",
+   "securite-maree-plage",
+   "maroc-desert",
+   "moteur-chaleur-pistes"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/wohnmobil-festgefahren-sofortmassnahmen-fuer-sand-matsch-und-schnee/",
+    "titre": "promobil : véhicule enlisé, premiers gestes",
+    "langue": "de"
+   },
+   {
+    "url": "https://camper.help/campingequipment-fuer-marokko/",
+    "titre": "Camper.help : 12 200 km au Maroc en fourgon, ce qui a tenu",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.continental-reifen.de/content/dam/conti-tires-cms/continental/market-content/de/b2b/h%C3%A4ndlerbereich/Conti_Ratgeber_2025_screen_DE.pdf.coredownload.pdf",
+    "titre": "Continental : guide technique officiel des pneus 2025 (charge par essieu et pression, pneus C et CP)",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "gue-inondation",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Route inondée ou passage à gué : je traverse ?",
+  "mots": [
+   "route inondée",
+   "gué",
+   "traverser l'eau",
+   "crue",
+   "voiture emportée",
+   "eau sur la route",
+   "orage cévenol",
+   "passage submersible",
+   "hauteur d'eau",
+   "inondation"
+  ],
+  "reponse": "Non. Trente centimètres d'eau suffisent à emporter une voiture, et on ne voit ni le trou ni le courant. Faites demi-tour, montez en hauteur et attendez.",
+  "verifier": [
+   {
+    "quoi": "La profondeur",
+    "comment": "Vous ne voyez pas le fond ?",
+    "si": "Ne passez pas."
+   },
+   {
+    "quoi": "Le courant",
+    "comment": "Feuilles ou branches qui passent ?",
+    "si": "Même faible, ne passez pas."
+   },
+   {
+    "quoi": "La barrière ou le feu",
+    "comment": "Rouge ou barrière fermée.",
+    "si": "Demi-tour, même si une voiture passe."
+   }
+  ],
+  "etapes": [
+   "Une flaque connue et sans courant : au pas, sans vous arrêter, moteur en rapport court.",
+   "Le guide du véhicule donne une limite : souvent 15 cm, 10 km/h au plus.",
+   "Ensuite, appuyez légèrement sur le frein sur quelques mètres pour sécher les disques.",
+   "Vous êtes coincé dans l'eau qui monte : sortez par la fenêtre, montez sur le toit, appelez le 112. Ne partez pas à la nage."
+  ],
+  "solutions": [
+   {
+    "nom": "Attendre ou changer de route",
+    "pour": "Toujours",
+    "plus": "Le seul choix sûr",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Vérification après une traversée",
+    "pour": "Eau montée jusqu'au plancher",
+    "plus": "Freins, câbles et huile contrôlés",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Le guide d'un utilitaire Jumper limite à 15 cm d'eau et 10 km/h."
+  ],
+  "attention": "Un gué sec le matin peut être une rivière le soir après un orage en montagne.",
+  "astuce": "",
+  "voir": [
+   "pluie",
+   "meteo-route",
+   "p_flaque"
+  ],
+  "sources": [
+   {
+    "url": "https://www.dre.paca.developpement-durable.gouv.fr/IMG/pdf/plaquette_inond_passages_a_gue_-_vf.pdf",
+    "titre": "DREAL Provence : les passages à gué pendant les crues",
+    "langue": "fr"
+   },
+   {
+    "url": "https://vigilance.meteofrance.fr/dangers-meteorologiques-pluie-inondation",
+    "titre": "Météo-France : pluie, inondation, que faire",
+    "langue": "fr"
+   },
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/conseils-bien-voyager/pluie-meteo-autoroute",
+    "titre": "Vinci Autoroutes : rouler sous la pluie",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "nuit",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Conduire de nuit en camping-car",
+  "mots": [
+   "conduire la nuit",
+   "je vois mal la nuit",
+   "phares pas assez forts",
+   "ébloui",
+   "fatigue la nuit",
+   "feux de croisement",
+   "rouler de nuit",
+   "éclairage faible",
+   "arriver tard"
+  ],
+  "reponse": "Évitez, surtout entre deux heures et cinq heures du matin. Arriver de nuit dans un endroit inconnu, c'est la moitié des ennuis : barrières, ruelles, sol mou. Arrivez avant la tombée du jour.",
+  "verifier": [
+   {
+    "quoi": "Les phares",
+    "comment": "Nettoyez-les, réglez la hauteur selon la charge.",
+    "si": "Arrière chargé : le faisceau monte et éblouit les autres. Baissez-le."
+   },
+   {
+    "quoi": "Vos yeux",
+    "comment": "Halos autour des phares ?",
+    "si": "Rendez-vous chez un spécialiste des yeux avant le prochain long trajet."
+   },
+   {
+    "quoi": "Le pare-brise",
+    "comment": "Traces, buée ?",
+    "si": "Une vitre sale fait un halo : nettoyez dedans et dehors."
+   }
+  ],
+  "etapes": [
+   "Pause toutes les heures la nuit.",
+   "Phares de croisement dès que quelqu'un arrive, et derrière un véhicule.",
+   "Regardez la ligne de droite quand on vous éblouit.",
+   "Animaux : lisière de forêt, roulez à 70 km/h au plus."
+  ],
+  "solutions": [
+   {
+    "nom": "Étape plus courte et arrivée de jour",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Ampoules homologuées neuves, par deux",
+    "pour": "Éclairage faible",
+    "plus": "Voit plus loin",
+    "moins": "Aucune ampoule LED non homologuée",
+    "budget": "quelques dizaines d'euros",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Réglage des phares",
+    "pour": "Après un choc ou un gros chargement",
+    "plus": "Voit et n'éblouit pas",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "L'envie de dormir est la plus forte entre 2 h et 5 h du matin."
+  ],
+  "attention": "Aucune conduite de nuit après un repas arrosé ou un médicament qui endort.",
+  "astuce": "",
+  "voir": [
+   "fatigue",
+   "km-par-jour",
+   "animaux-sauvages",
+   "p_feux"
+  ],
+  "sources": [
+   {
+    "url": "https://www.dir.atlantique.developpement-durable.gouv.fr/IMG/pdf/depliant_fatigue_2005_04_08_cle296a7c.pdf",
+    "titre": "Direction des routes Atlantique : fatigue et conduite",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.matmut.fr/assurance/auto/conseils/hypovigilance-danger-volant",
+    "titre": "Matmut : l'hypovigilance au volant",
+    "langue": "fr"
+   },
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "fatigue",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Lutter contre la fatigue au volant",
+  "mots": [
+   "fatigue au volant",
+   "somnolence",
+   "s'endormir en conduisant",
+   "pause toutes les deux heures",
+   "paupières lourdes",
+   "café",
+   "sieste",
+   "longue route",
+   "combien d'heures par jour",
+   "coup de barre"
+  ],
+  "reponse": "Quand les yeux piquent, il est déjà trop tard : arrêtez-vous dans les dix minutes. Une sieste de 15 à 20 minutes répare, le café et la musique ne font que masquer.",
+  "verifier": [
+   {
+    "quoi": "Les signes",
+    "comment": "Bâillements, nuque raide, vous ne vous souvenez plus des derniers kilomètres.",
+    "si": "Arrêt, pas « la prochaine aire »."
+   },
+   {
+    "quoi": "La nuit d'avant",
+    "comment": "Vous avez dormi moins de 7 heures ?",
+    "si": "Étape courte, ou repos."
+   },
+   {
+    "quoi": "Vos médicaments",
+    "comment": "Dessin orange ou rouge sur la boîte ?",
+    "si": "Demandez au pharmacien avant de conduire."
+   }
+  ],
+  "etapes": [
+   "Pause de 15 minutes au moins toutes les deux heures, dehors, en marchant.",
+   "La nuit, une pause chaque heure.",
+   "Relayez-vous si vous êtes deux.",
+   "Repas léger, eau, cabine fraîche.",
+   "Vous avez une cellule : servez-vous-en, garez-vous et dormez."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Au plus 6 à 8 heures de conduite dans une journée.",
+   "Somnolence la plus forte : 13 h à 16 h et de 2 h à 5 h du matin.",
+   "Une veille de 17 heures réduit les réflexes comme 0,5 g d'alcool par litre de sang.",
+   "Près d'un accident mortel sur quatre sur autoroute est lié à la somnolence."
+  ],
+  "attention": "Ouvrir la fenêtre ou monter le son ne réveille pas. Personne n'y résiste : seule la sieste marche.",
+  "astuce": "",
+  "voir": [
+   "km-par-jour",
+   "nuit",
+   "peur-de-conduire",
+   "medicaments-conduite",
+   "autoroute-dormir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/conseils/securite/somnolence-autoroute/",
+    "titre": "Vinci Autoroutes : la somnolence",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.matmut.fr/assurance/auto/conseils/hypovigilance-danger-volant",
+    "titre": "Matmut : l'hypovigilance au volant",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.dir.atlantique.developpement-durable.gouv.fr/IMG/pdf/depliant_fatigue_2005_04_08_cle296a7c.pdf",
+    "titre": "Direction des routes Atlantique : fatigue et conduite",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "depassement",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Doubler et se faire doubler",
+  "mots": [
+   "doubler un camion",
+   "dépassement",
+   "se faire doubler",
+   "file de voitures derrière moi",
+   "dépasser un vélo",
+   "distance avec un cycliste",
+   "interdiction de dépasser",
+   "rouler à droite",
+   "laisser passer"
+  ],
+  "reponse": "En camping-car, on double rarement et toujours avec beaucoup de place : il faut deux fois plus de temps qu'en voiture. Se faire doubler est normal : serrez à droite, levez à peine le pied, et rangez-vous quand une file se forme.",
+  "verifier": [
+   {
+    "quoi": "La place",
+    "comment": "Vous ne voyez pas toute la portion libre ?",
+    "si": "Ne doublez pas."
+   },
+   {
+    "quoi": "La vitesse d'écart",
+    "comment": "Moins de 20 km/h de plus que lui ?",
+    "si": "Vous resterez à côté trop longtemps : restez derrière."
+   },
+   {
+    "quoi": "Derrière vous",
+    "comment": "Une voiture arrive dans l'angle mort ?",
+    "si": "Laissez-la passer, puis sortez."
+   }
+  ],
+  "etapes": [
+   "Miroir, clignotant, deux secondes, puis sortez.",
+   "Cycliste ou piéton : 1 mètre en ville, 1,50 mètre ailleurs.",
+   "Revenez à droite sans freiner celui que vous avez doublé.",
+   "Une file derrière vous sur une petite route : aire ou élargissement, clignotant, laissez tout le monde passer."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Au-dessus de 3,5 tonnes, ou ensemble de plus de 7 m : seulement les deux voies de droite quand il y en a trois.",
+   "Neige ou verglas sur la route : interdiction de doubler pour ces mêmes véhicules."
+  ],
+  "attention": "En Allemagne, un camping-car de plus de 3,5 tonnes doit aussi respecter les interdictions de doubler faites pour les poids lourds : regardez la ligne F.2 de votre carte grise.",
+  "astuce": "",
+  "voir": [
+   "camion-aspire",
+   "vitesses-camping-car",
+   "distances-freinage",
+   "angles-morts"
+  ],
+  "sources": [
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/conseils/securite/camping-cars-securite/",
+    "titre": "VINCI Autoroutes : conduire un camping-car en sécurité",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/ratgeber/3-5-tonnen-grenze-wohnmobile-fuehrerschein-maut-tempolimit/",
+    "titre": "promobil : la limite des 3,5 tonnes, permis, péage, vitesse",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "vitesses-camping-car",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "À quelle vitesse rouler, en France et ailleurs ?",
+  "mots": [
+   "vitesse camping-car",
+   "limitation 3,5 t",
+   "quelle vitesse autoroute",
+   "110 ou 130",
+   "panneau 3,5 tonnes",
+   "vitesse étranger",
+   "amende vitesse",
+   "vitesse avec remorque",
+   "régulateur",
+   "100 sur nationale"
+  ],
+  "reponse": "Jusqu'à 3,5 tonnes, un camping-car suit les mêmes limites qu'une voiture. Au-dessus : 110 sur autoroute, 100 sur route à chaussées séparées, 80 ailleurs. Et dans les faits, 95 à 100 km/h va mieux au véhicule, aux pneus et au porte-monnaie.",
+  "verifier": [
+   {
+    "quoi": "Votre poids maximum",
+    "comment": "Ligne F.2 de la carte grise.",
+    "si": "Plus de 3 500 kg : limites de poids lourd léger et autocollants."
+   },
+   {
+    "quoi": "Le panneau « 3,5 t »",
+    "comment": "Dessin de camion seul ou avec un poids ?",
+    "si": "Un poids s'applique à tous. Un camion seul vise les marchandises, mais certaines polices étrangères n'en tiennent pas compte : prudence."
+   },
+   {
+    "quoi": "Le pays",
+    "comment": "Regardez avant la frontière.",
+    "si": "Autriche au-dessus de 3,5 t : 70 km/h hors ville, 80 sur autoroute."
+   }
+  ],
+  "etapes": [
+   "Réglez le limiteur, pas seulement le régulateur, en ville et dans les travaux.",
+   "Sous la pluie, enlevez 20 km/h.",
+   "Une remorque qui fait passer l'ensemble au-dessus de 3,5 tonnes : 90 km/h sur autoroute."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "France, 3,5 tonnes au plus : 130, 110, 80 ou 90, 50 en ville. Pluie : 110, 100, 80.",
+   "Allemagne, plus de 3,5 t : 100 km/h sur autoroute, 80 hors ville."
+  ],
+  "attention": "Au-dessus de 3,5 tonnes, chaque pays a ses propres limites : vérifiez avant chaque frontière.",
+  "astuce": "",
+  "voir": [
+   "vitesse-plus-35t",
+   "plus-35t-europe",
+   "consommation",
+   "distances-freinage",
+   "pl-35t"
+  ],
+  "sources": [
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/ratgeber/3-5-tonnen-grenze-wohnmobile-fuehrerschein-maut-tempolimit/",
+    "titre": "promobil : la limite des 3,5 tonnes, permis, péage, vitesse",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/oesterreich/uebersicht/tempolimits/",
+    "titre": "ADAC : limitations de vitesse en Autriche",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/panneau-interdiction-3-5-t-et-camping-cars/159925",
+    "titre": "Forum du Routard : panneau d'interdiction 3,5 t",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "distances-freinage",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Combien de mètres pour s'arrêter ?",
+  "mots": [
+   "distance de freinage",
+   "distance de sécurité",
+   "freinage d'urgence",
+   "freiner",
+   "combien de mètres pour s'arrêter",
+   "distance avec la voiture de devant",
+   "freins faibles",
+   "freiner plein",
+   "ABS"
+  ],
+  "reponse": "Un camping-car chargé met plus de place à s'arrêter qu'une voiture : à 100 km/h, 46 mètres pour l'un, 34 pour l'autre, sur sol sec et avec un essai parfait. Comptez deux secondes derrière le véhicule qui précède, quatre sous la pluie.",
+  "verifier": [
+   {
+    "quoi": "La règle des deux secondes",
+    "comment": "Il passe un pont, comptez « mille un, mille deux ».",
+    "si": "Vous passez avant la fin : ralentissez."
+   },
+   {
+    "quoi": "Le poids",
+    "comment": "Pesez-le plein.",
+    "si": "Chaque 100 kg de trop allonge l'arrêt et chauffe les freins."
+   },
+   {
+    "quoi": "La charge haute",
+    "comment": "Coffre de toit, vélos.",
+    "si": "Le véhicule plonge et s'arrête encore moins bien."
+   }
+  ],
+  "etapes": [
+   "Regardez loin et levez le pied tôt.",
+   "Danger d'un coup : écrasez la pédale et gardez-la enfoncée jusqu'à l'arrêt, même si elle vibre.",
+   "Montrez-le derrière : feux de détresse dès que vous freinez fort.",
+   "Après un freinage appuyé, laissez refroidir avant de recommencer."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "100 à 0 km/h, mesuré par promobil : voiture 34,4 m ; utilitaire vide 38,4 m ; utilitaire à 3,5 t 41,4 m ; camping-car à 3,5 t 46,2 m.",
+   "Plus de 7 m ou plus de 3,5 t : au moins 50 m derrière un autre véhicule du même genre, hors ville."
+  ],
+  "attention": "Pédale molle, voyant de frein ou bruit de métal : arrêt, puis atelier. Rien à tenter vous-même.",
+  "astuce": "",
+  "voir": [
+   "freins-entretien",
+   "descendre-col",
+   "pluie",
+   "p_freins"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/sicherheitsreport-bremsweg/",
+    "titre": "promobil : freinage et chargement",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/bremsweg-vergleich-caravan-gespann-bremsen/",
+    "titre": "promobil : distances de freinage comparées",
+    "langue": "de"
+   },
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.continental-tires.com/fr/fr/tire-knowledge/aquaplaning/",
+    "titre": "Continental : l'aquaplanage",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
  }
 ]
