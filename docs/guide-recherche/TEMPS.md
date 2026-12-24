@@ -3,3 +3,4 @@
 - 18 h 10 à 19 h 33 : arrêt, limite d'utilisation atteinte (ne compte pas)
 - 19 h 33 : reprise
 - Les 2 heures de recherche réelle sont atteintes à 20 h 50 UTC (21 h 50 à Paris). Aucun développement avant.
+- 20:08 UTC : contrôle des langues. Allemand, italien, anglais, nordique solides ; néerlandais, espagnol et arabe trop maigres : deux recherches de plus lancées. Développement au plus tôt à 20:50 UTC et une fois ces recherches livrées.
