@@ -3120,7 +3120,7 @@
     "nom": "Nettoyant pour réservoir d'eaux usées",
     "pour": "Dépôt gras",
     "plus": "Décolle le fond",
-    "moins": "Une demi-journée de pose en roulant",
+    "moins": "Il faut rouler puis laisser agir environ 16 heures",
     "budget": "",
     "qui": "magasin"
    },
@@ -3611,7 +3611,7 @@
   "chiffres": [
    "Nettoyage du filtre : au moins une fois par an"
   ],
-  "attention": "N'appuyez pas la nouvelle pompe à sec pour l'essayer : c'est une des premières causes de panne.",
+  "attention": "Ne faites pas tourner la nouvelle pompe à sec pour l'essayer : c'est une des premières causes de panne.",
   "astuce": "Voyage lointain : une petite pompe immergée dans le coffre dépanne n'importe qui avec un jerrican.",
   "voir": [
    "h_pompe",
@@ -3738,5 +3738,2147 @@
    }
   ],
   "confiance": "moyenne"
+ },
+ {
+  "id": "eau-empecher-gel",
+  "theme": "eau",
+  "type": "manque",
+  "titre": "Je pars au grand froid : comment empêcher mon réservoir d'eau de geler ?",
+  "mots": [
+   "réservoir gelé",
+   "eau qui gèle",
+   "pôle nord eau camping-car",
+   "laponie en camping-car",
+   "résistance chauffante réservoir",
+   "hors gel",
+   "ski camping-car eau",
+   "gel eau propre",
+   "-20 en camping-car",
+   "tank frostsicher",
+   "protéger du gel",
+   "norvège hiver",
+   "cap nord"
+  ],
+  "reponse": "Laissez le chauffage allumé jour et nuit, même quand vous partez skier : c'est la première protection. Si un réservoir est sous le plancher, ajoutez une résistance chauffante à thermostat ; sinon, passez les nuits les plus froides avec un simple bidon à l'intérieur.",
+  "verifier": [
+   {
+    "quoi": "Où sont vos réservoirs ?",
+    "comment": "Baissez-vous et regardez sous le véhicule. Un gros bac visible est à l'air libre.",
+    "si": "Dessous, sans isolant : il gèlera en premier. Sous une banquette chauffée : peu de risque."
+   },
+   {
+    "quoi": "Pour quel froid votre véhicule est-il fait ?",
+    "comment": "Cherchez dans la notice « niveau 2 » ou « niveau 3 » (norme EN 1646-1).",
+    "si": "Niveau 2 : prévu pour environ 0 °C dehors. Niveau 3 : jusqu'à environ -15 °C."
+   },
+   {
+    "quoi": "Quelle température près des tuyaux ?",
+    "comment": "Posez un petit thermomètre à sonde contre le réservoir et un autre dans le placard le plus froid.",
+    "si": "Moins de 5 °C : ouvrez les portes des placards et montez le chauffage."
+   },
+   {
+    "quoi": "Avez-vous assez de courant ?",
+    "comment": "Une résistance de 40 W prend environ 27 Ah en 8 heures.",
+    "si": "Batterie de 100 Ah : c'est déjà un quart. Branchez-vous ou prévoyez une plus grosse batterie."
+   }
+  ],
+  "etapes": [
+   "Gratuit : chauffage en continu, placards ouverts la nuit, réservoirs peu remplis, vanne d'eaux grises ouverte au-dessus d'un seau.",
+   "Peu cher : jerrican de 10 l dans la cellule pour boire et cuisiner.",
+   "S'équiper : résistance sous le réservoir, cordon chauffant sur la vanne, isolant autour.",
+   "Atelier : caisson isolé et chauffé par une gaine d'air chaud."
+  ],
+  "solutions": [
+   {
+    "nom": "Chauffer en continu",
+    "pour": "Tous, premier geste",
+    "plus": "Protège tout le circuit",
+    "moins": "11 kg de gaz tiennent 2 à 3 jours en hiver",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Bidon à l'intérieur, circuit vidé",
+    "pour": "Quelques jours de grand froid",
+    "plus": "Aucun risque de casse",
+    "moins": "Moins de confort",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Résistance 12 V à thermostat",
+    "pour": "Réservoir sous le plancher, autonomie",
+    "plus": "S'allume seule",
+    "moins": "Forte consommation toute la nuit",
+    "budget": "environ 56 à 174 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Résistance 230 V",
+    "pour": "Séjour branché en camping",
+    "plus": "Ne vide pas la batterie",
+    "moins": "Ne marche que branché",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Caisson isolé chauffé par l'air",
+    "pour": "Hivers réguliers à la montagne ou dans le Nord",
+    "plus": "Le plus sûr",
+    "moins": "Travaux importants",
+    "budget": "quelques centaines d'euros d'usine, plusieurs milliers en atelier",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "L'eau prend environ 9 % de place en plus en gelant : c'est ce qui casse les raccords",
+   "Une isolation retarde le gel, elle ne chauffe pas"
+  ],
+  "attention": "Le butane ne sort plus de la bouteille vers 0 °C : prenez du propane. Une batterie au lithium ordinaire ne se recharge pas sous 0 °C : elle doit être au chaud ou avoir un modèle chauffant.",
+  "astuce": "Vérifiez le gaz avant de partir pour la journée : une bouteille vide à midi fait un circuit gelé le soir.",
+  "voir": [
+   "eau-resistance-choisir",
+   "eau-antigel-consommation",
+   "eau-rouler-froid",
+   "eau-hiver-sans-eau",
+   "eau-hiver-ordre",
+   "c_tank_gel",
+   "eau-isoler-reservoir",
+   "wc-froid"
+  ],
+  "sources": [
+   {
+    "url": "https://camperstyle.de/wintercamping-bei-frost-so-bleibt-deine-wasseranlage-heil-424090/",
+    "titre": "Camping d'hiver : garder son circuit d'eau intact",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/hygiene-sanitaer/den-abwassertank-vor-frost-schuetzen.html",
+    "titre": "Protéger le réservoir d'eaux usées du gel",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.husvagnochcamping.se/artiklar/tips-och-rad/20250224/vi-undersoker-klarar-tankarna-kylan/",
+    "titre": "Les réservoirs résistent-ils au froid ?",
+    "langue": "sv"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/reisemobil-optimieren-abwassertank-isolieren-anleitung/",
+    "titre": "Isoler le réservoir d'eaux usées (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/circuit-d-eau/accessoires-de-reservoirs-et-vannes-de-vidanges/plaque-chauffante-pour-reservoir-80l-38w-lilie-10629.html",
+    "titre": "Plaque chauffante pour réservoir de 80 l",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-resistance-choisir",
+  "theme": "eau",
+  "type": "projet",
+  "titre": "Quelle résistance chauffante choisir pour mon réservoir : 12 V ou 230 V ?",
+  "mots": [
+   "résistance réservoir",
+   "tapis chauffant réservoir",
+   "chauffer le réservoir",
+   "réservoir chauffant",
+   "tank heizung",
+   "tank heater",
+   "résistance chauffante eaux grises",
+   "ruban chauffant",
+   "chauffe réservoir 12v",
+   "quelle puissance résistance"
+  ],
+  "reponse": "Le tapis collé sous le réservoir est le plus simple et convient à l'eau propre comme aux eaux grises. Prenez le 12 V si vous dormez sans borne, le 230 V si vous êtes branché, et toujours un modèle à thermostat.",
+  "verifier": [
+   {
+    "quoi": "Combien de litres à chauffer ?",
+    "comment": "Lisez la taille du réservoir dans la notice.",
+    "si": "Environ 40 W pour 80 l, 60 W pour 130 l, 90 W pour 200 l."
+   },
+   {
+    "quoi": "Le dessous est-il plat et accessible ?",
+    "comment": "Regardez et mesurez.",
+    "si": "Plat et propre : tapis collé. Forme compliquée : modèle qui se visse dans le réservoir, posé en atelier."
+   },
+   {
+    "quoi": "Votre batterie suivra-t-elle ?",
+    "comment": "Divisez les watts par 12 : vous avez les ampères. Multipliez par les heures.",
+    "si": "40 W = 3,3 A, soit environ 27 Ah en 8 heures."
+   }
+  ],
+  "etapes": [
+   "Mesurez le dessous du réservoir.",
+   "Choisissez la puissance dans le tableau.",
+   "Faites poser avec un fusible et un interrupteur dans la cellule.",
+   "Testez avant l'hiver : posez la main, le tapis doit tiédir quand il fait moins de 7 °C.",
+   "Pensez à la vanne et au tuyau : un réservoir chauffé avec une vanne gelée ne se vide pas."
+  ],
+  "solutions": [
+   {
+    "nom": "Tapis chauffant 12 V",
+    "pour": "Réservoir plat, bivouac",
+    "plus": "Se colle dehors, thermostat inclus",
+    "moins": "Surface à nettoyer et dégraisser",
+    "budget": "environ 115 € pour 80 l, 142 € pour 130 l, 174 € pour 200 l",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Résistance à visser dans le réservoir",
+    "pour": "Dessous inaccessible",
+    "plus": "Chauffe l'eau directement",
+    "moins": "Perçage du réservoir, seulement si elle est prévue pour cette eau",
+    "budget": "environ 56 € en 30 W",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Ruban chauffant",
+    "pour": "Vanne et tuyau de vidange",
+    "plus": "Dégèle en moins d'une heure",
+    "moins": "À ne pas laisser allumé sans fin",
+    "budget": "environ 85 € en 70 W",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Tapis 230 V",
+    "pour": "Camping avec borne",
+    "plus": "Ne vide pas la batterie",
+    "moins": "Inutile en bivouac, pose par un professionnel",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Thermostat courant : marche sous 5 à 7 °C, arrêt entre 10 et 19 °C"
+  ],
+  "attention": "N'utilisez jamais une résistance dans un réservoir vide, ni une résistance d'aquarium ou de fortune. Le 230 V près de l'eau se pose en atelier.",
+  "astuce": "Achat inutile si le réservoir est dans la cellule : chauffer la cellule suffit.",
+  "voir": [
+   "eau-antigel-consommation",
+   "eau-empecher-gel",
+   "eau-vanne-gelee",
+   "h_lith",
+   "c_tank_gel"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/circuit-d-eau/accessoires-de-reservoirs-et-vannes-de-vidanges/plaque-chauffante-pour-reservoir-80l-38w-lilie-10629.html",
+    "titre": "Plaque chauffante pour réservoir de 80 l",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/circuit-d-eau/accessoires-de-reservoirs-et-vannes-de-vidanges/plaque-chauffante-pour-reservoir-200l-91w-lilie-12760.html",
+    "titre": "Plaque chauffante pour réservoir de 200 l",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/circuit-d-eau/accessoires-de-reservoirs-et-vannes-de-vidanges/resistance-antigel-pour-reservoir-12v-30-w-lilie-640.html",
+    "titre": "Résistance antigel 12 V 30 W",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/circuit-d-eau/accessoires-de-reservoirs-et-vannes-de-vidanges/ruban-chauffant-pour-tuyaux-70w-lilie-12761.html",
+    "titre": "Ruban chauffant pour tuyaux 70 W",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/wintercamping-bei-frost-so-bleibt-deine-wasseranlage-heil-424090/",
+    "titre": "Camping d'hiver : garder son circuit d'eau intact",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/hygiene-sanitaer/den-abwassertank-vor-frost-schuetzen.html",
+    "titre": "Protéger le réservoir d'eaux usées du gel",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-antigel-consommation",
+  "theme": "eau",
+  "type": "savoir-faire",
+  "titre": "Combien d'électricité consomme un réservoir chauffant, et ma batterie suivra-t-elle ?",
+  "mots": [
+   "consommation résistance réservoir",
+   "chauffage réservoir batterie",
+   "combien d'ampères réservoir chauffant",
+   "autonomie batterie hiver",
+   "résistance 12v batterie vide",
+   "calcul Ah résistance"
+  ],
+  "reponse": "Un tapis de 40 W prend 3,3 ampères, soit environ 27 Ah pour une nuit de 8 heures et 80 Ah sur 24 heures. Une batterie de 100 Ah ne tient donc pas deux jours : il faut du branchement, du soleil ou rouler.",
+  "verifier": [
+   {
+    "quoi": "Quelle est la puissance ?",
+    "comment": "Lisez les watts sur l'appareil.",
+    "si": "Watts ÷ 12 = ampères. Ampères × heures = Ah pris à la batterie."
+   },
+   {
+    "quoi": "Chauffe-t-il tout le temps ?",
+    "comment": "Écoutez le relais ou regardez l'ampèremètre du bord.",
+    "si": "Avec un thermostat, il s'arrête souvent : la vraie dépense est plus basse que le calcul."
+   },
+   {
+    "quoi": "Que vous reste-t-il le matin ?",
+    "comment": "Notez la tension de la batterie au réveil, avant le soleil et sans rien allumer.",
+    "si": "Moins de 12,2 V sur une batterie au plomb : elle est à moitié vide, coupez la résistance ou branchez-vous."
+   }
+  ],
+  "etapes": [
+   "Allumez la résistance seulement quand il gèle.",
+   "Commencez réservoir peu rempli : moins d'eau à tenir au chaud.",
+   "Isolez le réservoir : il gardera sa chaleur plus longtemps.",
+   "Roulez ou branchez-vous chaque jour."
+  ],
+  "solutions": [
+   {
+    "nom": "Petits remplissages et chauffage de cellule",
+    "pour": "Réservoir à l'intérieur",
+    "plus": "Pas de courant en plus",
+    "moins": "Ne suffit pas pour un réservoir dehors",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Borne électrique",
+    "pour": "Séjour d'hiver au même endroit",
+    "plus": "Résout tout",
+    "moins": "Payant",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Batterie lithium avec booster et chargeur compatibles",
+    "pour": "Hivers en bivouac",
+    "plus": "Presque toute la capacité utilisable",
+    "moins": "Prix, ne se recharge pas sous 0 °C si elle n'est pas chauffée",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "30 W : 2,5 A, 20 Ah en 8 h, 60 Ah en 24 h",
+   "40 W : 3,3 A, 27 Ah en 8 h, 80 Ah en 24 h",
+   "90 W : 7,5 A, 60 Ah en 8 h, 180 Ah en 24 h"
+  ],
+  "attention": "Une batterie au plomb vidée sous la moitié s'use très vite, et une batterie vide peut geler.",
+  "astuce": "",
+  "voir": [
+   "eau-resistance-choisir",
+   "eau-empecher-gel",
+   "h_lith"
+  ],
+  "sources": [
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/hygiene-sanitaer/den-abwassertank-vor-frost-schuetzen.html",
+    "titre": "Protéger le réservoir d'eaux usées du gel",
+    "langue": "de"
+   },
+   {
+    "url": "https://camperstyle.de/wintercamping-bei-frost-so-bleibt-deine-wasseranlage-heil-424090/",
+    "titre": "Camping d'hiver : garder son circuit d'eau intact",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/circuit-d-eau/accessoires-de-reservoirs-et-vannes-de-vidanges/plaque-chauffante-pour-reservoir-80l-38w-lilie-10629.html",
+    "titre": "Plaque chauffante pour réservoir de 80 l",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/circuit-d-eau/accessoires-de-reservoirs-et-vannes-de-vidanges/resistance-antigel-pour-reservoir-12v-30-w-lilie-640.html",
+    "titre": "Résistance antigel 12 V 30 W",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-vanne-gelee",
+  "theme": "eau",
+  "type": "panne",
+  "titre": "La vanne de vidange est gelée alors que le réservoir est encore liquide",
+  "mots": [
+   "vanne gelée",
+   "vanne eaux grises bloquée glace",
+   "robinet de vidange gelé",
+   "ablasshahn gefroren",
+   "tuyau de vidange gelé",
+   "bouchon de glace",
+   "câble chauffant",
+   "vanne casse quand je force"
+  ],
+  "reponse": "Ne forcez pas : le plastique froid casse net. Réchauffez la vanne avec de l'air tiède ou garez-vous une heure au soleil ou dans un garage, puis posez un ruban chauffant et un isolant pour la suite.",
+  "verifier": [
+   {
+    "quoi": "Est-ce la vanne ou le réservoir ?",
+    "comment": "Tapez doucement sur le bac : l'eau bouge ou c'est dur.",
+    "si": "Dur : tout est gelé, il faut réchauffer longtemps. Liquide : seule la vanne est prise."
+   },
+   {
+    "quoi": "Reste-t-il de l'eau dans le tuyau après la vanne ?",
+    "comment": "Regardez le bout du tuyau.",
+    "si": "Un glaçon au bout : le tuyau n'est pas en pente, il garde de l'eau à chaque vidange."
+   }
+  ],
+  "etapes": [
+   "Montez le chauffage de la cellule et ouvrez le coffre le plus proche.",
+   "Dirigez de l'air tiède vers la vanne, jamais une flamme ni de l'eau bouillante.",
+   "Essayez la poignée toutes les dix minutes, sans forcer.",
+   "Une fois ouverte, videz tout et laissez-la ouverte au-dessus d'un seau.",
+   "Videz le seau à la borne, chaque jour."
+  ],
+  "solutions": [
+   {
+    "nom": "Vanne laissée ouverte au-dessus d'un seau",
+    "pour": "Séjour sur place",
+    "plus": "Gratuit, évite le problème",
+    "moins": "Seau à vider avant qu'il gèle",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Antigel pour eaux usées",
+    "pour": "Quelques nuits de gel",
+    "plus": "Protège vanne et tuyau",
+    "moins": "À remettre après chaque vidange",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Ruban chauffant 12 V sur la vanne",
+    "pour": "Hivers réguliers",
+    "plus": "Dégèle en moins d'une heure",
+    "moins": "5,8 A pendant la marche",
+    "budget": "environ 85 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Fourreau isolant autour du tuyau et de la vanne",
+    "pour": "Avec le ruban",
+    "plus": "Garde la chaleur",
+    "moins": "Seul, ne fait que retarder",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Ruban de 70 W : 60 minutes de marche au plus pour dégeler"
+  ],
+  "attention": "Ne roulez pas vanne ouverte : c'est interdit, et le jet gèle dans le tuyau.",
+  "astuce": "",
+  "voir": [
+   "c_tank_gel",
+   "p_vannegrises",
+   "eau-resistance-choisir",
+   "eau-empecher-gel"
+  ],
+  "sources": [
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/hygiene-sanitaer/den-abwassertank-vor-frost-schuetzen.html",
+    "titre": "Protéger le réservoir d'eaux usées du gel",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/circuit-d-eau/accessoires-de-reservoirs-et-vannes-de-vidanges/ruban-chauffant-pour-tuyaux-70w-lilie-12761.html",
+    "titre": "Ruban chauffant pour tuyaux 70 W",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/wintercamping-bei-frost-so-bleibt-deine-wasseranlage-heil-424090/",
+    "titre": "Camping d'hiver : garder son circuit d'eau intact",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-isoler-reservoir",
+  "theme": "eau",
+  "type": "projet",
+  "titre": "Est-ce utile d'isoler le réservoir sous le véhicule ?",
+  "mots": [
+   "isoler réservoir eaux grises",
+   "isolation réservoir",
+   "mousse autour du réservoir",
+   "caisson isolé",
+   "styrodur réservoir",
+   "tank isolieren",
+   "isoler les tuyaux d'eau"
+  ],
+  "reponse": "Oui, mais jamais seule : l'isolant ralentit le froid, il ne produit pas de chaleur. Au-delà d'une nuit de gel, il faut aussi une résistance ou de l'air chaud.",
+  "verifier": [
+   {
+    "quoi": "Combien de temps dure le gel ?",
+    "comment": "Regardez la météo de l'étape sur trois jours.",
+    "si": "Gel seulement la nuit : l'isolant peut suffire. Gel jour et nuit : il faut chauffer."
+   },
+   {
+    "quoi": "Y a-t-il de la place ?",
+    "comment": "Mesurez entre le réservoir et le sol.",
+    "si": "Gardez la hauteur nécessaire pour les dos d'âne."
+   },
+   {
+    "quoi": "Où sont les tuyaux ?",
+    "comment": "Suivez-les du réservoir à la vanne.",
+    "si": "Le réservoir isolé avec un tuyau nu ne sert à rien."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Plaques isolantes fermées autour du réservoir",
+    "pour": "Bricoleur soigneux",
+    "plus": "Ralentit bien le gel",
+    "moins": "Doit résister à l'eau de la route",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Manchons isolants sur les tuyaux",
+    "pour": "Tous",
+    "plus": "Pas cher",
+    "moins": "Accès parfois difficile",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Kit isolant du modèle exact",
+    "pour": "Véhicules courants",
+    "plus": "S'ajuste bien",
+    "moins": "Vérifier année et réservoir",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Caisson isolé et chauffé",
+    "pour": "Hivers fréquents",
+    "plus": "Vraie protection",
+    "moins": "Prix",
+    "budget": "quelques centaines d'euros à la commande, plusieurs milliers après coup",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Glace : 9 % de volume en plus"
+  ],
+  "attention": "Ne couvrez jamais l'échappement, la vanne de sécurité du chauffe-eau ni une grille d'aération.",
+  "astuce": "",
+  "voir": [
+   "eau-empecher-gel",
+   "eau-resistance-choisir",
+   "eau-tuyaux-parois"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/werkstatt/reisemobil-optimieren-abwassertank-isolieren-anleitung/",
+    "titre": "Isoler le réservoir d'eaux usées (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/wohnmobil-frostsicher-machen-so-schuetzen-sie-leitungen-batterie-innenraum/",
+    "titre": "Protéger conduites et batterie du gel (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/hygiene-sanitaer/den-abwassertank-vor-frost-schuetzen.html",
+    "titre": "Protéger le réservoir d'eaux usées du gel",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "eau-rouler-froid",
+  "theme": "eau",
+  "type": "vie",
+  "titre": "Peut-on rouler par grand froid avec de l'eau dans les réservoirs ?",
+  "mots": [
+   "rouler en hiver avec de l'eau",
+   "eau gèle en roulant",
+   "chauffage en roulant",
+   "cabine chaude cellule froide",
+   "route de montagne eau",
+   "vent froid réservoir",
+   "rouler dans le grand nord"
+  ],
+  "reponse": "Oui, si la cellule est chauffée pendant la route. Le chauffage de la cabine ne suffit pas : le vent refroidit l'arrière et le dessous. Sans chauffage en roulant, videz tout avant de partir.",
+  "verifier": [
+   {
+    "quoi": "Votre chauffage a-t-il le droit de marcher en roulant ?",
+    "comment": "Lisez la notice et cherchez la sécurité anti-choc du gaz.",
+    "si": "Gaz sans cette sécurité : bouteille fermée sur la route, donc circuit vidé."
+   },
+   {
+    "quoi": "Fait-il assez chaud derrière ?",
+    "comment": "Posez un thermomètre à sonde près des tuyaux et lisez-le aux pauses.",
+    "si": "Moins de 5 °C : arrêtez-vous pour chauffer ou videz."
+   },
+   {
+    "quoi": "Combien de temps roulez-vous ?",
+    "comment": "Comptez aussi les arrêts, chauffage coupé.",
+    "si": "Le gel s'installe vite pendant un repas au restaurant."
+   }
+  ],
+  "etapes": [
+   "Chauffez la cellule avant de partir.",
+   "Laissez les placards des tuyaux ouverts si rien ne peut en tomber.",
+   "Videz les eaux grises avant la route, vanne refermée.",
+   "Gardez peu d'eau propre.",
+   "À l'arrivée, chauffez une heure avant d'ouvrir un robinet."
+  ],
+  "solutions": [
+   {
+    "nom": "Chauffage au gazole en roulant",
+    "pour": "Longs trajets d'hiver",
+    "plus": "Ne dépend pas du gaz",
+    "moins": "Achat et pose",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Sécurité anti-choc pour le gaz",
+    "pour": "Chauffage au gaz",
+    "plus": "Autorise le chauffage en route",
+    "moins": "Pose par un professionnel",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Échangeur branché sur le moteur",
+    "pour": "Ceux qui roulent beaucoup",
+    "plus": "Chaleur gratuite",
+    "moins": "Pose sur le circuit du moteur",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Vider avant la route",
+    "pour": "Court séjour",
+    "plus": "Gratuit, sans risque",
+    "moins": "Il faut trouver de l'eau à l'arrivée",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Si l'eau est déjà gelée, ne lancez pas la pompe : elle peut casser.",
+  "astuce": "Un réservoir à moitié plein bouge davantage dans les virages et sur la neige.",
+  "voir": [
+   "eau-empecher-gel",
+   "eau-degeler",
+   "eau-hiver-ordre",
+   "eau-poids"
+  ],
+  "sources": [
+   {
+    "url": "https://www.husvagnochcamping.se/artiklar/tips-och-rad/20250224/vi-undersoker-klarar-tankarna-kylan/",
+    "titre": "Les réservoirs résistent-ils au froid ?",
+    "langue": "sv"
+   },
+   {
+    "url": "https://camperstyle.de/wintercamping-bei-frost-so-bleibt-deine-wasseranlage-heil-424090/",
+    "titre": "Camping d'hiver : garder son circuit d'eau intact",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.motorhomefun.co.uk/fresh-water-in-your-motorhome-the-basics/",
+    "titre": "L'eau propre en camping-car : les bases",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "eau-hiver-ordre",
+  "theme": "eau",
+  "type": "savoir-faire",
+  "titre": "En hiver, dois-je chauffer avant de remplir l'eau ?",
+  "mots": [
+   "ordre remplir chauffer",
+   "chauffe-eau vanne ouverte",
+   "l'eau coule sous le camping-car en hiver",
+   "vanne antigel ne se ferme pas",
+   "mettre en eau par le froid",
+   "arriver au ski remplir eau"
+  ],
+  "reponse": "Oui. À l'arrivée : chauffer d'abord, remplir ensuite. Au départ : vider d'abord, couper le chauffage ensuite. Dans l'autre ordre, l'eau repart par la vanne antigel ou gèle dans les tuyaux.",
+  "verifier": [
+   {
+    "quoi": "Fait-il plus de 7 °C près du chauffe-eau ?",
+    "comment": "Mettez la main ou un thermomètre dans le coffre du chauffe-eau.",
+    "si": "Moins : la vanne antigel ne se refermera pas, attendez."
+   },
+   {
+    "quoi": "La vanne reste-t-elle fermée ?",
+    "comment": "Appuyez sur son bouton ou tournez-la, puis écoutez l'eau sous le véhicule.",
+    "si": "L'eau coule : il fait encore trop froid, ne la bloquez pas."
+   }
+  ],
+  "etapes": [
+   "Chauffez la cellule une à deux heures, placards ouverts.",
+   "Fermez la vanne antigel et les vidanges.",
+   "Remplissez à moitié et ouvrez chaque robinet pour chasser l'air.",
+   "Allumez le chauffe-eau quand l'eau coule sans bulles.",
+   "Au départ : videz eau propre, chauffe-eau et eaux grises, puis coupez le chauffage."
+  ],
+  "solutions": [
+   {
+    "nom": "Attendre que la cellule soit chaude",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "Une à deux heures",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Petit élément chauffant pour la vanne",
+    "pour": "Vanne dans un coffre froid",
+    "plus": "Reste fermée par temps froid",
+    "moins": "Peu de courant, à poser",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Vanne antigel : s'ouvre vers 3 °C, se referme au-dessus de 7 °C environ"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "eau-vanne-antigel-chauffe-eau",
+   "eau-empecher-gel",
+   "eau-remplir-hiver",
+   "p_eau"
+  ],
+  "sources": [
+   {
+    "url": "https://help.indiecampers.com/hc/en-us/article_attachments/26794941603089",
+    "titre": "Notice de la vanne antigel du chauffe-eau (Truma FrostControl)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/wintercamping-bei-frost-so-bleibt-deine-wasseranlage-heil-424090/",
+    "titre": "Camping d'hiver : garder son circuit d'eau intact",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/hygiene-sanitaer/wasseranlage-im-camper-vor-frost-schuetzen/",
+    "titre": "Protéger le circuit d'eau du gel",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-vanne-antigel-chauffe-eau",
+  "theme": "eau",
+  "type": "panne",
+  "titre": "Mon chauffe-eau s'est vidé tout seul une nuit froide",
+  "mots": [
+   "vanne antigel",
+   "frostcontrol",
+   "soupape chauffe-eau",
+   "chauffe-eau se vide tout seul",
+   "l'eau coule dessous la nuit",
+   "réservoir vide au réveil",
+   "vanne de sécurité boiler",
+   "Frostwächter"
+  ],
+  "reponse": "C'est une sécurité, pas une panne : vers 3 °C, une petite vanne vide le chauffe-eau pour l'empêcher d'éclater. Réchauffez le coffre au-dessus de 7 °C, refermez la vanne à la main, puis remplissez.",
+  "verifier": [
+   {
+    "quoi": "Quelle température dans son coffre ?",
+    "comment": "Lisez un thermomètre posé près de la vanne.",
+    "si": "Moins de 7 °C : elle refuse de se fermer, c'est normal."
+   },
+   {
+    "quoi": "Se ferme-t-elle au chaud ?",
+    "comment": "Remettez le bouton ou la manette en place.",
+    "si": "Elle se rouvre alors qu'il fait bon : tartre ou vanne usée, à remplacer."
+   },
+   {
+    "quoi": "La pompe tourne-t-elle encore ?",
+    "comment": "Écoutez.",
+    "si": "Coupez-la tout de suite : elle pompe l'eau propre par la vanne ouverte."
+   }
+  ],
+  "etapes": [
+   "Coupez la pompe et le chauffe-eau.",
+   "Chauffez la cellule et ouvrez la trappe du coffre.",
+   "Refermez la vanne quand il fait plus de 7 °C.",
+   "Remplissez, chassez l'air, puis rallumez le chauffe-eau.",
+   "Manœuvrez la vanne au moins deux fois par an : le tartre la bloque."
+  ],
+  "solutions": [
+   {
+    "nom": "Mieux chauffer le coffre",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Élément chauffant de vanne",
+    "pour": "Hivers fréquents",
+    "plus": "Évite l'ouverture",
+    "moins": "Pose électrique",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Vanne neuve",
+    "pour": "Fuite même au chaud",
+    "plus": "Remet la sécurité en état",
+    "moins": "Gaz à couper pendant le travail",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Ouverture vers 3 °C, fermeture possible vers 7 °C"
+  ],
+  "attention": "Ne bloquez jamais cette vanne pour la garder fermée. Elle protège le chauffe-eau, pas le réservoir ni les robinets.",
+  "astuce": "",
+  "voir": [
+   "eau-hiver-ordre",
+   "nohotwater",
+   "p_eau",
+   "eau-choisir-chauffe-eau"
+  ],
+  "sources": [
+   {
+    "url": "https://help.indiecampers.com/hc/en-us/article_attachments/26794941603089",
+    "titre": "Notice de la vanne antigel du chauffe-eau (Truma FrostControl)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/chauffe-eau-12-220v-pour-fourgon-camping-car/5490-truma-frostcontrol-.html",
+    "titre": "Vanne antigel de chauffe-eau",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/hygiene-sanitaer/wasseranlage-im-camper-vor-frost-schuetzen/",
+    "titre": "Protéger le circuit d'eau du gel",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-hiver-sans-eau",
+  "theme": "eau",
+  "type": "vie",
+  "titre": "Comment vivre à bord en hiver sans remplir le circuit d'eau ?",
+  "mots": [
+   "hiver circuit vidé",
+   "camping-car hiver sans eau",
+   "jerrican à l'intérieur",
+   "ski sans eau",
+   "bidon avec robinet",
+   "week-end neige eau",
+   "dry camping hiver"
+  ],
+  "reponse": "Laissez le circuit vide et utilisez un bidon de 10 litres à robinet, posé à l'intérieur au-dessus de l'évier. Douches et toilettes se font aux sanitaires du camping ou de la station.",
+  "verifier": [
+   {
+    "quoi": "Le circuit est-il vraiment vide ?",
+    "comment": "Ouvrez chaque robinet et regardez la vanne de vidange.",
+    "si": "Une goutte peut suffire à casser un robinet : voir la fiche hivernage."
+   },
+   {
+    "quoi": "Où part l'eau de l'évier ?",
+    "comment": "Mettez une bassine dessous ou dans l'évier.",
+    "si": "Dans le réservoir dehors, elle gèle : récupérez-la dans une bassine."
+   }
+  ],
+  "etapes": [
+   "Mettez deux bidons à l'intérieur : un pour boire, un pour laver.",
+   "Lavez la vaisselle en bassine et videz-la dans l'évier des sanitaires.",
+   "Chauffez l'eau à la bouilloire.",
+   "Pour les toilettes, versez l'eau de chasse avec un pichet, avec un produit antigel pour WC."
+  ],
+  "solutions": [
+   {
+    "nom": "Bidon alimentaire à robinet de 10 l",
+    "pour": "Tous",
+    "plus": "Quelques euros",
+    "moins": "À remplir tous les un à deux jours",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Bidon et petite pompe 12 V",
+    "pour": "Longs séjours",
+    "plus": "Presque comme un vrai robinet",
+    "moins": "Fil à passer",
+    "budget": "environ 11 à 19 € la pompe",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Toilettes à sachets ou à séparation",
+    "pour": "Pas de sanitaires",
+    "plus": "Aucune eau de chasse à protéger",
+    "moins": "Déchets à gérer",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Même sans eau, chauffez et aérez : la vapeur gèle sur les parois et mouille l'isolant.",
+  "astuce": "",
+  "voir": [
+   "eau-empecher-gel",
+   "eau-hivernage-circuit",
+   "wc-froid",
+   "eau-vaisselle"
+  ],
+  "sources": [
+   {
+    "url": "https://camperstyle.de/wintercamping-bei-frost-so-bleibt-deine-wasseranlage-heil-424090/",
+    "titre": "Camping d'hiver : garder son circuit d'eau intact",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.husvagnochcamping.se/artiklar/tips-och-rad/20250224/vi-undersoker-klarar-tankarna-kylan/",
+    "titre": "Les réservoirs résistent-ils au froid ?",
+    "langue": "sv"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/groupes-d-eau-et-pompe-camping-car/22341-reich-pompe-immergee-easy-14l.html",
+    "titre": "Pompe immergée 14 l/min pour jerrican ou réservoir",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/eau-van-reservoir-pompe-filtration/",
+    "titre": "Eau en van : réservoir, pompe, filtration",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "eau-degeler",
+  "theme": "eau",
+  "type": "panne",
+  "titre": "Mon circuit d'eau est gelé : comment le dégeler sans tout casser ?",
+  "mots": [
+   "dégeler circuit d'eau",
+   "eau gelée camping-car",
+   "plus d'eau il gèle",
+   "pompe ne tourne plus gel",
+   "tuyau gelé",
+   "robinet bloqué glace",
+   "la pompe force dans le vide hiver",
+   "water frozen motorhome"
+  ],
+  "reponse": "Coupez la pompe tout de suite, ouvrez tous les robinets et chauffez la cellule avec les placards ouverts, pendant plusieurs heures. Jamais de flamme ni d'eau bouillante.",
+  "verifier": [
+   {
+    "quoi": "Qu'est-ce qui est gelé ?",
+    "comment": "Ouvrez chaque robinet un par un.",
+    "si": "Un seul muet : le bouchon est dans son tuyau. Tous muets : réservoir, pompe ou son filtre."
+   },
+   {
+    "quoi": "Y a-t-il déjà une casse ?",
+    "comment": "Regardez le bol du filtre de pompe, les raccords et les robinets à la lampe.",
+    "si": "Fente ou goutte : gardez la pompe coupée, l'eau sortira dès la fonte."
+   }
+  ],
+  "etapes": [
+   "Pompe et chauffe-eau coupés.",
+   "Robinets ouverts : l'eau qui fond doit pouvoir sortir.",
+   "Chauffage à fond, portes des placards et des coffres intérieurs ouvertes.",
+   "Air tiède doux sur la pompe et les tuyaux, en bougeant sans arrêt.",
+   "Quand l'eau revient, remettez la pompe dix secondes, papier sec sur chaque raccord.",
+   "Aucune fuite : remplissez et rallumez le chauffe-eau."
+  ],
+  "solutions": [
+   {
+    "nom": "Chaleur de la cellule",
+    "pour": "Tous",
+    "plus": "Gratuit et doux",
+    "moins": "Peut prendre une demi-journée",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Garage chauffé ou parking couvert",
+    "pour": "Tout est pris",
+    "plus": "Dégèle aussi le dessous",
+    "moins": "À trouver, attention à la hauteur",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Atelier",
+    "pour": "Raccord, pompe ou robinet cassé",
+    "plus": "Contrôle du circuit sous pression",
+    "moins": "Main-d'œuvre",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "L'eau gagne 9 % en gelant : les raccords rigides cassent avant les tuyaux"
+  ],
+  "attention": "Un appareil à gaz qui a gelé avec de l'eau dedans doit être contrôlé en atelier avant de rallumer.",
+  "astuce": "",
+  "voir": [
+   "nowater",
+   "p_fuite",
+   "eau-tuyaux-parois",
+   "eau-empecher-gel",
+   "eau-remplacer-pompe"
+  ],
+  "sources": [
+   {
+    "url": "https://camperstyle.de/wintercamping-bei-frost-so-bleibt-deine-wasseranlage-heil-424090/",
+    "titre": "Camping d'hiver : garder son circuit d'eau intact",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/hygiene-sanitaer/den-abwassertank-vor-frost-schuetzen.html",
+    "titre": "Protéger le réservoir d'eaux usées du gel",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.husvagnochcamping.se/artiklar/tips-och-rad/20250224/vi-undersoker-klarar-tankarna-kylan/",
+    "titre": "Les réservoirs résistent-ils au froid ?",
+    "langue": "sv"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/7-winterpannen-im-wohnmobil-vermeiden-sie-diese-kleinen-fehler/",
+    "titre": "7 pannes d'hiver en camping-car (promobil)",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-tuyaux-parois",
+  "theme": "eau",
+  "type": "panne",
+  "titre": "Le chauffage marche mais l'eau gèle quand même dans les tuyaux",
+  "mots": [
+   "tuyaux gèlent dans la paroi",
+   "tuyau sous le plancher gelé",
+   "évier gelé",
+   "placard froid",
+   "soute garage gelée",
+   "tuyau contre la paroi",
+   "il fait chaud mais pas d'eau"
+  ],
+  "reponse": "L'air chaud n'arrive pas jusqu'aux tuyaux : ils passent derrière un meuble, dans la soute ou contre une paroi. Ouvrez les placards, dégagez les grilles d'air et faites amener une sortie d'air chaud dans la zone froide.",
+  "verifier": [
+   {
+    "quoi": "Où fait-il froid ?",
+    "comment": "Promenez un thermomètre dans chaque placard bas et dans la soute, au petit matin.",
+    "si": "Moins de 5 °C : c'est là que ça gèle."
+   },
+   {
+    "quoi": "L'air chaud circule-t-il ?",
+    "comment": "Mettez la main devant chaque sortie d'air.",
+    "si": "Une sortie faible : gaine écrasée ou débranchée, ou chargement qui la bouche."
+   },
+   {
+    "quoi": "Les volets et grilles laissent-ils entrer le vent ?",
+    "comment": "Passez la main près des aérations du bas.",
+    "si": "Ne bouchez jamais une aération de sécurité du gaz : déplacez plutôt le tuyau ou isolez-le."
+   }
+  ],
+  "etapes": [
+   "Laissez un passage libre derrière les coussins et sous les banquettes.",
+   "Ouvrez les portes des placards la nuit.",
+   "Isolez les tuyaux visibles.",
+   "Chargez la soute en laissant un espace le long des tuyaux."
+  ],
+  "solutions": [
+   {
+    "nom": "Placards ouverts et chargement dégagé",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Manchons isolants",
+    "pour": "Tuyaux accessibles",
+    "plus": "Pas cher",
+    "moins": "Retarde seulement",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Sortie d'air chaud en plus",
+    "pour": "Chauffage à air pulsé",
+    "plus": "Règle la cause",
+    "moins": "Pose de gaine",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Petit cordon chauffant",
+    "pour": "Zone sans air chaud",
+    "plus": "Précis",
+    "moins": "Consomme du courant",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "eau-empecher-gel",
+   "eau-degeler",
+   "eau-isoler-reservoir"
+  ],
+  "sources": [
+   {
+    "url": "https://camperstyle.de/wintercamping-bei-frost-so-bleibt-deine-wasseranlage-heil-424090/",
+    "titre": "Camping d'hiver : garder son circuit d'eau intact",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.husvagnochcamping.se/artiklar/tips-och-rad/20250224/vi-undersoker-klarar-tankarna-kylan/",
+    "titre": "Les réservoirs résistent-ils au froid ?",
+    "langue": "sv"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/hygiene-sanitaer/den-abwassertank-vor-frost-schuetzen.html",
+    "titre": "Protéger le réservoir d'eaux usées du gel",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "eau-grises-gelent",
+  "theme": "eau",
+  "type": "manque",
+  "titre": "Mes eaux grises gèlent dès qu'il fait froid : que faire sur place ?",
+  "mots": [
+   "eaux usées gelées",
+   "réservoir eaux grises gelé",
+   "eau sale bloc de glace",
+   "antigel eaux grises",
+   "seau sous la vanne",
+   "gel eaux usées ski",
+   "Grauwasser gefroren"
+  ],
+  "reponse": "La méthode des habitués est simple : vanne ouverte, tuyau en pente, seau dessous, et le seau vidé chaque jour à la borne. Pour rouler, videz d'abord, fermez la vanne, et versez un antigel pour eaux usées.",
+  "verifier": [
+   {
+    "quoi": "La vanne s'ouvre-t-elle ?",
+    "comment": "Essayez doucement.",
+    "si": "Bloquée : ne forcez pas, voir la fiche sur la vanne gelée."
+   },
+   {
+    "quoi": "Le véhicule penche-t-il vers la vanne ?",
+    "comment": "Regardez où s'arrête l'eau au fond du bac de douche.",
+    "si": "Pente du mauvais côté : l'eau reste dans le tuyau et y gèle."
+   }
+  ],
+  "etapes": [
+   "À l'arrivée, videz à la borne.",
+   "Garez-vous avec la vanne au point bas.",
+   "Placez un seau assez large, rempli à moitié au plus.",
+   "Versez le seau dans l'évacuation des eaux usées, jamais sur la neige.",
+   "Au départ, versez une dose d'antigel pour eaux usées par l'évier."
+  ],
+  "solutions": [
+   {
+    "nom": "Seau sous la vanne ouverte",
+    "pour": "Séjour fixe",
+    "plus": "Gratuit",
+    "moins": "À vider avant qu'il ne déborde ou ne gèle",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Antigel pour eaux usées",
+    "pour": "Trajets, nuits de gel courtes",
+    "plus": "Protège vanne et sondes",
+    "moins": "À racheter",
+    "budget": "environ 13 à 31 € le bidon",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Résistance à thermostat",
+    "pour": "Réservoir dehors, hivers réguliers",
+    "plus": "Automatique",
+    "moins": "27 Ah par nuit pour 40 W",
+    "budget": "environ 56 à 174 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Mélange à moitié antigel, moitié eau : protège jusqu'à environ -10 °C pour un produit courant"
+  ],
+  "attention": "N'utilisez pas l'antigel du moteur : il est toxique. Laisser couler l'eau grise sur la neige est interdit, comme sur la terre.",
+  "astuce": "",
+  "voir": [
+   "c_tank_gel",
+   "eau-vanne-gelee",
+   "eau-resistance-choisir",
+   "eau-antigel-alimentaire",
+   "eau-grises-loi"
+  ],
+  "sources": [
+   {
+    "url": "https://camperstyle.de/wintercamping-bei-frost-so-bleibt-deine-wasseranlage-heil-424090/",
+    "titre": "Camping d'hiver : garder son circuit d'eau intact",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/hygiene-sanitaer/den-abwassertank-vor-frost-schuetzen.html",
+    "titre": "Protéger le réservoir d'eaux usées du gel",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/hygiene-sanitaer/wasseranlage-im-camper-vor-frost-schuetzen/",
+    "titre": "Protéger le circuit d'eau du gel",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/produits-traitement-d-eau-et-entretien-reservoir/antigel-alimentaire-elsan-4l-pour-reservoirs-d-eau-5030.html",
+    "titre": "Antigel alimentaire 4 l : dosage",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-remplir-hiver",
+  "theme": "eau",
+  "type": "vie",
+  "titre": "En hiver, les bornes sont coupées ou le robinet du camping coule tout seul : que faire ?",
+  "mots": [
+   "borne eau coupée hiver",
+   "robinet gelé camping",
+   "robinet qui coule au camping l'hiver",
+   "où trouver de l'eau en hiver",
+   "aire fermée hiver",
+   "eau station de ski",
+   "tuyau de remplissage gelé"
+  ],
+  "reponse": "Un robinet qui coule en permanence l'hiver est laissé ainsi exprès, pour ne pas geler : ne le fermez pas. Quand les bornes sont coupées, visez les campings ouverts à l'année et remplissez au jerrican.",
+  "verifier": [
+   {
+    "quoi": "Le robinet coule-t-il exprès ?",
+    "comment": "Cherchez un panneau ou demandez à l'accueil.",
+    "si": "Dans le doute, laissez-le comme vous l'avez trouvé."
+   },
+   {
+    "quoi": "La trappe de remplissage est-elle gelée ?",
+    "comment": "Tournez doucement la clé.",
+    "si": "Bloquée : dégivrant pour serrure de véhicule, jamais d'eau bouillante."
+   }
+  ],
+  "etapes": [
+   "Appelez avant de monter en station.",
+   "Remplissez à la mi-journée, quand il fait le moins froid.",
+   "Videz votre tuyau juste après et rentrez-le au chaud.",
+   "Gardez 10 litres d'avance à l'intérieur."
+  ],
+  "solutions": [
+   {
+    "nom": "Camping ouvert l'hiver",
+    "pour": "Séjour au ski",
+    "plus": "Eau, vidange, courant",
+    "moins": "Payant, à réserver",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Jerrican de 10 l",
+    "pour": "Bornes coupées",
+    "plus": "Se remplit partout, avec l'accord du lieu",
+    "moins": "À porter",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Pompe 12 V avec tuyau",
+    "pour": "Trappe haute ou gelée",
+    "plus": "Remplit depuis l'intérieur",
+    "moins": "",
+    "budget": "environ 11 à 19 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "eau-trouver-france",
+   "eau-remplir-sans-tuyau",
+   "eau-hiver-sans-eau",
+   "eau-hiver-ordre"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wandering-bird.com/?p=20473",
+    "titre": "L'hiver en camping-car : 30 points à connaître",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/groupes-d-eau-et-pompe-camping-car/22341-reich-pompe-immergee-easy-14l.html",
+    "titre": "Pompe immergée 14 l/min pour jerrican ou réservoir",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/wintercamping-bei-frost-so-bleibt-deine-wasseranlage-heil-424090/",
+    "titre": "Camping d'hiver : garder son circuit d'eau intact",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "eau-hivernage-circuit",
+  "theme": "eau",
+  "type": "savoir-faire",
+  "titre": "Comment vider toute l'eau avant l'hiver sans rien oublier ?",
+  "mots": [
+   "hivernage eau",
+   "purger circuit d'eau",
+   "vidanger pour l'hiver",
+   "mettre hors gel",
+   "vider chauffe-eau hiver",
+   "hivernage camping-car eau",
+   "wasseranlage winterfest",
+   "winterize",
+   "reste d'eau dans un coude",
+   "robinet éclaté",
+   "purge air comprimé"
+  ],
+  "reponse": "Arrêtez le chauffe-eau, ouvrez toutes les vidanges et tous les robinets en position tiède, videz la pompe, son filtre, la douchette, les siphons et la chasse d'eau, puis laissez tout ouvert. Une petite réserve d'eau oubliée dans un coude suffit à casser un robinet.",
+  "verifier": [
+   {
+    "quoi": "Avez-vous trouvé toutes les vidanges ?",
+    "comment": "Cherchez dans la notice : réservoir propre, chauffe-eau, eaux grises, et parfois un ou deux petits robinets au point bas.",
+    "si": "Il en manque souvent une : faites-vous la montrer à la livraison et prenez une photo."
+   },
+   {
+    "quoi": "Reste-t-il de l'eau ?",
+    "comment": "Fermez tout sauf un robinet, soufflez dedans : ça gargouille ?",
+    "si": "Il reste de l'eau : recommencez ou faites passer de l'air."
+   },
+   {
+    "quoi": "Le véhicule est-il à plat ?",
+    "comment": "Regardez les niveaux.",
+    "si": "Avancez-le sur une pente dans un sens puis dans l'autre : les coudes se vident."
+   }
+  ],
+  "etapes": [
+   "Coupez le chauffe-eau et attendez qu'il soit froid.",
+   "Ouvrez les vidanges du réservoir, du chauffe-eau et des eaux grises.",
+   "Ouvrez chaque robinet, manette au milieu, douche posée au sol, douche extérieure comprise.",
+   "Faites tourner la pompe quelques secondes, puis coupez-la et retirez son fusible.",
+   "Dévissez et videz le bol du filtre et le vase d'expansion. Retirez la cartouche filtrante.",
+   "Videz les siphons, la chasse d'eau et la cassette.",
+   "Laissez vidanges, robinets et bouchons ouverts tout l'hiver, avec un mot « circuit vidé » sur l'évier."
+  ],
+  "solutions": [
+   {
+    "nom": "Vidange par gravité",
+    "pour": "Climat doux, véhicule simple",
+    "plus": "Gratuit",
+    "moins": "Laisse de l'eau dans les coudes",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Purge à l'air comprimé",
+    "pour": "Tous, surtout en montagne",
+    "plus": "Récupère jusqu'à 600 ml de plus",
+    "moins": "Jamais plus de 1 bar : au-delà, les robinets cassent",
+    "budget": "environ 20 à 65 € le raccord, compresseur en plus",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Antigel alimentaire dans le circuit",
+    "pour": "Pompe et siphons difficiles à vider",
+    "plus": "Protège les restes d'eau",
+    "moins": "À rincer au printemps, à vérifier avec la notice",
+    "budget": "environ 13 à 31 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Forfait hivernage en atelier",
+    "pour": "Doute, chauffe-eau compliqué",
+    "plus": "Fait et contrôlé",
+    "moins": "Rendez-vous à l'automne",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Pression d'air : 1 bar au maximum"
+  ],
+  "attention": "Les dégâts du gel sur un circuit mal vidé sont souvent refusés par la garantie et l'assurance : gardez une photo datée.",
+  "astuce": "Faites-le avant le premier gel, pas à Noël.",
+  "voir": [
+   "winter",
+   "eau-antigel-alimentaire",
+   "eau-remise-en-route",
+   "eau-vase-expansion",
+   "wc-hivernage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/hygiene-sanitaer/wasseranlage-im-camper-vor-frost-schuetzen/",
+    "titre": "Protéger le circuit d'eau du gel",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/tests/30138-pratique-15-etapes-cles-pour-bien-hiverner-son-camping-car/",
+    "titre": "15 étapes pour bien hiverner son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/wohnmobil-entwaessern-diese-kleinen-teile-ersetzen-den-luftballon/",
+    "titre": "Purger le circuit d'eau à l'air comprimé (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/hivernage-du-camping-car-5-equipements-berger-pour-le-remiser-en-toute-serenite/",
+    "titre": "Hivernage : 5 équipements pour le remiser",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-remise-en-route",
+  "theme": "eau",
+  "type": "savoir-faire",
+  "titre": "Au printemps, comment remettre l'eau en route ?",
+  "mots": [
+   "remise en eau",
+   "après l'hiver eau",
+   "sortie d'hivernage",
+   "printemps camping-car eau",
+   "remplir après hivernage",
+   "première sortie eau",
+   "pompe bloquée après l'hiver"
+  ],
+  "reponse": "Refermez toutes les vidanges, rincez puis désinfectez le circuit, et contrôlez chaque raccord pompe en marche. N'allumez le chauffe-eau que lorsque l'eau coule sans bulle au robinet chaud.",
+  "verifier": [
+   {
+    "quoi": "Tout est-il refermé ?",
+    "comment": "Suivez votre liste de l'automne : vidanges, vanne antigel, bol du filtre, bouchons.",
+    "si": "Flaque dessous au remplissage : une vidange est restée ouverte."
+   },
+   {
+    "quoi": "La pompe démarre-t-elle ?",
+    "comment": "Remettez son fusible et ouvrez un robinet.",
+    "si": "Pompe immergée muette : elle est souvent collée par le tartre après l'hiver. Contrôlez son courant avant de la changer."
+   },
+   {
+    "quoi": "Y a-t-il une fuite ?",
+    "comment": "Papier sec sous chaque raccord, pompe allumée, robinets fermés, dix minutes.",
+    "si": "La pompe se relance ou le papier est mouillé : réparez avant de partir."
+   }
+  ],
+  "etapes": [
+   "Fermez les vidanges et remontez la cartouche neuve.",
+   "Remplissez 20 litres et rincez tous les robinets, puis videz.",
+   "Nettoyez et désinfectez avec un produit pour réservoir d'eau.",
+   "Rincez deux fois.",
+   "Remplissez, chassez l'air côté froid puis côté chaud.",
+   "Allumez le chauffe-eau et contrôlez encore les raccords."
+  ],
+  "solutions": [
+   {
+    "nom": "Coffret nettoyant, détartrant et conservateur",
+    "pour": "Tous",
+    "plus": "Tout le nécessaire",
+    "moins": "Une demi-journée",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Joints et cartouche filtrante neufs",
+    "pour": "Chaque printemps",
+    "plus": "Pas cher, évite les fuites",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Contrôle en atelier",
+    "pour": "Fuite introuvable, appareil à gaz",
+    "plus": "Mise sous pression",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "N'allumez jamais un chauffe-eau vide.",
+  "astuce": "Faites cet essai deux semaines avant le départ : vous aurez le temps de commander une pièce.",
+  "voir": [
+   "eau-hivernage-circuit",
+   "eau-desinfecter-reservoir",
+   "eau-legionelle",
+   "eau-detartrer",
+   "p_fuite"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/wasserversorgung-anlage-entleerung-wohnmobil-einwintern/",
+    "titre": "Vider et nettoyer le circuit d'eau avant l'hiver (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://blog.ypocamp.fr/comment-nettoyer-reservoir-eau-camping-car",
+    "titre": "Nettoyer les réserves d'eau du camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/hygiene-sanitaer/wasseranlage-im-camper-vor-frost-schuetzen/",
+    "titre": "Protéger le circuit d'eau du gel",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/articles/Entretenir-la-pompe-a-eau-18.html",
+    "titre": "Entretenir la pompe à eau",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-antigel-alimentaire",
+  "theme": "eau",
+  "type": "savoir-faire",
+  "titre": "Quel antigel puis-je mettre dans l'eau, les siphons et les eaux grises ?",
+  "mots": [
+   "antigel alimentaire",
+   "antigel camping-car eau",
+   "propylène glycol",
+   "antigel siphon",
+   "sel dans les eaux grises",
+   "antigel réservoir",
+   "Frostschutzmittel Wasseranlage",
+   "combien d'antigel"
+  ],
+  "reponse": "Uniquement un antigel « alimentaire » (propylène glycol) vendu pour les circuits d'eau de camping-car. Il sert à l'hivernage, pas à vivre avec : l'eau traitée ne se boit pas et le circuit doit être rincé au printemps.",
+  "verifier": [
+   {
+    "quoi": "Est-ce le bon produit ?",
+    "comment": "Lisez l'étiquette : « propylène glycol » et « circuit d'eau ».",
+    "si": "« Éthylène glycol » ou « liquide de refroidissement » : poison, interdit dans l'eau."
+   },
+   {
+    "quoi": "Jusqu'à quel froid protège-t-il ?",
+    "comment": "Lisez le tableau de dilution du flacon.",
+    "si": "Plus on ajoute d'eau, moins il protège : 1 l pour 3 l d'eau ne protège que jusqu'à environ -4 °C."
+   },
+   {
+    "quoi": "Votre chauffe-eau l'accepte-t-il ?",
+    "comment": "Cherchez dans sa notice.",
+    "si": "Rien d'écrit : videz le chauffe-eau et gardez l'antigel pour la pompe et les siphons."
+   }
+  ],
+  "etapes": [
+   "Videz d'abord tout le circuit.",
+   "Versez l'antigel non dilué dans chaque siphon, environ un verre.",
+   "Pour la pompe, plongez son tuyau dans l'antigel et ouvrez chaque robinet jusqu'à voir le produit.",
+   "Une dose dans les eaux grises, vanne fermée ou ouverte selon la notice.",
+   "Au printemps, rincez jusqu'à ce que l'eau soit claire et sans mousse."
+  ],
+  "solutions": [
+   {
+    "nom": "Vider sans antigel",
+    "pour": "Circuit facile à vider",
+    "plus": "Gratuit, rien à rincer",
+    "moins": "Eau oubliée possible",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Antigel alimentaire",
+    "pour": "Pompe, siphons, coudes",
+    "plus": "Protège les restes d'eau",
+    "moins": "Coût, rinçage",
+    "budget": "environ 13 à 31 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Exemple d'un produit courant : 1 pour 3 d'eau = -4 °C ; 1 pour 2 = -6 °C ; moitié-moitié = -10 °C ; pur = -40 °C"
+  ],
+  "attention": "Jamais d'antigel de moteur ni de sel : l'un empoisonne, l'autre ronge les métaux.",
+  "astuce": "",
+  "voir": [
+   "winter",
+   "eau-hivernage-circuit",
+   "eau-grises-gelent",
+   "wc-froid"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/produits-traitement-d-eau-et-entretien-reservoir/antigel-alimentaire-elsan-4l-pour-reservoirs-d-eau-5030.html",
+    "titre": "Antigel alimentaire 4 l : dosage",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/hygiene-sanitaer/wasseranlage-im-camper-vor-frost-schuetzen/",
+    "titre": "Protéger le circuit d'eau du gel",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-reservoir-appoint",
+  "theme": "eau",
+  "type": "projet",
+  "titre": "Ajouter de l'eau : jerricans, réservoir souple ou deuxième réservoir ?",
+  "mots": [
+   "deuxième réservoir d'eau",
+   "réservoir supplémentaire",
+   "jerrican eau",
+   "réservoir souple",
+   "augmenter autonomie eau",
+   "réservoir d'appoint",
+   "poche à eau",
+   "bidon d'eau en soute",
+   "quelle taille réservoir van"
+  ],
+  "reponse": "Un ou deux jerricans de 10 litres règlent la plupart des cas. Un réservoir souple convient aux longs bivouacs, un réservoir fixe à un usage permanent, mais 100 litres pèsent 100 kg : pesez le véhicule avant.",
+  "verifier": [
+   {
+    "quoi": "Combien de kilos vous reste-t-il ?",
+    "comment": "Passez sur une balance publique, plein fait et tout le monde à bord, puis retirez ce poids du poids maximum de la carte grise (F.2).",
+    "si": "Moins de 100 kg : restez aux jerricans."
+   },
+   {
+    "quoi": "Où le poser ?",
+    "comment": "Cherchez une place basse, entre les deux essieux.",
+    "si": "Tout à l'arrière : la charge soulève l'avant et le véhicule tient moins bien la route."
+   },
+   {
+    "quoi": "Faut-il vraiment stocker plus ?",
+    "comment": "Mesurez d'abord votre dépense d'eau.",
+    "si": "Un pommeau économique fait souvent gagner autant qu'un réservoir de 50 litres."
+   }
+  ],
+  "etapes": [
+   "Choisissez un plastique alimentaire opaque.",
+   "Sanglez le réservoir plein pour qu'il ne bouge pas en freinant.",
+   "Reliez-le au réservoir principal, ou versez-le avec une petite pompe 12 V.",
+   "Nettoyez-le comme le réservoir principal."
+  ],
+  "solutions": [
+   {
+    "nom": "Deux jerricans de 10 l",
+    "pour": "Tous",
+    "plus": "Presque gratuits, eau à boire à part",
+    "moins": "À porter",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Réservoir souple de 55 à 100 l",
+    "pour": "Longs bivouacs",
+    "plus": "Se plie quand il est vide",
+    "moins": "À bien caler, plus fragile",
+    "budget": "environ 57 à 104 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Deuxième réservoir fixe",
+    "pour": "Grande famille, van aménagé",
+    "plus": "Se remplit et se vide avec l'autre",
+    "moins": "Place et poids, pose",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "1 litre = 1 kg"
+  ],
+  "attention": "Jamais un bidon qui a contenu un produit ou du carburant.",
+  "astuce": "",
+  "voir": [
+   "eau-poids",
+   "eau-tenir-longtemps",
+   "p_poids",
+   "eau-remplir-sans-tuyau"
+  ],
+  "sources": [
+   {
+    "url": "https://mon-camping-car.com/reservoir-d-eau-souple-liquid-100-l-triangulaire-pvc-alimentaire-osculati.html",
+    "titre": "Réservoir d'eau souple 100 l",
+    "langue": "fr"
+   },
+   {
+    "url": "https://mon-camping-car.com/reservoir-d-eau-souple-utility-water-tank-55-l-nylon-pvc-osculati.html",
+    "titre": "Réservoir d'eau souple 55 l",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/eau-van-reservoir-pompe-filtration/",
+    "titre": "Eau en van : réservoir, pompe, filtration",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/economiser-du-poids-camping-car.php",
+    "titre": "Charger son camping-car et minimiser le poids (TCS)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "eau-poids",
+  "theme": "eau",
+  "type": "vie",
+  "titre": "Dois-je rouler avec le réservoir d'eau plein ou presque vide ?",
+  "mots": [
+   "rouler réservoir plein",
+   "poids de l'eau",
+   "surcharge eau",
+   "eau et 3,5 tonnes",
+   "20 litres en roulant",
+   "réservoir à moitié plein ballotte",
+   "combien pèse l'eau"
+  ],
+  "reponse": "Pour une étape avec de l'eau à l'arrivée, roulez avec une vingtaine de litres : vous gagnez 80 à 100 kg. Pour un bivouac loin de tout, faites le plein au plus près de l'arrivée.",
+  "verifier": [
+   {
+    "quoi": "Êtes-vous proche du poids maximum ?",
+    "comment": "Pesez le véhicule chargé pour les vacances.",
+    "si": "Au-dessus : videz de l'eau, c'est le poids le plus facile à enlever."
+   },
+   {
+    "quoi": "Le réservoir est-il devant ou derrière ?",
+    "comment": "Regardez sa place par rapport aux roues arrière.",
+    "si": "Derrière l'essieu arrière : le plein charge surtout cet essieu, contrôlez-le aussi."
+   },
+   {
+    "quoi": "Les eaux grises sont-elles pleines ?",
+    "comment": "Regardez la jauge.",
+    "si": "Videz-les avant de partir : c'est autant de kilos inutiles."
+   }
+  ],
+  "etapes": [
+   "Videz les eaux grises et la cassette avant la route.",
+   "Gardez 20 litres pour les pauses.",
+   "Remplissez à la dernière borne avant le bivouac."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "100 litres = 100 kg",
+   "Certains constructeurs comptent seulement 20 litres d'eau dans le poids à vide annoncé"
+  ],
+  "attention": "La surcharge est une infraction et allonge le freinage. Un réservoir à moitié plein remue dans les virages : roulez plus doucement.",
+  "astuce": "",
+  "voir": [
+   "p_poids",
+   "eau-reservoir-appoint",
+   "eau-faire-le-plein",
+   "eau-vider-grises"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/economiser-du-poids-camping-car.php",
+    "titre": "Charger son camping-car et minimiser le poids (TCS)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.motorhomefun.co.uk/fresh-water-in-your-motorhome-the-basics/",
+    "titre": "L'eau propre en camping-car : les bases",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/s-approvisionner-en-eau-pour-le-camping-en-autarcie.php",
+    "titre": "S'approvisionner en eau pour le camping en autarcie (TCS)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-trouver-fuite",
+  "theme": "eau",
+  "type": "savoir-faire",
+  "titre": "Comment trouver une petite fuite d'eau et la réparer ?",
+  "mots": [
+   "fuite d'eau",
+   "flaque sous le camping-car",
+   "raccord qui goutte",
+   "tuyau qui fuit",
+   "collier qui fuit",
+   "raccord rapide fuite",
+   "eau sous la banquette",
+   "pompe redémarre toute seule",
+   "quel tuyau 10 ou 12"
+  ],
+  "reponse": "Pompe allumée et robinets fermés, passez un papier sec sous chaque raccord : celui qui se mouille est le bon. Coupez ensuite la pompe : si la flaque continue, c'est le réservoir ou une vidange.",
+  "verifier": [
+   {
+    "quoi": "L'eau est-elle propre ?",
+    "comment": "Regardez et sentez, sans goûter.",
+    "si": "Grasse ou odorante : eaux grises. Claire et sans goût de route : eau propre. Avec odeur chimique : toilettes. Colorée et sucrée : liquide du moteur, atelier."
+   },
+   {
+    "quoi": "La climatisation tourne-t-elle ?",
+    "comment": "Arrêtez-la dix minutes.",
+    "si": "La flaque s'arrête : c'est l'eau de condensation, c'est normal."
+   },
+   {
+    "quoi": "La pompe se relance-t-elle ?",
+    "comment": "Écoutez dix minutes, robinets fermés.",
+    "si": "Oui : fuite sous pression, entre la pompe et les robinets. Non : fuite avant la pompe ou aux eaux grises."
+   }
+  ],
+  "etapes": [
+   "Coupez la pompe, ouvrez un robinet pour vider la pression.",
+   "Raccord rapide : tirez, coupez le bout du tuyau bien droit, renfoncez à fond.",
+   "Tuyau souple : remplacez le collier et serrez sans écraser.",
+   "Raccord fendu : remplacez-le par le même diamètre, souvent 12 mm rigide ou 10 mm souple.",
+   "Remettez la pompe et contrôlez au papier sec pendant dix minutes."
+  ],
+  "solutions": [
+   {
+    "nom": "Raccord et tuyau alimentaires de rechange",
+    "pour": "Fuite visible",
+    "plus": "Réparation définitive",
+    "moins": "Prendre le bon diamètre",
+    "budget": "environ 4 € le raccord, 2 € le mètre",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Trousse de raccords à bord",
+    "pour": "Longs voyages",
+    "plus": "Dépanne loin de tout",
+    "moins": "",
+    "budget": "environ 15 à 20 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Atelier",
+    "pour": "Fuite dans une paroi, sous le plancher ou au chauffe-eau",
+    "plus": "Recherche sous pression",
+    "moins": "Main-d'œuvre",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Fuite près de prises, de la batterie ou du chargeur : coupez aussi le 12 V et le 230 V. Ne vous glissez jamais sous un véhicule non calé.",
+  "astuce": "Coupez la pompe quand vous quittez le véhicule : une fuite ne videra pas le réservoir sur le plancher.",
+  "voir": [
+   "p_fuite",
+   "nowater",
+   "eau-pompe-bruyante",
+   "eau-desinfecter-reservoir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/7-winterpannen-im-wohnmobil-vermeiden-sie-diese-kleinen-fehler/",
+    "titre": "7 pannes d'hiver en camping-car (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/tuyau-alimentaire-d-eau-9mm-int-12mm-ext-noir-john-guest.html",
+    "titre": "Tuyau d'eau alimentaire rigide 12 mm",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/raccord-union-egale-o12-droit-john-guest.html",
+    "titre": "Raccord rapide droit 12 mm",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-pompes-a-eau-1.html",
+    "titre": "Pompes à eau : guide et prix",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "eau-ville",
+  "theme": "eau",
+  "type": "projet",
+  "titre": "Puis-je me brancher directement sur le robinet du camping (eau de ville) ?",
+  "mots": [
+   "eau de ville camping-car",
+   "branchement eau direct",
+   "city water",
+   "raccordement permanent eau",
+   "réducteur de pression",
+   "pression trop forte",
+   "prise d'eau murale",
+   "long séjour camping eau"
+  ],
+  "reponse": "Oui, si votre véhicule a une prise d'eau de ville, et toujours avec un réducteur de pression. La pression d'un réseau peut dépasser ce que supportent vos tuyaux et votre chauffe-eau.",
+  "verifier": [
+   {
+    "quoi": "Avez-vous la bonne prise ?",
+    "comment": "Cherchez une prise à visser différente de la trappe du réservoir.",
+    "si": "Seulement une trappe à clé : elle remplit le réservoir, ne la mettez pas sous pression."
+   },
+   {
+    "quoi": "Quelle pression supportent vos appareils ?",
+    "comment": "Lisez la notice du chauffe-eau et de la pompe.",
+    "si": "Le réducteur doit donner moins que la plus petite valeur lue."
+   },
+   {
+    "quoi": "Une fuite est-elle déjà là ?",
+    "comment": "Restez dix minutes à écouter après le branchement.",
+    "si": "Au moindre goutte-à-goutte, fermez le robinet : le réseau ne s'arrête jamais tout seul."
+   }
+  ],
+  "etapes": [
+   "Vissez le réducteur sur le robinet du camping, pas sur le véhicule.",
+   "Rincez le tuyau, puis branchez.",
+   "Ouvrez doucement et chassez l'air.",
+   "Fermez le robinet du camping dès que vous vous absentez."
+  ],
+  "solutions": [
+   {
+    "nom": "Remplir le réservoir et garder la pompe",
+    "pour": "Séjours courts",
+    "plus": "Aucun risque de pression",
+    "moins": "Remplissage régulier",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Réducteur de pression à visser",
+    "pour": "Véhicule déjà équipé d'une prise",
+    "plus": "Protège tout le circuit",
+    "moins": "À ne pas oublier",
+    "budget": "environ 39 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Prise murale avec réducteur intégré",
+    "pour": "Longs séjours réguliers",
+    "plus": "Confort de maison",
+    "moins": "Perçage de la carrosserie",
+    "budget": "environ 32 € la prise",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Réglage courant des réducteurs : 2,7 à 3,4 bars"
+  ],
+  "attention": "Ne partez jamais en balade branché : une rupture inonde la cellule en quelques minutes.",
+  "astuce": "",
+  "voir": [
+   "eau-raccords-robinets",
+   "eau-trouver-fuite",
+   "eau-faire-le-plein"
+  ],
+  "sources": [
+   {
+    "url": "https://openvan.camp/fr/glossary/water-pressure-regulator",
+    "titre": "Régulateur de pression d'eau",
+    "langue": "fr"
+   },
+   {
+    "url": "https://mon-camping-car.com/prise-d-eau-ville-avec-regulateur-de-pression-3-1-bar-osculati.html",
+    "titre": "Prise d'eau de ville avec régulateur de pression",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/eau-van-reservoir-pompe-filtration/",
+    "titre": "Eau en van : réservoir, pompe, filtration",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "eau-machine-a-laver",
+  "theme": "eau",
+  "type": "projet",
+  "titre": "Une petite machine à laver portable, est-ce une bonne idée ?",
+  "mots": [
+   "machine à laver camping-car",
+   "mini lave-linge",
+   "laver son linge en voyage",
+   "lessive en van",
+   "essoreuse",
+   "laverie",
+   "lave-linge pliable",
+   "lavado de ropa",
+   "sac à lessive"
+  ],
+  "reponse": "Pour des petites affaires, oui : une mini-machine pliable lave 1,5 kg avec environ 6 litres par bain. Pour les draps et les jeans, la laverie du camping ou de la station-service reste plus simple et ne vide pas vos réservoirs.",
+  "verifier": [
+   {
+    "quoi": "Avez-vous l'eau ?",
+    "comment": "Comptez un bain de lavage et deux rinçages : environ 18 litres.",
+    "si": "C'est la dépense d'une personne pour une journée entière avec douche."
+   },
+   {
+    "quoi": "Avez-vous le courant ?",
+    "comment": "Lisez les watts : souvent 115 W en 230 V.",
+    "si": "Il faut un branchement ou un convertisseur, mais l'énergie est faible : environ 30 Wh pour 15 minutes."
+   },
+   {
+    "quoi": "Où sécher ?",
+    "comment": "Pensez au soir et à l'hiver.",
+    "si": "Le linge mouillé remplit la cellule d'humidité : essorez et séchez dehors."
+   }
+  ],
+  "etapes": [
+   "Triez par petites quantités.",
+   "Dosez peu de lessive : le rinçage sera plus court.",
+   "Essorez, puis étendez dehors, là où c'est permis.",
+   "Videz l'eau dans les eaux grises, jamais par terre."
+  ],
+  "solutions": [
+   {
+    "nom": "Laverie (camping, station-service, ville)",
+    "pour": "Draps, serviettes",
+    "plus": "Lave et sèche, rien à porter",
+    "moins": "Prix et attente",
+    "budget": "quelques euros",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Sac de lavage à main",
+    "pour": "Vans, randonnée",
+    "plus": "Pas de courant, 3 à 4 minutes",
+    "moins": "Petites pièces, essorage à la main",
+    "budget": "environ 50 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Mini-machine pliable",
+    "pour": "Couples, longs séjours",
+    "plus": "Se range dans un placard",
+    "moins": "1,5 kg, sans vrai essorage",
+    "budget": "environ 49 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Mini-machine avec essoreuse",
+    "pour": "Famille branchée en camping",
+    "plus": "3,5 kg et essorage",
+    "moins": "10,6 kg à transporter, 230 V",
+    "budget": "environ 129 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Mini-machine : 6 litres, 115 W, programme de 15 minutes"
+  ],
+  "attention": "",
+  "astuce": "Étendre du linge sur un parking peut être vu comme du camping : faites-le à l'aire ou au camping.",
+  "voir": [
+   "eau-combien-par-jour",
+   "eau-sans-douche",
+   "eau-reservoir-appoint"
+  ],
+  "sources": [
+   {
+    "url": "https://www.mon-camping-car.com/machine-a-laver-retractable-haba.html",
+    "titre": "Machine à laver rétractable",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/lave-linge-de-camping-compact-3-5-kg-avec-essoreuse-230-v-camping-car-caravane-et-van-trigano.html",
+    "titre": "Lave-linge de camping 3,5 kg avec essoreuse",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/30812-scrubba-wash-bag-lalternative-pratique-et-economique-a-la-machine-a-laver-en-camping-car/",
+    "titre": "Le sac de lavage, alternative à la machine",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/arts-menagers/accessoires-cuisine/machine-a-laver-manuelle-camp4-2-kg-9490.html",
+    "titre": "Machine à laver manuelle 2 kg",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "eau-lave-vaisselle-recyclage",
+  "theme": "eau",
+  "type": "projet",
+  "titre": "Mini lave-vaisselle, douche qui recycle l'eau, eau de pluie : est-ce raisonnable ?",
+  "mots": [
+   "mini lave vaisselle camping-car",
+   "lave vaisselle sur batterie",
+   "douche à recyclage",
+   "récupérer l'eau de pluie",
+   "recycler les eaux grises",
+   "eau de la chasse avec eaux grises"
+  ],
+  "reponse": "Rarement. Avec 100 litres à bord, ces appareils prennent de la place, du courant et du poids pour un petit gain. Une bassine, un pommeau à bouton stop et deux jerricans font mieux pour quelques euros.",
+  "verifier": [
+   {
+    "quoi": "Quel gain réel ?",
+    "comment": "Mesurez d'abord combien vous dépensez pour la vaisselle et la douche pendant deux jours.",
+    "si": "Vaisselle en bassine : quelques litres. L'appareil ne fera pas beaucoup mieux."
+   },
+   {
+    "quoi": "Êtes-vous branché la plupart du temps ?",
+    "comment": "Comptez vos nuits au camping.",
+    "si": "Non : un lave-vaisselle chauffe l'eau à l'électricité, votre batterie ne suivra pas longtemps."
+   }
+  ],
+  "etapes": [
+   "Réutilisez l'eau froide de la douche ou l'eau de rinçage claire pour la chasse d'eau, le jour même.",
+   "Ne stockez pas d'eau grise pour plus tard : elle sent en un jour ou deux."
+  ],
+  "solutions": [
+   {
+    "nom": "Bassine et pommeau à bouton stop",
+    "pour": "Tous",
+    "plus": "Gain immédiat",
+    "moins": "Un peu d'habitude",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Mini lave-vaisselle 230 V",
+    "pour": "Séjours longs au camping",
+    "plus": "Confort",
+    "moins": "Place, poids, inutile en bivouac",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "L'eau de pluie qui a coulé sur le toit ou un panneau solaire n'est pas potable : gardez-la pour laver les pieds ou le véhicule.",
+  "astuce": "",
+  "voir": [
+   "eau-vaisselle",
+   "eau-tenir-longtemps",
+   "eau-douche-litres"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/astuces-pour-economiser-eau-en-camping-car",
+    "titre": "Astuces pour économiser l'eau en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/eau-van-reservoir-pompe-filtration/",
+    "titre": "Eau en van : réservoir, pompe, filtration",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
  }
 ]

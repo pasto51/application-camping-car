@@ -68,3 +68,8 @@ Source écartée : bobilverden.no (refuse la fouille automatique) : ne pas la li
 Refus d'un site : ne changez ni d'adresse, ni d'outil, ni d'identité (ne vous faites pas passer pour un navigateur) pour lire quand même une page refusée. ManualsLib refuse : ne l'utilisez pas.
 
 Sources écartées : bobilverden.no, acpasion.net, manualslib.com, mylpg.eu (elles refusent la lecture automatique). Identifiez-vous simplement avec curl, jamais comme un navigateur (pas d'en-tête Chrome/Mozilla/Safari).
+
+La liste complète des sites écartés est dans `sites-ecartes.json` : ils refusent tous les robots, ou les assistants qui lisent pour quelqu'un. Ne les lisez pas, ne les citez pas.
+
+## Reprise (19 h 33 UTC)
+La limite d'utilisation peut couper le travail à tout moment : écrivez votre fichier par lots de 10 fiches au plus, enregistrés aussitôt. Ne relisez pas ce qui est déjà lu : terminez l'écriture d'abord, puis seulement les recherches qui manquent vraiment.

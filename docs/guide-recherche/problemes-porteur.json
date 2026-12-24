@@ -445,14 +445,14 @@
  },
  {
   "theme": "porteur",
-  "probleme": "Le régulateur de vitesse ou le démarrage de mon Ducato est capricieux à cause du capteur de pédale d’embrayage",
+  "probleme": "Où se trouve le capteur de pédale d’embrayage de mon Ducato et qui le change ?",
   "variantes": [
    "capteur pédale embrayage ducato",
    "contacteur d'embrayage"
   ],
-  "type": "panne",
-  "frequence": 2,
-  "deja": "x_regulateur",
+  "type": "savoir-faire",
+  "frequence": 1,
+  "deja": null,
   "solutions_vues": [
    "le capteur dit au véhicule si la pédale est enfoncée",
    "pièce située en haut de la pédale : échange par un atelier"
@@ -693,9 +693,8 @@
   "deja": "x_erreurcarburant",
   "solutions_vues": [
    "ne pas insister au démarreur",
-   "garder le ticket de carburant et demander un prélèvement de gazole à l’atelier",
-   "cas cité : injecteurs et pompe d’injection à remplacer, plusieurs milliers d’euros",
-   "faire changer le filtre à gazole aux dates prévues"
+   "cas raconté : quatre injecteurs annoncés morts (devis 3 000 €), puis la panne n’a pas disparu : demander un second diagnostic avant de payer",
+   "autres causes à écarter : vanne EGR, boîtier papillon, câblage"
   ],
   "sources": [
    "https://www.routard.com/forums/t/camping-car-grosse-panne-et-gasoil-douteux/305228"
@@ -860,9 +859,9 @@
   "frequence": 3,
   "deja": "p_modedegrade",
   "solutions_vues": [
-   "plusieurs propriétaires de camping-cars le racontent, parfois à quelques milliers de kilomètres",
-   "garder les factures et demander une prise en charge écrite, même juste après la garantie",
-   "éviter les fortes accélérations moteur froid"
+   "plusieurs propriétaires de camping-cars le racontent, parfois après quelques centaines de kilomètres",
+   "durée de garantie différente selon le pays et la version : la faire préciser par écrit",
+   "juste après la garantie : demander quand même une prise en charge, factures d’entretien à l’appui"
   ],
   "sources": [
    "https://www.routard.com/forums/t/probleme-dinjecteur-sur-ford-transit-170-ch-2-0/255121"
@@ -1046,10 +1045,10 @@
  },
  {
   "theme": "porteur",
-  "probleme": "Mon Volkswagen T6 a une trace blanche ou une fuite d’AdBlue sous le véhicule",
+  "probleme": "Mon Volkswagen T6 a une fuite d’AdBlue sous le véhicule",
   "variantes": [
    "fuite adblue t6",
-   "traces blanches sous le van",
+   "adblue qui coule sous le van",
    "conduite adblue transporter"
   ],
   "type": "panne",
@@ -1057,7 +1056,6 @@
   "deja": "p_adblue",
   "solutions_vues": [
    "T6 1.6 et 2.0 diesel 2015-2019 : conduite mal enclenchée sur l’injecteur d’AdBlue",
-   "rincer à l’eau claire ce qui a coulé sur la peinture",
    "atelier : remise en place ou échange de la conduite"
   ],
   "sources": [
@@ -1098,9 +1096,8 @@
   "frequence": 4,
   "deja": "start",
   "solutions_vues": [
-   "un boîtier ou un accessoire reste éveillé : autoradio, boîtier GPS, prise de diagnostic",
-   "débrancher d’abord les accessoires ajoutés et comparer",
-   "beaucoup de Sprinter ont deux batteries : faire tester les deux",
+   "un boîtier du véhicule ne s’endort pas après la fermeture et vide la batterie pendant la nuit",
+   "beaucoup de Sprinter récents ont deux batteries : faire tester les deux",
    "mainteneur de charge 12 V ou panneau solaire relié à la batterie moteur pendant les longs arrêts",
    "mesure du courant de repos en atelier"
   ],
@@ -1454,7 +1451,8 @@
   "solutions_vues": [
    "ne jamais rouler vérins sortis",
    "contrôler la batterie qui alimente la pompe et le gros fusible près de la pompe",
-   "remonter à la pompe à main selon la notice",
+   "retirer puis remettre ce fusible réinitialise parfois le système",
+   "remontée à la main selon la notice, puis poseur du système",
    "niveau et âge de l’huile hydraulique : vidange prévue par la notice"
   ],
   "sources": [
@@ -1498,11 +1496,11 @@
   "frequence": 3,
   "deja": "p_feuxvelo",
   "solutions_vues": [
-   "enfoncer l’adaptateur à fond et tourner jusqu’au blocage",
+   "essayer la remorque sur un autre véhicule pour savoir lequel est en cause",
    "nettoyer les contacts avec un nettoyant pour contacts électriques",
-   "fusibles et boîtier d’attelage",
-   "mauvaise masse : cause fréquente quand les feux s’allument bizarrement",
-   "essayer la remorque sur un autre véhicule pour savoir lequel est en cause"
+   "fusibles du porteur, y compris celui des feux de détresse",
+   "mauvaise masse",
+   "relais d’attelage en panne, souvent mal protégé sous le véhicule : échange peu coûteux, à placer dans un boîtier étanche"
   ],
   "sources": [
    "https://www.motorhomefun.co.uk/forum/threads/sos-no-power-to-trailer-socket.158521/",
@@ -1521,10 +1519,11 @@
   "frequence": 3,
   "deja": "p_camera",
   "solutions_vues": [
-   "vérifier que l’écran est sur la bonne entrée vidéo",
-   "prise de la caméra débranchée ou oxydée derrière l’écran ou à l’arrière",
-   "image déformée après un changement d’autoradio ou de batterie : refaire le réglage de l’écran",
-   "caméra ou câble à changer si l’image reste mauvaise sur un autre écran"
+   "écran bleu « no signal » : débrancher et rebrancher toutes les prises, côté écran et côté caméra (cas réglé ainsi)",
+   "image floue : mise au point de la caméra",
+   "image déformée ou agrandie : réglage de l’écran ou caméra non compatible avec le nouvel autoradio",
+   "rectangles de couleur ou écran noir : câble",
+   "en dernier, changer la caméra"
   ],
   "sources": [
    "https://www.routard.com/forums/t/probleme-camera-de-recul-camping-car/49073",

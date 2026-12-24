@@ -1,0 +1,1139 @@
+[
+ {
+  "id": "bases-electricite",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Je ne comprends rien à l'électricité du camping-car",
+  "mots": [
+   "électricité pour les nuls",
+   "comment marche l'électricité à bord",
+   "différence 12v 230v",
+   "ampère watt volt c'est quoi",
+   "c'est quoi un ah",
+   "batterie cellule batterie moteur",
+   "deux batteries",
+   "batterie auxiliaire",
+   "batterie de servitude"
+  ],
+  "reponse": "Il y a deux mondes à bord. Le 12 V vient de la batterie de la cellule et marche partout : lumières, pompe, chauffage, télé 12 V. Le 230 V, celui des prises de maison, ne marche que branché à une borne, sauf si vous avez un convertisseur.",
+  "verifier": [
+   {
+    "quoi": "Vos deux batteries",
+    "comment": "Une batterie moteur (souvent sous le capot ou le plancher) et une batterie cellule (souvent sous un siège, une banquette ou en soute). Regardez sur votre tableau de bord cellule : deux boutons ou deux icônes.",
+    "si": "La batterie moteur sert à démarrer. La batterie cellule sert à vivre. L'une peut être vide et l'autre pleine."
+   },
+   {
+    "quoi": "Ce qui marche sans borne",
+    "comment": "Débranchez la prise extérieure et essayez une lampe, la pompe, une prise de maison.",
+    "si": "La lampe et la pompe marchent, la prise 230 V non : c'est normal."
+   },
+   {
+    "quoi": "Ce qui recharge la batterie cellule",
+    "comment": "Trois sources : la borne (par le chargeur), la route (par l'alternateur), le soleil (par le panneau).",
+    "si": "S'il n'y en a aucune, la batterie se vide, même sans rien allumer."
+   }
+  ],
+  "etapes": [
+   "Retenez une seule formule : watts = volts × ampères. Un appareil de 60 W en 12 V prend 5 ampères.",
+   "La réserve d'une batterie s'écrit en ampères-heures (Ah). 100 Ah = 100 × 12 = 1 200 wattheures (Wh) sur l'étiquette.",
+   "On n'utilise pas tout : la moitié pour une batterie AGM, gel ou au plomb, au moins 80 % pour une lithium.",
+   "Ce qui chauffe ou refroidit consomme beaucoup. Ce qui éclaire ou fait du son consomme peu."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "100 Ah en AGM ou gel = environ 600 Wh utilisables ; en lithium = environ 960 Wh",
+   "Une télé 12 V économe : 15 W. Une bouilloire : 1 000 W, soit autant que 66 télés"
+  ],
+  "attention": "Dans une prise de maison, même alimentée par un convertisseur, le 230 V peut tuer. Ne démontez jamais une prise ou un coffret.",
+  "astuce": "Notez dans l'appli la capacité écrite sur votre batterie : presque toutes les réponses en dépendent.",
+  "voir": [
+   "mesurer-batterie",
+   "bilan-consommation",
+   "lire-tableau-commande",
+   "no12v",
+   "no230"
+  ],
+  "sources": [
+   {
+    "url": "https://camperstyle.de/stromverbrauch-und-stromsparen-im-wohnmobil/",
+    "titre": "Consommation électrique et économies",
+    "langue": "de"
+   },
+   {
+    "url": "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/",
+    "titre": "Vivre sans branchement : électricité, gaz, eau",
+    "langue": "de"
+   },
+   {
+    "url": "https://faq.carado.com/hc/da/article_attachments/27606915685149",
+    "titre": "Manuel d'utilisation constructeur (camping-cars, édition française)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "lire-tableau-commande",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Je ne sais pas lire mon tableau de commande",
+  "mots": [
+   "boutons au dessus de la porte",
+   "tableau de bord cellule",
+   "panneau de contrôle",
+   "12v 12,4 c'est bon ?",
+   "que veulent dire les volts",
+   "icône batterie",
+   "voyant batterie rouge",
+   "bip batterie faible",
+   "mode d'emploi panneau"
+  ],
+  "reponse": "Le tableau donne la tension des deux batteries et le niveau des réservoirs. Pour la batterie, les volts ne sont fiables qu'au repos : ni soleil, ni borne, ni gros appareil en marche.",
+  "verifier": [
+   {
+    "quoi": "Tension au repos",
+    "comment": "Le matin, avant d'allumer quoi que ce soit, appuyez sur le bouton de la batterie cellule.",
+    "si": "12,7 V ou plus : pleine. 12,2 V : à moitié. Vers 11 V : presque vide, rechargez aujourd'hui."
+   },
+   {
+    "quoi": "Tension branché",
+    "comment": "Relisez la valeur une heure après avoir branché la borne.",
+    "si": "Plus de 13,5 V : la batterie charge. Encore 12,7 V après plusieurs heures : rien ne charge."
+   },
+   {
+    "quoi": "Tension en roulant",
+    "comment": "Un passager lit la valeur moteur tournant.",
+    "si": "Elle doit monter nettement au-dessus de la valeur à l'arrêt."
+   },
+   {
+    "quoi": "Bouton général 12 V",
+    "comment": "Repérez le bouton marche/arrêt général du tableau.",
+    "si": "Il coupe les lumières et la pompe, mais pas toujours le chauffage, le marchepied ni le régulateur solaire."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Lire soi-même au bon moment",
+    "pour": "Tout le monde",
+    "plus": "Gratuit",
+    "moins": "Les barres de niveau sont très approximatives",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Voltmètre numérique posé en cellule",
+    "pour": "Tableau sans chiffres, juste des barres",
+    "plus": "Donne la tension au dixième de volt",
+    "moins": "Ne donne pas un pourcentage",
+    "budget": "18 à 33 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Contrôleur de batterie avec shunt",
+    "pour": "Lithium, ou longs séjours sans borne",
+    "plus": "Vrai pourcentage, courant qui entre et qui sort",
+    "moins": "À raccorder au plus près de la batterie",
+    "budget": "74 à 159 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Beaucoup de blocs électriques sonnent vers 12,2 V et coupent le 12 V vers 10,5 V"
+  ],
+  "attention": "",
+  "astuce": "Une photo du tableau le matin et le soir pendant trois jours en dit plus qu'un long discours à l'atelier.",
+  "voir": [
+   "mesurer-batterie",
+   "lithium-niveau-faux",
+   "p_tableau",
+   "batterie-vide-matin"
+  ],
+  "sources": [
+   {
+    "url": "https://faq.carado.com/hc/da/article_attachments/27606915685149",
+    "titre": "Manuel d'utilisation constructeur (camping-cars, édition française)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.hunyvers.com/blog/controler-entretenir-batterie-camping-car",
+    "titre": "Contrôler et entretenir ses batteries de camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-voltmetre-controleur-1.html",
+    "titre": "Prix relevés : voltmètres et contrôleurs",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "mesurer-batterie",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Comment mesurer ma batterie avec un multimètre ?",
+  "mots": [
+   "tester batterie multimètre",
+   "mesurer 12v camping car",
+   "batterie hs ou pas",
+   "voltmètre batterie",
+   "ma batterie est morte",
+   "controler batterie cellule",
+   "combien de volts batterie pleine",
+   "multimetre réglage"
+  ],
+  "reponse": "Réglez le multimètre sur 20 V continu, touchez les deux bornes de la batterie et lisez. Laissez-la d'abord se reposer au moins 2 heures : sinon le chiffre ment.",
+  "verifier": [
+   {
+    "quoi": "1. Laisser reposer",
+    "comment": "Débranchez la borne, moteur arrêté, lumières éteintes, panneau solaire à l'ombre ou mesure de nuit. Attendez 2 heures, 6 si vous pouvez.",
+    "si": "Juste après une charge, toute batterie semble pleine."
+   },
+   {
+    "quoi": "2. Régler l'appareil",
+    "comment": "Fil noir dans COM, fil rouge dans V. Sélecteur sur 20 dans la zone V avec un trait droit (continu).",
+    "si": "Pas la zone avec une vague : c'est le 230 V."
+   },
+   {
+    "quoi": "3. Mesurer",
+    "comment": "Pointe rouge sur le plus, pointe noire sur le moins, sans que les deux pointes se touchent.",
+    "si": "AGM, gel, plomb : 12,7 V ou plus = pleine ; 12,4 V = trois quarts ; 12,2 V = moitié ; 12,0 V = un quart ; 11,8 V ou moins = vide."
+   },
+   {
+    "quoi": "4. Lire une lithium",
+    "comment": "Même geste.",
+    "si": "13,4 V = pleine ; 13,2 V = entre 50 et 70 % ; 13,0 V = 20 à 30 % ; 12,0 V = presque vide. Ces chiffres sont trop serrés pour s'y fier : il faut un contrôleur."
+   },
+   {
+    "quoi": "5. La vraie épreuve",
+    "comment": "Rechargez à fond, laissez reposer, puis allumez lampes et ventilateur en regardant la tension.",
+    "si": "Elle passe de 12,7 à 11,5 V en quelques minutes : la batterie a perdu sa réserve, elle est à changer."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Multimètre numérique simple",
+    "pour": "Tout le monde",
+    "plus": "Sert aussi pour le panneau et l'alternateur",
+    "moins": "Bien lire le réglage avant de toucher",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Contrôle de batterie en magasin",
+    "pour": "Doute sur l'âge ou l'état",
+    "plus": "Test de la vraie capacité restante",
+    "moins": "La batterie doit être chargée avant",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Pleine : 12,7 V au plomb ouvert, 12,8 à 12,9 V en AGM",
+   "Moitié : 12,2 V",
+   "Vide : 11,8 V et moins"
+  ],
+  "attention": "Ôtez bagues et bracelets. Ne posez jamais une clé ou un outil sur la batterie : un court-circuit brûle et fait des étincelles.",
+  "astuce": "Mesurez aussi votre tableau de bord au même moment : vous saurez de combien il se trompe.",
+  "voir": [
+   "batterie-fin-de-vie",
+   "lire-tableau-commande",
+   "mesurer-alternateur",
+   "mesurer-panneau",
+   "h_bat"
+  ],
+  "sources": [
+   {
+    "url": "https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/wartung-inspektion/autobatterie-testen/",
+    "titre": "ADAC : tester sa batterie, tableau tension et charge",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/tests-conseils/conseils/tous-les-themes/batterie-questions-reponses.php",
+    "titre": "TCS : batterie, questions et réponses",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.hunyvers.com/blog/controler-entretenir-batterie-camping-car",
+    "titre": "Contrôler et entretenir ses batteries de camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.depannloisirs.fr/batterie-cellule-choisir/",
+    "titre": "Batterie cellule : choisir, charger et remplacer",
+    "langue": "fr"
+   },
+   {
+    "url": "https://footprinthero.com/lifepo4-battery-voltage-charts",
+    "titre": "Tables de tension des batteries LiFePO4",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.ecoflow.com/de/blog/lifepo4-spannung-ladezustand-tabelle",
+    "titre": "Tension et charge d'une batterie LiFePO4",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "mesurer-panneau",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Comment savoir si mon panneau solaire produit ?",
+  "mots": [
+   "0 watt au soleil",
+   "panneau solaire charge plus",
+   "tester panneau solaire multimètre",
+   "mon panneau marche ou pas",
+   "régulateur solaire voyant",
+   "tension à vide panneau",
+   "panneau solaire ne donne rien"
+  ],
+  "reponse": "Commencez par l'écran ou les voyants du régulateur en plein soleil, vers midi. Ensuite, comparez la tension de la batterie panneau découvert puis panneau couvert : si elle ne bouge pas, rien n'arrive.",
+  "verifier": [
+   {
+    "quoi": "1. Le régulateur",
+    "comment": "À midi, sans ombre, lisez l'écran ou l'appli. La batterie ne doit pas être déjà pleine.",
+    "si": "Des watts affichés : il produit. « Nuit », lune ou zéro en plein soleil : rien n'arrive du panneau."
+   },
+   {
+    "quoi": "2. Le toit",
+    "comment": "Regardez depuis une échelle stable : ombre d'une antenne, feuilles, sable, neige, fiente.",
+    "si": "Une petite ombre suffit à faire chuter tout le panneau."
+   },
+   {
+    "quoi": "3. L'essai du drap",
+    "comment": "Notez les volts de la batterie cellule, couvrez le panneau, relisez 5 minutes après.",
+    "si": "Les volts baissent : le panneau travaillait. Rien ne change : fusible, fil ou régulateur."
+   },
+   {
+    "quoi": "4. Le fusible",
+    "comment": "Cherchez le petit porte-fusible entre le régulateur et la batterie.",
+    "si": "Fondu : remplacez-le par le même calibre, une seule fois. S'il refond : atelier."
+   },
+   {
+    "quoi": "5. Au multimètre",
+    "comment": "Panneau portable seulement : prise débranchée, sélecteur sur une plage de 40 V continu ou plus, rouge sur plus, noir sur moins.",
+    "si": "Un panneau « 12 V » donne environ 20 V à vide. Bien moins en plein soleil : panneau ou câble abîmé."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Nettoyage doux avec un produit pour panneaux ou carrosserie",
+    "pour": "Panneau poussiéreux ou salé",
+    "plus": "Le moins cher",
+    "moins": "Aucune brosse dure",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Régulateur MPPT neuf",
+    "pour": "Régulateur muet alors que le panneau donne sa tension",
+    "plus": "Récupère aussi plus d'énergie",
+    "moins": "Doit accepter la tension du panneau et le type de batterie",
+    "budget": "46 à 115 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Contrôle complet",
+    "pour": "Fils, étanchéité du passage de toit, panneau posé",
+    "plus": "Trouve l'eau dans un boîtier",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Au mieux, un panneau donne environ 76 % de la puissance écrite dessus",
+   "Batterie pleine : le régulateur coupe, et 0 W est alors normal"
+  ],
+  "attention": "Un panneau produit dès qu'il voit le jour : ne touchez pas ses fils dénudés et ne démontez pas ceux du toit.",
+  "astuce": "Notez les watts affichés un beau jour de juin à midi : ce sera votre repère pour les années suivantes.",
+  "voir": [
+   "solaire-ombre",
+   "panneau-apres-orage",
+   "solaire-charge-en-pause",
+   "h_solaire",
+   "regulateur-solaire"
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecoflow.com/fr/blog/comment-tester-un-panneau-solaire-avec-un-multimetre",
+    "titre": "Tester un panneau solaire au multimètre",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/interview-solarmodule-wohnmobil-wp-verstehen-leistung-und-ertrag-nutzen/",
+    "titre": "Panneaux solaires : puissance annoncée et vraie production",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.renogy.com/blogs/buyers-guide/rv-upgrades-shade",
+    "titre": "L'ombre sur les panneaux solaires",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-pack-complet-solaires-1.html",
+    "titre": "Prix relevés : kits solaires",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "mesurer-alternateur",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Mon alternateur recharge-t-il bien mes batteries ?",
+  "mots": [
+   "tester alternateur multimètre",
+   "ca charge pas en roulant",
+   "alternateur hs",
+   "tension moteur tournant",
+   "voyant batterie allumé",
+   "alternateur camping car mesure",
+   "14 volts moteur tournant"
+  ],
+  "reponse": "Mesurez la batterie du moteur, moteur arrêté puis moteur tournant. Entre 13,2 et 14,8 V moteur tournant, l'alternateur charge. Refaites la mesure sur la batterie de la cellule : elle doit monter aussi.",
+  "verifier": [
+   {
+    "quoi": "1. Moteur arrêté",
+    "comment": "Multimètre sur 20 V continu, rouge sur le plus, noir sur le moins de la batterie moteur.",
+    "si": "12,4 à 12,8 V : batterie chargée. Moins : elle est basse avant même de commencer."
+   },
+   {
+    "quoi": "2. Moteur au ralenti",
+    "comment": "Laissez tourner 2 à 3 minutes, dehors, frein à main serré. Mesurez au même endroit.",
+    "si": "13,2 à 14,8 V : bon. Reste vers 12 V : pas de charge, garage. Au-dessus de 14,8 V sur un véhicule ancien : trop de tension, garage."
+   },
+   {
+    "quoi": "3. Avec des consommateurs",
+    "comment": "Allumez phares et ventilation.",
+    "si": "La tension doit rester au-dessus de 13 V."
+   },
+   {
+    "quoi": "4. Batterie cellule",
+    "comment": "Moteur toujours tournant, mesurez la batterie de la cellule.",
+    "si": "Elle monte : la recharge passe. Elle ne bouge pas : fusible, séparateur ou booster."
+   },
+   {
+    "quoi": "5. Véhicule Euro 6",
+    "comment": "Refaites l'essai après avoir roulé un moment.",
+    "si": "La tension bouge entre 12,6 et 15,5 V : c'est un alternateur « intelligent », pas une panne."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Fusible de charge",
+    "pour": "Batterie moteur bonne, cellule qui ne bouge pas",
+    "plus": "Quelques euros",
+    "moins": "Même calibre, jamais plus fort",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Booster de charge",
+    "pour": "Véhicule récent, cellule jamais pleine",
+    "plus": "Charge complète en roulant",
+    "moins": "À faire poser",
+    "budget": "109 à 360 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Garage",
+    "pour": "Moins de 13,2 V ou plus de 14,8 V sur un véhicule ancien",
+    "plus": "Courroie, régulateur ou alternateur vérifiés",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Charge normale : 13,2 à 14,8 V moteur tournant"
+  ],
+  "attention": "Moteur tournant : cheveux, manches et câbles loin des courroies. Ne débranchez jamais une batterie moteur tournant : l'électronique grille.",
+  "astuce": "",
+  "voir": [
+   "recharger-en-roulant",
+   "booster-choisir",
+   "nocharge",
+   "start"
+  ],
+  "sources": [
+   {
+    "url": "https://careco.fr/actu/comment-tester-alternateur/",
+    "titre": "Comment tester un alternateur",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.garage-magazine.fr/comment-tester-un-alternateur-de-voiture/",
+    "titre": "Comment tester un alternateur de voiture",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/lexikon/ladebooster/",
+    "titre": "Le booster de charge",
+    "langue": "de"
+   },
+   {
+    "url": "https://blog.piecesetpneus.com/?p=157399",
+    "titre": "Coupleur-séparateur ou chargeur DC/DC",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "bilan-consommation",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Comment calculer ce que je consomme par jour ?",
+  "mots": [
+   "bilan électrique",
+   "calculer ma consommation",
+   "combien d'ampères par jour",
+   "bilan energetique camping car",
+   "calcul autonomie",
+   "combien consomme",
+   "watt heure par jour",
+   "autarkie berechnen"
+  ],
+  "reponse": "Pour chaque appareil, multipliez ses watts par ses heures d'usage. Additionnez tout : vous avez vos wattheures par jour. Divisez par 12 pour avoir des ampères-heures.",
+  "verifier": [
+   {
+    "quoi": "Les watts",
+    "comment": "Lisez l'étiquette de l'appareil ou de son chargeur. Si elle donne des ampères en 12 V, multipliez par 12.",
+    "si": "5 A × 12 = 60 W."
+   },
+   {
+    "quoi": "Les heures vraies",
+    "comment": "Comptez une journée réelle, pas une journée idéale.",
+    "si": "Le frigo et le chauffage s'arrêtent souvent : prenez la consommation sur 24 h de leur fiche."
+   },
+   {
+    "quoi": "La vérification",
+    "comment": "Batterie pleine le soir, sans borne ni soleil, relevez les volts au repos le lendemain soir.",
+    "si": "AGM de 100 Ah passée de 12,7 à 12,2 V : vous avez pris environ 50 Ah, soit 600 Wh."
+   }
+  ],
+  "etapes": [
+   "Listez vos appareils et cochez ceux qui tournent vraiment chaque jour.",
+   "Calculez : watts × heures. Exemple : télé 36 W × 3 h = 108 Wh.",
+   "Pour un appareil 230 V sur convertisseur, ajoutez 10 % de pertes.",
+   "Ajoutez les petits qui ne s'arrêtent jamais : routeur, veilles, chauffage de cadre du frigo, convertisseur oublié.",
+   "Faites deux totaux : un pour l'été, un pour l'hiver avec le chauffage.",
+   "Comparez au contenu utile de votre batterie : 600 Wh pour 100 Ah en AGM ou gel, 960 Wh en lithium."
+  ],
+  "solutions": [
+   {
+    "nom": "La table de l'appli",
+    "pour": "Se faire une idée en 5 minutes",
+    "plus": "Gratuit",
+    "moins": "Valeurs moyennes",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Contrôleur de batterie avec shunt",
+    "pour": "Savoir au wattheure près",
+    "plus": "Montre aussi la fuite cachée la nuit",
+    "moins": "À poser près de la batterie",
+    "budget": "74 à 159 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Couple sans frigo électrique : environ 300 à 480 Wh par jour (25 à 40 Ah)",
+   "Avec un frigo à compresseur : ajoutez 270 à 560 Wh",
+   "Famille qui vit comme à la maison : jusqu'à 4 850 Wh"
+  ],
+  "attention": "",
+  "astuce": "Commencez par le plus gros : baisser le frigo d'un cran rapporte plus que d'éteindre dix lampes.",
+  "voir": [
+   "combien-de-jours",
+   "economiser-courant",
+   "solaire-combien-watts",
+   "batterie-tele"
+  ],
+  "sources": [
+   {
+    "url": "https://camperstyle.de/stromverbrauch-und-stromsparen-im-wohnmobil/",
+    "titre": "Consommation électrique et économies",
+    "langue": "de"
+   },
+   {
+    "url": "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/",
+    "titre": "Vivre sans branchement : électricité, gaz, eau",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/batterie-cellule-de-camping-car-agm-ou-gel-comment-bien-choisir/",
+    "titre": "Batterie cellule AGM ou gel : bien choisir",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/high-tech-electricite/source-d-energie/accessoires-batteries/smart-shunt-victron-500a-50mv-9731.html",
+    "titre": "Fiche produit : contrôleur de batterie avec shunt",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "combien-de-jours",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Combien de jours puis-je tenir sans me brancher ?",
+  "mots": [
+   "autonomie camping car",
+   "combien de temps sans branchement",
+   "tenir sans borne",
+   "combien de jours en sauvage",
+   "ma batterie dure combien",
+   "autonomie électrique calcul",
+   "jusqu'où je peux décharger ma batterie",
+   "50 % batterie"
+  ],
+  "reponse": "Divisez l'énergie utile de votre batterie par ce que vous consommez par jour. Un couple qui prend 300 Wh par jour tient 2 jours avec 100 Ah en AGM, 3 jours avec 100 Ah en lithium, sans soleil ni route.",
+  "verifier": [
+   {
+    "quoi": "La réserve",
+    "comment": "Lisez les Ah sur la batterie. AGM, gel, plomb : Ah × 6 = Wh utiles. Lithium : Ah × 9,6.",
+    "si": "AGM 80 Ah : 480 Wh. Lithium 200 Ah : 1 920 Wh."
+   },
+   {
+    "quoi": "La dépense",
+    "comment": "Reprenez votre bilan, sinon comptez 300 Wh sans frigo électrique, 700 avec.",
+    "si": ""
+   },
+   {
+    "quoi": "L'apport",
+    "comment": "Ajoutez le soleil du mois et la route.",
+    "si": "S'il rentre autant qu'il sort, vous tenez aussi longtemps que l'eau et les toilettes."
+   },
+   {
+    "quoi": "L'âge",
+    "comment": "Batterie de plus de 5 ou 6 ans ?",
+    "si": "Comptez moitié moins, puis faites-la tester."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Consommer moins",
+    "pour": "Il manque une journée",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Rouler ou se brancher une nuit",
+    "pour": "Il manque de temps en temps",
+    "plus": "Aucun achat",
+    "moins": "Il faut une charge longue, pas une heure",
+    "budget": "prix de l'aire",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Panneau solaire",
+    "pour": "Vous restez sur place d'avril à septembre",
+    "plus": "Rentre tous les jours",
+    "moins": "Presque rien en décembre",
+    "budget": "163 à 450 € le kit",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Plus de batterie",
+    "pour": "Vous rechargez bien, mais la réserve est trop petite",
+    "plus": "Passe les jours gris",
+    "moins": "Inutile si rien ne la remplit",
+    "budget": "165 à 1 310 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Ne descendez pas sous 50 % (12,2 V au repos) avec du plomb, du gel ou de l'AGM",
+   "L'eau et les toilettes limitent souvent avant l'électricité"
+  ],
+  "attention": "",
+  "astuce": "Une batterie plus grosse sans rien pour la recharger ne fait que retarder la panne : regardez d'abord ce qui rentre.",
+  "voir": [
+   "bilan-consommation",
+   "solaire-combien-watts",
+   "ajouter-batterie",
+   "p_autonomie",
+   "sans-se-brancher-ete"
+  ],
+  "sources": [
+   {
+    "url": "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/",
+    "titre": "Vivre sans branchement : électricité, gaz, eau",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/batterie-cellule-de-camping-car-agm-ou-gel-comment-bien-choisir/",
+    "titre": "Batterie cellule AGM ou gel : bien choisir",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/30418-autonomie-comment-choisir-une-batterie-auxiliaire/",
+    "titre": "Comment choisir une batterie auxiliaire",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/camping-autonome.php",
+    "titre": "TCS : rendre son camping-car autonome",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "economiser-courant",
+  "theme": "energie",
+  "type": "manque",
+  "titre": "Comment économiser ma batterie sans rien acheter ?",
+  "mots": [
+   "économiser batterie",
+   "moins consommer",
+   "réduire consommation camping car",
+   "petits consommateurs cachés",
+   "veille télé",
+   "éteindre box",
+   "batterie se vide pour rien",
+   "astuces électricité"
+  ],
+  "reponse": "Coupez ce qui tourne sans vous : télé et démodulateur en veille, routeur, convertisseur vide, prises USB. Puis baissez ce qui chauffe ou refroidit d'un cran. On gagne souvent une journée d'autonomie sans dépenser un euro.",
+  "verifier": [
+   {
+    "quoi": "La nuit, qu'est-ce qui reste allumé ?",
+    "comment": "Éteignez les lumières et cherchez les petits voyants : télé, démodulateur, routeur, prises USB, convertisseur.",
+    "si": "Chaque voyant est une fuite, 24 heures sur 24."
+   },
+   {
+    "quoi": "Ce que cela pèse",
+    "comment": "Un convertisseur oublié allumé : 5 à 18 W, soit jusqu'à 430 Wh par jour. Un routeur : 46 à 94 Wh. Une veille de démodulateur : 24 Wh.",
+    "si": "Le convertisseur oublié peut coûter à lui seul autant que tout le reste de la journée."
+   }
+  ],
+  "etapes": [
+   "Éteignez le convertisseur dès que l'appareil est débranché.",
+   "Coupez la télé et le démodulateur à la prise, pas à la télécommande.",
+   "Rechargez téléphones, ordinateur et vélos en roulant ou en plein soleil.",
+   "Baissez le frigo à compresseur d'un degré ou deux, aérez son évacuation, garez son côté à l'ombre.",
+   "L'hiver, baissez le chauffage la nuit et quand vous partez : c'est son ventilateur qui prend le courant.",
+   "Chauffez l'eau au gaz plutôt qu'à l'électricité quand vous n'êtes pas branché.",
+   "Avec un frigo à gaz, vérifiez qu'il est bien passé au gaz à l'arrêt, jamais sur 12 V."
+  ],
+  "solutions": [
+   {
+    "nom": "Changer ses habitudes",
+    "pour": "Toujours en premier",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Prises et multiprises 12 V à interrupteur",
+    "pour": "Plusieurs appareils en veille",
+    "plus": "Un seul geste coupe tout",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Ampoules et spots LED",
+    "pour": "Encore des ampoules classiques",
+    "plus": "Tout l'éclairage pour 6 W environ",
+    "moins": "Choisir des modèles 12 V pour véhicule",
+    "budget": "4 à 45 € la lampe",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Convertisseur à vide : 5 à 18 W, 1 à 3 W en mode économie",
+   "Un frigo à gaz laissé sur 12 V à l'arrêt : 120 à 170 W, la batterie est vide en quelques heures"
+  ],
+  "attention": "Ne coupez jamais un détecteur de gaz ou de monoxyde pour économiser.",
+  "astuce": "",
+  "voir": [
+   "bilan-consommation",
+   "eclairage-led",
+   "batterie-vide-matin",
+   "convertisseur-choisir"
+  ],
+  "sources": [
+   {
+    "url": "https://camperstyle.de/stromverbrauch-und-stromsparen-im-wohnmobil/",
+    "titre": "Consommation électrique et économies",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.victronenergy.com/media/pg/Inverter_Smart/fr/technical-specifications.html",
+    "titre": "Fiche technique fabricant : convertisseurs 1 600 à 5 000 VA",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/high-tech-electricite/produits-multimedia/demodulateurs-tnt/demodulateur-auxiliaire-universel-alden-satmatic-uhd-tntsat-pour-antenne-avec-pointeur-et-twin-13539.html",
+    "titre": "Fiche produit : démodulateur",
+    "langue": "fr"
+   },
+   {
+    "url": "https://wiki.teltonika-networks.com/view/RUT950_Power_Consumption",
+    "titre": "Fabricant : consommation d'un routeur 4G",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.dometic.com/externalassets/dometic-rm-8400_9500001551_64895.pdf",
+    "titre": "Fabricant : notice de frigo à absorption",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/muss-die-wohnmobil-batterie-im-winter-wirklich-raus-batterie-ratgeber-fuer-die-winterpause/",
+    "titre": "Faut-il sortir la batterie en hiver ?",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "batterie-tele",
+  "theme": "energie",
+  "type": "manque",
+  "titre": "Je n'ai pas assez de batterie pour regarder la télé",
+  "mots": [
+   "la télé s'éteint",
+   "télé coupe le soir",
+   "batterie télé",
+   "pas assez de jus pour la télé",
+   "télé 12v consommation",
+   "la tele vide la batterie",
+   "regarder un film sans branchement",
+   "télé qui se coupe toute seule",
+   "antenne satellite vide batterie"
+  ],
+  "reponse": "Une télé 12 V consomme peu : 45 à 110 Wh pour une soirée de 3 heures. Si elle coupe, c'est presque toujours la batterie qui est usée ou mal rechargée, pas la télé qui est trop gourmande.",
+  "verifier": [
+   {
+    "quoi": "Le type de télé",
+    "comment": "Regardez son étiquette : branchement 12 V, ou bloc 230 V ?",
+    "si": "Une télé de maison (80 à 100 W) sur convertisseur consomme 3 à 6 fois plus qu'une 12 V (15 à 36 W)."
+   },
+   {
+    "quoi": "La batterie au repos",
+    "comment": "Le matin, batterie pleine et reposée : lisez les volts.",
+    "si": "12,7 V ou plus : bonne charge. Moins de 12,4 V après une journée de charge : elle ne se recharge pas bien."
+   },
+   {
+    "quoi": "La chute",
+    "comment": "Allumez la télé et regardez la tension.",
+    "si": "Elle tombe sous 12 V en quelques minutes : batterie fatiguée, surtout après 5 ou 6 ans."
+   },
+   {
+    "quoi": "Ce qui l'accompagne",
+    "comment": "Antenne automatique (30 W en marche), démodulateur (10 W), barre de son, convertisseur.",
+    "si": "Coupez l'antenne une fois le satellite trouvé si votre modèle le permet."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Recharger vraiment",
+    "pour": "Batterie jamais au-dessus de 12,5 V",
+    "plus": "Gratuit : 24 heures à la borne avant de partir",
+    "moins": "",
+    "budget": "prix de l'aire",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Télé 12 V économe",
+    "pour": "Télé de maison sur convertisseur",
+    "plus": "15 W au lieu de 90 W, plus de convertisseur",
+    "moins": "Écran de 22 pouces environ",
+    "budget": "à partir de 389 € pour un modèle récent",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Batterie AGM ou gel neuve, identique",
+    "pour": "Batterie de plus de 5 ans qui s'effondre",
+    "plus": "Simple, aucun réglage",
+    "moins": "Même réserve qu'avant",
+    "budget": "165 à 300 € pour 80 à 100 Ah",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Panneau solaire de 100 à 200 W",
+    "pour": "Vous restez plusieurs jours, d'avril à septembre",
+    "plus": "Rend chaque jour bien plus que la soirée télé",
+    "moins": "Faible en hiver",
+    "budget": "163 à 220 € le kit",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Batterie lithium",
+    "pour": "La télé n'est que le début : café, ordinateur, frigo électrique",
+    "plus": "Presque deux fois plus d'énergie utile, tension qui ne s'effondre pas",
+    "moins": "Demande un booster, un chargeur et un régulateur compatibles",
+    "budget": "320 à 800 € les 100 Ah, hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "3 h de télé 12 V : 45 à 108 Wh, soit 4 à 9 Ah",
+   "3 h de télé de maison : environ 300 Wh, soit 25 Ah",
+   "Une AGM de 100 Ah en bon état donne 600 Wh : plus de 5 soirées de télé 12 V"
+  ],
+  "attention": "",
+  "astuce": "Passer au lithium seulement pour la télé est rarement utile : une batterie neuve bien rechargée suffit.",
+  "voir": [
+   "mesurer-batterie",
+   "batterie-fin-de-vie",
+   "choisir-batterie",
+   "p_tele",
+   "h_tv",
+   "economiser-courant"
+  ],
+  "sources": [
+   {
+    "url": "https://mon-camping-car.com/tv-22-smart-qled-google-tv-12v-24v-220v-antarion.html",
+    "titre": "Fiche produit : télé 22 pouces 12 V",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/high-tech-electricite/produits-multimedia/tv-et-combine-dvd/smart-tv-led-fhd-55cm-22-pouces-12v-equinoxe-13146.html",
+    "titre": "Fiche produit : télé 22 pouces 12 V",
+    "langue": "fr"
+   },
+   {
+    "url": "https://ekwateur.fr/blog/autoconsommation/panneaux-solaires-camping-car",
+    "titre": "Panneaux solaires pour camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/antenne-auto-compact-60cm-antarion.html",
+    "titre": "Fiche produit : antenne satellite automatique",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/",
+    "titre": "Vivre sans branchement : électricité, gaz, eau",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.depannloisirs.fr/batterie-cellule-choisir/",
+    "titre": "Batterie cellule : choisir, charger et remplacer",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "batterie-vide-matin",
+  "theme": "energie",
+  "type": "manque",
+  "titre": "Je n'ai plus de jus le matin",
+  "mots": [
+   "plus de courant le matin",
+   "batterie à plat au réveil",
+   "batterie vide apres une nuit",
+   "quelque chose pompe la batterie",
+   "batterie cellule se décharge",
+   "une seule nuit",
+   "le chauffage s'arrete la nuit",
+   "plus d'électricité au réveil",
+   "batterie se vide toute seule"
+  ],
+  "reponse": "Soit la batterie n'était pas pleine le soir, soit quelque chose tourne la nuit, soit elle est en fin de vie. Trois mesures suffisent pour savoir lequel des trois.",
+  "verifier": [
+   {
+    "quoi": "Le soir",
+    "comment": "Lisez la tension avant de vous coucher, borne débranchée, après une heure sans gros appareil.",
+    "si": "Moins de 12,4 V : elle n'était déjà pas pleine. Cherchez du côté de la recharge."
+   },
+   {
+    "quoi": "La nuit, en marche",
+    "comment": "Faites le tour : chauffage, frigo à compresseur, convertisseur, routeur, résistance de réservoir, frigo resté sur 12 V.",
+    "si": "Un frigo à gaz sur 12 V à l'arrêt vide la batterie en quelques heures. Une résistance de réservoir de 30 W prend jusqu'à 240 Wh en 8 heures."
+   },
+   {
+    "quoi": "La nuit, tout coupé",
+    "comment": "Refaites une nuit avec le bouton général sur arrêt et rien d'allumé.",
+    "si": "Tension stable le matin : c'est un appareil. Tension qui chute quand même : fuite de courant ou batterie usée."
+   },
+   {
+    "quoi": "L'âge et le comportement",
+    "comment": "Cherchez la date sur la batterie.",
+    "si": "Plus de 6 ans, pleine en une heure et vide aussi vite : elle est finie."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Couper le coupable la nuit",
+    "pour": "Un appareil trouvé",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Recharge complète",
+    "pour": "Batterie qui part du soir à 12,3 V",
+    "plus": "24 à 48 h à la borne redonnent souvent une journée",
+    "moins": "Ne sauve pas une batterie morte",
+    "budget": "prix de l'aire",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Batterie neuve de même type",
+    "pour": "Batterie finie",
+    "plus": "Remet le véhicule comme au premier jour",
+    "moins": "",
+    "budget": "165 à 400 € selon la taille",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Recherche de fuite de courant",
+    "pour": "Elle se vide tout coupé",
+    "plus": "Trouve l'accessoire mal branché",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Nuit d'hiver avec chauffage à gaz à air pulsé : environ 170 Wh, soit 14 Ah"
+  ],
+  "attention": "Si la batterie est chaude, gonflée ou sent mauvais, coupez la borne et ne la rechargez plus.",
+  "astuce": "",
+  "voir": [
+   "mesurer-batterie",
+   "chauffage-vide-batterie",
+   "batterie-fin-de-vie",
+   "batdrain",
+   "p_autonomie",
+   "odeur-chaleur-couper"
+  ],
+  "sources": [
+   {
+    "url": "https://faq.carado.com/hc/da/article_attachments/27606915685149",
+    "titre": "Manuel d'utilisation constructeur (camping-cars, édition française)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/bordtechnik-einmaleins-einsteiger-tipps-fuer-den-campingurlaub/",
+    "titre": "Technique de bord pour débutants",
+    "langue": "de"
+   },
+   {
+    "url": "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/",
+    "titre": "Vivre sans branchement : électricité, gaz, eau",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.dometic.com/externalassets/dometic-rm-8400_9500001551_64895.pdf",
+    "titre": "Fabricant : notice de frigo à absorption",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/accessoires-eau/accessoires-de-reservoirs-et-vannes-de-vidanges/resistance-antigel-pour-reservoir-12v-30-w-lilie-640.html",
+    "titre": "Fiche produit : résistance antigel de réservoir",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eclairage-led",
+  "theme": "energie",
+  "type": "manque",
+  "titre": "L'éclairage vide ma batterie ou n'éclaire pas assez",
+  "mots": [
+   "lampe led camping car",
+   "changer ampoules",
+   "spots qui chauffent",
+   "halogène 12v",
+   "guirlande auvent",
+   "lumière extérieure",
+   "éclairage faible",
+   "lampes sans fil"
+  ],
+  "reponse": "En LED, tout l'éclairage intérieur ne prend qu'environ 6 W, soit 24 Wh par soirée : il ne vide pas une batterie. Si vos spots chauffent au toucher, ce sont d'anciennes ampoules à remplacer.",
+  "verifier": [
+   {
+    "quoi": "LED ou pas ?",
+    "comment": "Après 10 minutes, approchez la main du spot éteint.",
+    "si": "Brûlant : ancienne ampoule. Tiède : LED."
+   },
+   {
+    "quoi": "Trop faible",
+    "comment": "Comparez toutes les lampes, batterie bien chargée.",
+    "si": "Toutes faibles : batterie basse. Une seule : la lampe ou son culot."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Lampe sans fil ou lampe solaire",
+    "pour": "Un coin sombre, l'auvent",
+    "plus": "Rien à câbler",
+    "moins": "À recharger ou à exposer",
+    "budget": "9 à 45 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Ampoules LED de même culot, prévues pour 12 V de véhicule",
+    "pour": "Spots d'origine à ampoule",
+    "plus": "Dix minutes, sans outil",
+    "moins": "Vérifier le culot et la plage de tension (la batterie monte à 14 V et plus)",
+    "budget": "4 à 45 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Bandeau ou applique LED 12 V",
+    "pour": "Cuisine, placard, auvent",
+    "plus": "Lumière bien répartie",
+    "moins": "Raccordement sur un circuit protégé par fusible",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Un spot LED : 1,5 W",
+   "Tout l'intérieur en LED : environ 6 W"
+  ],
+  "attention": "Avant de changer une ampoule qui a chauffé, coupez le 12 V et laissez refroidir.",
+  "astuce": "",
+  "voir": [
+   "economiser-courant",
+   "p_lumiere",
+   "p_lampe",
+   "p_eclairage_ext"
+  ],
+  "sources": [
+   {
+    "url": "https://camperstyle.de/stromverbrauch-und-stromsparen-im-wohnmobil/",
+    "titre": "Consommation électrique et économies",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-eclairage.html",
+    "titre": "Prix relevés : éclairage",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/batterie-cellule-de-camping-car-agm-ou-gel-comment-bien-choisir/",
+    "titre": "Batterie cellule AGM ou gel : bien choisir",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ }
+]
