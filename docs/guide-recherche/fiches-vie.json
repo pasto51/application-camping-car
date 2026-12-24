@@ -5023,7 +5023,7 @@
    }
   ],
   "chiffres": [],
-  "attention": "Sur les vitres avant, pas de film foncé : la loi demande qu’elles restent claires.",
+  "attention": "Pas de film foncé sur le pare-brise ni les vitres avant : la loi exige qu’elles laissent passer 70 % de la lumière.",
   "astuce": "",
   "voir": [
    "p_rideaux",
@@ -5043,8 +5043,8 @@
     "langue": "de"
    },
    {
-    "url": "https://www.camping-car.com/actualites/toute-l-actualite/31363-van-et-camping-car-ces-accessoires-pourraient-bien-revolutionner-vos-nuits/",
-    "titre": "Accessoires pour mieux dormir",
+    "url": "https://content.preventionbtp.fr/pdf/droit_de_la_prevention/article-r316-3-du-code-de-la-route-manoeuvre-direction-et-visibilite.pdf",
+    "titre": "Code de la route R316-3 : transparence des vitres",
     "langue": "fr"
    }
   ],
@@ -5170,6 +5170,833 @@
    {
     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34634",
     "titre": "Opération tranquillité vacances",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "apnee-ppc",
+  "theme": "sante",
+  "type": "manque",
+  "titre": "J’ai un appareil contre l’apnée du sommeil (PPC) : comment dormir sans branchement ?",
+  "mots": [
+   "apnée du sommeil",
+   "PPC",
+   "CPAP",
+   "appareil respiratoire camping-car",
+   "machine pour dormir",
+   "masque apnée batterie",
+   "PPC 12 volts",
+   "convertisseur PPC",
+   "humidificateur batterie",
+   "combien d’ampères PPC",
+   "ma batterie ne tient pas la nuit avec mon appareil",
+   "PPC en bivouac",
+   "apnée du sommeil camping car",
+   "cpap 12v",
+   "ppc camping car",
+   "machine à respirer",
+   "appareil 12 volts",
+   "autonomie ppc batterie",
+   "appareil respiratoire van",
+   "dormir sans prise avec mon appareil"
+  ],
+  "reponse": "Oui, c’est possible. Sans humidificateur ni tuyau chauffant, un appareil courant prend environ 8 Ah par nuit sur une batterie 12 V ; avec l’humidificateur, 18 à 29 Ah. Coupez donc l’humidité d’abord, demandez le cordon 12 V de votre appareil au prestataire, et changez de batterie seulement si cela ne suffit pas.",
+  "verifier": [
+   {
+    "quoi": "L’étiquette du bloc d’alimentation",
+    "comment": "Lisez la tension de sortie (12 ou 24 V) et la puissance en watts.",
+    "si": "24 V : il faut un cordon spécial 12 V vers 24 V, fait pour l’appareil. 12 V : un simple cordon du fabricant suffit."
+   },
+   {
+    "quoi": "La consommation d’une vraie nuit",
+    "comment": "Batterie chargée, notez les Ah ou le pourcentage au coucher et au lever, sans humidificateur.",
+    "si": "C’est votre vrai chiffre : multipliez par le nombre de nuits sans branchement."
+   },
+   {
+    "quoi": "Votre batterie",
+    "comment": "AGM ou gel : comptez la moitié de la capacité écrite. Lithium : comptez environ 80 à 90 %.",
+    "si": "AGM de 100 Ah = 50 Ah utiles : environ 6 nuits sans humidificateur, mais seulement 2 avec, sans compter lumière, pompe et chauffage."
+   },
+   {
+    "quoi": "Si l’appareil s’arrête la nuit",
+    "comment": "Regardez la tension au réveil.",
+    "si": "Batterie faible ou âgée : faites-la contrôler avant d’acheter autre chose."
+   }
+  ],
+  "etapes": [
+   "Demandez l’accord du prestataire et, si besoin, du médecin pour couper l’humidificateur.",
+   "Demandez au prestataire un cordon 12 V ou 24 V de la marque : il est souvent prêté.",
+   "Essayez deux nuits chez vous, sur la batterie du camping-car.",
+   "Ajoutez la recharge : route, soleil, ou une nuit branchée sur trois.",
+   "Gardez une solution de secours chargée."
+  ],
+  "solutions": [
+   {
+    "nom": "Couper humidificateur et tuyau chauffant",
+    "pour": "Tous, si le médecin est d’accord",
+    "plus": "Divise la consommation par 2 à 4",
+    "moins": "Air plus sec",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Cordon 12 V (ou 12 V vers 24 V) prévu pour l’appareil",
+    "pour": "Tous",
+    "plus": "Bien moins de pertes qu’un convertisseur 230 V",
+    "moins": "Il faut le bon modèle",
+    "budget": "souvent prêté par le prestataire",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Batterie portable pour PPC",
+    "pour": "1 à 2 nuits, location, avion",
+    "plus": "Indépendante du véhicule",
+    "moins": "Se recharge chaque jour ; non prise en charge",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Batterie cellule plus grande, en lithium avec booster de charge",
+    "pour": "Plusieurs nuits, humidificateur, hiver",
+    "plus": "Beaucoup plus d’énergie utile",
+    "moins": "Avec booster DC-DC et chargeur compatibles, pose à l’atelier",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Panneau solaire",
+    "pour": "Printemps à automne",
+    "plus": "Recharge ce que la nuit a pris",
+    "moins": "Très peu en hiver",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "8 heures à pression 10 : environ 89 Wh sans humidificateur, 221 Wh à niveau moyen, 351 Wh au maximum, soit 7,5 / 18 / 29 Ah en 12 V.",
+   "Un utilisateur compte 25 Ah par nuit avec humidificateur."
+  ],
+  "attention": "Ne partez jamais sans traitement, même une nuit : la somnolence au volant revient vite. N’utilisez jamais la batterie du moteur.",
+  "astuce": "Emportez masque et tuyau de rechange pour un voyage de plus de 8 jours, et videz l’humidificateur avant de rouler.",
+  "voir": [
+   "bilan-consommation",
+   "mesurer-batterie",
+   "combien-de-jours",
+   "h_lith",
+   "h_solaire",
+   "p_convertisseur",
+   "ronflements",
+   "oxygene-voyage"
+  ],
+  "sources": [
+   {
+    "url": "https://sante-respiratoire.com/wp-content/uploads/2023/08/SR_FicheP_ApneesPPC-23082023.pdf",
+    "titre": "Se déplacer avec sa machine PPC (Santé respiratoire France)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://greencalculus.com/guides/cpap-battery-backup/",
+    "titre": "Consommation d’un appareil PPC sur batterie",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/apnee-du-sommeil-et-camping-car/490431",
+    "titre": "Forum : apnée du sommeil et camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/branchement-respirateur-pour-apnee-du-sommeil-dans-camping-car/278856",
+    "titre": "Forum : respirateur pour l’apnée du sommeil en camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "trousse-pharmacie",
+  "theme": "sante",
+  "type": "savoir-faire",
+  "titre": "Que mettre dans la trousse à pharmacie du camping-car ?",
+  "mots": [
+   "trousse à pharmacie",
+   "pharmacie de voyage",
+   "trousse de secours camping-car",
+   "médicaments à emporter",
+   "premiers soins",
+   "liste pharmacie voyage",
+   "kit de secours",
+   "quoi prendre comme médicaments"
+  ],
+  "reponse": "Une base de soins (pansements, antiseptique, tire-tique, thermomètre), quelques médicaments simples validés par votre pharmacien, et vos traitements habituels avec de la marge. La liste complète est dans le tableau « Trousse à pharmacie ».",
+  "verifier": [
+   {
+    "quoi": "Température du placard",
+    "comment": "Laissez-y un petit thermomètre un jour de chaleur.",
+    "si": "Plus de 25 à 30 °C : changez de place, choisissez un placard bas, loin du toit et du moteur."
+   }
+  ],
+  "etapes": [
+   "Faites la liste avec votre pharmacien : âge, grossesse, traitements en cours changent tout.",
+   "Gardez les boîtes et les notices.",
+   "Rangez la trousse au frais, hors du soleil et hors de portée des enfants.",
+   "Contrôlez les dates une fois par an, avant l’été.",
+   "Collez dedans les numéros d’urgence et vos allergies."
+  ],
+  "solutions": [
+   {
+    "nom": "Trousse toute faite",
+    "pour": "Débuter vite",
+    "plus": "Rangée, compacte",
+    "moins": "Peu de médicaments, à compléter",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Trousse composée avec le pharmacien",
+    "pour": "Tous",
+    "plus": "Adaptée à vous",
+    "moins": "Demande une visite",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Un antibiotique ne s’emporte que sur avis du médecin.",
+  "astuce": "",
+  "voir": [
+   "medicaments-temperature",
+   "traitement-long-voyage",
+   "tique",
+   "appeler-secours"
+  ],
+  "sources": [
+   {
+    "url": "https://pasteur-lille.fr/trousse_a_pharmacie",
+    "titre": "Trousse à pharmacie du voyageur (Institut Pasteur de Lille, HCSP)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.vidal.fr/sante/voyage/avant-voyage/pharmacie-voyage.html",
+    "titre": "La pharmacie de voyage",
+    "langue": "fr"
+   },
+   {
+    "url": "https://ansm.sante.fr/dossiers-thematiques/transport-et-conservation-des-medicaments",
+    "titre": "Transport et conservation des médicaments (ANSM)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "medicaments-temperature",
+  "theme": "sante",
+  "type": "savoir-faire",
+  "titre": "Comment garder mes médicaments au bon froid, ou à l’abri de la chaleur ?",
+  "mots": [
+   "médicaments canicule",
+   "médicaments au frais",
+   "frigo pour médicaments",
+   "médicaments trop chauds",
+   "garder l’insuline au frais",
+   "médicaments gelés",
+   "placard trop chaud",
+   "transporter des médicaments au froid",
+   "pochette isotherme"
+  ],
+  "reponse": "Sans indication de froid, gardez-les sous 25 à 30 °C, dans leur boîte, à l’ombre. Ceux marqués « entre 2 et 8 °C » vont au frigo, loin de la plaque froide : un médicament gelé est perdu.",
+  "verifier": [
+   {
+    "quoi": "La boîte",
+    "comment": "Cherchez la ligne « conservation ».",
+    "si": "Rien d’écrit : pas de précaution spéciale, mais jamais dans une cabine au soleil."
+   },
+   {
+    "quoi": "Le frigo du camping-car",
+    "comment": "Mettez un thermomètre au milieu, une nuit entière.",
+    "si": "Entre 2 et 8 °C : bon. En dessous de 2 °C ou au-dessus de 8 °C : réglez avant d’y mettre un traitement."
+   },
+   {
+    "quoi": "Après une panne",
+    "comment": "Combien de temps, à quelle température ?",
+    "si": "Demandez au pharmacien avant de l’utiliser : l’aspect ne dit pas tout."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Thermomètre avec mémoire mini et maxi",
+    "pour": "Tous",
+    "plus": "On sait ce qui s’est passé la nuit",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Pochette isotherme",
+    "pour": "Trajets, visites, courses",
+    "plus": "Légère",
+    "moins": "Le bloc froid ne doit pas toucher le médicament",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Glacière à compresseur",
+    "pour": "Traitement fragile, frigo à gaz peu stable",
+    "plus": "Température précise",
+    "moins": "Consomme sur la batterie",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne laissez jamais un médicament dans la cabine ou une soute en plein soleil.",
+  "astuce": "",
+  "voir": [
+   "insuline-voyage",
+   "trousse-pharmacie",
+   "p_frigochaud",
+   "h_frigo",
+   "p_glaciere"
+  ],
+  "sources": [
+   {
+    "url": "https://ansm.sante.fr/dossiers-thematiques/transport-et-conservation-des-medicaments",
+    "titre": "Transport et conservation des médicaments (ANSM)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.federationdesdiabetiques.org/export-pdf/928",
+    "titre": "Voyager avec un diabète (Fédération des diabétiques)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.quechoisir.org/conseils-sante-les-medicaments-en-voyage-n21717/",
+    "titre": "Les médicaments en voyage",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "insuline-voyage",
+  "theme": "sante",
+  "type": "savoir-faire",
+  "titre": "Je suis diabétique : comment voyager avec mon insuline ?",
+  "mots": [
+   "insuline camping-car",
+   "diabète en voyage",
+   "garder l’insuline",
+   "diabétique camping-car",
+   "pompe à insuline voyage",
+   "insuline frigo en panne",
+   "stylo insuline chaleur",
+   "aiguilles diabète voyage"
+  ],
+  "reponse": "Le stylo en cours se garde autour de 25 °C, la réserve entre 2 et 8 °C, jamais gelée ni contre un bloc froid. Emportez dix jours de plus que prévu, en deux paquets rangés à deux endroits.",
+  "verifier": [
+   {
+    "quoi": "Votre frigo",
+    "comment": "Un thermomètre au milieu, une nuit.",
+    "si": "Il descend sous 2 °C : l’insuline peut geler, éloignez-la de la plaque."
+   },
+   {
+    "quoi": "Il fait plus de 30 °C",
+    "comment": "Stylo en cours dans une pochette isotherme.",
+    "si": "L’insuline a eu trop chaud ou a gelé : ne l’utilisez pas, demandez au pharmacien."
+   }
+  ],
+  "etapes": [
+   "Voyez votre médecin avant un long voyage : doses, repas, activité, décalage horaire.",
+   "Demandez une ordonnance avec le nom des molécules et un certificat, en anglais pour l’étranger.",
+   "Séparez : une moitié au frigo du bord, une moitié dans une pochette isotherme.",
+   "Gardez du sucre dans la cabine et près du lit.",
+   "Vérifiez la concentration si vous achetez à l’étranger : U100 et U40 n’ont pas les mêmes seringues."
+  ],
+  "solutions": [
+   {
+    "nom": "Pochette isotherme pour stylos",
+    "pour": "Été, visites",
+    "plus": "Peu d’espace",
+    "moins": "À recharger chaque jour",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Glacière à compresseur dédiée",
+    "pour": "Longs séjours au chaud",
+    "plus": "Température précise",
+    "moins": "Consomme",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Conduite : contrôlez votre glycémie avant de partir et à chaque pause. Malaise ou confusion : sucre, arrêt, 15 ou 112.",
+  "astuce": "",
+  "voir": [
+   "medicaments-temperature",
+   "traitement-long-voyage",
+   "maladie-chronique",
+   "p_frigochaud"
+  ],
+  "sources": [
+   {
+    "url": "https://www.vidal.fr/sante/voyage/avant-voyage/preparer-voyager-diabetique/en-pratique.html",
+    "titre": "Voyager avec un diabète, en pratique",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.federationdesdiabetiques.org/export-pdf/928",
+    "titre": "Voyager avec un diabète (Fédération des diabétiques)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://ansm.sante.fr/dossiers-thematiques/transport-et-conservation-des-medicaments",
+    "titre": "Transport et conservation des médicaments (ANSM)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "traitement-long-voyage",
+  "theme": "sante",
+  "type": "savoir-faire",
+  "titre": "Comment avoir mes médicaments pour plusieurs mois ?",
+  "mots": [
+   "ordonnance 3 mois",
+   "médicaments pour 6 mois",
+   "renouveler une ordonnance en voyage",
+   "plus de médicaments en voyage",
+   "ordonnance à l’étranger",
+   "pharmacie étranger",
+   "manque de traitement",
+   "téléconsultation voyage",
+   "ordonnance expirée",
+   "renouvellement sur la route"
+  ],
+  "reponse": "En France, votre ordonnance marche dans toutes les pharmacies. Pour un séjour à l’étranger, demandez au médecin et à votre caisse la délivrance de plusieurs mois en une fois ; dans l’Union européenne, une ordonnance « transfrontière » est acceptée partout.",
+  "verifier": [
+   {
+    "quoi": "Un médicament sensible (sommeil, douleur, anxiété)",
+    "comment": "Demandez au pharmacien s’il est autorisé dans le pays.",
+    "si": "Certains pays demandent un certificat : à préparer avant."
+   }
+  ],
+  "etapes": [
+   "Un à deux mois avant : rendez-vous médecin, avec les dates du voyage.",
+   "Demandez l’ordonnance avec le nom de la molécule, pas seulement la marque.",
+   "Pour l’Europe : demandez l’ordonnance transfrontière, imprimée.",
+   "Pour plus d’un mois hors de France : demandez à la caisse d’assurance maladie si l’avance est possible.",
+   "Emportez une marge, rangée en deux endroits.",
+   "À l’étranger, payez et gardez ordonnance et factures pour le remboursement."
+  ],
+  "solutions": [
+   {
+    "nom": "Téléconsultation",
+    "pour": "Renouvellement simple, loin de tout",
+    "plus": "Sans se déplacer",
+    "moins": "Pas pour tous les traitements ; réseau nécessaire",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Pharmacie sur place, en France",
+    "pour": "Ordonnance encore valable",
+    "plus": "Immédiat",
+    "moins": "Certains produits se commandent la veille",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "trouver-medecin",
+   "carte-europeenne",
+   "medicaments-temperature",
+   "maladie-chronique"
+  ],
+  "sources": [
+   {
+    "url": "https://pasteur-lille.fr/trousse_a_pharmacie",
+    "titre": "Trousse à pharmacie du voyageur (Institut Pasteur de Lille, HCSP)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://europa.eu/youreurope/citizens/health/prescription-medicine-abroad/prescriptions/index_fr.htm",
+    "titre": "Faire valoir une ordonnance dans un autre pays de l’UE",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.quechoisir.org/conseils-sante-les-medicaments-en-voyage-n21717/",
+    "titre": "Les médicaments en voyage",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.letribunaldunet.fr/voyage/retraites-vivre-en-van-renoncements-temoignages.html",
+    "titre": "Retraités en van : ce à quoi ils ont renoncé",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "carte-europeenne",
+  "theme": "sante",
+  "type": "savoir-faire",
+  "titre": "Carte européenne de santé : à quoi sert-elle vraiment ?",
+  "mots": [
+   "carte européenne d’assurance maladie",
+   "CEAM",
+   "carte vitale étranger",
+   "soins en Espagne",
+   "hôpital à l’étranger",
+   "assurance santé voyage",
+   "certificat provisoire",
+   "carte bleue européenne santé",
+   "se faire soigner en Europe"
+  ],
+  "reponse": "Elle est gratuite et vous fait soigner comme un habitant du pays, dans le système public, si les soins ne peuvent pas attendre. Elle ne paie ni les cliniques privées, ni les secours en montagne, ni le retour en France : pour cela il faut une assistance.",
+  "verifier": [
+   {
+    "quoi": "La date",
+    "comment": "Regardez la date de fin : 2 ans au plus.",
+    "si": "Expirée : refaites-la, elle ne se renouvelle pas toute seule."
+   },
+   {
+    "quoi": "Le pays",
+    "comment": "Union européenne, Islande, Liechtenstein, Norvège, Suisse.",
+    "si": "Maroc, Turquie, Balkans hors Union : prenez une assurance voyage."
+   }
+  ],
+  "etapes": [
+   "Demandez-la sur votre compte d’assurance maladie au moins 20 jours avant.",
+   "Une carte par personne, enfants compris.",
+   "Trop tard ? Téléchargez le certificat provisoire, valable 3 mois.",
+   "Sur place, demandez un médecin ou un hôpital public et montrez-la.",
+   "Vous avez dû payer : gardez factures et ordonnances pour la caisse."
+  ],
+  "solutions": [
+   {
+    "nom": "Carte européenne",
+    "pour": "Tout voyage en Europe",
+    "plus": "Gratuite",
+    "moins": "Soins publics seulement",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Assistance avec rapatriement",
+    "pour": "Tous",
+    "plus": "Paie le retour",
+    "moins": "Déjà présente dans certains contrats auto ou cartes bancaires : vérifiez avant de payer deux fois",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Elle ne couvre pas les soins que l’on part faire exprès à l’étranger.",
+  "astuce": "",
+  "voir": [
+   "soins-etranger",
+   "rapatriement",
+   "assistance",
+   "traitement-long-voyage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F213",
+    "titre": "Carte européenne d’assurance maladie",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.cleiss.fr/particuliers/partir/vacances/index.html",
+    "titre": "Vacances à l’étranger : soins et remboursements (Cleiss)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "trouver-medecin",
+  "theme": "sante",
+  "type": "savoir-faire",
+  "titre": "Je suis malade loin de chez moi : comment trouver un médecin ?",
+  "mots": [
+   "trouver un médecin en vacances",
+   "médecin de garde",
+   "plus de médecin traitant",
+   "médecin en voyage",
+   "téléconsultation camping-car",
+   "désert médical",
+   "médecin le dimanche",
+   "pharmacie de garde",
+   "malade en vacances"
+  ],
+  "reponse": "Pas urgent : pharmacie du coin, puis cabinet, maison de santé ou téléconsultation. La nuit, le dimanche ou si vous hésitez : le 15, qui vous dirige. Danger pour la vie : 15 ou 112 tout de suite.",
+  "verifier": [
+   {
+    "quoi": "Faut-il attendre ?",
+    "comment": "Douleur dans la poitrine, visage qui tombe, bras faible, souffle court, grand malaise ?",
+    "si": "N’attendez pas, ne conduisez pas : 15 ou 112."
+   }
+  ],
+  "etapes": [
+   "Décrivez le problème au pharmacien : il traite beaucoup de choses et connaît les médecins qui prennent.",
+   "Demandez à l’accueil du camping ou à la mairie.",
+   "Essayez la téléconsultation depuis un endroit avec du réseau.",
+   "Prenez carte Vitale, ordonnances, liste des allergies.",
+   "Dites que vous êtes « hors de votre résidence habituelle » pour être remboursé normalement."
+  ],
+  "solutions": [
+   {
+    "nom": "Téléconsultation",
+    "pour": "Renouvellement, avis simple",
+    "plus": "Rapide",
+    "moins": "Pas d’examen",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Garder son médecin traitant et y passer à dates fixes",
+    "pour": "Vie à l’année",
+    "plus": "Suivi sérieux",
+    "moins": "Il faut revenir",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Sans la case « hors résidence habituelle », une consultation à 30 € peut n’être remboursée que 8,40 € au lieu de 19 €."
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "appeler-secours",
+   "traitement-long-voyage",
+   "secu-nomade",
+   "carte-europeenne"
+  ],
+  "sources": [
+   {
+    "url": "https://www.matmut.fr/mutuelle/conseils/parcours-soins-vacances-remboursements",
+    "titre": "Parcours de soins en vacances",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.arcep.fr/demarches-et-services/utilisateurs/je-cherche-la-liste-des-numeros-durgence.html",
+    "titre": "Liste des numéros d’urgence",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.letribunaldunet.fr/voyage/retraites-vivre-en-van-renoncements-temoignages.html",
+    "titre": "Retraités en van : ce à quoi ils ont renoncé",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "appeler-secours",
+  "theme": "sante",
+  "type": "savoir-faire",
+  "titre": "Urgence : qui appeler et comment dire où je suis ?",
+  "mots": [
+   "numéro d’urgence",
+   "112",
+   "appeler les secours",
+   "SAMU",
+   "pompiers camping-car",
+   "je ne sais pas où je suis",
+   "urgence à l’étranger",
+   "donner sa position",
+   "numéros de secours Europe",
+   "114 sourd"
+  ],
+  "reponse": "112 partout dans l’Union européenne, gratuit, même sans forfait. En France : 15 pour la santé, 18 pour les pompiers, 17 pour la police. Restez en ligne et donnez d’abord l’endroit.",
+  "verifier": [
+   {
+    "quoi": "Avant toute urgence",
+    "comment": "Chaque soir, notez l’adresse sur une ardoise près de la porte.",
+    "si": "Un enfant ou un voisin pourra la lire."
+   },
+   {
+    "quoi": "Pas d’adresse ?",
+    "comment": "Ouvrez la carte du téléphone, appuyez longtemps sur votre position.",
+    "si": "Les deux nombres affichés sont vos coordonnées : dictez-les."
+   }
+  ],
+  "etapes": [
+   "Dites où vous êtes : commune, rue ou route, nom de l’aire ou du camping, numéro d’emplacement.",
+   "Dites ce qui se passe, combien de personnes, leur âge.",
+   "Dites qu’il s’agit d’un camping-car, et s’il y a du gaz à bord.",
+   "Ne raccrochez pas en premier.",
+   "Envoyez quelqu’un à l’entrée pour guider, allumez les feux de détresse.",
+   "La nuit : ouvrez la porte et éclairez."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "114 : pour les personnes sourdes, malentendantes ou qui ne peuvent pas parler, par message.",
+   "115 : urgence sociale, sans abri."
+  ],
+  "attention": "Hors de l’Union européenne, le 112 ne marche pas partout : notez les numéros du pays avant la frontière.",
+  "astuce": "",
+  "voir": [
+   "intoxication-co",
+   "chaleur-malaise",
+   "trousse-pharmacie",
+   "arriver-etape"
+  ],
+  "sources": [
+   {
+    "url": "https://www.arcep.fr/demarches-et-services/utilisateurs/je-cherche-la-liste-des-numeros-durgence.html",
+    "titre": "Liste des numéros d’urgence",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.sante.fr/brulure",
+    "titre": "Brûlure (Santé.fr)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.santepubliquefrance.fr/sites/default/files/rdd/document/cp_monoxyde_de_carbone_2025.pdf",
+    "titre": "Intoxications au monoxyde de carbone (Santé publique France)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "oxygene-voyage",
+  "theme": "sante",
+  "type": "manque",
+  "titre": "Je suis sous oxygène : puis-je voyager en camping-car ?",
+  "mots": [
+   "oxygène camping-car",
+   "concentrateur d’oxygène",
+   "oxygénothérapie voyage",
+   "bouteille d’oxygène camping-car",
+   "insuffisance respiratoire camping-car",
+   "extracteur d’oxygène batterie",
+   "appareil à oxygène 12v"
+  ],
+  "reponse": "Souvent oui, avec l’accord du pneumologue et l’aide du prestataire, qui adapte le matériel. Un concentrateur mobile fonctionne sur sa batterie et se recharge à bord, mais un appareil de maison demande un camping avec branchement.",
+  "verifier": [
+   {
+    "quoi": "La puissance",
+    "comment": "Watts × heures ÷ 12 = Ah pris sur la batterie.",
+    "si": "Exemple : 60 W pendant 8 h = 40 Ah. Au-dessus de votre réserve : branchement obligatoire."
+   }
+  ],
+  "etapes": [
+   "Parlez du projet au pneumologue : durée, altitude, chaleur.",
+   "Prévenez le prestataire plusieurs semaines avant : appareil mobile, batteries de rechange, chargeur 12 V, relais sur place.",
+   "Demandez la puissance exacte en watts et faites le calcul de consommation.",
+   "Essayez deux nuits près de chez vous.",
+   "Réservez des emplacements avec électricité et gardez une solution de secours."
+  ],
+  "solutions": [
+   {
+    "nom": "Concentrateur mobile du prestataire",
+    "pour": "Autonome le jour",
+    "plus": "Se déplace partout",
+    "moins": "Débit limité, accord médical",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Camping avec électricité chaque nuit",
+    "pour": "Besoin la nuit",
+    "plus": "Sûr",
+    "moins": "Moins de liberté",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "L’oxygène fait flamber : pas de cigarette, pas de plaque allumée, pas de flamme près de l’appareil, et prévenez votre assureur.",
+  "astuce": "",
+  "voir": [
+   "bilan-consommation",
+   "apnee-ppc",
+   "camping-electricite",
+   "maladie-chronique"
+  ],
+  "sources": [
+   {
+    "url": "https://www.has-sante.fr/jcms/p_3295181/fr/concentrateurs-d-oxygene-mobiles-referentiel",
+    "titre": "Concentrateurs d’oxygène mobiles (HAS)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camperonline.it/forum/informarsi/disabilita/ossigenoterapia-e-camper/206062",
+    "titre": "Forum : oxygène et camping-car",
+    "langue": "it"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "dialyse-voyage",
+  "theme": "sante",
+  "type": "savoir-faire",
+  "titre": "Je suis en dialyse : comment organiser un voyage ?",
+  "mots": [
+   "dialyse en vacances",
+   "dialyse camping-car",
+   "centre de dialyse vacances",
+   "voyager dialysé",
+   "insuffisance rénale voyage",
+   "dialysé étranger",
+   "séances de dialyse en route"
+  ],
+  "reponse": "Réservez d’abord la place en centre de dialyse, et seulement ensuite les dates et l’emplacement. Pour l’été, cherchez dès février : les places partent vite.",
+  "verifier": [
+   {
+    "quoi": "Le transport jusqu’au centre",
+    "comment": "En France, il est pris en charge comme chez vous.",
+    "si": "À l’étranger, il reste à votre charge."
+   }
+  ],
+  "etapes": [
+   "Parlez du projet à votre équipe : elle transmet le dossier.",
+   "Contactez les centres proches de votre étape, avec vos dates exactes.",
+   "Attendez l’accord écrit avant de payer un camping.",
+   "Choisissez un emplacement à moins de trente minutes du centre.",
+   "Pour l’étranger, vérifiez la prise en charge avec la caisse et l’assurance."
+  ],
+  "solutions": [
+   {
+    "nom": "Rester une à trois semaines au même endroit",
+    "pour": "Le plus simple",
+    "plus": "Un seul centre à organiser",
+    "moins": "Moins itinérant",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Une assurance voyage classique exclut souvent les maladies déjà connues : demandez une réponse écrite.",
+  "astuce": "",
+  "voir": [
+   "maladie-chronique",
+   "carte-europeenne",
+   "rapatriement"
+  ],
+  "sources": [
+   {
+    "url": "https://www.francerein.org/wp-content/uploads/2021/12/fiche-pratique-france-rein-4-dialyse...-et-vacancier.pdf",
+    "titre": "Dialysé et vacancier (France Rein)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F213",
+    "titre": "Carte européenne d’assurance maladie",
     "langue": "fr"
    }
   ],

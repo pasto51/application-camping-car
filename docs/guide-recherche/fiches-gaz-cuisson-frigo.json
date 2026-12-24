@@ -2468,7 +2468,7 @@
    {
     "quoi": "La hauteur",
     "comment": "Comparez la barre d’entrée à votre hauteur réelle, avec antenne et lanterneau.",
-    "si": "Moins de 10 cm de marge : n’entrez pas."
+    "si": "Trop juste : n’entrez pas."
    },
    {
     "quoi": "Le panneau",
@@ -2598,7 +2598,7 @@
    "5 kg : 12,8 kg pleine"
   ],
   "attention": "",
-  "astuce": "Faites poser par le magasin une petite tablette coulissante dans le coffre : la bouteille sort sans se pencher.",
+  "astuce": "Une bouteille composite à la place d’une 13 kg en acier, c’est aussi environ 10 kg de charge gagnés.",
   "voir": [
    "p_gaz",
    "gaz-prix",
@@ -2769,11 +2769,6 @@
     "quoi": "L’odeur juste après un changement de bouteille",
     "comment": "Un petit souffle au dévissage est normal.",
     "si": "Elle part en une minute : pas de fuite."
-   },
-   {
-    "quoi": "L’odeur en fin de bouteille",
-    "comment": "Le produit qui donne l’odeur se concentre au fond.",
-    "si": "Changez la bouteille et contrôlez les raccords."
    },
    {
     "quoi": "La fuite",
@@ -2947,6 +2942,11 @@
     "url": "https://helpcenter.hymer.com/hc/fr-be/article_attachments/26537866619549",
     "titre": "Mode d’emploi d’un camping-car Hymer (2024)",
     "langue": "fr"
+   },
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
    }
   ],
   "confiance": "moyenne"
@@ -3111,6 +3111,679 @@
     "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/camping-autonome.php",
     "titre": "TCS : camping autonome",
     "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-detendeur-givre",
+  "theme": "gaz",
+  "type": "panne",
+  "titre": "Mon détendeur givre et le gaz s’arrête par grand froid",
+  "mots": [
+   "détendeur gelé",
+   "détendeur givré",
+   "lyre givrée",
+   "givre sur le détendeur",
+   "bouchon de glace gaz",
+   "plus de gaz le matin",
+   "chauffage coupe la nuit par le froid",
+   "gaz gelé",
+   "eisex",
+   "eis-ex",
+   "le gaz revient plus tard",
+   "conduite de gaz gelée",
+   "regulateur gelé"
+  ],
+  "reponse": "Ce n’est pas le propane qui gèle, c’est un peu d’eau mêlée au gaz : elle forme un bouchon de glace dans le détendeur. Une petite résistance 12 V posée sur le détendeur l’évite.",
+  "verifier": [
+   {
+    "quoi": "Le gaz est-il du propane ?",
+    "comment": "Lisez l’étiquette de la bouteille.",
+    "si": "Butane : c’est lui qui ne sort plus, passez au propane."
+   },
+   {
+    "quoi": "Reste-t-il du gaz ?",
+    "comment": "Pesez ou lisez la jauge.",
+    "si": "Presque vide : par grand froid, une fin de bouteille ne suffit plus. Changez-la."
+   },
+   {
+    "quoi": "Le gaz revient-il tout seul ?",
+    "comment": "Attendez que la température remonte ou que le soleil touche le coffre.",
+    "si": "Il revient : bouchon de glace. Il ne revient pas : détendeur gras ou en panne, atelier."
+   }
+  ],
+  "etapes": [
+   "Passez sur la deuxième bouteille pour rétablir le chauffage.",
+   "Laissez le détendeur dégeler à l’air, coffre fermé, aérations libres.",
+   "Au prochain changement, ouvrez la bouteille doucement."
+  ],
+  "solutions": [
+   {
+    "nom": "Résistance chauffante 12 V pour détendeur",
+    "pour": "Séjours sous 5 °C",
+    "plus": "Évite le bouchon de glace",
+    "moins": "Consomme un peu de courant",
+    "budget": "environ 48 € avant pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Propane et deux bouteilles",
+    "pour": "Tous les hivers",
+    "plus": "La bouteille pleine donne mieux",
+    "moins": "Du poids",
+    "budget": "35 à 48 € la recharge",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Remplacement du détendeur",
+    "pour": "Plus de 10 ans, ou gras",
+    "plus": "Repart à neuf",
+    "moins": "Pose par un pro",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Jamais de flamme, de décapeur ni de sèche-cheveux sur un détendeur ou un tuyau de gaz.",
+  "astuce": "",
+  "voir": [
+   "nogas",
+   "p_froid",
+   "g_truma",
+   "gaz-butane-ou-propane",
+   "gaz-filtre",
+   "gaz-isoler-bouteille"
+  ],
+  "sources": [
+   {
+    "url": "https://camperstyle.de/heizung-im-wohnmobil-oder-wohnwagen-bleibt-kalt-die-haeufigsten-ursachen-und-was-du-sofort-tun-kannst-424155/",
+    "titre": "CamperStyle : chauffage froid, les causes les plus fréquentes",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/resistance-chauffante-eisex-12v-truma.html",
+    "titre": "Résistance chauffante 12 V pour détendeur (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://helpcenter.hymer.com/hc/fr-be/article_attachments/26537866619549",
+    "titre": "Mode d’emploi d’un camping-car Hymer (2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/talvivinkkien-muistilista/",
+    "titre": "Karavaanarit : aide-mémoire de l’hiver",
+    "langue": "fi"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-isoler-bouteille",
+  "theme": "gaz",
+  "type": "savoir-faire",
+  "titre": "Puis-je emballer ma bouteille de gaz contre le froid ?",
+  "mots": [
+   "isoler la bouteille de gaz",
+   "couverture sur la bouteille",
+   "emballer la bouteille",
+   "isoler le coffre à gaz",
+   "boucher le coffre à gaz",
+   "réchauffer la bouteille",
+   "bouteille givrée",
+   "protéger la bouteille du gel",
+   "mettre la bouteille à l’intérieur"
+  ],
+  "reponse": "Non. La bouteille prend la chaleur de l’air pour fabriquer du gaz : si vous l’emballez, elle donne moins. Et les trous du coffre doivent rester ouverts pour laisser sortir une fuite.",
+  "verifier": [
+   {
+    "quoi": "La bouteille est givrée à l’extérieur",
+    "comment": "Regardez jusqu’où monte le givre.",
+    "si": "C’est la hauteur du liquide qui reste. Elle débite beaucoup : baissez un peu le chauffage."
+   },
+   {
+    "quoi": "Les aérations du coffre",
+    "comment": "Regardez les trous du bas.",
+    "si": "Neige, feuilles ou objet devant : dégagez."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Prendre du propane",
+    "pour": "Quand il gèle",
+    "plus": "Règle le problème à la source",
+    "moins": "",
+    "budget": "35 à 48 € la recharge",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Changer la bouteille avant qu’elle soit presque vide",
+    "pour": "Grand froid",
+    "plus": "Une bouteille pleine donne plus de gaz",
+    "moins": "On rend un peu de gaz",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Deux bouteilles qui débitent ensemble ou se relaient",
+    "pour": "Gros chauffage",
+    "plus": "Moins de givre",
+    "moins": "Détendeur double",
+    "budget": "environ 220 € avant pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne mettez jamais la bouteille dans l’habitacle pour la réchauffer.",
+  "astuce": "",
+  "voir": [
+   "gaz-detendeur-givre",
+   "gaz-coffre-regles",
+   "gaz-butane-ou-propane"
+  ],
+  "sources": [
+   {
+    "url": "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/talvivinkkien-muistilista/",
+    "titre": "Karavaanarit : aide-mémoire de l’hiver",
+    "langue": "fi"
+   },
+   {
+    "url": "https://helpcenter.hymer.com/hc/fr-be/article_attachments/26537866619549",
+    "titre": "Mode d’emploi d’un camping-car Hymer (2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://engineeringtoolbox.com/propane-butane-mix-d_1043.html",
+    "titre": "Engineering ToolBox : pression du propane, du butane et des mélanges",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-filtre",
+  "theme": "gaz",
+  "type": "savoir-faire",
+  "titre": "Mon détendeur est gras ou huileux : faut-il un filtre à gaz ?",
+  "mots": [
+   "détendeur huileux",
+   "huile dans le gaz",
+   "gaz gras",
+   "gaz sale",
+   "filtre à gaz",
+   "cartouche filtre gaz",
+   "détendeur encrassé",
+   "dépôt jaune détendeur",
+   "résidu huileux",
+   "flamme faible bouteille pleine",
+   "les filtres servent à quoi",
+   "gaz de l’étranger sale"
+  ],
+  "reponse": "Le gaz contient un peu d’huile, surtout à l’étranger et au GPL. Elle encrasse le détendeur, qui ne se nettoie pas : on le remplace. Un filtre posé avant lui protège toute l’installation.",
+  "verifier": [
+   {
+    "quoi": "Les signes",
+    "comment": "Flamme faible sur tous les appareils, bouteille pleine, chauffage qui s’arrête.",
+    "si": "Un seul appareil en panne : ce n’est pas le détendeur."
+   },
+   {
+    "quoi": "Le raccord",
+    "comment": "En changeant de bouteille, regardez le bout du tuyau.",
+    "si": "Trace grasse : l’huile est déjà passée. Demandez un contrôle du détendeur."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Ouvrir la bouteille lentement et la laisser reposer après le transport",
+    "pour": "Tous",
+    "plus": "Gratuit, moins d’huile entraînée",
+    "moins": "Ne suffit pas toujours",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Filtre à gaz avec cartouche",
+    "pour": "GPL, longs voyages, étranger",
+    "plus": "Arrête 99 % des huiles selon le fabricant",
+    "moins": "Cartouche à changer tous les 2 ans au plus",
+    "budget": "environ 60 € (2019) avant pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Détendeur neuf et filtre",
+    "pour": "Détendeur déjà gras",
+    "plus": "Repart propre",
+    "moins": "Le plus cher",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Cartouche : 2 ans au plus"
+  ],
+  "attention": "",
+  "astuce": "Le filtre se pose avant le détendeur. Placé après, il ne protège pas la pièce la plus chère.",
+  "voir": [
+   "nogas",
+   "p_flammejaune",
+   "p_duocontrol",
+   "gaz-dates-tuyau-detendeur"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/21580-une-affaire-de-proprete-le-filtre-a-gaz-truma/",
+    "titre": "Camping-car.com : le filtre à gaz",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/equipements-gaz/filtres-gaz/filtre-a-gaz-gok-avec-cartouche-4873.html",
+    "titre": "Fiche d’un filtre à gaz à cartouche (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/24684-truma-monocontrol-duocontrol-cs-gasfilter-nouveaux-detendeurs-et-filtre-a-gaz-truma-pour-camping-cars/",
+    "titre": "Camping-car.com : détendeurs simple et double, filtre à gaz",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/09/UM_N4000_FR.pdf",
+    "titre": "Notice des réfrigérateurs Thetford N4000",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-coffre-soleil",
+  "theme": "gaz",
+  "type": "savoir-faire",
+  "titre": "Mon coffre à gaz devient brûlant au soleil : est-ce dangereux ?",
+  "mots": [
+   "coffre à gaz chaud",
+   "bouteille de gaz canicule",
+   "pression gaz chaleur",
+   "bouteille au soleil",
+   "coffre à gaz 50 degrés",
+   "bouteille peut exploser",
+   "gaz et chaleur",
+   "soupape bouteille",
+   "bouteille de gaz en plein soleil"
+  ],
+  "reponse": "La pression monte beaucoup avec la chaleur, mais une bouteille remplie normalement est prévue pour cela. Garez quand même le coffre à l’ombre et gardez ses aérations libres.",
+  "verifier": [
+   {
+    "quoi": "Les aérations du coffre",
+    "comment": "Ouvrez : rien ne doit boucher les trous du bas.",
+    "si": "Bouchés : dégagez tout de suite."
+   },
+   {
+    "quoi": "Une odeur",
+    "comment": "Sentez en ouvrant.",
+    "si": "Odeur : la soupape a pu lâcher un peu de gaz. Fermez, laissez ouvert, éloignez les flammes."
+   }
+  ],
+  "etapes": [
+   "Tournez le véhicule : coffre et grilles du frigo du côté de l’ombre.",
+   "Ne rangez rien d’autre dans le coffre à gaz.",
+   "Ne laissez pas une bouteille de rechange au soleil dehors."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Propane : 7,6 bars à 21 °C, 10,3 à 32 °C, 14,1 à 43 °C"
+  ],
+  "attention": "Une bouteille trop remplie, elle, devient dangereuse à la chaleur : c’est pour cela qu’on ne remplit jamais soi-même une bouteille ordinaire.",
+  "astuce": "",
+  "voir": [
+   "gasodor",
+   "gaz-remplir-bouteille-gpl",
+   "frigo-ete",
+   "p_chaleur",
+   "gaz-stocker"
+  ],
+  "sources": [
+   {
+    "url": "https://engineeringtoolbox.com/propane-butane-mix-d_1043.html",
+    "titre": "Engineering ToolBox : pression du propane, du butane et des mélanges",
+    "langue": "en"
+   },
+   {
+    "url": "https://feuxdeforet.fr/prevention/fiches/securiser-gaz-produits/",
+    "titre": "Feux de forêt : sécuriser ses bouteilles de gaz",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.coolblue.be/fr/conseils/stocker-bouteille-gaz.html",
+    "titre": "Coolblue : où stocker une bouteille de gaz",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-prix",
+  "theme": "gaz",
+  "type": "savoir-faire",
+  "titre": "Où payer sa bouteille de gaz moins cher ?",
+  "mots": [
+   "prix bouteille de gaz",
+   "gaz pas cher",
+   "bouteille gaz supermarché",
+   "prix propane 13 kg",
+   "prix butane",
+   "le gaz augmente",
+   "échanger bouteille autre marque",
+   "bouteille gaz leclerc",
+   "gaz intermarché",
+   "prix du simple au double",
+   "consigne pas chère",
+   "bouteille de gaz combien"
+  ],
+  "reponse": "Le même poids de gaz coûte de 35 à 48 € selon l’enseigne. Les bouteilles des grandes surfaces sont souvent les moins chères ; les petites bouteilles sont toujours plus chères au kilo.",
+  "verifier": [
+   {
+    "quoi": "Le prix au kilo",
+    "comment": "Divisez le prix par le poids de gaz.",
+    "si": "Moins de 3 € le kilo : bon prix. Plus de 5 € : petite bouteille ou point de vente cher."
+   },
+   {
+    "quoi": "La marque de votre bouteille",
+    "comment": "Elle ne s’échange que contre la même marque.",
+    "si": "Pour changer de marque : rendez l’ancienne avec son bulletin, prenez l’autre."
+   },
+   {
+    "quoi": "Le réseau",
+    "comment": "Trouve-t-on cette marque sur vos routes ?",
+    "si": "Une marque de supermarché oblige à revenir dans la même enseigne."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Bouteille de grande surface",
+    "pour": "Gros besoins en France",
+    "plus": "La moins chère au kilo",
+    "moins": "Échange seulement dans cette enseigne",
+    "budget": "environ 33 à 35 € les 11 à 13 kg",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Bouteille d’une grande marque",
+    "pour": "Beaucoup de voyages en France",
+    "plus": "Points de vente partout",
+    "moins": "Plus chère",
+    "budget": "42 à 48 € les 13 kg",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "GPL à la pompe avec un réservoir fixe",
+    "pour": "Très gros besoins",
+    "plus": "Environ 2 € le kilo",
+    "moins": "Pose à amortir",
+    "budget": "dès 679 € avant pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "13 kg : 34,65 à 48 € (12/2026)",
+   "6 kg de butane : 22,50 à 25,90 €",
+   "Consigne : 5 à 40 € selon l’enseigne"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "gaz-consigne",
+   "gaz-gpl-rentable",
+   "gaz-duree-bouteille"
+  ],
+  "sources": [
+   {
+    "url": "https://lepropane.com/bouteilles/prix/comparaison",
+    "titre": "Prix des bouteilles de gaz relevés en décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://lepropane.com/bouteilles/consignation",
+    "titre": "Consigne et remboursement des bouteilles de gaz (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.castorama.fr/bouteille-de-gaz-propane-13kg-primagaz/3760073960348_CAFR.prd",
+    "titre": "Fiche d’une bouteille de propane de 13 kg",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.castorama.fr/bouteille-de-gaz-twiny-butane-6kg-primagaz/3760073960317_CAFR.prd",
+    "titre": "Fiche d’une bouteille de butane de 6 kg",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-consigne",
+  "theme": "gaz",
+  "type": "admin",
+  "titre": "Comment me faire rembourser ma bouteille de gaz ?",
+  "mots": [
+   "consigne bouteille gaz",
+   "rendre une bouteille de gaz",
+   "bulletin de consignation",
+   "bouteille sans consigne",
+   "rembourser bouteille",
+   "bouteille donnée",
+   "que faire d’une vieille bouteille de gaz",
+   "jeter bouteille de gaz",
+   "perdu le bulletin",
+   "bouteille à la déchetterie",
+   "rendre bouteille autre magasin"
+  ],
+  "reponse": "Rapportez la bouteille dans n’importe quel point de vente de la même marque avec le bulletin d’origine : la consigne est remboursée en entier. Sans bulletin, la reprise reste gratuite, avec un petit forfait.",
+  "verifier": [
+   {
+    "quoi": "Le bulletin",
+    "comment": "Cherchez le papier donné au premier achat.",
+    "si": "Trouvé : remboursement complet. Perdu : forfait de quelques euros."
+   },
+   {
+    "quoi": "La marque",
+    "comment": "Lisez la bouteille.",
+    "si": "Le vendeur doit distribuer cette marque."
+   }
+  ],
+  "etapes": [
+   "Fermez la bouteille, remettez son bouchon, transportez-la debout et calée.",
+   "Présentez l’original du bulletin.",
+   "Gardez une photo du bulletin dans votre téléphone pour la prochaine fois."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Consigne : environ 30 € en moyenne pour une 13 kg",
+   "Sans bulletin : forfait de 1 à 15 € selon la marque"
+  ],
+  "attention": "Jamais une bouteille de gaz à la poubelle ou à la ferraille, même vide.",
+  "astuce": "Camping-car acheté d’occasion ? Demandez le bulletin de consignation avec les bouteilles.",
+  "voir": [
+   "gaz-prix",
+   "verifier-occasion",
+   "gaz-stocker"
+  ],
+  "sources": [
+   {
+    "url": "https://lepropane.com/bouteilles/consignation",
+    "titre": "Consigne et remboursement des bouteilles de gaz (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.letribunaldunet.fr/argent/consigne-bouteille-gaz-remboursement-bulletin.html",
+    "titre": "Le Tribunal du Net : remboursement de la consigne",
+    "langue": "fr"
+   },
+   {
+    "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2012-1538-281212-relatif-a-mise-place-dune-consigne-dun-systeme-reprise",
+    "titre": "Décret 2012-1538 : consigne et reprise des bouteilles de gaz (INERIS)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-coffre-regles",
+  "theme": "gaz",
+  "type": "savoir-faire",
+  "titre": "Où doit être rangée la bouteille de gaz, et comment l’attacher ?",
+  "mots": [
+   "coffre à gaz",
+   "bouteille dans l’habitacle",
+   "bouteille de gaz dans le fourgon",
+   "placard à gaz",
+   "ventilation coffre gaz",
+   "aération coffre gaz",
+   "sangle bouteille gaz",
+   "attacher la bouteille",
+   "bouteille couchée",
+   "coffre étanche",
+   "bouteille intérieur camping car",
+   "bouteille qui bouge",
+   "ranger des affaires dans le coffre à gaz"
+  ],
+  "reponse": "Debout, attachée, dans un coffre fermé côté habitacle et ouvert vers l’extérieur par le bas. Le gaz est plus lourd que l’air : en cas de fuite, il doit pouvoir tomber dehors.",
+  "verifier": [
+   {
+    "quoi": "La fermeture côté habitacle",
+    "comment": "Regardez le joint de la porte du coffre ou du placard.",
+    "si": "Abîmé ou absent : le gaz peut entrer où vous dormez. À refaire avant le prochain voyage."
+   },
+   {
+    "quoi": "L’ouverture vers l’extérieur",
+    "comment": "Cherchez un trou ou une grille au sol du coffre.",
+    "si": "Bouchée : dégagez. Absente : atelier."
+   },
+   {
+    "quoi": "Les sangles",
+    "comment": "Poussez fort la bouteille à la main.",
+    "si": "Elle bouge : resserrez ou remplacez la sangle."
+   },
+   {
+    "quoi": "Le contenu",
+    "comment": "Ouvrez le coffre.",
+    "si": "Outils, produits, câble électrique : à sortir. Rien d’autre que le gaz."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Sangle à boucle rapide pour bouteille",
+    "pour": "La bouteille bouge",
+    "plus": "Serre vite et bien",
+    "moins": "À contrôler avant chaque départ",
+    "budget": "quelques euros",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Joint de porte de coffre neuf",
+    "pour": "Joint craquelé",
+    "plus": "Protège l’habitacle",
+    "moins": "Bien prendre les mesures",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Coffre à gaz étanche avec évacuation au sol",
+    "pour": "Fourgon aménagé sans coffre",
+    "plus": "En règle et sûr",
+    "moins": "Prend de la place",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Une bouteille en réserve, non branchée, se garde aussi debout, fermée, bouchon vissé, attachée, dans ce coffre et pas sous un siège.",
+  "astuce": "",
+  "voir": [
+   "gasodor",
+   "gaz-controle",
+   "homologuer-fourgon",
+   "gaz-bouteille-legere",
+   "x_amenagement"
+  ],
+  "sources": [
+   {
+    "url": "https://helpcenter.hymer.com/hc/fr-be/article_attachments/26537866619549",
+    "titre": "Mode d’emploi d’un camping-car Hymer (2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/f-19738-notice_technique.pdf",
+    "titre": "Notice du détendeur à capteur de choc MonoControl CS (Truma)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://vancore.fr/blog/conseils/quel-gaz-utiliser-en-van-amenage",
+    "titre": "VanCore : quel gaz utiliser",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/757-tuyau-lyre-gaz-camping-car-van",
+    "titre": "Tuyaux et lyres de gaz pour camping-car (magasin d’accessoires)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-chariot",
+  "theme": "gaz",
+  "type": "savoir-faire",
+  "titre": "Bouteille de chariot élévateur et bouteille de camping : est-ce la même chose ?",
+  "mots": [
+   "bouteille chariot élévateur",
+   "bouteille carburation",
+   "bouteille phase liquide",
+   "gaz liquide dans le détendeur",
+   "bouteille industrielle",
+   "bouteille gaz clark",
+   "bouteille gpl chariot",
+   "quelle bouteille ne pas prendre"
+  ],
+  "reponse": "Non. La bouteille de chariot envoie du gaz liquide, votre installation veut du gaz sous forme d’air. Branchée sur un camping-car, elle abîme le détendeur et peut faire une grande flamme : n’en prenez jamais.",
+  "verifier": [
+   {
+    "quoi": "L’étiquette",
+    "comment": "Cherchez « carburation », « chariot » ou « phase liquide ».",
+    "si": "L’un de ces mots : ce n’est pas une bouteille pour vous."
+   },
+   {
+    "quoi": "Le prix",
+    "comment": "Une grosse bouteille proposée très bon marché par un particulier.",
+    "si": "Méfiez-vous et vérifiez l’étiquette."
+   }
+  ],
+  "etapes": [
+   "Déjà branchée ? Fermez-la, éteignez tout, débranchez.",
+   "Faites contrôler détendeur et appareils avant de repartir."
+  ],
+  "solutions": [],
+  "chiffres": [],
+  "attention": "Pour la même raison, une bouteille de camping ne doit jamais servir couchée.",
+  "astuce": "",
+  "voir": [
+   "gaz-changer-bouteille",
+   "gaz-coffre-regles",
+   "p_flammejaune"
+  ],
+  "sources": [
+   {
+    "url": "https://www.mon-camping-car.com/f-19738-notice_technique.pdf",
+    "titre": "Notice du détendeur à capteur de choc MonoControl CS (Truma)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.auto.cz/jaky-plyn-do-obytnaku-propan-butan-vitezi-v-lete-cisty-propan-v-zime-161567",
+    "titre": "Auto.cz : quel gaz pour un camping-car",
+    "langue": "cs"
    }
   ],
   "confiance": "élevée"

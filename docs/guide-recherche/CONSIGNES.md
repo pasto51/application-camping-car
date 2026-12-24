@@ -73,3 +73,4 @@ La liste complète des sites écartés est dans `sites-ecartes.json` : ils refus
 
 ## Reprise (19 h 33 UTC)
 La limite d'utilisation peut couper le travail à tout moment : écrivez votre fichier par lots de 10 fiches au plus, enregistrés aussitôt. Ne relisez pas ce qui est déjà lu : terminez l'écriture d'abord, puis seulement les recherches qui manquent vraiment.
+Règle unique : un site dont le fichier robots.txt bloque entièrement un robot d'Anthropic (ClaudeBot, Claude-User, anthropic-ai…) ou tous les robots n'est ni lu ni cité. Seule exception : la NASA (service de données ouvert, prévu pour être interrogé par des programmes).

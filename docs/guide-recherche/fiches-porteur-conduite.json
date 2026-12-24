@@ -2278,5 +2278,974 @@
    }
   ],
   "confiance": "élevée"
+ },
+ {
+  "id": "freins-entretien",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Mes freins sont-ils encore bons ? Quand les faire contrôler ?",
+  "mots": [
+   "freins usés",
+   "plaquettes",
+   "disques rouillés",
+   "liquide de frein",
+   "bruit de frein",
+   "pédale molle",
+   "ça freine mal",
+   "freins après l'hiver",
+   "frein qui grince",
+   "freins arrière déséquilibrés contrôle technique"
+  ],
+  "reponse": "Un camping-car freine à pleine charge à chaque voyage : faites contrôler les freins une fois par an, et changer le liquide tous les deux ans même sans rouler. Pédale molle, voyant rouge ou véhicule qui tire : on n'attend pas.",
+  "verifier": [
+   {
+    "quoi": "La pédale",
+    "comment": "Moteur tournant, à l'arrêt, appuyez fort quelques secondes.",
+    "si": "Elle descend doucement : ne roulez pas, assistance. Elle reste haute et ferme : bon."
+   },
+   {
+    "quoi": "Le bruit",
+    "comment": "Écoutez les premiers freinages après un long arrêt.",
+    "si": "Frottement qui disparaît : rouille de surface. Bruit de métal qui reste : atelier avant de repartir."
+   },
+   {
+    "quoi": "Le liquide",
+    "comment": "Regardez le petit réservoir sous le capot, sans l'ouvrir.",
+    "si": "Niveau bas : plaquettes usées ou fuite. N'ajoutez rien : faites voir."
+   },
+   {
+    "quoi": "En ligne droite",
+    "comment": "Freinez doucement, route vide.",
+    "si": "Tire d'un côté : un frein colle, atelier."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Freiner un peu plus fort quelques fois, à allure modérée, route vide",
+    "pour": "Rouille de surface après l'hiver",
+    "plus": "Gratuit",
+    "moins": "Pas si le bruit reste",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Contrôle des freins avec mesure de l'usure",
+    "pour": "Chaque année, avant l'été",
+    "plus": "Demandez le chiffre écrit de ce qu'il reste",
+    "moins": "",
+    "budget": "souvent compris dans la révision",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Changement du liquide de frein",
+    "pour": "Tous les deux ans",
+    "plus": "Un vieux liquide supporte moins la chaleur d'une longue descente",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Disques et plaquettes, par essieu",
+    "pour": "Usure au minimum",
+    "plus": "Pleine puissance retrouvée",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Liquide de frein : tous les 24 mois, quel que soit le kilométrage (notice Fiat).",
+   "De 100 km/h à l'arrêt : 34,4 m pour une voiture, 46,2 m pour un camping-car de 3,5 t (mesures promobil)."
+  ],
+  "attention": "Les freins ne se bricolent pas : regardez, écoutez, mais ne démontez rien.",
+  "astuce": "",
+  "voir": [
+   "p_freins",
+   "x_descente",
+   "distances-freinage",
+   "descendre-col",
+   "p_freinmain"
+  ],
+  "sources": [
+   {
+    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
+    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/bremsweg-vergleich-caravan-gespann-bremsen/",
+    "titre": "promobil : distances de freinage comparées",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.idgarages.com/fr-fr/prestations/parallelisme/vibrations-du-volant-causes-et-solutions",
+    "titre": "idGarages : vibrations du volant, causes et solutions",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "boite-automatique",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Boîte automatique ou robotisée : comment bien s'en servir avec un camping-car ?",
+  "mots": [
+   "boîte auto",
+   "boîte automatique",
+   "boîte robotisée",
+   "comfort matic",
+   "boîte 9 vitesses",
+   "mode manuel",
+   "rétrograder en descente",
+   "frein moteur boîte auto",
+   "vidange boîte automatique",
+   "à-coups boîte robotisée",
+   "rapport non disponible"
+  ],
+  "reponse": "En ville et sur le plat, laissez-la faire. En longue descente, passez en manuel et descendez un ou deux rapports pour ne pas user les freins. En montée ou très chargé, utilisez la touche montagne ou UP si vous l'avez.",
+  "verifier": [
+   {
+    "quoi": "Quelle boîte ?",
+    "comment": "Regardez le levier. Un P : vraie automatique. Pas de P, avec A/M et + / − : robotisée.",
+    "si": "Robotisée : elle a un embrayage, qui s'use en côte et en manœuvre comme sur une boîte manuelle."
+   },
+   {
+    "quoi": "Comment vous vous garez",
+    "comment": "Serrez toujours le frein à main d'abord. Puis P (automatique) ou une vitesse engagée (robotisée).",
+    "si": "Le véhicule recule encore un peu : le frein à main n'était pas assez serré."
+   },
+   {
+    "quoi": "L'entretien",
+    "comment": "Cherchez « boîte de vitesses » dans le plan d'entretien.",
+    "si": "Rien de fait depuis des années : à demander au prochain rendez-vous."
+   }
+  ],
+  "etapes": [
+   "Attendez l'arrêt complet pour passer de la marche avant à la marche arrière.",
+   "À un feu en côte : pied sur le frein, jamais l'accélérateur pour tenir le véhicule.",
+   "En descente : mode manuel avant le début de la pente, pas au milieu.",
+   "Herbe mouillée ou neige : départ très doux, en seconde si la boîte le permet."
+  ],
+  "solutions": [
+   {
+    "nom": "Mode manuel et touche montagne",
+    "pour": "Relief",
+    "plus": "Gratuit, efficace",
+    "moins": "À essayer d'abord sur une route calme",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Contrôle du liquide de commande et mise à jour de la boîte",
+    "pour": "À-coups, message de rapport refusé",
+    "plus": "Règle beaucoup de cas",
+    "moins": "Réseau de la marque ou spécialiste de boîtes",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Comfort-Matic Fiat : niveau contrôlé tous les 45 000 km, liquide remplacé tous les 90 000 km ou 2 ans, par le réseau seulement."
+  ],
+  "attention": "Ne descendez jamais au point mort. Panne : dites au dépanneur « boîte automatique » ou « robotisée », le remorquage n'est pas le même.",
+  "astuce": "",
+  "voir": [
+   "p_boiteauto",
+   "descendre-col",
+   "embrayage-menager"
+  ],
+  "sources": [
+   {
+    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/COMFORT-MATIC%20de%20Fiat%20Ducato.pdf",
+    "titre": "Notice Fiat : boîte Comfort-Matic du Ducato",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.campercontact.com/de/blog/mit-dem-wohnmobil-in-die-berge",
+    "titre": "Campercontact : le camping-car en montagne",
+    "langue": "de"
+   },
+   {
+    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
+    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "corrosion-chassis",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Rouille sous le camping-car : comment protéger le châssis ?",
+  "mots": [
+   "rouille châssis",
+   "protection dessous",
+   "antirouille",
+   "traitement du bas de caisse",
+   "sel sur la route",
+   "bord de mer rouille",
+   "cire de corps creux",
+   "dessous de caisse",
+   "rouille sous le véhicule",
+   "ducato qui rouille",
+   "unterbodenschutz",
+   "après un séjour à la mer"
+  ],
+  "reponse": "Le sel de mer et le sel des routes sont les deux ennemis. Lavez le dessous après chaque séjour à la neige ou à la mer, puis faites poser une cire ou un traitement sur les parties en acier. Un véhicule neuf en profite le plus.",
+  "verifier": [
+   {
+    "quoi": "Le dessous, sur un pont",
+    "comment": "Demandez à le voir à la révision et prenez des photos.",
+    "si": "Voile orange : traitement possible. Écailles qui se détachent : devis tout de suite. Trou : réparation avant tout traitement."
+   },
+   {
+    "quoi": "Les coins à eau",
+    "comment": "Passages de roue, bas de portes, soudures, supports ajoutés par l'aménageur.",
+    "si": "Bulles sous la peinture : la rouille vient de l'intérieur."
+   },
+   {
+    "quoi": "Votre plancher",
+    "comment": "Bois ou fibre de verre ?",
+    "si": "Le produit n'est pas le même : dites-le à l'atelier."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Lavage du dessous à l'eau douce",
+    "pour": "Après neige, plage, pistes",
+    "plus": "Pas cher et très efficace",
+    "moins": "Ne visez pas de près les joints et les prises",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Cire pour corps creux ou protection de dessous, en bombe",
+    "pour": "Petite zone propre et sèche",
+    "plus": "Simple",
+    "moins": "Jamais sur les freins, l'échappement ou les pièces en caoutchouc",
+    "budget": "7 à 19 € les 500 ml",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Traitement complet par un professionnel",
+    "pour": "Véhicule neuf ou sain, gardé longtemps",
+    "plus": "Va jusqu'au fond des longerons",
+    "moins": "À refaire après quelques années",
+    "budget": "1 000 à 1 500 € (prix allemand)",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Contrôle du dessous conseillé tous les 2 ans."
+  ],
+  "attention": "Une protection noire et épaisse posée sur de la rouille la cache et l'enferme : nettoyage et séchage complets d'abord.",
+  "astuce": "La garantie anticorrosion de la marque demande un carnet d'entretien complet : ne sautez pas les contrôles.",
+  "voir": [
+   "p_rouille",
+   "x_rouille_caisse",
+   "immobilisation-hiver"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/werkstatt/rost-schutz-wohnmobil-werkstatt-konservierung/",
+    "titre": "promobil : où la rouille s'installe et comment l'éviter",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.pincamp.de/magazin/ratgeber/wohnmobil-camper-van/unterbodenschutz-kosten-vorsorge",
+    "titre": "Pincamp : protection du dessous, prix",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/instandhaltung/hohlraumkonservierung-und-unterbodenversiegelung-bei-wohnmobil-und-wohnwagen/",
+    "titre": "Fritz Berger : protéger le dessous et les corps creux",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gazole-hiver",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Je pars au froid : mon gazole va-t-il geler ?",
+  "mots": [
+   "gazole gelé",
+   "gazole d'hiver",
+   "gazole grand froid",
+   "gasoil fige",
+   "paraffine",
+   "partir en Laponie gazole",
+   "ski camping-car démarre pas",
+   "antigel gazole",
+   "-20 gazole",
+   "plein d'été en montagne",
+   "winterdiesel"
+  ],
+  "reponse": "Le gazole vendu en France du 1er novembre au 31 mars tient jusqu'à − 15 °C environ. Le piège, c'est un plein fait l'été, en automne ou dans un pays chaud. Refaites le plein sur place, dans la région froide, avant la première nuit.",
+  "verifier": [
+   {
+    "quoi": "La date et le lieu du dernier plein",
+    "comment": "Regardez le ticket.",
+    "si": "Avant le 1er novembre, ou dans un pays chaud : il peut figer dès 0 °C ou un peu moins."
+   },
+   {
+    "quoi": "La météo des trois nuits à venir",
+    "comment": "Au lieu exact où vous dormez, pas en vallée.",
+    "si": "Sous − 15 °C : gazole « grand froid » ou additif."
+   },
+   {
+    "quoi": "Le chauffage",
+    "comment": "Marche-t-il au gazole du réservoir ?",
+    "si": "Il peut s'arrêter avant le moteur si le gazole fige."
+   }
+  ],
+  "etapes": [
+   "Arrivez avec le réservoir presque vide, puis faites le plein en station de montagne ou dans le pays froid.",
+   "Additif : versez-le avant le plein et avant le froid, pour qu'il se mélange.",
+   "Gardez le réservoir plus qu'à moitié plein.",
+   "Déjà figé : n'insistez pas au démarreur. Un garage chauffé règle le problème, avec parfois un filtre neuf."
+  ],
+  "solutions": [
+   {
+    "nom": "Gazole d'hiver acheté sur place",
+    "pour": "Tous",
+    "plus": "Rien à ajouter",
+    "moins": "Prévoir le plein",
+    "budget": "0 € de plus",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Gazole grand froid",
+    "pour": "Montagne, nuits sous − 15 °C",
+    "plus": "Tient jusqu'à − 20 °C environ",
+    "moins": "Pas dans toutes les stations",
+    "budget": "un peu plus cher",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Additif antigel pour gazole",
+    "pour": "Vieux plein dans le réservoir",
+    "plus": "Se garde à bord",
+    "moins": "Ne dégèle rien : seulement avant le froid",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "France : gazole d'été jusqu'à 0 °C (1er avril au 31 octobre), d'hiver jusqu'à − 15 °C, grand froid jusqu'à − 20 °C.",
+   "En 2026, le gazole d'été a été permis exceptionnellement jusqu'au 15 novembre."
+  ],
+  "attention": "Ni essence ni pétrole dans le gazole : l'injection des moteurs récents ne le supporte pas. Pas de flamme ni de décapeur sous le réservoir.",
+  "astuce": "",
+  "voir": [
+   "x_gazolefige",
+   "p_froid",
+   "winter",
+   "gazole-contamine",
+   "froid-cabine-roulant"
+  ],
+  "sources": [
+   {
+    "url": "https://prix-carburant.eu/article/gazole-hiver-paraffinage-tlf-grand-froid",
+    "titre": "Gazole d'hiver : températures et dates en France",
+    "langue": "fr"
+   },
+   {
+    "url": "https://services.totalenergies.fr/professionnels/conseils/energies-mobilite/carburant-professionnel-froid",
+    "titre": "TotalEnergies : quel gazole par temps froid",
+    "langue": "fr"
+   },
+   {
+    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
+    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "erreur-carburant",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Je me suis trompé de carburant ou de bouchon : que faire ?",
+  "mots": [
+   "essence dans le diesel",
+   "erreur de carburant",
+   "mis de l'essence",
+   "sans plomb dans gazole",
+   "gazole dans l'eau",
+   "gazole dans le réservoir d'eau",
+   "adblue dans le gazole",
+   "trompé de pistolet",
+   "trompé de bouchon"
+  ],
+  "reponse": "Ne démarrez pas, ne mettez même pas le contact : le mélange partirait dans le moteur. Faites pousser le véhicule, appelez l'assistance et faites vider le réservoir. Moteur jamais démarré, la réparation reste simple.",
+  "verifier": [
+   {
+    "quoi": "Avez-vous mis le contact ?",
+    "comment": "Dites-le franchement au garage.",
+    "si": "Non : vidange du réservoir. Oui : il faut aussi nettoyer le circuit."
+   },
+   {
+    "quoi": "Quel produit, dans quel réservoir ?",
+    "comment": "Relisez le ticket.",
+    "si": "Essence dans le gazole, AdBlue dans le gazole ou gazole dans l'eau : trois réparations différentes."
+   }
+  ],
+  "etapes": [
+   "Contact coupé, levier au point mort (N), faites pousser le véhicule hors de la pompe.",
+   "Prévenez la station.",
+   "Appelez l'assistance et demandez si l'erreur de carburant est couverte : cela dépend du contrat.",
+   "Vous roulez déjà : arrêtez-vous et coupez tout de suite.",
+   "Gazole dans le réservoir d'eau : n'ouvrez aucun robinet, coupez la pompe, videz, puis nettoyage complet avec des produits pour réservoir d'eau potable."
+  ],
+  "solutions": [
+   {
+    "nom": "Vidange par un professionnel",
+    "pour": "Essence ou AdBlue dans le gazole",
+    "plus": "Sans danger, produit repris",
+    "moins": "Le prix peut doubler si le moteur a tourné",
+    "budget": "150 à 200 € (voiture)",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Étiquettes de couleur sur les trois remplissages",
+    "pour": "Éviter que cela recommence",
+    "plus": "Presque gratuit",
+    "moins": "",
+    "budget": "quelques euros",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Nettoyant puis désinfectant pour réservoir d'eau potable",
+    "pour": "Gazole dans l'eau, petite quantité",
+    "plus": "Évite parfois de changer la cuve",
+    "moins": "Plusieurs rinçages ; si l'odeur reste, atelier",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne videz pas vous-même : les vapeurs d'essence s'enflamment à la moindre étincelle.",
+  "astuce": "Fermez à clé le bouchon d'eau et gardez cette clé séparée de celle du gazole.",
+  "voir": [
+   "x_erreurcarburant",
+   "adblue-remplir",
+   "carburants-hvo-b10",
+   "eau-desinfecter-reservoir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.matmut.fr/assurance/auto/conseils/erreur-carburant-pompe",
+    "titre": "Matmut : erreur de carburant à la pompe",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.groupama.fr/assurance-auto/conseils/essence-dans-diesel/",
+    "titre": "Groupama : essence dans un diesel",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/essence-dans-le-reservoir-deau",
+    "titre": "Wikicampers : carburant dans le réservoir d'eau",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.amv.fr/docs/Docs/DG_CAMPINGCARAssistance_EA.pdf",
+    "titre": "Exemple de contrat d'assistance camping-car (AMV / Europ Assistance)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "carburants-hvo-b10",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "B7, B10, XTL, HVO : quel gazole mon camping-car accepte-t-il ?",
+  "mots": [
+   "hvo",
+   "xtl",
+   "b10",
+   "b7",
+   "hvo100",
+   "diesel végétal",
+   "huile de friture",
+   "nouveau gazole",
+   "étiquette carburant",
+   "e85",
+   "bioéthanol",
+   "quel carburant à l'étranger",
+   "carburant maroc tunisie"
+  ],
+  "reponse": "Regardez l'étiquette dans la trappe à carburant : elle dit tout. XTL (aussi appelé HVO) va si XTL est écrit, ou si la marque l'a validé pour votre moteur. B10 seulement si B10 est écrit. E85, E10 et sans plomb : jamais dans un diesel.",
+  "verifier": [
+   {
+    "quoi": "L'étiquette de la trappe",
+    "comment": "Un carré avec B7, B10 ou XTL.",
+    "si": "Même carré à la pompe : bon. Carré absent chez vous : ne le prenez pas sans l'accord de la marque."
+   },
+   {
+    "quoi": "Votre moteur",
+    "comment": "Notez le modèle, l'année et la norme (Euro 5, Euro 6).",
+    "si": "Groupe Stellantis (Ducato, Jumper, Boxer) : accord donné aux Euro 5 et Euro 6 marqués XTL, et à certains Euro 6 non marqués."
+   },
+   {
+    "quoi": "Hors d'Europe",
+    "comment": "Demandez le gazole le plus pauvre en soufre et faites le plein dans les grandes stations.",
+    "si": "Gazole douteux : le filtre à particules et l'AdBlue s'abîment."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Rester au gazole ordinaire B7",
+    "pour": "Tout le monde",
+    "plus": "Accepté par les diesels courants",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "XTL ou HVO100",
+    "pour": "Moteur autorisé, envie de polluer moins",
+    "plus": "Moins de suie, filtre à particules plus propre",
+    "moins": "Plus cher, peu de stations",
+    "budget": "5 à 20 centimes de plus au litre (Allemagne)",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Sans accord de la marque, une panne d'injection peut ne pas être prise en garantie.",
+  "astuce": "",
+  "voir": [
+   "erreur-carburant",
+   "gazole-hiver"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/hvo-diesel-stellantis-fahrzeuge-wohnmobile/",
+    "titre": "promobil : HVO permis pour les camping-cars Stellantis",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/reglementation/30003-un-nouveau-gazole-pour-moins-de-pollution/",
+    "titre": "Camping-car.com : le gazole XTL",
+    "langue": "fr"
+   },
+   {
+    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
+    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "station-trop-basse",
+  "theme": "porteur",
+  "type": "manque",
+  "titre": "La station-service est trop basse pour mon camping-car : comment faire ?",
+  "mots": [
+   "station trop basse",
+   "auvent trop bas",
+   "toit de la station",
+   "hauteur station service",
+   "barre de hauteur station",
+   "je ne passe pas sous la pompe",
+   "accroché le toit à la station",
+   "faire le plein avec une capucine"
+  ],
+  "reponse": "Prenez les pistes des poids lourds ou une station sans toit : zones d'activité, grandes surfaces à l'extérieur, autoroute. Au-dessus de 3 m, ne vous engagez jamais sans avoir vu la hauteur écrite.",
+  "verifier": [
+   {
+    "quoi": "Votre vraie hauteur",
+    "comment": "Mesurez au point le plus haut : climatiseur, antenne repliée, coffre, lanterneau.",
+    "si": "Écrivez-la sur le pare-soleil. La hauteur du catalogue ne compte pas toujours les accessoires posés après."
+   },
+   {
+    "quoi": "La hauteur de l'auvent",
+    "comment": "Cherchez-la sur le bandeau. Pas de chiffre : demandez, ou allez ailleurs.",
+    "si": "Moins de 20 cm de marge : ne passez pas, la suspension bouge et le sol peut monter."
+   },
+   {
+    "quoi": "Le côté du bouchon",
+    "comment": "Repérez-le avant d'arriver.",
+    "si": "Choisissez la pompe qui évite de passer le toit au bord de l'auvent."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Pistes poids lourds",
+    "pour": "Hauts et longs véhicules",
+    "plus": "De la hauteur et de la place pour tourner",
+    "moins": "Pistolet à gros débit : appuyez doucement",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Repérer la station sur une vue satellite ou des photos",
+    "pour": "Avant chaque longue étape",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "GPS pour camping-car, avec vos mesures",
+    "pour": "Voyages réguliers",
+    "plus": "Évite aussi les ponts bas",
+    "moins": "À remplir avec vos vraies mesures",
+    "budget": "390 à 850 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Hauteurs courantes : fourgon 2,25 à 2,60 m, profilé 2,80 à 3 m, intégral plus de 3 m, capucine 3 à 3,20 m."
+  ],
+  "attention": "Auvent accroché : ne reculez pas d'un coup, faites descendre quelqu'un, prenez des photos et prévenez la station.",
+  "astuce": "",
+  "voir": [
+   "pont-bas",
+   "h_gps",
+   "p_gps",
+   "barre-hauteur"
+  ],
+  "sources": [
+   {
+    "url": "https://www.pincamp.de/magazin/ratgeber/wohnmobil-camper-van/wohnmobil-hoehe-wie-hoch-sollte-mein-campingfahrzeug-sein",
+    "titre": "Pincamp : hauteur des camping-cars",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/wohnmobil-fahren-lernen-tipps-7-dumme-fahrfehler-camping-anfaenger/",
+    "titre": "promobil : 7 erreurs de conduite de débutants",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/high-tech-electricite/produits-multimedia/gps-autoradio/",
+    "titre": "Camping-car Plus : prix des GPS pour camping-car (décembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "porte-a-faux",
+  "theme": "porteur",
+  "type": "manque",
+  "titre": "L'arrière de mon camping-car touche sur les ralentisseurs, les pentes et les rampes de ferry",
+  "mots": [
+   "porte-à-faux",
+   "ça racle derrière",
+   "l'arrière touche",
+   "ralentisseur camping-car",
+   "rampe de ferry",
+   "sortie de garage",
+   "roulettes anti frottement",
+   "dos d'âne",
+   "entrée de parking en pente",
+   "attelage qui frotte",
+   "überhang"
+  ],
+  "reponse": "Passez au pas et droit, ou légèrement en biais si la place le permet, avec quelqu'un dehors qui regarde. Alléger l'arrière fait remonter le véhicule tout de suite. Si cela touche souvent, des coussins d'air réglables relèvent l'arrière.",
+  "verifier": [
+   {
+    "quoi": "Ce qui touche",
+    "comment": "Regardez les marques sous le pare-chocs, l'attelage, les vérins et le marchepied.",
+    "si": "Attelage ou vérins : souvent le point le plus bas, à faire relever ou déplacer."
+   },
+   {
+    "quoi": "La charge",
+    "comment": "Mesurez la hauteur du passage de roue, coffre vide puis plein.",
+    "si": "Grosse différence : trop de poids derrière l'essieu, avancez-le."
+   },
+   {
+    "quoi": "La marée",
+    "comment": "Au port, regardez la pente de la passerelle.",
+    "si": "Très raide : prévenez le personnel avant de monter, il vous guide."
+   }
+  ],
+  "etapes": [
+   "Rentrez marchepied et vérins, retirez le porte-vélos bas si possible.",
+   "Faites descendre les passagers.",
+   "Première vitesse, au pas, sans à-coup.",
+   "Arrêtez-vous dès que ça touche : on recule, on change d'angle, on ne force pas."
+  ],
+  "solutions": [
+   {
+    "nom": "Avancer ou vider la charge arrière",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Roulettes de protection arrière",
+    "pour": "Le châssis touche de temps en temps",
+    "plus": "Évitent le choc sur la carrosserie",
+    "moins": "Réduisent un peu la hauteur sous le véhicule",
+    "budget": "215 à 250 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Coussins d'air avec commande en cabine",
+    "pour": "Ferry, pentes, terrain inégal",
+    "plus": "L'arrière monte de quelques centimètres, à la demande",
+    "moins": "Pose et réglage",
+    "budget": "975 à 1 270 € le kit, pose en plus",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Un essai promobil a mesuré jusqu'à 8 cm de plus à l'arrière, véhicule chargé, coussins pleins."
+  ],
+  "attention": "Sur un ferry, c'est en général le conducteur qui paie les dégâts sous son véhicule : demandez de l'aide avant, pas après.",
+  "astuce": "",
+  "voir": [
+   "p_ralentisseur",
+   "coussins-air",
+   "x_ferry",
+   "ferry-embarquer",
+   "essieu-arriere-surcharge"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/werkstatt/leserfragen-hubstuetzen-standfestigkeit-sturm-problematische-bodenfreiheit/",
+    "titre": "promobil : garde au sol, porte-à-faux et ferry",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/reisemobile-optimieren-fahrwerk-fahrkomfort/",
+    "titre": "promobil : suspensions améliorées, essai et prix",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/exterieur-cabine-cellule/renforts-de-suspension/",
+    "titre": "Camping-car Plus : prix des renforts de suspension (décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/21794-lassistance-pneumatique-al-ko-air-plus/",
+    "titre": "Camping-car.com : aide pneumatique arrière sur châssis AL-KO",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "coussins-air",
+  "theme": "porteur",
+  "type": "projet",
+  "titre": "À quoi servent les coussins d'air à l'arrière, et en ai-je besoin ?",
+  "mots": [
+   "coussins d'air",
+   "suspension pneumatique",
+   "suspension d'air arrière",
+   "renfort de suspension",
+   "boudins",
+   "l'arrière est bas",
+   "arrière qui s'affaisse",
+   "camping-car qui penche",
+   "lames fatiguées",
+   "luftfederung",
+   "coussin qui se dégonfle",
+   "charger plus lourd avec des coussins"
+  ],
+  "reponse": "Ils aident les ressorts d'origine : l'arrière remonte, le véhicule penche moins et touche moins. Ils n'augmentent pas le poids permis. Si l'arrière est bas parce que vous êtes trop chargé, videz d'abord.",
+  "verifier": [
+   {
+    "quoi": "L'arrière est-il trop chargé ?",
+    "comment": "Pesez l'essieu arrière, véhicule plein.",
+    "si": "Au-dessus de la plaque : les coussins cacheraient le problème sans le régler."
+   },
+   {
+    "quoi": "La hauteur",
+    "comment": "Mesurez du sol au passage de roue, à gauche et à droite, sur sol plat.",
+    "si": "Un côté nettement plus bas : charge mal répartie ou ressort fatigué, à faire voir."
+   },
+   {
+    "quoi": "Votre châssis",
+    "comment": "Ressorts à lames (fourgons, beaucoup de profilés) ou châssis AL-KO à barres.",
+    "si": "Le kit n'est pas le même, et coûte plus cher sur AL-KO."
+   },
+   {
+    "quoi": "Coussins déjà posés qui perdent",
+    "comment": "Notez la pression le soir et le matin.",
+    "si": "Baisse nette : fuite de raccord ou de coussin, atelier."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Alléger le coffre arrière",
+    "pour": "Avant tout achat",
+    "plus": "Gratuit, remonte aussi l'arrière",
+    "moins": "Se séparer d'affaires",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Coussins gonflés à la main",
+    "pour": "Même chargement toute l'année",
+    "plus": "Le moins cher, simple",
+    "moins": "Pression à contrôler comme un pneu",
+    "budget": "510 à 580 € le kit, pose en plus",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Coussins avec compresseur et commande en cabine",
+    "pour": "Charge qui change, terrain en pente, ferry",
+    "plus": "Réglables à gauche et à droite",
+    "moins": "Un peu de poids et d'électricité",
+    "budget": "975 à 1 270 € le kit ; jusqu'à 1 790 € sur AL-KO",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Lames neuves ou renforcées",
+    "pour": "Ressorts affaissés",
+    "plus": "Rien à gonfler",
+    "moins": "Plus dur à vide",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Un kit arrière à deux circuits, posé et contrôlé, a coûté 1 364 € dans un essai allemand."
+  ],
+  "attention": "C'est écrit dans la notice d'un fabricant : ces coussins ne donnent pas le droit de dépasser la charge de la plaque. Respectez la pression minimum et maximum.",
+  "astuce": "Faites contrôler le réglage des phares après la pose : l'arrière a changé de hauteur.",
+  "voir": [
+   "essieu-arriere-surcharge",
+   "suspension-integrale",
+   "amortisseurs",
+   "augmenter-ptac",
+   "p_balan"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/exterieur-cabine-cellule/renforts-de-suspension/",
+    "titre": "Camping-car Plus : prix des renforts de suspension (décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.franssen-loisirs.fr/media/dunlop_ltraevcm.pdf",
+    "titre": "Notice Dunlop : coussins d'air pour camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/reisemobile-optimieren-fahrwerk-fahrkomfort/",
+    "titre": "promobil : suspensions améliorées, essai et prix",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "suspension-integrale",
+  "theme": "porteur",
+  "type": "projet",
+  "titre": "Suspension à air intégrale : est-ce que ça vaut le prix ?",
+  "mots": [
+   "suspension intégrale",
+   "full air",
+   "suspension pneumatique 4 roues",
+   "mise à niveau automatique",
+   "camping-car qui se met de niveau",
+   "suspension air complète",
+   "suspension avant et arrière",
+   "vollluftfederung"
+  ],
+  "reponse": "C'est le grand confort : l'air remplace les ressorts, le véhicule se met de niveau et se règle tout seul. Comptez 6 500 € et plus : intéressant pour un véhicule lourd gardé longtemps ou un dos fragile, inutile pour quelques week-ends.",
+  "verifier": [
+   {
+    "quoi": "Ce que vous voulez régler",
+    "comment": "Écrivez le problème : roulis, chocs, niveau à l'étape, arrière qui touche.",
+    "si": "Un seul de ces points : une solution à moins de 1 500 € suffit souvent."
+   },
+   {
+    "quoi": "Le poids qui reste",
+    "comment": "Pesez avant.",
+    "si": "Peu de marge : le système pèse aussi, demandez combien avant de signer."
+   },
+   {
+    "quoi": "Ce qui n'a pas été essayé",
+    "comment": "Bonne pression des pneus, amortisseurs, coussins arrière.",
+    "si": "Essayez dans cet ordre avant de dépenser 6 500 €."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Pression des pneus juste et chargement avancé",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "Effet limité",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Amortisseurs de confort avant et arrière",
+    "pour": "Chocs et tangage",
+    "plus": "Bon rapport prix et résultat",
+    "moins": "Ne relève pas l'arrière",
+    "budget": "environ 1 800 € avec ressorts avant, pose en plus",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Coussins arrière avec compresseur",
+    "pour": "Arrière bas, roulis",
+    "plus": "Réglables",
+    "moins": "N'agissent pas sur l'avant",
+    "budget": "environ 1 000 € le kit",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Suspension à air sur les quatre roues",
+    "pour": "Grand véhicule, longs voyages",
+    "plus": "Confort et niveau automatique",
+    "moins": "Prix, entretien, réparateurs rares loin de chez soi",
+    "budget": "6 500 € et plus",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Demandez avant l'achat où se trouvent les ateliers qui savent la réparer dans les pays que vous visitez.",
+  "astuce": "",
+  "voir": [
+   "coussins-air",
+   "amortisseurs",
+   "p_niveau"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/werkstatt/reisemobile-optimieren-fahrwerk-fahrkomfort/",
+    "titre": "promobil : suspensions améliorées, essai et prix",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/21245-amortisseurs-koni-fsd-active-pour-camping-car/",
+    "titre": "Camping-car.com : amortisseurs pour camping-car, prix",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/fiat-ducato-fahrwerk-verbessern-alle-tuning-optionen/",
+    "titre": "promobil : toutes les améliorations du Ducato",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/exterieur-cabine-cellule/renforts-de-suspension/",
+    "titre": "Camping-car Plus : prix des renforts de suspension (décembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
  }
 ]

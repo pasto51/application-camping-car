@@ -3266,7 +3266,7 @@
    "chauffage-trop-petit",
    "pieds-froids",
    "eau-resistance-choisir",
-   "matelas-humide",
+   "matelas-mouille",
    "p_froid"
   ],
   "sources": [
@@ -3766,7 +3766,7 @@
   "attention": "Pas de couverture chauffante ni de bouillotte pour un bébé, une personne qui ne peut pas la retirer seule, ou un animal qui mâchonne.",
   "astuce": "",
   "voir": [
-   "matelas-humide",
+   "matelas-mouille",
    "dormir-moins-10",
    "temperature-nuit",
    "batterie-vide-matin",
@@ -4311,104 +4311,6 @@
   "confiance": "élevée"
  },
  {
-  "id": "lithium-froid",
-  "theme": "climat",
-  "type": "savoir-faire",
-  "titre": "Ma batterie lithium supporte-t-elle le froid ?",
-  "mots": [
-   "lithium froid",
-   "batterie lithium gel",
-   "lifepo4 hiver",
-   "lithium ne charge pas quand il gèle",
-   "lithium 0 degrés",
-   "lithium température négative",
-   "batterie chauffante",
-   "lithium auto chauffante",
-   "charge lithium froid",
-   "bms coupe froid",
-   "Lithium Batterie Winter",
-   "battery heater"
-  ],
-  "reponse": "Elle fournit du courant jusque vers -20 °C, mais elle ne doit jamais être rechargée sous 0 °C. Installée dans la partie chauffée, elle n'a aucun problème. Dans une soute froide, il lui faut une résistance intégrée.",
-  "verifier": [
-   {
-    "quoi": "L'emplacement",
-    "comment": "Posez un thermomètre à côté de la batterie, une nuit de gel.",
-    "si": "Reste au-dessus de 5 °C : tout va bien. Descend sous 0 °C : ne branchez pas de chargeur avant qu'elle soit réchauffée."
-   },
-   {
-    "quoi": "La protection intégrée",
-    "comment": "Cherchez « protection basse température » ou « chauffante » dans la notice.",
-    "si": "Présente : elle refuse la charge seule. Absente : le froid peut l'abîmer pour de bon."
-   },
-   {
-    "quoi": "Une charge refusée le matin",
-    "comment": "L'application ou l'afficheur montre 0 A alors que le moteur tourne.",
-    "si": "Batterie trop froide : chauffez la cellule, la charge reviendra seule."
-   }
-  ],
-  "etapes": [],
-  "solutions": [
-   {
-    "nom": "Laisser arriver un peu d'air chaud vers la batterie",
-    "pour": "Batterie dans un meuble ou une soute fermée",
-    "plus": "Gratuit ou presque",
-    "moins": "Pas possible sous le capot",
-    "budget": "",
-    "qui": "atelier"
-   },
-   {
-    "nom": "Batterie lithium avec résistance intégrée",
-    "pour": "Batterie en soute froide, voyages d'hiver",
-    "plus": "Se réchauffe seule avant la charge",
-    "moins": "Consomme du courant pour se chauffer",
-    "budget": "sur devis",
-    "qui": "atelier"
-   },
-   {
-    "nom": "Déplacer la batterie dans la partie chauffée",
-    "pour": "Rénovation",
-    "plus": "Règle le problème",
-    "moins": "Câbles à refaire",
-    "budget": "sur devis",
-    "qui": "atelier"
-   },
-   {
-    "nom": "Rester en AGM",
-    "pour": "Batterie qui reste au froid, petit usage",
-    "plus": "Se recharge par temps de gel, moins chère",
-    "moins": "Lourde, moitié de la capacité utilisable",
-    "budget": "",
-    "qui": "atelier"
-   }
-  ],
-  "chiffres": [
-   "Capacité : -20 % à 0 °C, -50 % à -20 °C.",
-   "Décharge permise de -20 à +50 °C ; charge seulement de +5 à +50 °C (notice d'un fabricant)."
-  ],
-  "attention": "Une batterie lithium va toujours avec un booster de charge (DC-DC), un chargeur 230 V et un régulateur solaire compatibles, posés par l'atelier.",
-  "astuce": "",
-  "voir": [
-   "h_lith",
-   "courant-hiver",
-   "laponie-hiver",
-   "batdrain"
-  ],
-  "sources": [
-   {
-    "url": "https://www.victronenergy.com/media/pg/Lithium_NG_battery_12,8_V/fr/operation.html",
-    "titre": "Notice de batterie lithium : températures d’usage",
-    "langue": "fr"
-   },
-   {
-    "url": "https://www.promobil.de/zubehoer/diese-lithiumbatterien-halten-auch-extremen-minusgraden-stand/",
-    "titre": "Batteries lithium pour le grand froid",
-    "langue": "de"
-   }
-  ],
-  "confiance": "élevée"
- },
- {
   "id": "gazole-grand-froid",
   "theme": "climat",
   "type": "savoir-faire",
@@ -4726,197 +4628,6 @@
   "confiance": "élevée"
  },
  {
-  "id": "porte-gelee",
-  "theme": "climat",
-  "type": "panne",
-  "titre": "Ma porte ou mes fenêtres sont bloquées par la glace, et il y a du givre dedans",
-  "mots": [
-   "porte cellule gelée",
-   "givre à l'intérieur",
-   "glace sur les vitres dedans",
-   "porte bloquée par le gel",
-   "fenêtre collée par le gel",
-   "serrure gelée",
-   "givre sur la porte",
-   "glace dans la cellule",
-   "marchepied gelé",
-   "baie gelée"
-  ],
-  "reponse": "Ne tirez pas : une baie ou une poignée en plastique casse net par grand froid. Chauffez de l'intérieur, attendez que la glace lâche, puis séchez. Le givre dedans, c'est la vapeur de la nuit : aérez davantage.",
-  "verifier": [
-   {
-    "quoi": "D'où vient la glace",
-    "comment": "Regardez en haut de la porte.",
-    "si": "De l'eau a coulé du toit puis gelé : dégagez la neige du toit et du haut de porte chaque soir. Givre seulement dedans : humidité intérieure."
-   },
-   {
-    "quoi": "Une autre sortie",
-    "comment": "Essayez les portes de cabine.",
-    "si": "Ouvertes : sortez par là, sans forcer la porte bloquée."
-   }
-  ],
-  "etapes": [
-   "Montez le chauffage, rideaux et placards ouverts.",
-   "Brossez la neige entre la porte et son cadre avant de refermer.",
-   "Dégivrant à serrure, dans une poche et non dans la boîte à gants.",
-   "Porte dégelée : séchez le joint, puis passez un produit pour joints en caoutchouc.",
-   "Rentrez le marchepied électrique dégagé de sa neige, sinon moteur et engrenage souffrent."
-  ],
-  "solutions": [
-   {
-    "nom": "Produit d'entretien des joints et dégivrant de serrure",
-    "pour": "Avant l'hiver",
-    "plus": "Quelques euros, évite le blocage",
-    "moins": "À repasser",
-    "budget": "",
-    "qui": "magasin"
-   },
-   {
-    "nom": "Gouttière au-dessus de la porte ou entre store et paroi",
-    "pour": "Eau qui coule du toit",
-    "plus": "L'eau part sur le côté",
-    "moins": "",
-    "budget": "",
-    "qui": "magasin"
-   },
-   {
-    "nom": "Joint de porte neuf",
-    "pour": "Joint écrasé, courant d'air",
-    "plus": "Moins de givre et moins de froid",
-    "moins": "",
-    "budget": "sur devis",
-    "qui": "atelier"
-   }
-  ],
-  "chiffres": [],
-  "attention": "Pas d'eau bouillante sur une vitre ou une serrure : le plastique et le verre se fendent, et l'eau regèle.",
-  "astuce": "",
-  "voir": [
-   "x_gelcabine",
-   "condensation-matin",
-   "neige-toit",
-   "stationner-gel",
-   "aerer-gel"
-  ],
-  "sources": [
-   {
-    "url": "https://www.husvagnochcamping.se/artiklar/tips-och-rad/20240206/vintercamping-undvik-kallras/",
-    "titre": "Éviter la glace aux portes et fenêtres",
-    "langue": "sv"
-   },
-   {
-    "url": "https://www.promobil.de/tipps/kondenswasser-beim-wintercamping-lueften-allein-reicht-nicht/",
-    "titre": "Condensation en hiver : aérer ne suffit pas",
-    "langue": "de"
-   },
-   {
-    "url": "https://www.promobil.de/tipps/7-winterpannen-im-wohnmobil-vermeiden-sie-diese-kleinen-fehler/",
-    "titre": "7 pannes d’hiver et comment les éviter",
-    "langue": "de"
-   },
-   {
-    "url": "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/liikkeelle-talvella/",
-    "titre": "Partir en hiver (caravaniers finlandais)",
-    "langue": "fi"
-   }
-  ],
-  "confiance": "moyenne"
- },
- {
-  "id": "neige-toit",
-  "theme": "climat",
-  "type": "savoir-faire",
-  "titre": "Il y a de la neige sur mon toit : faut-il l'enlever ?",
-  "mots": [
-   "neige sur le toit",
-   "poids de la neige",
-   "déneiger camping-car",
-   "toit chargé de neige",
-   "panneau solaire sous la neige",
-   "glace sur le toit",
-   "plaque de glace qui tombe",
-   "combien supporte le toit",
-   "rouler avec de la neige sur le toit",
-   "amende neige sur le toit"
-  ],
-  "reponse": "Quelques centimètres de poudreuse ne risquent rien et gardent même la chaleur. Enlevez la neige mouillée ou épaisse, et toujours tout avant de rouler : une plaque de glace qui s'envole peut tuer la voiture derrière vous.",
-  "verifier": [
-   {
-    "quoi": "Le type de neige",
-    "comment": "Prenez-en une poignée.",
-    "si": "Légère : attendez. Lourde et collante, ou glace dessous : à enlever."
-   },
-   {
-    "quoi": "La cheminée, les aérations, les lanterneaux",
-    "comment": "Regardez s'ils dépassent.",
-    "si": "Recouverts : dégagez avant d'allumer le chauffage."
-   },
-   {
-    "quoi": "Le poids",
-    "comment": "Comptez l'épaisseur en centimètres.",
-    "si": "5 cm de glace : 45 kg par m². Un toit supporte en général 75 à 150 kg en tout."
-   }
-  ],
-  "etapes": [
-   "Restez au sol ou sur une échelle stable, tenue par quelqu'un : ne montez pas sur un toit glissant.",
-   "Poussez avec une brosse souple à long manche, sans gratter la glace collée.",
-   "Contournez les lanterneaux et le panneau solaire.",
-   "Chauffez la cellule : la dernière couche se décolle.",
-   "Contrôlez au retour : la fonte révèle les joints fatigués."
-  ],
-  "solutions": [
-   {
-    "nom": "Brosse télescopique à poils souples",
-    "pour": "Tous",
-    "plus": "Travail depuis le sol",
-    "moins": "",
-    "budget": "",
-    "qui": "magasin"
-   },
-   {
-    "nom": "Petite échelle stable",
-    "pour": "Capucine et intégral",
-    "plus": "",
-    "moins": "À poser sur sol dégagé",
-    "budget": "",
-    "qui": "magasin"
-   }
-  ],
-  "chiffres": [],
-  "attention": "Un camping-car chauffé fait fondre le dessous, qui regèle : la neige légère devient une plaque de glace en une nuit. Vérifiez chaque matin.",
-  "astuce": "",
-  "voir": [
-   "cheminee-neige",
-   "ski-montagne",
-   "lant",
-   "stationner-gel",
-   "courant-hiver"
-  ],
-  "sources": [
-   {
-    "url": "https://www.autobild.de/artikel/schnee-chaos-gefahr-fuer-camper-dachlast-bei-wohnmobilen-28491377.html",
-    "titre": "Neige sur le toit : quelle charge ?",
-    "langue": "de"
-   },
-   {
-    "url": "https://campingsverige.se/vintercamping",
-    "titre": "Camping d’hiver en Suède",
-    "langue": "sv"
-   },
-   {
-    "url": "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/liikkeelle-talvella/",
-    "titre": "Partir en hiver (caravaniers finlandais)",
-    "langue": "fi"
-   },
-   {
-    "url": "https://www.adac.de/reise-freizeit/ratgeber/tests/caravantest/",
-    "titre": "ADAC : test de véhicules de loisirs en hiver",
-    "langue": "de"
-   }
-  ],
-  "confiance": "élevée"
- },
- {
   "id": "neige-entre",
   "theme": "climat",
   "type": "panne",
@@ -5007,5 +4718,882 @@
    }
   ],
   "confiance": "moyenne"
+ },
+ {
+  "id": "condensation-matin",
+  "theme": "climat",
+  "type": "savoir-faire",
+  "titre": "Tout ruisselle le matin : pourquoi, et comment éviter la condensation ?",
+  "mots": [
+   "condensation",
+   "condensation van",
+   "condensation camping-car",
+   "buée sur les vitres",
+   "gouttes au plafond",
+   "murs mouillés",
+   "ça ruisselle",
+   "tout est humide le matin",
+   "vitres mouillées",
+   "eau sur les fenêtres",
+   "humidité la nuit",
+   "Kondenswasser",
+   "condensación",
+   "il pleut dans mon van"
+  ],
+  "reponse": "C'est votre respiration : deux adultes rejettent environ 0,7 litre d'eau par nuit. Cette vapeur se dépose sur ce qui est froid. Il faut faire les deux à la fois : chauffer un peu et laisser sortir l'air. L'un sans l'autre ne marche pas.",
+  "verifier": [
+   {
+    "quoi": "L'humidité au réveil",
+    "comment": "Lisez un hygromètre avant d'ouvrir.",
+    "si": "40 à 60 % : bien. Plus de 70 % chaque matin : la moisissure va s'installer."
+   },
+   {
+    "quoi": "L'aération de nuit",
+    "comment": "Un lanterneau est-il entrouvert ? Les grilles permanentes sont-elles libres ?",
+    "si": "Tout fermé : voilà la cause principale."
+   },
+   {
+    "quoi": "Fuite ou condensation ?",
+    "comment": "Essuyez, puis regardez après une journée sans dormir dedans, et après une pluie.",
+    "si": "Humide seulement après une nuit : condensation. Humide après la pluie, ou toujours au même endroit : infiltration, à faire contrôler."
+   }
+  ],
+  "etapes": [
+   "Le soir : couvercle sur les casseroles, lanterneau ouvert en cuisinant et après la douche.",
+   "La nuit : un lanterneau entrouvert de 1 à 2 cm et, à l'autre bout, une fenêtre en position d'aération.",
+   "Le matin : ouvrez tout en grand 5 minutes, puis refermez et chauffez.",
+   "Essuyez les vitres et la douche, et essorez le chiffon dans l'évier.",
+   "Ouvrez les placards et relevez les coussins une fois par jour en hiver.",
+   "Laissez la porte de douche fermée et son lanterneau ouvert après usage."
+  ],
+  "solutions": [
+   {
+    "nom": "Aérer fort et court, deux fois par jour",
+    "pour": "Tous",
+    "plus": "Gratuit, et la chaleur revient en 15 minutes",
+    "moins": "À faire même quand il gèle",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Isolant extérieur sur les vitres de cabine",
+    "pour": "Hiver",
+    "plus": "La vitre reste moins froide, donc plus sèche",
+    "moins": "À faire sécher",
+    "budget": "environ 220 à 540 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Lanterneau ventilé réglé au minimum",
+    "pour": "Usage toute l'année",
+    "plus": "Extrait la vapeur, 0,15 à 0,3 A",
+    "moins": "Petit bruit",
+    "budget": "environ 270 €, hors pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Déshumidificateur",
+    "pour": "Rarement utile en voyage",
+    "plus": "Utile au garage",
+    "moins": "Petits modèles très faibles",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Un adulte : environ 350 ml par nuit, jusqu'à 500 ml. Un couple : 0,7 l. Une famille : environ 1 l.",
+   "Un litre d'eau qui bout 15 minutes sans couvercle perd plus d'un demi-litre dans l'air."
+  ],
+  "attention": "Ne fermez jamais les aérations permanentes pour avoir plus chaud : risque d'asphyxie.",
+  "astuce": "Une pièce à 18 °C et 60 % d'humidité mouille tout ce qui est sous 10 °C. À 80 %, tout ce qui est sous 15 °C.",
+  "voir": [
+   "humid",
+   "p_humide",
+   "taux-humidite",
+   "aerer-gel",
+   "deshumidificateur",
+   "matelas-mouille",
+   "isolant-interieur-exterieur",
+   "testeur-humidite"
+  ],
+  "sources": [
+   {
+    "url": "https://camper.help/entfeuchter/",
+    "titre": "Déshumidificateurs en camping-car : calculs et mesures",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.espaciofurgo.com/condensacion-cero-en-campers-y-caravanas-que-el-vaho-no-te-arruine-la-noche-y-el-dia/",
+    "titre": "Zéro condensation en fourgon",
+    "langue": "es"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/kondenswasser-beim-wintercamping-lueften-allein-reicht-nicht/",
+    "titre": "Condensation en hiver : aérer ne suffit pas",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/wohnmobil-heizung-test-vergleich-luftheizung-wasserheizung/",
+    "titre": "Test : chauffage à air contre chauffage à eau",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/moisissure-indesirable-dans-le-vehicule-de-camping.php",
+    "titre": "TCS : moisissure dans le véhicule de camping",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/ouvertures-portes/lanterneaux/lanterneau-thule-vent-40-blanc-avec-ventilateur-12v-7084.html",
+    "titre": "Lanterneau avec ventilateur 12 V : consommation et prix",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "taux-humidite",
+  "theme": "climat",
+  "type": "savoir-faire",
+  "titre": "Quel taux d'humidité est normal dans le camping-car ?",
+  "mots": [
+   "taux d'humidité",
+   "hygromètre",
+   "humidité 70 %",
+   "humidité 80 %",
+   "humidité de l'air",
+   "quel taux d'humidité",
+   "thermomètre hygromètre",
+   "point de rosée",
+   "humidité idéale",
+   "mesurer l'humidité",
+   "Luftfeuchtigkeit",
+   "humedad"
+  ],
+  "reponse": "Entre 40 et 60 %, tout va bien. Un pic à 80 % après la douche ou la nuit n'est pas grave s'il redescend en une heure. Au-dessus de 70 % presque tout le temps, la moisissure s'installe.",
+  "verifier": [
+   {
+    "quoi": "Au bon endroit",
+    "comment": "Posez l'hygromètre près du lit, à 30 cm d'une vitre, loin d'une bouche de chauffage.",
+    "si": "Près du chauffage, il affiche trop sec."
+   },
+   {
+    "quoi": "Au bon moment",
+    "comment": "Notez le chiffre le soir, au réveil, et une heure après avoir aéré.",
+    "si": "Il redescend sous 60 % : votre aération suffit. Il reste haut : plus d'air et plus de chaleur."
+   },
+   {
+    "quoi": "Dans les coins",
+    "comment": "Glissez-le une nuit sous le matelas ou au fond d'un placard bas.",
+    "si": "20 % de plus que dans la pièce : c'est là que ça moisira."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Hygromètre simple",
+    "pour": "Tous",
+    "plus": "Quelques euros",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Hygromètre relié au téléphone, avec alerte",
+    "pour": "Véhicule garé loin, hiver",
+    "plus": "Prévient quand ça monte",
+    "moins": "Pile et réseau à prévoir",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Testeur à pointes pour les parois",
+    "pour": "Soupçon d'infiltration",
+    "plus": "Mesure la paroi, pas l'air",
+    "moins": "À savoir lire",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Avec 20 °C et 50 % dans la pièce : les surfaces sous 9 °C se mouillent, celles sous 15 °C peuvent moisir.",
+   "20 °C et 60 % : 12 °C et 18 °C. 15 °C et 60 % : 7 °C et 13 °C. 10 °C et 60 % : 3 °C et 8 °C."
+  ],
+  "attention": "",
+  "astuce": "L'humidité de l'air (hygromètre) et l'humidité des parois (testeur à pointes) sont deux mesures différentes : ne comparez pas leurs chiffres.",
+  "voir": [
+   "condensation-matin",
+   "testeur-humidite",
+   "matelas-mouille",
+   "air-sec",
+   "deshumidificateur"
+  ],
+  "sources": [
+   {
+    "url": "https://camper.help/entfeuchter/",
+    "titre": "Déshumidificateurs en camping-car : calculs et mesures",
+    "langue": "de"
+   },
+   {
+    "url": "https://labomaison.com/maison/deshumidificateur-air/linge-sechage-interieur-humidite/",
+    "titre": "L’eau du linge qui sèche à l’intérieur",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/moisissure-indesirable-dans-le-vehicule-de-camping.php",
+    "titre": "TCS : moisissure dans le véhicule de camping",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.espaciofurgo.com/condensacion-cero-en-campers-y-caravanas-que-el-vaho-no-te-arruine-la-noche-y-el-dia/",
+    "titre": "Zéro condensation en fourgon",
+    "langue": "es"
+   },
+   {
+    "url": "https://camper.help/schimmel-im-wohnmobil-und-wohnwagen-vermeiden/",
+    "titre": "Éviter la moisissure : consommation de gaz mesurée",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "deshumidificateur",
+  "theme": "climat",
+  "type": "manque",
+  "titre": "Absorbeur, petit appareil 12 V ou déshumidificateur 230 V : lequel marche vraiment ?",
+  "mots": [
+   "déshumidificateur camping-car",
+   "absorbeur d'humidité",
+   "boîte à cristaux",
+   "sachets anti-humidité",
+   "déshumidificateur 12v",
+   "déshumidificateur peltier",
+   "déshumidificateur 230v",
+   "humidificateur",
+   "dessicant",
+   "tue humidité",
+   "absorbeur sert à rien",
+   "Luftentfeuchter",
+   "deumidificatore"
+  ],
+  "reponse": "En voyage, aucun ne remplace l'aération. Un absorbeur à cristaux prend 10 à 15 ml par jour, alors que deux personnes en rejettent 700 par nuit. Au garage, porte fermée, un vrai appareil 230 V est en revanche très efficace.",
+  "verifier": [
+   {
+    "quoi": "Où vous en avez besoin",
+    "comment": "En voyage, ou véhicule à l'arrêt ?",
+    "si": "En voyage : aérez et chauffez. À l'arrêt et branché : un appareil 230 V a du sens."
+   },
+   {
+    "quoi": "La température du garage",
+    "comment": "Notez-la l'hiver.",
+    "si": "Froid (sous 10-15 °C) : prenez un modèle « à adsorption », l'autre type y travaille mal."
+   },
+   {
+    "quoi": "Une infiltration",
+    "comment": "Test d'humidité des parois.",
+    "si": "Paroi mouillée : un déshumidificateur cache le problème. Réparez d'abord."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Aération et chauffage",
+    "pour": "En voyage",
+    "plus": "Une aération par grand froid sort 200 à 300 ml d'eau",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Absorbeur à cristaux",
+    "pour": "Placard fermé, véhicule à l'arrêt",
+    "plus": "Sans courant, quelques euros",
+    "moins": "Presque sans effet dans un véhicule habité ; le liquide se renverse et abîme tout",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Petit appareil 12 V à refroidissement",
+    "pour": "Presque jamais",
+    "plus": "Silencieux",
+    "moins": "Très faible rendement pour le courant pris",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Déshumidificateur 230 V",
+    "pour": "Garage fermé, séchage après une fuite",
+    "plus": "12 à 25 litres par jour annoncés, dans de bonnes conditions",
+    "moins": "Bruit, place, vide la cellule de sa chaleur s'il aspire l'air du dehors",
+    "budget": "environ 150 à 320 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Climatisation en mode déshumidification",
+    "pour": "Été, place branchée",
+    "plus": "Déjà installée",
+    "moins": "Refroidit aussi",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Absorbeur : 10 à 15 ml par jour. Couple qui dort : environ 700 ml par nuit."
+  ],
+  "attention": "Un absorbeur se vide et se place à plat, hors de portée des enfants et des animaux : son liquide est corrosif et irritant.",
+  "astuce": "",
+  "voir": [
+   "condensation-matin",
+   "taux-humidite",
+   "humidite-hivernage",
+   "p_stockage",
+   "matelas-mouille"
+  ],
+  "sources": [
+   {
+    "url": "https://camper.help/entfeuchter/",
+    "titre": "Déshumidificateurs en camping-car : calculs et mesures",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.autozeitung.de/elektrische-luftentfeuchter-204520.html",
+    "titre": "Déshumidificateurs électriques : comparatif",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/27036-meaco-dry-arete-one-pour-rendre-lhabitacle-des-camping-cars-plus-sain/",
+    "titre": "Déshumidificateur 230 V (prix)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/moisissure-indesirable-dans-le-vehicule-de-camping.php",
+    "titre": "TCS : moisissure dans le véhicule de camping",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "aerer-gel",
+  "theme": "climat",
+  "type": "savoir-faire",
+  "titre": "Faut-il vraiment aérer quand il gèle dehors ?",
+  "mots": [
+   "aérer quand il gèle",
+   "ouvrir les fenêtres en hiver",
+   "aérer l'hiver",
+   "perdre la chaleur en aérant",
+   "comment aérer un camping-car",
+   "aération hiver",
+   "combien de temps aérer",
+   "micro ventilation",
+   "fenêtre entrouverte hiver",
+   "lanterneau ouvert l'hiver",
+   "Stoßlüften"
+  ],
+  "reponse": "Oui, et c'est même là que c'est le plus efficace : l'air glacé est très sec. Ouvrez tout en grand 5 minutes, deux fois par jour. Les meubles restent chauds et la température revient en un quart d'heure.",
+  "verifier": [
+   {
+    "quoi": "Que ça marche",
+    "comment": "Lisez l'hygromètre avant, puis 20 minutes après.",
+    "si": "Il a perdu 10 points ou plus : bonne aération."
+   },
+   {
+    "quoi": "Les fermetures",
+    "comment": "Les baies sont-elles collées par le givre ?",
+    "si": "Ne forcez pas : ouvrez la porte et un lanterneau."
+   }
+  ],
+  "etapes": [
+   "Baissez ou coupez le chauffage le temps d'aérer.",
+   "Ouvrez en face à face : une baie et la porte, ou une baie et un lanterneau.",
+   "5 minutes, pas une heure : au-delà, ce sont les meubles qui refroidissent.",
+   "Refermez, remontez le chauffage.",
+   "Recommencez après la cuisine et la douche."
+  ],
+  "solutions": [
+   {
+    "nom": "Rien à acheter",
+    "pour": "Tous",
+    "plus": "",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Lanterneau à aération permanente ou à cran d'aération",
+    "pour": "Lanterneau ancien tout fermé ou tout ouvert",
+    "plus": "Air continu, sans courant d'air sur le lit",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Un mètre cube d'air à 20 °C contient près de 14 g d'eau, à 0 °C moins de 4 g, à -20 °C moins de 1 g.",
+   "Une aération par grand froid enlève 200 à 300 ml d'eau, environ moitié moins à 0 °C."
+  ],
+  "attention": "Aérer sans chauffer ne sèche presque rien : l'air doit se réchauffer pour prendre l'eau.",
+  "astuce": "",
+  "voir": [
+   "condensation-matin",
+   "taux-humidite",
+   "chauffage-securite-co",
+   "cabine-froide"
+  ],
+  "sources": [
+   {
+    "url": "https://camper.help/entfeuchter/",
+    "titre": "Déshumidificateurs en camping-car : calculs et mesures",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/wohnmobil-heizung-test-vergleich-luftheizung-wasserheizung/",
+    "titre": "Test : chauffage à air contre chauffage à eau",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/kondenswasser-beim-wintercamping-lueften-allein-reicht-nicht/",
+    "titre": "Condensation en hiver : aérer ne suffit pas",
+    "langue": "de"
+   },
+   {
+    "url": "https://sante.gouv.fr/intoxications-au-monoxyde-de-carbone-adopter-les-bons-gestes-peut-sauver-des-vies",
+    "titre": "Ministère de la Santé : monoxyde de carbone",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "linge-humide",
+  "theme": "climat",
+  "type": "vie",
+  "titre": "Où faire sécher les vêtements mouillés et le linge dans un camping-car ?",
+  "mots": [
+   "linge qui sèche",
+   "sécher le linge camping-car",
+   "vêtements mouillés",
+   "combinaison de ski mouillée",
+   "chaussures mouillées",
+   "étendre le linge dedans",
+   "linge humide",
+   "sécher les serviettes",
+   "sèche-linge camping",
+   "il pleut linge van",
+   "odeur de linge humide"
+  ],
+  "reponse": "Dehors, sous l'auvent, dans la soute ventilée ou au sèche-linge du camping : tout sauf la cellule fermée. Un kilo de linge essoré rend un demi-litre d'eau, soit presque autant que votre nuit à deux.",
+  "verifier": [
+   {
+    "quoi": "L'humidité",
+    "comment": "Hygromètre, une heure après avoir étendu.",
+    "si": "Au-dessus de 70 % : sortez le linge ou ouvrez et chauffez plus."
+   },
+   {
+    "quoi": "La salle d'eau",
+    "comment": "Son lanterneau s'ouvre-t-il ? Y a-t-il une bouche de chauffage ?",
+    "si": "Oui aux deux : c'est le meilleur séchoir, porte fermée."
+   }
+  ],
+  "etapes": [
+   "Essorez au maximum : c'est de l'eau en moins à évaporer.",
+   "Suspendez dans la douche, porte fermée, lanterneau ouvert, chauffage en marche.",
+   "Petites quantités, une à la fois.",
+   "Jamais devant une bouche d'air chaud ni sur l'appareil."
+  ],
+  "solutions": [
+   {
+    "nom": "Sèche-linge ou salle de séchage du camping",
+    "pour": "Ski, pluie durable",
+    "plus": "Sec en une heure",
+    "moins": "Payant",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Auvent ou séchoir de fenêtre extérieur",
+    "pour": "Beau temps ou froid sec",
+    "plus": "Gratuit",
+    "moins": "Interdit sur certains stationnements",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Barre de penderie dans la douche",
+    "pour": "Tous",
+    "plus": "Place perdue bien utilisée",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Sèche-chaussures 12 V ou 230 V",
+    "pour": "Ski",
+    "plus": "Chaussures sèches au matin",
+    "moins": "Un peu de courant",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "1 kg de linge sec, essoré : environ 530 g d'eau à évaporer. Une machine de 8 kg : 3,6 à 4,3 l."
+  ],
+  "attention": "Rien ne doit couvrir une sortie d'air chaud ou un radiateur : l'appareil se met en sécurité, et le tissu peut brûler.",
+  "astuce": "",
+  "voir": [
+   "condensation-matin",
+   "taux-humidite",
+   "ski-montagne",
+   "aerer-gel",
+   "humid"
+  ],
+  "sources": [
+   {
+    "url": "https://labomaison.com/maison/deshumidificateur-air/linge-sechage-interieur-humidite/",
+    "titre": "L’eau du linge qui sèche à l’intérieur",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/tipps-und-tricks-zum-heizen-und-lueften-wohlfuehlklima",
+    "titre": "Bien chauffer et bien aérer",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/wohnmobil-tipps-tricks-wintercamping/",
+    "titre": "Liste pour le camping d’hiver",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "moisissure-taches",
+  "theme": "climat",
+  "type": "savoir-faire",
+  "titre": "J'ai des points noirs de moisissure : comment m'en débarrasser ?",
+  "mots": [
+   "points noirs",
+   "moisissure plafond",
+   "moisissure placard",
+   "champignons camping-car",
+   "odeur de champignon",
+   "moisi derrière les coussins",
+   "taches noires",
+   "moisissure mur",
+   "traiter moisissure",
+   "produit anti-moisissure",
+   "Schimmel im Wohnmobil",
+   "moho autocaravana",
+   "mould motorhome"
+  ],
+  "reponse": "Trouvez d'abord d'où vient l'eau, sinon les taches reviennent en un mois. Ensuite, nettoyez avec un produit anti-moisissure pour surfaces intérieures, fenêtres ouvertes, et séchez à fond. Une tache qui revient au même endroit après la pluie est une infiltration.",
+  "verifier": [
+   {
+    "quoi": "La place des taches",
+    "comment": "Angle froid, derrière un coussin, sous le lit : condensation. Sous un lanterneau, une baie, un angle de toit : infiltration possible.",
+    "si": "Infiltration possible : contrôle d'étanchéité avant de nettoyer."
+   },
+   {
+    "quoi": "La paroi",
+    "comment": "Appuyez doucement avec le doigt.",
+    "si": "Elle s'enfonce ou sonne creux : le bois est touché, atelier."
+   },
+   {
+    "quoi": "L'étendue",
+    "comment": "Mesurez la surface.",
+    "si": "Plusieurs endroits, ou odeur forte sans tache visible : la moisissure est derrière les meubles, professionnel."
+   }
+  ],
+  "etapes": [
+   "Aérez en grand, mettez des gants et un masque.",
+   "Appliquez le produit, laissez agir selon l'étiquette, essuyez avec un chiffon jetable.",
+   "N'aspirez pas et ne brossez pas à sec : cela disperse les spores.",
+   "Textiles : lavage à 60 °C, ou à jeter s'ils sont trop atteints.",
+   "Séchez : chauffage et fenêtres ouvertes plusieurs heures.",
+   "Laissez de l'air derrière les coussins et les meubles."
+  ],
+  "solutions": [
+   {
+    "nom": "Produit anti-moisissure pour intérieur de camping-car",
+    "pour": "Petites taches sur surface dure",
+    "plus": "Quelques euros",
+    "moins": "Inutile si la cause reste",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Contrôle d'humidité des parois",
+    "pour": "Taches près d'un joint, sol mou",
+    "plus": "Dit s'il y a une fuite",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Sous-matelas aéré et dos de coussins ventilés",
+    "pour": "Taches sous le lit ou derrière les banquettes",
+    "plus": "L'air circule",
+    "moins": "",
+    "budget": "environ 45 à 77 € le sous-matelas",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Le textile contaminé se lave à 60 °C au moins."
+  ],
+  "attention": "Asthme, allergie, bébé ou défenses affaiblies : ne dormez pas dans une cellule moisie et ne la nettoyez pas vous-même. Ne mélangez jamais deux produits.",
+  "astuce": "",
+  "voir": [
+   "humid",
+   "p_humide",
+   "matelas-mouille",
+   "testeur-humidite",
+   "condensation-matin",
+   "joint-douche-moisi"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/moisissure-indesirable-dans-le-vehicule-de-camping.php",
+    "titre": "TCS : moisissure dans le véhicule de camping",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camper.help/entfeuchter/",
+    "titre": "Déshumidificateurs en camping-car : calculs et mesures",
+    "langue": "de"
+   },
+   {
+    "url": "https://camper.help/schimmel-im-wohnmobil-und-wohnwagen-vermeiden/",
+    "titre": "Éviter la moisissure : consommation de gaz mesurée",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-interieur/equipement-cabine-cellule/couchages-lits-tout-fait/sous-matelas-anti-humidite-aerocamp-12751.html",
+    "titre": "Sous-matelas anti-humidité (prix)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "isolant-interieur-exterieur",
+  "theme": "climat",
+  "type": "savoir-faire",
+  "titre": "Isolants de vitres : à l'intérieur ou à l'extérieur ?",
+  "mots": [
+   "isolant intérieur ou extérieur",
+   "volet isolant extérieur",
+   "rideaux isothermes",
+   "store cabine",
+   "thermomatte",
+   "housse pare-brise été",
+   "pare-soleil camping-car",
+   "film solaire",
+   "film sur les fenêtres",
+   "isolant pare-brise",
+   "protection solaire",
+   "oscurante",
+   "isolant 7 couches",
+   "reflectix"
+  ],
+  "reponse": "À l'extérieur, été comme hiver : la chaleur et le froid sont arrêtés avant la vitre. À l'intérieur, c'est plus rapide à poser et utile pour l'intimité, mais la vitre chauffe ou gèle quand même, et la buée se forme derrière.",
+  "verifier": [
+   {
+    "quoi": "La saison qui vous gêne le plus",
+    "comment": "Été : la cabine chauffe tout l'avant. Hiver : le pare-brise ruisselle.",
+    "si": "Les deux : l'isolant extérieur sert toute l'année."
+   },
+   {
+    "quoi": "Le passage",
+    "comment": "Pourrez-vous le poser chaque soir, sous la pluie, sur un grand intégral ?",
+    "si": "Non : choisissez l'intérieur, ou une housse en deux parties."
+   },
+   {
+    "quoi": "Les baies de la cellule",
+    "comment": "Regardez si ce sont des baies en plastique.",
+    "si": "Film collé : lisez la notice de la baie avant, la chaleur piégée peut l'abîmer."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Stores et rideaux d'origine",
+    "pour": "Intimité, lumière",
+    "plus": "Déjà là",
+    "moins": "Presque sans effet contre la chaleur",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Isolants intérieurs à ventouses",
+    "pour": "Nuit de passage, mi-saison",
+    "plus": "Posés en deux minutes, discrets",
+    "moins": "Ventouses qui lâchent, buée derrière",
+    "budget": "dès 70 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Isolant extérieur multicouche",
+    "pour": "Hiver, grand soleil, séjours de plusieurs jours",
+    "plus": "Le plus efficace dans les deux sens",
+    "moins": "À ranger mouillé, se voit de dehors",
+    "budget": "environ 220 à 380 €, intégral 380 à 540 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Isolant sur mesure",
+    "pour": "Intégral ou véhicule rare",
+    "plus": "S'adapte parfaitement",
+    "moins": "Prix",
+    "budget": "dès 200 €, souvent plus",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Un concessionnaire espagnol annonce jusqu'à 7 °C de moins en cabine avec un isolant extérieur au soleil."
+  ],
+  "attention": "Rien ne doit gêner la vue du conducteur en roulant, ni couvrir une grille d'aération.",
+  "astuce": "",
+  "voir": [
+   "cabine-froide",
+   "canicule",
+   "p_rideaux",
+   "p_buee",
+   "se-garer-frais",
+   "lanterneau-soleil"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/zubehoer/was-wirklich-gegen-hitze-im-camper-hilft-sonnenschutz-isoliermatten-fuers-wohnmobil/",
+    "titre": "Ce qui aide vraiment contre la chaleur",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/hitzeschutz-wohnmobil-warum-ein-winterzubehoer-auch-im-sommer-hilft/",
+    "titre": "L’isolant d’hiver sert aussi en été",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.caravanascruz.es/en/blog/102-operacion-calor-como-mantener-tu-autocaravana-fresca-este",
+    "titre": "Garder son camping-car frais l’été (concessionnaire espagnol)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-isolation-exterieure-clairval-1.html?page=4",
+    "titre": "Isolation extérieure : prix",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-interieur/equipement-cabine-cellule/volets-isolants-interieurs/rideau-isolation-cabine-interieur-universel-en-kit-8553.html",
+    "titre": "Rideau isolant de cabine en kit (prix)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.matmut.fr/assurance/camping-car/conseils/lutter-chaleur-camping-car",
+    "titre": "Lutter contre la chaleur en camping-car (assureur)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "lanterneau-soleil",
+  "theme": "climat",
+  "type": "manque",
+  "titre": "Mon grand lanterneau laisse entrer le froid ou la chaleur, ou s'est déformé au soleil",
+  "mots": [
+   "lanterneau froid",
+   "lanterneau chaleur",
+   "grand lanterneau",
+   "heki froid",
+   "lanterneau panoramique soleil",
+   "store de lanterneau",
+   "lanterneau déformé",
+   "lanterneau opaque",
+   "lanterneau blanchi",
+   "isolant lanterneau",
+   "occultant lanterneau fermé",
+   "soleil par le toit",
+   "four par le toit"
+  ],
+  "reponse": "C'est un trou dans l'isolation du toit : il faut le couvrir, mais pas n'importe comment. En plein soleil, ne fermez jamais son store complètement : la chaleur reste piégée sous le dôme et le plastique se déforme.",
+  "verifier": [
+   {
+    "quoi": "Le store intérieur",
+    "comment": "Lisez l'étiquette collée sur le cadre.",
+    "si": "Beaucoup de fabricants limitent la fermeture aux deux tiers au soleil."
+   },
+   {
+    "quoi": "Un dôme devenu blanc ou trouble",
+    "comment": "Attendez qu'il refroidisse.",
+    "si": "Redevient clair : normal. Reste trouble ou fendillé : à remplacer."
+   },
+   {
+    "quoi": "L'aération permanente",
+    "comment": "Cherchez la fente autour du cadre.",
+    "si": "Un isolant ne doit pas la boucher."
+   }
+  ],
+  "etapes": [
+   "Au soleil : store aux deux tiers, lanterneau entrouvert.",
+   "L'hiver, la nuit : store fermé et isolant prévu pour, aération libre.",
+   "Avant de rouler : fermé et verrouillé, toujours."
+  ],
+  "solutions": [
+   {
+    "nom": "Protection extérieure de lanterneau",
+    "pour": "Grand soleil",
+    "plus": "Arrête la chaleur avant le dôme",
+    "moins": "À retirer pour rouler",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Isolant intérieur découpé pour le modèle",
+    "pour": "Nuits froides",
+    "plus": "Moins de froid sur le lit",
+    "moins": "Condensation derrière, à essuyer",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Lanterneau à double paroi et cran d'aération",
+    "pour": "Vieux lanterneau simple",
+    "plus": "Moins de froid et de bruit",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Pas d'alcool ni de produit à vitres sur un dôme en plastique : il se fendille. Produit pour vitres acryliques seulement.",
+  "astuce": "",
+  "voir": [
+   "lant",
+   "p_dome",
+   "x_baie_collee",
+   "canicule",
+   "isolant-interieur-exterieur",
+   "ventilateur-toit"
+  ],
+  "sources": [
+   {
+    "url": "https://www.mon-camping-car.com/lanterneau-mini-heki-air-40-x-40-blanc-creme-avec-aeration-permanente-pour-toit-de-25-a-50-mm-camping-car-fourgon-van-caravane-dometic.html",
+    "titre": "Lanterneau à aération permanente : consignes d’usage",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wandering-bird.com/?p=20140",
+    "titre": "21 gestes pour garder son van au frais",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/que-faire-quand-le-fourgon-ou-la-caravane-surchauffent.php",
+    "titre": "TCS : quand le véhicule surchauffe",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
  }
 ]

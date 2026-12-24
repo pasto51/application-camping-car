@@ -5915,5 +5915,1018 @@
    }
   ],
   "confiance": "moyenne"
+ },
+ {
+  "id": "multimedia-tele-choisir",
+  "theme": "multimedia",
+  "type": "projet",
+  "titre": "Quelle télé choisir pour mon camping-car ?",
+  "mots": [
+   "télé camping car",
+   "tv 12 volts",
+   "quelle télévision",
+   "tv 19 pouces",
+   "tv 22 pouces",
+   "tv 24 pouces",
+   "smart tv",
+   "télé connectée",
+   "petite télé",
+   "télé lit",
+   "deuxième télé",
+   "télé dans la chambre",
+   "support télé",
+   "télé démodulateur intégré",
+   "tv qui marche en 12v et 220"
+  ],
+  "reponse": "Prenez une télé 12 V d’origine, à la taille de votre meuble, et déjà connectée si vous regardez surtout par internet. Une télé de maison en 230 V oblige à passer par un convertisseur.",
+  "verifier": [
+   {
+    "quoi": "La place",
+    "comment": "Mesurez largeur, hauteur et profondeur du logement, télé debout sur son support.",
+    "si": "Les tailles courantes vont de 15 à 32 pouces ; 19 à 24 pouces dans la plupart des salons."
+   },
+   {
+    "quoi": "La prise",
+    "comment": "Regardez la prise à côté de l’emplacement : 12 V, 230 V, et le câble d’antenne.",
+    "si": "Prise 12 V présente : choisissez une télé qui l’accepte directement (12/24 V et 230 V)."
+   },
+   {
+    "quoi": "Ce que vous regardez",
+    "comment": "Chaînes en direct, films par internet, ou les deux ?",
+    "si": "Direct : télé avec TNT, et démodulateur satellite si vous avez une parabole. Films : télé connectée."
+   }
+  ],
+  "etapes": [
+   "Notez les mesures et la fixation de l’ancien support.",
+   "Vérifiez sur la fiche : alimentation 12 V, TNT HD, prise HDMI, poids.",
+   "Bloquez la télé avant chaque départ : support verrouillé ou télé rangée."
+  ],
+  "solutions": [
+   {
+    "nom": "Garder votre télé et ajouter une clé de streaming",
+    "pour": "une télé qui a une prise HDMI",
+    "plus": "le moins cher",
+    "moins": "demande internet",
+    "budget": "quelques dizaines d’euros",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Télé 12 V connectée d’entrée de gamme (19 à 24 pouces)",
+    "pour": "la plupart des camping-cars",
+    "plus": "direct et internet sur le même écran",
+    "moins": "petit son",
+    "budget": "dès 199 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Télé 12 V haut de gamme",
+    "pour": "regarder tous les soirs, plusieurs personnes",
+    "plus": "meilleure image, plus d’options",
+    "moins": "prix",
+    "budget": "349 € et plus",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Bras ou support qui se verrouille",
+    "pour": "télé qui gêne ou qu’on voudrait voir du lit",
+    "plus": "une seule télé pour deux coins",
+    "moins": "il faut une cloison solide",
+    "budget": "selon le modèle",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Télé connectée 12 V : à partir de 199 € en 19 ou 24 pouces, 349 € et plus pour les modèles supérieurs.",
+   "Il existe un modèle 15 pouces en 12/24 V et 230 V."
+  ],
+  "attention": "Percer une cloison pour une télé touche à la structure et aux câbles cachés : faites poser le support si vous ne savez pas ce qu’il y a derrière.",
+  "astuce": "Si la télé vide la batterie, le problème n’est pas toujours la télé : regardez d’abord la fiche « batterie qui se vide ».",
+  "voir": [
+   "h_tv",
+   "p_tele",
+   "p_convertisseur",
+   "multimedia-tele-comment-recevoir",
+   "multimedia-streaming"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/31203-smart-tv-pour-camping-car-notre-selection-de-6-televiseurs-pour-voyager-connecte/",
+    "titre": "Camping-Car Magazine : 6 télés connectées 12 V",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29912-reception-terrestre-satellite-ou-wifi-comment-bien-recevoir-la-tv-en-camping-car/",
+    "titre": "Camping-Car Magazine : bien recevoir la télé (2024)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "multimedia-tele-comment-recevoir",
+  "theme": "multimedia",
+  "type": "projet",
+  "titre": "Antenne, parabole ou internet : comment avoir la télé partout ?",
+  "mots": [
+   "télé sans parabole",
+   "tnt camping car",
+   "antenne tnt",
+   "antenne râteau",
+   "antenne omnidirectionnelle",
+   "antenne directionnelle",
+   "capter la télé",
+   "télé par internet",
+   "tv en 4g",
+   "parabole ou internet",
+   "quelle antenne télé",
+   "antenne qui capte rien",
+   "antenne intérieure",
+   "antenne 360",
+   "plus de parabole"
+  ],
+  "reponse": "En France et pour un usage simple, l’antenne TNT suffit souvent. Pour la télé partout, surtout à l’étranger, le satellite est le plus fiable. Si vous avez déjà un bon forfait internet, la télé par internet évite tout matériel sur le toit.",
+  "verifier": [
+   {
+    "quoi": "Vous avez déjà une antenne ?",
+    "comment": "Regardez le toit : râteau, coupole ronde ou parabole. Lancez une recherche de chaînes sur la télé.",
+    "si": "Des chaînes apparaissent : rien à acheter pour la France."
+   },
+   {
+    "quoi": "Où allez-vous ?",
+    "comment": "France seulement, ou aussi l’étranger ?",
+    "si": "À l’étranger, l’antenne TNT ne donne que les chaînes locales du pays."
+   },
+   {
+    "quoi": "Combien de gigas avez-vous ?",
+    "comment": "Regardez votre forfait et ce qu’il en reste en fin de mois.",
+    "si": "Forfait large : la télé par internet est la solution la moins chère."
+   }
+  ],
+  "etapes": [
+   "Commencez par la solution que vous avez déjà : antenne en place ou téléphone.",
+   "Antenne à orienter : relevez-la, lancez la recherche, tournez par petits pas et attendez l’image à chaque fois.",
+   "Parabole : garez-vous sans arbre ni bâtiment du côté du satellite."
+  ],
+  "solutions": [
+   {
+    "nom": "Télé par internet (téléphone, clé ou télé connectée)",
+    "pour": "bon forfait et bon réseau",
+    "plus": "rien sur le toit, films à la demande",
+    "moins": "consomme vos gigas, s’arrête sans réseau",
+    "budget": "0 € si la télé est connectée",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Antenne TNT toutes directions",
+    "pour": "étapes d’une nuit, pas envie de régler",
+    "plus": "aucun réglage",
+    "moins": "un peu moins efficace",
+    "budget": "environ 50 à 110 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Antenne TNT à orienter",
+    "pour": "séjours plus longs, zones où ça capte mal",
+    "plus": "meilleure image une fois réglée",
+    "moins": "à régler à chaque étape",
+    "budget": "autour de 200 € posée ou sur mât",
+    "qui": "magasin|atelier"
+   },
+   {
+    "nom": "Antenne satellite",
+    "pour": "télé tous les soirs, voyages en Europe",
+    "plus": "chaînes françaises presque partout en Europe",
+    "moins": "prix, poids, gêne sous les arbres",
+    "budget": "799 à 3 095 € selon le modèle, hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Une antenne TNT à orienter fonctionne dans environ 80 % des cas selon la presse spécialisée.",
+   "Avec le numérique, c’est tout ou rien : image parfaite, ou image figée puis absente."
+  ],
+  "attention": "Rabaissez toujours l’antenne avant de démarrer.",
+  "astuce": "Dans un camping, demandez à un voisin déjà réglé dans quelle direction il a tourné son antenne.",
+  "voir": [
+   "p_tele",
+   "antman",
+   "p_chaines",
+   "h_sat",
+   "multimedia-satellite-choisir",
+   "multimedia-streaming",
+   "multimedia-chaines-francaises-etranger"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29912-reception-terrestre-satellite-ou-wifi-comment-bien-recevoir-la-tv-en-camping-car/",
+    "titre": "Camping-Car Magazine : bien recevoir la télé (2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.campingfrance.com/vos-vacances-en-camping/en-arrivant-sur-place-dans-un-camping/20362-camping-quelques-conseils-si-vous-voulez-avoir-la-television-dans-votre-caravane",
+    "titre": "Camping France : la télé en caravane et camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/high-tech-electricite/produits-multimedia/antennes-hertziennes/",
+    "titre": "Prix relevés : antennes TNT (déc. 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/31201-top-4-des-antennes-satellite-automatiques-pour-camping-car-la-selection-de-la-redaction/",
+    "titre": "Camping-Car Magazine : antennes satellites automatiques",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "multimedia-satellite-choisir",
+  "theme": "multimedia",
+  "type": "projet",
+  "titre": "Quelle antenne satellite choisir, et est-ce que ça vaut encore le coup ?",
+  "mots": [
+   "parabole camping car",
+   "antenne satellite automatique",
+   "parabole automatique prix",
+   "antenne plate",
+   "antenne portable satellite",
+   "parabole manuelle",
+   "tntsat",
+   "fransat",
+   "astra 19",
+   "eutelsat 5",
+   "quelle parabole",
+   "taille parabole",
+   "parabole deux télés",
+   "twin",
+   "carte satellite",
+   "poids parabole"
+  ],
+  "reponse": "L’antenne satellite reste le moyen le plus fiable d’avoir les chaînes françaises en Europe. Elle vaut le coup si vous regardez la télé en direct presque tous les soirs ; sinon, internet coûte moins cher et n’ajoute rien sur le toit.",
+  "verifier": [
+   {
+    "quoi": "Votre usage",
+    "comment": "Combien de soirs par an regarderez-vous vraiment la télé en direct ?",
+    "si": "Moins de quelques semaines : une antenne portable ou internet suffit."
+   },
+   {
+    "quoi": "Le toit",
+    "comment": "Mesurez la place entre lanterneau, clim et panneau solaire, et la hauteur totale.",
+    "si": "Une antenne automatique ajoute 17 à 19 cm une fois repliée."
+   },
+   {
+    "quoi": "Le poids",
+    "comment": "Regardez la charge qu’il vous reste.",
+    "si": "Comptez 9 à 13 kg sur le toit."
+   },
+   {
+    "quoi": "Le bouquet",
+    "comment": "TNTSAT ou FRANSAT ? Regardez le démodulateur de votre télé.",
+    "si": "Un démodulateur ne lit qu’un seul des deux : ne mélangez pas carte et appareil."
+   }
+  ],
+  "etapes": [
+   "Choisissez d’abord le bouquet, puis l’antenne, puis la télé ou le démodulateur assorti.",
+   "Demandez un prix pose comprise : passage de toit étanche, câble, réglage.",
+   "Notez la nouvelle hauteur du véhicule près du volant."
+  ],
+  "solutions": [
+   {
+    "nom": "Antenne portable ou manuelle, posée dehors",
+    "pour": "petit budget, stationnement sous les arbres",
+    "plus": "on la place où le ciel est dégagé",
+    "moins": "réglage à la main, à surveiller contre le vol",
+    "budget": "un modèle pliable vu à 799 €, les manuelles coûtent moins",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Antenne automatique de toit",
+    "pour": "étapes courtes, télé tous les jours",
+    "plus": "un bouton et c’est prêt",
+    "moins": "prix, poids, pose",
+    "budget": "1 140 à 3 095 € hors pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Antenne à deux sorties",
+    "pour": "deux télés avec deux programmes différents",
+    "plus": "chacun sa chaîne",
+    "moins": "plus cher, il faut deux démodulateurs",
+    "budget": "selon le modèle",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Pas d’antenne : internet",
+    "pour": "bon forfait, surtout en France",
+    "plus": "rien sur le toit",
+    "moins": "gigas et réseau nécessaires",
+    "budget": "0 € à quelques dizaines d’euros",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Antennes automatiques relevées : 1 139,99 € (65 cm) à 3 095 €, hors pose.",
+   "Carte satellite : autour de 15 € tous les 4 ans (prix de 2024).",
+   "Pour le Maroc, il faut une parabole plus grande et toutes les régions ne captent pas."
+  ],
+  "attention": "Les cartes des deux bouquets évoluent en ce moment : faites confirmer par le vendeur que la carte et le démodulateur sont compatibles avant de payer.",
+  "astuce": "Un arbre, un immeuble ou un camion du côté du satellite suffit à couper l’image : bougez de quelques mètres avant d’accuser l’antenne.",
+  "voir": [
+   "h_sat",
+   "p_pointeur",
+   "p_mat",
+   "p_chaines",
+   "multimedia-tele-comment-recevoir",
+   "multimedia-chaines-francaises-etranger"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/31201-top-4-des-antennes-satellite-automatiques-pour-camping-car-la-selection-de-la-redaction/",
+    "titre": "Camping-Car Magazine : antennes satellites automatiques",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/high-tech-electricite/produits-multimedia/antennes-satellites-et-accessoires/antenne-satellite-automatique-antarion-g6+-connect-65cm-8816.html",
+    "titre": "Fiche d’une antenne satellite automatique (déc. 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29912-reception-terrestre-satellite-ou-wifi-comment-bien-recevoir-la-tv-en-camping-car/",
+    "titre": "Camping-Car Magazine : bien recevoir la télé (2024)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "multimedia-streaming",
+  "theme": "multimedia",
+  "type": "savoir-faire",
+  "titre": "Regarder films, replay et chaînes par internet sur ma télé",
+  "mots": [
+   "chromecast camping car",
+   "clé tv",
+   "fire stick",
+   "streaming camping car",
+   "netflix en camping car",
+   "regarder un film avec mon téléphone",
+   "partage d’écran",
+   "hdmi téléphone",
+   "replay",
+   "télé qui se fige",
+   "image qui saute",
+   "ça coupe tout le temps",
+   "combien de gigas pour un film",
+   "télécharger un film",
+   "box tv"
+  ],
+  "reponse": "Il suffit d’une télé avec une prise HDMI, d’une clé de streaming et d’une connexion (téléphone ou routeur). Le plus économe : télécharger vos films chez vous ou sur un bon Wi-Fi, puis les regarder sans connexion.",
+  "verifier": [
+   {
+    "quoi": "La télé",
+    "comment": "Cherchez une prise marquée HDMI, et une prise USB à côté.",
+    "si": "Pas de HDMI : la clé ne marchera pas, il faut une télé plus récente."
+   },
+   {
+    "quoi": "Le réseau",
+    "comment": "Ouvrez une vidéo sur le téléphone, au même endroit.",
+    "si": "Elle se fige aussi : c’est le réseau, pas la télé. Déplacez-vous ou attendez la fin de soirée."
+   },
+   {
+    "quoi": "Les gigas",
+    "comment": "Regardez dans l’application vidéo le réglage « utilisation des données ».",
+    "si": "Mettez la qualité au plus bas ou en économie : sur un petit écran, la différence se voit peu."
+   }
+  ],
+  "etapes": [
+   "Branchez la clé sur la prise HDMI et son alimentation.",
+   "Allumez le partage de connexion du téléphone, ou le routeur.",
+   "Connectez la clé à ce réseau, avec le même téléphone pour la réglage.",
+   "Avant le départ, téléchargez films et séries dans l’application."
+  ],
+  "solutions": [
+   {
+    "nom": "Films téléchargés à l’avance",
+    "pour": "réseau faible, enfants, bivouac",
+    "plus": "aucun giga utilisé sur place",
+    "moins": "il faut y penser avant",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Câble entre téléphone et télé",
+    "pour": "dépannage simple",
+    "plus": "pas besoin de réglage réseau",
+    "moins": "tous les téléphones ne le permettent pas",
+    "budget": "petit budget",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Clé de streaming",
+    "pour": "télé non connectée avec HDMI",
+    "plus": "toutes les applications sur la télé",
+    "moins": "demande internet en permanence",
+    "budget": "quelques dizaines d’euros",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Télé 12 V connectée",
+    "pour": "télé à changer de toute façon",
+    "plus": "rien à brancher",
+    "moins": "plus cher",
+    "budget": "dès 199 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "La consommation change fortement avec la qualité choisie : chaque service l’indique dans ses réglages."
+  ],
+  "attention": "",
+  "astuce": "Le Wi-Fi des campings est partagé : il est souvent trop lent pour un film le soir. Regardez en journée ou téléchargez le matin.",
+  "voir": [
+   "p_tele",
+   "x_wifi_camping",
+   "p_routeur",
+   "multimedia-internet-choisir",
+   "multimedia-abonnements-etranger"
+  ],
+  "sources": [
+   {
+    "url": "https://help.netflix.com/fr/node/87",
+    "titre": "Netflix : contrôler la quantité de données utilisée",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.lebonroadtrip.fr/article/routeur-4g-camping-car-van-choisir-selon-profil",
+    "titre": "Le Bon Road Trip : quel routeur 4G choisir (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/31203-smart-tv-pour-camping-car-notre-selection-de-6-televiseurs-pour-voyager-connecte/",
+    "titre": "Camping-Car Magazine : 6 télés connectées 12 V",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "multimedia-chaines-francaises-etranger",
+  "theme": "multimedia",
+  "type": "manque",
+  "titre": "Je veux les chaînes françaises à l’étranger",
+  "mots": [
+   "télé française en espagne",
+   "chaînes françaises maroc",
+   "tf1 à l’étranger",
+   "france 2 portugal",
+   "tntsat étranger",
+   "fransat espagne",
+   "regarder la télé française",
+   "journal de 20h à l’étranger",
+   "match à l’étranger",
+   "parabole maroc",
+   "télé scandinavie",
+   "plus de chaînes en espagne"
+  ],
+  "reponse": "L’antenne TNT ne capte que les chaînes du pays où vous êtes. Pour les chaînes françaises, il faut le satellite, qui marche presque partout en Europe de l’Ouest, ou internet avec un abonnement payant qui vous suit.",
+  "verifier": [
+   {
+    "quoi": "Votre matériel",
+    "comment": "Avez-vous une parabole et une carte valide ?",
+    "si": "Oui : relancez la recherche du satellite après avoir passé la frontière, sans changer de carte."
+   },
+   {
+    "quoi": "Le ciel",
+    "comment": "Regardez vers le sud : arbres, immeubles, montagne ?",
+    "si": "Bouché : changez d’emplacement avant tout achat."
+   },
+   {
+    "quoi": "La distance",
+    "comment": "Allez-vous au bout de l’Europe ou au Maroc ?",
+    "si": "Plus vous vous éloignez, plus la parabole doit être grande."
+   }
+  ],
+  "etapes": [
+   "Avant de partir, vérifiez la date de votre carte satellite.",
+   "Mettez à jour la télé ou le démodulateur chez vous.",
+   "Installez les applications de vos chaînes et de vos abonnements, et testez-les."
+  ],
+  "solutions": [
+   {
+    "nom": "Applications et abonnements déjà payés",
+    "pour": "séjour dans l’Union européenne avec internet",
+    "plus": "rien à acheter",
+    "moins": "les services gratuits peuvent être bloqués",
+    "budget": "0 € de plus",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Satellite",
+    "pour": "voyages longs en Europe",
+    "plus": "fiable, sans gigas",
+    "moins": "matériel et réglage",
+    "budget": "1 140 € et plus en automatique",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Parabole plus grande",
+    "pour": "Portugal, sud de l’Espagne, Maroc",
+    "plus": "garde l’image plus loin",
+    "moins": "poids et place sur le toit",
+    "budget": "selon le modèle",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Les vendeurs annoncent « chaînes françaises partout en Europe occidentale » pour une antenne de 65 cm.",
+   "Au Maroc, seule une partie du pays capte, avec un diamètre adapté."
+  ],
+  "attention": "Les règles européennes couvrent vos abonnements payants. Elles n’obligent pas les services gratuits à vous suivre.",
+  "astuce": "",
+  "voir": [
+   "p_tele",
+   "p_chaines",
+   "p_pointeur",
+   "multimedia-abonnements-etranger",
+   "multimedia-satellite-choisir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29912-reception-terrestre-satellite-ou-wifi-comment-bien-recevoir-la-tv-en-camping-car/",
+    "titre": "Camping-Car Magazine : bien recevoir la télé (2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/high-tech-electricite/produits-multimedia/antennes-satellites-et-accessoires/antenne-satellite-automatique-antarion-g6+-connect-65cm-8816.html",
+    "titre": "Fiche d’une antenne satellite automatique (déc. 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://europa.eu/youreurope/citizens/consumers/internet-telecoms/access-online-content-abroad/index_fr.htm",
+    "titre": "Union européenne : ses abonnements en ligne à l’étranger",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "multimedia-abonnements-etranger",
+  "theme": "multimedia",
+  "type": "admin",
+  "titre": "Mes abonnements (films, sport, musique) marchent-ils à l’étranger ?",
+  "mots": [
+   "netflix à l’étranger",
+   "canal plus à l’étranger",
+   "replay bloqué",
+   "contenu non disponible dans votre pays",
+   "droits à l’étranger",
+   "abonnement tv espagne",
+   "vpn",
+   "sport en streaming étranger",
+   "musique à l’étranger",
+   "service gratuit bloqué",
+   "suisse netflix",
+   "angleterre abonnement"
+  ],
+  "reponse": "Oui dans l’Union européenne : un abonnement payant doit fonctionner comme chez vous pendant un séjour temporaire, sans supplément. Les services gratuits, eux, sont libres de vous bloquer.",
+  "verifier": [
+   {
+    "quoi": "Payant ou gratuit ?",
+    "comment": "Regardez si vous payez un abonnement pour ce service.",
+    "si": "Gratuit : il peut refuser l’accès hors de France, c’est légal."
+   },
+   {
+    "quoi": "Le pays",
+    "comment": "Est-il dans l’Union européenne ?",
+    "si": "Hors de l’Union (Royaume-Uni, Suisse, Maroc…), la règle ne s’applique pas : voyez les conditions du service."
+   },
+   {
+    "quoi": "Votre adresse",
+    "comment": "Le service peut vérifier votre pays de résidence : carte bancaire, contrat internet, déclaration…",
+    "si": "Répondez à cette vérification avant de partir, c’est plus simple."
+   }
+  ],
+  "etapes": [
+   "Avant le départ, ouvrez chaque application et vérifiez que votre compte est à jour.",
+   "Téléchargez de quoi tenir quelques soirées.",
+   "Si un service payant refuse dans l’Union européenne, écrivez au service client en citant votre droit d’accès pendant un séjour temporaire."
+  ],
+  "solutions": [
+   {
+    "nom": "Votre abonnement payant",
+    "pour": "séjour dans l’Union européenne",
+    "plus": "un droit, sans supplément",
+    "moins": "il faut une connexion",
+    "budget": "0 € de plus",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Téléchargement avant le départ",
+    "pour": "pays hors Union, réseau faible",
+    "plus": "marche sans connexion",
+    "moins": "limité à certains titres",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Satellite",
+    "pour": "chaînes gratuites en direct",
+    "plus": "ne dépend pas d’internet",
+    "moins": "matériel",
+    "budget": "voir la fiche satellite",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Un exemple donné par l’Union européenne : un abonnement de musique payé en Belgique marche en Espagne, sans payer plus."
+  ],
+  "attention": "Un VPN peut être interdit par les conditions du service ou par la loi de certains pays : ne le voyez pas comme une solution garantie.",
+  "astuce": "",
+  "voir": [
+   "p_tele",
+   "multimedia-chaines-francaises-etranger",
+   "multimedia-streaming",
+   "multimedia-itinerance-europe"
+  ],
+  "sources": [
+   {
+    "url": "https://europa.eu/youreurope/citizens/consumers/internet-telecoms/access-online-content-abroad/index_fr.htm",
+    "titre": "Union européenne : ses abonnements en ligne à l’étranger",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29912-reception-terrestre-satellite-ou-wifi-comment-bien-recevoir-la-tv-en-camping-car/",
+    "titre": "Camping-Car Magazine : bien recevoir la télé (2024)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "multimedia-redevance",
+  "theme": "multimedia",
+  "type": "admin",
+  "titre": "Dois-je payer une redevance pour la télé de mon camping-car ?",
+  "mots": [
+   "redevance télé",
+   "redevance audiovisuelle",
+   "taxe télé camping car",
+   "contribution audiovisuel public",
+   "télé déclarée",
+   "carte tntsat payante",
+   "abonnement tnt"
+  ],
+  "reponse": "Non. En France, la redevance télé est supprimée pour tout le monde depuis 2022, à la maison comme dans le camping-car. Rien à déclarer ni à payer pour la TNT.",
+  "verifier": [
+   {
+    "quoi": "Une facture ?",
+    "comment": "Vous recevez un courrier ou un message qui réclame une redevance ?",
+    "si": "Méfiez-vous : ne payez pas et ne donnez pas votre carte."
+   }
+  ],
+  "etapes": [
+   "Gardez seulement l’œil sur la date de votre carte satellite : c’est la seule dépense qui revient, si vous avez une parabole."
+  ],
+  "solutions": [
+   {
+    "nom": "TNT par antenne",
+    "pour": "la France",
+    "plus": "gratuite",
+    "moins": "chaînes locales à l’étranger",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Satellite avec carte",
+    "pour": "partout en Europe",
+    "plus": "pas d’abonnement mensuel",
+    "moins": "carte à renouveler",
+    "budget": "autour de 15 € tous les 4 ans (prix 2024)",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "p_chaines",
+   "multimedia-tele-comment-recevoir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F88",
+    "titre": "Service-Public : redevance télé supprimée",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29912-reception-terrestre-satellite-ou-wifi-comment-bien-recevoir-la-tv-en-camping-car/",
+    "titre": "Camping-Car Magazine : bien recevoir la télé (2024)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "multimedia-internet-choisir",
+  "theme": "multimedia",
+  "type": "projet",
+  "titre": "Comment avoir internet dans mon camping-car ?",
+  "mots": [
+   "wifi camping car",
+   "internet camping car",
+   "box 4g",
+   "routeur 4g",
+   "clé 4g",
+   "antenne wifi",
+   "avoir du réseau",
+   "partage de connexion",
+   "box nomade",
+   "5g camping car",
+   "mifi",
+   "quelle solution internet",
+   "internet en bivouac",
+   "wifi dans le van",
+   "pas de réseau dans la cellule"
+  ],
+  "reponse": "Commencez par le partage de connexion de votre téléphone : c’est gratuit et ça suffit souvent. Un routeur ne devient utile que si vous êtes plusieurs, si vous travaillez à bord ou si le réseau passe mal à l’intérieur.",
+  "verifier": [
+   {
+    "quoi": "Essayez le téléphone",
+    "comment": "Activez le partage de connexion et ouvrez une page sur la tablette ou la télé.",
+    "si": "Tout marche : n’achetez rien."
+   },
+   {
+    "quoi": "Le réseau dehors et dedans",
+    "comment": "Comparez le débit devant la porte, puis assis dans le salon.",
+    "si": "Bon dehors, mauvais dedans : c’est la tôle. Une antenne à l’extérieur aide."
+   },
+   {
+    "quoi": "Les gigas",
+    "comment": "Regardez votre consommation sur un mois de voyage.",
+    "si": "Si vous finissez toujours à court, c’est le forfait qu’il faut changer, pas le matériel."
+   }
+  ],
+  "etapes": [
+   "Listez vos usages : messages, télé, travail, enfants.",
+   "Regardez la carte de couverture de votre opérateur sur vos régions préférées.",
+   "Si vous prenez un routeur : alimentation 12 V, prise pour antenne extérieure, et si possible deux cartes SIM."
+  ],
+  "solutions": [
+   {
+    "nom": "Partage de connexion du téléphone",
+    "pour": "une ou deux personnes, usage simple",
+    "plus": "gratuit, tout de suite",
+    "moins": "vide le téléphone, certains forfaits le limitent",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Petit boîtier Wi-Fi sur batterie",
+    "pour": "plusieurs appareils, plusieurs véhicules",
+    "plus": "se pose près de la vitre ou dehors",
+    "moins": "batterie à recharger (environ 10 h)",
+    "budget": "petit budget + un forfait",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Routeur 4G 12 V avec antenne de toit",
+    "pour": "télé par internet, travail, longs voyages",
+    "plus": "réseau bien meilleur à l’intérieur",
+    "moins": "un trou dans le toit, un deuxième forfait",
+    "budget": "routeur 4G env. 540 €, antenne seule 160 €, ensemble 5G 990 à 1 199 €, pose en plus",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Internet par satellite",
+    "pour": "loin de tout, travail obligatoire",
+    "plus": "marche là où il n’y a pas de réseau",
+    "moins": "abonnement, courant, ciel dégagé",
+    "budget": "kit dès 199 €, puis 45 ou 95 € par mois",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "La 4G suffit pour la visio et les films ; elle traverse mieux la carrosserie que la 5G."
+  ],
+  "attention": "Le perçage du toit pour une antenne doit être fait et étanché par un professionnel : une fuite coûte bien plus que l’antenne.",
+  "astuce": "Le routeur supporte mal un placard fermé et chaud : laissez-lui de l’air.",
+  "voir": [
+   "p_internet",
+   "p_routeur",
+   "p_starlink",
+   "multimedia-itinerance-europe"
+  ],
+  "sources": [
+   {
+    "url": "https://www.lebonroadtrip.fr/article/routeur-4g-camping-car-van-choisir-selon-profil",
+    "titre": "Le Bon Road Trip : quel routeur 4G choisir (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.bouyguestelecom.fr/guide-pratique/internet/wifi-camping-car",
+    "titre": "Un opérateur : internet en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.coolblue.be/fr/conseils/wi-fi-camping.html",
+    "titre": "Coolblue : le Wi-Fi au camping",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/high-tech-electricite/produits-multimedia/",
+    "titre": "Prix relevés : routeurs, antennes, écrans, GPS (déc. 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "multimedia-wifi-camping",
+  "theme": "multimedia",
+  "type": "savoir-faire",
+  "titre": "Le Wi-Fi du camping : comment mieux le capter et rester prudent ?",
+  "mots": [
+   "wifi camping trop faible",
+   "wifi lent",
+   "wifi capte pas",
+   "répéteur wifi",
+   "antenne wifi camping car",
+   "wifi gratuit dangereux",
+   "wifi public",
+   "piratage wifi",
+   "wifi de l’aire",
+   "mot de passe wifi camping",
+   "wifi payant camping"
+  ],
+  "reponse": "Demandez un emplacement près du bâtiment ou de la borne : c’est ce qui change le plus. Un répéteur aide à mieux capter, mais il ne rend pas rapide un réseau déjà plein.",
+  "verifier": [
+   {
+    "quoi": "Près de la borne",
+    "comment": "Allez à côté de l’accueil avec votre téléphone.",
+    "si": "Rapide là-bas : c’est la distance. Lent aussi là-bas : le réseau est saturé, rien à acheter."
+   },
+   {
+    "quoi": "Le bon réseau",
+    "comment": "Demandez à l’accueil le nom exact du réseau.",
+    "si": "Un nom proche mais différent peut être un piège."
+   },
+   {
+    "quoi": "L’heure",
+    "comment": "Réessayez le matin.",
+    "si": "Si ça marche, téléchargez à ce moment-là."
+   }
+  ],
+  "etapes": [
+   "Coupez la connexion automatique aux réseaux ouverts.",
+   "Pour la banque et les achats, passez par la 4G de votre téléphone.",
+   "Oubliez le réseau en partant."
+  ],
+  "solutions": [
+   {
+    "nom": "Emplacement mieux placé",
+    "pour": "séjour de plusieurs jours",
+    "plus": "gratuit",
+    "moins": "pas toujours libre",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Votre 4G",
+    "pour": "banque, achats, soirée",
+    "plus": "plus sûr et souvent plus rapide",
+    "moins": "utilise vos gigas",
+    "budget": "selon forfait",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Antenne ou répéteur Wi-Fi",
+    "pour": "vous passez souvent en camping",
+    "plus": "capte de plus loin",
+    "moins": "inutile si le réseau est saturé",
+    "budget": "selon le modèle",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Sur un Wi-Fi public, évitez de saisir mots de passe, numéro de carte et documents personnels.",
+  "astuce": "",
+  "voir": [
+   "x_wifi_camping",
+   "p_routeur",
+   "multimedia-internet-choisir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.coolblue.be/fr/conseils/wi-fi-camping.html",
+    "titre": "Coolblue : le Wi-Fi au camping",
+    "langue": "fr"
+   },
+   {
+    "url": "https://cnil.fr/fr/utiliser-un-wi-fi-public-voici-4-precautions-prendre",
+    "titre": "CNIL : 4 précautions sur un Wi-Fi public",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.lebonroadtrip.fr/article/routeur-4g-camping-car-van-choisir-selon-profil",
+    "titre": "Le Bon Road Trip : quel routeur 4G choisir (2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "multimedia-itinerance-europe",
+  "theme": "multimedia",
+  "type": "admin",
+  "titre": "Combien de gigas puis-je utiliser en Europe avec mon forfait ?",
+  "mots": [
+   "roaming",
+   "itinérance",
+   "forfait à l’étranger",
+   "limite données europe",
+   "usage raisonnable",
+   "forfait coupé en norvège",
+   "internet en espagne",
+   "gigas à l’étranger",
+   "hors forfait",
+   "surfacturation",
+   "forfait bloqué après deux semaines",
+   "angleterre roaming",
+   "plus d’internet à l’étranger",
+   "trois mois en espagne forfait"
+  ],
+  "reponse": "Appels et SMS sont comme à la maison dans l’Union européenne, la Norvège, l’Islande et le Liechtenstein. Pour internet, votre opérateur a le droit de fixer un plafond plus bas qu’en France : regardez-le avant de partir.",
+  "verifier": [
+   {
+    "quoi": "Votre plafond",
+    "comment": "Dans votre espace client, cherchez « utilisable en Europe ».",
+    "si": "C’est ce chiffre qui compte, pas le total du forfait."
+   },
+   {
+    "quoi": "Le calcul",
+    "comment": "Prix hors taxe de votre forfait ÷ 1,10 × 2 = gigas minimum utilisables en 2026.",
+    "si": "Forfait à 24 € (20 € hors taxe) : au moins 36 Go en Europe."
+   },
+   {
+    "quoi": "La durée",
+    "comment": "Vous passez plus de 4 mois surtout à l’étranger ?",
+    "si": "L’opérateur peut vous écrire puis facturer un supplément."
+   }
+  ],
+  "etapes": [
+   "Notez votre plafond européen et la date de remise à zéro.",
+   "Activez l’alerte de consommation du téléphone.",
+   "Long séjour : prenez une carte ou une eSIM locale pour internet, et gardez votre ligne pour les appels."
+  ],
+  "solutions": [
+   {
+    "nom": "Votre forfait actuel",
+    "pour": "moins de quelques semaines",
+    "plus": "rien à faire",
+    "moins": "plafond",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Forfait avec plus de gigas en Europe",
+    "pour": "plusieurs mois par an",
+    "plus": "simple, une seule ligne",
+    "moins": "à comparer",
+    "budget": "selon opérateur",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Carte ou eSIM locale",
+    "pour": "hivernage, gros usage",
+    "plus": "beaucoup de gigas pour le prix",
+    "moins": "il faut un appareil débloqué",
+    "budget": "selon pays",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Au-delà du plafond, 1,10 € hors taxe par giga en 2026, 1 € à partir de 2027.",
+   "Royaume-Uni et Suisse ne sont pas dans la zone : tout dépend de votre contrat."
+  ],
+  "attention": "En bateau et en avion, le téléphone peut accrocher un réseau par satellite très cher : mettez le mode avion.",
+  "astuce": "",
+  "voir": [
+   "p_internet",
+   "p_routeur"
+  ],
+  "sources": [
+   {
+    "url": "https://www.arcep.fr/demarches-et-services/litinerance-roaming-en-europe-au-sein-de-lespace-economique-europeen.html",
+    "titre": "Arcep : son forfait mobile en Europe",
+    "langue": "fr"
+   },
+   {
+    "url": "https://europa.eu/youreurope/citizens/consumers/internet-telecoms/mobile-roaming-costs/index_fr.htm",
+    "titre": "Union européenne : frais d’itinérance",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
  }
 ]

@@ -2163,8 +2163,8 @@
    },
    {
     "quoi": "L'épreuve",
-    "comment": "Allumez de quoi prendre 5 A (lampes, ventilateur, télé) pendant 2 heures.",
-    "si": "Au-dessus de 12,2 V : encore bonne. Sous 11,5 V : finie."
+    "comment": "Batterie pleine et reposée, allumez télé, lampes et ventilateur, puis regardez les volts.",
+    "si": "Ils baissent un peu et se stabilisent : encore bonne. Ils tombent de 12,7 à 11,5 V en quelques minutes : finie."
    }
   ],
   "etapes": [
@@ -2285,7 +2285,7 @@
    "Coupez le 12 V au tableau, le coupe-batterie s'il existe, le détecteur seulement si personne ne dort à bord.",
    "AGM, gel, plomb : pleine, puis recharge complète toutes les 6 à 8 semaines.",
    "Lithium : entre 60 et 80 %, puis éteinte complètement par l'application ou son interrupteur. Ne la rechargez jamais sous 0 °C.",
-   "Batterie moteur : ne la débranchez pas sans lire la notice, l'électronique récente n'aime pas cela. Rechargez-la ou roulez une bonne heure par mois.",
+   "Batterie moteur : ne la débranchez pas sans lire la notice, l'électronique récente n'aime pas cela. Contrôlez-la toutes les quelques semaines et rechargez-la un jour sans gel.",
    "Au printemps, une charge de 24 h avant le premier départ."
   ],
   "solutions": [
@@ -2882,6 +2882,1036 @@
    {
     "url": "https://www.wikicampers.fr/blog/changer-un-fusible-dans-un-camping-car",
     "titre": "Changer un fusible dans un camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "solaire-combien-watts",
+  "theme": "energie",
+  "type": "projet",
+  "titre": "Combien de watts de panneau solaire me faut-il ?",
+  "mots": [
+   "combien de solaire",
+   "calculer panneau solaire",
+   "quelle puissance panneau solaire",
+   "100w ou 200w",
+   "panneau solaire combien de watts",
+   "dimensionner solaire",
+   "panneau suffisant pour frigo",
+   "combien de panneaux sur le toit",
+   "solaire pour rester plusieurs jours"
+  ],
+  "reponse": "D'avril à septembre en France : 100 à 150 W pour un couple avec frigo au gaz, 200 à 300 W avec un frigo à compresseur, 300 à 400 W pour télétravailler. En décembre, aucun toit de camping-car ne suffit au nord : prévoyez la route ou une borne.",
+  "verifier": [
+   {
+    "quoi": "Votre besoin",
+    "comment": "Prenez votre bilan en Wh par jour.",
+    "si": "Exemple : 480 Wh pour un couple avec chauffage, 800 Wh avec un frigo électrique."
+   },
+   {
+    "quoi": "Le soleil du lieu et du mois",
+    "comment": "Cherchez dans la table de l'appli ce que donne 100 W posé à plat.",
+    "si": "Juin : 416 Wh par jour à Lille, 555 à Marseille. Décembre : 51 à Lille, 118 à Marseille, 174 à Séville."
+   },
+   {
+    "quoi": "Le calcul",
+    "comment": "Besoin ÷ production de 100 W × 100 = watts à poser.",
+    "si": "800 Wh à Lyon en avril : 800 ÷ 354 × 100 = 226 W."
+   },
+   {
+    "quoi": "La place",
+    "comment": "Mesurez le toit entre lanterneaux, antenne et clim.",
+    "si": "Un panneau à l'ombre d'une antenne perd l'essentiel de sa production."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "100 à 150 W",
+    "pour": "Week-ends et étés, frigo au gaz",
+    "plus": "Couvre télé, lampes, pompe, téléphones",
+    "moins": "Trop juste avec un frigo électrique",
+    "budget": "163 à 180 € le kit complet",
+    "qui": "magasin"
+   },
+   {
+    "nom": "200 W",
+    "pour": "Couple qui reste sur place",
+    "plus": "Bon équilibre",
+    "moins": "",
+    "budget": "200 à 220 € le kit",
+    "qui": "magasin"
+   },
+   {
+    "nom": "300 à 400 W",
+    "pour": "Frigo à compresseur, télétravail, séjours au printemps et en automne",
+    "plus": "Supporte les jours gris",
+    "moins": "Poids, place, batterie à agrandir aussi",
+    "budget": "320 à 450 € le kit de 300 W",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Rien du tout",
+    "pour": "Vous roulez tous les jours ou dormez au camping",
+    "plus": "Un booster rend plus de service",
+    "moins": "",
+    "budget": "109 à 220 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Règle rapide par watt de panneau : 3,3 Wh par jour l'été, 1,5 au printemps et en automne, 0,5 l'hiver",
+   "Un panneau de 100 W ne dépasse guère 76 W en vrai"
+  ],
+  "attention": "",
+  "astuce": "Pour 200 W de panneau, il faut au moins 100 Ah de batterie : sinon elle est pleine à midi et le reste est perdu.",
+  "voir": [
+   "bilan-consommation",
+   "solaire-fixe-ou-pliable",
+   "regulateur-solaire",
+   "solaire-hiver",
+   "combien-de-jours"
+  ],
+  "sources": [
+   {
+    "url": "https://power.larc.nasa.gov/",
+    "titre": "NASA POWER : ensoleillement moyen par lieu et par mois",
+    "langue": "en"
+   },
+   {
+    "url": "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/",
+    "titre": "Vivre sans branchement : électricité, gaz, eau",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.campercontact.com/fr/blog/panneaux-solaires-camping-car",
+    "titre": "Panneaux solaires pour camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/interview-solarmodule-wohnmobil-wp-verstehen-leistung-und-ertrag-nutzen/",
+    "titre": "Panneaux solaires : puissance annoncée et vraie production",
+    "langue": "de"
+   },
+   {
+    "url": "https://ekwateur.fr/blog/autoconsommation/panneaux-solaires-camping-car",
+    "titre": "Panneaux solaires pour camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-pack-complet-solaires-1.html",
+    "titre": "Prix relevés : kits solaires",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "solaire-fixe-ou-pliable",
+  "theme": "energie",
+  "type": "projet",
+  "titre": "Panneau solaire fixe sur le toit ou pliable ?",
+  "mots": [
+   "panneau pliable",
+   "valise solaire",
+   "panneau portable",
+   "panneau solaire posé par terre",
+   "rien sur le toit",
+   "toit trop petit panneau solaire",
+   "panneau nomade camping car",
+   "sac solaire",
+   "panneau à l'arrière ou sur le côté"
+  ],
+  "reponse": "Le fixe travaille tous les jours sans vous, même en roulant. Le pliable se met au soleil quand le véhicule est à l'ombre, mais il faut le sortir, le surveiller et le ranger. Si vous dormez souvent sous les arbres ou louez, prenez le pliable.",
+  "verifier": [
+   {
+    "quoi": "Où dormez-vous ?",
+    "comment": "Plutôt en plein soleil ou à l'ombre ?",
+    "si": "Plein soleil : fixe. Ombre : pliable avec 10 mètres de câble."
+   },
+   {
+    "quoi": "Où le brancher ?",
+    "comment": "Cherchez une prise solaire extérieure ou demandez-en une.",
+    "si": "Sans régulateur ni prise adaptée, il ne peut pas charger la batterie cellule."
+   },
+   {
+    "quoi": "Avez-vous le droit de l'étaler ?",
+    "comment": "Sur un parking, tout objet posé dehors peut être vu comme du camping.",
+    "si": "Gardez-le derrière le pare-brise ou sur les aires et campings."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Panneau pliable de 110 à 160 W",
+    "pour": "Vacances, van, location",
+    "plus": "Rien à percer, orientable vers le soleil",
+    "moins": "Se vole, craint le vent, à rentrer la nuit",
+    "budget": "140 à 249 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Panneau pliable de 200 W",
+    "pour": "Complément en hiver ou à l'ombre",
+    "plus": "870 à 1 250 Wh par jour bien orienté au soleil lors d'un essai",
+    "moins": "Encombrant, câble souvent trop court d'origine",
+    "budget": "240 à 450 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Panneau fixe sur le toit",
+    "pour": "Usage régulier",
+    "plus": "Toujours en marche, aucun vol facile",
+    "moins": "Pose, poids, ombre du lieu",
+    "budget": "163 à 450 € le kit",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Les deux",
+    "pour": "Longs séjours toute l'année",
+    "plus": "Le meilleur de chaque",
+    "moins": "Deux régulateurs ou un régulateur prévu pour",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "À plat sur le toit : 380 à 560 Wh par jour pour 100 W en juin en France"
+  ],
+  "attention": "Un panneau souple ou pliable n'est pas fait pour rester accroché en roulant.",
+  "astuce": "Vérifiez la longueur du câble avant d'acheter : 3 mètres sont trop peu, 10 mètres conviennent partout.",
+  "voir": [
+   "solaire-combien-watts",
+   "panneau-rigide-souple",
+   "solaire-ombre",
+   "station-ou-installation",
+   "stationner-ou-camper"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/zubehoer/solartaschen-im-test-10-modelle-fuer-campingstrom-2026/",
+    "titre": "Test de 10 panneaux pliables 2026",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.campercontact.com/fr/blog/panneaux-solaires-camping-car",
+    "titre": "Panneaux solaires pour camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://superbaroudeur.com/panneaux-solaires-pour-camping-car-et-caravane",
+    "titre": "Panneau solaire camping-car : guide de terrain (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-panneaux-portables-pliables.html",
+    "titre": "Prix relevés : panneaux pliables",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-pack-complet-solaires-1.html",
+    "titre": "Prix relevés : kits solaires",
+    "langue": "fr"
+   },
+   {
+    "url": "https://power.larc.nasa.gov/",
+    "titre": "NASA POWER : ensoleillement moyen par lieu et par mois",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "panneau-rigide-souple",
+  "theme": "energie",
+  "type": "projet",
+  "titre": "Panneau solaire rigide ou souple ?",
+  "mots": [
+   "panneau flexible ou rigide",
+   "panneau souple avis",
+   "panneau solaire collé",
+   "panneau solaire toit relevable",
+   "panneau solaire fin",
+   "rigide ou souple"
+  ],
+  "reponse": "Rigide dès que le toit le permet : il chauffe moins, produit plus et dure plus longtemps. Souple seulement si la hauteur, le poids ou un toit courbe l'imposent, par exemple sur un toit relevable.",
+  "verifier": [
+   {
+    "quoi": "La forme du toit",
+    "comment": "Posez une règle d'un mètre à l'emplacement prévu.",
+    "si": "Bombé ou toit relevable : souple. Plat : rigide."
+   },
+   {
+    "quoi": "La hauteur",
+    "comment": "Mesurez votre hauteur réelle, lanterneau compris.",
+    "si": "À quelques centimètres d'une limite courante (2 m, 3 m) : le souple n'ajoute presque rien."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Panneau rigide sur supports",
+    "pour": "Toit plat",
+    "plus": "L'air passe dessous, longue durée de vie",
+    "moins": "8 cm de plus environ selon supports, plus lourd",
+    "budget": "80 à 125 € pour 100 à 130 W, supports 29 à 95 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Panneau souple collé",
+    "pour": "Toit courbe, toit relevable, hauteur comptée",
+    "plus": "Léger, plat",
+    "moins": "Chauffe, rend 5 à 10 % de moins, vieillit plus vite (10 à 15 ans contre 25)",
+    "budget": "90 à 240 € pour 100 à 135 W",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Un panneau à 65 °C perd environ 14 % ; l'air sous le panneau en rend une bonne partie"
+  ],
+  "attention": "Un panneau mal collé peut s'arracher sur l'autoroute : colle et préparation du toit prévues pour cela, contrôle chaque printemps.",
+  "astuce": "",
+  "voir": [
+   "solaire-poser",
+   "solaire-fixe-ou-pliable",
+   "solaire-combien-watts"
+  ],
+  "sources": [
+   {
+    "url": "https://www.happyspace.fr/installer-un-panneau-solaire-sur-un-fourgon-ce-quil-faut-savoir-avant/",
+    "titre": "Installer un panneau solaire sur un fourgon : ce qu'il faut savoir",
+    "langue": "fr"
+   },
+   {
+    "url": "https://superbaroudeur.com/panneaux-solaires-pour-camping-car-et-caravane",
+    "titre": "Panneau solaire camping-car : guide de terrain (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/camping-autonome.php",
+    "titre": "TCS : rendre son camping-car autonome",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/interview-solarmodule-wohnmobil-wp-verstehen-leistung-und-ertrag-nutzen/",
+    "titre": "Panneaux solaires : puissance annoncée et vraie production",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29962-les-panneaux-solaires-des-compagnons-indispensables-pour-plus-dautonomie/",
+    "titre": "Les panneaux solaires pour plus d'autonomie",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-panneaux-rigides.html",
+    "titre": "Prix relevés : panneaux rigides",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-panneaux-souples.html",
+    "titre": "Prix relevés : panneaux souples",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "solaire-poser",
+  "theme": "energie",
+  "type": "projet",
+  "titre": "Comment faire poser ou poser un panneau solaire sur le toit ?",
+  "mots": [
+   "coller panneau solaire toit",
+   "installer panneau solaire soi même",
+   "passage de câble toit",
+   "percer le toit camping car",
+   "kit solaire pose",
+   "ordre de branchement régulateur",
+   "fixer panneau solaire"
+  ],
+  "reponse": "Le panneau se colle sur des supports, le câble passe dans un passe-toit étanche, le régulateur se place près de la batterie. Le vrai risque n'est pas l'électricité mais l'eau : un passe-toit mal fait pourrit le toit. Véhicule sous garantie d'étanchéité : confiez la pose au réseau.",
+  "verifier": [
+   {
+    "quoi": "La garantie",
+    "comment": "Relisez votre garantie d'étanchéité.",
+    "si": "Un trou fait par vous peut la faire tomber : demandez l'accord écrit."
+   },
+   {
+    "quoi": "L'emplacement",
+    "comment": "Une photo du toit avec les mesures, puis cherchez l'ombre de l'antenne, de la clim et des lanterneaux.",
+    "si": "Deux petits panneaux au soleil valent mieux qu'un grand à moitié à l'ombre."
+   },
+   {
+    "quoi": "Le poids",
+    "comment": "Panneau, supports, câble : comptez-les dans la charge utile.",
+    "si": "Déjà proche du maximum : panneau souple ou pliable."
+   }
+  ],
+  "etapes": [
+   "Choisissez la place, à blanc, sans coller.",
+   "Le toit est préparé avec les produits du fabricant de la colle, puis les supports sont collés. On respecte le temps de séchage avant de rouler.",
+   "Le câble entre par un passe-toit vissé et jointé, hors du chemin de l'eau.",
+   "Le régulateur se fixe au plus près de la batterie, avec un fusible entre les deux.",
+   "On branche dans l'ordre de la notice du régulateur : en général la batterie d'abord, le panneau ensuite. Le panneau est couvert pendant ce temps.",
+   "On règle le type de batterie, puis on vérifie que des watts s'affichent au soleil."
+  ],
+  "solutions": [
+   {
+    "nom": "Kit complet posé par le magasin",
+    "pour": "La plupart des gens",
+    "plus": "Étanchéité garantie, réglages faits",
+    "moins": "Demandez un devis avec la pose",
+    "budget": "163 à 450 € le kit, hors pose",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Pose par l'atelier du réseau",
+    "pour": "Véhicule sous garantie d'étanchéité",
+    "plus": "Garde la garantie",
+    "moins": "Délai",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Panneau pliable",
+    "pour": "Vous ne voulez pas de trou",
+    "plus": "Aucun travail",
+    "moins": "À sortir et surveiller",
+    "budget": "140 à 450 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Passe-toit : 6 à 12 €",
+   "Supports : 29 à 95 €"
+  ],
+  "attention": "Travail en hauteur : jamais seul, jamais sur un toit mouillé, et vérifiez que votre toit supporte le poids d'une personne.",
+  "astuce": "Contrôlez l'étanchéité après la première grosse pluie, en touchant le plafond autour du passage de câble.",
+  "voir": [
+   "solaire-autorisation",
+   "regulateur-solaire",
+   "panneau-rigide-souple",
+   "garantie-etancheite"
+  ],
+  "sources": [
+   {
+    "url": "https://www.happyspace.fr/installer-un-panneau-solaire-sur-un-fourgon-ce-quil-faut-savoir-avant/",
+    "titre": "Installer un panneau solaire sur un fourgon : ce qu'il faut savoir",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/kaufberatung/solaranlage-wohnmobil-strom-energie-autarkie/",
+    "titre": "Guide d'achat solaire pour camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.edf-solutions-solaires.com/guide-solaire/panneau-solaire-camping-car/",
+    "titre": "Panneau solaire pour camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://superbaroudeur.com/panneaux-solaires-pour-camping-car-et-caravane",
+    "titre": "Panneau solaire camping-car : guide de terrain (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-pack-complet-solaires-1.html",
+    "titre": "Prix relevés : kits solaires",
+    "langue": "fr"
+   },
+   {
+    "url": "https://ekwateur.fr/blog/autoconsommation/panneaux-solaires-camping-car",
+    "titre": "Panneaux solaires pour camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "solaire-autorisation",
+  "theme": "energie",
+  "type": "admin",
+  "titre": "Faut-il une autorisation pour poser un panneau solaire sur le camping-car ?",
+  "mots": [
+   "panneau solaire carte grise",
+   "homologation panneau solaire",
+   "panneau solaire contrôle technique",
+   "dreal panneau solaire",
+   "assurance panneau solaire",
+   "hauteur panneau solaire",
+   "déclarer panneau solaire"
+  ],
+  "reponse": "Un simple panneau ne change pas la carte grise, d'après les spécialistes consultés. Mais il compte dans le poids et dans la hauteur, et votre assureur doit le connaître pour le rembourser.",
+  "verifier": [
+   {
+    "quoi": "Le poids",
+    "comment": "Pesez le véhicule prêt à partir après la pose.",
+    "si": "Au-dessus du poids maximal de la carte grise (case F.2) : amende et risque de refus d'indemnisation."
+   },
+   {
+    "quoi": "La hauteur",
+    "comment": "Mesurez du sol au point le plus haut, panneau compris.",
+    "si": "Notez-la sur un papier dans la cabine."
+   },
+   {
+    "quoi": "L'assurance",
+    "comment": "Demandez par écrit si les accessoires ajoutés sont couverts, et jusqu'à combien.",
+    "si": "Pas de réponse écrite : considérez qu'ils ne le sont pas."
+   }
+  ],
+  "etapes": [
+   "Gardez facture, photos et notices.",
+   "Écrivez à l'assureur avant la pose.",
+   "Pour une transformation plus lourde (fourgon qui devient camping-car), une réception auprès de la DREAL est nécessaire : c'est un autre dossier."
+  ],
+  "solutions": [
+   {
+    "nom": "Déclaration à l'assurance",
+    "pour": "Tout panneau fixe",
+    "plus": "Vol et bris pris en compte si le contrat le prévoit",
+    "moins": "",
+    "budget": "0 € à quelques euros",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Avis écrit de la DREAL",
+    "pour": "Doute, fourgon aménagé par vous",
+    "plus": "Réponse officielle",
+    "moins": "Délai",
+    "budget": "0 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Aucun texte officiel lu ne parle précisément des panneaux de toit : en cas de doute, demandez une réponse écrite à la DREAL de votre région.",
+  "astuce": "",
+  "voir": [
+   "solaire-poser",
+   "assurance-contenu",
+   "peser-camping-car",
+   "homologuer-fourgon",
+   "lithium-assurance"
+  ],
+  "sources": [
+   {
+    "url": "https://cartegrisefrancaise.fr/blogs/actualites/carte-grise-camping-car-van-amenage-vasp-2026",
+    "titre": "Carte grise camping-car et van aménagé (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.happyspace.fr/installer-un-panneau-solaire-sur-un-fourgon-ce-quil-faut-savoir-avant/",
+    "titre": "Installer un panneau solaire sur un fourgon : ce qu'il faut savoir",
+    "langue": "fr"
+   },
+   {
+    "url": "https://questions.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE9973.pdf",
+    "titre": "Assemblée nationale : réception d'un véhicule aménagé",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "regulateur-solaire",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Régulateur solaire : MPPT ou PWM, et quelle taille ?",
+  "mots": [
+   "mppt ou pwm",
+   "quel régulateur solaire",
+   "taille du régulateur",
+   "régulateur 10a ou 20a",
+   "c'est quoi un régulateur solaire",
+   "régulateur lithium",
+   "changer régulateur solaire"
+  ],
+  "reponse": "Prenez un MPPT, sauf pour un tout petit panneau : il récupère plus d'énergie, surtout par temps froid et batterie basse. Pour la taille, divisez les watts du panneau par 14,4 et prenez le modèle juste au-dessus.",
+  "verifier": [
+   {
+    "quoi": "Ce que vous avez",
+    "comment": "Lisez l'étiquette du régulateur : PWM ou MPPT, ampères, tension maximale.",
+    "si": "PWM avec plus de 100 W de panneau : le changer rapporte."
+   },
+   {
+    "quoi": "Le calcul",
+    "comment": "Watts ÷ 14,4 = ampères.",
+    "si": "150 W : 10,4 A, prenez 15 A. 300 W : 21 A, prenez 30 A."
+   },
+   {
+    "quoi": "La tension",
+    "comment": "Comparez la tension à vide du panneau (Voc) et la tension maximale du régulateur.",
+    "si": "Celle du panneau doit toujours être plus basse, surtout avec deux panneaux en série."
+   },
+   {
+    "quoi": "Le réglage",
+    "comment": "Vérifiez le type de batterie choisi.",
+    "si": "AGM, gel ou lithium : un mauvais réglage use la batterie ou ne la remplit pas."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Garder l'ancien et bien le régler",
+    "pour": "Panneau de 100 W ou moins",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "MPPT de 15 A",
+    "pour": "Jusqu'à 200 W environ",
+    "plus": "Le meilleur rapport utilité prix",
+    "moins": "",
+    "budget": "46 à 61 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "MPPT de 30 A",
+    "pour": "200 à 400 W",
+    "plus": "Laisse de la marge pour un second panneau",
+    "moins": "",
+    "budget": "107 à 115 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Modèle à double sortie",
+    "pour": "La batterie moteur se vide aussi",
+    "plus": "Entretient les deux batteries",
+    "moins": "Vérifier la compatibilité lithium",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Un MPPT transforme 90 à 98 % de ce que donne le panneau"
+  ],
+  "attention": "Ne débranchez jamais la batterie du régulateur pendant que le panneau est au soleil.",
+  "astuce": "Près de la batterie, câbles courts et épais : un régulateur loin de la batterie se croit trop tôt au bout de son travail.",
+  "voir": [
+   "solaire-charge-en-pause",
+   "solaire-combien-watts",
+   "batterie-moteur-vide",
+   "h_solaire"
+  ],
+  "sources": [
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/technikratgeber/wechselrichter,-laderegler-und-ladebooster-im-wohnmobil-einfach-erklaert/",
+    "titre": "Convertisseur, régulateur et booster expliqués",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.campercontact.com/fr/blog/panneaux-solaires-camping-car",
+    "titre": "Panneaux solaires pour camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/interview-solarmodule-wohnmobil-wp-verstehen-leistung-und-ertrag-nutzen/",
+    "titre": "Panneaux solaires : puissance annoncée et vraie production",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/kaufberatung/solaranlage-wohnmobil-strom-energie-autarkie/",
+    "titre": "Guide d'achat solaire pour camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-pack-complet-solaires-1.html",
+    "titre": "Prix relevés : kits solaires",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29962-les-panneaux-solaires-des-compagnons-indispensables-pour-plus-dautonomie/",
+    "titre": "Les panneaux solaires pour plus d'autonomie",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "solaire-charge-en-pause",
+  "theme": "energie",
+  "type": "panne",
+  "titre": "Mon régulateur solaire s'arrête alors que la batterie n'est pas pleine",
+  "mots": [
+   "panneau en float batterie à 50 %",
+   "régulateur en entretien trop tôt",
+   "solaire en pause",
+   "mppt s'arrête de charger",
+   "panneau charge pas jusqu'au bout",
+   "régulateur dit batterie pleine"
+  ],
+  "reponse": "Le régulateur lit une tension trop haute par rapport à la batterie : fil trop fin ou trop long, mauvais réglage du type de batterie, ou autre chargeur qui travaille en même temps.",
+  "verifier": [
+   {
+    "quoi": "Deux mesures en même temps",
+    "comment": "En plein soleil, lisez les volts du régulateur et mesurez ceux aux bornes de la batterie.",
+    "si": "Plus de 0,2 ou 0,3 V d'écart : câble trop fin, trop long, ou connexion qui chauffe."
+   },
+   {
+    "quoi": "Le réglage",
+    "comment": "Regardez le type de batterie choisi dans le régulateur.",
+    "si": "Réglé sur gel avec une lithium ou une AGM : corrigez."
+   },
+   {
+    "quoi": "Les autres chargeurs",
+    "comment": "Débranchez la borne, coupez le moteur, attendez 15 minutes.",
+    "si": "Il repart : c'était l'autre chargeur qui faisait monter la tension."
+   },
+   {
+    "quoi": "Est-elle vraiment à moitié ?",
+    "comment": "Avec une lithium, fiez-vous à un contrôleur, pas aux volts.",
+    "si": "Pourcentage faux : ce n'est pas le panneau."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Régler le bon type de batterie",
+    "pour": "Mauvais réglage",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Rapprocher le régulateur et grossir le câble",
+    "pour": "Écart de tension",
+    "plus": "Récupère toute la charge",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Sonde de tension reliée à la batterie",
+    "pour": "Régulateur qui l'accepte",
+    "plus": "Il lit la vraie tension",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "10 A dans 5 m de câble de 2,5 mm² : 0,7 V de perdu, la batterie n'est jamais pleine"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "regulateur-solaire",
+   "booster-et-solaire",
+   "lithium-niveau-faux",
+   "mesurer-panneau"
+  ],
+  "sources": [
+   {
+    "url": "https://camperstyle.de/lexikon/ladebooster/",
+    "titre": "Le booster de charge",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.victronenergy.com/media/pg/The_Wiring_Unlimited_book/fr/dc-wiring.html",
+    "titre": "Câblage en courant continu",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.victronenergy.com/media/pg/The_Wiring_Unlimited_book/fr/theory.html",
+    "titre": "Théorie du câblage : résistance et chute de tension",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/muss-die-wohnmobil-batterie-im-winter-wirklich-raus-batterie-ratgeber-fuer-die-winterpause/",
+    "titre": "Faut-il sortir la batterie en hiver ?",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "solaire-ombre",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Garé à l'ombre, mes panneaux ne chargent presque rien",
+  "mots": [
+   "ombre panneau solaire",
+   "panneau sous les arbres",
+   "lanterneau qui fait de l'ombre",
+   "antenne ombre panneau",
+   "panneau solaire nuageux",
+   "panneau sale",
+   "solaire ciel gris"
+  ],
+  "reponse": "C'est normal : une ombre sur une petite partie peut faire tomber tout le panneau. Garez le toit au soleil et l'intérieur à l'ombre du store, ou sortez un panneau pliable.",
+  "verifier": [
+   {
+    "quoi": "L'ombre",
+    "comment": "À midi, regardez du sol si une branche, un mât ou la clim couvre un coin.",
+    "si": "Même une seule rangée de cellules à l'ombre suffit à tout freiner."
+   },
+   {
+    "quoi": "La saleté",
+    "comment": "Poussière, pollen, sel, sable, neige.",
+    "si": "Un lavage doux avec un produit de carrosserie redonne la production."
+   },
+   {
+    "quoi": "Le ciel",
+    "comment": "Comparez les watts un jour clair et un jour gris.",
+    "si": "Par temps couvert, deux à cinq fois moins : ce n'est pas une panne."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Se garer autrement",
+    "pour": "Toujours en premier",
+    "plus": "Gratuit : une heure de soleil à midi vaut toute la fin d'après-midi",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Panneau pliable avec long câble",
+    "pour": "Vous aimez l'ombre",
+    "plus": "Le véhicule reste frais, le panneau est au soleil",
+    "moins": "À surveiller",
+    "budget": "140 à 450 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Deux petits panneaux branchés en parallèle",
+    "pour": "Toit encombré",
+    "plus": "L'ombre de l'un ne freine pas l'autre",
+    "moins": "Câblage à refaire",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne montez pas sur le toit pour quelques feuilles : une perche à brosse douce suffit.",
+  "astuce": "Un panneau de plus à l'ombre ne sert à rien : déplacez le véhicule d'abord.",
+  "voir": [
+   "mesurer-panneau",
+   "solaire-fixe-ou-pliable",
+   "h_solaire"
+  ],
+  "sources": [
+   {
+    "url": "https://www.renogy.com/blogs/buyers-guide/rv-upgrades-shade",
+    "titre": "L'ombre sur les panneaux solaires",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.promobil.de/kaufberatung/solaranlage-wohnmobil-strom-energie-autarkie/",
+    "titre": "Guide d'achat solaire pour camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/interview-solarmodule-wohnmobil-wp-verstehen-leistung-und-ertrag-nutzen/",
+    "titre": "Panneaux solaires : puissance annoncée et vraie production",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/solartaschen-im-test-10-modelle-fuer-campingstrom-2026/",
+    "titre": "Test de 10 panneaux pliables 2026",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "solaire-hiver",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "L'hiver, mes panneaux ne donnent presque plus rien",
+  "mots": [
+   "solaire hiver",
+   "panneau solaire décembre",
+   "panneau sous la neige",
+   "batterie vide en hiver",
+   "recharger sans soleil",
+   "solaire inutile en décembre",
+   "panneau solaire ski",
+   "soleil trop bas"
+  ],
+  "reponse": "En décembre, un panneau de 100 W donne 50 Wh par jour à Lille, 60 à Paris, 118 à Marseille : huit fois moins qu'en juin dans le nord. Le solaire devient un appoint. On compte alors sur la route, la borne ou une autre source.",
+  "verifier": [
+   {
+    "quoi": "Ce qu'il donne vraiment",
+    "comment": "Lisez les Wh du jour sur le régulateur, ou la table par ville.",
+    "si": "Moins de 100 Wh : il ne paie même pas le ventilateur du chauffage (environ 170 Wh)."
+   },
+   {
+    "quoi": "La neige",
+    "comment": "Regardez si le panneau est couvert.",
+    "si": "Couvert : zéro. Balai à poils doux, depuis le sol."
+   }
+  ],
+  "etapes": [
+   "Partez batteries pleines : 24 h de borne avant le départ.",
+   "Roulez ou branchez-vous tous les 2 jours.",
+   "Garez-vous plein sud, sans montagne ni immeuble devant.",
+   "Baissez le chauffage la nuit et coupez ce qui ne sert pas."
+  ],
+  "solutions": [
+   {
+    "nom": "Une nuit en camping ou sur une aire avec borne",
+    "pour": "De temps en temps",
+    "plus": "Aucun achat",
+    "moins": "",
+    "budget": "prix de la nuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Booster de charge",
+    "pour": "Vous roulez un peu chaque jour",
+    "plus": "2 heures de route = environ 600 Wh avec 25 A",
+    "moins": "Rien si vous ne bougez pas",
+    "budget": "109 à 220 €, hors pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Panneau pliable incliné vers le sud",
+    "pour": "Ciel souvent bleu, montagne, sud",
+    "plus": "Capte mieux un soleil bas",
+    "moins": "Journées courtes quand même",
+    "budget": "140 à 450 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Pile à combustible",
+    "pour": "Longs séjours d'hiver sans borne",
+    "plus": "80 à 150 Ah par jour quel que soit le temps",
+    "moins": "Chère, et méthanol à acheter",
+    "budget": "3 100 à 5 100 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Agadir en décembre : 259 Wh par jour pour 100 W, soit cinq fois Lille"
+  ],
+  "attention": "",
+  "astuce": "Ajouter 200 W de panneau pour l'hiver au nord de la Loire est de l'argent perdu : un booster rend bien plus.",
+  "voir": [
+   "sans-se-brancher-hiver",
+   "recharger-en-roulant",
+   "pile-combustible",
+   "chauffage-vide-batterie"
+  ],
+  "sources": [
+   {
+    "url": "https://power.larc.nasa.gov/",
+    "titre": "NASA POWER : ensoleillement moyen par lieu et par mois",
+    "langue": "en"
+   },
+   {
+    "url": "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/",
+    "titre": "Vivre sans branchement : électricité, gaz, eau",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/camping-autonome.php",
+    "titre": "TCS : rendre son camping-car autonome",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29573-20-ans-de-solutions-energetiques-autonomes-pour-les-camping-cars-avec-efoy/",
+    "titre": "Pile à combustible : modèles, prix et consommation",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/lade-booster-bordbatterie-wohnmobil/",
+    "titre": "Boosters de charge pour batterie de bord",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "panneau-apres-orage",
+  "theme": "energie",
+  "type": "panne",
+  "titre": "Mon panneau solaire ne charge plus depuis un orage",
+  "mots": [
+   "panneau hs après orage",
+   "régulateur affiche la lune en plein jour",
+   "régulateur solaire grillé",
+   "solaire plus rien après la pluie",
+   "foudre panneau solaire"
+  ],
+  "reponse": "Si le régulateur croit qu'il fait nuit en plein soleil, plus aucun courant n'arrive du toit : fusible, eau dans un boîtier, connecteur, ou régulateur grillé.",
+  "verifier": [
+   {
+    "quoi": "L'écran en plein soleil",
+    "comment": "À midi, lisez l'icône.",
+    "si": "Lune ou « nuit » : rien n'arrive du panneau. Écran éteint : le régulateur n'est plus alimenté par la batterie."
+   },
+   {
+    "quoi": "Le fusible",
+    "comment": "Celui du panneau et celui de la batterie, près du régulateur.",
+    "si": "Fondu : même calibre, une seule fois."
+   },
+   {
+    "quoi": "L'humidité",
+    "comment": "Touchez le plafond autour du passage de câble.",
+    "si": "Humide : c'est urgent, l'eau entre dans le toit."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Fusible neuf du même calibre",
+    "pour": "Fusible fondu",
+    "plus": "Quelques centimes",
+    "moins": "S'il refond, arrêtez",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Régulateur MPPT",
+    "pour": "Le panneau donne environ 20 V mais rien ne sort",
+    "plus": "Meilleure charge qu'avant",
+    "moins": "",
+    "budget": "46 à 115 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Étanchéité et boîtier de toit",
+    "pour": "Eau dans le passage",
+    "plus": "",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Panneau débranché ou non, il produit au soleil : couvrez-le avant toute intervention sur les fils.",
+  "astuce": "Assurance : prenez des photos et la date de l'orage, certains contrats couvrent les dégâts électriques.",
+  "voir": [
+   "mesurer-panneau",
+   "h_solaire",
+   "orage-borne",
+   "regulateur-solaire"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/accessori/problema-pannello-solare-che-non-carica/274306",
+    "titre": "Discussion : panneau qui ne charge plus après un orage",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.ecoflow.com/fr/blog/comment-tester-un-panneau-solaire-avec-un-multimetre",
+    "titre": "Tester un panneau solaire au multimètre",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.happyspace.fr/installer-un-panneau-solaire-sur-un-fourgon-ce-quil-faut-savoir-avant/",
+    "titre": "Installer un panneau solaire sur un fourgon : ce qu'il faut savoir",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-pack-complet-solaires-1.html",
+    "titre": "Prix relevés : kits solaires",
     "langue": "fr"
    }
   ],

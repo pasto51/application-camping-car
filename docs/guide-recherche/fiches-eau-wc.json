@@ -943,7 +943,7 @@
     "pour": "Longs séjours sans service",
     "plus": "Plus d'eau de chasse du tout",
     "moins": "Vidage à organiser",
-    "budget": "dès 95 € en portable, 500 à 1 500 € en fixe",
+    "budget": "environ 166 à 225 € en portable, 420 à 1 470 € en fixe",
     "qui": "magasin"
    },
    {
@@ -6542,7 +6542,7 @@
     "pour": "Long séjour, bivouac",
     "plus": "Plus aucun produit ni chasse",
     "moins": "Autre façon de vider",
-    "budget": "environ 500 à 1 500 €",
+    "budget": "environ 420 à 1 470 €",
     "qui": "magasin"
    }
   ],
@@ -7244,7 +7244,7 @@
     "pour": "Van, essai, usage rare",
     "plus": "Léger, sans pose",
     "moins": "2 à 3 jours à deux",
-    "budget": "environ 300 à 500 €",
+    "budget": "environ 166 à 225 €",
     "qui": "soi-même"
    },
    {
@@ -7252,7 +7252,7 @@
     "pour": "Couple, longs voyages",
     "plus": "Environ 2 semaines pour les solides, 3 jours pour l'urine",
     "moins": "Pose et sortie d'air",
-    "budget": "environ 500 à 1 500 €",
+    "budget": "environ 420 à 1 470 €",
     "qui": "atelier"
    },
    {
@@ -7312,8 +7312,8 @@
     "langue": "fr"
    },
    {
-    "url": "https://www.h2r-equipements.com/content/118-guide-toilettes-seches-camping-car-van-amenage",
-    "titre": "Guide des toilettes sèches en camping-car et van",
+    "url": "https://www.mon-camping-car.com/categorie-toilettes-seches.html",
+    "titre": "Toilettes sèches pour camping-car : modèles et prix",
     "langue": "fr"
    }
   ],
@@ -7452,7 +7452,7 @@
     "pour": "Petit budget",
     "plus": "Rien à percer",
     "moins": "Moins de capacité",
-    "budget": "environ 300 à 500 €",
+    "budget": "environ 166 à 225 €",
     "qui": "soi-même"
    },
    {
@@ -7498,6 +7498,11 @@
     "url": "https://www.alpacacamping.de/content/trenntoilette/",
     "titre": "Guide des toilettes à séparation",
     "langue": "de"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-toilettes-seches.html",
+    "titre": "Toilettes sèches pour camping-car : modèles et prix",
+    "langue": "fr"
    }
   ],
   "confiance": "moyenne"
@@ -7632,19 +7637,27 @@
   "etapes": [],
   "solutions": [
    {
-    "nom": "Seau à couvercle et sachets avec poudre absorbante",
+    "nom": "Toilette pliante avec sachets à poudre absorbante",
     "pour": "Dépannage, van",
     "plus": "Peu cher, aucune pose",
     "moins": "Un sachet par usage",
-    "budget": "",
+    "budget": "environ 33 € avec 6 sachets",
     "qui": "soi-même"
    },
    {
-    "nom": "Toilette à sachets soudés",
+    "nom": "Toilette 12 V qui ferme le sachet toute seule",
     "pour": "Confort sans vidange",
-    "plus": "Aucun contact, aucune eau",
-    "moins": "Rouleaux à racheter, modèles à plus de 1 000 €",
-    "budget": "",
+    "plus": "Aucun contact, aucune eau, certaines ont leur batterie",
+    "moins": "Rouleaux et poudre à racheter",
+    "budget": "environ 420 à 680 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Toilette fixe à sachets soudés",
+    "pour": "Usage quotidien",
+    "plus": "Étanche aux odeurs",
+    "moins": "Rouleau à environ 28 €",
+    "budget": "environ 1 100 à 1 330 €",
     "qui": "atelier"
    },
    {
@@ -7673,12 +7686,12 @@
     "langue": "fr"
    },
    {
-    "url": "https://www.promobil.de/ratgeber/trenntoiletten-im-wohnmobil-die-umweltbewusste-alternative-kassetten-klos/",
-    "titre": "Toilettes à séparation en camping-car (promobil)",
-    "langue": "de"
+    "url": "https://www.mon-camping-car.com/categorie-toilettes-seches.html",
+    "titre": "Toilettes sèches pour camping-car : modèles et prix",
+    "langue": "fr"
    }
   ],
-  "confiance": "faible"
+  "confiance": "moyenne"
  },
  {
   "id": "wc-broyeur",
@@ -7855,5 +7868,935 @@
    }
   ],
   "confiance": "élevée"
+ },
+ {
+  "id": "wc-froid",
+  "theme": "wc",
+  "type": "panne",
+  "titre": "Mes toilettes ou ma cassette sont gelées",
+  "mots": [
+   "cassette gelée",
+   "wc gelé",
+   "toilettes par grand froid",
+   "trappe wc bloquée gel",
+   "chasse d'eau gelée",
+   "cassette impossible à sortir hiver",
+   "antigel wc",
+   "électrovanne chasse gel",
+   "Toilettenkassette festgefroren"
+  ],
+  "reponse": "Ne tirez pas et ne forcez pas la trappe : la pièce casse. Chauffez la salle de bain porte ouverte pendant quelques heures, puis videz. Ensuite, videz la cassette plus souvent et ajoutez un antigel prévu pour toilettes.",
+  "verifier": [
+   {
+    "quoi": "Quoi est gelé ?",
+    "comment": "Remuez doucement la cassette : ça clapote ou c'est dur.",
+    "si": "Dur : attendez. Ça clapote mais elle ne sort pas : c'est la glace autour des glissières."
+   },
+   {
+    "quoi": "La chasse marche-t-elle ?",
+    "comment": "Appuyez une seconde.",
+    "si": "Rien ne vient et la pompe force : arrêtez la pompe, l'eau est gelée dans son tuyau."
+   },
+   {
+    "quoi": "La salle de bain est-elle chauffée ?",
+    "comment": "Posez un thermomètre au sol, porte fermée, une heure.",
+    "si": "Moins de 5 °C : laissez la porte ouverte la nuit."
+   }
+  ],
+  "etapes": [
+   "Coupez la pompe.",
+   "Montez le chauffage, ouvrez la porte de la salle de bain.",
+   "Si besoin, dirigez de l'air tiède vers la porte extérieure de la cassette.",
+   "Essayez toutes les demi-heures, sans forcer.",
+   "Videz complètement et rincez avec peu d'eau."
+  ],
+  "solutions": [
+   {
+    "nom": "Salle de bain chauffée, cassette vidée souvent",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Antigel prévu pour toilettes",
+    "pour": "Nuits longues sous 0 °C",
+    "plus": "Se verse dans la cassette",
+    "moins": "À doser selon la température",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Chasse avec un pichet",
+    "pour": "Circuit d'eau vidé",
+    "plus": "Rien à protéger",
+    "moins": "Moins pratique",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Toilettes à séparation",
+    "pour": "Hivers réguliers",
+    "plus": "Ni eau ni cassette pleine d'eau",
+    "moins": "L'urine peut geler dans son bidon",
+    "budget": "environ 166 à 1 470 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ni eau bouillante, ni flamme, ni antigel de moteur. Un produit WC ordinaire ne protège pas du gel.",
+  "astuce": "",
+  "voir": [
+   "eau-empecher-gel",
+   "eau-degeler",
+   "h_wc",
+   "p_cassetterentre",
+   "wc-hivernage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/7-winterpannen-im-wohnmobil-vermeiden-sie-diese-kleinen-fehler/",
+    "titre": "7 pannes d'hiver en camping-car (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/frostschutzmittel-in-der-kassettentoilette-wann-ist-es-sinnvoll/",
+    "titre": "De l'antigel dans la cassette ? (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-toilettes-seches.html",
+    "titre": "Toilettes sèches pour camping-car : modèles et prix",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "wc-hivernage",
+  "theme": "wc",
+  "type": "savoir-faire",
+  "titre": "Comment préparer les toilettes pour l'hiver ou un long arrêt ?",
+  "mots": [
+   "hiverner wc",
+   "hivernage cassette",
+   "toilettes long arrêt",
+   "stocker cassette",
+   "joint wc hiver",
+   "vider la chasse d'eau hiver",
+   "wc remise en route"
+  ],
+  "reponse": "Videz et nettoyez la cassette, lubrifiez le joint, puis laissez la trappe et le bouchon ouverts pour que rien ne colle. N'oubliez pas l'eau de chasse : c'est souvent elle qui gèle.",
+  "verifier": [
+   {
+    "quoi": "Où est l'eau de chasse ?",
+    "comment": "Cherchez un petit bouchon ou un tuyau transparent dans le compartiment de la cassette.",
+    "si": "Présent : c'est la vidange du réservoir de chasse. Absent : la chasse vient du réservoir d'eau propre."
+   },
+   {
+    "quoi": "Reste-t-il de l'eau ?",
+    "comment": "Appuyez sur la chasse, pompe coupée, plusieurs fois.",
+    "si": "Encore de l'eau : recommencez jusqu'à ce que rien ne coule."
+   }
+  ],
+  "etapes": [
+   "Videz et rincez la cassette deux fois.",
+   "Faites agir un nettoyant contre le tartre, puis rincez.",
+   "Videz le réservoir de chasse et appuyez sur le bouton.",
+   "Séchez, lubrifiez le joint au silicone prévu.",
+   "Rangez la cassette trappe et bouchon ouverts, au sec.",
+   "Au printemps : contrôlez le joint avec un verre d'eau, puis remettez produit et eau."
+  ],
+  "solutions": [
+   {
+    "nom": "Entretien fait soi-même",
+    "pour": "Tous",
+    "plus": "Une heure",
+    "moins": "",
+    "budget": "prix des produits",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Joint neuf au printemps",
+    "pour": "Joint de plus de 5 ans",
+    "plus": "Évite la fuite des vacances",
+    "moins": "",
+    "budget": "environ 18 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Portez des gants et aérez.",
+  "astuce": "",
+  "voir": [
+   "winter",
+   "eau-hivernage-circuit",
+   "wc-joints",
+   "wc-tartre",
+   "wc-froid"
+  ],
+  "sources": [
+   {
+    "url": "https://www.h2r-equipements.com/content/32-entretien-wc-chimiques-camping-car",
+    "titre": "Entretien des WC chimiques de camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://blog.ypocamp.fr/les-differents-types-de-toilettes-camping-car-fourgon-van",
+    "titre": "Les types de toilettes et leur entretien",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/joint-de-lame-pour-cassette-thetford-thetford.html",
+    "titre": "Joint à lèvres de cassette",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/hygiene-sanitaer/wasseranlage-im-camper-vor-frost-schuetzen/",
+    "titre": "Protéger le circuit d'eau du gel",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "wc-petit-van",
+  "theme": "wc",
+  "type": "manque",
+  "titre": "Je n'ai pas de toilettes dans mon van : quelles solutions ?",
+  "mots": [
+   "van sans toilettes",
+   "pas de wc dans mon fourgon",
+   "toilette portable",
+   "porta potti",
+   "toilette de camping",
+   "wc pour van",
+   "pipi la nuit en van",
+   "seau toilette",
+   "où aller aux toilettes en van",
+   "toilette pliante"
+  ],
+  "reponse": "Un petit WC portable de 10 à 21 litres tient sous un lit et coûte moins de 250 €. Pour la nuit seulement, une bouteille-urinoir ou une poche qui gélifie suffit. La journée, servez-vous des toilettes publiques.",
+  "verifier": [
+   {
+    "quoi": "De quoi avez-vous vraiment besoin ?",
+    "comment": "Notez pendant un week-end les moments où il a manqué des toilettes.",
+    "si": "Seulement la nuit : urinoir. Aussi le matin : toilette portable."
+   },
+   {
+    "quoi": "Quelle place avez-vous ?",
+    "comment": "Mesurez la hauteur sous le lit ou le siège.",
+    "si": "Moins de 30 cm : modèle pliant ou à sachets."
+   },
+   {
+    "quoi": "Où viderez-vous ?",
+    "comment": "Un WC portable à eau se vide comme une cassette.",
+    "si": "Pas de borne sur votre route : préférez une toilette à séparation."
+   }
+  ],
+  "etapes": [
+   "Repérez les toilettes publiques avant la nuit.",
+   "Rangez le WC debout, fermé et attaché.",
+   "Aérez toujours une fenêtre."
+  ],
+  "solutions": [
+   {
+    "nom": "Toilettes publiques, cafés, campings",
+    "pour": "Tous",
+    "plus": "Gratuit ou presque",
+    "moins": "Pas la nuit",
+    "budget": "gratuit ou un café",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Poches urinoir qui gélifient",
+    "pour": "Embouteillage, nuit",
+    "plus": "Hommes, femmes et enfants",
+    "moins": "Une poche par usage",
+    "budget": "environ 15 € les 12",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Toilette pliante à sachets",
+    "pour": "Peu de place",
+    "plus": "Se range à plat",
+    "moins": "Sachets à racheter",
+    "budget": "environ 33 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "WC portable à eau de 10 à 21 l",
+    "pour": "Usage quotidien",
+    "plus": "Confort proche de la maison",
+    "moins": "Produit et borne",
+    "budget": "environ 89 à 239 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Petite toilette à séparation",
+    "pour": "Bivouac",
+    "plus": "Ni eau ni produit",
+    "moins": "2 à 3 jours à deux",
+    "budget": "environ 166 à 225 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "WC portables : 3,3 à 5 kg à vide"
+  ],
+  "attention": "",
+  "astuce": "Le WC portable aide aussi pour l'homologation « camping-car » de certains aménagements : demandez à votre organisme de contrôle.",
+  "voir": [
+   "wc-seches-choisir",
+   "wc-dehors-loi",
+   "wc-sachets",
+   "eau-sans-douche",
+   "wc-enfants"
+  ],
+  "sources": [
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/08/Thetford_Portable-Toilets_2026_FR_LR.pdf",
+    "titre": "Toilettes portables : catalogue 2026 du fabricant",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.pearl.fr/article-ZX8433.html",
+    "titre": "Urinoirs de voyage mixtes 700 ml",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-toilettes-seches.html",
+    "titre": "Toilettes sèches pour camping-car : modèles et prix",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.novo-monde.com/trelino-toilettes-seches-portables-a-separation/",
+    "titre": "Retour d'expérience : toilettes sèches portables à séparation",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "wc-dehors-loi",
+  "theme": "wc",
+  "type": "admin",
+  "titre": "Faire ses besoins dehors : ai-je le droit, et comment faire proprement ?",
+  "mots": [
+   "faire ses besoins dans la nature",
+   "uriner dehors amende",
+   "besoin pressant",
+   "enterrer papier toilette",
+   "pipi dans la nature",
+   "caca dans la nature",
+   "trou forêt toilettes",
+   "amende pipi"
+  ],
+  "reponse": "En ville et sur une aire, uriner dehors coûte 135 €. En pleine nature, faites-le seulement si aucune toilette n'est proche : loin de l'eau et des chemins, dans un trou de 15 à 20 cm rebouché, et repartez avec le papier.",
+  "verifier": [
+   {
+    "quoi": "Y a-t-il des toilettes proches ?",
+    "comment": "Regardez dans une application d'aires ou de cartes.",
+    "si": "Oui : allez-y, même à dix minutes."
+   },
+   {
+    "quoi": "Êtes-vous loin de l'eau et du passage ?",
+    "comment": "Éloignez-vous des ruisseaux, sentiers et lieux de pique-nique.",
+    "si": "Trop près : marchez encore."
+   },
+   {
+    "quoi": "Est-ce un espace protégé ?",
+    "comment": "Lisez le panneau à l'entrée.",
+    "si": "Utilisez les toilettes de l'accueil ou emportez tout."
+   }
+  ],
+  "etapes": [
+   "Creusez un trou de 15 à 20 cm avec une petite pelle.",
+   "Rebouchez avec la terre et remettez les feuilles.",
+   "Mettez le papier et les lingettes dans un petit sac fermé et emportez-le.",
+   "Nettoyez-vous les mains."
+  ],
+  "solutions": [
+   {
+    "nom": "Toilettes du véhicule ou publiques",
+    "pour": "Toujours si possible",
+    "plus": "Rien dans la nature",
+    "moins": "",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Petite pelle, sacs et gel pour les mains",
+    "pour": "Randonnée",
+    "plus": "Tient dans une poche",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Toilette pliante à sachets",
+    "pour": "Lieux très fréquentés, montagne",
+    "plus": "On emporte tout",
+    "moins": "Sachet à jeter",
+    "budget": "environ 33 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Uriner sur la voie publique : 135 €"
+  ],
+  "attention": "Ne brûlez jamais le papier : c'est une cause d'incendie. Ne videz jamais une cassette ni un bac de toilettes sèches dans la nature.",
+  "astuce": "",
+  "voir": [
+   "wc-petit-van",
+   "wc-seches-vider",
+   "eau-savon-nature",
+   "eau-grises-loi"
+  ],
+  "sources": [
+   {
+    "url": "https://www.ffrandonnee.fr/s-informer/actualites/les-bons-gestes-pour-gerer-les-besoins-naturels-en-randonnee",
+    "titre": "Gérer les besoins naturels en randonnée (FFRandonnée)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.ffrandonnee.fr/besoin-pressant-en-randonnee-les-bons-reflexes-pour-ne-pas-laisser-de-traces",
+    "titre": "Besoin pressant : ne pas laisser de traces (FFRandonnée)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.connexionfrance.com/practical/are-people-fined-for-public-urination-in-france/785585",
+    "titre": "Uriner en public : l'amende en France",
+    "langue": "en"
+   },
+   {
+    "url": "https://lareole.fr/shared-files/7358",
+    "titre": "Article R634-2 du Code pénal, document d'une mairie",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "wc-enfants",
+  "theme": "wc",
+  "type": "vie",
+  "titre": "Les enfants et les toilettes du camping-car : pot, couches, pipi au lit, peur",
+  "mots": [
+   "pot de voyage",
+   "enfant toilettes camping-car",
+   "couches camping-car",
+   "pipi au lit",
+   "enfant a peur des toilettes",
+   "apprentissage propreté voyage",
+   "réducteur wc",
+   "enfant urgence pipi route"
+  ],
+  "reponse": "Un réducteur-pot pliant et une petite poubelle fermée règlent presque tout. Les couches et les lingettes vont dans la poubelle, jamais dans la cassette. En roulant, on s'arrête : pas d'enfant détaché pour aller aux toilettes.",
+  "verifier": [
+   {
+    "quoi": "L'enfant est-il bien assis ?",
+    "comment": "Ses pieds doivent toucher quelque chose et la lunette ne doit pas bouger.",
+    "si": "Pieds dans le vide : mettez un marchepied stable."
+   },
+   {
+    "quoi": "Sait-il utiliser la trappe ?",
+    "comment": "Montrez-lui une fois à vide : ouvrir, fermer, un seul appui.",
+    "si": "Il laisse la trappe ouverte : un adulte passe derrière lui."
+   }
+  ],
+  "etapes": [
+   "Prévoyez une pause toutes les deux heures.",
+   "Faites aller aux toilettes avant chaque départ et avant la nuit.",
+   "Gardez une alèse et un rechange de literie à portée de main.",
+   "Jetez les couches dans un sac fermé, chaque jour."
+  ],
+  "solutions": [
+   {
+    "nom": "Pot de voyage qui se change en réducteur",
+    "pour": "Tout-petits",
+    "plus": "Deux usages, se plie",
+    "moins": "Sac à changer",
+    "budget": "environ 19 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Poches urinoir mixtes",
+    "pour": "Embouteillage",
+    "plus": "Gélifient en quelques instants",
+    "moins": "Une par usage",
+    "budget": "environ 15 € les 12",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Alèse imperméable",
+    "pour": "Pipi au lit",
+    "plus": "Protège le matelas, long à sécher à bord",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "En route, chacun reste attaché : la ceinture est obligatoire à chaque place équipée.",
+  "astuce": "Une petite lumière dans la salle de bain évite les accidents de nuit.",
+  "voir": [
+   "wc-rouler",
+   "wc-malade",
+   "wc-papier",
+   "wc-petit-van"
+  ],
+  "sources": [
+   {
+    "url": "https://www.rueducommerce.fr/p/m25129309255.html",
+    "titre": "Pot de voyage et réducteur 2 en 1",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.pearl.fr/article-ZX8433.html",
+    "titre": "Urinoirs de voyage mixtes 700 ml",
+    "langue": "fr"
+   },
+   {
+    "url": "https://content.preventionbtp.fr/pdf/droit_de_la_prevention/article-r412-1-du-code-de-la-route.pdf",
+    "titre": "Article R412-1 du Code de la route : la ceinture",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-papier-wc-1.html",
+    "titre": "Papier WC pour camping-car : guide et prix",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "wc-malade",
+  "theme": "wc",
+  "type": "vie",
+  "titre": "Quelqu'un a la gastro à bord : comment gérer les toilettes et l'eau ?",
+  "mots": [
+   "gastro en camping-car",
+   "diarrhée voyage",
+   "malade dans le camping-car",
+   "vomissements à bord",
+   "tourista",
+   "contagion camping-car",
+   "turista toilettes",
+   "désinfecter toilettes gastro"
+  ],
+  "reponse": "Lavage des mains au savon, une personne qui nettoie, et boire souvent par petites gorgées. Videz la cassette chaque jour et installez-vous près de vraies toilettes, dans un camping, le temps que ça passe.",
+  "verifier": [
+   {
+    "quoi": "Y a-t-il un signe grave ?",
+    "comment": "Regardez : sang, forte fièvre, bouche sèche, plus d'urine, grande fatigue, douleur forte.",
+    "si": "Un seul de ces signes : médecin ou 15 (112 en Europe). Bébé ou personne âgée : appelez tôt."
+   },
+   {
+    "quoi": "L'eau du réservoir est-elle en cause ?",
+    "comment": "Demandez-vous si plusieurs malades ont bu la même eau.",
+    "si": "Doute : eau en bouteille pour tous et réservoir à désinfecter."
+   }
+  ],
+  "etapes": [
+   "Le malade a sa serviette, son verre et, si possible, son lit.",
+   "Mains au savon après chaque passage et avant chaque repas.",
+   "Nettoyez cuvette, chasse, poignées et robinet plusieurs fois par jour.",
+   "Ouvrez la fenêtre et fermez l'abattant avant la chasse.",
+   "Buvez par petites quantités ; une solution de réhydratation s'achète en pharmacie.",
+   "Videz la cassette avec des gants, puis mettez le linge sale dans un sac fermé et lavez-le chaud."
+  ],
+  "solutions": [
+   {
+    "nom": "Emplacement de camping quelques jours",
+    "pour": "Tous",
+    "plus": "Eau, douches et toilettes à volonté",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Solution de réhydratation en sachets",
+    "pour": "Enfants, personnes âgées, diarrhée forte",
+    "plus": "À avoir dans la trousse",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Désinfectant de surfaces adapté aux virus",
+    "pour": "Toilettes et poignées",
+    "plus": "Coupe la contagion",
+    "moins": "Respecter le temps de pose",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Cette fiche ne remplace pas un avis médical. Ne mélangez pas un désinfectant avec le produit de la cassette.",
+  "astuce": "",
+  "voir": [
+   "wc-hygiene-vidange",
+   "eau-desinfecter-reservoir",
+   "eau-trouver-etranger",
+   "wc-seches-odeur"
+  ],
+  "sources": [
+   {
+    "url": "https://www.santepubliquefrance.fr/gastro-enterites-aigues/la-maladie",
+    "titre": "Gastro-entérites aiguës (Santé publique France)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://sante.fr/gastro-enterite?parent=1281894",
+    "titre": "Gastro-entérite : soigner et éviter la contagion (Santé.fr)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.vidal.fr/sante/voyage/pendant-voyage/desinfecter-eau.html",
+    "titre": "Désinfecter l'eau de boisson (Vidal)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "wc-medicaments",
+  "theme": "wc",
+  "type": "vie",
+  "titre": "Je prends un traitement (chimiothérapie, laxatif, diurétique) : que faut-il changer aux toilettes du bord ?",
+  "mots": [
+   "chimiothérapie toilettes camping-car",
+   "chimio cassette",
+   "médicaments urine",
+   "diurétique camping-car",
+   "laxatif voyage",
+   "incontinence camping-car",
+   "malade cancer voyager",
+   "traitement et toilettes sèches"
+  ],
+  "reponse": "Pour une chimiothérapie, les urines et les selles gardent des traces du produit pendant plusieurs jours : une seule personne, avec des gants, vide la cassette, et chacun s'assoit et ferme l'abattant. Demandez la durée exacte à votre équipe de soins avant de partir.",
+  "verifier": [
+   {
+    "quoi": "Votre traitement est-il concerné ?",
+    "comment": "Posez la question à l'infirmière ou au pharmacien : « Mes urines sont-elles à risque, et combien de jours ? ».",
+    "si": "Oui : suivez les gestes ci-dessous pendant tout ce temps."
+   },
+   {
+    "quoi": "Allez-vous plus souvent aux toilettes ?",
+    "comment": "Comptez vos passages d'une journée à la maison.",
+    "si": "Diurétique ou laxatif : prévoyez une vidange deux fois plus fréquente."
+   }
+  ],
+  "etapes": [
+   "Assis pour uriner, abattant fermé, chasse tirée deux fois.",
+   "Gants jetables pour vider et nettoyer.",
+   "Mains lavées au savon après chaque passage.",
+   "Pas d'eau de Javel sur ces urines.",
+   "Enfants et femmes enceintes ne vident pas et ne nettoient pas.",
+   "Utilisez de préférence des toilettes reliées à l'égout, au camping."
+  ],
+  "solutions": [
+   {
+    "nom": "Camping avec sanitaires",
+    "pour": "Jours qui suivent le traitement",
+    "plus": "Rien à manipuler",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Deuxième cassette",
+    "pour": "Diurétique, incontinence",
+    "plus": "Plus de marge",
+    "moins": "",
+    "budget": "environ 126 € en kit",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Urinoir de nuit à fermeture",
+    "pour": "Levers fréquents la nuit",
+    "plus": "Moins de chutes",
+    "moins": "À vider le matin",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Durée donnée par les Hôpitaux de Genève : 72 heures. D'autres traitements demandent plus : demandez"
+  ],
+  "attention": "N'arrêtez jamais un traitement à cause des toilettes : parlez-en à votre médecin. Évitez les toilettes sèches et le compost pendant une chimiothérapie.",
+  "astuce": "",
+  "voir": [
+   "wc-hygiene-vidange",
+   "wc-deuxieme-cassette",
+   "wc-malade"
+  ],
+  "sources": [
+   {
+    "url": "https://www.hug.ch/departement-doncologie/precautions-prendre-avec-urines",
+    "titre": "Précautions à prendre avec les urines (Hôpitaux de Genève)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.chumontreal.qc.ca/sites/default/files/2020-02/146-3-precautions-a-prendre-pendant-vos-traitements-contre-le-cancer_0.pdf",
+    "titre": "Précautions pendant les traitements contre le cancer (CHUM)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "wc-bidet",
+  "theme": "wc",
+  "type": "manque",
+  "titre": "Je voudrais me laver aux toilettes : bidet ou douchette dans un camping-car",
+  "mots": [
+   "bidet camping-car",
+   "douchette wc",
+   "shattaf",
+   "hygiène intime",
+   "douchette intime portable",
+   "se laver après les toilettes",
+   "moins de papier toilette",
+   "bidé portátil"
+  ],
+  "reponse": "Une bouteille-douchette de 500 ml, remplie d'eau tiède, fait le travail pour moins de 10 €. Elle évite aussi une bonne partie du papier dans la cassette.",
+  "verifier": [
+   {
+    "quoi": "Votre pommeau atteint-il la cuvette ?",
+    "comment": "Tirez le flexible de la douche ou du lavabo.",
+    "si": "Oui : essayez-le avant d'acheter quoi que ce soit."
+   },
+   {
+    "quoi": "Combien d'eau en plus ?",
+    "comment": "Une bouteille = un demi-litre.",
+    "si": "Comptez-la dans la cassette : elle se remplira un peu plus vite."
+   }
+  ],
+  "etapes": [
+   "Remplissez avec de l'eau potable tiède.",
+   "Videz et séchez la bouteille chaque soir.",
+   "Rangez-la à part, bien fermée."
+  ],
+  "solutions": [
+   {
+    "nom": "Douchette du lavabo ou de la douche",
+    "pour": "Salle de bain compacte",
+    "plus": "Déjà à bord",
+    "moins": "Éclaboussures",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Bouteille-douchette de 500 ml",
+    "pour": "Tous",
+    "plus": "Se glisse dans un sac",
+    "moins": "À remplir à chaque fois",
+    "budget": "environ 8 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Douchette fixe à côté des toilettes",
+    "pour": "Usage quotidien",
+    "plus": "Confort",
+    "moins": "Point d'eau et raccord en plus",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Avec des toilettes à séparation, visez seulement vers l'avant : l'eau dans les solides fait sentir.",
+  "astuce": "",
+  "voir": [
+   "wc-papier",
+   "p_douchette",
+   "eau-sans-douche"
+  ],
+  "sources": [
+   {
+    "url": "https://www.pearl.fr/article/AX1418/douchette-intime-bidet-500-ml",
+    "titre": "Douchette intime portable 500 ml",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.alpacacamping.de/content/trenntoilette/",
+    "titre": "Guide des toilettes à séparation",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "wc-rouler",
+  "theme": "wc",
+  "type": "admin",
+  "titre": "Peut-on aller aux toilettes pendant que le camping-car roule ?",
+  "mots": [
+   "toilettes en roulant",
+   "aller aux wc en roulant",
+   "se lever en roulant camping-car",
+   "passager toilettes route",
+   "ceinture camping-car toilettes",
+   "trappe wc ouverte en roulant"
+  ],
+  "reponse": "Non : chaque passager doit rester assis et attaché tant que le véhicule roule. Et la trappe des toilettes doit rester fermée, sinon le contenu passe dans la cuvette au premier virage.",
+  "verifier": [
+   {
+    "quoi": "La trappe est-elle fermée ?",
+    "comment": "Regardez-la avant chaque départ, cuvette vide.",
+    "si": "Il reste de l'eau dans la cuvette : elle ira sur le sol."
+   },
+   {
+    "quoi": "La cassette est-elle pleine ?",
+    "comment": "Voyant rouge.",
+    "si": "Videz avant de rouler longtemps : c'est lourd et ça remue."
+   }
+  ],
+  "etapes": [
+   "Pause toutes les deux heures.",
+   "Toilettes avant le départ pour tout le monde.",
+   "Trappe fermée, cuvette vide, abattant baissé."
+  ],
+  "solutions": [
+   {
+    "nom": "Pause sur une aire",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Poche urinoir pour les bouchons",
+    "pour": "Véhicule arrêté dans un embouteillage",
+    "plus": "Dépanne assis",
+    "moins": "",
+    "budget": "environ 15 € les 12",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Sans ceinture, l'amende est de 135 € et un simple freinage suffit à blesser quelqu'un.",
+  "astuce": "",
+  "voir": [
+   "wc-enfants",
+   "wc-premiere-fois",
+   "wc-petit-van"
+  ],
+  "sources": [
+   {
+    "url": "https://content.preventionbtp.fr/pdf/droit_de_la_prevention/article-r412-1-du-code-de-la-route.pdf",
+    "titre": "Article R412-1 du Code de la route : la ceinture",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.pearl.fr/article-ZX8433.html",
+    "titre": "Urinoirs de voyage mixtes 700 ml",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "wc-renover",
+  "theme": "wc",
+  "type": "projet",
+  "titre": "Mes toilettes sont vieilles, bougent ou grincent : réparer, rénover ou remplacer ?",
+  "mots": [
+   "wc qui bouge",
+   "toilette grince",
+   "rénover toilettes camping-car",
+   "remplacer wc cassette",
+   "lunette wc cassée",
+   "kit rénovation wc",
+   "cuvette qui tourne plus",
+   "changer les toilettes"
+  ],
+  "reponse": "Commencez par les vis : un socle desserré se resserre en atelier avant que l'eau ne passe dessous. Si la cuvette est saine, un kit avec lunette, abattant et cassette neufs coûte environ 126 € et suffit souvent.",
+  "verifier": [
+   {
+    "quoi": "Est-ce la lunette ou toute la cuvette ?",
+    "comment": "Posez une main sur la cuvette et poussez doucement.",
+    "si": "Seule la lunette bouge : ses fixations ou un kit neuf. Toute la cuvette bouge : arrêtez de vous en servir et passez à l'atelier."
+   },
+   {
+    "quoi": "Y a-t-il de l'eau au pied ?",
+    "comment": "Essuyez, puis repassez un papier sec après une chasse.",
+    "si": "Mouillé : joint ou fissure, à réparer vite."
+   },
+   {
+    "quoi": "Le plancher est-il mou ?",
+    "comment": "Appuyez autour avec le pouce.",
+    "si": "Mou : l'eau est entrée dans le bois, atelier sans attendre."
+   }
+  ],
+  "etapes": [
+   "Notez le modèle exact, écrit dans le compartiment de la cassette.",
+   "Comparez le prix du kit et celui de toilettes neuves.",
+   "Demandez si vos pièces existent encore."
+  ],
+  "solutions": [
+   {
+    "nom": "Fixations resserrées ou remplacées",
+    "pour": "Cuvette saine qui bouge",
+    "plus": "Peu coûteux",
+    "moins": "Accès sous le socle",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Kit lunette, abattant et cassette",
+    "pour": "Usure, odeur, jaunissement",
+    "plus": "Se pose sans outil spécial",
+    "moins": "Modèle exact",
+    "budget": "environ 126 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Toilettes neuves",
+    "pour": "Cuvette fendue, pièces introuvables",
+    "plus": "Repart pour des années",
+    "moins": "Pose et étanchéité",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Passage à des toilettes à séparation",
+    "pour": "Changement d'usage",
+    "plus": "Autonomie",
+    "moins": "",
+    "budget": "environ 1 000 à 1 800 € posé",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "h_wc",
+   "wc-jauni",
+   "wc-seches-installer",
+   "wc-joints"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/wc-sanitaire/wc-chimique-a-cassettes-et-sog/cassette-wc-thetford-c250-c260-4787.html",
+    "titre": "Kit de rénovation avec cassette à roulettes",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/27514-entretien-de-votre-camping-car-les-incontournables-produits-thetford/",
+    "titre": "Produits pour réservoirs d'eaux usées",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/ratgeber/trenntoiletten-im-wohnmobil-die-umweltbewusste-alternative-kassetten-klos/",
+    "titre": "Toilettes à séparation en camping-car (promobil)",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
  }
 ]
