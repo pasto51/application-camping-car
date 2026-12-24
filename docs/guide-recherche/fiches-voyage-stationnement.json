@@ -8422,7 +8422,7 @@
    },
    {
     "nom": "Thermomètre avec alerte sur le téléphone",
-    "pour": "Chien seul une heure",
+    "pour": "Courte absence, par temps frais",
     "plus": "Prévient si la chaleur monte",
     "moins": "Il faut du réseau",
     "budget": "50 à 150 €",
@@ -8743,7 +8743,7 @@
    "Vers la côte est de l’Amérique du Nord : 10 à 14 jours de mer",
    "Halifax, au Canada, est le port le plus utilisé par les camping-cars"
   ],
-  "attention": "Gardez votre assurance française active : la résilier peut faire perdre l’immatriculation dans certains pays et complique le retour. Demandez une mise en veille.",
+  "attention": "Ne résiliez pas votre assurance française sans en parler à l’assureur : demandez une mise en veille, et la reprise le jour du retour.",
   "astuce": "",
   "voir": [
    "voyage-un-an",
@@ -9038,6 +9038,612 @@
    {
     "url": "https://www.ecologie.gouv.fr/peage-flux-libre",
     "titre": "Ministère de la Transition écologique — Péage à flux libre",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "peche-voyage",
+  "theme": "voyage",
+  "type": "projet",
+  "titre": "Partir à la pêche avec son camping-car",
+  "mots": [
+   "pêche",
+   "carte de pêche",
+   "étang",
+   "rivière",
+   "carpe",
+   "dormir au bord de l’eau",
+   "carte interfédérale",
+   "pêche en mer",
+   "pêche de nuit",
+   "garde-pêche"
+  ],
+  "reponse": "Prenez une carte de pêche valable dans presque toute la France plutôt qu’une carte locale, puis dormez à côté du plan d’eau, pas sur la berge : la carte donne le droit de pêcher, jamais celui de stationner.",
+  "verifier": [
+   {
+    "quoi": "La carte",
+    "comment": "Votre carte couvre-t-elle le département où vous êtes ?",
+    "si": "Non : carte interfédérale, ou carte à la journée ou à la semaine."
+   },
+   {
+    "quoi": "Le lieu",
+    "comment": "Eau publique ou étang privé ?",
+    "si": "Privé : c’est le propriétaire qui fixe le prix et la règle."
+   },
+   {
+    "quoi": "La nuit",
+    "comment": "Panneau, arrêté, barrière au bord de l’eau ?",
+    "si": "Demandez à l’association de pêche locale où garer un camping-car."
+   }
+  ],
+  "etapes": [
+   "Lisez les dates d’ouverture : elles changent selon le poisson et le département.",
+   "Pêche de nuit : autorisée seulement dans certains secteurs, renseignez-vous avant.",
+   "Sol mou au bord de l’eau : restez sur le dur.",
+   "Rangez cannes et appâts dehors, dans un coffre fermé et aéré.",
+   "À l’étranger, une autre licence est presque toujours demandée."
+  ],
+  "solutions": [
+   {
+    "nom": "Carte valable dans plusieurs départements",
+    "pour": "Plus d’une région par an",
+    "plus": "Simple",
+    "moins": "Prix",
+    "budget": "114 € en 2026",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Carte à la journée ou à la semaine",
+    "pour": "Vacances",
+    "plus": "Peu chère",
+    "moins": "À reprendre à chaque fois",
+    "budget": "Selon la formule",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Étang privé avec emplacements",
+    "pour": "Carpe, famille",
+    "plus": "On dort sur place, légalement",
+    "moins": "Règlement propre",
+    "budget": "Selon le lieu",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Les cartes 2027 sont en vente depuis le 16 décembre 2026"
+  ],
+  "attention": "Ligne électrique au-dessus de l’eau : une canne en carbone conduit le courant. Changez de place.",
+  "astuce": "",
+  "voir": [
+   "enlise",
+   "plat-et-calme",
+   "bord-de-mer-stationner",
+   "terrain-prive"
+  ],
+  "sources": [
+   {
+    "url": "https://www.peche.com/article/50821/cartes-de-peche-2026-disponible-a-partir-du-17-decembre-2025",
+    "titre": "Peche.com — Cartes de pêche 2026 (17/12/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.peche.com/article/53235/carte-de-peche-2027-ouverture-des-ventes-des-le-16-decembre",
+    "titre": "Peche.com — Cartes de pêche 2027 (16/12/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "festival",
+  "theme": "voyage",
+  "type": "projet",
+  "titre": "Aller à un festival en camping-car",
+  "mots": [
+   "festival",
+   "concert",
+   "parking camping-car festival",
+   "gaz interdit festival",
+   "vieilles charrues",
+   "hellfest",
+   "fête",
+   "fest-noz",
+   "dormir festival",
+   "barbecue interdit"
+  ],
+  "reponse": "Lisez le règlement du parking AVANT d’acheter le billet : souvent, il faut une entrée payante par personne, parfois une place réservée pour le véhicule. Et les bouteilles de gaz ou les réchauds peuvent être interdits.",
+  "verifier": [
+   {
+    "quoi": "La place",
+    "comment": "Comprise, à réserver, ou premier arrivé ?",
+    "si": "Premier arrivé : venez dès l’ouverture."
+   },
+   {
+    "quoi": "Le gaz",
+    "comment": "Le règlement interdit-il les bouteilles ?",
+    "si": "Demandez par écrit ce qu’il en est des bouteilles fixes du véhicule."
+   },
+   {
+    "quoi": "Les mineurs",
+    "comment": "Papiers demandés ?",
+    "si": "Pièce d’identité et autorisation des parents."
+   }
+  ],
+  "etapes": [
+   "Arrivez réservoir plein, cassette et eaux grises vides : pas de services sur place, ou une longue file.",
+   "Prévoyez trois jours sans prise.",
+   "Garez-vous dans le sens du départ, loin des allées et des générateurs.",
+   "Ne laissez rien dehors la nuit.",
+   "Le lendemain, dormez avant de reprendre la route : alcool et fatigue."
+  ],
+  "solutions": [
+   {
+    "nom": "Parking officiel des camping-cars",
+    "pour": "Sur place",
+    "plus": "À pied, surveillé",
+    "moins": "Bruit, rangs serrés",
+    "budget": "Selon le festival",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Camping à 10 km et navette ou vélo",
+    "pour": "Familles, sommeil léger",
+    "plus": "Calme, douche",
+    "moins": "Retour tardif",
+    "budget": "Prix du camping",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Exemple de règlement 2026 : billet obligatoire, placement par ordre d’arrivée, aucune réservation, ouverture du jeudi 14 h au lundi 12 h"
+  ],
+  "attention": "Jamais de barbecue ni de réchaud sous un store ou entre deux véhicules serrés.",
+  "astuce": "",
+  "voir": [
+   "combien-de-jours",
+   "dormir-bruit",
+   "complet-ete",
+   "savoir-vivre"
+  ],
+  "sources": [
+   {
+    "url": "https://papillonsdenuit.com/wp-content/uploads/2026/04/REGLEMENT-INTERIEUR-–-PARKING-CAMPING-CAR-ET-VEHICULES-AMENAGES-P2N.pdf",
+    "titre": "Un festival français — Règlement du parking camping-cars (2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "tour-de-france-sport",
+  "theme": "voyage",
+  "type": "projet",
+  "titre": "Voir le Tour de France, un rallye ou un match depuis son camping-car",
+  "mots": [
+   "tour de france",
+   "étape de montagne",
+   "col fermé",
+   "caravane du tour",
+   "rallye",
+   "24 heures du mans",
+   "match",
+   "marathon",
+   "bord de route",
+   "événement sportif",
+   "dormir au col"
+  ],
+  "reponse": "Au bord d’une route de montagne, on s’installe deux ou trois jours avant, et seulement là où le département l’autorise. Les routes ferment souvent la veille : une fois en place, vous n’en bougez plus.",
+  "verifier": [
+   {
+    "quoi": "Le plan officiel",
+    "comment": "Cherchez « stationnement » et le nom de l’étape sur le site du département.",
+    "si": "Parking désigné : allez-y. Bas-côté interdit : on vous fera partir."
+   },
+   {
+    "quoi": "La fermeture",
+    "comment": "Jour et heure de fermeture de la route, dans CHAQUE sens.",
+    "si": "Trop tard : garez-vous en bas et montez à pied ou à vélo."
+   },
+   {
+    "quoi": "Votre autonomie",
+    "comment": "Eau, nourriture, cassette, courant pour trois jours ?",
+    "si": "Pas de service en haut : tout faire avant de monter."
+   }
+  ],
+  "etapes": [
+   "Montez de jour, plein fait.",
+   "Calez-vous à plat, roues vers le talus, sans déborder sur la route.",
+   "Vêtements chauds : il gèle parfois la nuit en altitude.",
+   "Gardez enfants et chien loin de la chaussée au passage de la caravane.",
+   "Repartez le soir tard ou le lendemain : la descente est bouchée.",
+   "Emportez vos déchets."
+  ],
+  "solutions": [
+   {
+    "nom": "Étape de plaine",
+    "pour": "Première fois",
+    "plus": "Accès facile, on arrive le matin",
+    "moins": "Passage très rapide",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Col mythique",
+    "pour": "Ambiance",
+    "plus": "Coureurs lents, fête",
+    "moins": "Trois jours sur place",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Camping dans la vallée",
+    "pour": "Famille",
+    "plus": "Services, repos",
+    "moins": "À réserver des mois avant",
+    "budget": "Prix du camping",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Exemple 2026, étape de Gavarnie : parking ouvert le lundi matin pour une arrivée le jeudi",
+   "2027 : départ à Édimbourg, en Écosse"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "alpes-ete",
+   "montagne-stationner",
+   "ecosse-voyage",
+   "eau-tenir-longtemps"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/wikicampers-sur-le-tour-de-france/",
+    "titre": "Wikicampers — Le Tour de France 2027 en camping-car (26/10/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.hautespyrenees.fr/wp-content/uploads/2026/06/TOUR-DE-FRANCE_GAVARNIE_2026_FR-2.pdf",
+    "titre": "Département des Hautes-Pyrénées — Tour de France 2026, accès et stationnement",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "laisser-vehicule-etranger",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Laisser le camping-car quelques semaines et rentrer en avion",
+  "mots": [
+   "laisser le camping-car à l’étranger",
+   "rentrer en avion",
+   "parking aéroport camping-car",
+   "croisière",
+   "gardiennage maroc",
+   "gardiennage espagne",
+   "véhicule sur passeport",
+   "parking longue durée"
+  ],
+  "reponse": "Dans l’Union européenne, oui, dans un gardiennage ou un parking gardé. Au Maroc et dans les pays où le véhicule est inscrit à votre nom à la frontière, non : pas sans un papier de la douane, sinon on peut vous empêcher de partir.",
+  "verifier": [
+   {
+    "quoi": "Le pays",
+    "comment": "Le véhicule a-t-il été enregistré à l’entrée ?",
+    "si": "Oui : passez à la douane AVANT d’acheter le billet d’avion."
+   },
+   {
+    "quoi": "La durée",
+    "comment": "Combien de temps le véhicule peut-il rester ?",
+    "si": "Dépassée : amende, taxes, parfois saisie."
+   },
+   {
+    "quoi": "L’assurance",
+    "comment": "Couvert à l’arrêt, à l’étranger, sans vous ?",
+    "si": "Demandez une réponse écrite."
+   },
+   {
+    "quoi": "La hauteur",
+    "comment": "Le parking accepte-t-il plus de 2 m ?",
+    "si": "Beaucoup de parkings d’aéroport, non : réservez un parking extérieur."
+   }
+  ],
+  "etapes": [
+   "Fermez le gaz, videz l’eau, la cassette et le frigo, laissez celui-ci entrouvert.",
+   "Coupez la batterie cellule, sauf si une alarme en a besoin.",
+   "Rien de visible, rideaux ouverts sur une cabine vide.",
+   "Photos datées et reçu du gardien.",
+   "Emportez papiers du véhicule et les deux jeux de clés, sauf si le gardien en exige un."
+  ],
+  "solutions": [
+   {
+    "nom": "Gardiennage près de l’aéroport",
+    "pour": "2 semaines à 6 mois",
+    "plus": "Surveillé",
+    "moins": "Réserver tôt",
+    "budget": "Exemples lus au Maroc : 3 à 4 € par jour",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Camping qui garde les véhicules",
+    "pour": "Tous",
+    "plus": "Gardien sur place",
+    "moins": "Pas toujours couvert",
+    "budget": "Selon le camping",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Le ministère français avertit : au Maroc, vous ne pouvez pas repartir sans le véhicule. Les récits de voyageurs parlent d’un document de douane à obtenir avec l’attestation du gardien : faites-le confirmer sur place.",
+  "astuce": "",
+  "voir": [
+   "maroc",
+   "gardiennage",
+   "maroc-desert",
+   "retour-voyage",
+   "p_stockage"
+  ],
+  "sources": [
+   {
+    "url": "https://diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-entree-sejour",
+    "titre": "France Diplomatie — Maroc, entrée et séjour",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/rimessaggio-in-marocco/272683",
+    "titre": "CamperOnLine — Laisser son camping-car au Maroc : retours d’expérience",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/laisser-son-vehicule-a-l-etranger/287673",
+    "titre": "Forum Routard — Laisser son véhicule à l’étranger",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/crociera-da-copenaghen/273276",
+    "titre": "CamperOnLine — Où laisser le camping-car pendant une croisière (03/2026)",
+    "langue": "it"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "barriere-bloquee",
+  "theme": "stationnement",
+  "type": "panne",
+  "titre": "Je suis coincé derrière la barrière d’une aire",
+  "mots": [
+   "barrière bloquée",
+   "aire automatique",
+   "carte refusée",
+   "ticket perdu",
+   "borne en panne",
+   "je ne peux pas sortir",
+   "code oublié",
+   "lecteur de plaque",
+   "barrière qui ne s’ouvre pas"
+  ],
+  "reponse": "Appelez le numéro affiché sur la borne : l’assistance peut presque toujours ouvrir à distance. Ne forcez pas et ne suivez pas un autre véhicule : la barrière se referme sur votre toit.",
+  "verifier": [
+   {
+    "quoi": "Le solde",
+    "comment": "Compte ou carte du réseau vide, séjour dépassé ?",
+    "si": "Rechargez à la borne ou sur l’appli, la barrière s’ouvre ensuite."
+   },
+   {
+    "quoi": "La carte bancaire",
+    "comment": "Refusée ?",
+    "si": "Essayez une autre carte, ou payez par l’appli du réseau."
+   },
+   {
+    "quoi": "Le véhicule",
+    "comment": "Avancez-vous assez près du lecteur ?",
+    "si": "Reculez de deux mètres et revenez lentement, plaque propre."
+   }
+  ],
+  "etapes": [
+   "Photographiez le ticket ou le code dès l’entrée.",
+   "Gardez toujours 20 à 30 € d’avance sur le compte du réseau.",
+   "Notez le numéro d’assistance dans votre téléphone.",
+   "Sans réponse : mairie, puis police municipale. Notez l’heure de vos appels pour vous faire rembourser."
+  ],
+  "solutions": [
+   {
+    "nom": "Deuxième carte bancaire",
+    "pour": "Tous",
+    "plus": "Dépanne partout",
+    "moins": "—",
+    "budget": "0 à quelques euros",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Une urgence médicale derrière une barrière : appelez le 15 ou le 112 et dites que la barrière est fermée.",
+  "astuce": "",
+  "voir": [
+   "aires-types",
+   "borne-services",
+   "applis-stationnement"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/camping-car-park/120434",
+    "titre": "Forum Routard — Aires à barrière : retours d’expérience",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/le-reseau-des-aires-de-camping-car-park",
+    "titre": "Wikicampers — Le réseau Camping-Car Park (26/10/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "ferry-annule",
+  "theme": "voyage",
+  "type": "admin",
+  "titre": "Mon ferry est annulé ou en retard : à quoi ai-je droit ?",
+  "mots": [
+   "ferry annulé",
+   "bateau en retard",
+   "grève ferry",
+   "mer agitée",
+   "remboursement ferry",
+   "indemnisation bateau",
+   "nuit au port",
+   "tempête traversée"
+  ],
+  "reponse": "Annulation : vous choisissez entre un autre départ sans supplément et le remboursement. Retard à l’arrivée : 25 à 50 % du prix du billet selon la durée, sauf tempête. Demandez-le par écrit.",
+  "verifier": [
+   {
+    "quoi": "Le trajet",
+    "comment": "Départ de l’Union européenne, ou arrivée dans l’Union avec une compagnie européenne ?",
+    "si": "Oui : ces droits s’appliquent."
+   },
+   {
+    "quoi": "La cause",
+    "comment": "Météo dangereuse ou événement impossible à éviter ?",
+    "si": "Pas d’indemnité, mais le choix entre autre départ et remboursement reste."
+   },
+   {
+    "quoi": "Vos frais",
+    "comment": "Repas, nuit, carburant, péage ?",
+    "si": "Gardez tous les tickets : ils servent à négocier."
+   }
+  ],
+  "etapes": [
+   "Restez joignable : l’alerte arrive par SMS ou courriel.",
+   "Demandez au guichet un papier qui dit la cause et l’heure.",
+   "Lisez avant de signer une offre : bon d’achat ou argent ?",
+   "Écrivez à la compagnie dans les deux mois, avec billets et tickets.",
+   "Sans réponse : médiateur ou organisme de contrôle du pays."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Traversée de 4 h ou moins : 25 % dès 1 h de retard, 50 % dès 2 h",
+   "De 4 à 8 h : 25 % dès 2 h, 50 % dès 4 h",
+   "De 8 à 24 h : 25 % dès 3 h, 50 % dès 6 h"
+  ],
+  "attention": "",
+  "astuce": "Gardez toujours un jour de marge avant la reprise du travail ou un autre ferry.",
+  "voir": [
+   "ferry-reserver",
+   "urgence-etranger",
+   "ferry-animaux"
+  ],
+  "sources": [
+   {
+    "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/ship/index_fr.htm",
+    "titre": "Union européenne — Droits des passagers en bateau",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camperonline.it/forum/viaggiare/viaggi-in-italia/rimborso-gnv/266970",
+    "titre": "CamperOnLine — Ferry annulé : obtenir ses frais (2024)",
+    "langue": "it"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "langues-panne",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "En panne à l’étranger sans parler la langue : comment se faire comprendre ?",
+  "mots": [
+   "langue",
+   "traduire panne",
+   "phrases utiles",
+   "anglais panne",
+   "allemand garage",
+   "espagnol mécanicien",
+   "je ne parle pas",
+   "traduction garage",
+   "dépannage étranger",
+   "arabe phrases",
+   "lexique"
+  ],
+  "reponse": "Appelez d’abord votre assistance : elle parle français et règle le garage à votre place. Sur place, montrez : une photo du voyant, le doigt sur la pièce, et une phrase écrite dans le tableau « 40 phrases » du guide.",
+  "verifier": [
+   {
+    "quoi": "Le voyant ou le bruit",
+    "comment": "Filmez-le.",
+    "si": "Une vidéo vaut mieux qu’une explication, dans toutes les langues."
+   },
+   {
+    "quoi": "La traduction hors ligne",
+    "comment": "Langue téléchargée dans le téléphone ?",
+    "si": "À faire avant de partir : la panne arrive sans réseau."
+   },
+   {
+    "quoi": "Le devis",
+    "comment": "Prix écrit AVANT les travaux ?",
+    "si": "Écrivez « ? € » sur un papier et tendez-le."
+   }
+  ],
+  "etapes": [
+   "Dites la marque du CHÂSSIS (celle du moteur), pas celle du camping-car.",
+   "Montrez la carte grise : le garage y lit tout.",
+   "Faites écrire la pièce, le prix et le jour.",
+   "Gardez la pièce changée et la facture : la garantie peut jouer en Europe.",
+   "Demandez dans un camping : quelqu’un parle souvent votre langue."
+  ],
+  "solutions": [
+   {
+    "nom": "Votre assistance",
+    "pour": "Toute panne",
+    "plus": "En français, jour et nuit",
+    "moins": "Selon le contrat",
+    "budget": "Comprise ou en option",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Appli de traduction avec langues téléchargées",
+    "pour": "Partout",
+    "plus": "Gratuite, lit les panneaux",
+    "moins": "Erreurs sur les mots techniques",
+    "budget": "0 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "112 : urgence dans toute l’Union européenne, souvent avec un interprète ou en anglais"
+  ],
+  "attention": "",
+  "astuce": "Mot magique : « panne » se comprend en allemand (Panne) et ressemble au néerlandais (pech, panne).",
+  "voir": [
+   "urgence-etranger",
+   "panne-etranger",
+   "assistance",
+   "preparer-grand-voyage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.greenflag.com/driving-in-europe/driving-advice/helpful-phrases-if-you-ve-broken-down-abroad",
+    "titre": "Green Flag — Mots utiles en cas de panne (anglais, français, allemand, italien)",
+    "langue": "en"
+   },
+   {
+    "url": "https://fr.wikivoyage.org/wiki/Guide_linguistique_allemand",
+    "titre": "Wikivoyage — Guide linguistique allemand",
+    "langue": "fr"
+   },
+   {
+    "url": "https://fr.wikivoyage.org/wiki/Guide_linguistique_espagnol",
+    "titre": "Wikivoyage — Guide linguistique espagnol",
+    "langue": "fr"
+   },
+   {
+    "url": "https://nlsnorwegian.no/?p=3263",
+    "titre": "École de norvégien — Phrases pour la route",
+    "langue": "en"
+   },
+   {
+    "url": "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/indexamp_fr.htm",
+    "titre": "Union européenne — Le 112, numéro d’urgence",
     "langue": "fr"
    }
   ],

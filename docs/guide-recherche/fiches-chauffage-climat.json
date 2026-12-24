@@ -370,6 +370,7 @@
   "voir": [
    "gaz-combien-hiver",
    "couper-chauffage-absence",
+   "secher-linge",
    "stationner-gel",
    "neige-toit",
    "cheminee-neige",
@@ -5688,7 +5689,7 @@
     "nom": "Petit ventilateur 12 V ou à batterie orientable",
     "pour": "Tous",
     "plus": "Près du lit, très peu de courant",
-    "moins": "Inutile au-dessus de 35 à 40 °C",
+    "moins": "Inutile au-dessus de 40 °C",
     "budget": "environ 19 à 80 €",
     "qui": "magasin"
    },
@@ -6381,23 +6382,33 @@
    "ventilateur brasse de l'air chaud",
    "ventilateur canicule",
    "air chaud ventilateur",
-   "ventilateur 35 degrés"
+   "ventilateur 35 degrés",
+   "bien utiliser un ventilateur"
   ],
-  "reponse": "Vers 35 °C, il souffle de l'air plus chaud que votre peau. Au-dessus de 40 °C, l'Organisation mondiale de la santé demande de l'arrêter : il vous réchauffe. En dessous, il soulage vraiment, surtout peau humide.",
+  "reponse": "Au-dessus de 40 °C, l'Organisation mondiale de la santé demande de l'arrêter : il vous réchauffe. En dessous, il soulage vraiment, surtout peau mouillée, mais il ne refroidit pas la cellule. Il ne sert donc à rien quand personne n'est devant.",
   "verifier": [
    {
     "quoi": "La température là où vous êtes",
     "comment": "Thermomètre à l'ombre, à hauteur du lit.",
-    "si": "Sous 35 °C : allumez. 35 à 40 °C : seulement en vous mouillant la peau et en buvant. Au-dessus de 40 °C : éteignez et partez vers un lieu frais."
+    "si": "Moins de 40 °C : allumez, mouillez-vous la peau, buvez. Plus de 40 °C : éteignez et partez vers un lieu frais."
+   },
+   {
+    "quoi": "La direction",
+    "comment": "Vers le corps, pas vers le visage.",
+    "si": "Dans le visage, il assèche le nez et la gorge."
    }
   ],
-  "etapes": [],
+  "etapes": [
+   "Très tôt le matin : tournez-le vers l'extérieur, devant une baie ouverte. Il sort l'air chaud et l'air frais rentre ailleurs.",
+   "La journée : dirigez-le vers vous, peau mouillée au brumisateur.",
+   "Éteignez-le quand vous sortez : il ne baisse pas la température."
+  ],
   "solutions": [
    {
     "nom": "Ventilateur et brumisateur d'eau",
-    "pour": "Moins de 35 à 40 °C",
+    "pour": "Moins de 40 °C",
     "plus": "Très peu de courant",
-    "moins": "Eau et linge à surveiller",
+    "moins": "",
     "budget": "environ 19 à 80 €",
     "qui": "magasin"
    },
@@ -6412,7 +6423,7 @@
    {
     "nom": "Climatisation",
     "pour": "Place branchée",
-    "plus": "",
+    "plus": "Refroidit vraiment",
     "moins": "",
     "budget": "environ 1 600 à 3 150 €, hors pose",
     "qui": "atelier"
@@ -6436,8 +6447,8 @@
     "langue": "ar"
    },
    {
-    "url": "https://www.futura-sciences.com/planete/questions-reponses/canicule-partir-temperature-precise-ventilateur-devient-il-totalement-inutile-et-meme-dangereux-chez-vous-25815/",
-    "titre": "Canicule : quand le ventilateur devient inutile",
+    "url": "https://www.vivre-avec-la-chaleur.fr/logement/comment-bien-utiliser-un-ventilateur/",
+    "titre": "Comment bien utiliser un ventilateur (Santé publique France)",
     "langue": "fr"
    },
    {

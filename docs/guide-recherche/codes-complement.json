@@ -578,5 +578,779 @@
   "safety": "",
   "product": "Chaînes à neige à la taille de vos pneus, pour les régions froides",
   "source": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf#page=183"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande NE274 (symboles et mots sur l’afficheur)",
+  "models": "NE274, avec boîtier de fusibles NE185 ou NE196",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "- - -",
+  "aliases": [
+   "trois tirets",
+   "NE274 trois tirets",
+   "niveau réservoir tirets"
+  ],
+  "meaning": "Le tableau n’arrive pas à lire le niveau d’un réservoir : la sonde est mal branchée.",
+  "steps": [
+   "Appuyez plusieurs fois sur la touche des réservoirs : S1 est l’eau propre, R1 et R2 les eaux usées. Repérez celui qui montre les tirets.",
+   "Votre véhicule n’a qu’un réservoir d’eaux usées ? Des tirets sur R2 sont sans importance : il est en option.",
+   "En attendant, surveillez ce réservoir à l’œil ou en comptant les pleins."
+  ],
+  "workshop": "L’atelier contrôle la sonde du réservoir et ses fils.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://img1.wsimg.com/blobby/go/a5fc2b43-43c1-4c3d-9790-c974688b5f44/downloads/1350.274.03%20-%20NE274%20manual.pdf?ver=1618941333480#page=4"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande NE274 (symboles et mots sur l’afficheur)",
+  "models": "NE274, avec boîtier de fusibles NE185 ou NE196",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Un seul tiret (température)",
+  "aliases": [
+   "NE274 tiret température",
+   "température tiret"
+  ],
+  "meaning": "La sonde de température est en panne ou débranchée.",
+  "steps": [
+   "Un appui montre la température intérieure (IN), un deuxième la température extérieure (OUT, si votre véhicule a cette sonde). Notez laquelle montre le tiret.",
+   "Le reste du tableau marche normalement : rien d’urgent."
+  ],
+  "workshop": "L’atelier remplace la sonde de température.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://img1.wsimg.com/blobby/go/a5fc2b43-43c1-4c3d-9790-c974688b5f44/downloads/1350.274.03%20-%20NE274%20manual.pdf?ver=1618941333480#page=4"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande à écran PC210 (symboles et bips)",
+  "models": "PC210, PC210-ST",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Batterie cellule clignote, 1 bip",
+  "aliases": [
+   "PC210 B2 clignote 1 bip",
+   "réserve batterie cellule"
+  ],
+  "meaning": "La batterie de la cellule est descendue à 11,5 V : elle est presque vide.",
+  "steps": [
+   "Éteignez ce qui n’est pas utile.",
+   "Rechargez : borne 230 V, route ou soleil.",
+   "L’alarme s’arrête toute seule au-dessus de 12,5 V."
+  ],
+  "workshop": "L’atelier teste la batterie si elle se vide vite.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://camperhappy.co.uk/wp-content/uploads/2021/12/000550_04_PC210-ST.pdf#page=35"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande à écran PC210 (symboles et bips)",
+  "models": "PC210, PC210-ST",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Batterie cellule clignote, 2 bips",
+  "aliases": [
+   "PC210 B2 clignote 2 bips",
+   "batterie cellule déchargée"
+  ],
+  "meaning": "La batterie de la cellule est à plat : 10,5 V.",
+  "steps": [
+   "Éteignez tout de suite les appareils 12 V : à 10 V, le tableau coupera pompe, lumières et chauffage.",
+   "Rechargez sans attendre : borne 230 V, route ou soleil. Une batterie laissée vide s’abîme."
+  ],
+  "workshop": "L’atelier teste la batterie si elle ne remonte pas.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://camperhappy.co.uk/wp-content/uploads/2021/12/000550_04_PC210-ST.pdf#page=35"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande à écran PC210 (symboles et bips)",
+  "models": "PC210, PC210-ST",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole de tension minimale",
+  "aliases": [
+   "PC210 coupure 12 V",
+   "protection batterie PC210"
+  ],
+  "meaning": "La batterie est tombée à 10 V : le tableau a coupé la pompe, les lumières, la lumière extérieure et le chauffage pour la protéger.",
+  "steps": [
+   "Le frigo et le marchepied restent alimentés : éteignez le frigo s’il est sur 12 V.",
+   "Besoin de lumière ? Un appui sur le bouton général rend le 12 V pendant une minute.",
+   "Rechargez : tout revient seul au-dessus de 13,5 V.",
+   "Sous 9,5 V, le tableau s’éteint complètement : c’est normal, il se rallumera batterie rechargée."
+  ],
+  "workshop": "L’atelier teste la batterie et la charge si la coupure revient souvent.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://camperhappy.co.uk/wp-content/uploads/2021/12/000550_04_PC210-ST.pdf#page=35"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande à écran PC210 (symboles et bips)",
+  "models": "PC210, PC210-ST",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole batterie moteur clignote",
+  "aliases": [
+   "PC210 B1 clignote",
+   "batterie moteur déchargée"
+  ],
+  "meaning": "La batterie du moteur est passée sous 12 V : elle se décharge.",
+  "steps": [
+   "Éteignez les feux, la radio et l’allume-cigare de la cabine.",
+   "Rechargez-la : roulez au moins une heure, ou branchez la borne 230 V si votre véhicule recharge aussi la batterie moteur.",
+   "L’alarme s’arrête au-dessus de 12,5 V."
+  ],
+  "workshop": "L’atelier teste la batterie du moteur et cherche ce qui la vide.",
+  "safety": "",
+  "product": "Chargeur de maintien pour la batterie du moteur",
+  "rdv": "energie",
+  "source": "https://camperhappy.co.uk/wp-content/uploads/2021/12/000550_04_PC210-ST.pdf#page=35"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande à écran PC210 (symboles et bips)",
+  "models": "PC210, PC210-ST",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole eau propre clignote",
+  "aliases": [
+   "PC210 réservoir vide",
+   "eau propre 10 %"
+  ],
+  "meaning": "Il reste moins de 10 % d’eau propre. Le bip ne sonne que moteur arrêté.",
+  "steps": [
+   "Coupez la pompe pour qu’elle ne tourne pas à vide.",
+   "Faites le plein : l’alarme s’arrête au-dessus de 20 %.",
+   "Pendant le plein, l’écran « remplissage » bipe à 75 %, 85 % puis 95 % : appuyez plus de 4 secondes sur le bouton des réservoirs pour l’ouvrir."
+  ],
+  "workshop": "L’atelier contrôle la sonde si l’alarme reste, réservoir plein.",
+  "safety": "",
+  "product": "Tuyau alimentaire de remplissage",
+  "rdv": "energie",
+  "source": "https://camperhappy.co.uk/wp-content/uploads/2021/12/000550_04_PC210-ST.pdf#page=35"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande à écran PC210 (symboles et bips)",
+  "models": "PC210, PC210-ST",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole eaux usées clignote",
+  "aliases": [
+   "PC210 eaux usées plein",
+   "réservoir gris plein"
+  ],
+  "meaning": "Le réservoir d’eaux usées est plein. Le bip ne sonne que moteur arrêté.",
+  "steps": [
+   "Arrêtez d’envoyer de l’eau dans l’évier et la douche.",
+   "Videz le réservoir à une aire de vidange.",
+   "Si l’alarme reste une fois vidé, la sonde est sale : utilisez un produit nettoyant pour réservoir d’eaux usées."
+  ],
+  "workshop": "L’atelier contrôle ou remplace la sonde.",
+  "safety": "",
+  "product": "Nettoyant pour réservoir d’eaux usées",
+  "rdv": "energie",
+  "source": "https://camperhappy.co.uk/wp-content/uploads/2021/12/000550_04_PC210-ST.pdf#page=35"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (voyants et code)",
+  "models": "XTRA-N G3 10 A à 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "E001",
+  "aliases": [
+   "E 001",
+   "EPEVER E001",
+   "court-circuit sortie"
+  ],
+  "meaning": "Court-circuit sur la sortie des appareils (LOAD) du régulateur : elle est coupée.",
+  "steps": [
+   "Débranchez les appareils reliés à la sortie LOAD du régulateur.",
+   "Éteignez puis rallumez le régulateur, ou attendez une nuit complète : le code s’efface.",
+   "Rebranchez les appareils un par un : celui qui fait revenir le code est en cause."
+  ],
+  "workshop": "L’atelier cherche le fil abîmé si le code revient appareils débranchés.",
+  "safety": "",
+  "product": "Fusibles 12 V de rechange",
+  "rdv": "energie",
+  "source": "https://ecoprodukt.sk/api-eshop/v1/file?query=media%2F1254368%2Fxtra-n-g3-ble-manual-en-v1-6.pdf#page=47"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (voyants et code)",
+  "models": "XTRA-N G3 10 A à 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "E002",
+  "aliases": [
+   "E 002",
+   "EPEVER E002",
+   "surcharge sortie"
+  ],
+  "meaning": "Trop d’appareils branchés sur la sortie LOAD du régulateur : elle s’est coupée.",
+  "steps": [
+   "Débranchez une partie des appareils de cette sortie.",
+   "Éteignez puis rallumez le régulateur, ou attendez une nuit complète.",
+   "Un convertisseur 230 V ne se branche jamais sur cette sortie, mais sur la batterie."
+  ],
+  "workshop": "L’atelier déplace les gros appareils vers le boîtier de fusibles.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://ecoprodukt.sk/api-eshop/v1/file?query=media%2F1254368%2Fxtra-n-g3-ble-manual-en-v1-6.pdf#page=47"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (voyants et code)",
+  "models": "XTRA-N G3 10 A à 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Voyant batterie vert clignote vite",
+  "aliases": [
+   "BATT vert rapide",
+   "surtension batterie EPEVER"
+  ],
+  "meaning": "La tension de la batterie est trop haute : le régulateur se protège.",
+  "steps": [
+   "Débranchez l’arrivée des panneaux solaires (ou couvrez-les).",
+   "Mesurez la batterie au multimètre, sur 20 V continu : au-dessus de 15 V, quelque chose charge trop fort.",
+   "Coupez aussi le chargeur 230 V et voyez si la tension redescend."
+  ],
+  "workshop": "L’atelier cherche quel chargeur monte trop haut.",
+  "safety": "",
+  "product": "Multimètre",
+  "rdv": "energie",
+  "source": "https://ecoprodukt.sk/api-eshop/v1/file?query=media%2F1254368%2Fxtra-n-g3-ble-manual-en-v1-6.pdf#page=46"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (voyants et code)",
+  "models": "XTRA-N G3 10 A à 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Voyant batterie rouge fixe",
+  "aliases": [
+   "BATT rouge fixe",
+   "batterie trop déchargée EPEVER"
+  ],
+  "meaning": "La batterie est trop déchargée : la sortie des appareils est coupée.",
+  "steps": [
+   "Éteignez les appareils et rechargez : soleil, borne 230 V ou route.",
+   "La sortie revient toute seule quand la batterie est remontée."
+  ],
+  "workshop": "L’atelier teste la batterie si elle ne tient plus la charge.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://ecoprodukt.sk/api-eshop/v1/file?query=media%2F1254368%2Fxtra-n-g3-ble-manual-en-v1-6.pdf#page=46"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (voyants et code)",
+  "models": "XTRA-N G3 10 A à 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Voyant batterie rouge clignote",
+  "aliases": [
+   "BATT rouge lent",
+   "batterie trop chaude EPEVER"
+  ],
+  "meaning": "La batterie est trop chaude ; pour une batterie lithium, elle peut aussi être trop froide pour charger.",
+  "steps": [
+   "Trop chaud : aérez le coffre de la batterie. Le régulateur repart seul sous 55 °C.",
+   "Lithium et grand froid : chauffez la cellule, la charge reprendra quand la batterie sera remontée en température.",
+   "Regardez si la sonde de température est bien contre la batterie."
+  ],
+  "workshop": "L’atelier contrôle la batterie et la sonde.",
+  "safety": "",
+  "product": "Sonde de température pour régulateur solaire",
+  "rdv": "energie",
+  "source": "https://ecoprodukt.sk/api-eshop/v1/file?query=media%2F1254368%2Fxtra-n-g3-ble-manual-en-v1-6.pdf#page=47"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (voyants et code)",
+  "models": "XTRA-N G3 10 A à 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Tous les voyants clignotent vite",
+  "aliases": [
+   "PV et BATT clignotent",
+   "erreur tension système",
+   "EPEVER trop chaud"
+  ],
+  "meaning": "Le régulateur est trop chaud, ou il s’est trompé de tension de batterie (12 V ou 24 V).",
+  "steps": [
+   "Touchez le dessous du boîtier : s’il est brûlant, dégagez l’air autour et attendez. Il s’arrête à 85 °C et repart sous 75 °C.",
+   "S’il est froid, vérifiez dans les réglages que la tension est bien sur 12 V.",
+   "Mesurez la batterie : une batterie 12 V très vide peut tromper le régulateur. Rechargez-la d’abord avec le chargeur 230 V."
+  ],
+  "workshop": "L’atelier règle le régulateur et contrôle la batterie.",
+  "safety": "",
+  "product": "Multimètre",
+  "rdv": "energie",
+  "source": "https://ecoprodukt.sk/api-eshop/v1/file?query=media%2F1254368%2Fxtra-n-g3-ble-manual-en-v1-6.pdf#page=47"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (voyants et code)",
+  "models": "XTRA-N G3 10 A à 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Voyant solaire vert clignote vite",
+  "aliases": [
+   "PV vert rapide",
+   "surtension panneaux"
+  ],
+  "meaning": "La tension qui arrive des panneaux est trop haute pour le régulateur.",
+  "steps": [
+   "Coupez l’arrivée des panneaux (interrupteur ou fusible solaire s’il y en a un).",
+   "Vous avez ajouté un panneau ? Il est sans doute branché en série alors que le régulateur ne le supporte pas."
+  ],
+  "workshop": "L’atelier revoit le branchement des panneaux ou pose un régulateur adapté.",
+  "safety": "",
+  "product": "Régulateur solaire adapté à la puissance de vos panneaux",
+  "rdv": "energie",
+  "source": "https://ecoprodukt.sk/api-eshop/v1/file?query=media%2F1254368%2Fxtra-n-g3-ble-manual-en-v1-6.pdf#page=19"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (voyants et code)",
+  "models": "XTRA-N G3 10 A à 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Voyant solaire éteint en plein jour",
+  "aliases": [
+   "PV éteint",
+   "panneau ne charge pas"
+  ],
+  "meaning": "Le régulateur ne voit pas les panneaux : pas assez de lumière, ou fil débranché.",
+  "steps": [
+   "Vérifiez qu’aucune ombre, feuille ou neige ne couvre les panneaux.",
+   "Nettoyez les panneaux avec un produit adapté.",
+   "Regardez si un fil est sorti des bornes « PV » et si le fusible solaire est bon."
+  ],
+  "workshop": "L’atelier contrôle les connecteurs du toit et les panneaux.",
+  "safety": "",
+  "product": "Nettoyant pour panneaux solaires",
+  "rdv": "energie",
+  "source": "https://ecoprodukt.sk/api-eshop/v1/file?query=media%2F1254368%2Fxtra-n-g3-ble-manual-en-v1-6.pdf#page=46"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (voyants et code)",
+  "models": "XTRA-N G3 10 A à 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Écran éteint",
+  "aliases": [
+   "EPEVER écran noir",
+   "régulateur ne s’allume pas"
+  ],
+  "meaning": "La batterie est tombée sous 8 V : le régulateur ne peut plus s’allumer.",
+  "steps": [
+   "Mesurez la batterie au multimètre, sur 20 V continu.",
+   "Regardez le fusible entre la batterie et le régulateur.",
+   "Rechargez la batterie avec un chargeur 230 V : le soleil seul ne suffira pas à réveiller le régulateur."
+  ],
+  "workshop": "L’atelier teste la batterie : une batterie tombée si bas est souvent abîmée.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://ecoprodukt.sk/api-eshop/v1/file?query=media%2F1254368%2Fxtra-n-g3-ble-manual-en-v1-6.pdf#page=46"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (voyants et code)",
+  "models": "XTRA-N G3 10 A à 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Voyant batterie orange fixe",
+  "aliases": [
+   "BATT orange"
+  ],
+  "meaning": "La batterie est basse, mais pas encore vide.",
+  "steps": [
+   "Éteignez ce qui n’est pas utile.",
+   "Rechargez dès que possible : soleil, borne ou route."
+  ],
+  "workshop": "L’atelier teste la batterie si le voyant revient chaque soir.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://ecoprodukt.sk/api-eshop/v1/file?query=media%2F1254368%2Fxtra-n-g3-ble-manual-en-v1-6.pdf#page=19"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (voyants)",
+  "models": "Tracer-AN 50 A à 100 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Voyant de panne rouge fixe",
+  "aliases": [
+   "Tracer AN rouge fixe",
+   "batterie vide Tracer"
+  ],
+  "meaning": "La batterie est trop déchargée. L’écran montre une batterie vide qui clignote.",
+  "steps": [
+   "Éteignez les appareils et rechargez : soleil, borne 230 V ou route.",
+   "Le voyant s’éteint tout seul quand la batterie est remontée."
+  ],
+  "workshop": "L’atelier teste la batterie si elle ne tient plus.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://files.gwl.eu/inc/_doc/attach/StoItem/7080/Manual_XTRA6415AN_V2.2.EN.pdf#page=22"
+ },
+ {
+  "brand": "EPEVER",
+  "appliance": "Régulateur solaire MPPT avec écran (voyants)",
+  "models": "Tracer-AN 50 A à 100 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Voyant de panne rouge clignote",
+  "aliases": [
+   "Tracer AN rouge clignotant",
+   "fault clignote"
+  ],
+  "meaning": "Le régulateur se protège : batterie trop chargée, batterie ou régulateur trop chaud, ou mauvaise tension de système.",
+  "steps": [
+   "Batterie pleine à l’écran : coupez l’arrivée des panneaux et mesurez la tension de la batterie.",
+   "Voyant de charge vert qui clignote lentement en même temps : le régulateur est trop chaud, dégagez l’air autour.",
+   "Voyant de charge qui clignote vite en même temps : la tension réglée (12 V ou 24 V) ne correspond pas à la batterie.",
+   "Voyant de charge normal : aérez la batterie, elle est sans doute trop chaude."
+  ],
+  "workshop": "L’atelier règle le régulateur et contrôle la batterie.",
+  "safety": "",
+  "product": "Multimètre",
+  "rdv": "energie",
+  "source": "https://files.gwl.eu/inc/_doc/attach/StoItem/7080/Manual_XTRA6415AN_V2.2.EN.pdf#page=22"
+ },
+ {
+  "brand": "Votronic",
+  "appliance": "Chargeur de batterie 230 V à 3 sorties (voyants du boîtier)",
+  "models": "Pb 1240, 1250, 1260 SMT 3B",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Voyant Main Charging clignote",
+  "aliases": [
+   "Main Charging jaune clignote",
+   "Votronic 1260 jaune"
+  ],
+  "meaning": "Réglage lithium : la sonde de température de la batterie manque ou est débranchée. Sinon, un autre chargeur monte trop haut (plus de 15,5 V).",
+  "steps": [
+   "Batterie lithium : regardez si la petite sonde est bien fixée sur la batterie et branchée au chargeur.",
+   "Autre batterie : coupez les panneaux solaires et les autres chargeurs ; le voyant redevient normal quand la tension redescend."
+  ],
+  "workshop": "L’atelier pose la sonde ou cherche la surtension.",
+  "safety": "230 V : n’ouvrez jamais le boîtier du chargeur.",
+  "product": "Sonde de température pour chargeur de batterie",
+  "rdv": "energie",
+  "source": "https://ereliable.de/wp-content/uploads/2021/07/PB-1260-SMT-3B.pdf#page=12"
+ },
+ {
+  "brand": "Votronic",
+  "appliance": "Chargeur de batterie 230 V à 3 sorties (voyants du boîtier)",
+  "models": "Pb 1240, 1250, 1260 SMT 3B",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Voyant Battery A ou B clignote",
+  "aliases": [
+   "Battery A clignote",
+   "Battery B clignote"
+  ],
+  "meaning": "La batterie de cette sortie est trop chaude (plus de 50 °C) : le chargeur réduit sa puissance.",
+  "steps": [
+   "Aérez le coffre de la batterie et éloignez ce qui chauffe.",
+   "La charge normale revient toute seule quand la batterie refroidit.",
+   "Une batterie qui chauffe à chaque charge est souvent en fin de vie."
+  ],
+  "workshop": "L’atelier teste la batterie.",
+  "safety": "230 V : n’ouvrez jamais le boîtier du chargeur.",
+  "product": "Batterie cellule neuve du même type, si le test est mauvais",
+  "rdv": "energie",
+  "source": "https://ereliable.de/wp-content/uploads/2021/07/PB-1260-SMT-3B.pdf#page=12"
+ },
+ {
+  "brand": "Votronic",
+  "appliance": "Chargeur de batterie 230 V à 3 sorties (voyants du boîtier)",
+  "models": "Pb 1240, 1250, 1260 SMT 3B",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Voyant Battery A s’éteint brièvement",
+  "aliases": [
+   "Battery A éclipse",
+   "lithium froid Votronic"
+  ],
+  "meaning": "Batterie lithium sous 0 °C : le chargeur réduit le courant pour ne pas l’abîmer. Ce n’est pas une panne.",
+  "steps": [
+   "Laissez branché : la charge sera seulement plus longue.",
+   "Chauffez la cellule pour que la batterie remonte en température."
+  ],
+  "workshop": "Aucun passage à l’atelier nécessaire.",
+  "safety": "230 V : n’ouvrez jamais le boîtier du chargeur.",
+  "product": "Batterie lithium avec chauffage intégré, si vous partez souvent en hiver",
+  "rdv": "energie",
+  "source": "https://ereliable.de/wp-content/uploads/2021/07/PB-1260-SMT-3B.pdf#page=12"
+ },
+ {
+  "brand": "Votronic",
+  "appliance": "Chargeur de batterie 230 V à 3 sorties (voyants du boîtier)",
+  "models": "Pb 1240, 1250, 1260 SMT 3B",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Voyant Power clignote",
+  "aliases": [
+   "Power rouge clignote",
+   "sécurité chargeur 10 h"
+  ],
+  "meaning": "Le chargeur s’est arrêté : la charge a duré plus de 10 heures sans finir, ou l’appareil est trop chaud.",
+  "steps": [
+   "Éteignez les appareils 12 V qui consomment pendant la charge.",
+   "Dégagez l’air autour du chargeur et laissez-le refroidir.",
+   "Débranchez la prise 230 V quelques instants, puis rebranchez.",
+   "S’il recommence, la batterie est sans doute fatiguée."
+  ],
+  "workshop": "L’atelier teste la batterie et le chargeur.",
+  "safety": "230 V : n’ouvrez jamais le boîtier du chargeur.",
+  "product": "Batterie cellule neuve, si le test est mauvais",
+  "rdv": "energie",
+  "source": "https://ereliable.de/wp-content/uploads/2021/07/PB-1260-SMT-3B.pdf#page=12"
+ },
+ {
+  "brand": "Votronic",
+  "appliance": "Chargeur de batterie 230 V à 3 sorties (voyants du boîtier)",
+  "models": "Pb 1240, 1250, 1260 SMT 3B",
+  "kind": "energie",
+  "eq": [
+   "charg"
+  ],
+  "code": "Full et Main Charging en alternance",
+  "aliases": [
+   "Battery Full et Main Charging alternent",
+   "repos lithium"
+  ],
+  "meaning": "Mode repos pour batterie lithium : le chargeur la garde entre 50 et 80 % pendant que le véhicule dort. Ce n’est pas une panne.",
+  "steps": [
+   "Avant de partir, revenez à la charge normale : appuyez plus de 4 secondes sur la touche « Silent Run ».",
+   "Débrancher la prise ne suffit pas à quitter ce mode."
+  ],
+  "workshop": "Aucun passage à l’atelier nécessaire.",
+  "safety": "230 V : n’ouvrez jamais le boîtier du chargeur.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://ereliable.de/wp-content/uploads/2021/07/PB-1260-SMT-3B.pdf#page=12"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Booster de charge avec régulateur solaire intégré (voyants du boîtier)",
+  "models": "DCC30S, DCC50S (RBC30D1S, RBC50D1S)",
+  "kind": "energie",
+  "eq": [
+   "b2b",
+   "mppt"
+  ],
+  "code": "Voyant batterie rouge fixe",
+  "aliases": [
+   "DCC50S rouge fixe",
+   "BAT rouge"
+  ],
+  "meaning": "La batterie de la cellule est basse.",
+  "steps": [
+   "Éteignez les appareils 12 V.",
+   "Rechargez : roulez, mettez les panneaux au soleil ou branchez la borne."
+  ],
+  "workshop": "L’atelier teste la batterie si elle retombe vite.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.opuscamper.com.au/pdfs/manuals/renogy-dc-dc-charger.pdf#page=47"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Booster de charge avec régulateur solaire intégré (voyants du boîtier)",
+  "models": "DCC30S, DCC50S (RBC30D1S, RBC50D1S)",
+  "kind": "energie",
+  "eq": [
+   "b2b",
+   "mppt"
+  ],
+  "code": "Voyant batterie rouge clignote lentement",
+  "aliases": [
+   "DCC50S rouge lent",
+   "batterie trop déchargée"
+  ],
+  "meaning": "La batterie de la cellule est complètement déchargée, ou un fusible est coupé entre elle et le booster.",
+  "steps": [
+   "Éteignez tous les appareils 12 V.",
+   "Regardez les fusibles entre le booster et la batterie, et les cosses de la batterie.",
+   "Rechargez sans attendre."
+  ],
+  "workshop": "L’atelier contrôle les fils et teste la batterie.",
+  "safety": "",
+  "product": "Fusibles 12 V de rechange",
+  "rdv": "energie",
+  "source": "https://www.opuscamper.com.au/pdfs/manuals/renogy-dc-dc-charger.pdf#page=47"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Booster de charge avec régulateur solaire intégré (voyants du boîtier)",
+  "models": "DCC30S, DCC50S (RBC30D1S, RBC50D1S)",
+  "kind": "energie",
+  "eq": [
+   "b2b",
+   "mppt"
+  ],
+  "code": "Voyant batterie rouge clignote vite",
+  "aliases": [
+   "DCC50S rouge rapide",
+   "surtension surchauffe"
+  ],
+  "meaning": "La batterie de la cellule est trop chaude, ou sa tension est trop haute.",
+  "steps": [
+   "Coupez les appareils et les autres chargeurs.",
+   "Aérez le coffre et laissez refroidir la batterie.",
+   "Mesurez la batterie au multimètre, sur 20 V continu : elle doit être autour de 12 à 14 V."
+  ],
+  "workshop": "L’atelier contrôle le réglage du type de batterie et la batterie.",
+  "safety": "",
+  "product": "Multimètre",
+  "rdv": "energie",
+  "source": "https://www.opuscamper.com.au/pdfs/manuals/renogy-dc-dc-charger.pdf#page=47"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Booster de charge avec régulateur solaire intégré (voyants du boîtier)",
+  "models": "DCC30S, DCC50S (RBC30D1S, RBC50D1S)",
+  "kind": "energie",
+  "eq": [
+   "b2b",
+   "mppt"
+  ],
+  "code": "Voyant alternateur éteint en roulant",
+  "aliases": [
+   "ALT éteint",
+   "booster ne charge pas en roulant"
+  ],
+  "meaning": "Le booster ne reçoit pas le courant de l’alternateur, ou pas le signal « moteur en marche ».",
+  "steps": [
+   "Vérifiez que le moteur tourne depuis quelques minutes.",
+   "Regardez le gros fusible près de la batterie du moteur et celui près du booster.",
+   "Tension à l’entrée du booster, moteur tournant : au moins 13,2 V, ou 12 V sur un véhicule récent (Euro 6)."
+  ],
+  "workshop": "L’atelier contrôle le fil de contact moteur et les gros câbles.",
+  "safety": "",
+  "product": "Fusibles 12 V de rechange",
+  "rdv": "energie",
+  "source": "https://www.opuscamper.com.au/pdfs/manuals/renogy-dc-dc-charger.pdf#page=47"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Booster de charge avec régulateur solaire intégré (voyants du boîtier)",
+  "models": "DCC30S, DCC50S (RBC30D1S, RBC50D1S)",
+  "kind": "energie",
+  "eq": [
+   "b2b",
+   "mppt"
+  ],
+  "code": "Voyant alternateur clignote lentement",
+  "aliases": [
+   "ALT clignote lent"
+  ],
+  "meaning": "Le soleil recharge la batterie du moteur. C’est normal.",
+  "steps": [
+   "Rien à faire : la batterie de la cellule est servie, le surplus va au moteur."
+  ],
+  "workshop": "Aucun passage à l’atelier nécessaire.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.opuscamper.com.au/pdfs/manuals/renogy-dc-dc-charger.pdf#page=45"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Booster de charge avec régulateur solaire intégré (voyants du boîtier)",
+  "models": "DCC30S, DCC50S (RBC30D1S, RBC50D1S)",
+  "kind": "energie",
+  "eq": [
+   "b2b",
+   "mppt"
+  ],
+  "code": "Voyant solaire éteint en plein jour",
+  "aliases": [
+   "PV éteint Renogy",
+   "panneau ne charge pas DCC50S"
+  ],
+  "meaning": "Le booster ne voit pas les panneaux solaires.",
+  "steps": [
+   "Vérifiez qu’aucune ombre, feuille ou saleté ne couvre les panneaux.",
+   "Regardez le fusible ou l’interrupteur solaire.",
+   "En plein soleil, les panneaux doivent donner plus de 15 V à l’entrée."
+  ],
+  "workshop": "L’atelier contrôle les connecteurs du toit et les panneaux.",
+  "safety": "",
+  "product": "Nettoyant pour panneaux solaires",
+  "rdv": "energie",
+  "source": "https://www.opuscamper.com.au/pdfs/manuals/renogy-dc-dc-charger.pdf#page=47"
  }
 ]

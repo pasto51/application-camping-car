@@ -8499,8 +8499,8 @@
    },
    {
     "quoi": "Une prise à bord",
-    "comment": "Demandez à la compagnie.",
-    "si": "Quelques lignes en proposent : réservez."
+    "comment": "Demandez à la compagnie si elle existe.",
+    "si": "Oui : réservez-la et prenez votre câble."
    }
   ],
   "etapes": [
@@ -8514,7 +8514,7 @@
    {
     "nom": "Pains de glace",
     "pour": "Tous",
-    "plus": "Double le temps de tenue",
+    "plus": "Le froid tient plus longtemps",
     "moins": "",
     "budget": "",
     "qui": "magasin"
@@ -8691,8 +8691,8 @@
    },
    {
     "quoi": "Le poids",
-    "comment": "Combien de litres dans la porte ?",
-    "si": "Plus de 2 ou 3 litres : descendez-les dans le frigo, puis refaites le test."
+    "comment": "Combien de bouteilles dans la porte ?",
+    "si": "Plusieurs : descendez-les dans le frigo, puis refaites le test."
    },
    {
     "quoi": "Le loquet",
@@ -8798,7 +8798,7 @@
    {
     "nom": "Ombre, aération, porte fermée",
     "pour": "Tous",
-    "plus": "Gratuit, baisse d’un quart",
+    "plus": "Gratuit, il tourne moins",
     "moins": "",
     "budget": "0 €",
     "qui": "soi-même"
@@ -9014,7 +9014,7 @@
     "nom": "Glacière simple et pains de glace",
     "pour": "Week-end, boissons",
     "plus": "Aucun courant",
-    "moins": "2 à 3 jours",
+    "moins": "Pains de glace à refaire tous les jours ou presque",
     "budget": "",
     "qui": "magasin"
    },
@@ -9030,7 +9030,7 @@
     "nom": "Glacière à compresseur de 35 à 42 litres",
     "pour": "Été, second frigo, congélateur",
     "plus": "Vrai froid par toute chaleur",
-    "moins": "Prix, 12 à 20 kg à caser",
+    "moins": "Prix, poids, place",
     "budget": "390 à 935 €",
     "qui": "magasin"
    },
@@ -9344,7 +9344,7 @@
     "nom": "Gaz, si pas de prise",
     "pour": "Parking sans courant",
     "plus": "Marche partout",
-    "moins": "15 heures et 300 g de gaz",
+    "moins": "Jusqu’à 15 heures et 300 g de gaz",
     "budget": "",
     "qui": "soi-même"
    }
@@ -9384,5 +9384,1275 @@
    }
   ],
   "confiance": "élevée"
+ },
+ {
+  "id": "frigo-ranger",
+  "theme": "frigo",
+  "type": "savoir-faire",
+  "titre": "Comment ranger mon frigo pour qu’il refroidisse bien ?",
+  "mots": [
+   "ranger le frigo",
+   "où mettre la viande frigo",
+   "frigo trop plein",
+   "frigo en désordre",
+   "air frigo",
+   "endroit le plus froid du frigo",
+   "boîtes frigo camping car",
+   "tout tombe du frigo en roulant",
+   "frigo organisation",
+   "coca dans le frigo",
+   "bouteilles qui roulent dans le frigo"
+  ],
+  "reponse": "Le froid descend des ailettes du fond et doit circuler : rien ne touche les ailettes, rien ne bouche les clayettes. Mettez la viande là où votre thermomètre est le plus bas, les bouteilles calées en bas.",
+  "verifier": [
+   {
+    "quoi": "L’endroit le plus froid",
+    "comment": "Un thermomètre une nuit en haut, une nuit en bas.",
+    "si": "Les notices et les essais ne sont pas d’accord : seul votre frigo a la réponse. Notez-la."
+   },
+   {
+    "quoi": "L’air",
+    "comment": "Glissez un doigt entre les aliments et les ailettes.",
+    "si": "Il ne passe pas : il givrera. Laissez 1 cm."
+   }
+  ],
+  "etapes": [
+   "Boîtes carrées avec couvercle plutôt que sachets ouverts.",
+   "Liquides debout, en bas, calés.",
+   "Peu de poids dans la porte.",
+   "Viande crue dans une boîte fermée, sous le reste.",
+   "Le loquet de route avant de démarrer."
+  ],
+  "solutions": [
+   {
+    "nom": "Boîtes empilables à couvercle",
+    "pour": "Tous",
+    "plus": "Moins de givre, moins d’odeurs",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Barres de maintien extensibles",
+    "pour": "Rien ne tombe à l’ouverture",
+    "plus": "Se posent sans vis",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "1 cm entre les aliments et les ailettes (notice)"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "frigo-givre",
+   "cuisine-hygiene",
+   "frigo-joint-porte",
+   "p_rangement",
+   "frigo-regler"
+  ],
+  "sources": [
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/vergleich-absorberkuehlschrank-oder-kompressorkuehlschrank-wohnwagen/",
+    "titre": "promobil : absorption contre compresseur, mesures",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/wohnmobil-kuehlschrank-ratgeber/",
+    "titre": "promobil : guide du frigo de camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/09/FR-THETFORD-Refrigeration_infographic.pdf",
+    "titre": "Thetford : bien utiliser son réfrigérateur",
+    "langue": "fr"
+   },
+   {
+    "url": "https://agriculture.gouv.fr/la-maison-les-bons-gestes-dhygiene-font-toute-la-difference",
+    "titre": "Ministère de l’Agriculture : les bons gestes d’hygiène à la maison",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "frigo-moisissure",
+  "theme": "frigo",
+  "type": "savoir-faire",
+  "titre": "Frigo qui sent mauvais ou qui moisit : comment le nettoyer et le ranger pour l’hiver ?",
+  "mots": [
+   "moisissure frigo",
+   "odeur frigo",
+   "frigo renfermé",
+   "nettoyer frigo camping car",
+   "frigo fermé tout l’hiver",
+   "frigo qui pue",
+   "frigo hivernage",
+   "laisser le frigo ouvert",
+   "frigo noir de moisi",
+   "frigo sent le lait tourné",
+   "hiverner frigo"
+  ],
+  "reponse": "Nettoyez avec un produit prévu pour les frigos, séchez, puis laissez la porte entrouverte dès qu’il est éteint. La plupart des portes ont une position « entrouverte ».",
+  "verifier": [
+   {
+    "quoi": "L’odeur revient après le nettoyage",
+    "comment": "Sentez : œuf ou aliment, ou odeur qui pique le nez ?",
+    "si": "Odeur qui pique : ce n’est pas la saleté mais le circuit. Éteignez, aérez, atelier."
+   },
+   {
+    "quoi": "Le petit trou du fond",
+    "comment": "Regardez la gouttière sous les ailettes.",
+    "si": "Bouchée ou noire : l’eau stagne, nettoyez-la doucement."
+   }
+  ],
+  "etapes": [
+   "Éteignez, videz, dégivrez.",
+   "Lavez clayettes, bacs, joint et gouttière avec le produit pour frigo.",
+   "Rincez, séchez bien, surtout les plis du joint.",
+   "Bloquez la porte entrouverte.",
+   "Fermez la bouteille de gaz, posez les caches d’hiver sur les grilles.",
+   "Au printemps : porte fermée, marche d’essai une journée avant le départ."
+  ],
+  "solutions": [
+   {
+    "nom": "Nettoyant désinfectant pour frigo",
+    "pour": "Une fois par mois en voyage",
+    "plus": "Fait pour cela, sans abîmer",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Absorbeur d’odeurs pour frigo",
+    "pour": "Odeur légère",
+    "plus": "Se pose et s’oublie",
+    "moins": "Ne remplace pas le lavage",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Cale de porte",
+    "pour": "Loquet sans position entrouverte",
+    "plus": "Évite le moisi",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "N’utilisez pas de produit abrasif ni de nettoyant à vapeur sur les parois et le joint.",
+  "astuce": "",
+  "voir": [
+   "p_frigomoisi",
+   "ammonia",
+   "p_stockage",
+   "frigo-givre"
+  ],
+  "sources": [
+   {
+    "url": "https://www.bosch-home.fr/nos-services/aide-en-ligne/refrigerateur-moisissure",
+    "titre": "Bosch : nettoyer et désinfecter un réfrigérateur",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/09/UM_N4000_FR.pdf",
+    "titre": "Notice des réfrigérateurs Thetford N4000",
+    "langue": "fr"
+   },
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/moisissure-indesirable-dans-le-vehicule-de-camping.php",
+    "titre": "TCS : la moisissure dans le véhicule de camping",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "frigo-tension-camping",
+  "theme": "frigo",
+  "type": "panne",
+  "titre": "Le frigo refroidit moins bien quand le camping est plein",
+  "mots": [
+   "frigo faible sur 230v",
+   "tension basse camping",
+   "courant faible au camping",
+   "frigo marche mieux au gaz qu’au secteur",
+   "frigo tiède au camping",
+   "borne faible",
+   "210 volts camping",
+   "frigo camping complet",
+   "frigo secteur pas froid"
+  ],
+  "reponse": "Quand tout le monde tire sur le réseau, la tension baisse. Un trimixte chauffe alors moins et refroidit moins. Passez-le au gaz aux heures de pointe : il retrouve toute sa force.",
+  "verifier": [
+   {
+    "quoi": "La tension",
+    "comment": "Demandez à l’accueil, ou lisez-la sur un wattmètre de prise branché dans la cellule.",
+    "si": "230 V : ce n’est pas cela. Moins de 220 V : le froid baisse. Moins de 210 V : le frigo peut couper."
+   },
+   {
+    "quoi": "L’essai au gaz",
+    "comment": "Une nuit au gaz, thermomètre dedans.",
+    "si": "Plus froid qu’au 230 V : c’est la borne."
+   }
+  ],
+  "etapes": [
+   "Débranchez ce qui chauffe (bouilloire, chauffage).",
+   "Déroulez entièrement la rallonge.",
+   "Demandez une autre borne, plus près du tableau."
+  ],
+  "solutions": [
+   {
+    "nom": "Passer au gaz le soir",
+    "pour": "Trimixte",
+    "plus": "Tout de suite",
+    "moins": "Du gaz",
+    "budget": "environ 300 à 500 g par jour",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Rallonge plus grosse et plus courte",
+    "pour": "Longue rallonge fine",
+    "plus": "Moins de perte",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Wattmètre de prise",
+    "pour": "Savoir enfin",
+    "plus": "Montre tension et consommation",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Notice : le frigo est prévu entre 210 et 250 V"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "h_frigo",
+   "cuisine-borne-disjoncte",
+   "frigo-quelle-energie"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/zubehoer/vergleich-absorberkuehlschrank-oder-kompressorkuehlschrank-wohnwagen/",
+    "titre": "promobil : absorption contre compresseur, mesures",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/09/UM_N4000_FR.pdf",
+    "titre": "Notice des réfrigérateurs Thetford N4000",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "frigo-convertisseur",
+  "theme": "frigo",
+  "type": "savoir-faire",
+  "titre": "Puis-je brancher mon frigo trimixte sur un convertisseur ?",
+  "mots": [
+   "frigo trimixte convertisseur",
+   "frigo sur convertisseur",
+   "trivalente sotto inverter",
+   "frigo 220 sur batterie",
+   "économiser le gaz avec le solaire",
+   "frigo vide la batterie convertisseur",
+   "frigo se met en 220 tout seul",
+   "conectar nevera inversor",
+   "solaire pour frigo trimixte"
+  ],
+  "reponse": "Mauvaise idée : il demande 170 à 250 W sans arrêt, soit une batterie de 100 Ah en quelques heures. Pire, en automatique, il passe tout seul en 230 V dès que vous allumez le convertisseur.",
+  "verifier": [
+   {
+    "quoi": "Le piège de l’automatique",
+    "comment": "Allumez le convertisseur et regardez le voyant du frigo.",
+    "si": "Il passe sur la prise : forcez-le sur gaz avant d’allumer le convertisseur."
+   },
+   {
+    "quoi": "Votre calcul",
+    "comment": "4,2 kWh par jour divisés par 12 V.",
+    "si": "Environ 350 Ah par jour : aucun panneau de toit ne suit."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Forcer le mode gaz",
+    "pour": "Quand le convertisseur sert",
+    "plus": "Gratuit",
+    "moins": "À remettre ensuite",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Prise du frigo séparée du convertisseur",
+    "pour": "Vous oubliez souvent",
+    "plus": "Règle le problème pour toujours",
+    "moins": "Travail sur le 230 V",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Frigo à compresseur",
+    "pour": "Vous voulez du froid solaire",
+    "plus": "5 à 10 fois moins de courant",
+    "moins": "Prix",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Trimixte de 160 litres : 250 W en 230 V, 4,2 kWh par jour",
+   "Compresseur de même taille : environ 0,5 kWh par jour"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "p_convertisseur",
+   "frigo-quelle-energie",
+   "frigo-remplacer",
+   "frigo-consommation"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/cellula-abitativa/frigorifero-trivalente-sotto-inverter-e-corretto/265705",
+    "titre": "Forum CamperOnLine : frigo trimixte sur convertisseur",
+    "langue": "it"
+   },
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2025/05/IM_T2000_EN_693097-0425-V02.pdf",
+    "titre": "Thetford : notice de pose des frigos T2000",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "frigo-compresseur-batterie",
+  "theme": "frigo",
+  "type": "panne",
+  "titre": "Mon frigo à compresseur tourne sans arrêt et vide la batterie",
+  "mots": [
+   "frigo compresseur vide la batterie",
+   "frigo tourne tout le temps",
+   "frigo à compression coupe la nuit",
+   "ventilateur frigo tourne sans arrêt",
+   "frigo 12v ne s’arrête jamais",
+   "batterie à plat le matin frigo",
+   "lumière baisse quand le frigo démarre",
+   "frigo clignote batterie faible",
+   "frigo compresseur s’arrête"
+  ],
+  "reponse": "Un compresseur doit s’arrêter régulièrement. S’il tourne sans fin, il a trop chaud, sa porte prend l’air, ou il reçoit trop peu de tension. S’il se coupe alors que la batterie est pleine, c’est souvent un câble trop fin.",
+  "verifier": [
+   {
+    "quoi": "L’air derrière",
+    "comment": "Main devant la grille du compresseur.",
+    "si": "Air brûlant qui ne sort pas : dégagez, dépoussiérez."
+   },
+   {
+    "quoi": "La porte",
+    "comment": "Feuille de papier dans le joint.",
+    "si": "Elle glisse : joint ou réglage."
+   },
+   {
+    "quoi": "La tension de la batterie",
+    "comment": "Multimètre sur 20 V continu, fil rouge sur le plus, noir sur le moins, compresseur en marche.",
+    "si": "12,2 V et plus : batterie bonne. Moins de 11,7 V : elle est vide, rechargez."
+   },
+   {
+    "quoi": "La tension au frigo",
+    "comment": "Même mesure à la prise du frigo, faite par l’atelier, compresseur en marche.",
+    "si": "Plus de 0,5 V de moins qu’à la batterie : câble ou connexion."
+   }
+  ],
+  "etapes": [
+   "Baissez le réglage d’un cran, refroidissez fort l’après-midi.",
+   "Ne mettez rien de tiède.",
+   "Notez le nombre de clignotements du voyant pour l’atelier."
+  ],
+  "solutions": [
+   {
+    "nom": "Air, ombre, porte et réglage",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Panneau solaire plus grand",
+    "pour": "Été sans borne",
+    "plus": "Couvre le frigo",
+    "moins": "Pose",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Câble plus gros et connexions refaites",
+    "pour": "Coupures avec batterie pleine",
+    "plus": "Règle la cause",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Batterie au lithium, booster et régulateur compatibles",
+    "pour": "Deux nuits et plus",
+    "plus": "Deux fois plus de réserve utile",
+    "moins": "Prix",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Exemple relevé : le frigo se coupe vers 10,4 V et repart vers 11,7 V",
+   "Porte ouverte plus de 2 minutes : certains modèles coupent le froid"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "x_compstop",
+   "h_lith",
+   "h_solaire",
+   "frigo-consommation",
+   "frigo-joint-porte",
+   "p_autonomie"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/panne-frigo-a-compression-camping-car/439645",
+    "titre": "Forum Routard : panne d’un frigo à compression",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/08/TS_compressor-refrigerator_T2000-series_FR.pdf",
+    "titre": "Thetford : dépannage des frigos à compresseur T2000",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2025/05/IM_T2000_EN_693097-0425-V02.pdf",
+    "titre": "Thetford : notice de pose des frigos T2000",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/consommation-frigo-compression/270865",
+    "titre": "Forum Routard : consommation d’un frigo à compression",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "frigo-gaz-surveillance",
+  "theme": "frigo",
+  "type": "savoir-faire",
+  "titre": "Puis-je laisser le frigo au gaz pendant que je suis à la plage ?",
+  "mots": [
+   "laisser le frigo au gaz sans surveillance",
+   "frigo gaz absence",
+   "frigo gaz en plein soleil",
+   "peur que les grilles fondent",
+   "frigo se rallume tout seul",
+   "auto rallumage frigo",
+   "riaccensione gas",
+   "frigo au gaz la nuit",
+   "partir la journée frigo au gaz",
+   "frigo gaz dangereux"
+  ],
+  "reponse": "Oui, c’est prévu pour : si la flamme s’éteint, le frigo coupe le gaz et essaie de se rallumer. Vérifiez seulement que les grilles sont libres, à l’ombre, et qu’aucune odeur ne traîne.",
+  "verifier": [
+   {
+    "quoi": "Avant de partir",
+    "comment": "Regardez le voyant, sentez près de la grille du bas.",
+    "si": "Voyant fixe, pas d’odeur : partez tranquille."
+   },
+   {
+    "quoi": "Au retour, voyant qui clignote",
+    "comment": "Le frigo a essayé plusieurs fois sans réussir.",
+    "si": "Bouteille vide, vent ou neige : corrigez, éteignez, rallumez."
+   },
+   {
+    "quoi": "Les grilles",
+    "comment": "Traces brunes ou plastique déformé ?",
+    "si": "Éteignez le gaz, atelier : la fumée sort mal."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Garer grilles à l’ombre et dégagées",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Révision du brûleur",
+    "pour": "Il s’éteint souvent",
+    "plus": "Règle la cause",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Rallumage : souvent 3 essais, puis le frigo se met en sécurité"
+  ],
+  "attention": "Pas de gaz sans surveillance si vous avez senti une odeur, ou si la flamme est jaune ou bruyante.",
+  "astuce": "",
+  "voir": [
+   "h_frigo",
+   "gasodor",
+   "frigo-entretien",
+   "frigo-ete",
+   "gaz-fermer-quand"
+  ],
+  "sources": [
+   {
+    "url": "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=6492",
+    "titre": "Forum CampingCar Portugal : frigo au gaz en plein soleil",
+    "langue": "pt"
+   },
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/accessori/frigo-trivalente-in-automatico-riaccensione-a-gas/274169",
+    "titre": "Forum CamperOnLine : rallumage automatique du frigo au gaz",
+    "langue": "it"
+   },
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/09/UM_N4000_FR.pdf",
+    "titre": "Notice des réfrigérateurs Thetford N4000",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "frigo-entretien",
+  "theme": "frigo",
+  "type": "savoir-faire",
+  "titre": "Tous les combien faire réviser mon frigo à gaz ?",
+  "mots": [
+   "entretien frigo trimixte",
+   "ramonage frigo",
+   "nettoyer brûleur frigo",
+   "gicleur bouché",
+   "cheminée frigo",
+   "suie frigo",
+   "révision frigo gaz",
+   "frigo s’allume mal",
+   "entretien frigo tous les combien",
+   "insectes brûleur frigo",
+   "kühlschrank reinigen brenner"
+  ],
+  "reponse": "Brûleur et cheminée : une fois par an à l’atelier. Vous, gardez les grilles propres et faites tourner le frigo une fois par mois pendant l’hivernage.",
+  "verifier": [
+   {
+    "quoi": "Les signes d’encrassement",
+    "comment": "Allumage difficile, moins de froid au gaz qu’au 230 V, odeur de brûlé, traces noires sur la grille.",
+    "si": "Un seul de ces signes : avancez la révision."
+   },
+   {
+    "quoi": "La comparaison",
+    "comment": "Une nuit au gaz, une nuit au 230 V, même réglage, thermomètre dedans.",
+    "si": "Plus froid au 230 V : le brûleur est sale."
+   }
+  ],
+  "etapes": [
+   "Dépoussiérez les grilles à la brosse douce, sans rien démonter derrière.",
+   "Notez la date de la dernière révision dans le carnet.",
+   "Hivernage : une heure de marche par mois."
+  ],
+  "solutions": [
+   {
+    "nom": "Nettoyage des grilles et essai comparé",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Révision du brûleur et contrôle du gaz",
+    "pour": "Une fois par an",
+    "plus": "Froid retrouvé, sécurité",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Filtre à gaz",
+    "pour": "GPL ou gaz de l’étranger",
+    "plus": "Brûleur propre plus longtemps",
+    "moins": "Cartouche tous les 2 ans",
+    "budget": "environ 60 € (2019) avant pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Notice : au moins une fois par an ; essai promobil : même conseil"
+  ],
+  "attention": "Brûleur, gicleur et tuyau de gaz du frigo ne se démontent pas soi-même.",
+  "astuce": "",
+  "voir": [
+   "h_frigo",
+   "gaz-filtre",
+   "gaz-controle",
+   "frigo-gaz-surveillance"
+  ],
+  "sources": [
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/absorberkuehlschrank-test-kaelte-dometic/",
+    "titre": "promobil : test d’un frigo à absorption",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/09/UM_N4000_FR.pdf",
+    "titre": "Notice des réfrigérateurs Thetford N4000",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "frigo-coupure-jeter",
+  "theme": "frigo",
+  "type": "savoir-faire",
+  "titre": "Mon frigo s’est arrêté : que garder et que jeter ?",
+  "mots": [
+   "frigo en panne aliments",
+   "coupure de courant frigo",
+   "frigo éteint toute la nuit",
+   "que jeter",
+   "viande décongelée",
+   "surgelés décongelés recongeler",
+   "frigo arrêté combien de temps",
+   "aliments après panne",
+   "frigo coupé dans la nuit",
+   "lait resté au chaud"
+  ],
+  "reponse": "Fermé, un frigo froid tient 4 à 6 heures. Au-delà : on garde fromage dur, beurre, condiments et légumes entiers ; on jette viande, poisson, lait, restes et plats cuits.",
+  "verifier": [
+   {
+    "quoi": "La température, avant d’ouvrir en grand",
+    "comment": "Thermomètre du frigo.",
+    "si": "4 °C ou moins : tout est bon. Plus de 4 °C depuis plus de 2 heures : triez."
+   },
+   {
+    "quoi": "Les surgelés",
+    "comment": "Appuyez au centre.",
+    "si": "Dur ou avec du givre : recongelez ou cuisez tout de suite. Mou : viande et plats à jeter, pain et fruits à manger vite."
+   }
+  ],
+  "etapes": [
+   "N’ouvrez pas pour regarder : chaque ouverture coûte du froid.",
+   "Transférez le plus fragile dans une glacière avec pains de glace.",
+   "Remettez le frigo en route sur une autre énergie : gaz, 230 V ou 12 V moteur tournant.",
+   "Dans le doute, jetez."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Congélateur plein : 48 heures ; à moitié : 24 heures ; petit compartiment de frigo : quelques heures"
+  ],
+  "attention": "L’odeur et le goût ne prouvent rien. Insuline et médicaments : appelez votre pharmacien.",
+  "astuce": "",
+  "voir": [
+   "h_frigo",
+   "cuisine-sans-frigo",
+   "cuisine-hygiene",
+   "frigo-medicaments",
+   "frigo-ferry"
+  ],
+  "sources": [
+   {
+    "url": "https://www.quebec.ca/en/health/nutrition/food-safety-risk-prevention/food-safety/keep-throw-away-power-outage-flood",
+    "titre": "Gouvernement du Québec : aliments à garder ou à jeter après une coupure",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.energuide.be/fr/energie-chez-soi/installation-electrique/puis-je-encore-manger-le-contenu-de-mon-refrigerateur-et-de-mon-congelateur-apres-une-coupure-de-courant",
+    "titre": "Energuide : frigo et congélateur après une coupure",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.sante.fr/comment-garantir-lhygiene-des-aliments-dans-son-refrigerateur",
+    "titre": "Santé.fr : l’hygiène des aliments au réfrigérateur",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "frigo-trop-petit",
+  "theme": "frigo",
+  "type": "manque",
+  "titre": "Mon frigo est trop petit pour tenir une semaine",
+  "mots": [
+   "frigo trop petit",
+   "frigo de van",
+   "pas assez de place frigo",
+   "second frigo",
+   "frigo plus grand",
+   "courses pour une semaine",
+   "frigo 50 litres",
+   "frigo famille camping car",
+   "agrandir le frigo",
+   "où mettre les boissons",
+   "frigo fourgon trop petit"
+  ],
+  "reponse": "Sortez-en d’abord ce qui n’a pas besoin de froid : boissons, fruits, œufs, condiments, fromage dur. Ensuite seulement, une petite glacière à compresseur pour les boissons.",
+  "verifier": [
+   {
+    "quoi": "Le tri",
+    "comment": "Videz le frigo sur la table.",
+    "si": "Souvent un tiers n’a rien à y faire."
+   },
+   {
+    "quoi": "Le bon volume",
+    "comment": "80 litres en fourgon, 80 à 120 à deux, 120 et plus en famille.",
+    "si": "En dessous : la glacière d’appoint se justifie."
+   }
+  ],
+  "etapes": [
+   "Faites les courses tous les 3 jours plutôt qu’une fois.",
+   "Boîtes carrées, emballages jetés au magasin.",
+   "Boissons rafraîchies à la demande, deux par deux."
+  ],
+  "solutions": [
+   {
+    "nom": "Trier et mieux ranger",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Glacière à compresseur en soute ou en cabine",
+    "pour": "Été, famille",
+    "plus": "Boissons et surplus",
+    "moins": "20 à 25 Ah par jour",
+    "budget": "390 à 935 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Frigo plus grand",
+    "pour": "Vie à l’année",
+    "plus": "Confort",
+    "moins": "Meuble à refaire, poids",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "p_glaciere",
+   "frigo-glaciere",
+   "frigo-ranger",
+   "cuisine-sans-frigo",
+   "cuisine-provisions"
+  ],
+  "sources": [
+   {
+    "url": "https://www.campercontact.com/fr/blog/refrigerateur-camping-car",
+    "titre": "Campercontact : le réfrigérateur du camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/camping-kuehlboxen-test/",
+    "titre": "promobil : test de glacières à compresseur",
+    "langue": "de"
+   },
+   {
+    "url": "https://camperstyle.de/kompressor-kuehlbox-im-camper-so-viel-strom-und-volumen-brauchst-du-wirklich-424115/",
+    "titre": "CamperStyle : courant et volume d’une glacière à compresseur",
+    "langue": "de"
+   },
+   {
+    "url": "https://rvshare.com/blog/no-refrigeration-meals/",
+    "titre": "RVshare : repas sans réfrigérateur",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "frigo-altitude",
+  "theme": "frigo",
+  "type": "panne",
+  "titre": "Mon frigo ne s’allume pas au gaz en montagne",
+  "mots": [
+   "frigo altitude",
+   "frigo gaz montagne",
+   "frigo s’allume pas en altitude",
+   "frigo au ski gaz",
+   "col frigo gaz",
+   "frigo 2000 mètres",
+   "frigo ne prend pas en haut",
+   "frigo haute montagne"
+  ],
+  "reponse": "Au-dessus de 1 000 mètres, l’air plus léger rend l’allumage difficile, et c’est écrit dans la notice. Ce n’est pas une panne : insistez 3 ou 4 fois, puis passez sur une autre énergie.",
+  "verifier": [
+   {
+    "quoi": "L’altitude",
+    "comment": "Application carte du téléphone.",
+    "si": "Plus de 1 000 m : cause probable. Moins : cherchez ailleurs (bouteille, brûleur, grille)."
+   },
+   {
+    "quoi": "Le gaz",
+    "comment": "Allumez la plaque.",
+    "si": "Elle marche : le gaz arrive. Elle ne marche pas : bouteille ou détendeur."
+   }
+  ],
+  "etapes": [
+   "Bouteille de propane pleine, véhicule à plat, grilles libres.",
+   "Attendez une minute entre deux essais.",
+   "Prenez le 230 V de la borne, ou le 12 V moteur tournant.",
+   "Redescendu, refaites l’essai : il doit repartir."
+  ],
+  "solutions": [
+   {
+    "nom": "Emplacement avec électricité",
+    "pour": "Séjours en station",
+    "plus": "Aucun souci de flamme",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Révision du brûleur",
+    "pour": "Allumage déjà difficile en plaine",
+    "plus": "Aide aussi en altitude",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "h_frigo",
+   "frigo-neige",
+   "frigo-entretien",
+   "gaz-ski-preparer"
+  ],
+  "sources": [
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "frigo-voyants-clignotent",
+  "theme": "frigo",
+  "type": "panne",
+  "titre": "Les voyants de mon frigo clignotent : que faire en premier ?",
+  "mots": [
+   "voyant frigo clignote",
+   "frigo bip",
+   "led frigo clignote",
+   "frigo rouge",
+   "triangle frigo",
+   "code erreur frigo",
+   "frigo alarme",
+   "toutes les lumières clignotent",
+   "frigo ne s’allume plus voyants",
+   "frigo clignote 5 fois",
+   "symbole warnung kühlschrank",
+   "frigo sonne"
+  ],
+  "reponse": "Un voyant qui clignote est un message : comptez les clignotements ou notez le code avant d’éteindre. Ensuite, éteignez une minute, changez d’énergie et rallumez : un blocage passager disparaît souvent ainsi.",
+  "verifier": [
+   {
+    "quoi": "Le code",
+    "comment": "Photo ou courte vidéo du bandeau.",
+    "si": "Tapez-le dans l’appli ou lisez la notice : la réponse est souvent là."
+   },
+   {
+    "quoi": "L’énergie",
+    "comment": "Essayez 230 V, puis gaz, puis 12 V moteur tournant.",
+    "si": "Une seule en défaut : le problème est de ce côté. Toutes : commande, sonde ou 12 V de la cellule."
+   },
+   {
+    "quoi": "La batterie de la cellule",
+    "comment": "Éclairage normal ?",
+    "si": "Faible : même au gaz, le frigo a besoin de 12 V pour sa commande. Rechargez."
+   },
+   {
+    "quoi": "La porte",
+    "comment": "Ouvrez, refermez franchement.",
+    "si": "L’alarme s’arrête : la porte était mal fermée."
+   }
+  ],
+  "etapes": [
+   "Notez le code et l’énergie en cours.",
+   "Éteignez une minute.",
+   "Dégagez les grilles, ouvrez la bouteille, posez le véhicule à plat.",
+   "Rallumez sur le 230 V si possible.",
+   "Le même code revient : prenez rendez-vous et donnez la vidéo."
+  ],
+  "solutions": [
+   {
+    "nom": "Remise à zéro et essai des trois énergies",
+    "pour": "Tous",
+    "plus": "Gratuit, et l’atelier gagne du temps",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Sonde de température ou carte de commande",
+    "pour": "Code qui revient partout",
+    "plus": "Règle la panne",
+    "moins": "Il faut le modèle exact",
+    "budget": "30 à 180 € la pièce, relevés par des propriétaires",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Odeur de gaz ou odeur piquante : éteignez tout, fermez la bouteille, aérez. Ne cherchez pas le code.",
+  "astuce": "",
+  "voir": [
+   "h_frigo",
+   "ammonia",
+   "frigo-quelle-energie",
+   "frigo-carte-introuvable",
+   "frigo-compresseur-batterie"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/tous-les-voyants-de-mon-refrigerateur-thetford-de-camping-car-clignotent/213658",
+    "titre": "Forum Routard : tous les voyants du frigo clignotent",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/frigo-qui-sallume-tout-seul-bavaria/271894",
+    "titre": "Forum Routard : frigo qui s’allume tout seul",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/alarme-frigo-camping-car-dometic-modele-rmd8505-aes/250142",
+    "titre": "Forum Routard : alarme de porte du frigo",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/09/UM_N4000_FR.pdf",
+    "titre": "Notice des réfrigérateurs Thetford N4000",
+    "langue": "fr"
+   },
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "frigo-lumiere-reste",
+  "theme": "frigo",
+  "type": "panne",
+  "titre": "La lumière de mon frigo reste allumée ou l’alarme de porte sonne sans raison",
+  "mots": [
+   "lumière frigo reste allumée",
+   "ampoule frigo",
+   "alarme porte frigo",
+   "frigo sonne porte fermée",
+   "contact de porte frigo",
+   "lampe frigo ne s’éteint pas",
+   "frigo éclairé la nuit",
+   "frigo bip porte",
+   "lumière frigo ne marche plus"
+  ],
+  "reponse": "Le frigo croit que sa porte est ouverte. C’est presque toujours la porte mal fermée, un aliment qui la repousse, ou le petit contact de porte sale ou usé.",
+  "verifier": [
+   {
+    "quoi": "La lampe",
+    "comment": "Mettez votre téléphone dans le frigo, en train de filmer, et fermez la porte.",
+    "si": "Elle s’éteint : tout va bien. Elle reste : contact de porte."
+   },
+   {
+    "quoi": "La fermeture",
+    "comment": "Appuyez sur la porte, côté loquet.",
+    "si": "L’alarme cesse : la porte ne ferme pas à fond."
+   },
+   {
+    "quoi": "Le contact",
+    "comment": "Porte ouverte, appuyez du doigt sur le petit bouton, s’il est visible.",
+    "si": "La lampe s’éteint : il marche, la porte ne le touche plus."
+   }
+  ],
+  "etapes": [
+   "Videz la porte et refaites le test.",
+   "Nettoyez le contact et le joint avec un produit pour frigo.",
+   "Éteignez et rallumez le frigo."
+  ],
+  "solutions": [
+   {
+    "nom": "Alléger et nettoyer la porte",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Loquet ou contact de porte au bon modèle",
+    "pour": "Le test du doigt ou du téléphone échoue",
+    "plus": "Petite pièce",
+    "moins": "Bien relever le modèle",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Réglage de la porte",
+    "pour": "Porte affaissée",
+    "plus": "",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Une lampe qui reste allumée chauffe l’intérieur et tire sur la batterie : ne laissez pas traîner.",
+  "astuce": "",
+  "voir": [
+   "p_frigoporte",
+   "frigo-joint-porte",
+   "frigo-voyants-clignotent",
+   "batdrain"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/alarme-frigo-camping-car-dometic-modele-rmd8505-aes/250142",
+    "titre": "Forum Routard : alarme de porte du frigo",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.rvtravel.com/rv-refrigerator-door-has-half-inch-gap-how-can-i-fix-it/",
+    "titre": "RVtravel : porte de frigo qui bâille",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2025/05/IM_T2000_EN_693097-0425-V02.pdf",
+    "titre": "Thetford : notice de pose des frigos T2000",
+    "langue": "en"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "frigo-carte-introuvable",
+  "theme": "frigo",
+  "type": "panne",
+  "titre": "La carte électronique de mon frigo n’existe plus : dois-je changer le frigo ?",
+  "mots": [
+   "carte électronique frigo",
+   "platine frigo",
+   "carte frigo introuvable",
+   "pièce frigo épuisée",
+   "réparer la carte du frigo",
+   "vieux frigo camping car",
+   "module de commande frigo",
+   "frigo plus de pièces",
+   "platine electrolux",
+   "carte de puissance frigo",
+   "réparation frigo ancien"
+  ],
+  "reponse": "Pas forcément. Des réparateurs remettent en état les cartes, et certaines sont refabriquées. Si le frigo a plus de quinze ans et refroidit mal, le remplacer est plus raisonnable.",
+  "verifier": [
+   {
+    "quoi": "Le frigo refroidit-il encore ?",
+    "comment": "Demandez à l’atelier de l’essayer en direct, sans la carte.",
+    "si": "Oui : la réparation vaut le coup. Non : le circuit est mort, changez le frigo."
+   },
+   {
+    "quoi": "Le modèle exact",
+    "comment": "Étiquette à l’intérieur, sur le côté : modèle et numéro de produit.",
+    "si": "Sans eux, aucune recherche n’aboutit."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Réparation de la carte par un spécialiste",
+    "pour": "Frigo sain",
+    "plus": "Bien moins cher qu’un frigo",
+    "moins": "Délai, envoi de la pièce",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Carte refabriquée au bon modèle",
+    "pour": "Modèle courant",
+    "plus": "Neuve",
+    "moins": "Bien prendre une carte 230 V pour l’Europe",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Frigo neuf de mêmes dimensions",
+    "pour": "Vieux frigo fatigué",
+    "plus": "Garantie, moins de courant",
+    "moins": "Prix et pose",
+    "budget": "1 169 à 2 039 € prix publics avant pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Une carte achetée au hasard sur Internet peut être faite pour le 120 V américain : danger et panne assurée. La pose touche au gaz et au 230 V : atelier.",
+  "astuce": "",
+  "voir": [
+   "h_frigo",
+   "frigo-remplacer",
+   "frigo-choisir",
+   "ammonia"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/frigo-dometic-rm7505-carte-electronique/422091",
+    "titre": "Forum Routard : carte électronique de frigo introuvable",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/frigo-qui-sallume-tout-seul-bavaria/271894",
+    "titre": "Forum Routard : frigo qui s’allume tout seul",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2026/02/7.2_Thetford_Absorption-refrigerators_2026_FR_LR-1.pdf",
+    "titre": "Thetford : prix publics 2026 des frigos à absorption",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "frigo-hiver-choisir",
+  "theme": "frigo",
+  "type": "savoir-faire",
+  "titre": "Le frigo consomme-t-il moins l’hiver, et puis-je l’éteindre au ski ?",
+  "mots": [
+   "éteindre le frigo l’hiver",
+   "frigo inutile en hiver",
+   "frigo au ski",
+   "économiser le gaz frigo hiver",
+   "mettre la nourriture dans la soute",
+   "frigo hiver consommation",
+   "garder au frais dehors",
+   "frigo éteint montagne"
+  ],
+  "reponse": "Oui, il consomme moins, et une soute à 2 ou 4 °C peut le remplacer quelques jours. Vérifiez au thermomètre : une soute chauffée ou en plein soleil dépasse vite 8 °C.",
+  "verifier": [
+   {
+    "quoi": "La soute",
+    "comment": "Thermomètre à mémoire dans une caisse, 24 heures.",
+    "si": "Entre 0 et 4 °C jour et nuit : parfait. Plus de 6 °C l’après-midi : gardez le frigo."
+   },
+   {
+    "quoi": "Le gaz",
+    "comment": "Une bouteille ne tient que quelques jours avec le chauffage ?",
+    "si": "C’est le chauffage qui mange tout : éteindre le frigo ne fera gagner qu’un petit bout."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Laisser le frigo au réglage bas avec ses caches",
+    "pour": "Tous",
+    "plus": "Rien à surveiller",
+    "moins": "Un peu de gaz",
+    "budget": "24 à 30 € le cache",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Caisse isolée dans une soute froide",
+    "pour": "Quelques jours de grand froid",
+    "plus": "Aucune énergie",
+    "moins": "À surveiller, et hors de portée des animaux",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Trimixte : environ 300 g de gaz par jour ; chauffage au ski : souvent plus de 2 kg par jour"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "frigo-caches-hiver",
+   "frigo-grand-froid",
+   "gaz-ski-preparer",
+   "gaz-economiser"
+  ],
+  "sources": [
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/09/UM_N4000_FR.pdf",
+    "titre": "Notice des réfrigérateurs Thetford N4000",
+    "langue": "fr"
+   },
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.sante.fr/comment-garantir-lhygiene-des-aliments-dans-son-refrigerateur",
+    "titre": "Santé.fr : l’hygiène des aliments au réfrigérateur",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/refrigerateurs-clim/grilles-refrigerateurs/cache-grille-thetford-gm-creme-4608.html",
+    "titre": "Cache d’hiver pour grille de frigo (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/gasverbrauch-im-reisemobil/",
+    "titre": "promobil : la consommation de gaz en camping-car",
+    "langue": "de"
+   }
+  ],
+  "confiance": "faible"
  }
 ]

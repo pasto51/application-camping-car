@@ -1022,12 +1022,13 @@
  },
  {
   "brand": "Thetford",
-  "model": "C260 (réparation)",
-  "title": "Instructions de réparation des toilettes à cassette C260 (en anglais)",
+  "model": "C250 / C260 (électrovanne)",
+  "title": "Remplacer l'électrovanne de rinçage des toilettes C250 / C260 (en anglais)",
   "lang": "en",
   "url": "https://www.thetford.com/app/uploads/Repair-instructions-C260.pdf",
   "type": "notice",
   "match": [
+   "c250",
    "c260",
    "c-260",
    "c262",
@@ -3600,13 +3601,14 @@
  },
  {
   "brand": "Dometic",
-  "model": "FP 220",
-  "title": "Montage et notice d'utilisation Dometic FP 220",
+  "model": "FP 220 (store de pare-brise)",
+  "title": "Montage et notice d'utilisation du store occultant de pare-brise FP 220",
   "lang": "fr",
   "url": "https://documents.dometic.com/files/114270-dometic-fp220.pdf#page=19",
   "type": "notice",
   "match": [
-   "fp220"
+   "fp220",
+   "fp 220"
   ],
   "statut_http": 200
  },
@@ -3709,8 +3711,8 @@
  },
  {
   "brand": "Dometic",
-  "model": "MPS 35 (commutateur)",
-  "title": "Montage et notice d'utilisation du sélecteur prioritaire MPS 35",
+  "model": "MPS 35 (redresseur 230 V)",
+  "title": "Montage et notice d'utilisation du redresseur secteur MPS 35 (glacière sur 230 V)",
   "lang": "fr",
   "url": "https://documents.dometic.com/files/74273-dometic-mps35.pdf#page=20",
   "type": "notice",
@@ -3734,8 +3736,8 @@
  },
  {
   "brand": "Dometic",
-  "model": "AMP 100",
-  "title": "Montage et notice d'utilisation du module AMP 100",
+  "model": "AMP 100 (caméras à volet)",
+  "title": "Montage et notice d'utilisation du module AMP 100 pour caméras à volet motorisé",
   "lang": "fr",
   "url": "https://documents.dometic.com/files/52244-dometic-amp100.pdf#page=24",
   "type": "notice",
@@ -4699,7 +4701,7 @@
   "title": "Page officielle de téléchargement des manuels Victron",
   "lang": "fr",
   "url": "https://www.victronenergy.fr/support-and-downloads/manuals",
-  "type": "page",
+  "type": "notice",
   "match": [
    "victron",
    "victron energy"
@@ -5270,7 +5272,7 @@
   "title": "Page officielle de téléchargement des notices Votronic",
   "lang": "fr",
   "url": "https://www.votronic.de/en/manuals_instructions/",
-  "type": "page",
+  "type": "notice",
   "match": [
    "votronic"
   ],
@@ -5811,7 +5813,7 @@
   "title": "Page officielle des manuels AL-KO (châssis, suspensions, CBE, E&P)",
   "lang": "fr",
   "url": "https://www.alko-tech.com/fr_fr/service-clients-prives/manuels-utilisateur",
-  "type": "page",
+  "type": "notice",
   "match": [
    "al-ko",
    "alko",
@@ -6152,7 +6154,7 @@
   "title": "Page officielle des notices NDS",
   "lang": "fr",
   "url": "https://ndsenergy.it/",
-  "type": "page",
+  "type": "notice",
   "match": [
    "nds"
   ],
@@ -6379,7 +6381,7 @@
   "title": "Page officielle des notices Ultimatron",
   "lang": "fr",
   "url": "https://ultimatron-france.fr/telechargements/",
-  "type": "page",
+  "type": "notice",
   "match": [
    "ultimatron"
   ],
@@ -6956,7 +6958,7 @@
   "title": "Page officielle des notices ten Haaft (Oyster)",
   "lang": "fr",
   "url": "https://ten-haaft.com/bedienungsanleitung-oyster/",
-  "type": "page",
+  "type": "notice",
   "match": [
    "oyster",
    "ten haaft"
@@ -7227,7 +7229,7 @@
   "title": "Page officielle des notices Maxview",
   "lang": "fr",
   "url": "https://www.maxview.co.uk/",
-  "type": "page",
+  "type": "notice",
   "match": [
    "maxview"
   ],
@@ -7371,7 +7373,7 @@
   "title": "Page officielle des notices Selfsat",
   "lang": "fr",
   "url": "https://www.selfsat.com/download_camping",
-  "type": "page",
+  "type": "notice",
   "match": [
    "selfsat",
    "snipe"
@@ -7460,7 +7462,7 @@
   "title": "Page officielle des notices Megasat",
   "lang": "fr",
   "url": "https://www.megasat.tv/support/downloads/",
-  "type": "page",
+  "type": "notice",
   "match": [
    "megasat"
   ],
@@ -7472,7 +7474,7 @@
   "title": "Page officielle des notices Kathrein",
   "lang": "fr",
   "url": "https://www.kathrein-ds.com/support/download-center/",
-  "type": "page",
+  "type": "notice",
   "match": [
    "kathrein",
    "cap 650",
@@ -7872,7 +7874,7 @@
   "title": "Page officielle des notices Thitronik",
   "lang": "fr",
   "url": "https://www.thitronik.de/",
-  "type": "page",
+  "type": "notice",
   "match": [
    "thitronik"
   ],
@@ -8014,7 +8016,7 @@
   "title": "Page officielle des notices Alugas",
   "lang": "fr",
   "url": "https://www.alugas.de/",
-  "type": "page",
+  "type": "notice",
   "match": [
    "alugas"
   ],
@@ -8154,12 +8156,15 @@
  },
  {
   "brand": "GOK",
-  "model": "Caramatic CO (coupure de sécurité)",
-  "title": "Notice du dispositif Caramatic 04 500-59",
+  "model": "Caramatic ConnectBasic / ConnectDrive (lyres)",
+  "title": "Notice des lyres haute pression Caramatic ConnectBasic et ConnectDrive",
   "lang": "fr",
   "url": "https://www.gok.de/media/a7/20/27/1788477131/0450059_CaraCO_DE_EN_FR_ES_NL_IT_DA_NO_SV_RU_SL_PL.pdf",
   "type": "notice",
   "match": [
+   "connectbasic",
+   "connectdrive",
+   "lyre gok",
    "caramatic"
   ],
   "statut_http": 200
@@ -8206,41 +8211,29 @@
  },
  {
   "brand": "GOK",
-  "model": "Filtre à gaz GOK",
-  "title": "Notice du filtre à gaz GOK 09 737-50",
-  "lang": "fr",
-  "url": "https://www.gok.de/media/g0/0a/dc/1780409496/0973750_CGVP_DE_EN_FR_IT.pdf#page=13",
-  "type": "notice",
-  "match": [
-   "filtre gaz gok"
-  ],
-  "statut_http": 200
- },
- {
-  "brand": "GOK",
-  "model": "Eis-Ex EFS (antigel du détendeur)",
-  "title": "Notice du réchauffeur de détendeur GOK Eis-Ex EFS",
+  "model": "Euro-Füll-Set (raccords de remplissage)",
+  "title": "Notice du kit de raccords pour faire remplir une bouteille allemande en Europe",
   "lang": "fr",
   "url": "https://www.gok.de/media/54/6e/b5/1755220858/0973830_EFS_DE_EN_FR_IT.pdf#page=3",
   "type": "notice",
   "match": [
-   "eisex",
-   "eis-ex",
-   "antigel détendeur"
+   "euro-füll-set",
+   "euro-set",
+   "remplissage bouteille"
   ],
   "statut_http": 200
  },
  {
   "brand": "GOK",
-  "model": "Eis-Ex ES (antigel du détendeur)",
-  "title": "Notice du réchauffeur de détendeur GOK Eis-Ex",
+  "model": "Euro-Entnahme-Set (raccords de soutirage)",
+  "title": "Notice du kit de raccords pour brancher son détendeur sur une bouteille de gaz étrangère",
   "lang": "fr",
   "url": "https://www.gok.de/media/00/b2/24/1714739519/0973530_ES_DE_EN_FR_IT.pdf#page=3",
   "type": "notice",
   "match": [
-   "eisex",
-   "eis-ex",
-   "antigel détendeur"
+   "euro-entnahme-set",
+   "euro-set",
+   "adaptateur bouteille"
   ],
   "statut_http": 200
  },
@@ -8313,10 +8306,2530 @@
   "title": "Page officielle des notices GOK",
   "lang": "fr",
   "url": "https://www.gok.de/de/Download-Center/",
-  "type": "page",
+  "type": "notice",
   "match": [
    "gok",
    "caramatic"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Whale",
+  "model": "Heat Air (gaz et électrique) SL5512 / SL7512, panneau iVan",
+  "title": "Mode d'emploi du chauffage Whale Heat Air avec panneau iVan (en anglais)",
+  "lang": "en",
+  "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/181.350_v4_1119_ap_db.pdf/43fc44b8065c11f0b268ca4463dbb22e",
+  "type": "notice",
+  "match": [
+   "whale heat air",
+   "sl5512",
+   "sl7512",
+   "ivan"
+  ],
+  "statut_http": 200,
+  "page_officielle": "https://whale.navico.com/"
+ },
+ {
+  "brand": "Whale",
+  "model": "Heat Air (gaz) SL3501 à SL6511",
+  "title": "Mode d'emploi du chauffage à gaz Whale Heat Air (en anglais)",
+  "lang": "en",
+  "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/181.351_V6_080420_so.pdf/37a6faaa065c11f090050626605f0566",
+  "type": "notice",
+  "match": [
+   "whale heat air",
+   "sl3511",
+   "sl5511",
+   "sl5611",
+   "sl6511"
+  ],
+  "statut_http": 200,
+  "page_officielle": "https://whale.navico.com/"
+ },
+ {
+  "brand": "Whale",
+  "model": "Heat Air (gaz et électrique) SL3512 à SL7512",
+  "title": "Mode d'emploi du chauffage Whale Heat Air gaz et électrique (en anglais)",
+  "lang": "en",
+  "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/181.353_v4_0720_SO.pdf/486482a4065c11f0a8ca0626605f0566",
+  "type": "notice",
+  "match": [
+   "whale heat air",
+   "sl3512",
+   "sl5512",
+   "sl7512"
+  ],
+  "statut_http": 200,
+  "page_officielle": "https://whale.navico.com/"
+ },
+ {
+  "brand": "Whale",
+  "model": "Heat Air (gaz, plusieurs langues) SL3501 à SL6511",
+  "title": "Mode d'emploi du chauffage à gaz Whale (plusieurs langues)",
+  "lang": "fr",
+  "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/181.365_v5_080420.pdf/e97e9de2065b11f090050626605f0566#page=8",
+  "type": "notice",
+  "match": [
+   "whale heat air",
+   "sl3511",
+   "sl5511",
+   "sl5611",
+   "sl6511"
+  ],
+  "statut_http": 200,
+  "page_officielle": "https://whale.navico.com/"
+ },
+ {
+  "brand": "Whale",
+  "model": "Heat Air (gaz et électrique) SL3512 à SL7512, version allemande",
+  "title": "Mode d'emploi du chauffage Whale gaz et électrique",
+  "lang": "fr",
+  "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/181.367_v3_0720_SO.pdf/503929e4065c11f094b8e249992b900d#page=14",
+  "type": "notice",
+  "match": [
+   "whale heat air",
+   "sl3512",
+   "sl5512",
+   "sl7512"
+  ],
+  "statut_http": 200,
+  "page_officielle": "https://whale.navico.com/"
+ },
+ {
+  "brand": "Whale",
+  "model": "Heat Air sous plancher (installation)",
+  "title": "Installation du chauffage Whale sous plancher",
+  "lang": "fr",
+  "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/181.372_v5_0122_ap_so+inc+languages.pdf/3f37f3b4065c11f082da723e63fc0c25#page=4",
+  "type": "notice",
+  "match": [
+   "whale heat air",
+   "sl5511",
+   "sl5512",
+   "sl7512"
+  ],
+  "statut_http": 200,
+  "page_officielle": "https://whale.navico.com/"
+ },
+ {
+  "brand": "Whale",
+  "model": "Expanse WL8212 / WL8202 (installation)",
+  "title": "Installation du chauffe-eau Whale Expanse gaz et électrique",
+  "lang": "fr",
+  "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/181.887_v5_BK_SO_MultiL_0622.pdf/9c0c44c8952d11efab6ade046207fae9#page=4",
+  "type": "notice",
+  "match": [
+   "expanse",
+   "whale expanse",
+   "wl8212",
+   "wl8202"
+  ],
+  "statut_http": 200,
+  "page_officielle": "https://whale.navico.com/"
+ },
+ {
+  "brand": "Whale",
+  "model": "Expanse WL8212 / WL8202",
+  "title": "Mode d'emploi du chauffe-eau Whale Expanse gaz et électrique (en anglais)",
+  "lang": "en",
+  "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/181.888_v5_DH0712.pdf/9c39a152952d11efafd4de046207fae9",
+  "type": "notice",
+  "match": [
+   "expanse",
+   "whale expanse",
+   "wl8212",
+   "wl8202"
+  ],
+  "statut_http": 200,
+  "page_officielle": "https://whale.navico.com/"
+ },
+ {
+  "brand": "Whale",
+  "model": "Expanse avec panneau iVan",
+  "title": "Mode d'emploi du chauffe-eau Whale Expanse avec panneau iVan (en anglais)",
+  "lang": "en",
+  "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/Expanse+GE+with+iVan+Op+Inst181.889_v4_BK.pdf/f535d1fa065b11f0a1000e487c38239b",
+  "type": "notice",
+  "match": [
+   "expanse",
+   "whale expanse",
+   "ivan"
+  ],
+  "statut_http": 200,
+  "page_officielle": "https://whale.navico.com/"
+ },
+ {
+  "brand": "Whale",
+  "model": "Expanse gaz seul WL8211 / WL8201 (installation)",
+  "title": "Installation du chauffe-eau Whale Expanse gaz",
+  "lang": "fr",
+  "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/Expanse+Gas+Only+Install+Inst_181.900_BK_SO_v4_0621.pdf/fa66938a065b11f0a1000e487c38239b#page=4",
+  "type": "notice",
+  "match": [
+   "expanse",
+   "wl8211",
+   "wl8201"
+  ],
+  "statut_http": 200,
+  "page_officielle": "https://whale.navico.com/"
+ },
+ {
+  "brand": "Whale",
+  "model": "Expanse gaz seul WL8211 / WL8201",
+  "title": "Mode d'emploi du chauffe-eau Whale Expanse gaz",
+  "lang": "fr",
+  "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/Expanse+Gas+Only+Op+Inst_181.901_SO_v4_0222.pdf/ff21dbfa065b11f09754da4519f161cd#page=4",
+  "type": "notice",
+  "match": [
+   "expanse",
+   "wl8211",
+   "wl8201"
+  ],
+  "statut_http": 200,
+  "page_officielle": "https://whale.navico.com/"
+ },
+ {
+  "brand": "Whale",
+  "model": "Chauffe-eau 8 l WH0802",
+  "title": "Installation et mode d'emploi du chauffe-eau Whale 8 litres gaz et électrique (en anglais)",
+  "lang": "en",
+  "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/8l_gas_and_electric_heater_installation_guide_2.pdf/990206e6106b11f0bca3a692fb5d8d69",
+  "type": "notice",
+  "match": [
+   "wh0802",
+   "whale 8l"
+  ],
+  "statut_http": 200,
+  "page_officielle": "https://whale.navico.com/"
+ },
+ {
+  "brand": "Whale",
+  "model": "Chauffe-eau 13 l WH1302",
+  "title": "Installation et mode d'emploi du chauffe-eau Whale 13 litres (en anglais)",
+  "lang": "en",
+  "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/water-heater_13l_installation_guide.pdf/f71060b6106b11f08bfc0e71b1a46680",
+  "type": "notice",
+  "match": [
+   "wh1302",
+   "whale 13l"
+  ],
+  "statut_http": 200,
+  "page_officielle": "https://whale.navico.com/"
+ },
+ {
+  "brand": "Whale",
+  "model": "Chauffe-eau 12 V S360EW",
+  "title": "Installation et mode d'emploi du chauffe-eau électrique 12 V Whale S360EW",
+  "lang": "fr",
+  "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/184.40_v5_1222_SO.pdf/a8a64766065b11f094132a3c19ddfeaa#page=10",
+  "type": "notice",
+  "match": [
+   "s360ew",
+   "chauffe-eau 12 v"
+  ],
+  "statut_http": 200,
+  "page_officielle": "https://whale.navico.com/"
+ },
+ {
+  "brand": "Whale",
+  "model": "Pompes immergées et en ligne",
+  "title": "Installation et mode d'emploi des pompes à eau immergées et en ligne Whale",
+  "lang": "fr",
+  "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/753.85_v7_0118_hm.pdf/23326e56065c11f0b8a6ca4463dbb22e#page=17",
+  "type": "notice",
+  "match": [
+   "whale pompe",
+   "pompe immergée",
+   "gp1002",
+   "gp1692"
+  ],
+  "statut_http": 200,
+  "page_officielle": "https://whale.navico.com/"
+ },
+ {
+  "brand": "Whale",
+  "model": "Watermaster High Flow IC EP1632",
+  "title": "Installation et mode d'emploi de la pompe extérieure Watermaster (en anglais)",
+  "lang": "en",
+  "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/180.156_v4_0616_ah_db.pdf/1f3fd266065c11f0a18a7ed0c28966ef",
+  "type": "notice",
+  "match": [
+   "watermaster",
+   "ep1632"
+  ],
+  "statut_http": 200,
+  "page_officielle": "https://whale.navico.com/"
+ },
+ {
+  "brand": "Whale",
+  "model": "Watermaster (pompe automatique)",
+  "title": "Installation et mode d'emploi de la pompe automatique Whale Watermaster",
+  "lang": "fr",
+  "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/sr_766.50_v1_0513.pdf/27c54f1a065c11f082da723e63fc0c25#page=8",
+  "type": "notice",
+  "match": [
+   "watermaster"
+  ],
+  "statut_http": 200,
+  "page_officielle": "https://whale.navico.com/"
+ },
+ {
+  "brand": "Whale",
+  "model": "Pompes extérieures",
+  "title": "Installation et mode d'emploi des pompes extérieures Whale (en anglais)",
+  "lang": "en",
+  "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/181.041_v2_1014_ah_db2.pdf/1c16ea52065c11f0a1000e487c38239b",
+  "type": "notice",
+  "match": [
+   "whale pompe extérieure"
+  ],
+  "statut_http": 200,
+  "page_officielle": "https://whale.navico.com/"
+ },
+ {
+  "brand": "Whale",
+  "model": "Superfil",
+  "title": "Installation et mode d'emploi de la pompe de remplissage Superfil (en anglais)",
+  "lang": "en",
+  "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/181.32_v8_0518_hm.pdf/1923f560065c11f0b2260e487c38239b",
+  "type": "notice",
+  "match": [
+   "superfil"
+  ],
+  "statut_http": 200,
+  "page_officielle": "https://whale.navico.com/"
+ },
+ {
+  "brand": "Whale",
+  "model": "Pressostat en ligne WU7207 / WU7210",
+  "title": "Installation et réglage du pressostat en ligne Whale",
+  "lang": "fr",
+  "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/inline_pressure_switch_installation_guide.pdf/99965e20102211f083310ee3a683d1a7#page=5",
+  "type": "notice",
+  "match": [
+   "pressostat whale",
+   "wu7207",
+   "wu7210"
+  ],
+  "statut_http": 200,
+  "page_officielle": "https://whale.navico.com/"
+ },
+ {
+  "brand": "Whale",
+  "model": "Gulper 320 (eaux grises)",
+  "title": "Installation de la pompe d'eaux usées Gulper 320",
+  "lang": "fr",
+  "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/182.95_v7_1119_sr_db-16pg-A4.pdf/148a0fe0065b11f0b00dd27b9e8d9575#page=5",
+  "type": "notice",
+  "match": [
+   "gulper"
+  ],
+  "statut_http": 200,
+  "page_officielle": "https://whale.navico.com/"
+ },
+ {
+  "brand": "Whale",
+  "model": "Babyfoot (pompe à pied)",
+  "title": "Entretien de la pompe à pied Babyfoot",
+  "lang": "fr",
+  "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/Babyfoot180.06_v4_0616_sh_db-2pg-A4.pdf/0f3882b4065c11f094b8e249992b900d",
+  "type": "notice",
+  "match": [
+   "babyfoot"
+  ],
+  "statut_http": 200,
+  "page_officielle": "https://whale.navico.com/"
+ },
+ {
+  "brand": "Whale",
+  "model": "Toute la gamme",
+  "title": "Page officielle des notices Whale",
+  "lang": "fr",
+  "url": "https://whale.navico.com/",
+  "type": "notice",
+  "match": [
+   "whale"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Propex",
+  "model": "Heatsource HS2000",
+  "title": "Installation et mode d'emploi du chauffage à gaz Propex HS2000 (en anglais)",
+  "lang": "en",
+  "url": "https://propexheatsource.co.uk/wp-content/uploads/2013/06/HS2000-from-April-2018.pdf",
+  "type": "notice",
+  "match": [
+   "hs2000",
+   "heatsource",
+   "propex"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Propex",
+  "model": "Heatsource HS2800",
+  "title": "Installation et mode d'emploi du chauffage à gaz Propex HS2800 (en anglais)",
+  "lang": "en",
+  "url": "https://propexheatsource.co.uk/wp-content/uploads/2013/06/HS2800-from-April-2018.pdf",
+  "type": "notice",
+  "match": [
+   "hs2800",
+   "heatsource",
+   "propex"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Propex",
+  "model": "Panneau iVan",
+  "title": "Guide rapide du panneau de commande iVan (en anglais)",
+  "lang": "en",
+  "url": "https://propexheatsource.co.uk/wp-content/uploads/2017/07/iVan-Quick-Guide.pdf",
+  "type": "notice",
+  "match": [
+   "ivan",
+   "propex"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Propex",
+  "model": "Toute la gamme",
+  "title": "Page officielle des notices Propex",
+  "lang": "fr",
+  "url": "https://www.propexheatsource.co.uk/",
+  "type": "notice",
+  "match": [
+   "propex"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Compact 4000 D / 4000 D Plus",
+  "title": "Manuel d'utilisation du chauffage diesel Alde Compact 4000 D / 4000 D Plus",
+  "lang": "fr",
+  "url": "https://products.alde.se/storage/media/176111728868f884686e7f9/v-400002-rev-2387-operating-4000-d-europe-en-de-fr-sv.pdf#page=58",
+  "type": "notice",
+  "match": [
+   "4000 d",
+   "compact 4000",
+   "4000d"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Compact 3030 / 3030 Plus (édition récente)",
+  "title": "Manuel d'utilisation du chauffage Alde Compact 3030 / 3030 Plus (édition récente)",
+  "lang": "fr",
+  "url": "https://products.alde.se/storage/media/172716917966f2829bab8de/v-303034-bruksanvisning-compact-3030-3030-plus-rev-2423-fr-lr.pdf#page=4",
+  "type": "notice",
+  "match": [
+   "3030",
+   "compact 3030",
+   "3030 plus"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Compact 3030 (panneau tactile)",
+  "title": "Guide rapide du panneau tactile Alde Compact 3030 / 3030 Plus",
+  "lang": "fr",
+  "url": "https://products.alde.se/storage/media/16788778376411a48df1a80/guide-rapide-du-panneau-de-commande-pour-alde-compact-30303030-plus.pdf",
+  "type": "notice",
+  "match": [
+   "3030",
+   "compact 3030"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Panneau tactile 3010613",
+  "title": "Guide rapide du panneau tactile Alde 3010613",
+  "lang": "fr",
+  "url": "https://products.alde.se/storage/media/15741652025dd3dad2e5771/guide-rapide-pour-le-panneau-tactile-alde-3010.pdf",
+  "type": "notice",
+  "match": [
+   "3010613",
+   "3010 613",
+   "compact 3010"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Compact 3020 HE (panneau tactile)",
+  "title": "Guide rapide du panneau tactile Alde 3020 HE",
+  "lang": "fr",
+  "url": "https://products.alde.se/storage/media/15741648505dd3d97258e65/guide-rapide-pour-le-panneau-tactile-alde-3020-he.pdf",
+  "type": "notice",
+  "match": [
+   "3020",
+   "3020 he"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Compact 3020 PS",
+  "title": "Mode d'emploi du chauffage Alde Compact 3020 PS (en anglais)",
+  "lang": "en",
+  "url": "https://products.alde.se/storage/media/16050974855fabd80d0eb79/v-302034-rev1981-bruk-3020-ps-lr.pdf",
+  "type": "notice",
+  "match": [
+   "3020 ps"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Compact 3020 HE (2014)",
+  "title": "Manuel d'utilisation du chauffage Alde Compact 3020 HE (2014)",
+  "lang": "fr",
+  "url": "https://products.alde.se/storage/media/15538567435c9df8e7e9575/v-3020-05-rev1442-bruksanvisning-alde-compact-3020he-fr.pdf",
+  "type": "notice",
+  "match": [
+   "3020",
+   "3020 he"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Compact 3020 HE (2015)",
+  "title": "Manuel d'utilisation du chauffage Alde Compact 3020 HE (2015)",
+  "lang": "fr",
+  "url": "https://products.alde.se/storage/media/15554011235cb589a317370/v-3020-05-rev1504-bruksanvisning-compact-3020he-fr.pdf",
+  "type": "notice",
+  "match": [
+   "3020",
+   "3020 he"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Compact 3000 92x / 93x / 94x",
+  "title": "Mode d'emploi du chauffage Alde Compact 3000 92x / 93x / 94x (en anglais)",
+  "lang": "en",
+  "url": "https://products.alde.se/storage/media/15554066375cb59f2dac770/bruksanvisning-92x-93x-94x-v-3000-06-rev-729.pdf",
+  "type": "notice",
+  "match": [
+   "compact 3000",
+   "3000 92",
+   "3000 93",
+   "3000 94"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Compact 3000 92x / 93x / 94x (installation)",
+  "title": "Installation du chauffage Alde Compact 3000 92x / 93x / 94x (en anglais)",
+  "lang": "en",
+  "url": "https://products.alde.se/storage/media/15554068995cb5a0337cc93/installationsanvisning-92x-93x-94x-v-3000-05-rev-729.pdf",
+  "type": "notice",
+  "match": [
+   "compact 3000"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Panneau 3010613",
+  "title": "Mode d'emploi et montage du panneau de commande Alde 3010613",
+  "lang": "fr",
+  "url": "https://products.alde.se/storage/media/15554041695cb5958955aa5/v-3010-57-rev-1297-bruksanvisning-monteringsanvisning-manoeverpanel-3010-613.pdf#page=27",
+  "type": "notice",
+  "match": [
+   "3010613",
+   "panneau alde"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Panneau 3010413",
+  "title": "Mode d'emploi du panneau de commande Alde 3010413",
+  "lang": "fr",
+  "url": "https://products.alde.se/storage/media/15554035215cb5930139194/manoverpanel-pekskarm-3010-413-v-3010-28-rev-1108.pdf#page=27",
+  "type": "notice",
+  "match": [
+   "3010413",
+   "panneau alde"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Panneau 3010213",
+  "title": "Mode d'emploi du panneau de commande Alde 3010213",
+  "lang": "fr",
+  "url": "https://products.alde.se/storage/media/15554025985cb58f66f2576/manoverpanel-lcd-3010-213-v-3010-31-rev-1199.pdf#page=63",
+  "type": "notice",
+  "match": [
+   "3010213",
+   "panneau alde"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Panneau 3010214",
+  "title": "Mode d'emploi du panneau de commande Alde 3010214 (en anglais)",
+  "lang": "en",
+  "url": "https://products.alde.se/storage/media/15554025175cb58f1503a60/manoverpanel-mekanisk-3010-214-v-3010-19-rev-964.pdf",
+  "type": "notice",
+  "match": [
+   "3010214",
+   "panneau alde"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Remplacement panneau 3010213 par 3010613",
+  "title": "Remplacer le panneau Alde 3010213 par le 3010613 (en anglais)",
+  "lang": "en",
+  "url": "https://products.alde.se/storage/media/15730357035dc29eb761d14/control-panel-3010213-to-3010613-v-3010-70-rev-1430.pdf",
+  "type": "notice",
+  "match": [
+   "3010213",
+   "3010613"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Smart Control",
+  "title": "Installation et mode d'emploi de la commande à distance Alde Smart Control",
+  "lang": "fr",
+  "url": "https://products.alde.se/storage/media/15554070325cb5a0b8a6ed0/bruks-och-installationsanvisning-alde-smart-control-v-3020-09-rev1593-se-en-de-fr.pdf#page=34",
+  "type": "notice",
+  "match": [
+   "alde smart control",
+   "smart control alde"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Voice Control",
+  "title": "Installation et mode d'emploi de la commande vocale Alde Voice Control",
+  "lang": "fr",
+  "url": "https://products.alde.se/storage/media/15746946265ddbeee270c50/installation-and-operating-instructions-for-alde-voice-control.pdf#page=46",
+  "type": "notice",
+  "match": [
+   "alde voice"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Alde Flow",
+  "title": "Installation du système d'eau chaude Alde Flow",
+  "lang": "fr",
+  "url": "https://products.alde.se/storage/media/15554074845cb5a27cef5b9/v-302019-rev1636-installationsanvisning-alde-flow.pdf#page=14",
+  "type": "notice",
+  "match": [
+   "alde flow"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Échangeur de chaleur 2968",
+  "title": "Montage de l'échangeur de chaleur Alde 2968 (chauffage par le moteur)",
+  "lang": "fr",
+  "url": "https://products.alde.se/storage/media/15554094535cb5aa2df3e2b/v-2968-01-rev-1129-installationsanvisning-vaermevaexlare-2968.pdf#page=8",
+  "type": "notice",
+  "match": [
+   "2968",
+   "échangeur alde"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Comfort 2928 (thermostat)",
+  "title": "Mode d'emploi du thermostat Alde Comfort 2928",
+  "lang": "fr",
+  "url": "https://products.alde.se/storage/media/15554077265cb5a36e143ee/bruksanvisning-v-2928-02-rev-1091.pdf#page=27",
+  "type": "notice",
+  "match": [
+   "2928",
+   "alde comfort"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Comfort 2923 (thermostat)",
+  "title": "Mode d'emploi du thermostat Alde Comfort 2923",
+  "lang": "fr",
+  "url": "https://products.alde.se/storage/media/15554081755cb5a52fbdca1/v-2923-01-rev-1163-bruksanvisning-comfort-2923.pdf#page=27",
+  "type": "notice",
+  "match": [
+   "2923",
+   "alde comfort"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Comfort 2925 Balance",
+  "title": "Mode d'emploi du thermostat Alde Comfort 2925 Balance",
+  "lang": "fr",
+  "url": "https://products.alde.se/storage/media/15695713335d8dc205b1777/manual-alde-2925-balance.pdf",
+  "type": "notice",
+  "match": [
+   "2925",
+   "alde comfort"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Détecteur de fuites 4071",
+  "title": "Notice du détecteur de fuites de gaz Alde 4071",
+  "lang": "fr",
+  "url": "https://products.alde.se/storage/media/169804936265362d52b3636/v-407102-rev1992-leak-detector-4071-fr.pdf",
+  "type": "notice",
+  "match": [
+   "4071",
+   "détecteur de fuites alde"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "AquaClear (filtre à charbon)",
+  "title": "Installation du filtre à charbon pour Alde AquaClear",
+  "lang": "fr",
+  "url": "https://products.alde.se/storage/media/169890961765434db172aad/v-303032-rev-2186-byte-av-alde-water-carbon-filter-4-sprak-tryck.pdf",
+  "type": "notice",
+  "match": [
+   "aquaclear"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Protection de surcharge 3010246",
+  "title": "Notice de la protection de surcharge Alde 3010246",
+  "lang": "sv",
+  "url": "https://products.alde.se/storage/media/15554045295cb596f1ccd63/belastningsvakt-3010-246-v-3010-25-rev-1109.pdf",
+  "type": "notice",
+  "match": [
+   "3010246",
+   "surcharge alde"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Résistances électriques 2737 / 2762 / 2763",
+  "title": "Notice des résistances électriques Alde 2737 / 2762 / 2763 (en anglais)",
+  "lang": "en",
+  "url": "https://products.alde.se/storage/media/15554091485cb5a8fcbc3a7/v-2737-01-rev-809-instruktionsbok-elpatron-se-gb-de.pdf",
+  "type": "notice",
+  "match": [
+   "2737",
+   "2762",
+   "2763"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Résistance électrique 2772",
+  "title": "Notice de la résistance électrique Alde 2772 (en anglais)",
+  "lang": "en",
+  "url": "https://products.alde.se/storage/media/15554092905cb5a98ab3aca/bruks-och-installationsanv-2772-v-2772-01-rev-1132.pdf",
+  "type": "notice",
+  "match": [
+   "2772"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Liquide de chauffage (glycol)",
+  "title": "Pourquoi et quand changer le glycol du chauffage Alde",
+  "lang": "fr",
+  "url": "https://products.alde.se/storage/media/1771857564699c669c957c0/pourquoi-faut-il-changer-de-glycol-web.pdf",
+  "type": "guide",
+  "match": [
+   "glycol",
+   "alde glycol",
+   "alde"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alde",
+  "model": "Toute la gamme",
+  "title": "Page officielle des notices Alde",
+  "lang": "fr",
+  "url": "https://fr.alde.se/manuels-et-documents/",
+  "type": "notice",
+  "match": [
+   "alde"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Autoterm",
+  "model": "Mini Control",
+  "title": "Mode d'emploi de la commande Autoterm Mini Control",
+  "lang": "fr",
+  "url": "https://cdn.autoterm.com/FR_Mini_Control_-_user_manual_v09_-_02.2026.pdf#page=3",
+  "type": "notice",
+  "match": [
+   "mini control",
+   "autoterm"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Autoterm",
+  "model": "Touch Control (guide rapide)",
+  "title": "Guide rapide de la commande Autoterm Touch Control",
+  "lang": "fr",
+  "url": "https://cdn.autoterm.com/Manuals/Control+panels/PU-28/1518//FR_Touch_Control_Quick_start_guide_v02_10_2025_6cdcdedcb1.pdf",
+  "type": "notice",
+  "match": [
+   "touch control",
+   "autoterm"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Autoterm",
+  "model": "Touch Control",
+  "title": "Mode d'emploi complet de la commande Autoterm Touch Control (en anglais)",
+  "lang": "en",
+  "url": "https://cdn.autoterm.com/Manuals/Control%20panels/PU-28/EN%20Touch%20Control%20-%20user%20manual%20v02%20-%2010.2025.pdf",
+  "type": "notice",
+  "match": [
+   "touch control",
+   "autoterm"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Autoterm",
+  "model": "Air 2D / 4D / 9D",
+  "title": "Installation et mode d'emploi des chauffages à air Autoterm Air 2D / 4D / 9D",
+  "lang": "fr",
+  "url": "https://cdn.autoterm.com/Manuals/Heaters/Air%20Install%20Operation/AIR%20FR%20Installation%20Manual%20v06.2022.pdf#page=3",
+  "type": "notice",
+  "match": [
+   "air 2d",
+   "air 4d",
+   "air 9d",
+   "autoterm",
+   "planar",
+   "autoterm air"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Autoterm",
+  "model": "Air 2D / 4D / 9D (édition 2026)",
+  "title": "Installation et mode d'emploi des chauffages à air Autoterm Air (édition 2026) (en anglais)",
+  "lang": "en",
+  "url": "https://cdn.autoterm.com/manuals/heaters/2-air-install-operation/air-manual-2026/air-en-installation-manual-v092026-september-2026.pdf",
+  "type": "notice",
+  "match": [
+   "air 2d",
+   "air 4d",
+   "air 9d",
+   "autoterm",
+   "planar"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Autoterm",
+  "model": "Air 2D / 4D (réparation, atelier)",
+  "title": "Manuel de réparation des chauffages à air Autoterm Air (atelier)",
+  "lang": "fr",
+  "url": "https://cdn.autoterm.com/Manuals/Heaters/Planar%20Repair/air-manuel-de-reparation-fr-v112022-1-1.pdf#page=3",
+  "type": "notice",
+  "match": [
+   "air 2d",
+   "air 4d",
+   "autoterm",
+   "planar"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Autoterm",
+  "model": "Push Control",
+  "title": "Mode d'emploi de la commande Autoterm Push Control",
+  "lang": "fr",
+  "url": "https://cdn.autoterm.com/Manuals/Push%20Button/Push%20Control%20FR%2009.2024%20-%20v1.2%20-%20Compatible%20with%20Panels%20-%20edit.pdf#page=3",
+  "type": "notice",
+  "match": [
+   "push control",
+   "autoterm"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Autoterm",
+  "model": "Comfort Control",
+  "title": "Mode d'emploi de la commande Autoterm Comfort Control",
+  "lang": "fr",
+  "url": "https://cdn.autoterm.com/Manuals/Control%20panels/Comfort%20Control%20V1/Comfort%20Control%20FR%2006.2021-v1.20%20A4%2022.pdf",
+  "type": "notice",
+  "match": [
+   "comfort control",
+   "autoterm"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Autoterm",
+  "model": "Panneaux PU-16 / PU-22",
+  "title": "Mode d'emploi des panneaux numériques Autoterm PU-16 / PU-22 (en anglais)",
+  "lang": "en",
+  "url": "https://cdn.autoterm.com/Manuals/Control%20panels/PU16-22/PU16-22%20EN.pdf",
+  "type": "notice",
+  "match": [
+   "pu-16",
+   "pu-22",
+   "pu16",
+   "pu22"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Autoterm",
+  "model": "Adaptateur haute altitude",
+  "title": "Notice de l'adaptateur haute altitude Autoterm (en anglais)",
+  "lang": "en",
+  "url": "https://cdn.autoterm.com/manuals/ha-kit/EN_HA_ADAPTER_v08.2026_1.pdf",
+  "type": "notice",
+  "match": [
+   "autoterm altitude",
+   "ha adapter"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Autoterm",
+  "model": "Réducteur de pression carburant",
+  "title": "Notice du réducteur de pression de carburant Autoterm (en anglais)",
+  "lang": "en",
+  "url": "https://cdn.autoterm.com/manuals/fuel-pressure-reducer-kit/EN_FUEL_REGULATOR_v04.2026-1.pdf",
+  "type": "notice",
+  "match": [
+   "autoterm"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Autoterm",
+  "model": "Modem QSTART",
+  "title": "Guide rapide du modem Autoterm QSTART (en anglais)",
+  "lang": "en",
+  "url": "https://cdn.autoterm.com/manuals/modem-qstart/modem-qstart-at0060-quick-start-guide-v01_-_04.2026.pdf",
+  "type": "notice",
+  "match": [
+   "qstart",
+   "modem autoterm"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Autoterm",
+  "model": "monoBOIL (chauffe-eau)",
+  "title": "Mode d'emploi du chauffe-eau Autoterm monoBOIL",
+  "lang": "fr",
+  "url": "https://cdn.autoterm.com/Manuals/monoBOIL/monoBOIL-Anleitung-EN-DE-FR-ES.pdf#page=7",
+  "type": "notice",
+  "match": [
+   "monoboil"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Autoterm",
+  "model": "combiBOIL 7 l / 12 l (chauffe-eau)",
+  "title": "Mode d'emploi du chauffe-eau Autoterm combiBOIL",
+  "lang": "fr",
+  "url": "https://cdn.autoterm.com/Manuals/Boiler/24-09-combiBOIL-Anleitung-EN-DE-FR-ES-Rev-2.pdf#page=7",
+  "type": "notice",
+  "match": [
+   "combiboil"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Autoterm",
+  "model": "Comfort Boiler Control",
+  "title": "Mode d'emploi de la commande Comfort Boiler Control (en anglais)",
+  "lang": "en",
+  "url": "https://cdn.autoterm.com/Manuals/Comfort%20Boiler%20Control/Comfort%20Boiler%20Control%20EN%2010.2023%20-%20v1.1.pdf",
+  "type": "notice",
+  "match": [
+   "comfort boiler"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Autoterm",
+  "model": "Thermostat automatique AT7-0023",
+  "title": "Mode d'emploi du thermostat automatique Autoterm",
+  "lang": "es",
+  "url": "https://cdn.autoterm.com/Manuals/Boiler%20Thermostat/Automatic%20Thermostat-AT7-0023-CB-Manual.pdf",
+  "type": "notice",
+  "match": [
+   "autoterm thermostat"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Autoterm",
+  "model": "Mitigeur thermostatique AT0062",
+  "title": "Notice du mitigeur thermostatique Autoterm (en anglais)",
+  "lang": "en",
+  "url": "https://cdn.autoterm.com/Manuals/AT0062%20-%20thermostatic%20mixing%20valve/AT0062%20Thermostatic%20mixing%20valve%20manual%20FR.pdf",
+  "type": "notice",
+  "match": [
+   "autoterm mitigeur"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Autoterm",
+  "model": "Flow 5 / Binar 5S (montage)",
+  "title": "Manuel de montage du chauffage à eau Autoterm Flow 5 / Binar 5S",
+  "lang": "fr",
+  "url": "https://cdn.autoterm.com/Manuals/Heaters/BInar%205S%20Installation/binar-5s-manuel-de-montage-fr-v102022-1-1.pdf",
+  "type": "notice",
+  "match": [
+   "flow 5",
+   "binar",
+   "binar 5s"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Autoterm",
+  "model": "Flow 5 / Binar 5S (réparation, atelier)",
+  "title": "Manuel de réparation du chauffage à eau Binar 5S (atelier)",
+  "lang": "fr",
+  "url": "https://cdn.autoterm.com/Manuals/Heaters/Binar%205S%20Repair/binar-5s-fr-repman-v122022-1.pdf",
+  "type": "notice",
+  "match": [
+   "flow 5",
+   "binar",
+   "binar 5s"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Autoterm",
+  "model": "Baltica (système)",
+  "title": "Mode d'emploi du système Autoterm Baltica (en anglais)",
+  "lang": "en",
+  "url": "https://cdn.autoterm.com/manuals/baltica-system/EN_BALTICA_User_s_manual_v04.2026-1_WEB.pdf",
+  "type": "notice",
+  "match": [
+   "baltica"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Autoterm",
+  "model": "Baltica Control",
+  "title": "Mode d'emploi du panneau Autoterm Baltica Control (en anglais)",
+  "lang": "en",
+  "url": "https://cdn.autoterm.com/manuals/baltica-control/EN_BALTICA_CONTROL_User_s_manual_v05.2026-1.pdf",
+  "type": "notice",
+  "match": [
+   "baltica control",
+   "baltica"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Autoterm",
+  "model": "Travel Box 2.0",
+  "title": "Mode d'emploi du chauffage portable Autoterm Travel Box 2.0 (en anglais)",
+  "lang": "en",
+  "url": "https://cdn.autoterm.com/Manuals/Travel%20Box%202.0/travel-box-20-v012025-euus.pdf",
+  "type": "notice",
+  "match": [
+   "travel box"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Autoterm",
+  "model": "Toute la gamme",
+  "title": "Page officielle des notices Autoterm",
+  "lang": "fr",
+  "url": "https://autoterm.com/",
+  "type": "notice",
+  "match": [
+   "autoterm",
+   "planar"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Webasto",
+  "model": "Air Top 2000 (ancien)",
+  "title": "Notice d'utilisation et d'entretien du chauffage à air Air Top 2000",
+  "lang": "fr",
+  "url": "https://dealers.webasto.com/service/files_content.aspx?Files_FileId=1888",
+  "type": "notice",
+  "match": [
+   "air top 2000",
+   "airtop 2000"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Webasto",
+  "model": "Air Top 2000 S (ancien)",
+  "title": "Notice d'utilisation et d'entretien du chauffage à air Air Top 2000 S",
+  "lang": "fr",
+  "url": "https://dealers.webasto.com/service/files_content.aspx?Files_FileId=1903",
+  "type": "notice",
+  "match": [
+   "air top 2000 s",
+   "airtop 2000 s"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Webasto",
+  "model": "Air Top 3500 / 5000 (ancien)",
+  "title": "Notice d'utilisation et d'entretien des chauffages à air Air Top 3500 / 5000",
+  "lang": "fr",
+  "url": "https://dealers.webasto.com/service/files_content.aspx?Files_FileId=1916",
+  "type": "notice",
+  "match": [
+   "air top 3500",
+   "air top 5000"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Webasto",
+  "model": "Élément de commande (sélecteur rotatif)",
+  "title": "Notice d'utilisation du sélecteur rotatif Webasto (voyants, code de défaut)",
+  "lang": "fr",
+  "url": "https://dealers.webasto.com/service/files_content.aspx?Files_FileId=16027",
+  "type": "notice",
+  "match": [
+   "webasto commande",
+   "sélecteur rotatif webasto"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Webasto",
+  "model": "Air Top 2000 ST",
+  "title": "Notice d'utilisation du chauffage à air Air Top 2000 ST",
+  "lang": "fr",
+  "url": "https://dealers.webasto.com/service/files_content.aspx?Files_FileId=13133",
+  "type": "notice",
+  "match": [
+   "air top 2000 st",
+   "airtop 2000 st"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Webasto",
+  "model": "Air Top 2000 STC",
+  "title": "Mode d'emploi du chauffage à air Air Top 2000 STC (en anglais)",
+  "lang": "en",
+  "url": "https://dealers.webasto.com/service/files_content.aspx?Files_FileId=30916",
+  "type": "notice",
+  "match": [
+   "air top 2000 stc",
+   "airtop 2000 stc"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Webasto",
+  "model": "Air Top Evo 40 / 55 (camping-car)",
+  "title": "Mode d'emploi du chauffage à air Air Top Evo 40 / 55 pour camping-car (en anglais)",
+  "lang": "en",
+  "url": "https://dealers.webasto.com/service/files_content.aspx?Files_FileId=16460",
+  "type": "notice",
+  "match": [
+   "air top evo",
+   "evo 40",
+   "evo 55"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Webasto",
+  "model": "Telestart T99",
+  "title": "Notice d'utilisation et d'installation de la télécommande Telestart T99",
+  "lang": "fr",
+  "url": "https://dealers.webasto.com/service/files_content.aspx?Files_FileId=27552#page=3",
+  "type": "notice",
+  "match": [
+   "telestart",
+   "t99"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Webasto",
+  "model": "Dual Top Evo 7 / 8",
+  "title": "Mode d'emploi du chauffage et chauffe-eau Dual Top Evo 7 / 8 (en anglais)",
+  "lang": "en",
+  "url": "https://dealers.webasto.com/service/files_content.aspx?Files_FileId=19007",
+  "type": "notice",
+  "match": [
+   "dual top",
+   "dualtop",
+   "dual top evo"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Webasto",
+  "model": "Dual Top Evo 6",
+  "title": "Mode d'emploi du chauffage et chauffe-eau Dual Top Evo 6 (en anglais)",
+  "lang": "en",
+  "url": "https://dealers.webasto.com/service/files_content.aspx?Files_FileId=18984",
+  "type": "notice",
+  "match": [
+   "dual top",
+   "dualtop",
+   "dual top evo"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Webasto",
+  "model": "Cool Top Vario 10 E",
+  "title": "Mode d'emploi du climatiseur Webasto Cool Top Vario 10 E",
+  "lang": "fr",
+  "url": "https://dealers.webasto.com/service/files_content.aspx?Files_FileId=10785#page=16",
+  "type": "notice",
+  "match": [
+   "cool top",
+   "cool top vario"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Webasto",
+  "model": "Cool Top 110 à 360 RT-C",
+  "title": "Mode d'emploi des climatiseurs de toit Webasto Cool Top RT-C",
+  "lang": "fr",
+  "url": "https://dealers.webasto.com/service/files_content.aspx?Files_FileId=28122#page=17",
+  "type": "notice",
+  "match": [
+   "cool top",
+   "cool top 110"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Webasto",
+  "model": "Toute la gamme",
+  "title": "Page officielle des notices Webasto",
+  "lang": "fr",
+  "url": "https://dealers.webasto.com/Sections/Public/Documents.aspx?CategoryId=9&ProductId=184&ProductTypeId=10&SectionId=6&ShowResult=true",
+  "type": "notice",
+  "match": [
+   "webasto"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Eberspächer",
+  "model": "EasyStart T",
+  "title": "Notice d'utilisation de la minuterie EasyStart T",
+  "lang": "fr",
+  "url": "https://www.eberspaecher.com/fileadmin/data/countrysites/EB_Frankreich/pdf/applications/FR_260805_notice_utilisation_EasyStart_T.pdf#page=3",
+  "type": "notice",
+  "match": [
+   "easystart t",
+   "easy start t",
+   "easystart timer"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Eberspächer",
+  "model": "EasyStart R",
+  "title": "Mode d'emploi de la télécommande EasyStart R (en anglais)",
+  "lang": "en",
+  "url": "https://www.eberspaecher.com/fileadmin/data/microsites/pkw/pdf/Bedienungsanleitungen/Aktuell/eberspaecher_manual_EasyStarR_en.pdf",
+  "type": "notice",
+  "match": [
+   "easystart r",
+   "easy start r"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Eberspächer",
+  "model": "EasyStart R+",
+  "title": "Mode d'emploi de la télécommande EasyStart R+ (en anglais)",
+  "lang": "en",
+  "url": "https://www.eberspaecher.com/fileadmin/data/microsites/pkw/pdf/Bedienungsanleitungen/Aktuell/eberspaecher_manual_EasyStarRplus_en.pdf",
+  "type": "notice",
+  "match": [
+   "easystart r+",
+   "easy start r+"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Eberspächer",
+  "model": "EasyStart Web",
+  "title": "Mode d'emploi de la commande par téléphone EasyStart Web (en anglais)",
+  "lang": "en",
+  "url": "https://www.eberspaecher.com/fileadmin/data/corporatesite/pdf/technische_doku/EasyStart_Web/Additional_Product_Information/22.1000.34.5105.0E_EN_0725.pdf",
+  "type": "notice",
+  "match": [
+   "easystart web",
+   "easy start web"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Eberspächer",
+  "model": "Airtronic 3",
+  "title": "Description technique du chauffage à air Airtronic 3 (en anglais)",
+  "lang": "en",
+  "url": "https://www.eberspaecher.com/fileadmin/data/corporatesite/pdf/technische_doku/TB/Luftheizger%C3%A4te/Airtronic_3/25.2953.90.0001.0A_EN_0424.pdf",
+  "type": "notice",
+  "match": [
+   "airtronic 3"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Eberspächer",
+  "model": "Panneau de commande (ancien)",
+  "title": "Mode d'emploi de l'ancien panneau de commande Eberspächer (en anglais)",
+  "lang": "en",
+  "url": "https://www.eberspaecher.com/fileadmin/data/microsites/pkw/pdf/Bedienungsanleitungen/Archiv/operating_instructions_operation_unit_en.pdf",
+  "type": "notice",
+  "match": [
+   "eberspächer"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Eberspächer",
+  "model": "Calltronic",
+  "title": "Mode d'emploi de la commande par téléphone Calltronic (en anglais)",
+  "lang": "en",
+  "url": "https://www.eberspaecher.com/fileadmin/data/microsites/pkw/pdf/Bedienungsanleitungen/Archiv/manual_calltronic08_en.pdf",
+  "type": "notice",
+  "match": [
+   "calltronic"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Eberspächer",
+  "model": "Mini-horloge",
+  "title": "Mode d'emploi de la mini-horloge Eberspächer (en anglais)",
+  "lang": "en",
+  "url": "https://www.eberspaecher.com/fileadmin/data/microsites/pkw/pdf/Bedienungsanleitungen/Archiv/manual_mini_clock_en.pdf",
+  "type": "notice",
+  "match": [
+   "mini-horloge",
+   "mini-uhr"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Eberspächer",
+  "model": "Horloge modulaire",
+  "title": "Mode d'emploi de l'horloge modulaire Eberspächer (en anglais)",
+  "lang": "en",
+  "url": "https://www.eberspaecher.com/fileadmin/data/microsites/pkw/pdf/Bedienungsanleitungen/Archiv/manual_module_timer_en.pdf",
+  "type": "notice",
+  "match": [
+   "horloge modulaire",
+   "701",
+   "modul-uhr"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Eberspächer",
+  "model": "Toute la gamme",
+  "title": "Page officielle des notices Eberspächer",
+  "lang": "fr",
+  "url": "https://www.eberspaecher.com/en/download-center/operating-instructions/current-models",
+  "type": "notice",
+  "match": [
+   "eberspächer",
+   "eberspacher",
+   "airtronic",
+   "hydronic"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Eberspächer",
+  "model": "Anciens modèles",
+  "title": "Page officielle des anciennes notices Eberspächer",
+  "lang": "fr",
+  "url": "https://www.eberspaecher.com/en/download-center/operating-instructions/archive",
+  "type": "notice",
+  "match": [
+   "eberspächer",
+   "eberspacher"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "MaxxAir",
+  "model": "MaxxFan / MaxxFan Plus (international)",
+  "title": "Installation du ventilateur de toit MaxxFan / MaxxFan Plus (en anglais)",
+  "lang": "en",
+  "url": "https://library.maxxair.com/wp-content/uploads/2023/03/02_international-maxxfan-maxxfan-plus-installation-instructions.pdf",
+  "type": "notice",
+  "match": [
+   "maxxfan",
+   "maxxfan plus"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "MaxxAir",
+  "model": "MaxxFan Deluxe (international)",
+  "title": "Installation et mode d'emploi du ventilateur de toit MaxxFan Deluxe (en anglais)",
+  "lang": "en",
+  "url": "https://library.maxxair.com/wp-content/uploads/2023/03/axl-mxr_maxxfan-deluxe-international-08-2019.pdf",
+  "type": "notice",
+  "match": [
+   "maxxfan deluxe",
+   "maxxfan"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "MaxxAir",
+  "model": "MaxxFan Deluxe",
+  "title": "Installation du ventilateur de toit MaxxFan Deluxe (édition 2017) (en anglais)",
+  "lang": "en",
+  "url": "https://library.maxxair.com/wp-content/uploads/2023/03/11e90001k_maxxfan-deluxe-install-11-2017.pdf",
+  "type": "notice",
+  "match": [
+   "maxxfan deluxe"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "MaxxAir",
+  "model": "MaxxFan Mini / MaxxFan / MaxxFan Plus",
+  "title": "Installation des ventilateurs MaxxFan Mini, MaxxFan et MaxxFan Plus (en anglais)",
+  "lang": "en",
+  "url": "https://library.maxxair.com/wp-content/uploads/2023/03/11f90000k_maxxfanmini-maxxfan-maxxfan-plus-install-01-2018.pdf",
+  "type": "notice",
+  "match": [
+   "maxxfan mini",
+   "maxxfan",
+   "maxxfan plus"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "MaxxAir",
+  "model": "MaxxFan Mini Deluxe",
+  "title": "Installation et mode d'emploi du MaxxFan Mini Deluxe (en anglais)",
+  "lang": "en",
+  "url": "https://library.maxxair.com/wp-content/uploads/2023/03/10a03893z_mxfan-mini-deluxe-iom-05-24-2019.pdf",
+  "type": "notice",
+  "match": [
+   "maxxfan mini deluxe"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "MaxxAir",
+  "model": "MaxxFan Mini / Mini Plus",
+  "title": "Installation et mode d'emploi du MaxxFan Mini / Mini Plus",
+  "lang": "fr",
+  "url": "https://library.maxxair.com/wp-content/uploads/2023/03/10d03708z_maxxair-mini-maxxfan-mini-mini-plus_iom-05-2019-1.pdf#page=4",
+  "type": "notice",
+  "match": [
+   "maxxfan mini"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "MaxxAir",
+  "model": "MaxxFan Dome",
+  "title": "Installation et mode d'emploi du MaxxFan Dome (en anglais)",
+  "lang": "en",
+  "url": "https://library.maxxair.com/wp-content/uploads/2023/03/11-90056_mxr-maxxfan-dome-iom-09-24-2019-1.pdf",
+  "type": "notice",
+  "match": [
+   "maxxfan dome"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "MaxxAir",
+  "model": "Commandes murales 4, 5 et 6 touches",
+  "title": "Mode d'emploi des commandes murales MaxxAir (en anglais)",
+  "lang": "en",
+  "url": "https://library.maxxair.com/wp-content/uploads/2023/03/maxxair-4-5-6-key-wall-control-installation-and-operation-manual.pdf",
+  "type": "notice",
+  "match": [
+   "commande maxxfan",
+   "maxxfan"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "MaxxAir",
+  "model": "SkyMaxx / SkyMaxx Plus",
+  "title": "Installation et mode d'emploi du lanterneau SkyMaxx",
+  "lang": "fr",
+  "url": "https://library.maxxair.com/wp-content/uploads/2023/03/11b90014i_skymaxx-skymaxx-plus-international-iom-07-2019.pdf#page=6",
+  "type": "notice",
+  "match": [
+   "skymaxx"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "MaxxAir",
+  "model": "SkyMaxx LX / LX Plus",
+  "title": "Installation et mode d'emploi du lanterneau SkyMaxx LX",
+  "lang": "fr",
+  "url": "https://library.maxxair.com/wp-content/uploads/2023/03/11c90029i_skymaxx-lx-skymaxx-lx-plus-international-iom-10-2019.pdf#page=7",
+  "type": "notice",
+  "match": [
+   "skymaxx lx",
+   "skymaxx"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "MaxxAir",
+  "model": "MaxxShade",
+  "title": "Installation du store MaxxShade (en anglais)",
+  "lang": "en",
+  "url": "https://library.maxxair.com/wp-content/uploads/2023/03/10-03911z_maxxshade-iom-05-2018.pdf",
+  "type": "notice",
+  "match": [
+   "maxxshade"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "MaxxAir",
+  "model": "Toute la gamme",
+  "title": "Page officielle des notices MaxxAir",
+  "lang": "fr",
+  "url": "https://www.maxxair.com/",
+  "type": "notice",
+  "match": [
+   "maxxair",
+   "maxxfan"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "X-107",
+  "title": "Manuel de l'autoradio Xzent X-107",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1705/2026-12-03_manual_x-107_fr_web_revb.pdf",
+  "type": "notice",
+  "match": [
+   "x-107"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "X-127",
+  "title": "Manuel de l'autoradio Xzent X-127",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1598/2026-02_03_x-127_usermanual_en_de_fr_it_revb.pdf#page=28",
+  "type": "notice",
+  "match": [
+   "x-127"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "X-127 (mise à jour)",
+  "title": "Mettre à jour l'autoradio Xzent X-127",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1598/xzent_x-127_update_instruction_v3_9_fr_revb.pdf",
+  "type": "guide",
+  "match": [
+   "x-127"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "X-527",
+  "title": "Manuel de l'autoradio Xzent X-527",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1668/2026-10-28_x-527_manual_fr_revb.pdf",
+  "type": "notice",
+  "match": [
+   "x-527"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "X-F275 (Ducato)",
+  "title": "Manuel de l'autoradio Xzent X-F275 pour Fiat Ducato",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1546/2026-01-29_manual_x-f275_en_de_fr_it_revd.pdf#page=24",
+  "type": "notice",
+  "match": [
+   "x-f275",
+   "ducato radio"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "X-F275 (montage Ducato série 7)",
+  "title": "Montage du Xzent X-F275 dans un Ducato série 7",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1546/mounting_instruction_x-f275_fr_serie7.pdf#page=4",
+  "type": "notice",
+  "match": [
+   "x-f275"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "X-F275 (montage Ducato série 8)",
+  "title": "Montage du Xzent X-F275 dans un Ducato série 8",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1546/montage_x-f275_en_fr_serie8_n-xfduc8_web_reva.pdf#page=4",
+  "type": "notice",
+  "match": [
+   "x-f275"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "Navigation Xzent",
+  "title": "Guide rapide de la navigation Xzent (version camping-car)",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1546/2021-04-20_nav_quickstartguide_nextgen_en_de_fr_it_nl_cz_web_reva.pdf#page=21",
+  "type": "notice",
+  "match": [
+   "xzent navigation",
+   "x-map"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "X-MAP27",
+  "title": "Manuel du logiciel de navigation X-MAP27",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1546/2020-04-20_x-map27-series_fr.pdf",
+  "type": "notice",
+  "match": [
+   "x-map27",
+   "x-map"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "Cartes de navigation",
+  "title": "Mettre à jour les cartes de navigation Xzent",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1546/xzent_mises_a_jour_cartes_navigation_fr.pdf",
+  "type": "guide",
+  "match": [
+   "xzent navigation",
+   "x-map"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "X-F275 (mise à jour)",
+  "title": "Mettre à jour l'autoradio Xzent X-F275",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1546/xzent_x-f275_zip_update_instruction_v4_4_fr_revb.pdf",
+  "type": "guide",
+  "match": [
+   "x-f275"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "X-F285 (Ducato)",
+  "title": "Manuel de l'autoradio Xzent X-F285 pour Fiat Ducato",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1571/2026-01-29_deviceusermanual_x-f285_en_de_fr_it_reve.pdf#page=22",
+  "type": "notice",
+  "match": [
+   "x-f285"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "X-F285 (montage)",
+  "title": "Montage du Xzent X-F285",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1571/2022-04-05_installationmanual_x-f285_fr_en_reva.pdf#page=6",
+  "type": "notice",
+  "match": [
+   "x-f285"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "X-F285 (réception GPS)",
+  "title": "X-F285 : résoudre une mauvaise réception GPS",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1571/2022-04-05_x-f285_servicebulletin_gps-reception_fr_reva.pdf",
+  "type": "guide",
+  "match": [
+   "x-f285",
+   "gps"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "X-222",
+  "title": "Manuel de l'autoradio Xzent X-222",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1071/manual_x-222_fr.pdf",
+  "type": "notice",
+  "match": [
+   "x-222"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "X-227",
+  "title": "Manuel de l'autoradio Xzent X-227",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1441/2026-01-29_deviceusermanual_x-227_en_de_fr_it_revc.pdf#page=20",
+  "type": "notice",
+  "match": [
+   "x-227"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "X-402",
+  "title": "Manuel de l'autoradio Xzent X-402",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1139/manual_x-402_fr.pdf",
+  "type": "notice",
+  "match": [
+   "x-402"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "X-422",
+  "title": "Manuel de l'autoradio Xzent X-422",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1097/manual_x-422_fr.pdf",
+  "type": "notice",
+  "match": [
+   "x-422"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "X-427",
+  "title": "Manuel de l'autoradio Xzent X-427",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1442/2026-01-29_deviceusermanual_x-427_en_de_fr_it_revc.pdf#page=20",
+  "type": "notice",
+  "match": [
+   "x-427"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "X-522",
+  "title": "Manuel de l'autoradio Xzent X-522",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1036/manual_x-522_fr.pdf",
+  "type": "notice",
+  "match": [
+   "x-522"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "X-F220 (Ducato)",
+  "title": "Manuel de l'autoradio Xzent X-F220",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1155/manual_x-f220_fr.pdf",
+  "type": "notice",
+  "match": [
+   "x-f220"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "X-F270 (Ducato)",
+  "title": "Manuel de l'autoradio Xzent X-F270",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1252/deviceusermanual_x-f270_en_de_fr_it_revc.pdf#page=20",
+  "type": "notice",
+  "match": [
+   "x-f270"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "X-F270 (montage)",
+  "title": "Montage du Xzent X-F270",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1252/2021-01-25_x-f270_installationmanual_fr_reva.pdf#page=4",
+  "type": "notice",
+  "match": [
+   "x-f270"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "X-F280 (Ducato)",
+  "title": "Manuel de l'autoradio Xzent X-F280",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1260/deviceusermanual_x-f280_en_de_fr_it_revd.pdf#page=20",
+  "type": "notice",
+  "match": [
+   "x-f280"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "X-F280 (montage)",
+  "title": "Montage du Xzent X-F280",
+  "lang": "fr",
+  "url": "https://www.xzent.com/site/assets/files/1260/2021-03-16_x-f280_installationmanual_fr_revb.pdf#page=6",
+  "type": "notice",
+  "match": [
+   "x-f280"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Xzent",
+  "model": "Toute la gamme",
+  "title": "Page officielle des notices Xzent",
+  "lang": "fr",
+  "url": "https://www.xzent.com/support/manuals/",
+  "type": "notice",
+  "match": [
+   "xzent"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alpine",
+  "model": "X903D-DU / DU2 / DU8 (Ducato) ; X903D-DU8S (Ducato série 8)",
+  "title": "Manuel de l'écran-radio Alpine X903D pour Fiat Ducato (en anglais)",
+  "lang": "en",
+  "url": "https://finland.alpine-europe.com/fileadmin/user_upload/manuals/2019/X903D-DU_X903D-DU2_X903D-DU8/OM_X903D-DU_X903D-DU2_X903D-DU8_X903D-DU8_EN_ALL.pdf",
+  "type": "notice",
+  "match": [
+   "x903d",
+   "x903d-du",
+   "alpine ducato",
+   "x903d-du8s"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alpine",
+  "model": "X903D-DU / DU2 / DU8 (guide rapide) ; X903D-DU8S (guide rapide)",
+  "title": "Guide rapide de l'écran-radio Alpine X903D pour Fiat Ducato",
+  "lang": "fr",
+  "url": "https://finland.alpine-europe.com/fileadmin/user_upload/manuals/2019/X903D-DU_X903D-DU2_X903D-DU8/QRG_X903D-DU_X903D-DU2_X903D-DU8_ALL.pdf#page=39",
+  "type": "notice",
+  "match": [
+   "x903d",
+   "x903d-du",
+   "x903d-du8s"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alpine",
+  "model": "X903D-DU (montage)",
+  "title": "Montage de l'écran-radio Alpine X903D-DU",
+  "lang": "fr",
+  "url": "https://finland.alpine-europe.com/fileadmin/user_upload/manuals/2019/X903D-DU/IM_X903D-DU_ALL.pdf#page=47",
+  "type": "notice",
+  "match": [
+   "x903d",
+   "x903d-du"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alpine",
+  "model": "X903D-DU8 (montage)",
+  "title": "Montage de l'écran-radio Alpine X903D-DU8 (Ducato série 8)",
+  "lang": "fr",
+  "url": "https://finland.alpine-europe.com/fileadmin/user_upload/manuals/2022/X903D-DU8/IM_X903D-DU8_ALL.pdf#page=31",
+  "type": "notice",
+  "match": [
+   "x903d-du8"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Alpine",
+  "model": "X903D-DU8S (montage)",
+  "title": "Montage de l'écran-radio Alpine X903D-DU8S",
+  "lang": "fr",
+  "url": "https://finland.alpine-europe.com/fileadmin/user_upload/manuals/2023/X903D-DU8S/IM_X903D-DU8S_ALL.pdf#page=55",
+  "type": "notice",
+  "match": [
+   "x903d-du8s"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Starlink",
+  "model": "Starlink Mini",
+  "title": "Guide d'installation du kit Starlink Mini",
+  "lang": "fr",
+  "url": "https://starlink.com/public-files/installation_guide_mini_kit_fr-FR.pdf#page=3",
+  "type": "notice",
+  "match": [
+   "starlink mini",
+   "starlink"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Starlink",
+  "model": "Mini (support mobilité)",
+  "title": "Guide de montage du support mobilité Starlink Mini",
+  "lang": "fr",
+  "url": "https://starlink.com/public-files/installation_guide_mini_mobility_mount_fr-FR.pdf#page=3",
+  "type": "notice",
+  "match": [
+   "starlink mini",
+   "mobility mount"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Starlink",
+  "model": "Mini (support plat)",
+  "title": "Guide de montage de l'adaptateur de tube et du support plat Starlink Mini",
+  "lang": "fr",
+  "url": "https://starlink.com/public-files/installation_guide_mini_pipe_adapter_and_flat_mount_fr-FR.pdf#page=3",
+  "type": "notice",
+  "match": [
+   "starlink mini",
+   "flat mount"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Starlink",
+  "model": "Routeur Mini",
+  "title": "Guide d'installation du routeur Starlink Mini",
+  "lang": "fr",
+  "url": "https://starlink.com/public-files/installation_guide_router_mini_fr-FR.pdf#page=3",
+  "type": "notice",
+  "match": [
+   "starlink",
+   "routeur mini"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Starlink",
+  "model": "Kit Standard",
+  "title": "Guide d'installation du kit Starlink Standard",
+  "lang": "fr",
+  "url": "https://starlink.com/public-files/installation_guide_standard_kit_fr-FR.pdf#page=3",
+  "type": "notice",
+  "match": [
+   "starlink standard",
+   "starlink"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Starlink",
+  "model": "Kit mobile Haute Performance",
+  "title": "Guide d'installation du kit Starlink mobile Haute Performance",
+  "lang": "fr",
+  "url": "https://starlink.com/public-files/installation_guide_flat_high_performance_kit_fr-FR.pdf#page=3",
+  "type": "notice",
+  "match": [
+   "starlink haute performance",
+   "starlink"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Starlink",
+  "model": "Standard (support pivotant)",
+  "title": "Guide de montage du support pivotant Starlink Standard",
+  "lang": "fr",
+  "url": "https://starlink.com/public-files/installation_guide_standard_pivot_mount_fr-FR.pdf#page=3",
+  "type": "notice",
+  "match": [
+   "starlink standard",
+   "pivot mount"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Starlink",
+  "model": "Toute la gamme",
+  "title": "Page officielle des notices Starlink",
+  "lang": "fr",
+  "url": "https://www.starlink.com/support",
+  "type": "notice",
+  "match": [
+   "starlink"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Netgear",
+  "model": "Nighthawk M2 (MR2100)",
+  "title": "Manuel d'utilisation du routeur mobile Nighthawk M2",
+  "lang": "fr",
+  "url": "https://www.downloads.netgear.com/files/GDC/MR2100/MR2100_UM_FR.pdf",
+  "type": "notice",
+  "match": [
+   "nighthawk m2",
+   "mr2100"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Netgear",
+  "model": "Nighthawk M6 / M6 Pro",
+  "title": "Manuel d'utilisation des routeurs mobiles Nighthawk M6 et M6 Pro",
+  "lang": "fr",
+  "url": "https://www.downloads.netgear.com/files/GDC/MR6500/MR6500_MR6110_UM_FR.pdf",
+  "type": "notice",
+  "match": [
+   "nighthawk m6",
+   "mr6500",
+   "mr6110",
+   "mr6150"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "TP-Link",
+  "model": "TL-MR6400",
+  "title": "Guide d'utilisation du routeur 4G TL-MR6400",
+  "lang": "fr",
+  "url": "https://static.tp-link.com/upload/manual/2024/202404/20240410/TL-MR6400(EU)_UG_REV5.0.0_french.pdf",
+  "type": "notice",
+  "match": [
+   "tl-mr6400",
+   "mr6400"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Teltonika",
+  "model": "RUT241",
+  "title": "Guide de démarrage du routeur 4G Teltonika RUT241 (en anglais)",
+  "lang": "en",
+  "url": "https://wiki.teltonika-networks.com/view/QSG_RUT241",
+  "type": "notice",
+  "match": [
+   "rut241"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Teltonika",
+  "model": "RUT241 (manuel)",
+  "title": "Manuel en ligne du routeur 4G Teltonika RUT241 (en anglais)",
+  "lang": "en",
+  "url": "https://wiki.teltonika-networks.com/view/RUT241_Manual",
+  "type": "notice",
+  "match": [
+   "rut241"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Teltonika",
+  "model": "RUTX11",
+  "title": "Guide de démarrage du routeur 4G Teltonika RUTX11 (en anglais)",
+  "lang": "en",
+  "url": "https://wiki.teltonika-networks.com/view/QSG_RUTX11",
+  "type": "notice",
+  "match": [
+   "rutx11"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Teltonika",
+  "model": "RUTX50",
+  "title": "Guide de démarrage du routeur 5G Teltonika RUTX50 (en anglais)",
+  "lang": "en",
+  "url": "https://wiki.teltonika-networks.com/view/QSG_RUTX50",
+  "type": "notice",
+  "match": [
+   "rutx50"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Teltonika",
+  "model": "RUTX50 (manuel)",
+  "title": "Manuel en ligne du routeur 5G Teltonika RUTX50 (en anglais)",
+  "lang": "en",
+  "url": "https://wiki.teltonika-networks.com/view/RUTX50_Manual",
+  "type": "notice",
+  "match": [
+   "rutx50"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Teltonika",
+  "model": "RUT956",
+  "title": "Guide de démarrage du routeur 4G Teltonika RUT956 (en anglais)",
+  "lang": "en",
+  "url": "https://wiki.teltonika-networks.com/view/QSG_RUT956",
+  "type": "notice",
+  "match": [
+   "rut956"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Garmin",
+  "model": "Camper 795",
+  "title": "Manuel d'utilisation du GPS Garmin Camper 795",
+  "lang": "fr",
+  "url": "https://www8.garmin.com/manuals/webhelp/GUID-CA7AA54D-CB83-4144-9D67-F6EFCC67D442/FR-FR/RV-Camper_795_OM_FR-FR.pdf",
+  "type": "notice",
+  "match": [
+   "camper 795"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Garmin",
+  "model": "Camper 895 / 1095",
+  "title": "Manuel d'utilisation des GPS Garmin Camper 895 / 1095",
+  "lang": "fr",
+  "url": "https://www8.garmin.com/manuals/webhelp/GUID-03E29042-23C8-4418-8521-2AAEA94C7400/FR-FR/RV-Camper_895_1095_OM_FR-FR.pdf",
+  "type": "notice",
+  "match": [
+   "camper 895",
+   "camper 1095"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Garmin",
+  "model": "CamperCam 795",
+  "title": "Manuel d'utilisation du GPS à caméra Garmin CamperCam 795",
+  "lang": "fr",
+  "url": "https://www8.garmin.com/manuals/webhelp/GUID-3D42553F-058C-48E4-9E9B-0BF243FDE816/FR-FR/RV-CamperCAM_795_OM_FR-FR.pdf",
+  "type": "notice",
+  "match": [
+   "campercam 795"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "TomTom",
+  "model": "GO Camper Max",
+  "title": "Manuel d'utilisation du GPS TomTom GO Camper Max",
+  "lang": "fr",
+  "url": "https://download.tomtom.com/open/manuals/TomTom_GO_CAMPER_MAX/refman/TomTom-GO-CAMPER-MAX-EU-UM-fr-fr.pdf",
+  "type": "notice",
+  "match": [
+   "go camper max",
+   "go camper",
+   "tomtom camper"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "VB-Airsuspension",
+  "model": "VB-ActiveAir",
+  "title": "Mode d'emploi de la suspension pneumatique VB-ActiveAir",
+  "lang": "fr",
+  "url": "https://www.vbairsuspension.com/uploads/04%20-%20PDF%20bestanden/04.03%20-%20Bedieningshandleidingen/fr-733105000064fr02-user-manual-vb-activeair.pdf#page=4",
+  "type": "notice",
+  "match": [
+   "vb-activeair",
+   "activeair"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "VB-Airsuspension",
+  "model": "VB-SemiAir",
+  "title": "Mode d'emploi de la suspension pneumatique d'appoint VB-SemiAir",
+  "lang": "fr",
+  "url": "https://www.vbairsuspension.com/uploads/04%20-%20PDF%20bestanden/04.03%20-%20Bedieningshandleidingen/733155000004all-user-manual-vb-semiair-general-all-v01.pdf#page=33",
+  "type": "notice",
+  "match": [
+   "vb-semiair",
+   "semiair"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "VB-Airsuspension",
+  "model": "VB-SemiAir (Ducato X250 à X290, châssis AL-KO)",
+  "title": "Mode d'emploi de la suspension VB-SemiAir sur Ducato et châssis AL-KO",
+  "lang": "fr",
+  "url": "https://www.vbairsuspension.com/uploads/04%20-%20PDF%20bestanden/04.03%20-%20Bedieningshandleidingen/fr-733155000001fr01-user-manual-vb-semiair-pfc-x250-x290-al-ko-amc.pdf#page=4",
+  "type": "notice",
+  "match": [
+   "vb-semiair",
+   "semiair"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "VB-Airsuspension",
+  "model": "Toute la gamme",
+  "title": "Page officielle des notices VB-Airsuspension",
+  "lang": "fr",
+  "url": "https://www.vbairsuspension.com/fr",
+  "type": "notice",
+  "match": [
+   "vb-airsuspension",
+   "vb"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Goldschmitt",
+  "model": "Toute la gamme",
+  "title": "Page officielle des notices Goldschmitt",
+  "lang": "fr",
+  "url": "https://www.goldschmitt.de/",
+  "type": "notice",
+  "match": [
+   "goldschmitt"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Brunner",
+  "model": "Toute la gamme",
+  "title": "Page officielle des notices Brunner",
+  "lang": "fr",
+  "url": "https://www.brunner.it/fr/",
+  "type": "notice",
+  "match": [
+   "brunner"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Shurflo",
+  "model": "Aqua King II 4128 / 4138",
+  "title": "Installation et mode d'emploi des pompes à eau Shurflo Aqua King II (en anglais)",
+  "lang": "en",
+  "url": "https://www.pentair.com/content/dam/extranet/web/nam/shurflo/manuals/911-1052-aqua-king-marine-fresh-water-pump-iom.pdf",
+  "type": "notice",
+  "match": [
+   "shurflo",
+   "aqua king",
+   "4128",
+   "4138"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Shurflo",
+  "model": "Aqua King II (pompe à eau)",
+  "title": "Installation et mode d'emploi de la pompe à eau Shurflo Aqua King II (911-1026) (en anglais)",
+  "lang": "en",
+  "url": "https://www.pentair.com/content/dam/extranet/web/nam/shurflo/manuals/911-1026-aqua-king-fresh-water-pumps-iom.pdf",
+  "type": "notice",
+  "match": [
+   "shurflo",
+   "aqua king"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Shurflo",
+  "model": "Série 2088",
+  "title": "Installation et mode d'emploi des pompes Shurflo série 2088",
+  "lang": "fr",
+  "url": "https://www.pentair.com/content/dam/extranet/web/nam/shurflo/manuals/911-396-series-2088-industrial-pumps-iom.pdf#page=11",
+  "type": "notice",
+  "match": [
+   "shurflo",
+   "2088"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Fiat",
+  "model": "Ducato (type 250, Euro 5, 2013)",
+  "title": "Notice d'entretien du Fiat Ducato (édition 05/2013)",
+  "lang": "fr",
+  "url": "https://aftersales.fiat.com/eLumData/FR/77/250_DUCATO/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5/77_250_DUCATO_603.99.320_FR_01_05.13_L_E5.pdf",
+  "type": "notice",
+  "match": [
+   "ducato",
+   "x250",
+   "ducato 250"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Fiat",
+  "model": "Ducato (type 244) version GPL / gaz naturel, 2003",
+  "title": "Supplément à la notice du Fiat Ducato 244 GPL / gaz naturel (10/2003)",
+  "lang": "fr",
+  "url": "https://elearneditor.fiat.com/naselearnprod/FR/77/244_DUCATO/77_244_DUCATO_603.46.406_FR_01_10.03_SS_GPW/77_244_DUCATO_603.46.406_FR_01_10.03_SS_GPW.pdf",
+  "type": "notice",
+  "match": [
+   "ducato 244",
+   "ducato gpl"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Fiat",
+  "model": "Ducato (type 244), système CONNECT Nav, 2002",
+  "title": "Notice du système CONNECT Nav du Fiat Ducato 244 (10/2002)",
+  "lang": "fr",
+  "url": "https://elearneditor.fiat.com/naselearnprod/FR/77/244_DUCATO/77_244_DUCATO_603.46.071_FR_01_10.02_SI_CN/77_244_DUCATO_603.46.071_FR_01_10.02_SI_CN.pdf",
+  "type": "notice",
+  "match": [
+   "ducato 244",
+   "connect nav"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Fiat",
+  "model": "Toute la gamme",
+  "title": "Page officielle des notices Fiat (eLUM : choisir le modèle et l'année)",
+  "lang": "fr",
+  "url": "https://aftersales.fiat.com/elum/",
+  "type": "notice",
+  "match": [
+   "fiat",
+   "ducato"
+  ],
+  "statut_http": 500,
+  "a_verifier": true
+ },
+ {
+  "brand": "Fiat",
+  "model": "Ducato Camper",
+  "title": "Site officiel Fiat Camper (assistance et notices)",
+  "lang": "fr",
+  "url": "https://www.fiatcamper.com/fr",
+  "type": "notice",
+  "match": [
+   "fiat",
+   "ducato",
+   "ducato camper"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Citroën",
+  "model": "Jumper (2021)",
+  "title": "Guide d'utilisation du Citroën Jumper (édition 01/2021)",
+  "lang": "fr",
+  "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+  "type": "notice",
+  "match": [
+   "jumper",
+   "citroën jumper"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Citroën",
+  "model": "Toute la gamme",
+  "title": "Page officielle des guides d'utilisation Citroën",
+  "lang": "fr",
+  "url": "https://service.citroen.com/ACddb/",
+  "type": "notice",
+  "match": [
+   "citroën",
+   "jumper",
+   "jumpy"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Peugeot",
+  "model": "Boxer (2011)",
+  "title": "Guide d'utilisation du Peugeot Boxer (édition 02/2011)",
+  "lang": "fr",
+  "url": "https://public.servicebox.peugeot.com/APddb/modeles/boxer/boxer_boxer/ed02-11/fr_fr/boxer_boxer_boxer_ed02-11_fr_fr.pdf#page=3",
+  "type": "notice",
+  "match": [
+   "boxer",
+   "peugeot boxer"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Peugeot",
+  "model": "Toute la gamme",
+  "title": "Page officielle des guides d'utilisation Peugeot",
+  "lang": "fr",
+  "url": "https://public.servicebox.peugeot.com/APddb/",
+  "type": "notice",
+  "match": [
+   "peugeot",
+   "boxer",
+   "expert"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Ford",
+  "model": "Transit (2021)",
+  "title": "Manuel du conducteur Ford Transit (édition 10/2021)",
+  "lang": "fr",
+  "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/CG3796frFRA-202110-20211109132858.pdf#page=3",
+  "type": "notice",
+  "match": [
+   "transit",
+   "ford transit"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Ford",
+  "model": "Transit (2020)",
+  "title": "Manuel du conducteur Ford Transit (édition 08/2020)",
+  "lang": "fr",
+  "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/CG3796frFRA-202008-20200824100856.pdf#page=3",
+  "type": "notice",
+  "match": [
+   "transit",
+   "ford transit"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Ford",
+  "model": "Transit (2019)",
+  "title": "Manuel du conducteur Ford Transit (édition 11/2019)",
+  "lang": "fr",
+  "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/CG3796frFRA-201911-20191210112746.pdf#page=3",
+  "type": "notice",
+  "match": [
+   "transit",
+   "ford transit"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Ford",
+  "model": "Transit (2013)",
+  "title": "Manuel du conducteur Ford Transit (édition 08/2013)",
+  "lang": "fr",
+  "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/FRFRA_CG3577_TTR_og_201308.pdf#page=4",
+  "type": "notice",
+  "match": [
+   "transit",
+   "ford transit"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Ford",
+  "model": "Transit (2007)",
+  "title": "Manuel du conducteur Ford Transit (édition 06/2007)",
+  "lang": "fr",
+  "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/FRFRA_CG3527_TRN_og_200706.pdf",
+  "type": "notice",
+  "match": [
+   "transit",
+   "ford transit"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Ford",
+  "model": "Transit Custom (2021)",
+  "title": "Manuel du conducteur Ford (CG3900, édition 02/2021)",
+  "lang": "fr",
+  "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/CG3900frFRA-202102-20210224101752.pdf#page=3",
+  "type": "notice",
+  "match": [
+   "transit custom",
+   "ford custom"
+  ],
+  "statut_http": 200
+ },
+ {
+  "brand": "Renault",
+  "model": "Toute la gamme",
+  "title": "Page officielle des notices Renault (e-guide)",
+  "lang": "fr",
+  "url": "https://fr.e-guide.renault.com/",
+  "type": "notice",
+  "match": [
+   "renault",
+   "master",
+   "trafic"
   ],
   "statut_http": 200
  }
