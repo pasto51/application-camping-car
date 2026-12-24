@@ -1,0 +1,1218 @@
+[
+ {
+  "question": "j'ai pas assez de batterie pour ma télé le soir",
+  "attendu": [
+   "batterie-tele"
+  ]
+ },
+ {
+  "question": "je pars au pôle nord avec mon camping car",
+  "attendu": [
+   "cap-nord-ete",
+   "grand-froid-preparer",
+   "laponie-hiver"
+  ]
+ },
+ {
+  "question": "j'ai pas assez de jus",
+  "attendu": [
+   "batdrain",
+   "batterie-vide-matin",
+   "combien-de-jours",
+   "economiser-courant",
+   "p_autonomie"
+  ]
+ },
+ {
+  "question": "résistance chauffante pour mon réservoir d'eau",
+  "attendu": [
+   "eau-resistance-choisir",
+   "resistance-reservoir-batterie"
+  ]
+ },
+ {
+  "question": "comment vérifier la tension de mon panneau solaire",
+  "attendu": [
+   "h_solaire",
+   "mesurer-panneau"
+  ]
+ },
+ {
+  "question": "mon panneau solaire ne charge plus",
+  "attendu": [
+   "h_solaire",
+   "mesurer-panneau"
+  ]
+ },
+ {
+  "question": "ma pompe à eau tourne mais rien ne coule",
+  "attendu": [
+   "h_pompe",
+   "nowater"
+  ]
+ },
+ {
+  "question": "plus d'eau au robinet",
+  "attendu": [
+   "nowater"
+  ]
+ },
+ {
+  "question": "mon frigo refroidit pas en roulant",
+  "attendu": [
+   "frigo-en-roulant",
+   "h_frigo"
+  ]
+ },
+ {
+  "question": "mon frigo ne fait plus de froid",
+  "attendu": [
+   "h_frigo",
+   "p_frigochaud"
+  ]
+ },
+ {
+  "question": "des moustiques partout la nuit",
+  "attendu": [
+   "moustiquaire-porte",
+   "p_moustiques"
+  ]
+ },
+ {
+  "question": "je veux mettre une clim c'est quoi le mieux",
+  "attendu": [
+   "choisir-clim",
+   "rafraichisseur-ou-clim"
+  ]
+ },
+ {
+  "question": "ça sent les égouts dans la salle de bain",
+  "attendu": [
+   "p_odeurdouche",
+   "x_noires_odeur"
+  ]
+ },
+ {
+  "question": "mon lanterneau fuit",
+  "attendu": [
+   "lant",
+   "lanterneau-refuit"
+  ]
+ },
+ {
+  "question": "le chien a chaud dans le camping car",
+  "attendu": [
+   "chien-chaleur",
+   "chien-coup-chaleur",
+   "p_chien"
+  ]
+ },
+ {
+  "question": "comment vider les eaux grises",
+  "attendu": [
+   "borne-services",
+   "eau-grises-loi",
+   "eau-vider-grises"
+  ]
+ },
+ {
+  "question": "puis-je dormir sur un parking de supermarché",
+  "attendu": [
+   "supermarche-dormir"
+  ]
+ },
+ {
+  "question": "mon store s'est envolé",
+  "attendu": [
+   "baie-envolee",
+   "exterieur-store-vent-pluie",
+   "h_store",
+   "p_ventstore"
+  ]
+ },
+ {
+  "question": "ma femme ronfle",
+  "attendu": [
+   "ronflements"
+  ]
+ },
+ {
+  "question": "regarder netflix en camping car",
+  "attendu": [
+   "multimedia-consommation-donnees",
+   "multimedia-streaming"
+  ]
+ },
+ {
+  "question": "le lit est mouillé sous le matelas",
+  "attendu": [
+   "matelas-mouille",
+   "p_humide"
+  ]
+ },
+ {
+  "question": "mon camping car penche d'un côté",
+  "attendu": [
+   "coussin-air-fuite",
+   "exterieur-niveau-cales",
+   "h_air",
+   "p_balan",
+   "p_niveau",
+   "roulis"
+  ]
+ },
+ {
+  "question": "combien de panneaux solaires il me faut",
+  "attendu": [
+   "solaire-combien-watts"
+  ]
+ },
+ {
+  "question": "le voyant adblue est allumé",
+  "attendu": [
+   "adblue-compte-a-rebours",
+   "adblue-remplir",
+   "p_adblue"
+  ]
+ },
+ {
+  "question": "j'ai crevé et pas de roue de secours",
+  "attendu": [
+   "crevaison-sans-roue",
+   "kit-anticrevaison",
+   "p_crevaison"
+  ]
+ },
+ {
+  "question": "la cassette wc fuit",
+  "attendu": [
+   "h_wc",
+   "wc-joints"
+  ]
+ },
+ {
+  "question": "j'ai cassé la clé dans la serrure",
+  "attendu": [
+   "p_serrure",
+   "serrure-dure-lubrifier"
+  ]
+ },
+ {
+  "question": "ma douche ne s'évacue pas",
+  "attendu": [
+   "greydrain",
+   "p_doucheevac"
+  ]
+ },
+ {
+  "question": "le tableau de commande ne s'allume plus",
+  "attendu": [
+   "no12v",
+   "p_tableau",
+   "x_touches"
+  ]
+ },
+ {
+  "question": "faut il un extincteur",
+  "attendu": [
+   "securite-extincteur-choisir",
+   "x_extincteur"
+  ]
+ },
+ {
+  "question": "partir avec un bébé",
+  "attendu": [
+   "bebe-voyage"
+  ]
+ },
+ {
+  "question": "combien de temps dure une bouteille de gaz",
+  "attendu": [
+   "gaz-duree-bouteille"
+  ]
+ },
+ {
+  "question": "mon camping car ne démarre plus",
+  "attendu": [
+   "start"
+  ]
+ },
+ {
+  "question": "vivre à l'année dans mon camping car",
+  "attendu": [
+   "se-lancer-annee",
+   "vivre-annee"
+  ]
+ },
+ {
+  "question": "aller en angleterre en camping car",
+  "attendu": [
+   "conduire-a-gauche",
+   "royaume-uni",
+   "tunnel-manche"
+  ]
+ },
+ {
+  "question": "partir au ski en camping car",
+  "attendu": [
+   "gaz-ski-preparer",
+   "ski-montagne",
+   "station-ski"
+  ]
+ },
+ {
+  "question": "j'ai peur la nuit seule",
+  "attendu": [
+   "femme-seule",
+   "peur-la-nuit"
+  ]
+ },
+ {
+  "question": "où cacher mes papiers et mes bijoux",
+  "attendu": [
+   "securite-cacher-valeurs"
+  ]
+ },
+ {
+  "question": "quelle appli pour trouver une aire",
+  "attendu": [
+   "applis-stationnement"
+  ]
+ },
+ {
+  "question": "vignette suisse",
+  "attendu": [
+   "peages-etranger",
+   "suisse",
+   "surcharge-etranger"
+  ]
+ },
+ {
+  "question": "péage au portugal",
+  "attendu": [
+   "peages-etranger",
+   "portugal",
+   "portugal-amende-parc"
+  ]
+ },
+ {
+  "question": "permis pour un camping car de plus de 3,5 tonnes",
+  "attendu": [
+   "permis-425",
+   "permis-c1"
+  ]
+ },
+ {
+  "question": "internet au maroc",
+  "attendu": [
+   "multimedia-hors-europe-telephone"
+  ]
+ },
+ {
+  "question": "le toit relevable ne descend plus",
+  "attendu": [
+   "p_toitmoteur"
+  ]
+ },
+ {
+  "question": "j'ai du mal à reculer",
+  "attendu": [
+   "marche-arriere-a-deux",
+   "p_manoeuvre",
+   "reculer"
+  ]
+ },
+ {
+  "question": "porter une moto derrière le camping car",
+  "attendu": [
+   "exterieur-porte-moto-scooter",
+   "p_scooter"
+  ]
+ },
+ {
+  "question": "remplacer mes ampoules par des led",
+  "attendu": [
+   "eclairage-led"
+  ]
+ },
+ {
+  "question": "ma fenêtre est rayée",
+  "attendu": [
+   "baie-rayures",
+   "p_baie"
+  ]
+ },
+ {
+  "question": "acheter un camping car d'occasion que regarder",
+  "attendu": [
+   "neuf-ou-occasion",
+   "verifier-occasion"
+  ]
+ },
+ {
+  "question": "vendre mon camping car",
+  "attendu": [
+   "vendre-camping-car"
+  ]
+ },
+ {
+  "question": "ma batterie est morte au bout de 2 ans",
+  "attendu": [
+   "batterie-fin-de-vie",
+   "remplacer-batterie-cellule"
+  ]
+ },
+ {
+  "question": "comment désinfecter mon réservoir d'eau",
+  "attendu": [
+   "eau-desinfecter-reservoir"
+  ]
+ },
+ {
+  "question": "peut on boire l'eau du réservoir",
+  "attendu": [
+   "eau-boire-reservoir",
+   "p_eaupotable"
+  ]
+ },
+ {
+  "question": "j'ai oublié de vidanger il a gelé",
+  "attendu": [
+   "c_tank_gel",
+   "eau-degeler",
+   "gel-surprise"
+  ]
+ },
+ {
+  "question": "buée sur les vitres le matin",
+  "attendu": [
+   "condensation-matin",
+   "p_buee"
+  ]
+ },
+ {
+  "question": "faire une lessive en voyage",
+  "attendu": [
+   "eau-machine-a-laver",
+   "laver-linge"
+  ]
+ },
+ {
+  "question": "recevoir mon courrier en voyage",
+  "attendu": [
+   "courrier-voyage",
+   "domiciliation",
+   "recevoir-colis"
+  ]
+ },
+ {
+  "question": "mes jauges d'eau sont fausses",
+  "attendu": [
+   "c_tank_niveau",
+   "eau-jauges",
+   "p_jaugegrises"
+  ]
+ },
+ {
+  "question": "dormir au bord de la mer",
+  "attendu": [
+   "bord-de-mer-stationner",
+   "bord-de-mer-voyage"
+  ]
+ },
+ {
+  "question": "on m'a volé mon vélo",
+  "attendu": [
+   "assurance-contenu",
+   "exterieur-porte-velos-choisir",
+   "exterieur-velos-loi",
+   "plainte",
+   "securite-materiel-dehors"
+  ]
+ },
+ {
+  "question": "faire du café sans électricité",
+  "attendu": [
+   "cafe-sans-branchement",
+   "cuisine-cafe"
+  ]
+ },
+ {
+  "question": "travailler avec mon ordinateur en camping car",
+  "attendu": [
+   "multimedia-travailler-a-bord",
+   "ordinateur-teletravail",
+   "teletravail-camping-car"
+  ]
+ },
+ {
+  "question": "je suis en fauteuil roulant",
+  "attendu": [
+   "handicap-aides",
+   "handicap-camping",
+   "handicap-stationnement",
+   "handicap-vehicule"
+  ]
+ },
+ {
+  "question": "rouler avec beaucoup de vent",
+  "attendu": [
+   "securite-tempete-vent",
+   "vent"
+  ]
+ },
+ {
+  "question": "trop chaud pour dormir",
+  "attendu": [
+   "canicule",
+   "dormir-30-degres",
+   "p_chaleur",
+   "se-garer-frais"
+  ]
+ },
+ {
+  "question": "des fourmis dans le camping car",
+  "attendu": [
+   "fourmis",
+   "p_insectes"
+  ]
+ },
+ {
+  "question": "taxe camping car belgique",
+  "attendu": [
+   "belgique-taxe-controle"
+  ]
+ },
+ {
+  "question": "mon chauffage truma ne démarre pas",
+  "attendu": [
+   "g_truma",
+   "heater"
+  ]
+ },
+ {
+  "question": "mon webasto fume",
+  "attendu": [
+   "g_web",
+   "p_dieselaltitude"
+  ]
+ },
+ {
+  "question": "pas d'eau chaude",
+  "attendu": [
+   "nohotwater"
+  ]
+ },
+ {
+  "question": "odeur de gaz",
+  "attendu": [
+   "gasodor",
+   "gaz-odeur"
+  ]
+ },
+ {
+  "question": "le détecteur de gaz sonne",
+  "attendu": [
+   "gasalarm"
+  ]
+ },
+ {
+  "question": "le détecteur de monoxyde sonne",
+  "attendu": [
+   "chauffage-securite-co",
+   "x_co_alarme"
+  ]
+ },
+ {
+  "question": "j'ai mal à la tête en me réveillant",
+  "attendu": [
+   "intoxication-co",
+   "x_reveil"
+  ]
+ },
+ {
+  "question": "la plaque de cuisson s'éteint quand je lâche le bouton",
+  "attendu": [
+   "plaque"
+  ]
+ },
+ {
+  "question": "le disjoncteur saute quand je me branche",
+  "attendu": [
+   "borne-amperes",
+   "cuisine-borne-disjoncte",
+   "no230",
+   "terre-differentiel"
+  ]
+ },
+ {
+  "question": "pas de 230 au camping",
+  "attendu": [
+   "no230"
+  ]
+ },
+ {
+  "question": "polarité inversée",
+  "attendu": [
+   "polarite",
+   "x_polarite"
+  ]
+ },
+ {
+  "question": "ma batterie ne se recharge pas en roulant",
+  "attendu": [
+   "nocharge",
+   "p_booster",
+   "recharger-en-roulant"
+  ]
+ },
+ {
+  "question": "passer au lithium",
+  "attendu": [
+   "passer-au-lithium"
+  ]
+ },
+ {
+  "question": "agm gel ou lithium",
+  "attendu": [
+   "choisir-batterie"
+  ]
+ },
+ {
+  "question": "batterie lithium par grand froid",
+  "attendu": [
+   "lithium-froid"
+  ]
+ },
+ {
+  "question": "quel convertisseur pour une cafetière",
+  "attendu": [
+   "cafe-sans-branchement",
+   "convertisseur-choisir",
+   "p_appareils"
+  ]
+ },
+ {
+  "question": "mon convertisseur bipe",
+  "attendu": [
+   "p_convertisseur"
+  ]
+ },
+ {
+  "question": "mettre du starlink",
+  "attendu": [
+   "internet-satellite-batterie",
+   "multimedia-satellite-choisir",
+   "multimedia-starlink"
+  ]
+ },
+ {
+  "question": "ma télé ne capte pas",
+  "attendu": [
+   "h_tv",
+   "multimedia-tele-comment-recevoir",
+   "p_tele"
+  ]
+ },
+ {
+  "question": "mon antenne satellite ne trouve pas le satellite",
+  "attendu": [
+   "h_sat",
+   "p_pointeur"
+  ]
+ },
+ {
+  "question": "mon antenne ne se replie plus",
+  "attendu": [
+   "h_sat",
+   "p_mat"
+  ]
+ },
+ {
+  "question": "rouler avec le gaz ouvert",
+  "attendu": [
+   "gaz-rouler-ouvert"
+  ]
+ },
+ {
+  "question": "butane ou propane",
+  "attendu": [
+   "gaz-butane-ou-propane"
+  ]
+ },
+ {
+  "question": "bouteille de gaz en espagne",
+  "attendu": [
+   "gaz-espagne-portugal",
+   "p_gazetranger"
+  ]
+ },
+ {
+  "question": "bouteille de gaz au maroc",
+  "attendu": [
+   "gaz-maroc"
+  ]
+ },
+ {
+  "question": "installer un réservoir gpl",
+  "attendu": [
+   "gaz-gpl-choisir",
+   "gaz-gpl-rentable"
+  ]
+ },
+ {
+  "question": "infiltration d'eau dans la paroi",
+  "attendu": [
+   "h_eau",
+   "infiltration-que-faire",
+   "infiltration-reperer"
+  ]
+ },
+ {
+  "question": "plancher mou",
+  "attendu": [
+   "p_plancher",
+   "plancher-decolle"
+  ]
+ },
+ {
+  "question": "hiverner mon camping car",
+  "attendu": [
+   "hivernage-complet",
+   "hivernage-retirer",
+   "p_stockage"
+  ]
+ },
+ {
+  "question": "remettre en route au printemps",
+  "attendu": [
+   "remise-en-route",
+   "winter"
+  ]
+ },
+ {
+  "question": "nettoyer les traces noires",
+  "attendu": [
+   "traces-noires"
+  ]
+ },
+ {
+  "question": "nettoyer le toit",
+  "attendu": [
+   "nettoyer-toit"
+  ]
+ },
+ {
+  "question": "mon marchepied ne rentre plus",
+  "attendu": [
+   "step"
+  ]
+ },
+ {
+  "question": "le lit pavillon est bloqué",
+  "attendu": [
+   "bedlift"
+  ]
+ },
+ {
+  "question": "mes placards s'ouvrent en roulant",
+  "attendu": [
+   "p_placard"
+  ]
+ },
+ {
+  "question": "ça vibre dans les placards",
+  "attendu": [
+   "p_bruits",
+   "silence-en-roulant"
+  ]
+ },
+ {
+  "question": "souris dans le camping car",
+  "attendu": [
+   "p_souris",
+   "souris-prevenir"
+  ]
+ },
+ {
+  "question": "odeur de renfermé",
+  "attendu": [
+   "humid"
+  ]
+ },
+ {
+  "question": "moisissures sur les murs",
+  "attendu": [
+   "humid",
+   "humidite-hivernage",
+   "moisissure-taches"
+  ]
+ },
+ {
+  "question": "mes toilettes sentent mauvais",
+  "attendu": [
+   "h_wc",
+   "wc-cuvette-odeur",
+   "wc-odeur-cassette"
+  ]
+ },
+ {
+  "question": "vider la cassette où",
+  "attendu": [
+   "wc-vider-cassette",
+   "wc-vider-etranger",
+   "wc-vider-maison"
+  ]
+ },
+ {
+  "question": "toilettes sèches",
+  "attendu": [
+   "p_wcseches",
+   "wc-seches-choisir"
+  ]
+ },
+ {
+  "question": "surcharge amende",
+  "attendu": [
+   "surcharge-amende"
+  ]
+ },
+ {
+  "question": "peser mon camping car",
+  "attendu": [
+   "peser-essieux"
+  ]
+ },
+ {
+  "question": "pression des pneus",
+  "attendu": [
+   "p_tpms",
+   "pression-pneus",
+   "tyres"
+  ]
+ },
+ {
+  "question": "pneus qui se craquellent",
+  "attendu": [
+   "pneus-age-dot",
+   "x_pneuage"
+  ]
+ },
+ {
+  "question": "chaînes ou chaussettes à neige",
+  "attendu": [
+   "chaines-ou-chaussettes",
+   "x_neige"
+  ]
+ },
+ {
+  "question": "je suis enlisé dans l'herbe",
+  "attendu": [
+   "enlise",
+   "x_patine"
+  ]
+ },
+ {
+  "question": "le frein à main est gelé",
+  "attendu": [
+   "frein-main-gele"
+  ]
+ },
+ {
+  "question": "descendre un col sans chauffer les freins",
+  "attendu": [
+   "descendre-col",
+   "x_descente"
+  ]
+ },
+ {
+  "question": "vitesse maximale camping car autoroute",
+  "attendu": [
+   "vitesses-camping-car"
+  ]
+ },
+ {
+  "question": "porte vélo en espagne panneau",
+  "attendu": [
+   "espagne",
+   "exterieur-velos-loi",
+   "panneau-porte-velos"
+  ]
+ },
+ {
+  "question": "vignette crit'air",
+  "attendu": [
+   "critair-zfe"
+  ]
+ },
+ {
+  "question": "passer la frontière avec mon chien",
+  "attendu": [
+   "chien-voyage"
+  ]
+ },
+ {
+  "question": "mon chat en camping car",
+  "attendu": [
+   "chat-voyage"
+  ]
+ },
+ {
+  "question": "le traitement de mon insuline au frigo",
+  "attendu": [
+   "frigo-medicaments",
+   "insuline-voyage"
+  ]
+ },
+ {
+  "question": "appareil apnée du sommeil sur batterie",
+  "attendu": [
+   "apnee-ppc"
+  ]
+ },
+ {
+  "question": "diarrhée en voyage",
+  "attendu": [
+   "malade-du-ventre"
+  ]
+ },
+ {
+  "question": "piqûre de tique",
+  "attendu": [
+   "tique"
+  ]
+ },
+ {
+  "question": "malade à l'étranger",
+  "attendu": [
+   "carte-europeenne",
+   "soins-etranger",
+   "trouver-medecin",
+   "urgence-etranger"
+  ]
+ },
+ {
+  "question": "panne à l'étranger",
+  "attendu": [
+   "assistance",
+   "panne-etranger"
+  ]
+ },
+ {
+  "question": "j'ai pris un pont trop bas",
+  "attendu": [
+   "assurance-obligatoire",
+   "pont-bas"
+  ]
+ },
+ {
+  "question": "choc sur la carrosserie",
+  "attendu": [
+   "accident-constat",
+   "choc-branche",
+   "p_carrosserie"
+  ]
+ },
+ {
+  "question": "accident à l'étranger",
+  "attendu": [
+   "accident-etranger"
+  ]
+ },
+ {
+  "question": "on m'a volé mon camping car",
+  "attendu": [
+   "vol-camping-car"
+  ]
+ },
+ {
+  "question": "gaz endormant cambriolage",
+  "attendu": [
+   "securite-gaz-endormants"
+  ]
+ },
+ {
+  "question": "dormir sur une aire d'autoroute",
+  "attendu": [
+   "securite-dormir-aire-autoroute"
+  ]
+ },
+ {
+  "question": "combien coûte la vie en camping car",
+  "attendu": [
+   "budget-annee",
+   "budget-voyage",
+   "cout-annuel-camping-car",
+   "vivre-annee"
+  ]
+ },
+ {
+  "question": "aménager un fourgon",
+  "attendu": [
+   "fourgon-choisir",
+   "fourgon-cout",
+   "fourgon-etapes"
+  ]
+ },
+ {
+  "question": "passer l'hiver au maroc",
+  "attendu": [
+   "hiver-au-soleil",
+   "maroc",
+   "maroc-desert"
+  ]
+ },
+ {
+  "question": "passer l'hiver au soleil",
+  "attendu": [
+   "hiver-au-soleil"
+  ]
+ },
+ {
+  "question": "sans réseau en montagne",
+  "attendu": [
+   "multimedia-balise-satellite",
+   "multimedia-sans-reseau",
+   "multimedia-satellite-choisir"
+  ]
+ },
+ {
+  "question": "mon gps m'envoie dans des petites rues",
+  "attendu": [
+   "gps-habitudes",
+   "multimedia-gps-gabarit",
+   "p_gps"
+  ]
+ },
+ {
+  "question": "premier week-end en camping car",
+  "attendu": [
+   "premier-week-end",
+   "prise-en-main"
+  ]
+ },
+ {
+  "question": "que faut il acheter pour débuter",
+  "attendu": [
+   "premiers-achats"
+  ]
+ },
+ {
+  "question": "le voisin a mis son groupe électrogène",
+  "attendu": [
+   "voisins-bruyants"
+  ]
+ },
+ {
+  "question": "la porte est gelée",
+  "attendu": [
+   "porte-gelee",
+   "x_gelcabine"
+  ]
+ },
+ {
+  "question": "condensation sous le matelas",
+  "attendu": [
+   "matelas-mouille",
+   "p_humide"
+  ]
+ },
+ {
+  "question": "la cabine est glaciale en roulant",
+  "attendu": [
+   "cabine-froide",
+   "froid-cabine-roulant"
+  ]
+ },
+ {
+  "question": "j'ai mis de l'essence dans le diesel",
+  "attendu": [
+   "erreur-carburant",
+   "x_erreurcarburant"
+  ]
+ },
+ {
+  "question": "la courroie de distribution",
+  "attendu": [
+   "courroie-distribution"
+  ]
+ },
+ {
+  "question": "le témoin moteur est allumé",
+  "attendu": [
+   "dash"
+  ]
+ },
+ {
+  "question": "perte de puissance en côte",
+  "attendu": [
+   "ducato-perte-puissance",
+   "p_modedegrade"
+  ]
+ },
+ {
+  "question": "installer une alarme",
+  "attendu": [
+   "p_vol",
+   "securite-alarme-choisir"
+  ]
+ },
+ {
+  "question": "traceur gps",
+  "attendu": [
+   "securite-traceur-choisir",
+   "x_traceur"
+  ]
+ },
+ {
+  "question": "pose porte vélo sur la paroi",
+  "attendu": [
+   "exterieur-porte-velos-choisir"
+  ]
+ },
+ {
+  "question": "bruit la nuit qui empêche de dormir",
+  "attendu": [
+   "dormir-bruit",
+   "voisins-bruyants",
+   "x_bruitnuit"
+  ]
+ },
+ {
+  "question": "le chauffage ne tient pas toute la nuit",
+  "attendu": [
+   "chauffage-coupe-nuit",
+   "chauffage-vide-batterie"
+  ]
+ },
+ {
+  "question": "nuit à moins 10",
+  "attendu": [
+   "dormir-moins-10"
+  ]
+ },
+ {
+  "question": "mon eau a un goût de plastique",
+  "attendu": [
+   "eau-tuyau-gout",
+   "taste"
+  ]
+ },
+ {
+  "question": "eau verte dans le réservoir",
+  "attendu": [
+   "eau-algues",
+   "x_eau_trouble"
+  ]
+ },
+ {
+  "question": "batterie qui sent l'oeuf pourri",
+  "attendu": [
+   "batterie-brulante-charge",
+   "p_batchauffe"
+  ]
+ },
+ {
+  "question": "eau chaude qui sent l'oeuf pourri",
+  "attendu": [
+   "eau-chaude-oeuf-pourri"
+  ]
+ },
+ {
+  "question": "la police me demande de partir",
+  "attendu": [
+   "gendarme-partir"
+  ]
+ },
+ {
+  "question": "barre de hauteur parking",
+  "attendu": [
+   "barre-hauteur"
+  ]
+ },
+ {
+  "question": "est-ce que ça vaut le coup un camping-car électrique",
+  "attendu": [
+   "electrique-camping-car"
+  ]
+ },
+ {
+  "question": "il n'y a plus de gazole nulle part à cause de la grève",
+  "attendu": [
+   "penurie-carburant"
+  ]
+ },
+ {
+  "question": "ça tire autour de moi je suis en forêt",
+  "attendu": [
+   "chasse-foret"
+  ]
+ },
+ {
+  "question": "je peux prendre un autostoppeur",
+  "attendu": [
+   "auto-stoppeur"
+  ]
+ },
+ {
+  "question": "mettre un film teinté sur les vitres avant",
+  "attendu": [
+   "vitres-teintees"
+  ]
+ },
+ {
+  "question": "camping naturiste avec mon camping-car",
+  "attendu": [
+   "naturisme"
+  ]
+ },
+ {
+  "question": "je touche le rsa est-ce que je peux partir 4 mois",
+  "attendu": [
+   "aides-voyage-long"
+  ]
+ },
+ {
+  "question": "mes phares sont tout jaunes",
+  "attendu": [
+   "phares-jaunis"
+  ]
+ },
+ {
+  "question": "un petit vidéoprojecteur pour regarder des films",
+  "attendu": [
+   "videoprojecteur"
+  ]
+ },
+ {
+  "question": "ma fille a vomi sur la banquette",
+  "attendu": [
+   "vomi-nettoyer"
+  ]
+ },
+ {
+  "question": "trou dans la moustiquaire de la porte",
+  "attendu": [
+   "moustiquaire-dechiree",
+   "moustiquaire-porte"
+  ]
+ },
+ {
+  "question": "aller jusqu'en mongolie par la route de la soie",
+  "attendu": [
+   "route-asie"
+  ]
+ },
+ {
+  "question": "l'eau sort marron",
+  "attendu": [
+   "x_eau_trouble"
+  ]
+ },
+ {
+  "question": "envoyer mon camping-car au canada",
+  "attendu": [
+   "tour-du-monde"
+  ]
+ }
+]

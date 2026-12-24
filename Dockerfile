@@ -6,6 +6,7 @@ WORKDIR /app
 COPY package.json ./
 COPY server ./server
 COPY public ./public
+COPY guide ./guide
 RUN mkdir -p /data && chown node:node /data
 USER node
 VOLUME ["/data"]

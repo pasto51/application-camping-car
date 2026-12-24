@@ -1,0 +1,3245 @@
+[
+ {
+  "id": "dormir-pays-europe",
+  "theme": "stationnement",
+  "type": "admin",
+  "titre": "Dans quels pays d'Europe peut-on dormir hors camping ?",
+  "mots": [
+   "dormir hors camping Europe",
+   "pays où le camping sauvage est autorisé",
+   "pays qui interdisent de dormir en camping-car",
+   "wildcampen Europe",
+   "bivouac van étranger",
+   "amende nuit parking étranger",
+   "où dormir gratuitement en Europe",
+   "camping sauvage loi pays"
+  ],
+  "reponse": "Il n'y a pas de règle européenne : chaque pays, et souvent chaque commune, décide. Retenez trois groupes : interdit presque partout, permis si l'on reste simplement garé, et assez libre. Dans tous les cas, rien dehors, une seule nuit, et on obéit au panneau.",
+  "verifier": [
+   {
+    "quoi": "Le pays",
+    "comment": "Ouvrez la fiche du pays avant la frontière.",
+    "si": "Interdit : visez un camping ou une aire dès 17 h."
+   },
+   {
+    "quoi": "Le panneau à l'entrée de la commune",
+    "comment": "Cherchez un camping-car barré, une tente barrée ou des heures.",
+    "si": "Il l'emporte sur tout ce que vous avez lu ailleurs."
+   },
+   {
+    "quoi": "L'endroit",
+    "comment": "Plage, parc naturel, forêt, dune, lac ?",
+    "si": "Ces lieux sont presque toujours interdits, même dans les pays souples."
+   }
+  ],
+  "etapes": [
+   "Interdit ou presque partout : Croatie, Andorre, Luxembourg, Islande, Corse, Sardaigne, Monténégro, Hongrie, Autriche, Pays-Bas.",
+   "Permis si vous restez garé sans rien sortir, sauf panneau : France, Espagne, Italie, Allemagne (une nuit pour se reposer), Danemark, Pologne.",
+   "Cas à part : au Portugal, 48 heures par commune, et jamais dans les zones protégées ni sur le littoral. En Grèce et en Slovénie, la règle a changé en 2026 : lisez la fiche.",
+   "Plus souples : Norvège, Suède et Finlande au bord de la route, Estonie, Lettonie, Lituanie, Albanie, Roumanie. Le droit d'accès à la nature des pays du Nord ne couvre pas les véhicules.",
+   "Hors d'Europe, au Maroc et en Tunisie : camping ou parking gardé."
+  ],
+  "solutions": [
+   {
+    "nom": "Aire de camping-cars",
+    "pour": "une étape",
+    "plus": "légale et simple",
+    "moins": "payante dans certains pays",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Terrain privé avec accord",
+    "pour": "pays où c'est interdit sur la voie publique",
+    "plus": "au calme et permis",
+    "moins": "il faut demander",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Camping",
+    "pour": "pays stricts et bord de mer",
+    "plus": "aucun risque d'amende",
+    "moins": "plus cher",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ce classement résume nos fiches par pays de fin 2026. Une commune peut être plus sévère que son pays, surtout l'été.",
+  "astuce": "Notez trois adresses par soir : la troisième sera un camping.",
+  "voir": [
+   "france",
+   "espagne",
+   "portugal",
+   "italie",
+   "croatie",
+   "slovenie",
+   "grece",
+   "suisse",
+   "allemagne",
+   "autriche",
+   "pays-bas",
+   "norvege",
+   "suede",
+   "stationner-ou-camper",
+   "securite-ou-dormir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.dgt.es/comunicacion/notas-de-prensa/20260316-trafico-actualiza-instruccion-autocaravanas/index.html",
+    "titre": "DGT : instruction sur les camping-cars (16/03/2026)",
+    "langue": "es"
+   },
+   {
+    "url": "https://www.brocardi.it/codice-della-strada/titolo-v/art185.html",
+    "titre": "Code de la route italien, article 185",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/wohnmobil-verkehrsvorschriften-europa/",
+    "titre": "Promobil : règles de circulation en Europe",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "italie-dormir-droit",
+  "theme": "stationnement",
+  "type": "admin",
+  "titre": "En Italie, ai-je le droit de me garer et de dormir hors des aires ?",
+  "mots": [
+   "dormir en Italie camping-car",
+   "sosta libera",
+   "article 185",
+   "camping sauvage Italie",
+   "stationner Italie camping-car",
+   "amende camper Italie",
+   "divieto camper",
+   "pernottare in camper"
+  ],
+  "reponse": "Oui, là où une voiture peut se garer : le code de la route italien (article 185) dit qu'un camping-car posé sur ses roues, sans rien dehors et sans rien qui coule, ne campe pas. Mais un panneau de la commune peut l'interdire à un endroit précis, et il faut lui obéir.",
+  "verifier": [
+   {
+    "quoi": "Vos roues",
+    "comment": "Seuls les pneus touchent le sol : pas de vérin, pas de cale.",
+    "si": "Un vérin suffit à vous faire passer pour un campeur."
+   },
+   {
+    "quoi": "Autour du véhicule",
+    "comment": "Rien ne sort : ni store, ni table, ni marchepied, ni eau.",
+    "si": "Sinon, c'est du camping, interdit hors des lieux prévus."
+   },
+   {
+    "quoi": "Les panneaux",
+    "comment": "Camping-car barré, durée, jours de marché, largeur des places.",
+    "si": "Panneau clair : partez. Pas de panneau : la règle des voitures s'applique."
+   }
+  ],
+  "etapes": [
+   "Cherchez d'abord une « area di sosta », l'aire italienne, souvent près du centre.",
+   "Sinon, une rue ou un parking ordinaire, dans une place à votre taille.",
+   "Restez une nuit, volets fermés, et repartez le matin.",
+   "Un agent vous demande de partir : partez. La discussion se fait plus tard, par écrit."
+  ],
+  "solutions": [
+   {
+    "nom": "Aire équipée italienne",
+    "pour": "ville, mer, lac",
+    "plus": "permise et surveillée parfois",
+    "moins": "payante, pleine l'été",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Ferme d'accueil (agriturismo)",
+    "pour": "campagne",
+    "plus": "calme et repas",
+    "moins": "à réserver",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Vider ses eaux hors d'une borne : 87 à 344 € d'amende (Sicurauto, 11/03/2026)",
+   "Le parking payant peut coûter plus cher pour un camping-car que pour une voiture"
+  ],
+  "attention": "La Sardaigne a sa propre loi, plus sévère. Les plages et les parcs sont presque toujours interdits.",
+  "astuce": "Amende alors qu'aucun panneau ne l'annonçait : photographiez toute la rue. En Italie, l'interdiction doit être affichée.",
+  "voir": [
+   "italie",
+   "sardaigne",
+   "sicile",
+   "ztl-italie",
+   "stationner-ou-camper",
+   "amende-etranger"
+  ],
+  "sources": [
+   {
+    "url": "https://www.brocardi.it/codice-della-strada/titolo-v/art185.html",
+    "titre": "Code de la route italien, article 185",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.sicurauto.it/news/codice-della-strada/sosta-camper-normativa-italiana-e-divieti/",
+    "titre": "Sicurauto : stationnement des camping-cars, règles et interdictions 2026",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.automobilista.it/cosa-dice-larticolo-185-del-codice-della-strada/",
+    "titre": "Automobilista.it : ce que dit l'article 185",
+    "langue": "it"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "espagne-mairie-interdit",
+  "theme": "stationnement",
+  "type": "admin",
+  "titre": "Une mairie espagnole peut-elle interdire les camping-cars dans ses rues ?",
+  "mots": [
+   "mairie espagnole interdit camping-car",
+   "panneau autocaravanas prohibido",
+   "ordenanza municipal",
+   "stationnement camping-car Espagne interdit",
+   "amende stationnement Espagne camping-car",
+   "pueblo prohibido autocaravanas"
+  ],
+  "reponse": "Elle peut limiter la durée, réserver des places et interdire de camper dans ses rues : le Tribunal suprême espagnol l'a admis en 2018 et la Direction du trafic l'a rappelé en mars 2026. Sinon, un camping-car se gare comme les autres véhicules.",
+  "verifier": [
+   {
+    "quoi": "Le panneau",
+    "comment": "Lisez-le en entier à l'entrée de la ville : lieu, heures, durée.",
+    "si": "Il existe et il est visible : respectez-le, même s'il vous semble injuste."
+   },
+   {
+    "quoi": "Stationner ou camper ?",
+    "comment": "Rien ne sort, rien ne coule, pneus au sol.",
+    "si": "Table, store ou eau au sol : c'est camper, et l'amende tient."
+   },
+   {
+    "quoi": "Votre place",
+    "comment": "Le véhicule tient-il dans les lignes ?",
+    "si": "S'il dépasse, l'amende peut venir de là, pas du camping-car."
+   }
+  ],
+  "etapes": [
+   "Demandez à la police locale ou à l'office de tourisme où se garer : la réponse est rapide et souvent aimable.",
+   "Notez l'heure d'arrivée si la durée est limitée.",
+   "Amende reçue : photographiez le panneau, la place et le véhicule avant de partir.",
+   "Contestez par écrit, dans le délai imprimé sur l'avis, avec vos photos."
+  ],
+  "solutions": [
+   {
+    "nom": "Aire de camping-cars espagnole",
+    "pour": "villes et bord de mer",
+    "plus": "aucune discussion",
+    "moins": "parfois payante",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Des articles affirment que la mairie n'a pas le droit d'interdire. C'est faux dans la plupart des cas : elle peut limiter.",
+  "astuce": "",
+  "voir": [
+   "espagne",
+   "stationner-ou-camper",
+   "amende-etranger",
+   "amende-sans-gener"
+  ],
+  "sources": [
+   {
+    "url": "https://www.dgt.es/comunicacion/notas-de-prensa/20260316-trafico-actualiza-instruccion-autocaravanas/index.html",
+    "titre": "DGT : la nouvelle instruction sur les camping-cars (16/03/2026)",
+    "langue": "es"
+   },
+   {
+    "url": "https://www.dgt.es/comunicacion/noticias/20260717-el-mundo-del-caravaning-se-pone-al-dia/index.html",
+    "titre": "DGT : camping-cars et communes (17/07/2026)",
+    "langue": "es"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "ztl-italie",
+  "theme": "conduite",
+  "type": "admin",
+  "titre": "Je suis entré dans une zone interdite (ZTL) d'une ville italienne : que faire ?",
+  "mots": [
+   "ZTL",
+   "amende ZTL",
+   "zona traffico limitato",
+   "varco attivo",
+   "caméra centre ville Italie",
+   "amende italienne mois plus tard",
+   "centre historique interdit Italie",
+   "amende Florence camping-car"
+  ],
+  "reponse": "Sortez sans refaire le tour : chaque passage devant une caméra peut coûter une amende. Elle arrivera par courrier, parfois des mois plus tard. Vous aurez 60 jours pour la contester, à partir du jour où vous la recevez.",
+  "verifier": [
+   {
+    "quoi": "Le panneau",
+    "comment": "Rond blanc bordé de rouge, « Zona Traffico Limitato », avec des heures.",
+    "si": "« Varco attivo » allumé : interdit. « Varco non attivo » : ouvert."
+   },
+   {
+    "quoi": "Votre hébergement",
+    "comment": "Hôtel, camping ou garage dans la zone ?",
+    "si": "Appelez-le le jour même : il peut parfois déclarer votre plaque."
+   },
+   {
+    "quoi": "L'avis reçu",
+    "comment": "Date, heure, lieu, plaque, photo.",
+    "si": "La photo de l'infraction se regarde souvent en ligne : vérifiez que c'est bien vous."
+   }
+  ],
+  "etapes": [
+   "Notez l'heure et la rue de votre passage.",
+   "Gardez vos preuves : réservation, ticket, photo du panneau.",
+   "À réception, payez vite si vous avez tort : le prix est souvent réduit les premiers jours.",
+   "Pour contester : le préfet (gratuit, mais l'amende double si vous perdez) ou le juge de paix (38 € de frais). Tout se fait en italien.",
+   "Pour la suite du voyage, réglez le GPS sur un parking hors du centre."
+  ],
+  "solutions": [
+   {
+    "nom": "Parking à l'extérieur et bus ou tram",
+    "pour": "toutes les villes italiennes",
+    "plus": "aucun risque",
+    "moins": "un peu de marche",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "L'avis doit partir dans les 360 jours pour un conducteur étranger",
+   "60 jours pour contester (centres européens des consommateurs, 19/01/2026)"
+  ],
+  "attention": "Devant le panneau, ne suivez pas le GPS. Mieux vaut s'arrêter, feux de détresse allumés, et faire demi-tour quand la voie est libre.",
+  "astuce": "",
+  "voir": [
+   "italie",
+   "italie-sud-sicile",
+   "amende-etranger",
+   "ville-stationner",
+   "gps-habitudes"
+  ],
+  "sources": [
+   {
+    "url": "https://www.europe-consommateurs.eu/en/topics/vehicles/fines/ztl-italy/",
+    "titre": "Centre européen des consommateurs France : les ZTL en Italie",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.evz.de/en/topics/transport/car/fines-abroad/ztl-italy/",
+    "titre": "Centre européen des consommateurs Allemagne : ZTL, amendes",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "londres-ulez-amende",
+  "theme": "voyage",
+  "type": "admin",
+  "titre": "J'ai reçu une amende énorme pour Londres : pourquoi, et que faire ?",
+  "mots": [
+   "amende Londres",
+   "ULEZ camping-car",
+   "LEZ Londres",
+   "péage urbain Londres",
+   "Transport for London",
+   "Euro Parking Collection",
+   "low emission zone",
+   "amende banlieue de Londres"
+  ],
+  "reponse": "Presque tout le Grand Londres est une zone à faibles émissions. Un véhicule étranger doit y être enregistré avant de venir, même s'il est propre. Sans cela, l'amende part en France. Répondez dans le délai écrit : un véhicule conforme peut faire annuler la sienne.",
+  "verifier": [
+   {
+    "quoi": "Votre norme",
+    "comment": "Case V.9 de la carte grise.",
+    "si": "Diesel avant Euro 6 : vous devez payer à la journée, ou contourner."
+   },
+   {
+    "quoi": "Votre poids",
+    "comment": "Case F.2.",
+    "si": "Les vieux diesels lourds dépendent d'une deuxième zone, la LEZ, avec des tarifs bien plus hauts : vérifiez votre véhicule sur le site officiel."
+   },
+   {
+    "quoi": "Le courrier",
+    "comment": "Plaque, date, lieu.",
+    "si": "Il vient d'une société de recouvrement qui travaille pour la ville : ce n'est pas forcément une arnaque."
+   }
+  ],
+  "etapes": [
+   "Ne laissez pas dormir le courrier : le montant augmente.",
+   "Votre véhicule est aux normes : envoyez la carte grise et demandez l'annulation.",
+   "Il ne l'est pas : payez dans le délai réduit, ou contestez par écrit si la date ou la plaque est fausse.",
+   "Prochain voyage : enregistrez le véhicule au moins dix jours avant, ou dormez hors de la zone et prenez le train."
+  ],
+  "solutions": [
+   {
+    "nom": "Camping hors de Londres et train",
+    "pour": "tous les camping-cars",
+    "plus": "ni taxe, ni démarche",
+    "moins": "trajet en plus",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Enregistrement et paiement à la journée",
+    "pour": "véhicule qui doit entrer",
+    "plus": "légal",
+    "moins": "long à préparer",
+    "budget": "12,50 £ par jour pour la zone ULEZ",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Un camping-cariste français a reçu 1 219 € d'amende (Camping-car.com, 13/12/2022)",
+   "Amendes citées en 2022 pour la zone LEZ : 500 £ jusqu'à 3,5 t, 1 000 à 2 000 £ au-dessus"
+  ],
+  "attention": "Les montants datent de 2022 et nous n'avons pas pu lire le site officiel : vérifiez-les avant de partir.",
+  "astuce": "",
+  "voir": [
+   "royaume-uni",
+   "zfe-europe",
+   "amende-etranger",
+   "conduire-a-gauche"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/reglementation/28213-un-camping-cariste-recoit-une-amende-astronomique-pour-avoir-circule-dans-la-banlieue-de-londres/",
+    "titre": "Camping-car.com : une amende pour la banlieue de Londres (13/12/2022)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.connexionfrance.com/practical/register-french-plated-cars-for-london-driving-to-avoid-penalties/222046",
+    "titre": "The Connexion : enregistrer un véhicule français pour Londres (29/11/2022)",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "amende-sans-gener",
+  "theme": "stationnement",
+  "type": "admin",
+  "titre": "J'ai une amende alors que je ne gênais personne : pourquoi ?",
+  "mots": [
+   "amende alors que je ne gênais pas",
+   "amende hors des lignes",
+   "porte-à-faux sur le trottoir",
+   "amende espace vert",
+   "multa voladizo",
+   "PV stationnement camping-car injuste",
+   "garé sur l'herbe amende"
+  ],
+  "reponse": "On peut être en faute sans gêner. Trois raisons reviennent : le véhicule dépasse des lignes, son arrière est au-dessus du trottoir, ou le sol n'est pas un parking (herbe, dalles, place piétonne). Là, l'absence de panneau ne vous protège pas toujours.",
+  "verifier": [
+   {
+    "quoi": "Les lignes",
+    "comment": "Tenez-vous en entier dans la case, vélos compris ?",
+    "si": "Non : deux cases, une grande place, ou un autre parking."
+   },
+   {
+    "quoi": "L'arrière",
+    "comment": "Descendez : dépasse-t-il sur le trottoir ou la piste cyclable ?",
+    "si": "Oui : avancez, même si les roues sont bien placées."
+   },
+   {
+    "quoi": "Le sol",
+    "comment": "Goudron et marquage, ou herbe, dalles, pavés ?",
+    "si": "Herbe ou dalles : ce n'est pas un parking, même si d'autres y sont."
+   }
+  ],
+  "etapes": [
+   "Avant de partir à pied : une photo du véhicule entier, une du sol, une des panneaux.",
+   "Amende sur le pare-brise : lisez le motif exact et le délai.",
+   "Vous avez tort : payez vite, le prix est souvent réduit.",
+   "Vous avez raison : ne payez pas, contestez avec les photos."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Exemple lu : 200 € à Pontevedra (Espagne, 2025) pour un camping-car garé sur un espace vert, 100 € si payés tout de suite"
+  ],
+  "attention": "« Les autres y étaient aussi » n'a jamais fait annuler une amende.",
+  "astuce": "Mesurez une fois la distance entre la roue arrière et le bout du véhicule : c'est ce qui dépasse quand la roue touche le trottoir.",
+  "voir": [
+   "amende-stationnement",
+   "contester-amende",
+   "amende-etranger",
+   "deux-places-parking",
+   "espagne-mairie-interdit"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/attenti-a-pontevedra-spagna/271596",
+    "titre": "CamperOnLine : amende à Pontevedra (08/2025)",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.brocardi.it/codice-della-strada/titolo-v/art185.html",
+    "titre": "Code de la route italien, article 185 (emprise du véhicule)",
+    "langue": "it"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "sol-porteur",
+  "theme": "stationnement",
+  "type": "savoir-faire",
+  "titre": "Le sol va-t-il porter mon camping-car, ou vais-je m'embourber ?",
+  "mots": [
+   "herbe trop molle",
+   "terrain mou",
+   "emplacement marécage",
+   "embourbé au camping",
+   "sol détrempé",
+   "sable mou parking",
+   "éviter de s'enliser",
+   "emplacement en dur",
+   "herbe mouillée camping-car"
+  ],
+  "reponse": "Faites le tour à pied avant de rouler dessus : si votre talon s'enfonce, n'y allez pas. Dans le doute, gardez les roues motrices sur le gravier ou le goudron, l'avant tourné vers la sortie.",
+  "verifier": [
+   {
+    "quoi": "Le talon",
+    "comment": "Appuyez fort du talon à l'endroit de chaque roue.",
+    "si": "Il marque ou l'eau remonte : refusez la place."
+   },
+   {
+    "quoi": "Les traces",
+    "comment": "Y a-t-il des ornières ou des traces de roues ?",
+    "si": "D'autres se sont enfoncés avant vous."
+   },
+   {
+    "quoi": "Le ciel",
+    "comment": "Pluie annoncée cette nuit ?",
+    "si": "Un pré sec le soir peut être un piège au matin : mettez-vous sur le dur."
+   },
+   {
+    "quoi": "La pente",
+    "comment": "Faut-il monter pour sortir ?",
+    "si": "En montée sur herbe mouillée, une traction avant patine tout de suite."
+   }
+  ],
+  "etapes": [
+   "Au camping, demandez un emplacement en dur s'il a plu ou s'il va pleuvoir.",
+   "Entrez en marche arrière pour ressortir en avant.",
+   "Posez vos plaques sous les roues motrices dès l'arrivée, pas quand vous êtes pris.",
+   "Si le sol se ramollit, partez avant la grosse pluie, même de nuit s'il le faut.",
+   "Les roues creusent : arrêtez tout de suite et demandez un tracteur au camping."
+  ],
+  "solutions": [
+   {
+    "nom": "Plaques de désenlisement",
+    "pour": "herbe et sable",
+    "plus": "tiennent peu de place",
+    "moins": "ne sauvent pas d'un vrai bourbier",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Emplacement en dur",
+    "pour": "automne, hiver, pluie",
+    "plus": "aucun risque",
+    "moins": "parfois plus cher",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Dépannage ou tracteur",
+    "pour": "véhicule pris",
+    "plus": "sans casse",
+    "moins": "payant, pas toujours assuré",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Les cales de mise à niveau ne servent à rien pour sortir de la boue.",
+  "astuce": "Demandez à l'accueil quelles allées restent praticables après la pluie.",
+  "voir": [
+   "boue",
+   "enlise",
+   "sable",
+   "essieu-avant-leger",
+   "plat-et-calme"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camperonline.it/forum/varie/altro-sui-camper/camper-impantanato/224037",
+    "titre": "CamperOnLine : camping-car enlisé, conseils",
+    "langue": "it"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "brenner-balance",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Au Brenner, une balance dans la route pèse les camping-cars : comment passer ?",
+  "mots": [
+   "Brenner pesée",
+   "balance Brenner camping-car",
+   "pont de Lueg",
+   "Luegbrücke",
+   "voie de gauche plus de 3,5 t",
+   "A13 travaux",
+   "pesée automatique Autriche",
+   "Fahrbahnwaage"
+  ],
+  "reponse": "Pendant les travaux du pont de Lueg, sur l'A13, la voie de droite est réservée aux véhicules de 3,5 t au plus les jours où deux voies sont ouvertes. Une balance dans la chaussée y pèse tout le monde. Plus lourd, ou pas sûr : prenez la voie de gauche.",
+  "verifier": [
+   {
+    "quoi": "Votre poids maximum",
+    "comment": "Ligne F.2 de la carte grise.",
+    "si": "Plus de 3,5 t : voie de gauche, toujours."
+   },
+   {
+    "quoi": "Votre poids réel",
+    "comment": "Pesez-vous chargé avant de partir.",
+    "si": "Au-dessus de 3,5 t sur la voie de droite : vous êtes envoyé vers un contrôle de police."
+   },
+   {
+    "quoi": "Le jour",
+    "comment": "Une ou deux voies ouvertes ?",
+    "si": "Une seule voie : tout le monde passe au même endroit."
+   }
+  ],
+  "etapes": [
+   "Pesez le camping-car avec pleins, passagers et vélos, la semaine d'avant.",
+   "Videz les eaux usées et gardez peu d'eau propre pour le passage.",
+   "Lisez les panneaux tôt et changez de voie bien avant le pont.",
+   "Si vous êtes dirigé vers la police : papiers prêts, restez calme, déchargez si on vous le demande."
+  ],
+  "solutions": [
+   {
+    "nom": "Pesée avant le départ",
+    "pour": "tous",
+    "plus": "on sait où l'on en est",
+    "moins": "il faut trouver une balance",
+    "budget": "5 à 15 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Alléger ou faire augmenter le poids permis",
+    "pour": "surcharge habituelle",
+    "plus": "règle le problème pour de bon",
+    "moins": "dossier et devis",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Mauvaise voie : au moins 90 €. Surcharge : à partir de 140 € (auto motor und sport, 2026)",
+   "Environ 180 jours par an avec deux voies ouvertes"
+  ],
+  "attention": "Règle liée au chantier : vérifiez qu'elle est toujours en place avant votre voyage.",
+  "astuce": "",
+  "voir": [
+   "autriche",
+   "surcharge-etranger",
+   "peser-camping-car",
+   "peser-essieux",
+   "alleger-camping-car"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/fahrbahnwaagen-am-brenner-fuer-leichte-wohnmobile-wird-die-rechte-spur-zur-bussgeldfalle/",
+    "titre": "Promobil : les balances du Brenner (12/05/2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.auto-motor-und-sport.de/verkehr/gewichtskontrolle-am-brenner-zu-schwere-fahrzeuge-zahlen-zweimal/",
+    "titre": "auto motor und sport : contrôle du poids au Brenner",
+    "langue": "de"
+   },
+   {
+    "url": "https://camper.help/wohnmobil-ueberladen-oesterreich/",
+    "titre": "camper.help : camping-car en surcharge en Autriche",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "surcharge-etranger",
+  "theme": "voyage",
+  "type": "admin",
+  "titre": "Camping-car trop lourd : que risque-t-on à l'étranger ?",
+  "mots": [
+   "surcharge étranger",
+   "amende surcharge Autriche",
+   "amende surcharge Suisse",
+   "contrôle de poids étranger",
+   "pesée police camping-car",
+   "tolérance surcharge",
+   "trop lourd frontière"
+  ],
+  "reponse": "Une amende payée sur place, et souvent l'ordre de décharger avant de repartir. L'Autriche et la Suisse contrôlent beaucoup et tolèrent très peu. La « marge de 5 % » dont on parle en France ne vous protège pas là-bas.",
+  "verifier": [
+   {
+    "quoi": "Le poids réel",
+    "comment": "Pesée du véhicule prêt à partir, vélos et passagers compris.",
+    "si": "Au-dessus de la case F.2 : déchargez avant la frontière."
+   },
+   {
+    "quoi": "Chaque essieu",
+    "comment": "Comparez avec la plaque du constructeur.",
+    "si": "Un seul essieu trop chargé suffit pour l'amende."
+   }
+  ],
+  "etapes": [
+   "Roulez avec 20 litres d'eau et faites le plein à l'arrivée.",
+   "Videz eaux usées et cassette avant chaque étape.",
+   "Arrêté en surcharge : sortez eau, vin, vélos, ou faites conduire un passager et des bagages par une autre voiture ou le train."
+  ],
+  "solutions": [
+   {
+    "nom": "Pesée et tri des bagages",
+    "pour": "tous",
+    "plus": "presque gratuit",
+    "moins": "un après-midi",
+    "budget": "5 à 15 € la pesée",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Bouteilles de gaz légères, batterie lithium avec booster",
+    "pour": "quelques dizaines de kilos",
+    "plus": "sans dossier",
+    "moins": "prix",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Augmenter le poids permis",
+    "pour": "surcharge permanente",
+    "plus": "règle le fond",
+    "moins": "permis et péages peuvent changer",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Suisse, jusqu'à 3,5 t : 100 francs jusqu'à 100 kg de trop, 200 francs au-delà et jusqu'à 5 % (TCS)",
+   "Suisse : 3 % sont retirés pour l'erreur de mesure, ce n'est pas un droit à charger plus",
+   "Autriche : aucune tolérance, dès 2 % on peut vous interdire de repartir (camper.help)"
+  ],
+  "attention": "En cas d'accident, l'assureur peut se retourner contre vous.",
+  "astuce": "",
+  "voir": [
+   "surcharge-amende",
+   "brenner-balance",
+   "autriche",
+   "suisse",
+   "peser-camping-car",
+   "charger-camping-car",
+   "augmenter-ptac"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/surcharge-du-camping-car-ou-de-la-caravane.php",
+    "titre": "TCS : surcharge du camping-car ou de la caravane",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camper.help/wohnmobil-ueberladen-oesterreich/",
+    "titre": "camper.help : surcharge en Autriche",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "renne-elan-route",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Un renne ou un élan sur la route du Nord : que faire, et qui appeler après un choc ?",
+  "mots": [
+   "renne sur la route",
+   "élan sur la route",
+   "collision élan",
+   "heurter un renne",
+   "animal sauvage heurté à l'étranger",
+   "accident gibier Suède",
+   "qui appeler animal Norvège",
+   "panneau renne",
+   "Laponie conduite animaux"
+  ],
+  "reponse": "Freinez tout de suite, sans coup de volant, et attendez : un renne est rarement seul. Après un choc, même léger, le signalement est obligatoire : 112 en Suède et en Finlande, police au 02800 en Norvège. Vous n'êtes pas puni pour le choc, mais pour ne pas l'avoir dit.",
+  "verifier": [
+   {
+    "quoi": "Le panneau et l'heure",
+    "comment": "Panneau « élan » ou « renne », aube, crépuscule, nuit, neige.",
+    "si": "Levez le pied tout de suite : c'est là que presque tout arrive."
+   },
+   {
+    "quoi": "Le deuxième animal",
+    "comment": "Regardez d'où vient le premier.",
+    "si": "D'autres suivent : avancez au pas."
+   },
+   {
+    "quoi": "L'animal est parti ?",
+    "comment": "Regardez de quel côté.",
+    "si": "Il peut être blessé : signalez quand même."
+   }
+  ],
+  "etapes": [
+   "Devant un renne arrêté : restez loin, patientez, ne le poussez pas avec le véhicule.",
+   "Après un choc : feux de détresse, gilet, triangle.",
+   "Appelez et donnez la route, le lieu et la position lue sur le téléphone.",
+   "Marquez l'endroit avec quelque chose de visible, du côté où l'animal est parti.",
+   "Ne le suivez pas, ne l'achevez pas, ne l'emportez pas.",
+   "Photos du véhicule et de la route, puis déclaration à votre assureur, en général sous 5 jours ouvrés."
+  ],
+  "solutions": [
+   {
+    "nom": "Rouler de jour",
+    "pour": "tout voyage dans le Nord",
+    "plus": "gratuit",
+    "moins": "jours courts l'hiver",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Garantie tous risques ou dommages",
+    "pour": "avant le départ",
+    "plus": "répare votre véhicule",
+    "moins": "franchise",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Finlande : 1 459 chocs avec un élan en 2022, le plus souvent une heure après le coucher du soleil (SPEK)"
+  ],
+  "attention": "Un élan est haut : il passe par-dessus le capot et arrive dans le pare-brise. En Finlande, le conducteur n'a pas à payer le renne tué.",
+  "astuce": "",
+  "voir": [
+   "animaux-sauvages",
+   "accident-constat",
+   "norvege",
+   "suede",
+   "finlande",
+   "laponie-hiver",
+   "nuit"
+  ],
+  "sources": [
+   {
+    "url": "https://www.vegvesen.no/trafikkinformasjon/trafikksikkerhet/ulykke-langs-veien/pakjorsel-av-dyr/",
+    "titre": "Service norvégien des routes : animal heurté",
+    "langue": "no"
+   },
+   {
+    "url": "https://polisen.se/lagar-och-regler/trafik-och-fordon/viltolyckor/",
+    "titre": "Police suédoise : accidents avec un animal",
+    "langue": "sv"
+   },
+   {
+    "url": "https://www.trafikverket.se/resa-och-trafik/trafiksakerhet/sakerhet-pa-vag/se-upp-for-vilt-pa-vagarna/",
+    "titre": "Administration suédoise des transports",
+    "langue": "sv"
+   },
+   {
+    "url": "https://spek.fi/en/youth-preparedness-website/traffic/collisions-with-animals/",
+    "titre": "SPEK (Finlande) : chocs avec les animaux",
+    "langue": "en"
+   },
+   {
+    "url": "https://paliskunnat.fi/reindeer-herders-association/?p=774",
+    "titre": "Éleveurs de rennes de Finlande : accidents",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "baie-envolee",
+  "theme": "cellule",
+  "type": "panne",
+  "titre": "Ma fenêtre ou mon lanterneau s'est envolé en roulant",
+  "mots": [
+   "baie envolée",
+   "fenêtre arrachée",
+   "vitre perdue sur l'autoroute",
+   "lanterneau arraché",
+   "lanterneau envolé",
+   "baie tombée toute seule",
+   "vitre décollée",
+   "fenêtre camping-car explosée",
+   "dôme de toit perdu",
+   "janela que voa"
+  ],
+  "reponse": "Arrêtez-vous en sécurité et ne retournez jamais chercher les morceaux à pied sur la route. Signalez-les : le téléphone orange, ou le 112. Ensuite, fermez le trou avec une bâche et une plaque, puis commandez la même baie avec ses mesures.",
+  "verifier": [
+   {
+    "quoi": "Les dégâts autour",
+    "comment": "Une voiture a-t-elle été touchée ?",
+    "si": "Oui : constat et assurance tout de suite."
+   },
+   {
+    "quoi": "Ce qui a lâché",
+    "comment": "Reste-t-il la vitre intérieure ? Les charnières sont-elles en place ?",
+    "si": "Vitre extérieure seule partie : les deux couches se sont décollées. C'est l'âge, pas un oubli."
+   },
+   {
+    "quoi": "Les autres baies",
+    "comment": "Poussez doucement les bords de chaque vitre.",
+    "si": "Un bord s'ouvre ou bâille : elle est la prochaine. Ne roulez pas ainsi."
+   }
+  ],
+  "etapes": [
+   "Mettez les gilets, tout le monde derrière la glissière, feux de détresse.",
+   "Roulez doucement jusqu'à un abri. Couvrez l'ouverture par l'extérieur avec une bâche solide, bien sanglée.",
+   "Photos : trou, cadre, morceaux, étiquette gravée dans un coin de la vitre.",
+   "Appelez l'assurance et demandez si le bris de glace couvre les baies et le lanterneau.",
+   "Notez marque, largeur et hauteur du cadre avant d'appeler le magasin."
+  ],
+  "solutions": [
+   {
+    "nom": "Bâche de secours et sangles",
+    "pour": "finir le voyage au sec",
+    "plus": "peu cher, se garde à bord",
+    "moins": "ne tient pas sur autoroute",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Baie ou dôme d'occasion",
+    "pour": "modèle ancien ou arrêté",
+    "plus": "moins cher",
+    "moins": "à trouver aux mêmes mesures",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Vitre ou lanterneau neuf",
+    "pour": "cadre en bon état",
+    "plus": "étanche et garanti",
+    "moins": "délai de commande",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Recollage par l'atelier",
+    "pour": "vitre décollée mais entière",
+    "plus": "garde la baie d'origine",
+    "moins": "tenue à surveiller",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Cas raconté en 2016 : la vitre extérieure est partie à 90 km/h et a touché deux voitures"
+  ],
+  "attention": "Une baie ou un lanterneau mal verrouillé part en roulant : faites le tour avant chaque départ.",
+  "astuce": "Une fois par an, regardez le bord de toutes les vitres doubles : un voile ou une bulle annonce le décollement.",
+  "voir": [
+   "p_baie",
+   "baie-remplacer",
+   "lant",
+   "lanterneau-rouler-ouvert",
+   "panne-autoroute"
+  ],
+  "sources": [
+   {
+    "url": "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=8008",
+    "titre": "CampingCar Portugal : vitre partie en roulant sur un pont",
+    "langue": "pt"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/camping-car-une-baie-tombe-toute-seule/278655",
+    "titre": "Routard : une baie tombe toute seule",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/comment-securiser-un-lanterneau-contre-le-vent/269016",
+    "titre": "Routard : lanterneau et vent",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "chauffagiste-trouver",
+  "theme": "chauffage",
+  "type": "admin",
+  "titre": "Je ne trouve personne pour réparer mon chauffage",
+  "mots": [
+   "réparateur Truma",
+   "réparateur Webasto",
+   "chauffagiste camping-car",
+   "personne ne répare mon chauffage",
+   "station-service chauffage",
+   "délai trop long chauffage",
+   "concession refuse réparer",
+   "technicien chauffage camping-car"
+  ],
+  "reponse": "Ne cherchez pas un vendeur de camping-cars : cherchez un atelier agréé par la marque de l'appareil. Chaque fabricant en donne la liste sur son site, en France et à l'étranger. Un chauffagiste de maison n'a ni les pièces ni la formation.",
+  "verifier": [
+   {
+    "quoi": "La marque et le modèle",
+    "comment": "Lisez la plaque sur l'appareil ou la notice.",
+    "si": "Sans eux, personne ne pourra vous répondre."
+   },
+   {
+    "quoi": "L'énergie",
+    "comment": "Gaz ou gazole ?",
+    "si": "Gazole : les ateliers de poids lourds et de bateaux réparent aussi ces chauffages."
+   },
+   {
+    "quoi": "Le code affiché",
+    "comment": "Photographiez le tableau de commande.",
+    "si": "Donnez-le au téléphone : la bonne pièce sera commandée avant votre venue."
+   }
+  ],
+  "etapes": [
+   "Cherchez « revendeurs » ou « service » sur le site du fabricant, puis tapez votre code postal.",
+   "Appelez trois ateliers, même à deux heures de route, avec modèle, année, code et photos.",
+   "Demandez un diagnostic d'abord, la réparation ensuite.",
+   "Appelez aussi le service client du fabricant : il connaît les ateliers disponibles.",
+   "Réservez la révision au printemps : l'automne est plein."
+  ],
+  "solutions": [
+   {
+    "nom": "Atelier agréé de la marque",
+    "pour": "panne, code, garantie",
+    "plus": "pièces et formation",
+    "moins": "délais en saison",
+    "budget": "diagnostic facturé",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Atelier de poids lourds ou de bateaux",
+    "pour": "chauffage au gazole",
+    "plus": "souvent plus rapide",
+    "moins": "ne fait pas le gaz",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Chauffage électrique d'appoint",
+    "pour": "attendre le rendez-vous",
+    "plus": "dépanne tout de suite",
+    "moins": "il faut une borne",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Truma annonçait en Europe 1 800 partenaires, dont près de 500 ateliers de service"
+  ],
+  "attention": "N'achetez pas de pièce avant le diagnostic, et ne démontez jamais un appareil à gaz.",
+  "astuce": "En voyage, le même site du fabricant donne les ateliers du pays où vous êtes.",
+  "voir": [
+   "heater",
+   "chauffage-panne-nuit",
+   "chauffage-gaz-mais-pas-cuisiniere"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/26871-lequipementier-truma-recompense-pour-la-qualite-de-son-sav/",
+    "titre": "Camping-car.com : le réseau de service Truma",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.webasto.com/fr",
+    "titre": "Webasto : trouver un revendeur",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/leserfrage-heizung-schwache-heizleistung-fehlermeldung/",
+    "titre": "Promobil : quand confier son chauffage à un technicien",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "chauffage-gaz-mais-pas-cuisiniere",
+  "theme": "chauffage",
+  "type": "panne",
+  "titre": "La cuisinière marche, mais le chauffage dit qu'il n'a pas de gaz",
+  "mots": [
+   "chauffage pas de gaz mais plaque marche",
+   "défaut gaz chauffage",
+   "plaque fonctionne chauffage non",
+   "flamme de la cuisinière baisse",
+   "manque de pression gaz",
+   "détendeur faible",
+   "chauffage se met en défaut bouteille pleine"
+  ],
+  "reponse": "La plaque a besoin de peu de gaz, le chauffage de beaucoup. Faites l'essai : allumez un feu, puis lancez le chauffage. Si la flamme s'écrase, c'est le détendeur ou l'arrivée de gaz ; si elle reste belle, c'est le chauffage lui-même.",
+  "verifier": [
+   {
+    "quoi": "La flamme témoin",
+    "comment": "Un feu allumé, lancez le chauffage et regardez.",
+    "si": "Elle s'écrase : bouteille, tuyau ou détendeur. Elle ne bouge pas : chauffage, donc atelier."
+   },
+   {
+    "quoi": "La bouteille",
+    "comment": "Est-elle ouverte en grand et assez lourde ? Est-ce du propane ?",
+    "si": "Presque vide, ou du butane au froid : changez-la."
+   },
+   {
+    "quoi": "Le robinet du chauffage",
+    "comment": "Dans la cellule, le robinet marqué d'un radiateur est-il ouvert ?",
+    "si": "Fermé : ouvrez-le et relancez une fois."
+   },
+   {
+    "quoi": "Le tuyau",
+    "comment": "Dans le coffre, est-il plié ou écrasé ?",
+    "si": "Oui : remettez-le droit sans forcer."
+   }
+  ],
+  "etapes": [
+   "Éteignez le chauffage, attendez cinq minutes, relancez une seule fois.",
+   "Essayez avec l'autre bouteille.",
+   "Notez le code ou le clignotement du tableau.",
+   "Toujours pareil : fermez la bouteille et prenez rendez-vous."
+  ],
+  "solutions": [
+   {
+    "nom": "Bouteille de propane pleine",
+    "pour": "froid ou fin de bouteille",
+    "plus": "règle beaucoup de cas",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Détendeur neuf et filtre à gaz",
+    "pour": "flamme qui s'écrase",
+    "plus": "protège toute l'installation",
+    "moins": "pose par un professionnel",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Révision du chauffage",
+    "pour": "flamme normale",
+    "plus": "trouve la vraie panne",
+    "moins": "délai en automne",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Odeur de gaz : bouteille fermée, tout le monde dehors, aucun interrupteur. Ne démontez rien.",
+  "astuce": "",
+  "voir": [
+   "heater",
+   "p_flammejaune",
+   "nogas",
+   "gaz-detendeur-givre",
+   "gaz-filtre",
+   "chauffagiste-trouver",
+   "chauffage-panne-nuit"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/werkstatt/leserfrage-heizung-schwache-heizleistung-fehlermeldung/",
+    "titre": "Promobil : chauffage faible, l'essai de la flamme de cuisson",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "batterie-brulante-charge",
+  "theme": "energie",
+  "type": "panne",
+  "titre": "Ma batterie est brûlante quand elle charge",
+  "mots": [
+   "batterie très chaude",
+   "batterie brûlante borne",
+   "batterie chauffe en charge",
+   "batterie gonflée",
+   "9 volts batterie",
+   "une batterie sur deux chauffe",
+   "élément en court-circuit",
+   "batterie AGM chaude",
+   "charge ne s'arrête jamais"
+  ],
+  "reponse": "Coupez la charge tout de suite et sortez : une batterie brûlante peut dégager un gaz qui explose. Le plus souvent, elle est en fin de vie, avec une partie en court-circuit. Elle ne se répare pas, elle se remplace.",
+  "verifier": [
+   {
+    "quoi": "La chaleur",
+    "comment": "Approchez la main sans toucher.",
+    "si": "Tiède : normal. Brûlante, gonflée ou odeur d'œuf pourri : on arrête tout."
+   },
+   {
+    "quoi": "Laquelle",
+    "comment": "Deux batteries : sont-elles toutes les deux chaudes ?",
+    "si": "Une seule : c'est elle la malade. Les deux : le chargeur est à contrôler aussi."
+   },
+   {
+    "quoi": "La tension, une fois froide",
+    "comment": "Lisez-la après quelques heures sans charge.",
+    "si": "Vers 9 ou 10 volts : une partie est morte."
+   }
+  ],
+  "etapes": [
+   "Débranchez la borne en coupant d'abord son disjoncteur. Couvrez le panneau solaire.",
+   "Coupez le 12 V au bouton général. Ouvrez portes et coffre. Aucune flamme, aucune cigarette.",
+   "Laissez refroidir plusieurs heures avant d'approcher.",
+   "Faites isoler ou retirer la mauvaise batterie. On peut finir le voyage sur l'autre.",
+   "Faites contrôler le chargeur avant d'en poser une neuve."
+  ],
+  "solutions": [
+   {
+    "nom": "Batterie du même type",
+    "pour": "une seule batterie",
+    "plus": "remise en route rapide",
+    "moins": "contrôler le chargeur avant",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Deux batteries neuves identiques",
+    "pour": "batteries en parallèle",
+    "plus": "elles vieillissent ensemble",
+    "moins": "prix double",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Batterie lithium avec booster de charge",
+    "pour": "batteries à changer de toute façon",
+    "plus": "plus légère, plus d'énergie",
+    "moins": "il faut aussi un chargeur adapté",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Cas raconté en août 2026 : la batterie malade était à 9 volts et prenait 2 à 3 ampères sans jamais s'arrêter"
+  ],
+  "attention": "Fumée, gonflement ou sifflement : éloignez-vous et appelez le 112. Ne rechargez jamais une batterie abîmée, même pour essayer.",
+  "astuce": "Une charge qui ne finit jamais, batteries pleines, est le premier signe : regardez-la de temps en temps à la borne.",
+  "voir": [
+   "odeur-chaleur-couper",
+   "p_batchauffe",
+   "chaleur-batterie",
+   "une-ou-deux-batteries"
+  ],
+  "sources": [
+   {
+    "url": "https://inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6120.pdf",
+    "titre": "INRS : charge des batteries au plomb, risque d'explosion",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/accessori/occhio-alle-batterie/274475",
+    "titre": "CamperOnLine : une batterie sur deux brûlante (08/2026)",
+    "langue": "it"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "wc-manette-dans-le-vide",
+  "theme": "wc",
+  "type": "panne",
+  "titre": "La manette des toilettes tourne dans le vide ou une pièce est tombée",
+  "mots": [
+   "manette wc tourne dans le vide",
+   "levier toilettes cassé",
+   "trappe toilettes ne s'ouvre plus",
+   "clapet wc bloqué",
+   "pièce tombée sous la cassette",
+   "leva ghigliottina rotta",
+   "vis dans le compartiment cassette",
+   "lame des toilettes"
+  ],
+  "reponse": "Ne forcez pas : la manette s'est détachée de la trappe, ou la cassette est mal en place. Sortez la cassette, regardez sous les toilettes et gardez tous les morceaux. C'est souvent une petite pièce, pas des toilettes à changer.",
+  "verifier": [
+   {
+    "quoi": "La cassette",
+    "comment": "Sortez-la et remettez-la bien droite, jusqu'au clic.",
+    "si": "La trappe marche : elle était de travers."
+   },
+   {
+    "quoi": "La trappe sur la cassette sortie",
+    "comment": "Tournez à la main la molette de la cassette.",
+    "si": "Dure ou bloquée : le problème est sur la cassette. Libre : il est sur les toilettes."
+   },
+   {
+    "quoi": "Le compartiment",
+    "comment": "Lampe : vis, rondelle, bout de plastique ?",
+    "si": "Une pièce au sol : le pivot de la manette s'est dévissé."
+   }
+  ],
+  "etapes": [
+   "Mettez des gants et videz la cassette avant tout.",
+   "Photographiez les pièces trouvées et l'endroit vide.",
+   "Relevez le modèle des toilettes, écrit dans le compartiment.",
+   "Montrez photos et modèle au magasin : le fabricant publie des schémas.",
+   "En attendant, utilisez les toilettes du camping."
+  ],
+  "solutions": [
+   {
+    "nom": "Lubrifiant pour joints de toilettes de camping-car",
+    "pour": "trappe dure",
+    "plus": "quelques euros, une fois par saison",
+    "moins": "ne répare pas la casse",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Mécanisme de manette ou de trappe",
+    "pour": "pièce cassée",
+    "plus": "bien moins cher que des toilettes",
+    "moins": "il faut le modèle et le bon côté",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Kit neuf cassette et abattant",
+    "pour": "toilettes anciennes, joint usé aussi",
+    "plus": "tout repart à neuf",
+    "moins": "plus cher",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne tirez pas la cassette de force si la trappe est restée ouverte : elle casse et tout se renverse.",
+  "astuce": "",
+  "voir": [
+   "p_cassetterentre",
+   "p_cassette",
+   "wc-tartre"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/accessori/cassetta-nereavanza-un-pezzo/274445",
+    "titre": "CamperOnLine : manette des toilettes et pièces tombées (08/2026)",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.motorhomefun.co.uk/forum/threads/thetford-cassette-problem.272970/post-5311747",
+    "titre": "MotorhomeFun : trappe qui s'ouvre mal, butée cassée",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "wc-vanne-electrique-noires",
+  "theme": "wc",
+  "type": "panne",
+  "titre": "La vanne électrique de mes eaux noires ne s'ouvre plus",
+  "mots": [
+   "vanne électrique eaux noires",
+   "vidange électrique bloquée",
+   "réservoir eaux noires ne se vide plus",
+   "moteur de vanne",
+   "serranda nere",
+   "bouton de vidange ne marche plus",
+   "wc réservoir fixe vanne"
+  ],
+  "reponse": "Appuyez et écoutez. Aucun bruit : c'est le courant ou le moteur. Un bruit sans ouverture : la vanne est collée ou décrochée. Arrêtez d'utiliser les toilettes, puis atelier : il peut l'ouvrir à la main.",
+  "verifier": [
+   {
+    "quoi": "Le bruit",
+    "comment": "Une personne appuie, l'autre écoute sous le véhicule.",
+    "si": "Rien : fusible, batterie ou moteur. Le moteur force : vanne coincée."
+   },
+   {
+    "quoi": "Le courant",
+    "comment": "La batterie de cellule est-elle chargée ? Le fusible est-il bon ?",
+    "si": "Fusible grillé : remplacez-le une fois, par la même valeur. Il regrille : atelier."
+   },
+   {
+    "quoi": "Le niveau",
+    "comment": "Le réservoir est-il presque plein ?",
+    "si": "N'ajoutez plus rien, même pas de l'eau."
+   }
+  ],
+  "etapes": [
+   "Essayez une fois moteur en marche : la tension est meilleure.",
+   "Froid : attendez que tout soit dégelé, n'insistez pas.",
+   "Roulez doucement jusqu'à l'atelier, réservoir plein : c'est lourd.",
+   "Prévenez au téléphone que le réservoir est plein : l'atelier se place près d'une vidange."
+  ],
+  "solutions": [
+   {
+    "nom": "Produit de nettoyage pour réservoir d'eaux noires",
+    "pour": "vanne lente ou qui colle",
+    "plus": "entretien simple",
+    "moins": "ne débloque pas un moteur mort",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Moteur de vanne neuf",
+    "pour": "aucun bruit",
+    "plus": "garde le réservoir",
+    "moins": "travail sale, donc facturé",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Commande manuelle de secours",
+    "pour": "voyages lointains",
+    "plus": "on peut toujours vider",
+    "moins": "à faire poser",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "N'ouvrez pas la vanne vous-même par-dessous : tout le réservoir tombe d'un coup.",
+  "astuce": "Vider souvent, réservoir presque plein, avec beaucoup d'eau : la vanne reste propre.",
+  "voir": [
+   "x_noires_vidange",
+   "fusible-trouver"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/cellula-abitativa/serranda-nere-nautico-laika-che-non-si-apre/273697",
+    "titre": "CamperOnLine : vanne électrique d'eaux noires bloquée (05/2026)",
+    "langue": "it"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "wc-chasse-trop-eau",
+  "theme": "wc",
+  "type": "panne",
+  "titre": "La chasse d'eau envoie d'un coup beaucoup trop d'eau",
+  "mots": [
+   "trop d'eau dans les toilettes",
+   "chasse d'eau trop forte",
+   "jet trop puissant wc",
+   "elettrovalvola toilette",
+   "cassette pleine trop vite",
+   "claquement chasse d'eau",
+   "électrovanne wc"
+  ],
+  "reponse": "Une petite vanne électrique règle l'arrivée d'eau. Si le débit change d'un coup, avec un claquement sec, elle est entartrée ou usée, ou le petit embout du jet est parti. En attendant, appuyez très brièvement.",
+  "verifier": [
+   {
+    "quoi": "Le bruit",
+    "comment": "Écoutez à l'appui.",
+    "si": "Un claquement sec et nouveau : la vanne."
+   },
+   {
+    "quoi": "Le jet",
+    "comment": "Regardez d'où sort l'eau dans la cuvette.",
+    "si": "Un jet droit au lieu du tour de cuvette : l'embout manque ou est cassé."
+   },
+   {
+    "quoi": "Les robinets",
+    "comment": "Le débit est-il plus fort partout ?",
+    "si": "Partout : c'est la pompe ou un réglage de pression, pas les toilettes."
+   }
+  ],
+  "etapes": [
+   "Coupez la pompe entre deux passages si l'eau continue de couler.",
+   "Videz la cassette plus souvent : elle se remplit bien plus vite.",
+   "Passez un détartrant pour toilettes de camping-car.",
+   "Pas mieux : faites remplacer la vanne, on y arrive par le compartiment de la cassette."
+  ],
+  "solutions": [
+   {
+    "nom": "Détartrant pour toilettes de camping-car",
+    "pour": "eau calcaire, première idée",
+    "plus": "pas cher",
+    "moins": "sans effet si la pièce est usée",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Vanne électrique neuve",
+    "pour": "claquement ou eau qui ne s'arrête pas",
+    "plus": "règle la panne",
+    "moins": "il faut le modèle exact",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "p_chassecoule",
+   "wc-tartre",
+   "eau-detartrer"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/accessori/elettrovalvola-toilette/274474",
+    "titre": "CamperOnLine : trop d'eau à la chasse (08/2026)",
+    "langue": "it"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "chauffe-eau-goutte-dessous",
+  "theme": "eau",
+  "type": "panne",
+  "titre": "De l'eau goutte sous le camping-car quand l'eau chaude est allumée",
+  "mots": [
+   "goutte sous le véhicule eau chaude",
+   "petit tuyau qui goutte",
+   "soupape chauffe-eau",
+   "valvola boiler gocciola",
+   "vanne antigel vibre",
+   "vanne qui bourdonne",
+   "pression monte quand l'eau chauffe",
+   "robinet goutte quand le chauffe-eau marche",
+   "eau sous le camping-car"
+  ],
+  "reponse": "L'eau qui chauffe gonfle : quelques gouttes pendant la chauffe sont normales, la sécurité fait son travail. Si ça coule sans arrêt, ou même à froid, une vanne est entartrée ou ouverte. Coupez la pompe et vérifiez-la.",
+  "verifier": [
+   {
+    "quoi": "Quand ça goutte",
+    "comment": "Seulement pendant que l'eau chauffe ?",
+    "si": "Oui, quelques gouttes : normal. Tout le temps : vanne à contrôler."
+   },
+   {
+    "quoi": "La vanne antigel",
+    "comment": "Température du coffre et position du bouton.",
+    "si": "Sous 7 °C environ, elle s'ouvre toute seule : c'est voulu."
+   },
+   {
+    "quoi": "Un bourdonnement",
+    "comment": "Vient-il de la vanne, pompe coupée ?",
+    "si": "Batterie faible ou vanne électrique usée."
+   },
+   {
+    "quoi": "Les robinets",
+    "comment": "Gouttent-ils aussi pendant la chauffe ?",
+    "si": "La pression monte trop : le circuit n'a pas de place pour l'eau qui gonfle."
+   }
+  ],
+  "etapes": [
+   "Ouvrez un robinet d'eau chaude une seconde pendant la chauffe : la pression retombe.",
+   "Coupez la pompe quand vous ne tirez pas d'eau.",
+   "Manœuvrez la vanne deux ou trois fois : un grain de tartre part souvent ainsi.",
+   "Bourdonnement : coupez-la, réarmez-la une fois, contrôlez la batterie.",
+   "Détartrez le circuit si l'eau est dure."
+  ],
+  "solutions": [
+   {
+    "nom": "Détartrant pour chauffe-eau de camping-car",
+    "pour": "eau calcaire",
+    "plus": "entretien complet",
+    "moins": "à bien rincer",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Vase d'expansion",
+    "pour": "robinets qui gouttent, pompe à pression",
+    "plus": "moins de bruit aussi",
+    "moins": "réglage à faire",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Vanne neuve",
+    "pour": "fuite continue ou bourdonnement",
+    "plus": "pièce courante",
+    "moins": "il faut le modèle exact",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne bouchez jamais ce petit tuyau et ne supprimez pas la vanne : sans elle, le chauffe-eau peut éclater.",
+  "astuce": "",
+  "voir": [
+   "eau-vanne-antigel-chauffe-eau",
+   "eau-vase-expansion",
+   "eau-detartrer",
+   "nohotwater"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/cellula-abitativa/boiler-truma-10-lt-bg10-eliminazione-valvola/273356",
+    "titre": "CamperOnLine : la vanne du chauffe-eau goutte (03/2026)",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/accessori/truma-fa-aumentare-la-pressione-nei-tubi-acqua/274902",
+    "titre": "CamperOnLine : la pression monte quand l'eau chauffe",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/accessori/valvola-nofrost-che-vibra/274857",
+    "titre": "CamperOnLine : vanne antigel qui vibre (10/2026)",
+    "langue": "it"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "pluie-de-sable",
+  "theme": "entretien",
+  "type": "savoir-faire",
+  "titre": "Pluie de sable du Sahara ou traces blanches : comment laver sans rayer ?",
+  "mots": [
+   "pluie de sable",
+   "sable du Sahara",
+   "poussière rouge camping-car",
+   "traces de calcaire après lavage",
+   "voile blanc carrosserie",
+   "polvo sahariano",
+   "peinture rayée par le sable",
+   "boue sous le pare-brise",
+   "laver camping-car sable"
+  ],
+  "reponse": "Rincez longtemps, à l'eau seule, avant de toucher : le sable frotté raye les baies et la peinture. Lavez ensuite avec un shampoing pour camping-car, puis séchez aussitôt. C'est l'eau qui sèche seule qui laisse le voile blanc.",
+  "verifier": [
+   {
+    "quoi": "Les vitres",
+    "comment": "Passez-vous l'éponge à sec ?",
+    "si": "Jamais : baies en plastique rayées pour toujours."
+   },
+   {
+    "quoi": "Sous le pare-brise",
+    "comment": "Regardez la grille au pied des essuie-glaces.",
+    "si": "Boue ou feuilles : les trous se bouchent et l'eau reste, parfois jusque dans la cabine."
+   },
+   {
+    "quoi": "L'eau de lavage",
+    "comment": "Laisse-t-elle un voile blanc ?",
+    "si": "Eau dure : cherchez une station avec rinçage à l'eau adoucie."
+   }
+  ],
+  "etapes": [
+   "Garez-vous à l'ombre, carrosserie froide.",
+   "Rincez de haut en bas, toit compris si une rampe le permet, sans monter dessus.",
+   "Shampoing et gant doux, rincés souvent. Haute pression loin des joints, des baies et des grilles.",
+   "Dégagez la grille sous le pare-brise, les rails de porte et les joints.",
+   "Rincez, puis séchez avec une raclette souple ou une peau.",
+   "N'actionnez pas les essuie-glaces avant d'avoir rincé le pare-brise."
+  ],
+  "solutions": [
+   {
+    "nom": "Shampoing pour camping-car et gant doux",
+    "pour": "chaque lavage",
+    "plus": "ne raye pas",
+    "moins": "demande du temps",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Raclette souple et serviette de séchage",
+    "pour": "voile blanc",
+    "plus": "évite le polissage",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Cire ou protection pour camping-car",
+    "pour": "une à deux fois par an",
+    "plus": "le sable et le calcaire collent moins",
+    "moins": "carrosserie bien propre avant",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Polissage professionnel",
+    "pour": "voile ou peinture ternie",
+    "plus": "redonne le brillant",
+    "moins": "prix",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Lavage permis seulement sur une aire de lavage : dans la rue ou dans la nature, c'est très souvent interdit.",
+  "astuce": "Vent de sable annoncé : garez l'arrière face au vent et fermez les grilles.",
+  "voir": [
+   "p_lavage",
+   "p_carrosserie",
+   "retour-plage-desert",
+   "sable-poussiere"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/cellula-abitativa/lavaggio-giusto/273691",
+    "titre": "CamperOnLine : éviter le voile de calcaire (05/2026)",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/meccanica/acquario-sul-vascone-sotto-parabrezza/274953",
+    "titre": "CamperOnLine : eau bloquée sous le pare-brise (11/2026)",
+    "langue": "it"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "ville-nord-hiver",
+  "theme": "stationnement",
+  "type": "savoir-faire",
+  "titre": "Où garer mon camping-car dans une ville du Nord en hiver ?",
+  "mots": [
+   "parking Tromsø camping-car",
+   "garer camping-car ville neige",
+   "parking souterrain trop bas",
+   "déneigement stationnement interdit",
+   "stationner Norvège hiver",
+   "EasyPark",
+   "aurores boréales parking",
+   "amende parking Norvège"
+  ],
+  "reponse": "Pas dans le centre : les parkings couverts sont trop bas et la rue est limitée à une ou deux heures. Prenez un camping relié en bus, ou un parking en plein air où vous tenez dans une seule case.",
+  "verifier": [
+   {
+    "quoi": "La hauteur",
+    "comment": "Lisez-la à l'entrée et comparez avec la vôtre.",
+    "si": "À Tromsø : 2,20 m dans le tunnel, 2 m dans l'autre parking. Seul un fourgon très bas passe."
+   },
+   {
+    "quoi": "La case",
+    "comment": "Tenez-vous entre les lignes, porte-vélos compris ?",
+    "si": "Non : amende probable, même un dimanche."
+   },
+   {
+    "quoi": "Le déneigement",
+    "comment": "Panneaux provisoires, horaires, tas de neige frais ?",
+    "si": "Partez avant l'heure écrite : la voiture est enlevée ou enfermée par la neige."
+   }
+  ],
+  "etapes": [
+   "Installez l'application de paiement du pays avant de partir : beaucoup de villes n'ont plus de pièces.",
+   "Lisez les heures payantes, souvent aussi le samedi.",
+   "Laissez le passage du chasse-neige, des trottoirs et des entrées.",
+   "Aurores boréales : arrêtez-vous sur un vrai parking, jamais sur la route ni sur une place de croisement.",
+   "La nuit, dormez en camping ouvert l'hiver, avec une borne."
+  ],
+  "solutions": [
+   {
+    "nom": "Camping près d'un bus",
+    "pour": "visite de la ville",
+    "plus": "électricité et douches",
+    "moins": "à réserver l'hiver",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Parking en plein air payant",
+    "pour": "quelques heures",
+    "plus": "simple",
+    "moins": "case souvent trop courte",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Tromsø : rue payante du lundi au vendredi de 8 h à 20 h, le samedi de 8 h à 18 h"
+  ],
+  "attention": "",
+  "astuce": "Garez-vous l'avant vers la sortie : reculer dans la neige fraîche bloque vite.",
+  "voir": [
+   "ville-stationner",
+   "centre-ville",
+   "norvege",
+   "laponie-hiver",
+   "convoi-col-ferme"
+  ],
+  "sources": [
+   {
+    "url": "https://www.visittromso.no/travel/getting-around/parking",
+    "titre": "Visit Tromsø : se garer en ville",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "maroc-controles-nuit",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Maroc et Tunisie : contrôles de police et route la nuit, comment faire ?",
+  "mots": [
+   "contrôle de police Maroc",
+   "barrage de police",
+   "rouler la nuit au Maroc",
+   "conduire de nuit Tunisie",
+   "gendarmerie royale",
+   "stop police Maroc",
+   "dromadaire sur la route",
+   "excès de vitesse Maroc laser",
+   "militaires sur la route"
+  ],
+  "reponse": "Les contrôles sont nombreux et le plus souvent polis : ralentissez dès les premiers panneaux ronds, arrêtez-vous au panneau « stop » et attendez le signe pour repartir. Ne roulez pas la nuit : piétons, charrettes et animaux n'ont pas de lumière.",
+  "verifier": [
+   {
+    "quoi": "Le panneau",
+    "comment": "Stop, ou seulement ralentir ?",
+    "si": "Stop : on s'arrête toujours, même si personne ne bouge."
+   },
+   {
+    "quoi": "Votre vitesse",
+    "comment": "Regardez les panneaux, surtout à l'entrée des villages.",
+    "si": "Les contrôles au laser sont fréquents, et l'amende se paie sur place."
+   },
+   {
+    "quoi": "L'heure",
+    "comment": "Serez-vous arrivé avant le coucher du soleil ?",
+    "si": "Non : dormez avant, dans un camping ou un parking gardé."
+   }
+  ],
+  "etapes": [
+   "Baissez la vitre, enlevez les lunettes de soleil, dites bonjour.",
+   "Gardez à portée de main passeports, carte grise, assurance et papier de douane du véhicule.",
+   "Dans le sud, on demande souvent les passeports : ne les rangez pas au fond d'un placard.",
+   "Une amende : demandez le reçu, toujours.",
+   "Pris par la nuit : roulez lentement et arrêtez-vous à la première station éclairée."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Au barrage, 20 km/h au plus (voyageurs, deux mois sur place en 2023)"
+  ],
+  "attention": "Rif, au nord du Maroc : ne vous arrêtez pas pour des civils qui font signe. Tunisie : le ministère des Affaires étrangères déconseille fortement la conduite de nuit. Sud-est du Maroc et frontières : lisez la carte des zones à éviter avant de partir.",
+  "astuce": "",
+  "voir": [
+   "maroc",
+   "tunisie",
+   "securite-sud-maroc-pistes",
+   "papiers-voyage",
+   "amende-etranger"
+  ],
+  "sources": [
+   {
+    "url": "https://camper.help/marokko-mit-dem-camper/",
+    "titre": "camper.help : le Maroc en camping-car, contrôles et sécurité",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/conseils-aux-voyageurs-informations-utiles",
+    "titre": "France Diplomatie : Tunisie, transports",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-informations-utiles",
+    "titre": "France Diplomatie : Maroc, transports",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "camping-carte-hors-saison",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Camping moins cher hors saison : quelle carte prendre ?",
+  "mots": [
+   "carte réduction camping",
+   "ACSI",
+   "camping hors saison",
+   "camping card",
+   "tarif fixe camping",
+   "camping à deux pas cher",
+   "réduction retraités camping",
+   "carte camping Europe"
+  ],
+  "reponse": "Une carte de camping hors saison donne un prix fixe à la nuit pour deux adultes, dans des campings partenaires de toute l'Europe. Elle vaut le coup dès que vous dormez quatre ou cinq nuits au camping hors été.",
+  "verifier": [
+   {
+    "quoi": "Vos dates",
+    "comment": "Hors juillet et août, hors ponts ?",
+    "si": "En plein été, la carte ne sert presque pas."
+   },
+   {
+    "quoi": "Votre route",
+    "comment": "Combien de campings partenaires sur votre trajet ?",
+    "si": "Regardez la carte sur internet avant d'acheter."
+   },
+   {
+    "quoi": "Ce qui est compris",
+    "comment": "Électricité, chien, taxe de séjour, enfants ?",
+    "si": "Demandez à l'arrivée ce qui s'ajoute."
+   }
+  ],
+  "etapes": [
+   "Comptez vos nuits de camping de l'an dernier.",
+   "Achetez la carte de l'année en cours en décembre ou janvier.",
+   "Montrez-la en arrivant, pas au moment de payer.",
+   "Comparez quand même avec le prix sans carte : il est parfois plus bas."
+  ],
+  "solutions": [
+   {
+    "nom": "Aires communales et accueil chez les fermiers",
+    "pour": "une nuit en passant",
+    "plus": "0 à 15 €",
+    "moins": "peu de services",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Carte de camping hors saison",
+    "pour": "4 nuits et plus, à deux",
+    "plus": "prix connu d'avance",
+    "moins": "seulement hors été",
+    "budget": "environ 25 à 30 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Forfait au mois",
+    "pour": "hiver au même endroit",
+    "plus": "le moins cher à la nuit",
+    "moins": "il faut rester",
+    "budget": "à négocier",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Exemple 2027 : plus de 3 100 campings dans 22 pays, 15 à 31 € la nuit à deux ; carte vendue 27,95 € (prix d'un magasin, à vérifier)"
+  ],
+  "attention": "",
+  "astuce": "Deux personnes seulement ? C'est pour elles que ces tarifs sont faits. Avec des enfants, comparez.",
+  "voir": [
+   "camping-ou-aire",
+   "depenser-moins",
+   "complet-ete",
+   "hiver-au-soleil"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/equipement-interieur/librairie-et-jeux/guides/guide-acsi-2027-+-campingcard-4097.html",
+    "titre": "Camping-car Plus : guide et carte de camping hors saison 2027",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "camping-electricite-prix",
+  "theme": "voyage",
+  "type": "admin",
+  "titre": "Le camping ou l'aire me facture l'électricité trop cher",
+  "mots": [
+   "électricité camping trop chère",
+   "compteur électrique camping",
+   "prix du kWh camping",
+   "forfait électricité",
+   "supplément électricité",
+   "camping change le prix",
+   "électricité au compteur alors que comprise",
+   "aire trop chère électricité"
+  ],
+  "reponse": "Demandez toujours avant de vous brancher : forfait, jeton ou compteur ? Le compteur est le plus juste si vous consommez peu. Si vous n'avez besoin que de lumière et d'eau, une batterie en bon état tient deux ou trois jours sans borne.",
+  "verifier": [
+   {
+    "quoi": "Le prix écrit",
+    "comment": "Est-il sur le panneau, le site ou votre réservation ?",
+    "si": "Un prix confirmé par écrit doit être respecté : montrez-le."
+   },
+   {
+    "quoi": "Le compteur",
+    "comment": "Photographiez-le en arrivant et en partant.",
+    "si": "L'écart × le prix du kWh = ce que vous devez."
+   },
+   {
+    "quoi": "Ce que vous branchez",
+    "comment": "Chauffage ou climatisation électriques ?",
+    "si": "Ce sont eux qui font la note : au forfait ils sont gagnants, au compteur ils coûtent cher."
+   }
+  ],
+  "etapes": [
+   "Faites écrire dans la réservation : prix, quantité comprise, prix du kWh en plus.",
+   "Passez le frigo et l'eau chaude au gaz si le kWh est cher.",
+   "Désaccord : restez calme, payez ce qui est prévu, demandez un reçu détaillé et réclamez par écrit.",
+   "Choisissez des places sans borne un jour sur deux."
+  ],
+  "solutions": [
+   {
+    "nom": "Ne pas se brancher",
+    "pour": "1 à 3 nuits, beau temps",
+    "plus": "gratuit",
+    "moins": "batterie à surveiller",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Panneau solaire",
+    "pour": "printemps à automne",
+    "plus": "plus besoin de borne souvent",
+    "moins": "faible l'hiver",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Batterie lithium avec booster de charge",
+    "pour": "voyages itinérants",
+    "plus": "plusieurs jours d'autonomie",
+    "moins": "prix",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Allemagne, d'après Promobil : forfait de 3 à 6 € par nuit ; au compteur, parfois 1 € le kWh ou plus",
+   "Cas racontés en Espagne en 2022 : 0,35 et 0,41 € le kWh"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "camping-electricite",
+   "camping-carte-hors-saison",
+   "budget-voyage",
+   "complet-ete"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/strom-beim-campen-welche-tarife-gibt-es-und-was-lohnt-sich/",
+    "titre": "Promobil : les tarifs d'électricité en camping",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/steigende-stromkosten-am-wohnmobil-stellplatz-ab-wann-sind-pauschalen-zu-hoch/",
+    "titre": "Promobil : forfaits d'électricité trop élevés",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camperonline.it/forum/informarsi/comportamenti/campeggio-spagnolo-cambia-il-prezzo-dopo-conferma/258123",
+    "titre": "CamperOnLine : le camping change le prix après confirmation (2022)",
+    "langue": "it"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "portugal-amende-parc",
+  "theme": "voyage",
+  "type": "admin",
+  "titre": "Amende dans un parc naturel au Portugal : puis-je me défendre ?",
+  "mots": [
+   "amende Portugal camping-car",
+   "ICNF",
+   "coima autocaravana",
+   "parc naturel Portugal amende",
+   "Costa Vicentina amende",
+   "dormir au bord de mer Portugal",
+   "contester amende Portugal",
+   "pernoita"
+  ],
+  "reponse": "Oui : l'avis vous donne un droit de réponse écrite, avec un délai. Mais dormir ou s'installer dans un parc naturel hors des places prévues y est vraiment interdit : si les faits sont exacts, payer le minimum tout de suite revient moins cher.",
+  "verifier": [
+   {
+    "quoi": "L'expéditeur",
+    "comment": "Garde nationale, ou institut de la nature (ICNF) ?",
+    "si": "ICNF : c'est une infraction de parc naturel, plus chère que le stationnement."
+   },
+   {
+    "quoi": "La date limite",
+    "comment": "Combien de jours pour répondre ?",
+    "si": "Comptez depuis la réception, gardez l'enveloppe."
+   },
+   {
+    "quoi": "Le lieu et l'heure",
+    "comment": "Étiez-vous vraiment là ? Aviez-vous une place autorisée ?",
+    "si": "Ticket de camping ou d'aire de la même nuit : votre meilleure preuve."
+   }
+  ],
+  "etapes": [
+   "Traduisez l'avis avec un téléphone, puis faites-le relire si la somme est forte.",
+   "Répondez par écrit dans le délai, avec photos, tickets et position.",
+   "Demandez à une association de camping-caristes si elle a un modèle.",
+   "Si vous payez le minimum, gardez la preuve du virement."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Cas raconté en 2016 : 200 à 1 000 € encourus, réglé 201 € avec les frais en payant le minimum. Les montants ont changé depuis, voyez la fiche Portugal."
+  ],
+  "attention": "",
+  "astuce": "Le soir, si l'aire est pleine, éloignez-vous de la côte : hors du parc, la règle est plus souple.",
+  "voir": [
+   "portugal",
+   "amende-etranger",
+   "amende-sans-gener"
+  ],
+  "sources": [
+   {
+    "url": "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=7867",
+    "titre": "CampingCar Portugal : avis de l'ICNF et réponse (2016)",
+    "langue": "pt"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "ouvrir-aire",
+  "theme": "admin",
+  "type": "projet",
+  "titre": "Je veux ouvrir une petite aire de camping-cars chez moi",
+  "mots": [
+   "ouvrir une aire",
+   "créer une aire de camping-car",
+   "accueillir des camping-cars sur mon terrain",
+   "aire privée démarches",
+   "louer mon terrain camping-car",
+   "camping à la ferme",
+   "combien coûte une aire",
+   "déclaration mairie camping"
+  ],
+  "reponse": "Commencez par la mairie : jusqu'à six emplacements et vingt personnes, une simple déclaration suffit, si le plan d'urbanisme l'accepte. Au-delà, il faut un permis d'aménager. L'argent reçu se déclare.",
+  "verifier": [
+   {
+    "quoi": "Le terrain",
+    "comment": "Zone du plan d'urbanisme, bord de mer, site classé, inondation ?",
+    "si": "Zone protégée : souvent refusé, même pour deux places."
+   },
+   {
+    "quoi": "L'accès",
+    "comment": "Un véhicule de 8 m sur 3 m de haut passe-t-il, et fait-il demi-tour ?",
+    "si": "Sinon, coûts de terrassement."
+   },
+   {
+    "quoi": "L'eau et la vidange",
+    "comment": "Pouvez-vous raccorder à l'égout ou à une installation conforme ?",
+    "si": "C'est le poste le plus délicat."
+   }
+  ],
+  "etapes": [
+   "Demandez rendez-vous à la mairie avec un plan simple.",
+   "Déposez la déclaration : le formulaire 13404 pour un terrain déclaré, avec eau potable et sanitaires.",
+   "Prévenez votre assureur : il faut une responsabilité civile adaptée.",
+   "Demandez au service des impôts : revenus, taxe de séjour, cotisation des entreprises.",
+   "Ouvrez petit, deux ou trois places, avant d'investir."
+  ],
+  "solutions": [
+   {
+    "nom": "Réseau d'accueil chez l'habitant ou à la ferme",
+    "pour": "tester",
+    "plus": "presque rien à installer",
+    "moins": "peu ou pas de revenu",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Terrain déclaré, six places au plus",
+    "pour": "petit revenu",
+    "plus": "démarche courte",
+    "moins": "sanitaires à fournir",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Aire équipée",
+    "pour": "commune ou professionnel",
+    "plus": "accueil toute l'année",
+    "moins": "gros investissement",
+    "budget": "30 000 à 60 000 € pour une aire communale",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Repères de la Fédération française de camping et de caravaning (FFCC) : borne d'accès 7 500 à 15 000 €"
+  ],
+  "attention": "Accueillir sans autorisation peut coûter une amende par jour de retard.",
+  "astuce": "",
+  "voir": [
+   "terrain-prive",
+   "chez-habitant"
+  ],
+  "sources": [
+   {
+    "url": "https://www.entreprises.gouv.fr/fr/tourisme/conseils-strategie/terrains-de-camping-declares",
+    "titre": "Direction générale des entreprises : terrains de camping déclarés (04/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://pro.ardeche-guide.com/wp-content/uploads/2026/04/aires-daccueil-de-camping-cars-2026.pdf",
+    "titre": "Ardèche Tourisme : créer une aire d'accueil, règles et impôts (03/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/tourisme/actus-des-aires/31158-de-30-000-a-60-000-eur-et-parfois-au-dela-nos-revelations-sur-le-prix-dune-aire-de-camping-car/",
+    "titre": "Camping-car.com : le prix d'une aire",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "entree-neige-hiver",
+  "theme": "climat",
+  "type": "manque",
+  "titre": "L'entrée du camping-car est toujours pleine de neige et d'eau",
+  "mots": [
+   "neige dans l'entrée",
+   "sol mouillé hiver",
+   "paillasson d'hiver",
+   "auvent d'hiver",
+   "sas d'entrée camping-car",
+   "chaussures mouillées",
+   "eau par terre ski",
+   "marchepied gelé"
+  ],
+  "reponse": "Arrêtez la neige dehors : une grande brosse à la porte, un tapis épais et un bac pour les chaussures. Pour un séjour au ski de plusieurs jours, un petit auvent d'hiver change tout.",
+  "verifier": [
+   {
+    "quoi": "Le séjour",
+    "comment": "Une nuit ou une semaine au même endroit ?",
+    "si": "Une nuit : brosse, tapis, bac. Une semaine : auvent d'hiver."
+   },
+   {
+    "quoi": "Le marchepied",
+    "comment": "Est-il couvert de glace ?",
+    "si": "Dégagez-le avant de le rentrer : il se tord ou reste bloqué."
+   },
+   {
+    "quoi": "Le joint de porte",
+    "comment": "Est-il sec le soir ?",
+    "si": "Mouillé, il gèle et colle : essuyez-le, puis produit pour joints en caoutchouc."
+   }
+  ],
+  "etapes": [
+   "Brossez les chaussures dehors, on n'entre qu'en chaussettes ou chaussons.",
+   "Videz le bac chaque soir.",
+   "Accrochez les vestes mouillées dans la douche, lanterneau entrouvert.",
+   "Dégagez la neige devant la porte : elle fond et regèle en patinoire.",
+   "Gardez aérations et cheminée dégagées."
+  ],
+  "solutions": [
+   {
+    "nom": "Balai solide, pelle à neige, tapis épais",
+    "pour": "tout le monde",
+    "plus": "peu cher",
+    "moins": "à ranger mouillés",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Bac à chaussures et porte-manteau de douche",
+    "pour": "famille au ski",
+    "plus": "sol sec",
+    "moins": "prend de la place",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Auvent d'hiver à toit renforcé",
+    "pour": "séjour long",
+    "plus": "pièce en plus, moins de froid",
+    "moins": "lourd, piquets spéciaux, neige à enlever du toit",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "N'allumez jamais de chauffage au gaz ou de barbecue dans l'auvent fermé.",
+  "astuce": "",
+  "voir": [
+   "hiver-a-bord",
+   "securite-avalanche-neige",
+   "stationner-gel",
+   "exterieur-caler-neige",
+   "p_buee"
+  ],
+  "sources": [
+   {
+    "url": "https://campingsverige.se/vintercamping",
+    "titre": "Camping Sverige : camper l'hiver, le matériel utile",
+    "langue": "sv"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "arabie-saoudite-camping",
+  "theme": "voyage",
+  "type": "admin",
+  "titre": "Puis-je dormir dans le désert ou un parc en Arabie saoudite ?",
+  "mots": [
+   "Arabie saoudite camping-car",
+   "désert Arabie saoudite",
+   "permis camping Arabie",
+   "parc national saoudien",
+   "camper Arabie",
+   "feu dans le désert",
+   "expédition Moyen-Orient"
+  ],
+  "reponse": "Dans les parcs nationaux et sur les terres protégées, il faut un permis demandé à l'avance. Sans lui, l'amende grimpe vite. Ailleurs, demandez toujours aux autorités locales : les règles sont récentes et changent.",
+  "verifier": [
+   {
+    "quoi": "Le lieu",
+    "comment": "Parc, réserve, zone militaire, terrain privé ?",
+    "si": "Permis, ou on passe son chemin."
+   },
+   {
+    "quoi": "Le véhicule",
+    "comment": "Assurance locale et papier de douane en règle ?",
+    "si": "Demandez par écrit à votre assureur ; s'il ne couvre pas ce pays, il faut une assurance locale."
+   },
+   {
+    "quoi": "Le feu",
+    "comment": "Y a-t-il un foyer prévu ?",
+    "si": "Sinon, pas de feu au sol."
+   }
+  ],
+  "etapes": [
+   "Demandez le permis avant l'arrivée, auprès du centre national qui gère les parcs.",
+   "Emportez de l'eau et prévenez quelqu'un de votre route.",
+   "Ramassez tout : les déchets sont punis aussi.",
+   "Lisez la page de France Diplomatie avant de partir : la région est sensible."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Presse saoudienne : camper dans un parc sans permis, 500 riyals la première fois, jusqu'à 3 000 la troisième",
+   "Onze parcs annoncés ouverts aux caravanes : liste à vérifier"
+  ],
+  "attention": "Ces chiffres viennent de journaux, pas du texte de loi : vérifiez-les sur place.",
+  "astuce": "",
+  "voir": [
+   "assurance-hors-europe",
+   "retour-plage-desert",
+   "securite-sac-secours"
+  ],
+  "sources": [
+   {
+    "url": "https://www.alwatan.com.sa/article/1111356",
+    "titre": "Al Watan : onze parcs ouverts aux caravanes",
+    "langue": "ar"
+   },
+   {
+    "url": "https://www.okaz.com.sa/news/local/2089754",
+    "titre": "Okaz : règles du permis de camper",
+    "langue": "ar"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "quebec-acheter-europe",
+  "theme": "voyage",
+  "type": "projet",
+  "titre": "Je viens du Québec : louer ou acheter un camping-car en Europe ?",
+  "mots": [
+   "Québécois camping-car Europe",
+   "acheter camping-car en Europe étranger",
+   "VR en Europe",
+   "rachat garanti camping-car",
+   "louer longue durée camping-car",
+   "Canadien immatriculation France",
+   "non-résident carte grise"
+  ],
+  "reponse": "Moins de trois mois : louez, c'est plus simple. Plus long : cherchez une vente avec promesse de rachat écrite. Le point difficile n'est pas l'achat, c'est l'adresse et l'assurance qu'on vous demandera pour les plaques.",
+  "verifier": [
+   {
+    "quoi": "La durée",
+    "comment": "Combien de mois, et combien de voyages ?",
+    "si": "Un seul voyage court : location. Plusieurs : achat."
+   },
+   {
+    "quoi": "L'adresse",
+    "comment": "Un proche peut-il vous donner une adresse en Europe ?",
+    "si": "Sans adresse, demandez au vendeur comment il fait, par écrit."
+   },
+   {
+    "quoi": "L'assurance",
+    "comment": "Un assureur accepte-t-il votre permis et votre pays ?",
+    "si": "Faites-le confirmer avant de verser un acompte."
+   },
+   {
+    "quoi": "Votre droit de séjour",
+    "comment": "Combien de jours pouvez-vous rester sans visa ?",
+    "si": "Au-delà, demandez un visa avant d'acheter quoi que ce soit."
+   }
+  ],
+  "etapes": [
+   "Demandez trois devis de location longue durée, hors été.",
+   "Achat : préférez un professionnel. La garantie européenne ne vaut pas entre particuliers.",
+   "Lisez la promesse de rachat : prix, kilomètres, état, date.",
+   "Vérifiez que plaques provisoires et assurance valent dans chaque pays traversé.",
+   "Gardez deux mois pour revendre à la fin."
+  ],
+  "solutions": [
+   {
+    "nom": "Location longue durée",
+    "pour": "1 à 3 mois",
+    "plus": "assurance et dépannage compris",
+    "moins": "cher au mois",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Achat avec rachat garanti",
+    "pour": "6 à 18 mois",
+    "plus": "sortie prévue",
+    "moins": "peu de vendeurs",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Achat et revente d'occasion",
+    "pour": "long voyage",
+    "plus": "le moins cher si tout va bien",
+    "moins": "papiers et pannes pour vous",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Professionnel de l'Union européenne : garantie de deux ans, que certains pays réduisent à un an pour l'occasion"
+  ],
+  "attention": "Des plaques provisoires d'un pays ne sont pas toujours reconnues par le voisin : des voyageurs ont été immobilisés.",
+  "astuce": "",
+  "voir": [
+   "louer-camping-car",
+   "acheter-etranger",
+   "sans-adresse-carte-grise",
+   "duree-sejour-pays",
+   "van-quebec"
+  ],
+  "sources": [
+   {
+    "url": "https://europa.eu/youreurope/citizens/vehicles/cars/buying-leasing-car-abroad/index_fr.htm",
+    "titre": "Union européenne : acheter une voiture dans un autre pays",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/achat-dun-camping-car-en-europe-par-des-quebecois/162376",
+    "titre": "Routard : achat d'un camping-car en Europe par des Québécois",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "alerte-region",
+  "theme": "securite",
+  "type": "savoir-faire",
+  "titre": "Un incendie ou une inondation menace la région où je suis : rester ou partir ?",
+  "mots": [
+   "incendie dans la région",
+   "inondation en voyage",
+   "alerte téléphone catastrophe",
+   "FR-Alert",
+   "évacuation camping",
+   "route coupée inondation",
+   "crue Maroc camping-car",
+   "feu près du camping",
+   "alerte rouge vacances"
+  ],
+  "reponse": "Partez tôt, avant l'ordre si vous le pouvez, dans la direction donnée par les secours. Un camping-car est lent et large : dans une file d'évacuation, il gêne et se retrouve coincé. Gardez le téléphone allumé : l'alerte officielle arrive toute seule sur l'écran.",
+  "verifier": [
+   {
+    "quoi": "Le téléphone",
+    "comment": "Allumé, réseau actif, pas en mode avion, alertes d'urgence activées dans les réglages.",
+    "si": "En mode avion ou éteint, vous ne recevez rien."
+   },
+   {
+    "quoi": "Votre sortie",
+    "comment": "Combien de routes partent d'ici ?",
+    "si": "Une seule : partez au premier signe."
+   },
+   {
+    "quoi": "L'endroit",
+    "comment": "Ravin, lit de rivière sec, bord de cours d'eau, forêt ?",
+    "si": "Changez de place dès que l'alerte est donnée, même la nuit."
+   }
+  ],
+  "etapes": [
+   "Demandez à l'accueil du camping ou à la mairie : ce sont eux qui ont la consigne locale.",
+   "Fermez le gaz, débranchez, laissez store, auvent et mobilier s'il le faut.",
+   "Papiers, médicaments, eau, animaux dans la cabine.",
+   "Allez en hauteur pour l'eau, vers une ville ou un parking nu pour le feu.",
+   "Route coupée : attendez au sec, ne traversez jamais une route sous l'eau.",
+   "Prévenez un proche, et la compagnie si un ferry est prévu."
+  ],
+  "solutions": [
+   {
+    "nom": "Réserves pour quelques jours",
+    "pour": "régions isolées, Maroc, montagne",
+    "plus": "on attend sans stress",
+    "moins": "poids",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Assistance du contrat",
+    "pour": "véhicule bloqué ou abîmé",
+    "plus": "retour et hébergement",
+    "moins": "selon le contrat",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "L'alerte française, FR-Alert, marche depuis juin 2022 sans inscription ni application"
+  ],
+  "attention": "N'attendez pas le message pour bouger si vous voyez la fumée ou l'eau.",
+  "astuce": "Garez-vous chaque soir prêt à sortir, l'avant vers la route.",
+  "voir": [
+   "securite-feu-de-foret",
+   "securite-crue-inondation",
+   "gue-inondation",
+   "securite-sac-secours",
+   "meteo-route",
+   "urgence-etranger",
+   "ferry-annule"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15732",
+    "titre": "Service-Public : FR-Alert, l'alerte à la population",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/31223-inondations-au-maroc-les-camping-caristes-impactes/",
+    "titre": "Camping-car.com : inondations au Maroc",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "regles-conduite-pays",
+  "theme": "conduite",
+  "type": "admin",
+  "titre": "Quelles petites règles de conduite changent selon le pays ?",
+  "mots": [
+   "règles de conduite Europe",
+   "feux allumés le jour obligatoire",
+   "alcool au volant étranger",
+   "couleur des bordures parking Italie",
+   "ligne jaune stationnement",
+   "règles routières différentes",
+   "feux de jour pays",
+   "taux d'alcool zéro"
+  ],
+  "reponse": "Trois différences piègent surtout les Français : les feux allumés même en plein jour, l'alcool parfois à zéro, et la couleur des lignes de stationnement. Le plus simple : feux de croisement toujours allumés, zéro alcool, et on lit la bordure avant de se garer.",
+  "verifier": [
+   {
+    "quoi": "Vos feux",
+    "comment": "Mettez le bouton sur feux de croisement, pas sur les petits feux de jour.",
+    "si": "Les feux de croisement passent partout ; les feux de jour, pas toujours."
+   },
+   {
+    "quoi": "L'alcool",
+    "comment": "Combien est permis ?",
+    "si": "République tchèque, Slovaquie, Hongrie, Roumanie : zéro. Suède, Norvège, Pologne : 0,2 g/l. Ailleurs, souvent 0,5 g/l."
+   },
+   {
+    "quoi": "La bordure",
+    "comment": "Couleur au sol avant de vous garer.",
+    "si": "Voyez les couleurs plus bas."
+   }
+  ],
+  "etapes": [
+   "Feux de croisement de jour, partout et toute l'année : Danemark, Norvège, Finlande, Islande, Estonie, Slovénie, Suisse, Bulgarie, Monténégro. La liste n'est pas complète.",
+   "Croatie : obligatoires l'hiver, de fin octobre à fin mars.",
+   "Italie, Roumanie, Hongrie : obligatoires hors des villes.",
+   "Italie, bordure blanche : gratuit ; bleue : payant ; jaune : interdit ou réservé.",
+   "Grèce : blanche gratuite, bleue payante, jaune interdite.",
+   "Norvège : ligne blanche continue au bord, on ne se gare pas.",
+   "Suisse et France, zone bleue : mettez le disque."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Italie : la vitesse coûte un tiers de plus entre 22 h et 7 h (Promobil, 02/2024)"
+  ],
+  "attention": "Ces règles changent : regardez aussi la fiche du pays avant la frontière.",
+  "astuce": "Un papier collé près du volant avec vitesse, feux et alcool évite de chercher en route.",
+  "voir": [
+   "conduire-etranger",
+   "vitesses-camping-car",
+   "plus-35t-europe",
+   "conduire-a-gauche",
+   "papiers-voyage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/informations-touristiques/bon-a-savoir/reglementations-vehicule/circuler-de-jour-avec-feux.php",
+    "titre": "TCS : où rouler avec les feux allumés le jour",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/wohnmobil-verkehrsvorschriften-europa/",
+    "titre": "Promobil : règles de circulation en Europe (29/02/2024)",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "peage-jamais-pris",
+  "theme": "voyage",
+  "type": "admin",
+  "titre": "On me réclame un péage ou un ferry que je n'ai jamais pris",
+  "mots": [
+   "péage facturé par erreur",
+   "autopass erreur",
+   "ferry facturé à tort",
+   "débit péage étranger",
+   "plaque mal lue",
+   "réclamation péage Norvège",
+   "Øresund erreur",
+   "facture pont jamais pris"
+  ],
+  "reponse": "Les caméras lisent parfois mal une plaque. Réclamez en ligne auprès de la société de péage, avec la date, le lieu et la preuve que vous étiez ailleurs. Un voyageur facturé à tort pour le pont de l'Øresund a été remboursé tout de suite.",
+  "verifier": [
+   {
+    "quoi": "L'expéditeur",
+    "comment": "Est-ce la vraie société ? Tapez vous-même son adresse.",
+    "si": "Un SMS avec un lien : arnaque presque à coup sûr."
+   },
+   {
+    "quoi": "La photo du passage",
+    "comment": "Demandez-la.",
+    "si": "Une autre plaque ou un autre véhicule : l'erreur est prouvée."
+   },
+   {
+    "quoi": "Vos preuves",
+    "comment": "Tickets, carte bancaire, photos datées, nuit de camping.",
+    "si": "Réunissez-en deux ou trois du même jour."
+   }
+  ],
+  "etapes": [
+   "Écrivez depuis votre compte client ou le formulaire officiel.",
+   "Joignez carte grise, photo de la plaque et preuve du lieu.",
+   "Prélevé quand même : contestez auprès de votre banque.",
+   "Après le voyage, retirez la plaque du compte de péage ou fermez-le.",
+   "Surveillez votre relevé quelques mois."
+  ],
+  "solutions": [],
+  "chiffres": [],
+  "attention": "Ne laissez pas dormir un vrai avis : les frais de retard s'ajoutent vite.",
+  "astuce": "Gardez une plaque propre : un insecte collé peut changer une lettre en une autre.",
+  "voir": [
+   "peages-etranger",
+   "telepeage",
+   "amende-etranger",
+   "norvege",
+   "danemark"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/addebiti-erronei-autopass-e-oresund/271673",
+    "titre": "CamperOnLine : péages facturés à tort en Norvège et sur le pont de l'Øresund (08/2025)",
+    "langue": "it"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "duree-sejour-pays",
+  "theme": "voyage",
+  "type": "admin",
+  "titre": "Combien de temps puis-je rester dans un autre pays d'Europe avec mon camping-car ?",
+  "mots": [
+   "plus de trois mois à l'étranger",
+   "90 jours Espagne",
+   "passer l'hiver en Espagne",
+   "séjour longue durée Europe",
+   "s'inscrire à la mairie étranger",
+   "combien de temps au même endroit",
+   "185 jours",
+   "retraité hiver Portugal"
+  ],
+  "reponse": "Trois mois dans le même pays de l'Union, sans démarche, avec une carte d'identité valable. Au-delà, le pays peut vous demander de vous inscrire, à la mairie ou à la police. Votre camping-car, lui, garde ses plaques françaises tant que votre vraie maison reste en France.",
+  "verifier": [
+   {
+    "quoi": "La durée",
+    "comment": "Comptez les mois passés dans le même pays, à la suite.",
+    "si": "Plus de trois : renseignez-vous sur l'inscription."
+   },
+   {
+    "quoi": "Votre résidence",
+    "comment": "Où sont votre famille, votre logement, vos attaches ? Où passez-vous plus de 185 jours ?",
+    "si": "À l'étranger : le véhicule devra y être immatriculé."
+   },
+   {
+    "quoi": "Vos contrats",
+    "comment": "Durée maximale à l'étranger de l'assurance et de l'assistance.",
+    "si": "Souvent limitée : demandez la réponse par écrit."
+   },
+   {
+    "quoi": "La santé",
+    "comment": "Carte européenne d'assurance maladie à jour ?",
+    "si": "Elle couvre un séjour temporaire, pas une installation."
+   }
+  ],
+  "etapes": [
+   "Gardez tickets de ferry, de péage et de camping : ils prouvent vos dates.",
+   "Pour un hiver entier au même endroit, demandez la règle à la mairie du lieu ou au consulat avant trois mois.",
+   "Hors de l'Union, chaque pays a sa durée pour vous ET pour le véhicule : lisez la fiche."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Moins de trois mois : pas d'inscription, mais certains pays demandent de signaler sa présence (Union européenne)",
+   "Résidence normale : plus de 185 jours par an"
+  ],
+  "attention": "Le Royaume-Uni, le Maroc et la Turquie ne suivent pas ces règles.",
+  "astuce": "",
+  "voir": [
+   "hiver-au-soleil",
+   "voyage-un-an",
+   "partir-etranger",
+   "assurance-hors-europe",
+   "carte-europeenne",
+   "maroc",
+   "royaume-uni"
+  ],
+  "sources": [
+   {
+    "url": "https://europa.eu/youreurope/citizens/residence/documents-formalities/registering-residence/index_fr.htm",
+    "titre": "Union européenne : s'inscrire après trois mois de séjour",
+    "langue": "fr"
+   },
+   {
+    "url": "https://europa.eu/youreurope/citizens/vehicles/registration/registration-abroad/index_fr.htm",
+    "titre": "Union européenne : immatriculer sa voiture dans un autre pays",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "scooter-125-etranger",
+  "theme": "voyage",
+  "type": "admin",
+  "titre": "Mon scooter 125 avec le permis voiture : ai-je le droit de rouler à l'étranger ?",
+  "mots": [
+   "125 permis B étranger",
+   "scooter 125 Espagne",
+   "scooter 125 Italie",
+   "formation 7 heures étranger",
+   "équivalence A1",
+   "moto légère Europe",
+   "scooter sur porte-moto étranger"
+  ],
+  "reponse": "Non, en général. La formation de 7 heures qui permet de conduire un 125 avec le permis B ne vaut qu'en France. À l'étranger, il faut le permis A1 ou A. Sans lui, vous roulez sans permis valable, et l'assurance peut refuser de payer.",
+  "verifier": [
+   {
+    "quoi": "Votre permis",
+    "comment": "Regardez au dos la case A1 : y a-t-il une date ?",
+    "si": "Oui : le permis est reconnu en Europe. Non : France seulement."
+   },
+   {
+    "quoi": "La date de votre permis B",
+    "comment": "Avant mars 1980 ?",
+    "si": "Vous avez l'équivalence A1 : vérifiez qu'elle est bien écrite sur le permis avant de partir."
+   },
+   {
+    "quoi": "Votre assureur",
+    "comment": "Demandez s'il couvre le 125 dans chaque pays.",
+    "si": "Demandez une réponse écrite."
+   }
+  ],
+  "etapes": [
+   "Votre permis B seul : laissez le 125 sur son porte-moto hors de France.",
+   "Prenez un vélo électrique ou les transports pour ce voyage.",
+   "Vous partez souvent : passez le permis A1 ou A2 dans une moto-école."
+  ],
+  "solutions": [
+   {
+    "nom": "Vélo électrique",
+    "pour": "villes et courtes distances",
+    "plus": "aucun permis",
+    "moins": "batterie à charger",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Permis A1 ou A2",
+    "pour": "voyages fréquents",
+    "plus": "reconnu en Europe",
+    "moins": "examen et prix",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Formation de 7 heures : 250 à 300 €, valable en France seulement",
+   "Réponse du ministre à l'Assemblée nationale : l'attestation vaut « uniquement sur le territoire national »"
+  ],
+  "attention": "La règle peut changer : vérifiez auprès du pays avant chaque voyage.",
+  "astuce": "",
+  "voir": [
+   "exterieur-porte-moto-scooter",
+   "p_scooter",
+   "assurance-hors-europe",
+   "velo-voyage",
+   "papiers-voyage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE26805.pdf",
+    "titre": "Assemblée nationale : validité à l'étranger de la formation 125 (question 26805)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F45",
+    "titre": "Service-Public : conduire une 125 avec le permis B",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.autobild.de/artikel/motorradfuehrerschein-ohne-pruefung-fuehrerschein-b196-klasse-b-125er-21441383.html",
+    "titre": "Auto Bild : même règle en Allemagne",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "bouger-sur-place",
+  "theme": "voyage",
+  "type": "projet",
+  "titre": "Une fois installé, comment me déplacer sans tout ranger ?",
+  "mots": [
+   "se déplacer sur place",
+   "visiter sans bouger le camping-car",
+   "camping près d'un bus",
+   "scooter ou vélo",
+   "deuxième véhicule",
+   "aller au restaurant en camping-car",
+   "tout ranger à chaque fois",
+   "voiture derrière camping-car"
+  ],
+  "reponse": "Choisissez la place en fonction du bus, du train ou de la piste cyclable, pas de la vue : c'est gratuit et cela règle presque tout. Ensuite viennent les vélos, le scooter, et la remorque en dernier.",
+  "verifier": [
+   {
+    "quoi": "L'arrêt le plus proche",
+    "comment": "Cherchez-le sur la carte avant de réserver.",
+    "si": "À quelques minutes à pied : rien à acheter."
+   },
+   {
+    "quoi": "Votre charge utile",
+    "comment": "Pesez le véhicule chargé.",
+    "si": "Deux vélos électriques font 50 kg, un scooter et son support près de 200 kg."
+   },
+   {
+    "quoi": "Votre façon de voyager",
+    "comment": "Une nuit par lieu, ou une semaine ?",
+    "si": "Une nuit : visitez en route, garé à l'entrée du site. Une semaine : un moyen de transport vaut le coup."
+   }
+  ],
+  "etapes": [
+   "Visitez avant d'arriver au camping : le véhicule est encore prêt à rouler.",
+   "Demandez à l'accueil les horaires de bus et les navettes d'été.",
+   "Gardez peu de choses dehors : partir une heure devient facile.",
+   "Louez un vélo ou une petite voiture à la journée avant d'acheter."
+  ],
+  "solutions": [
+   {
+    "nom": "Bus, train, navette",
+    "pour": "villes et stations",
+    "plus": "rien à porter",
+    "moins": "horaires",
+    "budget": "quelques euros",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Vélos pliants ou électriques",
+    "pour": "jusqu'à 10 km",
+    "plus": "libres partout",
+    "moins": "poids, vol",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Voiture de location un jour",
+    "pour": "campagne, montagne",
+    "plus": "confort",
+    "moins": "à réserver",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Scooter sur porte-moto",
+    "pour": "longs séjours",
+    "plus": "rapide",
+    "moins": "lourd à l'arrière, permis à l'étranger",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Remorque avec petite voiture",
+    "pour": "séjours d'un mois et plus",
+    "plus": "liberté totale",
+    "moins": "permis, péages, manœuvres",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "ville-stationner",
+   "exterieur-porte-velos-choisir",
+   "exterieur-porte-moto-scooter",
+   "scooter-125-etranger",
+   "exterieur-tracter-voiture",
+   "exterieur-remorque-permis",
+   "velo-voyage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.motorhomefun.co.uk/forum/threads/honest-advice-for-a-potential-newbie.327321/",
+    "titre": "MotorhomeFun : conseils à un débutant, se déplacer une fois garé (09/2025)",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "pneus-cloutes-pays",
+  "theme": "porteur",
+  "type": "admin",
+  "titre": "Pneus cloutés : dans quels pays ai-je le droit de rouler avec ?",
+  "mots": [
+   "pneus à clous",
+   "pneus cloutés Allemagne",
+   "clous interdits",
+   "piggdekk",
+   "taxe pneus cloutés Oslo",
+   "pneus cloutés camping-car",
+   "crampons neige",
+   "pneus cloutés France dates"
+  ],
+  "reponse": "Autorisés l'hiver dans le Nord, en France, en Suisse et en Autriche jusqu'à 3,5 t. Interdits en Allemagne, sauf quelques kilomètres de frontière. En venant de France, vous ne pouvez donc pas traverser l'Allemagne avec : faites-les monter sur place.",
+  "verifier": [
+   {
+    "quoi": "Votre route",
+    "comment": "Listez tous les pays traversés, pas seulement l'arrivée.",
+    "si": "Un seul pays qui interdit bloque tout."
+   },
+   {
+    "quoi": "Votre poids",
+    "comment": "Case F.2 de la carte grise.",
+    "si": "Au-dessus de 3,5 t, plusieurs pays les refusent."
+   },
+   {
+    "quoi": "La remorque",
+    "comment": "Avez-vous une remorque ?",
+    "si": "Danemark : elle doit en avoir aussi si le véhicule en a."
+   }
+  ],
+  "etapes": [
+   "Demandez d'abord si de bons pneus d'hiver sans clous suffisent : c'est le cas presque partout.",
+   "Pour la glace dure du grand Nord, réservez le montage dans un garage d'Europe du Nord et reprenez vos pneus au retour.",
+   "Norvège : payez la taxe avant d'entrer dans Oslo, Bergen ou Trondheim.",
+   "Posez l'autocollant demandé à l'arrière."
+  ],
+  "solutions": [
+   {
+    "nom": "Pneus d'hiver nordiques sans clous",
+    "pour": "neige et froid",
+    "plus": "permis partout",
+    "moins": "moins bons sur la glace nue",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Chaînes",
+    "pour": "passage court",
+    "plus": "peu chères",
+    "moins": "lentes à monter",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Pneus cloutés loués ou montés sur place",
+    "pour": "Laponie, février",
+    "plus": "très bonne tenue sur glace",
+    "moins": "à organiser",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "France : du samedi avant le 11 novembre au dernier dimanche de mars, 90 km/h au plus, 3,5 t au plus (Bison Futé)",
+   "Suisse : du 1er novembre au 30 avril, 80 km/h, interdits sur la plupart des autoroutes (Bison Futé)"
+  ],
+  "attention": "Les dates de Bison Futé viennent d'un document de 2018 : vérifiez-les avant de partir.",
+  "astuce": "",
+  "voir": [
+   "chaines-ou-chaussettes",
+   "laponie-hiver",
+   "norvege",
+   "suede",
+   "finlande",
+   "allemagne",
+   "verglas"
+  ],
+  "sources": [
+   {
+    "url": "https://www.bison-fute.gouv.fr/IMG/pdf/Pneus_hiver_et_equipements_speciaux-7.pdf",
+    "titre": "Bison Futé : pneus hiver et équipements spéciaux",
+    "langue": "fr"
+   },
+   {
+    "url": "https://fdm.dk/node/14920",
+    "titre": "FDM (Danemark) : partir l'hiver avec une remorque",
+    "langue": "da"
+   },
+   {
+    "url": "https://www.naf.no/bilhold/dekk/bruk-av-piggdekk",
+    "titre": "NAF (Norvège) : pneus cloutés et taxes",
+    "langue": "no"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "store-enroule-vide",
+  "theme": "exterieur",
+  "type": "panne",
+  "titre": "Je tourne la manivelle dans le vide : le store reste dehors",
+  "mots": [
+   "store tourne dans le vide",
+   "manivelle du store dans le vide",
+   "store ne s'enroule plus",
+   "treuil de store cassé",
+   "tendalino non rientra",
+   "store bloqué ouvert vacances",
+   "engrenage du store",
+   "arganello"
+  ],
+  "reponse": "La petite boîte à engrenages où entre la manivelle est usée ou cassée. Le store n'est pas perdu : à deux, l'un tourne, l'autre pousse la barre vers le coffre. Puis on le sangle, car plus rien ne le retient en roulant.",
+  "verifier": [
+   {
+    "quoi": "La manivelle",
+    "comment": "Est-elle bien au fond de son anneau ?",
+    "si": "Mal accrochée, elle tourne seule : remettez-la."
+   },
+   {
+    "quoi": "Le bruit",
+    "comment": "Écoutez : un clac, puis la manivelle saute.",
+    "si": "Dents cassées dans la boîte."
+   },
+   {
+    "quoi": "Le rouleau",
+    "comment": "Regardez-le pendant que vous tournez.",
+    "si": "Il ne bouge pas du tout : la boîte est morte. Il avance par à-coups : elle finit de casser."
+   }
+  ],
+  "etapes": [
+   "Attendez que le vent tombe et que la toile soit propre.",
+   "Repliez les pieds. Une personne tourne doucement, une ou deux poussent la barre, bien au milieu et bien droit.",
+   "Barre contre le coffre : tenez-la, puis passez deux sangles larges, une à chaque bout.",
+   "Contrôlez les sangles après quelques kilomètres, puis à chaque pause.",
+   "N'utilisez plus le store avant la réparation, même s'il semble marcher."
+  ],
+  "solutions": [
+   {
+    "nom": "Sangles larges à cliquet",
+    "pour": "rentrer au garage",
+    "plus": "peu chères",
+    "moins": "provisoire",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Boîte à engrenages neuve",
+    "pour": "store en bon état par ailleurs",
+    "plus": "bien moins cher qu'un store",
+    "moins": "il faut le modèle exact",
+    "budget": "environ 70 € la pièce, pose en plus",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Store neuf",
+    "pour": "bras tordus ou toile déchirée",
+    "plus": "tout repart à neuf",
+    "moins": "prix",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Pièce payée environ 70 € par un propriétaire italien, 55 £ par un Britannique"
+  ],
+  "attention": "Ne roulez jamais avec un store qui n'est tenu que par la manivelle. Ne dévissez rien dans le coffre : les bras ont des ressorts très forts.",
+  "astuce": "L'étiquette du modèle est souvent à l'intérieur du coffre ou sur le bout : photographiez-la pour commander la pièce.",
+  "voir": [
+   "exterieur-store-coince",
+   "h_store",
+   "store-mode-emploi",
+   "exterieur-store-vent-pluie"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/cellula-abitativa/omnistor-v10-che-non-rientra/274133",
+    "titre": "CamperOnLine : store qui ne rentre plus (07/2026)",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.motorhomefun.co.uk/forum/threads/at-newbury-with-funsters-awning-wound-out-but-cant-wind-it-in.263232/",
+    "titre": "MotorhomeFun : store impossible à rentrer",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "store-mode-emploi",
+  "theme": "exterieur",
+  "type": "savoir-faire",
+  "titre": "Comment ouvrir et fermer mon store sans le casser ?",
+  "mots": [
+   "ouvrir le store",
+   "fermer le store",
+   "mode d'emploi store",
+   "manivelle store",
+   "poche d'eau sur le store",
+   "incliner le store pluie",
+   "store première fois",
+   "pieds du store",
+   "sens de la manivelle"
+  ],
+  "reponse": "Sortez-le lentement, posez les pieds avant qu'il soit loin, et penchez un côté pour que l'eau coule. Pour le rentrer : toile propre, pieds repliés, et on arrête dès que la manivelle devient dure.",
+  "verifier": [
+   {
+    "quoi": "La place",
+    "comment": "Rien au-dessus ni devant : branche, voiture, porte ouverte.",
+    "si": "Un obstacle tord un bras en une seconde."
+   },
+   {
+    "quoi": "Le vent",
+    "comment": "Vous n'avez pas envie d'être dehors ?",
+    "si": "Le store non plus : laissez-le fermé."
+   },
+   {
+    "quoi": "Le sens",
+    "comment": "La toile sort par le bon côté du rouleau ?",
+    "si": "Elle force de plus en plus : enroulée à l'envers. Déroulez tout et tournez dans l'autre sens."
+   }
+  ],
+  "etapes": [
+   "Ouvrir : sortez-le un peu, dépliez les deux pieds, puis continuez.",
+   "Baissez un pied plus que l'autre : l'eau s'en va sur le côté.",
+   "Attachez les coins ET les pieds, avec des sangles et des piquets prévus pour cela.",
+   "Fermer : enlevez la barre de tension du milieu, balayez feuilles et fientes.",
+   "Repliez les pieds au dernier moment, un à la fois, en tenant la barre.",
+   "Tournez jusqu'à ce que le coffre soit fermé sur toute la longueur. Regardez les deux bouts."
+  ],
+  "solutions": [
+   {
+    "nom": "Kit de sangles anti-vent",
+    "pour": "tous les stores",
+    "plus": "évite la casse la plus chère",
+    "moins": "à poser à chaque fois",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Barre de tension",
+    "pour": "grands stores",
+    "plus": "pas de poche d'eau",
+    "moins": "à enlever avant de fermer",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Essai de Promobil : 15 à 20 litres d'eau sur la toile font tomber les pieds non bloqués"
+  ],
+  "attention": "Rentrez-le la nuit, quand vous partez et avant l'orage : vent et pluie ne sont pas pris par la garantie. Ne resserrez pas les vis du coffre, ce sont des réglages d'atelier.",
+  "astuce": "Rentré mouillé ? Ressortez-le dès le lendemain pour le sécher, sinon il moisit.",
+  "voir": [
+   "exterieur-store-vent-pluie",
+   "exterieur-store-sol-dur",
+   "store-nettoyer",
+   "store-enroule-vide",
+   "exterieur-store-coince",
+   "stationner-ou-camper"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/tipps-wohnmobil-markise-schaeden-vermeiden/",
+    "titre": "Promobil : éviter les dégâts sur le store, essais et entretien avec un atelier",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "clim-toit-pluie",
+  "theme": "climat",
+  "type": "panne",
+  "titre": "Ma climatisation de toit laisse entrer la pluie, moteur éteint",
+  "mots": [
+   "clim de toit fuite pluie",
+   "eau par la clim quand il pleut",
+   "climatisation neuve qui fuit",
+   "eau qui coule du climatiseur éteint",
+   "joint de clim de toit",
+   "gotera aire acondicionado",
+   "infiltration climatiseur"
+  ],
+  "reponse": "Si l'eau entre quand il pleut et que la clim est éteinte, ce n'est pas de la condensation : c'est le joint entre l'appareil et le toit. Ce n'est jamais normal, même neuf. L'atelier qui l'a posée doit reprendre le joint, sous garantie.",
+  "verifier": [
+   {
+    "quoi": "Quand ça coule",
+    "comment": "Clim éteinte et pluie, ou clim en marche par temps sec ?",
+    "si": "Pluie : le joint. Clim en marche : l'eau de condensation, voyez l'autre fiche."
+   },
+   {
+    "quoi": "Le chemin de l'eau",
+    "comment": "L'eau suit la pente du toit.",
+    "si": "La goutte peut tomber loin du vrai trou : ne concluez pas trop vite."
+   },
+   {
+    "quoi": "L'évacuation",
+    "comment": "Depuis une échelle stable, sans monter : des feuilles autour de l'appareil ?",
+    "si": "Elles retiennent l'eau contre le joint."
+   }
+  ],
+  "etapes": [
+   "Mettez une bassine et protégez les meubles et le plafonnier.",
+   "Coupez la clim au tableau et débranchez la borne si l'eau touche des fils.",
+   "Garez le véhicule légèrement penché pour que l'eau s'en aille de l'autre côté, en attendant.",
+   "Photos et vidéo pendant la pluie, puis courrier ou courriel à l'atelier le jour même.",
+   "Demandez aussi une mesure d'humidité du plafond autour de l'ouverture."
+  ],
+  "solutions": [
+   {
+    "nom": "Joint neuf et serrage repris",
+    "pour": "clim récente",
+    "plus": "règle presque tout",
+    "moins": "rendez-vous",
+    "budget": "gratuit sous garantie de pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Reprise de l'ouverture du toit",
+    "pour": "toit creusé ou entretoise absente",
+    "plus": "définitif",
+    "moins": "plus long",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne mettez pas de mastic autour de l'appareil vous-même : il cache la fuite et l'eau continue dans le plafond.",
+  "astuce": "Après une pose, faites un essai au jet d'eau douce avant de payer le solde.",
+  "voir": [
+   "x_climgoutte",
+   "infiltration-que-faire",
+   "controle-etancheite-annuel",
+   "testeur-humidite",
+   "mastic-lequel"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/accessori/entra-acqua-dal-nuovo-climatizzatore/274450",
+    "titre": "CamperOnLine : eau par la climatisation neuve (08/2026)",
+    "langue": "it"
+   }
+  ],
+  "confiance": "moyenne"
+ }
+]

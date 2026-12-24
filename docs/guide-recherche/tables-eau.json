@@ -1,0 +1,1043 @@
+[
+ {
+  "id": "eau-litres-par-usage",
+  "titre": "Combien de litres prend chaque usage",
+  "colonnes": [
+   "Usage",
+   "Litres",
+   "Précision"
+  ],
+  "lignes": [
+   [
+    "Douche, eau coupée pendant le savonnage",
+    "8",
+    "par douche"
+   ],
+   [
+    "Douche de 10 minutes sans couper, pommeau économique",
+    "60",
+    "6 l par minute"
+   ],
+   [
+    "Une douche courte chaque jour",
+    "10 à 15",
+    "par personne, à ajouter à la dépense du jour"
+   ],
+   [
+    "Chasse d'eau d'une toilette à cassette",
+    "1 à 2",
+    "par passage"
+   ],
+   [
+    "Chasse d'eau d'une toilette à dépression",
+    "0,3 à 0,5",
+    "par passage"
+   ],
+   [
+    "Toilettes sèches ou à séparation",
+    "0",
+    "pas de chasse"
+   ],
+   [
+    "Produit WC : fond d'eau dans la cassette",
+    "2 à 3",
+    "après chaque vidange"
+   ],
+   [
+    "Mini-machine à laver pliable (1,5 kg)",
+    "6",
+    "par bain ; environ 18 avec deux rinçages (calcul)"
+   ],
+   [
+    "Douchette intime portable",
+    "0,5",
+    "par remplissage"
+   ],
+   [
+    "Douche solaire",
+    "20",
+    "une poche pleine"
+   ],
+   [
+    "À la maison en France, pour comparer",
+    "150",
+    "par personne et par jour"
+   ]
+  ],
+  "notes": "Valeurs données par des guides de camping-car ; votre pommeau et vos habitudes les changent beaucoup : mesurez avec un seau.",
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/astuces-pour-economiser-eau-en-camping-car",
+    "titre": "Astuces pour économiser l'eau en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/eau-van-reservoir-pompe-filtration/",
+    "titre": "Eau en van : réservoir, pompe, filtration",
+    "langue": "fr"
+   },
+   {
+    "url": "https://openvan.camp/fr/news/lifestyle/camper-toilet-guide-types-technologies-costs",
+    "titre": "Toilettes de camping-car : types, technologies, coûts",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/produits-wc/aqua-kem-blue-concentre-780-ml-7003.html",
+    "titre": "Produit bleu concentré : dosage et durée",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/machine-a-laver-retractable-haba.html",
+    "titre": "Machine à laver rétractable",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.pearl.fr/article/AX1418/douchette-intime-bidet-500-ml",
+    "titre": "Douchette intime portable 500 ml",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/douche-solaire-camping-20-litres-trigano.html",
+    "titre": "Douche solaire 20 litres",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "eau-besoin-par-jour",
+  "titre": "Litres d'eau par personne et par jour",
+  "colonnes": [
+   "Façon de vivre",
+   "Minimum",
+   "Maximum"
+  ],
+  "lignes": [
+   [
+    "Très économe, sans douche à bord",
+    6,
+    8
+   ],
+   [
+    "Normal, sans douche à bord",
+    10,
+    15
+   ],
+   [
+    "Confort, avec une douche courte chaque jour",
+    20,
+    25
+   ]
+  ],
+  "notes": "Pour le calcul : personnes × litres × jours, puis 10 % de réserve.",
+  "sources": [
+   {
+    "url": "https://syskb.com/eau-van-reservoir-pompe-filtration/",
+    "titre": "Eau en van : réservoir, pompe, filtration",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/astuces-pour-economiser-eau-en-camping-car",
+    "titre": "Astuces pour économiser l'eau en camping-car",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "eau-autonomie-8l",
+  "titre": "Autonomie en jours, usage très économe (8 l par personne et par jour)",
+  "colonnes": [
+   "Réservoir (litres)",
+   "1 personne",
+   "2 personnes",
+   "3 personnes",
+   "4 personnes",
+   "5 personnes"
+  ],
+  "lignes": [
+   [
+    20,
+    2.2,
+    1.1,
+    0.8,
+    0.6,
+    0.5
+   ],
+   [
+    50,
+    5.6,
+    2.8,
+    1.9,
+    1.4,
+    1.1
+   ],
+   [
+    80,
+    9.0,
+    4.5,
+    3.0,
+    2.2,
+    1.8
+   ],
+   [
+    100,
+    11.2,
+    5.6,
+    3.8,
+    2.8,
+    2.2
+   ],
+   [
+    120,
+    13.5,
+    6.8,
+    4.5,
+    3.4,
+    2.7
+   ],
+   [
+    150,
+    16.9,
+    8.4,
+    5.6,
+    4.2,
+    3.4
+   ]
+  ],
+  "notes": "Calcul : litres du réservoir, moins 10 % que la pompe ne prend pas, divisés par la dépense du jour. Les eaux grises se remplissent à la même vitesse : la plus petite des deux capacités décide.",
+  "sources": [
+   {
+    "url": "https://syskb.com/eau-van-reservoir-pompe-filtration/",
+    "titre": "Eau en van : réservoir, pompe, filtration",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/astuces-pour-economiser-eau-en-camping-car",
+    "titre": "Astuces pour économiser l'eau en camping-car",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "eau-autonomie-12l",
+  "titre": "Autonomie en jours, usage normal, sans douche à bord (12 l par personne et par jour)",
+  "colonnes": [
+   "Réservoir (litres)",
+   "1 personne",
+   "2 personnes",
+   "3 personnes",
+   "4 personnes",
+   "5 personnes"
+  ],
+  "lignes": [
+   [
+    20,
+    1.5,
+    0.8,
+    0.5,
+    0.4,
+    0.3
+   ],
+   [
+    50,
+    3.8,
+    1.9,
+    1.2,
+    0.9,
+    0.8
+   ],
+   [
+    80,
+    6.0,
+    3.0,
+    2.0,
+    1.5,
+    1.2
+   ],
+   [
+    100,
+    7.5,
+    3.8,
+    2.5,
+    1.9,
+    1.5
+   ],
+   [
+    120,
+    9.0,
+    4.5,
+    3.0,
+    2.2,
+    1.8
+   ],
+   [
+    150,
+    11.2,
+    5.6,
+    3.8,
+    2.8,
+    2.2
+   ]
+  ],
+  "notes": "Calcul : litres du réservoir, moins 10 % que la pompe ne prend pas, divisés par la dépense du jour. Les eaux grises se remplissent à la même vitesse : la plus petite des deux capacités décide.",
+  "sources": [
+   {
+    "url": "https://syskb.com/eau-van-reservoir-pompe-filtration/",
+    "titre": "Eau en van : réservoir, pompe, filtration",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/astuces-pour-economiser-eau-en-camping-car",
+    "titre": "Astuces pour économiser l'eau en camping-car",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "eau-autonomie-22l",
+  "titre": "Autonomie en jours, usage avec douche courte chaque jour (22 l par personne et par jour)",
+  "colonnes": [
+   "Réservoir (litres)",
+   "1 personne",
+   "2 personnes",
+   "3 personnes",
+   "4 personnes",
+   "5 personnes"
+  ],
+  "lignes": [
+   [
+    20,
+    0.8,
+    0.4,
+    0.3,
+    0.2,
+    0.2
+   ],
+   [
+    50,
+    2.0,
+    1.0,
+    0.7,
+    0.5,
+    0.4
+   ],
+   [
+    80,
+    3.3,
+    1.6,
+    1.1,
+    0.8,
+    0.7
+   ],
+   [
+    100,
+    4.1,
+    2.0,
+    1.4,
+    1.0,
+    0.8
+   ],
+   [
+    120,
+    4.9,
+    2.5,
+    1.6,
+    1.2,
+    1.0
+   ],
+   [
+    150,
+    6.1,
+    3.1,
+    2.0,
+    1.5,
+    1.2
+   ]
+  ],
+  "notes": "Calcul : litres du réservoir, moins 10 % que la pompe ne prend pas, divisés par la dépense du jour. Les eaux grises se remplissent à la même vitesse : la plus petite des deux capacités décide.",
+  "sources": [
+   {
+    "url": "https://syskb.com/eau-van-reservoir-pompe-filtration/",
+    "titre": "Eau en van : réservoir, pompe, filtration",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/astuces-pour-economiser-eau-en-camping-car",
+    "titre": "Astuces pour économiser l'eau en camping-car",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "wc-autonomie",
+  "titre": "Autonomie des toilettes",
+  "colonnes": [
+   "Type de toilettes",
+   "1 personne",
+   "2 personnes",
+   "4 personnes",
+   "Ce qui limite"
+  ],
+  "lignes": [
+   [
+    "Cassette de 18 l, chasse normale",
+    "4 à 5 jours",
+    "2 à 3 jours",
+    "1 à 2 jours",
+    "l'eau de chasse et l'urine"
+   ],
+   [
+    "Cassette, durée du produit bleu",
+    "4 à 5 jours au plus",
+    "4 à 5 jours au plus",
+    "4 à 5 jours au plus",
+    "le produit n'agit plus"
+   ],
+   [
+    "Cassette, durée du produit vert",
+    "3 à 4 jours au plus",
+    "3 à 4 jours au plus",
+    "3 à 4 jours au plus",
+    "le produit n'agit plus"
+   ],
+   [
+    "Séparation fixe : bidon d'urine de 9,9 l",
+    "environ 6 jours",
+    "environ 3 jours",
+    "1 à 2 jours",
+    "l'urine"
+   ],
+   [
+    "Séparation fixe : bac de solides de 12 l",
+    "environ 4 semaines",
+    "environ 2 semaines",
+    "environ 1 semaine",
+    "la place dans le bac"
+   ],
+   [
+    "Petite toilette à séparation portable",
+    "4 à 6 jours",
+    "2 à 3 jours",
+    "1 jour",
+    "l'urine"
+   ]
+  ],
+  "notes": "Les chiffres pour deux personnes viennent des sources ; les autres colonnes sont une règle de trois. Par forte chaleur, videz au bout de 3 jours, même si ce n'est pas plein.",
+  "sources": [
+   {
+    "url": "https://openvan.camp/fr/news/lifestyle/camper-toilet-guide-types-technologies-costs",
+    "titre": "Toilettes de camping-car : types, technologies, coûts",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.thetford.com/en/inspiration/thetford-toilet-top-shape/",
+    "titre": "Garder ses toilettes en bon état (fabricant)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/produits-wc/aqua-kem-blue-concentre-780-ml-7003.html",
+    "titre": "Produit bleu concentré : dosage et durée",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/ratgeber/trenntoiletten-im-wohnmobil-die-umweltbewusste-alternative-kassetten-klos/",
+    "titre": "Toilettes à séparation en camping-car (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.novo-monde.com/trelino-toilettes-seches-portables-a-separation/",
+    "titre": "Retour d'expérience : toilettes sèches portables à séparation",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/fonctionnement-des-toilettes-de-camping.php",
+    "titre": "Fonctionnement des toilettes de camping (TCS)",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "eau-dosages",
+  "titre": "Doses des produits pour l'eau propre, d'après les étiquettes et les vendeurs",
+  "colonnes": [
+   "Produit (famille)",
+   "Dose",
+   "Attente",
+   "Durée annoncée",
+   "Où lire la source"
+  ],
+  "lignes": [
+   [
+    "Conservateur aux ions argent",
+    "1 ml pour 10 l, soit 10 ml pour 100 l",
+    "2 heures",
+    "6 mois, dans une eau claire et un réservoir propre",
+    "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/produits-traitement-d-eau-et-entretien-reservoir-/micropur-liquide-mc-1000f-flacon-de-100-ml-747.html"
+   ],
+   [
+    "Désinfectant chlore et argent",
+    "10 ml pour 100 l",
+    "30 min (bactéries, virus) ; 2 h (parasites, ou eau sous 10 °C)",
+    "6 mois",
+    "https://www.pharma-gdd.com/fr/micropur-forte-mf-1000f"
+   ],
+   [
+    "Détartrant pour réservoir d'eau",
+    "250 ml pour un réservoir jusqu'à 160 l",
+    "selon l'étiquette",
+    "une fois par an",
+    "https://www.mon-camping-car.com/kxpress-detartrant-250-ml-pour-des-reservoirs-jusqu-a-160-litres-aquatec.html"
+   ],
+   [
+    "Détartrant pour chauffe-eau",
+    "1 à 2 l pour 20 l d'eau",
+    "quelques heures, puis vidange et rinçage",
+    "une à deux fois par an",
+    "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/gamme-mattchem/detartrant-thermique-1l-matt-chem-9511.html"
+   ],
+   [
+    "Ébullition",
+    "sans produit",
+    "5 minutes",
+    "à boire le jour même",
+    "https://www.vidal.fr/sante/voyage/pendant-voyage/desinfecter-eau.html"
+   ]
+  ],
+  "notes": "Exemples de produits courants. Suivez toujours l'étiquette du vôtre : les concentrations changent. Ne mélangez jamais deux produits.",
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/produits-traitement-d-eau-et-entretien-reservoir-/micropur-liquide-mc-1000f-flacon-de-100-ml-747.html",
+    "titre": "Conservateur d'eau aux ions argent, mode d'emploi",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.pharma-gdd.com/fr/micropur-forte-mf-1000f",
+    "titre": "Désinfectant d'eau de boisson : mode d'emploi",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/kxpress-detartrant-250-ml-pour-des-reservoirs-jusqu-a-160-litres-aquatec.html",
+    "titre": "Détartrant pour réservoir d'eau, mode d'emploi",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/gamme-mattchem/detartrant-thermique-1l-matt-chem-9511.html",
+    "titre": "Détartrant pour chauffe-eau de camping-car, mode d'emploi",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.vidal.fr/sante/voyage/pendant-voyage/desinfecter-eau.html",
+    "titre": "Désinfecter l'eau de boisson (Vidal)",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "wc-dosages",
+  "titre": "Doses des produits pour les toilettes, d'après les fabricants",
+  "colonnes": [
+   "Produit (famille)",
+   "Dose pour 20 l",
+   "Eau à ajouter",
+   "Durée d'action",
+   "Fosse septique",
+   "Prix par dose"
+  ],
+  "lignes": [
+   [
+    "Bleu concentré",
+    "60 ml",
+    "2 à 3 l",
+    "4 à 5 jours",
+    "non",
+    "environ 1 €"
+   ],
+   [
+    "Bleu classique",
+    "150 ml",
+    "2 à 3 l",
+    "4 à 5 jours",
+    "non",
+    "selon le flacon"
+   ],
+   [
+    "Vert concentré",
+    "75 ml",
+    "2 à 3 l",
+    "3 à 4 jours",
+    "oui (norme ISO 11734)",
+    "environ 1,25 €"
+   ],
+   [
+    "Sachets",
+    "1 sachet",
+    "2 à 3 l",
+    "4 à 5 jours",
+    "selon l'étiquette",
+    "environ 1,30 €"
+   ],
+   [
+    "Nettoyant pour cassette",
+    "200 ml",
+    "5 l d'eau tiède",
+    "16 heures de pose, 2 à 3 fois par an",
+    "non",
+    "selon le flacon"
+   ],
+   [
+    "Nettoyant pour réservoir d'eaux grises",
+    "600 ml pour tout le réservoir",
+    "50 l d'eau tiède",
+    "rouler au moins 1 heure, 16 heures de pose, 2 à 3 fois par an",
+    "non",
+    "selon le flacon"
+   ]
+  ],
+  "notes": "Exemples de produits courants relevés en décembre 2026. Suivez l'étiquette du vôtre. « Non » veut dire que rien ne le garantit : ne videz pas dans une fosse.",
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/produits-wc/aqua-kem-blue-concentre-780-ml-7003.html",
+    "titre": "Produit bleu concentré : dosage et durée",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/07/Thetford_Overview_Toilet-Care-Products_2026_ES_LR.pdf",
+    "titre": "Produits d'entretien WC 2026 : doses et prix du fabricant",
+    "langue": "es"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/produits-wc/aqua-kem-green-concentre-0,75l-7557.html",
+    "titre": "Produit vert concentré : dosage",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.thetford.com/au/inspiration/how-to-use-aqua-kem-green-sachets/",
+    "titre": "Sachets verts et fosses septiques (fabricant)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.thetford.com/en/inspiration/thetford-toilet-top-shape/",
+    "titre": "Garder ses toilettes en bon état (fabricant)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/25852-thetford-duo-tank-cleaner-concentrated-pour-nettoyer-les-reserves-deaux-sales-de-camping-cars/",
+    "titre": "Nettoyant pour réservoirs d'eaux sales et cassette",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "eau-antigel-consommation",
+  "titre": "Ce que consomment les systèmes contre le gel (12 V)",
+  "colonnes": [
+   "Système",
+   "Watts",
+   "Ampères",
+   "Ah en 8 h",
+   "Ah en 24 h",
+   "kWh en 24 h",
+   "Prix relevé"
+  ],
+  "lignes": [
+   [
+    "Résistance à visser, 30 W",
+    30,
+    2.5,
+    20,
+    60,
+    0.72,
+    "environ 56 €"
+   ],
+   [
+    "Tapis pour réservoir de 80 l",
+    38,
+    3.2,
+    25,
+    76,
+    0.91,
+    "environ 115 €"
+   ],
+   [
+    "Tapis ou résistance de 40 W",
+    40,
+    3.3,
+    27,
+    80,
+    0.96,
+    "selon le modèle"
+   ],
+   [
+    "Tapis pour réservoir de 130 l",
+    58,
+    4.8,
+    39,
+    116,
+    1.39,
+    "environ 142 €"
+   ],
+   [
+    "Tapis pour réservoir de 200 l",
+    91,
+    7.6,
+    61,
+    182,
+    2.18,
+    "environ 174 €"
+   ],
+   [
+    "Ruban pour tuyau et vanne, 70 W (60 minutes au plus)",
+    70,
+    5.8,
+    "5,8 Ah par dégel",
+    "sans objet",
+    "0,07 par dégel",
+    "environ 85 €"
+   ]
+  ],
+  "notes": "Calcul en marche continue : watts ÷ 12 × heures. Avec un thermostat (marche sous 5 à 7 °C, arrêt vers 10 à 19 °C), la vraie dépense est plus basse. Une batterie au plomb ne doit pas descendre sous la moitié de sa capacité.",
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/circuit-d-eau/accessoires-de-reservoirs-et-vannes-de-vidanges/resistance-antigel-pour-reservoir-12v-30-w-lilie-640.html",
+    "titre": "Résistance antigel 12 V 30 W",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/circuit-d-eau/accessoires-de-reservoirs-et-vannes-de-vidanges/plaque-chauffante-pour-reservoir-80l-38w-lilie-10629.html",
+    "titre": "Plaque chauffante pour réservoir de 80 l",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/circuit-d-eau/accessoires-de-reservoirs-et-vannes-de-vidanges/plaque-chauffante-pour-reservoir-200l-91w-lilie-12760.html",
+    "titre": "Plaque chauffante pour réservoir de 200 l",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/circuit-d-eau/accessoires-de-reservoirs-et-vannes-de-vidanges/ruban-chauffant-pour-tuyaux-70w-lilie-12761.html",
+    "titre": "Ruban chauffant pour tuyaux 70 W",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/wintercamping-bei-frost-so-bleibt-deine-wasseranlage-heil-424090/",
+    "titre": "Camping d'hiver : garder son circuit d'eau intact",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/hygiene-sanitaer/den-abwassertank-vor-frost-schuetzen.html",
+    "titre": "Protéger le réservoir d'eaux usées du gel",
+    "langue": "de"
+   }
+  ]
+ },
+ {
+  "id": "eau-antigel-sans-courant",
+  "titre": "Se protéger du gel sans gros appareil électrique",
+  "colonnes": [
+   "Moyen",
+   "Protège",
+   "Ne protège pas",
+   "Coût"
+  ],
+  "lignes": [
+   [
+    "Chauffage de la cellule jour et nuit",
+    "réservoirs et tuyaux dans la cellule",
+    "réservoir et vanne sous le plancher",
+    "11 kg de gaz tiennent 2 à 3 jours en hiver"
+   ],
+   [
+    "Vanne ouverte et seau dessous",
+    "réservoir d'eaux grises",
+    "eau propre",
+    "gratuit"
+   ],
+   [
+    "Antigel pour eaux usées",
+    "vanne, sondes, tuyau",
+    "eau propre",
+    "environ 13 à 31 € le bidon"
+   ],
+   [
+    "Vanne antigel du chauffe-eau (sans courant)",
+    "la cuve du chauffe-eau, vers 3 °C",
+    "réservoir, pompe, robinets",
+    "déjà sur beaucoup de véhicules"
+   ],
+   [
+    "Isolant seul",
+    "retarde le gel de quelques heures",
+    "ne chauffe pas",
+    "variable"
+   ],
+   [
+    "Circuit vidé et bidon de 10 l à l'intérieur",
+    "tout le circuit",
+    "confort",
+    "quelques euros"
+   ]
+  ],
+  "notes": "Les moyens s'ajoutent les uns aux autres. Le propane est nécessaire : le butane ne sort plus de la bouteille vers 0 °C.",
+  "sources": [
+   {
+    "url": "https://camperstyle.de/wintercamping-bei-frost-so-bleibt-deine-wasseranlage-heil-424090/",
+    "titre": "Camping d'hiver : garder son circuit d'eau intact",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/hygiene-sanitaer/den-abwassertank-vor-frost-schuetzen.html",
+    "titre": "Protéger le réservoir d'eaux usées du gel",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/hygiene-sanitaer/wasseranlage-im-camper-vor-frost-schuetzen/",
+    "titre": "Protéger le circuit d'eau du gel",
+    "langue": "de"
+   },
+   {
+    "url": "https://help.indiecampers.com/hc/en-us/article_attachments/26794941603089",
+    "titre": "Notice de la vanne antigel du chauffe-eau (Truma FrostControl)",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "eau-antigel-dilution",
+  "titre": "Antigel alimentaire : protection selon le mélange (exemple d'un produit)",
+  "colonnes": [
+   "Mélange antigel pour eau",
+   "Protège jusqu'à"
+  ],
+  "lignes": [
+   [
+    "1 pour 3",
+    "environ -4 °C"
+   ],
+   [
+    "1 pour 2",
+    "environ -6 °C"
+   ],
+   [
+    "1 pour 1",
+    "environ -10 °C"
+   ],
+   [
+    "pur",
+    "-40 °C"
+   ]
+  ],
+  "notes": "Valeurs du vendeur pour un produit précis : lisez le tableau du vôtre. Ne se boit pas, à rincer avant usage. Jamais d'antigel de moteur.",
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/produits-traitement-d-eau-et-entretien-reservoir/antigel-alimentaire-elsan-4l-pour-reservoirs-d-eau-5030.html",
+    "titre": "Antigel alimentaire 4 l : dosage",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/hygiene-sanitaer/wasseranlage-im-camper-vor-frost-schuetzen/",
+    "titre": "Protéger le circuit d'eau du gel",
+    "langue": "de"
+   }
+  ]
+ },
+ {
+  "id": "eau-niveaux-hiver",
+  "titre": "Que veut dire « équipé pour l'hiver » ?",
+  "colonnes": [
+   "Mention (norme EN 1646-1)",
+   "Prévu pour dehors"
+  ],
+  "lignes": [
+   [
+    "Niveau 2, « adapté à l'hiver »",
+    "environ 0 °C"
+   ],
+   [
+    "Niveau 3, « résistant à l'hiver »",
+    "jusqu'à environ -15 °C"
+   ]
+  ],
+  "notes": "Le niveau est écrit dans la notice du véhicule. Même au niveau 3, le chauffage doit rester allumé.",
+  "sources": [
+   {
+    "url": "https://camperstyle.de/wintercamping-bei-frost-so-bleibt-deine-wasseranlage-heil-424090/",
+    "titre": "Camping d'hiver : garder son circuit d'eau intact",
+    "langue": "de"
+   }
+  ]
+ },
+ {
+  "id": "eau-pompes",
+  "titre": "Pompes à eau : comparaison",
+  "colonnes": [
+   "Type",
+   "Pression",
+   "Débit",
+   "Courant",
+   "Prix relevé"
+  ],
+  "lignes": [
+   [
+    "Immergée",
+    "0,5 à 1,5 bar",
+    "10 à 14 l par minute",
+    "selon le modèle",
+    "11 à 60 €"
+   ],
+   [
+    "À membrane, 10 l par minute",
+    "1,5 à 3 bars",
+    "7 à 10 l par minute",
+    "3 à 6 A",
+    "environ 90 €"
+   ],
+   [
+    "À membrane, 13 l par minute",
+    "1,5 à 3 bars",
+    "13 l par minute",
+    "3 à 6 A",
+    "environ 130 €"
+   ]
+  ],
+  "notes": "Au-delà d'environ 2,8 bars, les raccords souffrent. Vase d'expansion : utile seulement avec une pompe à membrane.",
+  "sources": [
+   {
+    "url": "https://www.mon-camping-car.com/categorie-pompes-a-eau-1.html",
+    "titre": "Pompes à eau : guide et prix",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/pompe-immergee-camping-car-et-van/547-comet-pompe-immergee-elegant.html",
+    "titre": "Pompe immergée 10 l/min",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/eau-van-reservoir-pompe-filtration/",
+    "titre": "Eau en van : réservoir, pompe, filtration",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "eau-chauffe-eau",
+  "titre": "Chauffer l'eau : temps et énergie",
+  "colonnes": [
+   "Moyen",
+   "Contenance",
+   "Temps",
+   "Courant ou énergie",
+   "Prix relevé"
+  ],
+  "lignes": [
+   [
+    "Électrique 12 V, 200 W",
+    "10 l",
+    "environ 3 heures",
+    "16,6 A, soit environ 50 Ah par chauffe",
+    "environ 280 €"
+   ],
+   [
+    "Électrique 230 V, 500 à 1 500 W",
+    "6 l",
+    "15 à 20 minutes",
+    "borne électrique",
+    "environ 280 € en 10 l"
+   ],
+   [
+    "Échangeur sur le moteur avec résistance 230 V",
+    "15 l",
+    "en roulant",
+    "chaleur du moteur",
+    "environ 630 €"
+   ],
+   [
+    "Gaz",
+    "10 à 14 l",
+    "selon la notice",
+    "gaz et un peu de 12 V",
+    "sur devis"
+   ],
+   [
+    "Douche solaire",
+    "20 l",
+    "quelques heures de soleil",
+    "aucune",
+    "7 à 10 €"
+   ]
+  ],
+  "notes": "Pose par un professionnel pour le gaz, le 230 V et le circuit du moteur.",
+  "sources": [
+   {
+    "url": "https://www.h2r-equipements.com/content/27-choisir-son-chauffe-eau-de-camping-car",
+    "titre": "Choisir son chauffe-eau de camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-chauffe-eau-12v-230v-1.html",
+    "titre": "Chauffe-eau 12 V et 230 V : guide et prix",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/chauffages-chauffe-eau/chauffe-eau-chauffage/chauffe-eau-electrique-carbest-cozywater-10l-12-230v-12938.html",
+    "titre": "Chauffe-eau électrique 10 l 12 V / 230 V",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/20397-elgena-nautic-therm-type-me-15-l-230v-660-w.html",
+    "titre": "Chauffe-eau 15 l avec échangeur moteur et résistance 230 V",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/douche-solaire-camping-20-litres-trigano.html",
+    "titre": "Douche solaire 20 litres",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "eau-poids",
+  "titre": "Poids de l'eau",
+  "colonnes": [
+   "Contenu",
+   "Poids"
+  ],
+  "lignes": [
+   [
+    "1 litre d'eau",
+    "1 kg"
+   ],
+   [
+    "Jerrican de 10 l",
+    "10 kg"
+   ],
+   [
+    "Réservoir de 100 l",
+    "100 kg"
+   ],
+   [
+    "Cassette pleine",
+    "environ 20 kg et plus"
+   ],
+   [
+    "Réservoir de 73 l avec broyeur",
+    "73 kg"
+   ]
+  ],
+  "notes": "À compter dans le poids total du véhicule, eaux grises comprises.",
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/economiser-du-poids-camping-car.php",
+    "titre": "Charger son camping-car et minimiser le poids (TCS)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/eau-van-reservoir-pompe-filtration/",
+    "titre": "Eau en van : réservoir, pompe, filtration",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/systeme-broyeur-popochino-pour-wc-c250-c260-reservoir-73l-thetford.html",
+    "titre": "Système broyeur avec réservoir de 73 l",
+    "langue": "fr"
+   }
+  ]
+ }
+]

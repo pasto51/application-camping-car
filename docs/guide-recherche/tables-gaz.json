@@ -1,0 +1,1103 @@
+[
+ {
+  "id": "conso-gaz-appareils",
+  "titre": "Combien de gaz brûle chaque appareil",
+  "colonnes": [
+   "Appareil",
+   "Grammes par heure",
+   "Ce que cela donne en vrai"
+  ],
+  "lignes": [
+   [
+    "Chauffage à air pulsé, petit modèle (4 kW)",
+    "160 à 335",
+    "Marche 20 à 40 % du temps à l’automne, 50 à 70 % quand il gèle"
+   ],
+   [
+    "Chauffage à air pulsé, grand modèle (6 kW)",
+    "160 à 480",
+    "Même remarque : il ne tourne pas tout le temps"
+   ],
+   [
+    "Chauffage à eau chaude (type Alde)",
+    "245 à 405",
+    "Selon la puissance choisie"
+   ],
+   [
+    "Chauffe-eau de 10 litres",
+    "120",
+    "Environ 62 g pour une chauffe de 31 minutes"
+   ],
+   [
+    "Frigo à absorption (90 à 180 litres)",
+    "14 à 23",
+    "270 à 520 g par jour selon la taille et la chaleur"
+   ],
+   [
+    "Grand feu de la plaque",
+    "jusqu’à 160",
+    "Une heure par jour : environ 160 g"
+   ],
+   [
+    "Petit feu de la plaque",
+    "24 à 70",
+    "Mijoter coûte peu"
+   ],
+   [
+    "Four à gaz",
+    "73 à 150",
+    "Une heure de cuisson : environ 100 g"
+   ],
+   [
+    "Gril du four",
+    "95 à 250",
+    "Dix minutes : 15 à 40 g"
+   ],
+   [
+    "Barbecue ou plancha à gaz",
+    "120 à 380",
+    "120 g pour un petit modèle de 1,8 kW, jusqu’à 380 g pour un grand"
+   ]
+  ],
+  "notes": "Un kilo de gaz contient environ 12,9 kWh d’énergie. Valeurs relevées dans deux essais allemands et des fiches de fabricants : votre appareil peut être un peu différent (regardez son étiquette).",
+  "sources": [
+   {
+    "url": "https://camperstyle.de/11-kg-gasflasche-im-wohnmobil-wie-lange-reicht-sie-wirklich-mit-kostenlosem-verbrauchsrechner-423990/",
+    "titre": "CamperStyle : combien de temps dure une bouteille de 11 kg",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/gasverbrauch-im-reisemobil/",
+    "titre": "promobil : la consommation de gaz en camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/camping-stores/cuisson-exterieur/gamme-cadac/barbecue-cadac-safari-chef-30-lp-12518.html",
+    "titre": "Barbecue à gaz portable 30 mbar (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/vergleich-absorberkuehlschrank-oder-kompressorkuehlschrank-wohnwagen/",
+    "titre": "promobil : absorption contre compresseur, mesures",
+    "langue": "de"
+   }
+  ]
+ },
+ {
+  "id": "conso-gaz-saison",
+  "titre": "Combien de gaz par jour selon la saison",
+  "colonnes": [
+   "Situation",
+   "Grammes par jour",
+   "Ce qui consomme"
+  ],
+  "lignes": [
+   [
+    "Cuisine seule",
+    "environ 100 à 160",
+    "Une heure de feu en tout"
+   ],
+   [
+    "Frigo seul au gaz",
+    "270 à 520",
+    "Plus il fait chaud, plus il consomme"
+   ],
+   [
+    "Été : frigo, cuisine, un peu d’eau chaude",
+    "environ 410",
+    "Le frigo surtout"
+   ],
+   [
+    "Automne ou printemps, avec chauffage le soir",
+    "environ 1 700",
+    "Le chauffage prend le dessus"
+   ],
+   [
+    "Hiver, température moyenne sous 0 °C",
+    "environ 3 100",
+    "Le chauffage : plus des trois quarts"
+   ],
+   [
+    "Grand froid (−5 °C), véhicule peu isolé, chauffage à fond",
+    "jusqu’à 6 400",
+    "Le pire cas calculé"
+   ]
+  ],
+  "notes": "Pour préparer un séjour au ski : comptez 3 kg par jour, puis notez votre vraie consommation. Trois semaines d’hiver demandent environ 65 kg de gaz selon l’essai de promobil.",
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/gasverbrauch-im-reisemobil/",
+    "titre": "promobil : la consommation de gaz en camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://camperstyle.de/11-kg-gasflasche-im-wohnmobil-wie-lange-reicht-sie-wirklich-mit-kostenlosem-verbrauchsrechner-423990/",
+    "titre": "CamperStyle : combien de temps dure une bouteille de 11 kg",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/vergleich-absorberkuehlschrank-oder-kompressorkuehlschrank-wohnwagen/",
+    "titre": "promobil : absorption contre compresseur, mesures",
+    "langue": "de"
+   }
+  ]
+ },
+ {
+  "id": "duree-bouteille",
+  "titre": "Combien de jours dure une bouteille de gaz",
+  "colonnes": [
+   "Usage par jour",
+   "Bouteille de 5 kg",
+   "Bouteille de 6 kg",
+   "Bouteille de 11 kg",
+   "Bouteille de 13 kg"
+  ],
+  "lignes": [
+   [
+    "Cuisine seule (une heure de grand feu par jour, 0,16 kg)",
+    "31",
+    "38",
+    "69",
+    "81"
+   ],
+   [
+    "Frigo seul au gaz (0,3 kg)",
+    "17",
+    "20",
+    "37",
+    "43"
+   ],
+   [
+    "Été : frigo, cuisine, eau chaude (0,41 kg)",
+    "12",
+    "15",
+    "27",
+    "32"
+   ],
+   [
+    "Automne ou printemps avec chauffage (1,7 kg)",
+    "2,9",
+    "3,5",
+    "6,5",
+    "7,6"
+   ],
+   [
+    "Hiver sous 0 °C (3,1 kg)",
+    "1,6",
+    "1,9",
+    "3,5",
+    "4,2"
+   ],
+   [
+    "Grand froid, le pire cas (6,4 kg)",
+    "0,8",
+    "0,9",
+    "1,7",
+    "2,0"
+   ]
+  ],
+  "notes": "Nombre de jours, calculé en divisant le poids de gaz par la consommation par jour du tableau précédent. Le Touring Club Suisse donne des ordres de grandeur proches : une 11 kg tous les 2 à 3 jours l’hiver, 2 à 4 semaines l’été avec le frigo. Le butane peut s’arrêter avant d’être vide quand il fait froid.",
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/gasverbrauch-im-reisemobil/",
+    "titre": "promobil : la consommation de gaz en camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://camperstyle.de/11-kg-gasflasche-im-wohnmobil-wie-lange-reicht-sie-wirklich-mit-kostenlosem-verbrauchsrechner-423990/",
+    "titre": "CamperStyle : combien de temps dure une bouteille de 11 kg",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/camping-autonome.php",
+    "titre": "TCS : camping autonome",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/chauffer-son-camping-car.php",
+    "titre": "TCS : chauffer son camping-car",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "butane-propane",
+  "titre": "Butane ou propane : la différence",
+  "colonnes": [
+   "Question",
+   "Butane",
+   "Propane"
+  ],
+  "lignes": [
+   [
+    "En dessous de quelle température il ne sort plus de gaz",
+    "vers 0 °C (−0,5 °C)",
+    "vers −42 °C"
+   ],
+   [
+    "Où va la bouteille",
+    "Permise dans le logement si elle fait moins de 16 kg",
+    "Dehors dès que la bouteille dépasse 3 kg"
+   ],
+   [
+    "Quand le prendre en camping-car",
+    "L’été, ou dans les pays où l’on ne trouve que lui",
+    "Toute l’année, obligatoire dès qu’il gèle"
+   ],
+   [
+    "Pression dans la bouteille à 10 °C",
+    "environ 0,5 bar",
+    "environ 5,4 bars"
+   ],
+   [
+    "Pression dans la bouteille à 32 °C",
+    "environ 2,1 bars",
+    "environ 10,3 bars"
+   ],
+   [
+    "Sortie du détendeur",
+    "30 mbar sur les installations récentes",
+    "30 mbar sur les installations récentes"
+   ],
+   [
+    "Énergie dans un kilo",
+    "environ 12,9 kWh, presque pareil",
+    "environ 12,9 kWh"
+   ]
+  ],
+  "notes": "Un détendeur de camping-car à 30 mbar accepte les deux gaz ainsi que le GPL. Vérifiez la pression écrite sur la plaque de vos appareils : elle doit être la même que celle du détendeur.",
+  "sources": [
+   {
+    "url": "https://engineeringtoolbox.com/propane-butane-mix-d_1043.html",
+    "titre": "Engineering ToolBox : pression du propane, du butane et des mélanges",
+    "langue": "en"
+   },
+   {
+    "url": "https://camperstyle.de/11-kg-gasflasche-im-wohnmobil-wie-lange-reicht-sie-wirklich-mit-kostenlosem-verbrauchsrechner-423990/",
+    "titre": "CamperStyle : combien de temps dure une bouteille de 11 kg",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.generali.fr/actu/bouteille-gaz-interdit-maison/",
+    "titre": "Generali : stocker une bouteille de gaz à la maison (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://helpcenter.hymer.com/hc/fr-be/article_attachments/26537866619549",
+    "titre": "Mode d’emploi d’un camping-car Hymer (2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/f-19738-notice_technique.pdf",
+    "titre": "Notice du détendeur à capteur de choc MonoControl CS (Truma)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.laplanetedecaro.com/gaz-camping-car-changement-de-pays/",
+    "titre": "La planète de Caro : le gaz quand on change de pays (récit de voyage)",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "pression-temperature",
+  "titre": "Pression du gaz dans la bouteille selon la température",
+  "colonnes": [
+   "Température",
+   "Propane pur",
+   "70 % propane, 30 % butane",
+   "50 / 50",
+   "30 % propane, 70 % butane",
+   "Butane pur"
+  ],
+  "lignes": [
+   [
+    "−42 °C",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "−18 °C",
+    "1,7",
+    "1,0",
+    "0,5",
+    "0,2",
+    "0"
+   ],
+   [
+    "−12 °C",
+    "2,3",
+    "1,4",
+    "0,9",
+    "0,4",
+    "0"
+   ],
+   [
+    "−7 °C",
+    "2,9",
+    "1,9",
+    "1,2",
+    "0,7",
+    "0"
+   ],
+   [
+    "−1 °C",
+    "3,7",
+    "2,5",
+    "1,7",
+    "1,1",
+    "0"
+   ],
+   [
+    "4 °C",
+    "4,5",
+    "3,2",
+    "2,2",
+    "1,5",
+    "0,2"
+   ],
+   [
+    "10 °C",
+    "5,4",
+    "3,9",
+    "2,8",
+    "2,0",
+    "0,5"
+   ],
+   [
+    "16 °C",
+    "6,4",
+    "4,7",
+    "3,5",
+    "2,5",
+    "0,8"
+   ],
+   [
+    "21 °C",
+    "7,6",
+    "5,7",
+    "4,2",
+    "3,1",
+    "1,2"
+   ],
+   [
+    "32 °C",
+    "10,3",
+    "7,9",
+    "6,1",
+    "4,6",
+    "2,1"
+   ],
+   [
+    "43 °C",
+    "14,1",
+    "10,9",
+    "8,4",
+    "6,4",
+    "3,2"
+   ]
+  ],
+  "notes": "Pression en bars au-dessus de l’air ambiant. À 0, plus rien ne sort. C’est la température du gaz qui compte, pas celle de l’air : une bouteille qui débite beaucoup se refroidit toute seule. Dans un mélange, le propane part en premier : le fond de bouteille devient presque du butane.",
+  "sources": [
+   {
+    "url": "https://engineeringtoolbox.com/propane-butane-mix-d_1043.html",
+    "titre": "Engineering ToolBox : pression du propane, du butane et des mélanges",
+    "langue": "en"
+   }
+  ]
+ },
+ {
+  "id": "bouteilles-poids",
+  "titre": "Les bouteilles françaises : poids, taille, usage",
+  "colonnes": [
+   "Bouteille",
+   "Poids pleine",
+   "Pour qui",
+   "À savoir"
+  ],
+  "lignes": [
+   [
+    "13 kg acier (butane ou propane)",
+    "environ 25 kg",
+    "Hiver, longs séjours, coffre à deux bouteilles",
+    "La plus répandue et la moins chère au kilo"
+   ],
+   [
+    "10 kg composite (matière légère)",
+    "environ 15 kg",
+    "Ceux qui veulent porter moins",
+    "Souvent en butane seulement ; donne moins bien par grand froid"
+   ],
+   [
+    "5 à 6 kg « cube »",
+    "environ 13 kg",
+    "Fourgons et petits coffres (environ 31 cm)",
+    "Gaz plus cher au kilo"
+   ],
+   [
+    "1,8 et 2,75 kg bleues",
+    "selon modèle",
+    "Cuisine seulement, petits fourgons",
+    "S’échangent dans une bonne partie de l’Europe de l’Ouest ; raccord à part ; très chères au kilo"
+   ]
+  ],
+  "notes": "Mesurez la hauteur et la largeur du coffre avant d’acheter. Une bouteille voyage et se range toujours debout.",
+  "sources": [
+   {
+    "url": "https://vancore.fr/blog/conseils/quel-gaz-utiliser-en-van-amenage",
+    "titre": "VanCore : quel gaz utiliser",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/28572-la-bouteille-elfi-5-kg-dantargaz-fait-peau-neuve/",
+    "titre": "Camping-car.com : petite bouteille de 5 kg",
+    "langue": "fr"
+   },
+   {
+    "url": "https://vanlife-info.fr/destinations/carte-europe-gaz-adaptateurs/",
+    "titre": "Vanlife-info : bouteilles et raccords pays par pays",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "prix-gaz-france",
+  "titre": "Prix du gaz en France (décembre 2026)",
+  "colonnes": [
+   "Gaz",
+   "Consigne, une seule fois",
+   "Recharge",
+   "Prix au kilo"
+  ],
+  "lignes": [
+   [
+    "Butane 6 kg",
+    "selon la marque",
+    "23,90 €",
+    "environ 4 €"
+   ],
+   [
+    "Propane 5,1 kg",
+    "selon la marque",
+    "24,90 €",
+    "environ 4,90 €"
+   ],
+   [
+    "Butane 10 kg, bouteille légère",
+    "selon la marque",
+    "34,90 €",
+    "environ 3,50 €"
+   ],
+   [
+    "Butane 13 kg",
+    "environ 35 €",
+    "41,90 €",
+    "environ 3,20 €"
+   ],
+   [
+    "Propane 13 kg",
+    "35 €",
+    "42,90 €",
+    "3,30 €"
+   ],
+   [
+    "Bouteille bleue 2,75 kg",
+    "non consignée : elle s’achète",
+    "24,90 €",
+    "environ 9 €"
+   ],
+   [
+    "GPL à la pompe (13 kg, soit environ 25 litres)",
+    "prix du matériel",
+    "environ 27 € à 1,07 € le litre",
+    "environ 2,10 €"
+   ]
+  ],
+  "notes": "Prix lus le 24 décembre 2026 sur les sites de deux magasins de bricolage : ils changent d’un magasin à l’autre, comparez avant d’acheter. Le prix du GPL allait de 0,93 à 1,41 € le litre selon la station.",
+  "sources": [
+   {
+    "url": "https://www.bricodepot.fr/p/3138520061687/recharge-de-butane-type-907",
+    "titre": "Prix de la recharge bleue de 2,75 kg en magasin",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.letribunaldunet.fr/argent/consigne-bouteille-gaz-remboursement-bulletin.html",
+    "titre": "Le Tribunal du Net : remboursement de la consigne",
+    "langue": "fr"
+   },
+   {
+    "url": "https://leprixducarburant.com/gpl/",
+    "titre": "Prix moyen du GPL en France au 24 décembre 2026",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "raccords-bouteilles-pays",
+  "titre": "Quel raccord pour les bouteilles de chaque pays",
+  "colonnes": [
+   "Pays",
+   "Raccord ou bouteille",
+   "Ce qu’il vous faut"
+  ],
+  "lignes": [
+   [
+    "France",
+    "Propane à visser (pas à gauche) ; butane à visser ou à clipser",
+    "Votre équipement d’origine"
+   ],
+   [
+    "Allemagne, Autriche",
+    "À visser, pas à gauche (type allemand)",
+    "Raccord « allemand » du kit européen"
+   ],
+   [
+    "Belgique, Pays-Bas, Danemark, Croatie, Tchéquie, Slovénie, Slovaquie, Hongrie, Pologne",
+    "À visser, type allemand ou anglais selon la bouteille",
+    "Kit européen complet, puis comparer avec la bouteille"
+   ],
+   [
+    "Espagne",
+    "Bouteille à valve, à clipser (35 mm)",
+    "Adaptateur à clipser « sortie libre », acheté sur place"
+   ],
+   [
+    "Portugal",
+    "À clipser pour la plupart, à visser pour certaines marques",
+    "Adaptateur à clipser « sortie libre », à comparer avec la bouteille"
+   ],
+   [
+    "Italie, Grèce, Malte, Turquie",
+    "Type italien",
+    "Raccord « italien » du kit européen"
+   ],
+   [
+    "Suisse",
+    "Raccord particulier ; pas d’échange avec l’étranger",
+    "Raccord du kit complet et bouteille locale"
+   ],
+   [
+    "Royaume-Uni, Irlande",
+    "Propane à visser ; butane à clipser (21 mm)",
+    "Raccord « anglais » pour le propane"
+   ],
+   [
+    "Norvège, Suède, Finlande",
+    "À visser ou bouteilles composites à clipser selon la marque",
+    "Raccord des pays du Nord et location de bouteille sur place"
+   ],
+   [
+    "Maroc",
+    "Butane 3, 6 ou 12 kg ; selon les sources, robinet marocain ou raccord proche du français",
+    "Bouteille achetée sur place ; essayez votre raccord avant de payer, sinon détendeur marocain"
+   ]
+  ],
+  "notes": "Les vendeurs de raccords ne donnent pas tous les mêmes listes : faites comparer votre raccord à la bouteille AVANT de payer la consigne. Un raccord ne sert qu’à prendre le gaz d’une bouteille, jamais à la remplir. Aucune bouteille consignée française ne s’échange à l’étranger, sauf les petites bleues.",
+  "sources": [
+   {
+    "url": "https://vanlife-info.fr/destinations/carte-europe-gaz-adaptateurs/",
+    "titre": "Vanlife-info : bouteilles et raccords pays par pays",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/les-differents-adaptateurs-gaz-electricite-par-pays-europeens",
+    "titre": "Wikicampers : les adaptateurs gaz et électricité par pays",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/raccords-internationaux-p322-pour-touriste-francais-clesse.html",
+    "titre": "Jeu de raccords de bouteilles pour touriste français (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/equipements-gaz/raccord-gaz/lot-de-3-raccords-gaz-internationaux-2013.html",
+    "titre": "Lot de 3 raccords gaz internationaux (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://mon-camping-car.com/raccord-gaz-pour-bouteille-anglaise-finlande-islande-norvege.html",
+    "titre": "Raccord pour bouteilles du Royaume-Uni et des pays du Nord (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.campingcarportugal.com/forum/viewtopic.php?f=12&t=9656",
+    "titre": "Forum CampingCar Portugal : adaptateur ou détendeur ?",
+    "langue": "pt"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/le-gaz-en-espagne-et-au-portugal/259438",
+    "titre": "Forum Routard : le gaz en Espagne et au Portugal",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/reisen/reiseberichte/unsere-wohnmobil-tour-in-marokko-route-tipps-erfahrungen-teil-iii-2/",
+    "titre": "Fritz Berger : récit de voyage au Maroc, conseil gaz",
+    "langue": "de"
+   }
+  ]
+ },
+ {
+  "id": "embouts-gpl-pays",
+  "titre": "Quel embout pour la pompe GPL dans chaque pays",
+  "colonnes": [
+   "Embout",
+   "Pays",
+   "À savoir"
+  ],
+  "lignes": [
+   [
+    "Dish (coupelle)",
+    "France, Italie, Autriche, Pologne, Tchéquie, Hongrie, Grèce, Croatie, Slovénie, Slovaquie, Roumanie, Bulgarie, Danemark, Suède, Estonie, Lettonie, Lituanie, Turquie",
+    "L’embout français : rien à ajouter si votre prise est française"
+   ],
+   [
+    "ACME (à visser)",
+    "Allemagne, Belgique, Luxembourg, Irlande, Suisse",
+    "En Suisse on trouve aussi le Dish"
+   ],
+   [
+    "Baïonnette",
+    "Pays-Bas, Royaume-Uni, Norvège, parfois Espagne",
+    "Se pousse et se tourne d’un quart"
+   ],
+   [
+    "Euronozzle",
+    "Espagne, et de plus en plus Portugal",
+    "Pistolet plus fin ; pour le Portugal les sources se contredisent (Dish ou Euronozzle)"
+   ]
+  ],
+  "notes": "Le plus simple : garder les quatre embouts à bord (jeu complet vers 45 à 50 €). Vérifiez aussi le diamètre du pas de vis de votre prise de remplissage (de M10 à M22).",
+  "sources": [
+   {
+    "url": "https://womoo.de/ratgeber/lpg-adapter-in-europa/",
+    "titre": "womoo : quel embout GPL dans quel pays",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.wohnwagenratgeber.de/gas-adapter-europa-laender-uebersicht",
+    "titre": "Wohnwagenratgeber : adaptateurs gaz par pays",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/gasversorgung-im-ausland-diese-promobil-tipps-helfen-in-europa-und-marokko/",
+    "titre": "promobil : s’approvisionner en gaz à l’étranger",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.laplanetedecaro.com/gaz-camping-car-changement-de-pays/",
+    "titre": "La planète de Caro : le gaz quand on change de pays (récit de voyage)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.obelink.fr/drehmeister-kit-d-adaptateurs-gpl-europe-781835.html",
+    "titre": "Jeu de 4 embouts GPL pour l’Europe (magasin de camping)",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "melange-gpl",
+  "titre": "Ce qu’il y a dans le GPL selon le pays et la saison",
+  "colonnes": [
+   "Pays",
+   "Été",
+   "Hiver"
+  ],
+  "lignes": [
+   [
+    "France",
+    "environ 40 % de propane",
+    "environ 60 % de propane"
+   ],
+   [
+    "Allemagne",
+    "environ 40 % de propane",
+    "60 à 95 % de propane"
+   ]
+  ],
+  "notes": "Le reste est surtout du butane, qui ne sort plus vers 0 °C. Avant la montagne ou le Nord, faites baisser votre réservoir puis refaites le plein dans la région froide. Nous n’avons pas trouvé de chiffre officiel pour l’Espagne et l’Italie.",
+  "sources": [
+   {
+    "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6093.pdf",
+    "titre": "INRS ED 6093 : véhicules fonctionnant au GPL",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/11-kg-gasflasche-im-wohnmobil-wie-lange-reicht-sie-wirklich-mit-kostenlosem-verbrauchsrechner-423990/",
+    "titre": "CamperStyle : combien de temps dure une bouteille de 11 kg",
+    "langue": "de"
+   }
+  ]
+ },
+ {
+  "id": "limites-transport-gaz",
+  "titre": "Combien de gaz a-t-on le droit d’emporter",
+  "colonnes": [
+   "Où",
+   "Limite",
+   "Règle"
+  ],
+  "lignes": [
+   [
+    "Ferry au départ ou à l’arrivée d’un port français",
+    "3 bouteilles, 47 kg en tout",
+    "Fermées ; frigo au gaz éteint ; garage fermé pendant la traversée"
+   ],
+   [
+    "Tunnel sous la Manche",
+    "47 kg pour une seule bouteille, 50 kg en tout si plusieurs",
+    "À déclarer ; bouteilles vides comptées comme pleines ; appareils éteints"
+   ],
+   [
+    "Tunnel sous la Manche, réservoir fixe pour la cellule",
+    "47 kg (un réservoir) ou 50 kg (plusieurs), rempli à 80 % au plus",
+    "À déclarer"
+   ],
+   [
+    "Tunnel sous la Manche, moteur au GPL",
+    "interdit",
+    "Le véhicule est refusé"
+   ],
+   [
+    "Chez vous, dans la maison",
+    "Butane : bouteilles de moins de 16 kg",
+    "Jamais en cave ni en sous-sol, toujours debout"
+   ],
+   [
+    "Chez vous, propane",
+    "Dehors si la bouteille dépasse 3 kg",
+    "À l’ombre, debout, à l’air libre"
+   ]
+  ],
+  "notes": "Chaque compagnie de bateau peut ajouter ses règles : lisez-les à la réservation.",
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/tourisme/balades-et-voyages/21365-ferries-bouteilles-de-gaz-et-camping-cars-la-loi-a-tranche/",
+    "titre": "Camping-car.com : ferries, bouteilles de gaz, la loi a tranché",
+    "langue": "fr"
+   },
+   {
+    "url": "https://fr.netferry.com/blog/comment-prendre-le-ferry-en-camping-car-ou-a-moto",
+    "titre": "Netferry : prendre le ferry en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.leshuttle.com/fr-fr/legales/transport-de-marchandises-dangereuses",
+    "titre": "LeShuttle : transport de marchandises dangereuses",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.leshuttle.com/fr-fr/support/articles/gaz-utilise-pour-les-services-domestiques-7666882261521",
+    "titre": "LeShuttle : gaz utilisé pour les services domestiques",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.leshuttle.com/fr-fr/voyager-avec-nous/voyager-avec-differents-vehicules/camping-cars-et-attelages",
+    "titre": "LeShuttle : camping-cars et attelages",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.generali.fr/actu/bouteille-gaz-interdit-maison/",
+    "titre": "Generali : stocker une bouteille de gaz à la maison (2026)",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "cuisson-electrique",
+  "titre": "Cuisiner à l’électricité : ce que cela prend",
+  "colonnes": [
+   "Appareil",
+   "Puissance",
+   "Pour un repas",
+   "Pris dans une batterie 12 V"
+  ],
+  "lignes": [
+   [
+    "Induction, un feu",
+    "1 000 à 1 500 W",
+    "500 à 750 Wh (30 minutes)",
+    "45 à 65 Ah"
+   ],
+   [
+    "Airfryer de 2 à 3 litres",
+    "800 à 1 400 W",
+    "environ 500 Wh (20 minutes à 1 500 W)",
+    "environ 45 Ah"
+   ],
+   [
+    "Mini-four de 1 200 W",
+    "1 200 W",
+    "environ 680 Wh pour un gâteau",
+    "environ 60 Ah"
+   ],
+   [
+    "Cafetière filtre",
+    "environ 800 W",
+    "environ 110 Wh (8 minutes)",
+    "environ 10 Ah"
+   ],
+   [
+    "Borne de camping 6 A",
+    "1 400 W au total",
+    "Un seul appareil de cuisson à la fois",
+    "0 (branché)"
+   ],
+   [
+    "Borne de camping 10 A",
+    "2 300 W au total",
+    "Une plaque à 2 000 W et presque rien d’autre",
+    "0 (branché)"
+   ]
+  ],
+  "notes": "Calcul : wattheures divisés par 12,8 volts puis par 0,9 (perte du convertisseur). Une plaque à 2 300 W demande environ 200 ampères à la batterie : il faut du lithium, un gros convertisseur « pur sinus », des câbles prévus pour, et un booster pour recharger. La durée de 8 minutes de la cafetière est une estimation.",
+  "sources": [
+   {
+    "url": "https://www.h2r-equipements.com/1898-plaque-de-cuisson-induction-camping-car-van",
+    "titre": "Plaques à induction pour camping-car (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.ankersolix.com/fr/blogs/station-electrique-portable/consommation-electrique-airfryer",
+    "titre": "Consommation électrique d’un airfryer",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/mini-four-et-batterie-lithium/325792",
+    "titre": "Forum Routard : mini-four et batterie lithium",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/gas-oder-strom-im-wohnmobil-was-spart-mehr-geld-und-schont-die-umwelt/",
+    "titre": "promobil : gaz ou électricité en camping-car",
+    "langue": "de"
+   }
+  ]
+ },
+ {
+  "id": "conso-frigos",
+  "titre": "Combien consomme un frigo de camping-car",
+  "colonnes": [
+   "Frigo",
+   "Électricité par 24 h",
+   "En 12 V, par jour",
+   "Gaz par 24 h"
+  ],
+  "lignes": [
+   [
+    "Absorption 71 litres",
+    "2,6 kWh",
+    "trop pour une batterie",
+    "270 g"
+   ],
+   [
+    "Absorption 78 litres",
+    "2,9 kWh",
+    "trop pour une batterie",
+    "300 g"
+   ],
+   [
+    "Absorption 135 litres",
+    "4,5 kWh",
+    "trop pour une batterie",
+    "468 g"
+   ],
+   [
+    "Absorption 160 litres, à 25 °C",
+    "4,2 kWh",
+    "trop pour une batterie",
+    "420 g"
+   ],
+   [
+    "Absorption, mesuré à 32 °C",
+    "5,7 kWh",
+    "trop pour une batterie",
+    "520 g"
+   ],
+   [
+    "Compresseur 90 litres",
+    "0,36 kWh",
+    "environ 30 Ah",
+    "aucun"
+   ],
+   [
+    "Compresseur 119 litres",
+    "0,45 kWh",
+    "environ 38 Ah",
+    "aucun"
+   ],
+   [
+    "Compresseur 138 litres",
+    "0,50 kWh",
+    "environ 42 Ah",
+    "aucun"
+   ],
+   [
+    "Compresseur 174 litres",
+    "0,56 kWh",
+    "environ 47 Ah",
+    "aucun"
+   ],
+   [
+    "Compresseur, mesuré à 32 °C",
+    "1,35 kWh",
+    "environ 110 Ah",
+    "aucun"
+   ]
+  ],
+  "notes": "Chiffres des fabricants (vers 25 °C) sauf les deux lignes « mesuré à 32 °C », tirées d’un essai. En pleine chaleur, un frigo à compresseur peut donc demander deux à trois fois plus que l’étiquette.",
+  "sources": [
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/09/UM_N4000_FR.pdf",
+    "titre": "Notice des réfrigérateurs Thetford N4000",
+    "langue": "fr"
+   },
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2025/05/IM_T2000_EN_693097-0425-V02.pdf",
+    "titre": "Thetford : notice de pose des frigos T2000",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/vergleich-absorberkuehlschrank-oder-kompressorkuehlschrank-wohnwagen/",
+    "titre": "promobil : absorption contre compresseur, mesures",
+    "langue": "de"
+   }
+  ]
+ },
+ {
+  "id": "reglage-frigo",
+  "titre": "Quel réglage de frigo selon la température dehors",
+  "colonnes": [
+   "Dehors",
+   "Frigo à absorption (gaz, 230 V, 12 V)",
+   "Frigo à compresseur"
+  ],
+  "lignes": [
+   [
+    "Moins de 6 à 10 °C",
+    "Caches d’hiver sur les grilles ; congélateur moins froid si l’intérieur passe sous 10 °C",
+    "Réglage bas ; pas de cache nécessaire sauf indication de la notice"
+   ],
+   [
+    "De 15 à 25 °C",
+    "Réglage du milieu",
+    "Réglage du milieu"
+   ],
+   [
+    "De 25 à 32 °C",
+    "Un cran de plus, grilles bien dégagées, côté frigo à l’ombre",
+    "Un cran de plus, aérer autour du compresseur"
+   ],
+   [
+    "Plus de 32 °C",
+    "Réglage fort, ventilateurs derrière la grille, porte ouverte le moins possible",
+    "Réglage fort, surveiller la batterie"
+   ]
+  ],
+  "notes": "Un frigo à absorption sait abaisser la température d’environ 25 °C sous celle du dehors : à 35 °C il peine à descendre sous 8 à 10 °C. Bon repère : 4 °C dans le frigo, contrôlés avec un thermomètre.",
+  "sources": [
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/09/UM_N4000_FR.pdf",
+    "titre": "Notice des réfrigérateurs Thetford N4000",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/absorberkuehlschrank-test-kaelte-dometic/",
+    "titre": "promobil : test d’un frigo à absorption",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.sante.fr/comment-garantir-lhygiene-des-aliments-dans-son-refrigerateur",
+    "titre": "Santé.fr : l’hygiène des aliments au réfrigérateur",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "garder-jeter-coupure",
+  "titre": "Frigo coupé : que garder, que jeter",
+  "colonnes": [
+   "Aliment",
+   "Moins de 4 heures, porte fermée",
+   "Plus longtemps, ou au-dessus de 4 °C"
+  ],
+  "lignes": [
+   [
+    "Viande, poisson, volaille, charcuterie",
+    "À garder",
+    "À jeter"
+   ],
+   [
+    "Lait, crème, fromage mou",
+    "À garder",
+    "À jeter"
+   ],
+   [
+    "Restes, riz et pâtes cuits, plats préparés, sauces",
+    "À garder",
+    "À jeter"
+   ],
+   [
+    "Fromage dur, beurre, margarine",
+    "À garder",
+    "À garder"
+   ],
+   [
+    "Condiments, confiture, olives",
+    "À garder",
+    "À garder"
+   ],
+   [
+    "Fruits et légumes entiers",
+    "À garder",
+    "À garder"
+   ],
+   [
+    "Congélateur plein, porte fermée",
+    "À garder",
+    "Tient environ 48 heures"
+   ],
+   [
+    "Congélateur à moitié plein",
+    "À garder",
+    "Tient environ 24 heures"
+   ],
+   [
+    "Petit compartiment congélateur du frigo",
+    "À vérifier",
+    "Dégèle souvent en quelques heures"
+   ]
+  ],
+  "notes": "Un frigo fermé et bien froid tient 4 à 6 heures. Dans le doute, jetez : l’odeur ne suffit pas à juger. Un aliment frais ne reste pas plus de 2 heures hors du froid. Recongelez seulement ce qui a encore le cœur dur.",
+  "sources": [
+   {
+    "url": "https://www.quebec.ca/en/health/nutrition/food-safety-risk-prevention/food-safety/keep-throw-away-power-outage-flood",
+    "titre": "Gouvernement du Québec : aliments à garder ou à jeter après une coupure",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.energuide.be/fr/energie-chez-soi/installation-electrique/puis-je-encore-manger-le-contenu-de-mon-refrigerateur-et-de-mon-congelateur-apres-une-coupure-de-courant",
+    "titre": "Energuide : frigo et congélateur après une coupure",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.sante.fr/comment-garantir-lhygiene-des-aliments-dans-son-refrigerateur",
+    "titre": "Santé.fr : l’hygiène des aliments au réfrigérateur",
+    "langue": "fr"
+   }
+  ]
+ }
+]

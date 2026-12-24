@@ -1,0 +1,360 @@
+nowater [eau] Plus d'eau au robinet
+taste [eau] L'eau a mauvais goût ou sent mauvais
+evier [eau] Mon évier sent mauvais
+greydrain [eau] Mes eaux grises ne s'évacuent plus
+no12v [elec] Plus de courant dans la cellule (12 V) : panneau éteint, lumières qui faiblissent, un appareil ou une prise qui ne marche plus
+batdrain [elec] Ma batterie cellule se décharge très vite
+nocharge [elec] Ma batterie cellule ne se recharge pas
+no230 [elec] Plus de 230 V quand je suis branché
+burn [elec] Odeur de brûlé, fil qui chauffe, fumée
+gasodor [gaz] Je sens une odeur de gaz
+plaque [gaz] Ma plaque de cuisson ne s'allume plus ou s'éteint dès que je lâche
+nogas [gaz] Plus de gaz alors que la bouteille n'est pas vide
+heater [chauf] Mon chauffage ne démarre pas
+nohotwater [chauf] Pas d'eau chaude ou seulement tiède
+ammonia [frigo] Odeur d'ammoniac ou taches jaunes derrière le frigo
+humid [hum] Ça sent le renfermé, j'ai de la condensation
+step [ext] Mon marchepied électrique ne marche plus
+lant [ext] Mon lanterneau ferme mal ou laisse passer de l'eau
+chaud [ext] J'ai chaud, le ventilateur sert-il à quelque chose ?
+tyres [ext] Mes pneus : pression, usure, alerte
+start [ext] Le moteur ne démarre pas
+bedlift [ext] Mon lit de pavillon motorisé est bloqué
+antman [ext] Mon antenne manuelle ne pointe plus (plus d'image)
+dash [ext] Un voyant s'allume au tableau de bord
+gasalarm [gaz] Mon détecteur de gaz sonne
+winter [eau] Première sortie après l'hiver : que vérifier ?
+c_tank_gel [eau] Mon réservoir d'eau ou ma vanne ont gelé
+c_tank_odeur [eau] Mon eau est restée des semaines dans le réservoir (vacances, hivernage) et elle sent mauvais
+c_tank_vidange [eau] La vidange de mon réservoir d'eau ou d'eaux grises est bloquée
+c_tank_niveau [eau] Le niveau d'eau propre de mon véhicule ne s'affiche pas ou est faux
+e_man_nobip [ext] Mon antenne manuelle cherche mais je n'entends aucun bip et je ne vois pas de barre de signal
+e_man_perte [ext] Mon antenne manuelle était réglée puis perd le signal au bout de quelques minutes
+e_man_pointage [ext] Je veux pointer mon antenne satellite manuelle sur le bon satellite
+e_man_skew [ext] Je veux régler l'inclinaison de la tête LNB de mon antenne (skew)
+f_pneus_gonfle [ext] Où gonfler mes pneus de camping-car (jusqu’à 5,5 bars) ?
+g_efoy [elec] J'ai un souci avec ma pile à combustible EFOY
+g_trumad [chauf] J'ai un souci avec mon chauffage Truma Combi Diesel
+g_truma [chauf] J'ai un souci avec mon chauffage Truma (gaz)
+g_web [chauf] J'ai un souci avec mon chauffage diesel (Webasto, Eberspächer)
+h_frigo [frigo] Mon frigo ne fait plus de froid ou ne refroidit plus assez, affiche un code, ou sa flamme ne s’allume pas
+h_wc [wc] Mes toilettes ne marchent plus : chasse d’eau, fuite, odeur, voyant ou indicateur de niveau
+h_pompe [eau] J'ai un souci avec ma pompe à eau
+h_sat [ext] Mon antenne satellite automatique ne marche pas
+h_clim [chauf] Ma climatisation ne marche pas
+h_lith [elec] J'ai un souci avec ma batterie lithium
+h_solaire [elec] Mon panneau solaire charge mal
+h_bat [elec] J'ai une question sur ma batterie cellule AGM ou gel
+h_vae [ext] Mon vélo électrique ne marche plus bien
+h_store [ext] Mon store ne marche plus ou penche
+h_eau [hum] De l'eau entre dans mon camping-car
+h_air [ext] J'ai un souci avec mes suspensions pneumatiques
+h_tv [ext] Ma télé ou mon démodulateur ne marche pas
+h_gps [ext] Mon GPS ne marche pas bien
+h_gaz [gaz] J'ai un souci avec ma bouteille ou mon détendeur de gaz
+h_portevelos [ext] Mon porte-vélos est dur, bouge ou il lui manque une pièce
+p_buee [hum] J’ai de la buée ou du givre sur le pare-brise le matin
+p_humide [hum] J’ai de l’humidité sous les matelas ou dans les placards
+p_chaleur [chauf] Il fait trop chaud dans le camping-car en été (surtout la nuit)
+p_froid [chauf] J’ai froid dans le camping-car en hiver (sol froid, cabine glacée)
+p_gaz [gaz] Ma bouteille de gaz se vide trop vite ou je tombe en panne de gaz
+p_autonomie [elec] Ma batterie ne tient pas plus d’un ou deux jours sans camping (frigo, lumières…)
+p_recharge [elec] Je ne peux pas recharger mon ordinateur ou mes vélos électriques sans camping
+p_internet [elec] Je n’ai pas (ou peu) d’internet dans le camping-car
+p_eau [eau] Je manque d’eau propre au bout de deux ou trois jours
+p_cassette [wc] La cassette de mes toilettes est pleine trop vite
+p_balan [ext] Mon camping-car penche ou balance en virage (roulis)
+p_manoeuvre [ext] J’ai du mal à manœuvrer ou à reculer
+p_niveau [ext] Le camping-car n’est pas droit quand je m’arrête (je dors mal)
+p_vol [ext] J’ai peur des vols ou des intrusions
+p_moustiques [ext] Les moustiques et les insectes entrent dans le camping-car
+p_ombre [ext] Je n’ai pas d’ombre ni d’abri devant le camping-car
+p_rangement [ext] Je manque de place pour ranger
+p_lumiere [elec] L’éclairage est faible ou vide trop la batterie
+p_lit [ext] Je dors mal : le lit est inconfortable ou la lumière me réveille
+p_detecteur [gaz] Je voudrais dormir tranquille côté gaz et monoxyde de carbone
+p_dehors [gaz] Je voudrais cuisiner dehors sans tout sortir
+p_tele [elec] Je n’ai pas la télé dans le camping-car (ou elle capte mal partout)
+p_tpms [ext] Je ne sais jamais si mes pneus sont bien gonflés
+p_gps [ext] Mon GPS m’envoie dans des rues trop étroites ou sous des ponts trop bas
+p_bruits [ext] Ça claque et ça vibre dans les placards quand je roule
+p_poids [ext] J’ai peur d’être trop lourd (dépasser le poids autorisé)
+p_chien [chauf] Je voyage avec mon chien (chaleur quand je m’absente)
+p_marche [ext] Monter dans la cellule est difficile (marche trop haute)
+p_tapis [ext] Je ramène du sable et de la boue dans le camping-car
+p_douchette [eau] Je voudrais rincer les pieds, le chien ou les vélos dehors
+p_lavage [ext] Mon camping-car est difficile à laver (traces noires, toit)
+p_stockage [hum] Mon camping-car reste stocké tout l’hiver sans rouler
+p_batmoteur [elec] La batterie du moteur est souvent faible après quelques jours d’arrêt
+p_appareils [elec] Je ne peux pas utiliser ma cafetière ou mon sèche-cheveux sans camping
+p_eaupotable [eau] Je n’ose pas boire l’eau du réservoir
+p_ventstore [ext] J’ai peur que le vent abîme mon store quand je m’absente
+p_galerie [ext] Je voudrais emporter un kayak, une planche ou des skis
+p_scooter [ext] Je voudrais emmener un scooter ou une moto
+p_eclairage_ext [elec] Je vois mal autour du camping-car le soir
+p_odeurs [hum] Les odeurs de cuisine restent dans le camping-car
+p_rallonge [elec] La borne électrique du camping est trop loin de ma prise
+p_serrure [ext] Ma clé coince, est cassée ou perdue (porte de cellule, soutes)
+p_storeplisse [ext] Mon store plissé ou ma moustiquaire (fenêtre, porte, lanterneau, pare-brise) : bloqué, cordon cassé, roulettes ou accroches qui lâchent
+p_frigochaud [frigo] Mon frigo givre ou ne refroidit pas assez (surtout quand il fait chaud)
+p_fuite [eau] J’ai une fuite d’eau ou mon réservoir se vide tout seul
+p_porte [ext] Ma porte de cellule ferme mal (il faut la claquer, elle reste au premier cran)
+p_baie [ext] Ma baie (fenêtre) ne tient plus ouverte, ne ferme plus, est rayée, fendue ou pleine de buée entre les vitres
+p_robinet [eau] Mon robinet marche mal : il fuit, goutte, coule faiblement, ou la pompe ne démarre pas ou ne s’arrête pas
+p_placard [ext] Mes placards ou mes tiroirs s’ouvrent en roulant (bouton poussoir cassé)
+p_verin [ext] Mon coffre, mon lit relevable ou une porte de placard ne tient plus ouvert (vérin à gaz)
+p_frigoporte [frigo] La porte de mon frigo s’ouvre en roulant ou son verrou est cassé
+p_soute [ext] Ma porte de soute ferme mal, sa charnière est dure ou la soute prend l’eau
+p_siege [ext] Mon siège de cabine ne pivote plus ou ne se verrouille plus
+p_table [ext] Le pied de ma table est bloqué, la table descend toute seule ou branle
+p_latte [ext] Une latte de mon lit est cassée ou sortie de son support
+p_lampe [elec] Une lumière (spot, plafonnier) ne s’allume plus ou clignote
+p_carburant [eau] J’ai mis de l’essence ou du gazole dans le réservoir d’eau
+p_bouchon [eau] J’ai perdu le bouchon ou la clé du réservoir d’eau
+p_bequilles [ext] Mes béquilles de stabilisation sont dures, tordues ou ne stabilisent pas
+p_coulissante [ext] Ma porte latérale coulissante est dure, grince ou ferme mal
+p_carrosserie [ext] Ma carrosserie est rayée ou percée, ou mon pare-brise a un impact
+p_toitrelevable [hum] Mon toit relevable prend l’eau ou sa toile est tachée ou moisie
+p_convertisseur [elec] Mon convertisseur 230 V bipe ou se coupe
+p_pointeur [ext] Mon pointeur satellite ne calibre pas ou ne cale pas sur le satellite (antenne manuelle)
+p_mat [ext] Le mât de mon antenne manuelle est dur ou redescend, la parabole ne se replie pas, ou l’image coupe quand je touche le câble
+p_chaines [ext] Ma télé ou mon démodulateur satellite n’a plus les chaînes ou affiche un message de carte (TNTSAT, FRANSAT)
+p_toitmoteur [ext] Mon toit relevable ne monte plus, ne descend plus ou ne se verrouille pas
+p_tableau [elec] Mon tableau de commande de la cellule affiche un code erreur ou une tension qui semble fausse
+p_prise [elec] Ma prise USB ou ma prise 12 V (allume-cigare) de la cellule ne marche plus
+p_ventiltoit [hum] Mon ventilateur de toit motorisé ne tourne plus ou son capot ne s’ouvre plus
+p_portesar [ext] Ma porte arrière (battante) ne s’ouvre plus, ferme mal ou ne tient plus ouverte
+p_banquette [ext] Ma banquette-lit ne se déplie plus, se bloque, ou sa ceinture ne se déroule plus
+p_gasoil [chauf] Je sens le gasoil dans mon camping-car ou mon fourgon
+p_rideaux [ext] Mes rideaux isolants de cabine se décrochent (ventouses, aimants)
+p_jaugegrises [eau] Ma jauge d’eaux grises affiche toujours plein (ou rien)
+p_odeurdouche [wc] Ça sent l’égout dans la douche ou le lavabo, surtout en roulant
+p_alde [chauf] Mon chauffage Alde ne chauffe plus bien ou fait des glouglous
+p_feuxvelo [ext] Les feux de mon porte-vélos ou de ma remorque ne s’allument pas
+p_ventcabine [ext] La ventilation de la cabine ne marche qu’à fond, ou plus du tout
+p_climcabine [chauf] La climatisation de la cabine ne fait plus de froid ou sent mauvais
+p_centralisation [ext] La clé de mon véhicule n’ouvre plus ou ne verrouille plus les portes (télécommande, centralisation)
+p_vitre [ext] Ma vitre électrique de cabine ne monte plus ou ne descend plus
+p_camera [ext] Ma caméra de recul affiche un écran noir ou « pas de signal »
+p_embrayage [ext] Mon embrayage patine, vibre ou sent le brûlé
+p_boiteauto [ext] Ma boîte automatique donne des à-coups ou affiche un message d’alerte
+p_freinmain [ext] Mon frein à main ne tient plus en pente
+p_bruitavant [ext] Ça claque, cogne ou ronfle à l’avant du véhicule quand je roule
+p_verinshydro [ext] Mes vérins hydrauliques de mise à niveau ne sortent plus ou ne remontent pas
+p_fumee [gaz] Mon détecteur de fumée bipe toutes les minutes
+p_glaciere [frigo] Ma glacière électrique ne refroidit plus assez ou s’arrête toute seule
+p_induction [elec] Ma plaque à induction ne chauffe pas ou ne reconnaît pas la casserole
+p_appoint [chauf] Mon radiateur d’appoint électrique s’arrête tout seul ou ma rallonge chauffe
+p_auvent [ext] Mon auvent se dégonfle, goutte à l’intérieur, moisit, se déchire ou sa fermeture coince
+p_wcseches [wc] Mes toilettes sèches à séparation sentent mauvais
+p_station [elec] Ma batterie nomade (station d’énergie) ne se recharge pas ou se coupe
+p_essuieglace [ext] Mes essuie-glaces laissent des traces ou mon lave-glace ne gicle plus
+p_dome [ext] Mon lanterneau panoramique (dôme de toit) est rayé, fendillé ou a de la buée entre ses vitres
+p_four [gaz] Mon four à gaz ne s’allume pas ou s’éteint quand je lâche le bouton
+p_duocontrol [gaz] Plus de gaz avec mon détendeur Duocontrol ou Monocontrol : sécurité déclenchée, ne bascule pas, fenêtre rouge
+p_adblue [ext] Mon camping-car affiche un défaut AdBlue (« démarrage impossible dans … km ») alors que le réservoir est plein
+p_modedegrade [ext] Mon moteur a perdu sa puissance d’un coup et ne monte plus dans les tours (mode dégradé)
+p_picote [elec] Je sens un picotement ou une petite décharge en touchant la carrosserie quand je suis branché
+p_batchauffe [elec] Ma batterie cellule chauffe, gonfle, ou ça sent l’œuf pourri ou l’acide
+p_starlink [elec] Mon Starlink coupe souvent ou vide ma batterie
+p_routeur [elec] Mon routeur 4G ou 5G est allumé, le Wi-Fi marche, mais je n’ai pas internet
+p_crevaison [ext] J’ai crevé : comment faire avec mon camping-car ?
+p_vibre [ext] Mon volant vibre ou le camping-car tremble vers 80 à 110 km/h
+p_radar [ext] Mon radar de recul bipe tout seul ou sonne sans arrêt (souvent avec le porte-vélos)
+p_alarme [ext] Mon alarme se déclenche toute seule la nuit ou quand je suis à bord
+p_freins [ext] Mes freins grincent, le véhicule tire d’un côté ou une roue sent le chaud après un long arrêt
+p_grele [hum] Mon toit, mon lanterneau ou mon panneau solaire a pris la grêle
+p_attelage [ext] Ma rotule d’attelage ne se verrouille plus, ou ma remorque n’a pas de courant
+p_carplay [elec] Mon écran de cabine ne se connecte plus à mon téléphone (CarPlay, Android Auto, Bluetooth)
+p_remplissage [eau] Mon réservoir d’eau propre ne se remplit pas : l’eau ressort par la trappe
+p_refluxdouche [eau] De l’eau sale remonte dans mon bac de douche ou mon lavabo
+p_bacdouche [eau] Mon bac de douche est fissuré ou fuit en dessous
+p_vannegrises [eau] Ma vanne d’eaux grises goutte alors qu’elle est fermée
+p_douchetiede [eau] Ma douche passe du chaud au froid
+p_flammejaune [gaz] La flamme de mon réchaud est jaune et noircit mes casseroles
+p_pleingpl [gaz] Je n’arrive pas à faire le plein de mon réservoir GPL
+p_gazetranger [gaz] À l’étranger, je ne trouve pas de bouteille de gaz qui va sur mon installation
+p_dieselaltitude [chauf] Mon chauffage diesel fume ou s’arrête en montagne ou par grand froid
+p_frigomoisi [frigo] Mon frigo sent mauvais ou a des moisissures à l’intérieur
+p_souris [hum] J’ai des souris : crottes, emballages ou fils grignotés
+p_insectes [hum] J’ai des fourmis, des mites alimentaires ou des cafards dans les placards
+p_plancher [hum] Mon plancher est mou, gondole ou craque
+p_cloques [hum] Ma paroi extérieure fait des cloques ou sonne creux
+p_portedouche [hum] La porte de ma douche ne ferme plus ou sort de son rail
+p_cassetterentre [wc] Ma cassette de toilettes ne rentre plus ou ne sort plus
+p_doucheevac [eau] Ma douche se vide mal : l’eau stagne dans le bac
+p_chassecoule [wc] De l’eau coule sans arrêt dans la cuvette de mes toilettes
+p_feux [ext] Un feu ou un clignotant de mon véhicule ne marche plus (phare, feu stop, clignotant qui bat trop vite)
+p_autoradio [elec] Mon autoradio ou mon écran de cabine ne s’allume plus ou perd ses réglages à chaque démarrage
+p_flaque [ext] Il y a une tache ou une flaque sous l’avant de mon camping-car
+p_booster [elec] Mon booster de charge ne recharge plus la batterie cellule en roulant
+p_gasoileau [eau] J’ai mis du gasoil (ou un autre liquide) dans le réservoir d’eau propre
+p_rouille [ext] Des vis, des écrous ou des supports rouillent (dessous du véhicule, soutes)
+p_meuble [ext] Un meuble bouge ou s’écarte de la paroi, ou un chant (bordure) se décolle
+p_ralentisseur [ext] Le dessous de mon camping-car touche les ralentisseurs ou les entrées de parking
+p_sifflement [ext] Ça siffle en roulant (portière, porte de cellule, pare-brise, fenêtre)
+h_trumacodes [chauf] Mon chauffage Truma affiche un code d’erreur (E … H ou W … H)
+x_noires_vidange [wc] Mon réservoir d’eaux noires (toilettes à réservoir fixe) se vide mal ou reste à moitié plein
+x_noires_jauge [wc] La jauge de mon réservoir d’eaux noires affiche plein alors qu’il est vide
+x_noires_odeur [wc] Ça sent les égouts dans le camping-car quand je tire la chasse (toilettes à réservoir fixe)
+x_broyeur [wc] Ma pompe broyeur de vidange des eaux noires tourne mais rien ne sort, ou ne tourne plus
+x_wc_gicle [wc] Ça gicle ou ça remonte quand j’ouvre la trappe de mes toilettes à cassette
+x_eau_trouble [eau] L’eau du robinet est trouble, blanche, verdâtre ou contient des particules
+x_therme [chauf] Mon petit chauffe-eau Truma Therme (5 litres) ne chauffe pas ou chauffe très lentement
+x_filtre_air [eau] Depuis que j’ai changé la cartouche du filtre à eau, ça fuit, ça crache de l’air ou ça coule mal
+x_polarite [elec] Mon testeur de prise (ou un voyant) signale une polarité inversée à la borne
+x_prise_borne [elec] La fiche de mon câble 230 V ne rentre pas dans la prise de la borne
+x_batmot230 [elec] Branché au 230 V, ma batterie moteur ne se recharge pas ou se vide quand même
+x_moniteur [elec] Mon moniteur de batterie (shunt) affiche un pourcentage faux ou bloqué
+x_conv_prises [elec] Mon convertisseur est allumé mais les prises 230 V de la cellule n’ont pas de courant
+x_combine_borne [elec] Mon combiné chargeur-convertisseur fait sauter la borne, ou repasse sur batterie alors que je suis branché
+x_usb_lent [elec] Mon téléphone ou ma tablette charge très lentement sur la prise USB de la cellule
+x_touches [elec] Les touches de mon tableau de commande de la cellule ne réagissent pas
+x_hotte [hum] Ma hotte aspirante ne marche plus ou n’aspire presque plus
+x_climgoutte [chauf] Ma climatisation de toit goutte ou coule à l’intérieur
+x_climchauffe [chauf] Ma climatisation réversible ne chauffe pas (ou plus) quand il fait froid
+x_rafraich [chauf] Mon climatiseur 12 V de toit (rafraîchisseur) s’arrête tout seul ou vide ma batterie
+x_compstop [frigo] Mon frigo à compression démarre puis s’arrête sans cesse, ou ne démarre plus
+x_gazext [gaz] Ma prise de gaz extérieure ne donne pas de gaz (barbecue, plancha)
+x_bouteilleraccord [gaz] Ma nouvelle bouteille de gaz ne se branche pas sur mon installation
+x_cabine_eau [hum] Le tapis de la cabine (souvent côté passager) est mouillé après la pluie
+x_douche_ext [eau] Ma douche extérieure ne donne plus d’eau, coule faiblement ou goutte
+x_marche_man [ext] Mon marchepied manuel est dur à sortir, grince ou ne reste plus en place
+x_baie_collee [ext] Ma baie ou mon lanterneau reste collé à son joint et ne s’ouvre plus (surtout quand il fait chaud)
+x_rouille_caisse [ext] J’ai des points ou des bulles de rouille sur la carrosserie (bas de porte, passage de roue, cabine)
+x_retro_vibre [ext] Mon rétroviseur vibre en roulant ou ne garde plus son réglage
+x_stickers [ext] Les autocollants de décoration de mon camping-car se décollent, craquellent ou laissent des traces
+x_cales_glisse [ext] Mes cales de niveau glissent, ou le camping-car redescend de ses cales
+x_lit_haut [ext] Mon lit arrière réglable en hauteur (électrique) ne monte plus ou ne descend plus
+x_echelle [ext] Mon échelle arrière bouge, cogne contre la paroi ou un de ses supports est cassé
+x_toit_souleve [hum] Mon panneau solaire ou son support (spoiler) bouge ou se soulève sur le toit
+x_gouttiere [hum] Quand il pleut, l’eau coule sur l’entrée ou dans la cellule dès que j’ouvre la porte
+x_craque [hum] Ça craque dans les parois ou le toit de la cellule (en roulant ou au soleil)
+x_regulateur [ext] Mon régulateur de vitesse ne s’enclenche plus ou se coupe tout seul
+x_startstop [ext] Mon Start & Stop ne coupe plus le moteur aux arrêts
+x_freinelec [ext] Mon frein de stationnement électrique ne se desserre pas ou affiche un message
+x_aidescond [ext] Un message dit que mes aides à la conduite ne sont pas disponibles (freinage d’urgence, maintien dans la voie)
+x_espbatterie [ext] Après une panne ou un changement de batterie moteur, des voyants (ESP, ABS, antipatinage) restent allumés
+x_marchearriere [ext] La marche arrière craque ou ne passe pas
+x_clecontact [ext] Ma clé de contact ne tourne pas (volant bloqué)
+x_panneseche [ext] Je suis tombé en panne de gazole : le moteur ne repart pas
+x_erreurcarburant [ext] Je me suis trompé de carburant (essence dans le gazole, ou AdBlue dans le réservoir de gazole)
+x_gazolefige [ext] Par grand froid, mon moteur ne démarre pas ou cale peu après (gazole figé)
+x_surchauffe [ext] La température du moteur monte dans les côtes ou en montagne
+x_descente [ext] Dans les descentes de col, mes freins chauffent, sentent ou deviennent moins efficaces
+x_patine [ext] Mes roues avant patinent : je n’arrive pas à sortir de l’herbe mouillée, de la boue ou de la neige
+x_neige [ext] Je pars à la montagne en hiver : chaînes, pneus neige, que dois-je avoir ?
+x_gelcabine [ext] Par grand froid, une portière, une serrure ou les essuie-glaces sont gelés
+x_ferry [ext] Je prends le ferry avec mon camping-car : que dois-je faire (gaz, frigo, hauteur) ?
+x_pneuage [ext] Mes pneus ont de petites craquelures sur le flanc ou ils sont vieux : faut-il les changer ?
+x_direction [ext] Ma direction est devenue dure
+x_co_alarme [gaz] Mon détecteur de monoxyde de carbone (CO) sonne ou bipe
+x_echappement [ext] Ça sent les gaz d’échappement dans la cellule
+x_coffrefort [ext] Mon coffre-fort ne s’ouvre plus avec mon code
+x_traceur [ext] Mon traceur GPS antivol ne donne plus la position du camping-car
+x_bruitnuit [hum] Un bruit m’empêche de dormir dans le camping-car (ronronnement, claquement, tic-tac)
+x_odeur_origine [hum] Ça sent mauvais dans la cellule et je ne trouve pas d’où ça vient
+x_reveil [gaz] J’ai mal à la tête ou la nausée au réveil dans le camping-car
+x_wifi_camping [elec] Mon antenne ou mon routeur capte le Wi-Fi du camping, mais je n’ai pas internet
+x_dab [elec] Mon autoradio capte mal la radio numérique (DAB+) ou affiche « pas de réception »
+x_extincteur [ext] Mon extincteur est-il encore bon ? (aiguille dans le rouge, date passée, déjà servi)
+x_guepes [hum] Des guêpes ou des insectes entrent par les grilles du frigo ou du chauffage
+x_microondes [elec] Mon micro-ondes ne marche pas, tourne sans chauffer ou fait disjoncter
+x_allergie [hum] J’éternue, j’ai le nez bouché ou les yeux qui piquent la nuit dans le camping-car
+
+# CODES DÉJÀ COUVERTS
+Truma — Chauffage Combi au gaz (panneau CP plus) : W 17 H, W 401 H, W 18 H, W 402 H, W 21 H, E 621 H, W 24 H, W 303 H, W 44 H, W 302 H, W 29 H, E 624 H, W 42 H, W 412 H, W 43 H, W 301 H, W 45 H, W 407 H, W 408 H, E 112 H, E 507 H, E 121 H, E 122 H, E 516 H, E 202 H, E 211 H, E 212 H, E 517 H, W 255 H, E 607 H, E 632 H
+Truma — Chauffage Combi D au gazole (panneau CP plus) : E 111 H, E 122 H, E 131 H, W 255 H, E 132 H, E 150 H, E 151 H, E 152 H, E 160 H, E 161 H, E 162 H, E 164 H, E 170 H
+Dometic — Réfrigérateur à absorption série 10 avec écran (RM, RMS, RMD, RML 10) : W01, W05, W06, W10, W11, E03, E07, E08, E09, E12, E13, E14, E50, E51, E52, E53
+Dometic — Réfrigérateur à absorption série 8 à voyants (électronique MES ou AES) : Voyant 230 V et voyant de panne clignote, Voyant 12 V et voyant de panne clignoten, Voyant GAS et voyant de panne clignotent, Bip de 15 secondes toutes les 2 minutes, Voyant 230 V et voyant de température cl, Voyant 12 V et voyant de température cli, Voyant de température clignote seul, Voyant GAS et voyant de température clig, Voyant GAS et voyant de panne clignotent, Voyant GAS et voyant de température clig, Bip toutes les 15 secondes (sur piles)
+Dometic — Réfrigérateur à compresseur CoolMatic CRX (voyant rouge) : 1 clignotement, 2 clignotements, 3 clignotements, 4 clignotements, 5 clignotements, Voyant allumé en continu
+Dometic — Réfrigérateur à compresseur CoolMatic CRE (voyant rouge) : 1 clignotement, 2 clignotements, 3 clignotements, 4 clignotements, 5 clignotements, Voyant allumé en continu, Voyant orange clignote vite
+Dometic — Réfrigérateur à compresseur NRX (voyant orange) : 1 clignotement, 2 clignotements, 3 clignotements, 4 clignotements, 5 clignotements, Voyant allumé en continu
+Dometic — Réfrigérateur à compresseur série 10 RCD 10.5 (voyant orange) : 1 clignotement, 2 clignotements, 3 clignotements, 4 clignotements, 5 clignotements, Voyant allumé en continu, Bip sans clignotement
+Dometic — Climatiseur de toit FreshJet (voyant du panneau) : Voyant rouge fixe, Voyant rouge qui clignote en continu, Voyant rouge qui clignote lentement, Voyant rouge qui clignote à vitesse moye
+Dometic — Climatiseur de toit FreshLight (voyant du panneau) : Voyant rouge fixe, Voyant rouge qui clignote en continu, Voyant rouge qui clignote lentement, Voyant rouge qui clignote à vitesse moye, Voyant rouge qui clignote vite
+Dometic — Climatiseur sous banquette FreshWell 3000 : E1, E2, E3, E4, Voyant rouge/vert qui clignote
+Thetford — Réfrigérateur à absorption à écran (séries N3000 et N4000) : Code 1, Code 2, Code 3, Code 4, Code 5, Code 6, Code 7, Code 8, Code 9, Code 10, Code 11, Code 12, Code 13, Code 18
+Thetford — Réfrigérateur à absorption à écran LCD, ancienne gamme « Premium LCD » (2005-2012) : Code 1, Code 2, Code 3, Code 4, Code 5, Code 6, Code 7, Code 8, Code 9, Code 10, Code 11, Code 12, Code 13, Code 14, Code 18
+Thetford — Réfrigérateur à compresseur 12 V (série T2000) : Code 14, Code 15, Code 20, Code 21, Code 22, Code 23, Code 25, Voyant rouge clignotant sans code
+Thetford — WC à cassette avec panneau à voyants (C250, C260) : Voyant rouge fixe, Voyant rouge clignotant, Bouton de vidange qui clignote vite, Voyant du réservoir de chasse allumé
+Alde — Chaudière de chauffage central à eau glycolée Alde Compact 3010 (panneau à écran) : Battery too low, Fan failure, Gas failure, Overheat red fail, Overheat blue fail, Window open, Connection failure, Connection fail ext, Panel failure 1, Panel failure 2
+Alde — Chaudière de chauffage central à eau glycolée Alde Compact 3020 / 3020 HE (panneau tactile) : Low battery, Fan restarts, Fan failure, Gas failure, Overheat red fail, Overheat blue fail, Overheat PCB, Window open, Connection failure, 3rd party C. fail, Panel failure 1, No match Heater/Panel, Heater not found, Red connection failure, Yellow connection fail, iNet connection fail
+Alde — Chaudière de chauffage central à eau glycolée Alde Compact 3030 / 3030 Plus (panneau tactile couleur) : Connector failure, Heater not found, Overheat glycol, Overheat lockout, Overheat PCB, Heater failure, Low battery voltage, Gas failure, Fan failure, Window open, Panel failure, Opt. dongle not found, Load monitor not found, Zone 1 sensor error, Zone 2 sensor error, Hot water sensor error, Outdoor sensor error, CI-bus error, iNet Connection error, Remote Control error, Fan restarts..., Full gas power unavailable
+Webasto — Chauffage à air pulsé gazole Air Top 2000 STC : F00, F01, F02, F03, F04, F05, F06, F07, F08, F09, F10, F11, F12, F14, F15, F16, F17, F18, F19
+Webasto — Chauffage à air pulsé gazole Air Top 2000 ST (ancien modèle) : F00, F01, F02, F03, F04, F05, F06, F07, F08, F09, F10, F11, F12, F14, F15
+Webasto — Chauffage à air pulsé gazole Air Top Evo 40 / Evo 55 : F00, F01, F02, F03, F04, F07, F08, F09, F10, F14, F16, F17, F18, F19
+Webasto — Chauffage à eau gazole Thermo Top Evo (circuit de liquide de refroidissement) : F00, F01, F02, F03, F04, F06, F07, F08, F09, F10, F11, F13, F14, F15, F16, F17
+Webasto — Commande de chauffage MultiControl / SmartControl : T84, Te4, Te5, Teb, Tec
+Eberspächer — Chauffage à air pulsé gazole Airtronic S2 / M2 (code à clignotements du voyant) : 1 clignotement, 2 clignotements, 3 clignotements, 4 clignotements, 5 clignotements, 6 clignotements, 7 clignotements, 8 clignotements, 9 clignotements, 10 clignotements, 11 clignotements, 12 clignotements, 13 clignotements, 14 clignotements, 15 clignotements
+Eberspächer — Chauffage à air pulsé gazole Airtronic D2 / D4 (codes à 3 chiffres) : 010, 011, 012, 013, 014, 015, 017, 020, 021, 031, 032, 033, 047, 048, 050, 051, 052, 053, 054, 055, 056, 057, 060, 061, 062, 063, 064, 065, 071, 072, 090, 091, 092, 094, 096, 097
+Eberspächer — Commande EasyStart Pro (messages de panne du chauffage Airtronic ou Hydronic) : Service, Undervoltage, Overvoltage, Fuel Supply or Pump, Water Circuit or Pump, Air Ducting or Outlet, Overheat. Heater locked., Restricted Operation
+Eberspächer — Commande EasyStart Pro (défauts de la commande elle-même) : 1, 2, 3, 4, 7, 8, 9
+Victron — Régulateur solaire MPPT (code lu sur l’écran ou dans l’application VictronConnect) : Err 1, Err 2, Err 14, Err 17, Err 26, Err 29, Err 33, Err 38, Err 67, Err 119
+Victron — Combiné chargeur-convertisseur (voyants du boîtier) : Voyant Low battery clignote, Voyant Low battery allumé, Voyant Overload clignote, Voyant Overload allumé, Voyant Temperature, Voyants Low battery et Overload clignote, Voyants Low battery et Overload clignote, Voyant Mains on clignote, Voyant Bulk clignote, Mains on allumé
+Votronic — Booster de charge en roulant (voyants du boîtier) : Voyant Charge clignote, Voyant Charge s’éteint toutes les 2 seco, Voyants Batt. Full et Charge clignotent , Voyant Charge éteint en roulant
+Schaudt — Tableau de commande à voyants de la cellule (bloc électrique EBL) : Voyant 11,0 V clignote, Voyant 25 % du réservoir clignote, Voyant eaux usées clignote
+Truma — Chauffage à air pulsé au gaz VarioHeat (panneau CP plus) : E 2 H, E 16 H, W 25 H, W 26 H, W 27 H, W 28 H, W 29 H, W 255 H
+Truma — Chauffage électrique 230 V du Truma (E-Kit, Combi E) sur panneau CP plus : W 101 E, W 102 E, W 103 E, W 104 E, W 255 E
+Truma — Climatiseur Truma (Aventa, Saphir) commandé par le panneau CP plus : E 8 A, W 8 A, E 17 A, W 17 A
+Truma — Climatiseur de toit Aventa (voyant du récepteur) : Voyant rouge allumé
+Truma — Climatiseur de soute Saphir comfort RC (voyant du récepteur) : Voyant rouge allumé
+Autoterm — Chauffage à air pulsé au gazole AIR-2D (anciennement Planar) : 01, 02, 05, 09, 10, 12, 15, 13, 16, 17, 20, 27, 29, 08, 30, 78
+Secop — Groupe froid à compresseur 12/24 V BD35F / BD50F (voyant de diagnostic, frigos Vitrifrigo, Isotherm et autres) : 1 clignotement, 2 clignotements, 3 clignotements, 4 clignotements, 5 clignotements, 6 clignotements
+Dometic — Climatiseur de toit 12/24 V CoolAir RTX (écran de commande) : F01, F04, F05, F06, F07, F08, F09, F11, F12, F13, F14, F15, F16, F17, F20, F21, F22
+Dometic — Climatiseur de toit 12/24 V CoolAir RTX 2000 (écran de commande) : F10
+Alden — Boîtier de commande S.S.C. HD de l’antenne satellite automatique : Court circuit LNB, Erreur LNB, LNB Absent, Antenne bloquée, Batterie faible, -> Secu contact
+Ten Haaft — Antenne satellite automatique Ten Haaft (code affiché sur la commande / « souris satellite ») : E 01, E 02, E 03, E 04, E 05, E 06, E 07, E 08, E 09, E 10, E 11, E 12, E 14, E 15, E 16, E 17, E 18, E 19
+Kathrein — Antenne satellite automatique Kathrein (voyant du boîtier CAP-Konverter V2 ou du bouton extérieur) : 1 clignotement rouge, 2 clignotements rouges, 3 clignotements rouges, 4 clignotements rouges, 5 clignotements rouges, 6 clignotements rouges, 7 clignotements rouges, 8 clignotements rouges, 9 clignotements rouges, Voyant rouge clignotant, Voyant vert clignotant
+Teleco — Antenne satellite automatique Teleco (message sur l’écran du panneau de commande) : NO SAT, EL Error, AZ Error, Error 9
+Selfsat — Antenne satellite automatique Selfsat Snipe (voyant « erreur » et message sur l’écran du contrôleur) : HOME POSITION error, TUNNER error, MOVEMENT error, COMMUNICATION error
+Megasat — Antenne satellite automatique Megasat (voyants numérotés du boîtier de commande, avec bip) : Erreur 1, Erreur 2, Erreur 3, Erreur 4, Erreur 5, Erreur 6, Erreur 7, Erreur 8, Erreur 9, Erreur 10, Erreur 11, Erreur 12, Erreur 20
+Megasat — Antenne satellite automatique Megasat (message sur l’écran du boîtier de commande) : EL Motor STALL, AZ Motor STALL, EL Motor NO POWER, AZ Motor NO POWER, SK Motor NO POWER, SK Count
+Megasat — Antenne satellite automatique Megasat (« FAIL » sur l’écran et voyant rouge ERR) : Antenna (FAIL), Tuner (FAIL), Button (FAIL)
+Maxview — Antenne satellite automatique Maxview Target (voyants du boîtier de commande) : Voyant Search rouge fixe, Tous les voyants rouges fixes, Voyant orange fixe et voyant rouge clign
+TNTSAT — Décodeur ou module TV TNTSAT (message à l’écran de la télévision) : Décodeur pas ou mal configuré, Votre carte TNTSAT va arriver à expirati, Votre carte a expiré, Chaîne en option
+FRANSAT — Décodeur, module TV ou clé TV FRANSAT (message à l’écran de la télévision) : Erreur carte, Carte muette, 0000, 4000, FTI, Code : restriction de maturité, Chaîne bloquée, Pas de signal
+
+# NOTICES DÉJÀ COUVERTES
+Truma | CP plus | https://www.truma.com/wp-content/uploads/download-manager-files/truma-operating-systems-operating-instructions-cp-plus-1122-fr-it.pdf
+Truma | Combi 4 / Combi 6 / Combi 4 E / Combi 6 E (gaz) | https://www.truma.com/wp-content/uploads/download-manager-files/truma-heating-operating-instructions-combi-e-0224-de-en-fr-it-nl-da-es-sv.pdf#page=24
+Truma | Combi D 4 / D 6 (E) | https://www.truma.com/wp-content/uploads/download-manager-files/truma-heating-operating-instructions-combi-d-4-6-e-0523-fr.pdf
+Truma | Combi D 4 E / D 6 E nouvelle génération | https://www.truma.com/wp-content/uploads/download-manager-files/truma-heating-operating-instructions-combi-d-next-generation-0924-de-en-fr-it.pdf#page=35
+Truma | Combi D (codes d'erreur complémentaires) | https://www.truma.com/wp-content/uploads/download-manager-files/truma-heating-operating-instructions-combi-d-error-codes-0722-de-en-fr-it-nl-da-sv-es.pdf
+Truma | iNet X Panel / iNet X Pro Panel | https://www.truma.com/wp-content/uploads/download-manager-files/truma-operating-systems-operating-instructions-inet-x-panel-inet-x-pro-panel-1122-fr.pdf
+Truma | iNet X Panel 2 / iNet X Pro Panel 2 | https://www.truma.com/wp-content/uploads/download-manager-files/truma-operating-systems-operating-instructions-inet-x-panel2-inet-x-pro-panel2-1225-de-en-it-fr.pdf#page=33
+Webasto | Air Top 2000 STC | https://dealers.webasto.com/service/files_content.aspx?Files_FileId=30918
+Webasto | Air Top Evo 40 / Evo 55 (camping-cars) | https://dealers.webasto.com/service/files_content.aspx?Files_FileId=16461
+Webasto | Thermo Top Evo | https://dealers.webasto.com/service/files_content.aspx?Files_FileId=32178
+Webasto | MultiControl / SmartControl | https://dealers.webasto.com/service/files_content.aspx?Files_FileId=31558
+Webasto | MultiControl MC04 | https://dealers.webasto.com/service/files_content.aspx?Files_FileId=16032
+Eberspächer | Airtronic (S2, D2, D4, M2…) | https://www.eberspaecher.com/fileadmin/data/corporatesite/pdf/technische_doku/Ebersp%C3%A4cher_Heater_User_Manual/User_Manual/25.2652.90.0001.0B_0725.pdf#page=49
+Eberspächer | EasyStart Pro | https://www.eberspaecher.com/fileadmin/data/corporatesite/pdf/technische_doku/EasyStart_Pro/Additional_Product_Information/22.1000.35.2204.0B_FR_0324.pdf
+Eberspächer | EasyStart Select | https://www.eberspaecher.com/fileadmin/data/corporatesite/pdf/technische_doku/EasyStart_Select/Additional_Product_Information/22.1000.34.1402_FR_0324.pdf
+Eberspächer | EasyStart Remote+ | https://www.eberspaecher.com/fileadmin/data/corporatesite/pdf/technische_doku/EasyStart_Remote_Plus/Additional_Product_Information/22.1000.34.1703.0E_FR_0324.pdf
+Eberspächer | Mini-régulateur Airtronic | https://www.eberspaecher.com/fileadmin/data/corporatesite/pdf/technische_doku/Miniregler_Airtronic/22.1000.90.9670_FR_0621.pdf
+Alde | Compact 3010 | https://products.alde.se/storage/media/15554022255cb58df1852ff/v-3010-01-rev-1315-bruks-installationsanvisning-compact-3010.pdf
+Alde | Compact 3020 / 3020 HE | https://products.alde.se/storage/media/15554015175cb58b2da1fca/v-3020-rev-1767-bruksanvisning-180507-fr.pdf
+Alde | Compact 3030 / 3030 Plus | https://fr.alde.se/wp-content/uploads/2024/06/v-303034-compact-3030_3030-plus-rev-2262_230110_fr.pdf
+Dometic | RM 10.5 / RMS 10.5 (T) | https://www.dometic.com/externalassets/dometic-rm-10-5t_9620016672_120434.pdf#page=49
+Dometic | RMD 10.5 (X)(T)(S) | https://www.dometic.com/externalassets/dometic-rmd-10-5_9620000099_87032.pdf#page=64
+Dometic | RML 10.4 (T) | https://www.dometic.com/externalassets/rml10-4t_9600024610_82727.pdf#page=67
+Dometic | Série 8 (RM 8xxx, RMS 8xxx, RML 8xxx, RMSL 8xxx) | https://www.dometic.com/externalassets/dometic-rm-8505_64895.pdf#page=36
+Dometic | CoolMatic CRX 50 / 65 / 80 / 110 / 140 | https://www.dometic.com/externalassets/crx0110s_9105306573_75861.pdf#page=65
+Dometic | NRX 30 / 50 / 60 / 80 / 115 … | https://www.dometic.com/externalassets/nrx0080s_9600051675_121760.pdf#page=59
+Dometic | RCD 10.5 (X)(E)(S/T) | https://documents.dometic.com/files/97025-dometic-rcd105es-rcd105xes-rcd105et-rcd105xet.pdf#page=52
+Dometic | CoolMatic CRE 50 / 65 / 80 | https://documents.dometic.com/files/99127-dometic-cre0050-cre0065-cre0080.pdf#page=55
+Dometic | FreshLight 2200 | https://www.dometic.com/externalassets/dometic-freshlight-2200_9102900165_74863.pdf#page=65
+Dometic | FreshWell 3000 | https://www.dometic.com/externalassets/dometic-freshwell-3000-_9105305764_98740.pdf#page=56
+Dometic | FreshJet 1700 / 2200 / 3200 | https://documents.dometic.com/files/96897-dometic-fj1700-fj2200-fj3200.pdf#page=53
+Dometic | FreshJet 3000 | https://documents.dometic.com/files/97042-dometic-freshjet-3000.pdf#page=50
+Dometic | FreshJet FJX (série 4 / série 7) | https://documents.dometic.com/files/158944-dometic-freshjet-fjx4233m-fjx4233m-fjx4233eeh-fjx4333eeh-fjx7333ihp-fjx7337ihp-fjx7433ihp-fjx7457ihp.pdf#page=67
+Thetford | N3000 | https://www.thetford.com/app/uploads/2024/09/N3000_UM_FR.pdf
+Thetford | N3000 (aide au diagnostic) | https://www.thetford.com/app/uploads/2024/09/TS_absorption-refrigerator_N3000_FR.pdf
+Thetford | N4000 | https://www.thetford.com/app/uploads/2024/09/UM_N4000_FR.pdf
+Thetford | N4000 (aide au diagnostic) | https://www.thetford.com/app/uploads/2024/08/TS_absorption-refrigerator_N4000_FR-1.pdf
+Thetford | Gamme Premium LCD (N80 … N175) | https://www.thetford.com/app/uploads/User-manual-Premium-LCD-line.pdf#page=18
+Thetford | T2000 | https://www.thetford.com/app/uploads/2025/05/UM_T2000_FR_693098.pdf
+Thetford | T2000 (aide au diagnostic) | https://www.thetford.com/app/uploads/2024/08/TS_compressor-refrigerator_T2000-series_FR.pdf
+Thetford | C250 | https://www.thetford.com/app/uploads/Manuel-dutilisation-C250.pdf#page=6
+Thetford | C260 | https://www.thetford.com/app/uploads/2024/09/UM_C260_FR.pdf

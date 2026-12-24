@@ -1,0 +1,764 @@
+[
+ {
+  "id": "fouine-capot",
+  "theme": "porteur",
+  "type": "panne",
+  "titre": "Une fouine a rongé les câbles sous le capot",
+  "mots": [
+   "fouine moteur",
+   "câbles rongés sous le capot",
+   "câbles mordus",
+   "durite percée par un animal",
+   "martre voiture",
+   "bête dans le moteur",
+   "voyant moteur après une nuit dehors",
+   "bruit sous le capot la nuit",
+   "anti-fouine",
+   "le chien aboie devant le capot"
+  ],
+  "reponse": "Regardez les câbles et les tuyaux avant de démarrer, puis faites contrôler. La fouine mord surtout quand elle sent l'odeur d'une autre : un camping-car qui change souvent de place y est très exposé. Faites donc aussi nettoyer le compartiment moteur.",
+  "verifier": [
+   {
+    "quoi": "Les câbles et les tuyaux",
+    "comment": "Moteur arrêté et froid, lampe à la main, regardez sans toucher.",
+    "si": "Gaine mordue, fil à nu ou tuyau percé : ne démarrez pas, appelez l'assistance."
+   },
+   {
+    "quoi": "Le sol sous le moteur",
+    "comment": "Cherchez une flaque colorée.",
+    "si": "Liquide de refroidissement ou de frein : ne roulez pas."
+   },
+   {
+    "quoi": "Les traces",
+    "comment": "Poils, crottes, empreintes sur le capot, morceaux d'isolant.",
+    "si": "Elle revient : protégez avant la prochaine nuit."
+   },
+   {
+    "quoi": "Votre contrat",
+    "comment": "Cherchez « dégâts d'animaux » ou « rongeurs », et la franchise.",
+    "si": "Pas écrit : demandez la réponse par écrit à l'assureur."
+   }
+  ],
+  "etapes": [
+   "Photographiez les dégâts avant toute réparation.",
+   "Prévenez l'assurance, puis l'atelier.",
+   "Demandez de faire nettoyer le compartiment moteur, pour enlever l'odeur.",
+   "Faites poser la protection tout de suite après, pas des mois plus tard."
+  ],
+  "solutions": [
+   {
+    "nom": "Garage fermé",
+    "pour": "Le véhicule dort à la maison",
+    "plus": "La meilleure protection",
+    "moins": "Impossible en voyage",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Gaines rigides sur les câbles et tuyaux exposés",
+    "pour": "Peu de câbles accessibles",
+    "plus": "Simple, sans courant",
+    "moins": "Ne protège que ce qui est couvert",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Plaques à petites décharges sous le capot",
+    "pour": "Déjà attaqué, ou dort dehors dans une région à fouines",
+    "plus": "Jugé le plus efficace par une association néerlandaise spécialisée",
+    "moins": "Pose et réglage à faire faire",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Boîtier à ultrasons avec sa propre pile",
+    "pour": "En complément",
+    "plus": "Facile à poser",
+    "moins": "Avis partagés : conseillé par un club automobile allemand, jugé non prouvé aux Pays-Bas",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Produit répulsif en aérosol",
+    "pour": "Quelques nuits",
+    "plus": "Peu cher",
+    "moins": "Part à la pluie et à la chaleur",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "En Suisse, un assureur compte deux fois plus d'attaques sur les camping-cars que sur les voitures",
+   "Coût moyen chez cet assureur, véhicules confondus : 480 francs suisses",
+   "Une ouverture de 4 à 5 cm lui suffit",
+   "Périodes à risque : mai et juin (territoire), puis l'arrivée du froid"
+  ],
+  "attention": "Des câbles mordus peuvent faire un court-circuit : pas d'essai « pour voir ». Ne posez ni piège ni poison : la fouine est protégée dans certains pays, dont les Pays-Bas.",
+  "astuce": "Avant un départ loin de chez vous, faites nettoyer le moteur : vous n'emportez pas l'odeur de votre fouine chez celle du camping.",
+  "voir": [
+   "souris-prevenir",
+   "infiltration-assurance",
+   "panne-route"
+  ],
+  "sources": [
+   {
+    "url": "https://www.campingtrend.nl/nieuws/toerisme-steenmarters-marterschade/",
+    "titre": "Fouines sous le capot : que faire (Campingtrend)",
+    "langue": "nl"
+   },
+   {
+    "url": "https://www.allianzdirect.nl/blog/wilde-knaagdieren-onder-motorkap/",
+    "titre": "Animaux rongeurs sous le capot (Allianz Direct)",
+    "langue": "nl"
+   },
+   {
+    "url": "https://www.axa.ch/fr/ueber-axa/blog/mobilite/dommages-fouines-vehicules.html",
+    "titre": "Dégâts dus aux fouines (AXA Suisse)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.adac.de/verkehr/verkehrssicherheit/tiere/vorsicht-marder/",
+    "titre": "Morsure de fouine sur la voiture : quelle protection ? (ADAC)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.maif.fr/vehicule-mobilite/guide-assurance-auto/degats-rongeurs",
+    "titre": "Dégâts de rongeurs et assurance auto (MAIF)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "autriche-go-box-f1",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Autriche : mon camping-car est à 3,5 t, faut-il quand même un boîtier GO-Box ?",
+  "mots": [
+   "autriche f.1",
+   "go-box camping-car 3,5 tonnes",
+   "vignette ou go-box",
+   "camping-car déclassé 3,5t autriche",
+   "ptac réduit autriche",
+   "péage autriche camping-car",
+   "masse technique carte grise",
+   "amende autoroute autriche camping-car"
+  ],
+  "reponse": "Peut-être. L'Autriche ne regarde plus la case F.2 (poids autorisé) mais la case F.1 (poids technique du constructeur). Plus de 3 500 kg en F.1 : c'est le boîtier GO-Box, sauf pour les véhicules anciens, jusqu'au 31 janvier 2029.",
+  "verifier": [
+   {
+    "quoi": "La case F.1 de la carte grise",
+    "comment": "Lisez le chiffre en kilos.",
+    "si": "3 500 ou moins : vignette, comme une voiture."
+   },
+   {
+    "quoi": "La case B, date de première immatriculation",
+    "comment": "Avant ou après le 1er décembre 2023 ?",
+    "si": "Après, avec plus de 3 500 en F.1 : GO-Box obligatoire sur autoroute."
+   },
+   {
+    "quoi": "La case F.2",
+    "comment": "Était-elle déjà à 3 500 avant le 1er décembre 2023 ?",
+    "si": "Oui, et véhicule immatriculé avant : la vignette suffit jusqu'au 31 janvier 2029."
+   }
+  ],
+  "etapes": [
+   "Faites cette vérification avant de payer une vignette.",
+   "Si vous êtes dans l'exception, gardez avec vous la carte grise et la preuve de la date.",
+   "Sinon, prenez la GO-Box avant la première autoroute : point de vente à la frontière, ou envoi à la maison.",
+   "Collez-la comme sur la notice et écoutez ses bips à chaque portique.",
+   "Envoyez la preuve de la classe Euro dans les 30 jours : le point de vente l'enregistre mais ne la contrôle pas.",
+   "Rendez le boîtier quand vous n'en avez plus besoin."
+  ],
+  "solutions": [
+   {
+    "nom": "GO-Box prise à la frontière",
+    "pour": "Un seul voyage",
+    "plus": "Immédiat",
+    "moins": "Papiers à avoir sur soi",
+    "budget": "12 € de frais, plus le péage au kilomètre",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "GO-Box envoyée chez vous",
+    "pour": "Préparer tranquillement",
+    "plus": "Prête à coller",
+    "moins": "À demander assez tôt",
+    "budget": "12 €, plus 14,90 € d'envoi",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Passer sans autoroute ni voie rapide",
+    "pour": "Petit trajet",
+    "plus": "Pas de péage au kilomètre",
+    "moins": "Plus long, routes parfois interdites aux lourds",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Limite : 3 500 kg en case F.1",
+   "Fin de l'exception : 31 janvier 2029",
+   "Preuve de la classe Euro : 30 jours",
+   "La remorque ne change pas la catégorie du camping-car"
+  ],
+  "attention": "Un camping-car redescendu à 3,5 t « sur le papier » pour le permis B est justement dans ce cas. Vignette au lieu du boîtier, ou preuve oubliée : vous payez un péage de remplacement.",
+  "astuce": "Faites la photo de la carte grise, cases B, F.1 et F.2 : on vous les demandera au guichet.",
+  "voir": [
+   "peages-etranger",
+   "plus-35t-europe",
+   "permis-b-35"
+  ],
+  "sources": [
+   {
+    "url": "https://www.go-maut.at/unser-go-mautsystem/in-3-schritten-zur-go-maut/go-maut-fuer-schwere-wohnmobile/",
+    "titre": "Péage des camping-cars lourds, site officiel autrichien (ASFINAG)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.nkc.nl/artikel/met-de-camper-naar-oostenrijk/",
+    "titre": "L'Autriche en camping-car (NKC)",
+    "langue": "nl"
+   },
+   {
+    "url": "https://www.adac.de/news/maut-oesterreich-wohnmobile/",
+    "titre": "Péage en Autriche : plus de camping-cars ont besoin de la GO-Box (ADAC)",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "location-panne-loueur",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Le camping-car loué tombe en panne et le loueur ne répond pas",
+  "mots": [
+   "location camping-car panne",
+   "loueur injoignable",
+   "fuite dans le camping-car loué",
+   "rembourser les jours perdus",
+   "vacances gâchées location",
+   "frigo en panne location",
+   "dédommagement loueur",
+   "camping-car de location défectueux"
+  ],
+  "reponse": "Prévenez le loueur par écrit, le jour même, avec des photos : c'est ce message daté qui protège vos droits. Un véhicule loué doit marcher pendant toute la location. Sinon, demandez la réparation, un autre véhicule, ou le remboursement des jours perdus.",
+  "verifier": [
+   {
+    "quoi": "Est-ce vraiment une panne ?",
+    "comment": "Relisez la notice du loueur : gaz ouvert, interrupteur général, eau, bouton de sécurité du tuyau de gaz.",
+    "si": "Beaucoup de « pannes » de location se règlent en cinq minutes."
+   },
+   {
+    "quoi": "Le contrat",
+    "comment": "Cherchez le numéro d'assistance et la phrase sur les réparations.",
+    "si": "Souvent, une réparation faite sans accord reste à votre charge."
+   },
+   {
+    "quoi": "Le danger",
+    "comment": "Odeur de gaz, fuite sur une prise, freins ?",
+    "si": "Coupez, sortez, appelez l'assistance avant tout."
+   }
+  ],
+  "etapes": [
+   "Appelez l'assistance du contrat, puis le loueur. Notez l'heure.",
+   "Écrivez aussitôt un message ou un courriel : le défaut, la date, les photos, ce que vous demandez.",
+   "Location par une plateforme : signalez-le aussi dans votre espace client.",
+   "Loueur muet : relancez chaque jour par écrit et gardez toutes les factures (chauffage d'appoint, hôtel, trajet).",
+   "Limitez les dégâts : pompe coupée, eau vidée, seau sous la fuite.",
+   "Au retour, n'acceptez aucun accord sur place si vous n'êtes pas d'accord.",
+   "Ensuite : lettre recommandée avec la somme demandée, puis médiateur de la consommation pour un loueur professionnel."
+  ],
+  "solutions": [
+   {
+    "nom": "Réparation sur place acceptée par écrit",
+    "pour": "Petite panne",
+    "plus": "Les vacances continuent",
+    "moins": "Avancez l'argent seulement avec l'accord",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Autre véhicule ou jours remboursés",
+    "pour": "Panne qui gâche le séjour",
+    "plus": "Compense la perte",
+    "moins": "Il faut souvent insister",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Médiateur, puis tribunal",
+    "pour": "Loueur qui refuse",
+    "plus": "Le médiateur est gratuit",
+    "moins": "Long",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Exemple aux Pays-Bas : fuite à Noël, loueur injoignable dix jours ; 1 500 € rendus pour 22 jours perdus"
+  ],
+  "attention": "Entre particuliers, les règles ne sont pas tout à fait les mêmes : lisez les conditions de la plateforme. Un dégât causé par une mauvaise manœuvre reste à votre charge.",
+  "astuce": "À la remise des clés, faites écrire un numéro qui répond le dimanche et les jours fériés, et filmez les explications.",
+  "voir": [
+   "louer-camping-car",
+   "loueur-garde-caution",
+   "panne-etranger"
+  ],
+  "sources": [
+   {
+    "url": "https://www.degeschillencommissie.nl/uitspraken/compensatie-voor-verkorte-vakantie-wegens-lekkage/",
+    "titre": "Compensation pour des vacances raccourcies par une fuite (commission néerlandaise des litiges)",
+    "langue": "nl"
+   },
+   {
+    "url": "https://mijn.bovag.nl/actueel/nieuws/defect-huurcamper-gebrek-aan-voertuig-of-verkeerd-gebruik",
+    "titre": "Camping-car loué en panne : défaut ou mauvais usage ? (BOVAG)",
+    "langue": "nl"
+   },
+   {
+    "url": "https://kohenavocats.fr/2026/12/06/location-voiture-entre-particuliers-panne-degats-amende-droits-locataire/",
+    "titre": "Location de voiture : panne, dégâts, droits du locataire (cabinet d'avocats)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.quechoisir.org/conseils-location-et-prestations-de-services-entre-particuliers-vos-questions-nos-reponses-n55329",
+    "titre": "Location entre particuliers : questions et réponses (Que Choisir)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "plancher-decolle",
+  "theme": "cellule",
+  "type": "panne",
+  "titre": "Mon sol s'enfonce ou craque, mais il n'est pas mouillé",
+  "mots": [
+   "plancher mou",
+   "sol souple",
+   "sol qui craque",
+   "ça s'enfonce devant l'évier",
+   "sol élastique",
+   "plancher décollé",
+   "délaminage plancher",
+   "sol qui fait clic",
+   "plancher qui sonne creux"
+  ],
+  "reponse": "Le plancher est un sandwich : bois, isolant, bois. Là où l'on piétine le plus, les couches se décollent et le sol devient souple. Faites d'abord mesurer l'humidité ; s'il est sec, un atelier peut souvent le recoller par injection de résine, sans tout démonter.",
+  "verifier": [
+   {
+    "quoi": "L'endroit",
+    "comment": "Appuyez du talon partout, comparez.",
+    "si": "Devant la cuisine ou à l'entrée seulement : usure typique. Le long des murs ou près de la douche : pensez à l'eau."
+   },
+   {
+    "quoi": "L'humidité",
+    "comment": "Humidimètre, ou contrôle au magasin.",
+    "si": "Humide : cherchez la fuite d'abord, un recollage ne tiendrait pas."
+   },
+   {
+    "quoi": "Le bruit",
+    "comment": "Marchez pieds nus, écoutez.",
+    "si": "Le sol craque sans bouger : c'est peut-être un meuble qui frotte. Il s'enfonce : couches décollées."
+   },
+   {
+    "quoi": "L'âge et la garantie",
+    "comment": "Relisez la garantie d'étanchéité et de structure.",
+    "si": "Encore couvert : écrivez au vendeur avec une vidéo avant toute réparation."
+   }
+  ],
+  "etapes": [
+   "Mesurez la zone souple et photographiez-la, avec la date.",
+   "N'attendez pas des années : elle s'agrandit avec les pas.",
+   "Demandez à l'atelier : injection, plaques de renfort ou remplacement, et combien de temps c'est garanti."
+  ],
+  "solutions": [
+   {
+    "nom": "Injection de résine par un atelier",
+    "pour": "Zone sèche et limitée",
+    "plus": "Rapide, sol gardé en place",
+    "moins": "Certains ateliers n'y croient pas : des zones peuvent être manquées",
+    "budget": "Aux Pays-Bas, un atelier annonce 325 € puis 125 € par m² en plus",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Plaques de renfort",
+    "pour": "Zone qui a déjà bougé",
+    "plus": "Solide",
+    "moins": "Un peu de poids et de hauteur",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Refaire une partie du plancher",
+    "pour": "Sol pourri ou grande surface",
+    "plus": "Règle la cause",
+    "moins": "Long et cher",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Injection : environ une journée d'atelier"
+  ],
+  "attention": "Ne percez pas vous-même : des tuyaux, des câbles et parfois le gaz passent sous le plancher.",
+  "astuce": "Un tapis ferme devant la cuisine répartit le poids et retarde l'usure.",
+  "voir": [
+   "sol-changer",
+   "infiltration-que-faire",
+   "garantie-etancheite"
+  ],
+  "sources": [
+   {
+    "url": "https://www.acsifreelife.nl/caravans/techniek-praktijk/va-waarom-kraakt-de-vloer-van-onze-caravan/",
+    "titre": "Pourquoi notre sol craque-t-il ? (ACSI FreeLife)",
+    "langue": "nl"
+   },
+   {
+    "url": "https://www.camperbouwenonderhoud.nl/vloerproblemen-camper-herkennen-oplossen/",
+    "titre": "Problèmes de plancher : causes et solutions (Camperbouw en onderhoud)",
+    "langue": "nl"
+   },
+   {
+    "url": "https://wisselinkcaravans.nl/werkplaats/schadereparatie/bodemreparatie",
+    "titre": "Réparer un plancher souple par injection (Wisselink)",
+    "langue": "nl"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "lithium-endormie",
+  "theme": "energie",
+  "type": "panne",
+  "titre": "Plus rien ne s'allume : ma batterie lithium s'est-elle endormie ?",
+  "mots": [
+   "batterie lithium 0 volt",
+   "lithium endormie",
+   "réveiller une batterie lithium",
+   "batterie lithium ne répond plus",
+   "plus de courant cellule lithium",
+   "protection batterie lithium coupée",
+   "le chargeur ne voit pas la batterie",
+   "batterie lithium morte après l'hiver"
+  ],
+  "reponse": "Probablement. Quand elle est trop vide, une batterie lithium se coupe toute seule pour se protéger : elle affiche presque 0 volt alors qu'elle n'est pas morte. Branchez-vous au 230 V : la charge la réveille souvent.",
+  "verifier": [
+   {
+    "quoi": "L'interrupteur général",
+    "comment": "Est-il bien sur marche ?",
+    "si": "Coupé : c'était cela."
+   },
+   {
+    "quoi": "L'application de la batterie",
+    "comment": "Ouvrez-la à côté de la batterie.",
+    "si": "Elle affiche « protection » ou un bouton d'arrêt : rallumez-la depuis l'application."
+   },
+   {
+    "quoi": "La température",
+    "comment": "Fait-il moins de 0 °C près de la batterie ?",
+    "si": "Oui : réchauffez la cellule d'abord, elle refuse de charger au froid."
+   },
+   {
+    "quoi": "Le gros fusible",
+    "comment": "Près de la batterie, regardez-le interrupteur coupé.",
+    "si": "Fondu : atelier, il y a une raison."
+   }
+  ],
+  "etapes": [
+   "Éteignez tout ce qui consomme.",
+   "Branchez le 230 V et laissez-lui un peu de temps.",
+   "Toujours rien : utilisez le bouton ou l'application de la batterie.",
+   "Encore rien : démarrez le moteur quelques minutes, certains modèles se réveillent ainsi.",
+   "Dès qu'elle revient, faites une charge complète.",
+   "Rien n'y fait : chargeur pour lithium avec fonction de réveil, ou atelier."
+  ],
+  "solutions": [
+   {
+    "nom": "Chargeur pour lithium avec fonction de réveil",
+    "pour": "Batterie souvent oubliée vide",
+    "plus": "Réveille en douceur",
+    "moins": "Doit convenir à votre batterie",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Contrôle de la batterie",
+    "pour": "Elle se rendort après une charge complète",
+    "plus": "Dit si elle est abîmée ou si quelque chose la vide",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Batterie gonflée, chaude ou qui sent : ne chargez pas, éloignez-vous. Ne l'ouvrez pas et ne contournez jamais sa protection. En roulant, une lithium se recharge toujours par un booster de charge.",
+  "astuce": "Avant de laisser le véhicule, coupez l'interrupteur général : c'est une petite consommation oubliée qui l'endort.",
+  "voir": [
+   "lithium-froid",
+   "hivernage-batteries",
+   "coupe-batterie"
+  ],
+  "sources": [
+   {
+    "url": "https://linderscampers.nl/faq-elektra/",
+    "titre": "Questions fréquentes : électricité (Linders)",
+    "langue": "nl"
+   },
+   {
+    "url": "https://www.acculaders.nl/blogs/blog-acculaders/lifepo4-accu-laadt-niet-error-bms/",
+    "titre": "Batterie lithium qui ne charge pas : la protection (Acculaders)",
+    "langue": "nl"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "sprinter-mode-repos",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Mon Sprinter vide sa batterie à l'arrêt : comment activer son mode repos ?",
+  "mots": [
+   "mode repos sprinter",
+   "mode veille sprinter",
+   "batterie sprinter vide à l'arrêt",
+   "sprinter ne démarre plus après l'hiver",
+   "mercedes camping-car batterie",
+   "ruststand",
+   "standby mode sprinter",
+   "sprinter immobilisé longtemps"
+  ],
+  "reponse": "Les Sprinter récents ont dans leurs menus un mode repos : il endort les calculateurs et la connexion au constructeur, qui vident la batterie du moteur. À activer dès que le véhicule reste plusieurs semaines sans rouler.",
+  "verifier": [
+   {
+    "quoi": "Votre modèle",
+    "comment": "Contact mis, écran central : réglages du véhicule, puis « ouvrir / fermer », puis « mode repos ».",
+    "si": "Pas de ligne : cherchez « immobilisation » dans la notice, ou demandez au réseau Mercedes."
+   },
+   {
+    "quoi": "Le contact est-il vraiment mis ?",
+    "comment": "Sur certains, il faut appuyer deux fois : tous les voyants s'allument.",
+    "si": "Un seul voyant : appuyez encore."
+   },
+   {
+    "quoi": "Ce qui a été ajouté",
+    "comment": "Traceur, alarme ou caméra branchés sur la batterie moteur ?",
+    "si": "Ils continuent à consommer : le mode repos ne les coupe pas."
+   }
+  ],
+  "etapes": [
+   "Batterie du moteur bien chargée, mettez le contact.",
+   "Activez le mode repos dans le menu.",
+   "Coupez aussi l'interrupteur général de la cellule.",
+   "Au retour, vérifiez que l'alarme et l'application du téléphone sont revenues."
+  ],
+  "solutions": [
+   {
+    "nom": "Mode repos du véhicule",
+    "pour": "Arrêt de plusieurs semaines",
+    "plus": "Gratuit, déjà là",
+    "moins": "Alarme et services connectés peuvent s'arrêter",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Chargeur d'entretien",
+    "pour": "Prise à portée",
+    "plus": "Batterie toujours pleine",
+    "moins": "Il faut une prise",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Un vendeur annonce jusqu'à 20 semaines sans recharge, sur un modèle récent"
+  ],
+  "attention": "Ne débranchez pas la batterie d'un véhicule récent sans lire la notice. Un concessionnaire belge prévient que sauter ce mode repos peut compter contre vous pour la garantie de la batterie.",
+  "astuce": "",
+  "voir": [
+   "batterie-moteur-vide",
+   "demarrer-cables",
+   "sprinter-defauts"
+  ],
+  "sources": [
+   {
+    "url": "https://www.campingtrend.nl/nieuws/lege-startaccu-mercedes-sprinter-voorkomen-mbux-ruststand/",
+    "titre": "Éviter la batterie vide du Sprinter avec le mode repos (Campingtrend)",
+    "langue": "nl"
+   },
+   {
+    "url": "https://www.dicar.be/faq/startaccu-startbatterij/de-stand-by-stand-in-uw-motorhome-op-mercedes-sprinter-basis/",
+    "titre": "Le mode veille des camping-cars sur Sprinter (Dicar)",
+    "langue": "nl"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "batterie-moteur-depuis-cellule",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Moteur à plat, cellule pleine : puis-je recharger l'une avec l'autre ?",
+  "mots": [
+   "démarrer avec la batterie cellule",
+   "recharger la batterie moteur avec la cellule",
+   "bouton de secours démarrage",
+   "batterie moteur vide batterie cellule pleine",
+   "batterie moteur panneaux solaires",
+   "entretenir la batterie moteur",
+   "transférer le courant vers la batterie moteur"
+  ],
+  "reponse": "Oui, mais seulement avec un appareil prévu pour cela. Certains camping-cars récents ont un bouton sur leur chargeur : la batterie cellule recharge un peu la batterie du moteur, assez pour démarrer. Ne reliez jamais les deux avec des câbles.",
+  "verifier": [
+   {
+    "quoi": "Le chargeur de bord",
+    "comment": "Cherchez un bouton ou « démarrage de secours » dans sa notice.",
+    "si": "Il existe : suivez la notice."
+   },
+   {
+    "quoi": "La batterie cellule",
+    "comment": "Lisez sa tension.",
+    "si": "Il faut en général au moins 11,8 V."
+   },
+   {
+    "quoi": "Les branchements",
+    "comment": "Moteur arrêté et 230 V débranché ?",
+    "si": "Sinon, sur les modèles cités, la fonction ne part pas."
+   }
+  ],
+  "etapes": [
+   "Coupez lumières, chauffage et pompe.",
+   "Appuyez sur le bouton et attendez le temps indiqué.",
+   "Essayez de démarrer. Au besoin, recommencez une fois.",
+   "Roulez une heure, puis faites contrôler la batterie du moteur."
+  ],
+  "solutions": [
+   {
+    "nom": "Booster de démarrage portable",
+    "pour": "Tout le monde",
+    "plus": "Marche sans autre véhicule",
+    "moins": "À garder chargé",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Petit chargeur qui entretient la batterie moteur depuis la cellule",
+    "pour": "Longs séjours sans bouger, panneaux solaires",
+    "plus": "Automatique",
+    "moins": "À poser et à régler",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Régulateur solaire à deux sorties",
+    "pour": "Panneau déjà posé",
+    "plus": "Entretient les deux batteries",
+    "moins": "Peu de courant l'hiver",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Une batterie cellule n'est pas faite pour lancer un moteur : la relier en direct l'abîme, et une lithium peut se couper net.",
+  "astuce": "Sur un porteur récent, ouvrir souvent les portes réveille l'électronique et vide la batterie du moteur en quelques jours, même sans radio.",
+  "voir": [
+   "batterie-moteur-vide",
+   "demarrer-cables",
+   "recharger-en-roulant"
+  ],
+  "sources": [
+   {
+    "url": "https://linderscampers.nl/faq-elektra/",
+    "titre": "Le moteur ne démarre plus, batterie vide (Linders)",
+    "langue": "nl"
+   },
+   {
+    "url": "https://www.vanlifeplatform.nl/een-lege-startaccu-in-je-camper-voorkomen/",
+    "titre": "Éviter la batterie de démarrage vide (Vanlife Platform)",
+    "langue": "nl"
+   },
+   {
+    "url": "https://www.dicar.be/wp-content/uploads/2024/05/Dicar_Handleiding_gebruikvanjouwmotorhome2024.pdf",
+    "titre": "Manuel du camping-car, chapitre batteries (Dicar)",
+    "langue": "nl"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "atelier-refuse-achete-ailleurs",
+  "theme": "entretien",
+  "type": "vie",
+  "titre": "Aucun atelier ne prend mon camping-car parce que je l'ai acheté ailleurs",
+  "mots": [
+   "concession refuse mon camping-car",
+   "pas de rendez-vous atelier",
+   "acheté ailleurs",
+   "vendeur sans atelier",
+   "atelier complet jusqu'à l'automne",
+   "entretien camping-car introuvable",
+   "garantie refusée par un autre concessionnaire"
+  ],
+  "reponse": "C'est fréquent : en saison, les ateliers gardent leurs places pour leurs propres clients. Demandez un rendez-vous entre novembre et février, c'est là qu'ils prennent les nouveaux. Avant d'acheter, demandez toujours si le vendeur a son atelier.",
+  "verifier": [
+   {
+    "quoi": "L'urgence",
+    "comment": "Gaz, freins, eau qui entre ?",
+    "si": "Dites-le tout de suite : ces pannes passent souvent avant."
+   },
+   {
+    "quoi": "Le type de travail",
+    "comment": "Moteur ou cellule ?",
+    "si": "Moteur : un garage d'utilitaires suffit. Cellule : concession ou réparateur itinérant."
+   },
+   {
+    "quoi": "La garantie",
+    "comment": "Pouvez-vous faire réparer ailleurs ?",
+    "si": "Demandez l'accord écrit du vendeur ou de la marque avant."
+   }
+  ],
+  "etapes": [
+   "Écrivez à trois ateliers avec le modèle, l'année, la panne, une photo et vos dates.",
+   "Acceptez une date d'hiver et demandez à être rappelé en cas d'annulation.",
+   "Faites-y ensuite l'entretien annuel : vous devenez client de la maison."
+  ],
+  "solutions": [
+   {
+    "nom": "Rendez-vous d'hiver",
+    "pour": "Tout ce qui peut attendre",
+    "plus": "Plus de places, plus de temps",
+    "moins": "Il faut prévoir",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Réparateur itinérant de camping-cars",
+    "pour": "Panne de cellule, véhicule difficile à déplacer",
+    "plus": "Vient à vous",
+    "moins": "Peu nombreux, vérifiez son assurance",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Exemple d'un concessionnaire néerlandais : nouveaux clients de novembre à février seulement"
+  ],
+  "attention": "",
+  "astuce": "Prix trop beau chez un vendeur sans atelier ? Appelez avant l'atelier le plus proche de chez vous et demandez s'il prendra ce véhicule.",
+  "voir": [
+   "choisir-garage",
+   "garantie-loin-du-vendeur",
+   "reparation-qui-traine"
+  ],
+  "sources": [
+   {
+    "url": "https://linderscampers.nl/werkplaats/",
+    "titre": "L'atelier : qui est accepté, et quand (Linders)",
+    "langue": "nl"
+   }
+  ],
+  "confiance": "moyenne"
+ }
+]

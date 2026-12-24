@@ -47,7 +47,7 @@ function backupNow(db, dataDir) {
 
 // The code of the site as it runs on the server (the data folder is saved apart, just above).
 const APP_ROOT = path.join(__dirname, '..');
-const CODE = ['server', 'public', 'tools', 'docs', 'test', 'package.json', 'README.md', 'CLAUDE.md', 'Dockerfile', 'docker-compose.yml', 'render.yaml'];
+const CODE = ['server', 'public', 'guide', 'tools', 'docs', 'test', 'package.json', 'README.md', 'CLAUDE.md', 'Dockerfile', 'docker-compose.yml', 'render.yaml'];
 function codeVersion() {
   const r = spawnSync('git', ['-C', APP_ROOT, 'rev-parse', '--short=10', 'HEAD'], { stdio: 'pipe' });
   return r.status === 0 ? String(r.stdout).trim() : '';

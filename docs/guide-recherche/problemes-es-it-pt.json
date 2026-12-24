@@ -1,0 +1,5216 @@
+[
+ {
+  "theme": "climat",
+  "probleme": "En été, même garé à l'ombre, mon fourgon devient un four",
+  "variantes": [
+   "il fait 39 degrés dedans",
+   "la cellule a emmagasiné la chaleur",
+   "on étouffe en rentrant de balade"
+  ],
+  "type": "manque",
+  "frequence": 5,
+  "deja": "p_chaleur",
+  "solutions_vues": [
+   "Un véhicule fermé ne descend jamais sous la température extérieure sans climatisation",
+   "Ouvrir en grand lanterneaux, baies et portes dès la fin de journée : la température redevient supportable en quelques dizaines de minutes",
+   "Aérateur de toit motorisé en extraction, une baie ouverte côté ombre",
+   "Climatisation seulement si l'on est branché, ou très grosse réserve lithium"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/caldo-in-van/273758",
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/camper-fresco-anche-d-estate/22073"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Mes stores intérieurs fermés ne suffisent pas : la chaleur entre quand même par les vitres",
+  "variantes": [
+   "rideaux isotherme dedans ou dehors ?",
+   "le pare-brise chauffe comme un radiateur",
+   "volets intérieurs brûlants"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "p_chaleur",
+  "solutions_vues": [
+   "Arrêter le soleil avant la vitre : protections réfléchissantes posées à l'extérieur de la cabine et des baies",
+   "Volet extérieur isotherme pour le pare-brise et les vitres de cabine",
+   "Baies entrouvertes derrière l'écran extérieur pour garder un courant d'air"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/camper-fresco-anche-d-estate/22073"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Rafraîchisseur à eau ou vraie climatisation : lequel marche vraiment quand il fait lourd ?",
+  "variantes": [
+   "le rafraîchisseur ne sert à rien au bord de la mer",
+   "climatiseur évaporatif 12 V",
+   "humidificateur de toit"
+  ],
+  "type": "projet",
+  "frequence": 5,
+  "deja": "x_rafraich",
+  "solutions_vues": [
+   "Le rafraîchisseur à eau marche en air sec ; avec 38 °C et 70 % d'humidité, les nuits restent invivables",
+   "Il fonctionne en 12 V, donc utilisable en roulant et sans borne",
+   "La climatisation à compresseur est la seule à faire vraiment baisser la température, mais demande le 230 V ou un très gros parc lithium"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/raffrescare-cellula/254472",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=8334"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "climat",
+  "probleme": "Climatiseur 12 V à bas prix trouvé sur internet : bonne ou mauvaise affaire ?",
+  "variantes": [
+   "clim 12v chinoise",
+   "aire acondicionado 12v chino",
+   "clim de camion sur mon fourgon"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Vérifier la puissance annoncée, la consommation réelle et le type de gaz réfrigérant (certains utilisent un gaz ancien, cher et difficile à recharger)",
+   "Préférer un modèle à vitesse variable (inverter)",
+   "Prévoir la réserve de batterie avant d'acheter",
+   "Pose et charge en gaz par un professionnel"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/condizionatore-12v/274776"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "climat",
+  "probleme": "Mon climatiseur mobile de maison refroidit mal dans le camping-car",
+  "variantes": [
+   "clim portable avec tuyau",
+   "pingouin",
+   "ar condicionado portátil"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "deja": "h_clim",
+  "solutions_vues": [
+   "Un appareil à un seul tuyau rejette l'air de la cellule dehors et aspire donc de l'air chaud par toutes les entrées",
+   "Préférer un appareil en deux parties (split) ou une climatisation de toit ou de soute",
+   "Boucher le passage du tuyau avec un panneau adapté"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/camper-fresco-anche-d-estate/22073",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=8319"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "climat",
+  "probleme": "Le lit de pavillon ou la capucine est une étuve la nuit",
+  "variantes": [
+   "la capucine chauffe comme une cocotte",
+   "chaleur sous le toit"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "deja": "p_chaleur",
+  "solutions_vues": [
+   "Protection extérieure du pare-brise et des vitres de cabine pour ne pas chauffer la capucine par-dessous",
+   "Lanterneau avec extracteur au-dessus du lit",
+   "Dormir en bas les nuits de canicule"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/camper-fresco-anche-d-estate/22073"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Je dois faire une longue route en pleine canicule : à quelle heure partir et que surveiller ?",
+  "variantes": [
+   "7 heures de route à 40 degrés",
+   "rouler avec la chaleur extrême",
+   "étape sans ombre"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Rouler tôt le matin ou tard le soir, éviter l'après-midi",
+   "Climatisation de cabine réglée vers 27-28 °C, eau fraîche à portée de main",
+   "Prévoir une étape avec ombre ou branchement, car l'arrêt est plus pénible que la route",
+   "Avancer le départ d'un jour si l'on doit prendre un bateau"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/guidare-tante-ore-con-il-caldo-estremo/267240",
+   "https://www.camperonline.it/forum/informarsi/comportamenti/viaggiare-con-il-caldo/108715"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Où se garer pour ne pas cuire la nuit pendant une vague de chaleur ?",
+  "variantes": [
+   "le bitume rend la chaleur la nuit",
+   "dormir au frais en van",
+   "ola de calor"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_chaleur",
+  "solutions_vues": [
+   "Éviter le goudron et le béton, qui rendent la nuit la chaleur du jour",
+   "Chercher l'altitude, l'herbe, un endroit ventilé et l'ombre de l'après-midi",
+   "Choisir la place selon l'orientation du soleil le soir et le matin"
+  ],
+  "sources": [
+   "https://www.espaciofurgo.com/dormir-camper-ola-calor-40-grados-verano/",
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/caldo-in-van/273758"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Peut-on dormir baies ouvertes sans risquer de se faire visiter ?",
+  "variantes": [
+   "peur de laisser les fenêtres ouvertes la nuit",
+   "chaleur ou sécurité, il faut choisir"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "deja": "p_vol",
+  "solutions_vues": [
+   "Lanterneaux ouverts plutôt que les baies à portée de main",
+   "Alarme périmétrique et détecteur d'ouverture",
+   "Choisir une aire fréquentée quand il fait trop chaud pour fermer",
+   "Ventilateur 12 V au-dessus du lit"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/paauuraaa-e-finestrini/183130",
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/da-dove-entra-il-ladro/265913"
+  ]
+ },
+ {
+  "theme": "famille",
+  "probleme": "Mon chat ou mon chien voyage dans la cellule en pleine chaleur : comment le rafraîchir ?",
+  "variantes": [
+   "le chat halète dans le camping-car",
+   "chien qui souffre de la chaleur",
+   "grand chien la nuit à 30 degrés"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "deja": "p_chien",
+  "solutions_vues": [
+   "Ventilateur 230 V de 25 à 50 W sur convertisseur, alimenté le jour par le panneau solaire",
+   "Place à l'ombre, lanterneaux ouverts, eau fraîche en permanence",
+   "Tapis rafraîchissant du commerce",
+   "Ne jamais le laisser seul en pleine chaleur ; choisir une place avec branchement et climatisation"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/raffrescare-cellula/254472",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=24&t=3617"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "famille",
+  "probleme": "Puis-je laisser mon chien seul dans le camping-car pendant les courses ou une visite ?",
+  "variantes": [
+   "chien seul dans la cellule",
+   "dejar el perro en la autocaravana",
+   "musée interdit aux chiens"
+  ],
+  "type": "vie",
+  "frequence": 5,
+  "deja": "p_chien",
+  "solutions_vues": [
+   "Rester d'abord quelques minutes avec lui pour vérifier que la cellule ne chauffe pas",
+   "Ombre, lanterneau ouvert, eau, absence courte et hors heures chaudes",
+   "Thermomètre connecté qui prévient sur le téléphone",
+   "L'habituer peu à peu à rester seul"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/normative/cani-sul-camper/94231"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Mon frigo trimixte ne tient plus le froid dès qu'il fait plus de 35 °C",
+  "variantes": [
+   "la nevera no baja de 15",
+   "frigo tiède pendant la canicule",
+   "le frigo n'aime pas le soleil"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "deja": "p_frigochaud",
+  "solutions_vues": [
+   "Garer le côté du frigo à l'ombre, surtout l'après-midi",
+   "Ne rien poser devant les grilles ni contre les ailettes à l'intérieur",
+   "Un ou deux petits ventilateurs 12 V commandés par un thermostat, qui aspirent l'air chaud par la grille du haut",
+   "Remplir le soir, ouvrir le moins possible",
+   "Mettre le véhicule de niveau"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=6492"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Je veux ajouter des ventilateurs derrière mon frigo : où les mettre et comment les commander ?",
+  "variantes": [
+   "kit ventilateurs frigo",
+   "ventole frigo",
+   "ventiladores nevera autocaravana"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": "p_frigochaud",
+  "solutions_vues": [
+   "Kit ventilateurs avec thermostat : démarre seul quand l'arrière chauffe",
+   "Toujours près de la grille du haut et en extraction : souffler par le bas peut gêner la flamme et pousser les gaz brûlés dans la cellule",
+   "Ne pas boucher le passage naturel de l'air quand ils sont arrêtés",
+   "Pose par le magasin ou l'atelier"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/ultima-frontiera-ventoline-frigo/274093",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=8380"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Puis-je laisser le frigo allumé au gaz pendant que je suis à la plage en plein soleil ?",
+  "variantes": [
+   "peur que les grilles fondent",
+   "frigo au gaz sans surveillance"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Les grilles sont prévues pour cette chaleur : c'est l'usage normal du frigo quand on n'est pas branché",
+   "Garer si possible le côté du frigo à l'opposé du soleil",
+   "Faire vérifier régulièrement le brûleur et l'étanchéité gaz",
+   "Détecteur de gaz en état"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=6492"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Je veux remplacer mon frigo trimixte par un frigo à compresseur",
+  "variantes": [
+   "cambio trivalente a compresor",
+   "sostituire frigo trivalente",
+   "frigo 12 V à la place du gaz"
+  ],
+  "type": "projet",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Fait plus de froid par forte chaleur et n'a pas besoin d'être de niveau",
+   "Consomme la batterie : prévoir panneau solaire et batterie suffisants (lithium recommandé avec booster)",
+   "Vérifier les dimensions de la niche et boucher les grilles devenues inutiles",
+   "Neutraliser l'arrivée de gaz par un atelier"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/sostituzione-frigo/275122",
+   "https://www.camperonline.it/forum/tecnica/accessori/sostituzione-frigo-trivalente-con-compressore/274586",
+   "https://www.camperonline.it/forum/tecnica/accessori/sostituzione-frigo-dometic-rm7505-con-vitrifrigo/274135",
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/frigo-compressore/270839"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Trimixte ou compresseur : lequel choisir quand on voyage surtout dans le Sud ?",
+  "variantes": [
+   "frigo a compressore o trivalente",
+   "neveras a compresor"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Compresseur : bien meilleur par grosse chaleur, mais dépend de la batterie",
+   "Trimixte : très autonome au gaz, silencieux, mais peine au-dessus de 35 °C",
+   "Dans un fourgon, le compresseur évite les grilles dans la paroi"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/frigo-a-compressore-o-trivalente/273509",
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/frigo-a-compressore-e-agm-convivenza-impossible/273781"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Mon nouveau frigo à compresseur fait trop de bruit la nuit",
+  "variantes": [
+   "frigorifero rumorosissimo",
+   "le compresseur me réveille"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "x_bruitnuit",
+  "solutions_vues": [
+   "Mode nuit ou vitesse réduite si l'appareil en a un",
+   "Refroidir fort avant de dormir puis remonter la consigne",
+   "Vérifier la fixation et la ventilation de la niche",
+   "Isolant phonique adapté posé par l'atelier"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/summit-600l-2026-frigorifero-rumorosissimo/274359"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Faut-il laisser le frigo trimixte sur le 12 V, le gaz ou le 230 V en roulant ?",
+  "variantes": [
+   "frigo qui refroidit peu en roulant sur le 12 V",
+   "frigo automatique qui passe tout seul"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "En roulant : 12 V, avec un froid seulement maintenu, donc refroidir la veille au 230 V ou au gaz",
+   "À l'arrêt : 230 V si branché, sinon gaz",
+   "Le 12 V à l'arrêt vide la batterie en quelques heures",
+   "Faire vérifier la section des câbles s'il ne fait plus aucun froid en roulant"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/frigorifero-trivalente-forzato-a-batteria/273874",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=9672"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Je branche mon frigo trimixte sur un convertisseur pour économiser le gaz : bonne idée ?",
+  "variantes": [
+   "conectar nevera trivalente a inversor",
+   "trivalente sotto inverter"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Consommation continue importante : intéressant seulement en plein soleil avec beaucoup de panneaux et une batterie lithium",
+   "Couper automatiquement quand la batterie baisse",
+   "Demander à un électricien de camping-car avant de modifier"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/frigorifero-trivalente-sotto-inverter-e-corretto/265705",
+   "https://www.camperonline.it/forum/tecnica/accessori/inverter-per-frigo/274415"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "entretien",
+  "probleme": "De la sciure tombe de mon lanterneau : des fourmis font leur nid dans la paroi",
+  "variantes": [
+   "formiche carpentiere",
+   "fourmis avec des ailes dans la cellule",
+   "petite sciure sur la table"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_insectes",
+  "solutions_vues": [
+   "Des fourmis charpentières peuvent creuser le bois entre le lanterneau et le toit",
+   "Chercher la fente et faire contrôler l'étanchéité : le bois humide les attire",
+   "Boîtes-appâts qui empoisonnent le nid plutôt que l'aérosol, qui déplace la colonie",
+   "Ne pas rester des jours sous un arbre dont les branches touchent le toit"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/formiche-in-camper/267820",
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/invasione-di-formiche/231556"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Des fourmis montent dans le camping-car par les roues, le câble ou les cales au camping",
+  "variantes": [
+   "hormigas en la autocaravana",
+   "colonne de fourmis sur la rallonge",
+   "sos hormigas"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "deja": "p_insectes",
+  "solutions_vues": [
+   "Regarder le sol avant de se garer : éviter les fourmilières",
+   "Traiter les points de contact avec le sol : roues, cales, béquilles, câble électrique, tuyau",
+   "Appâts en boîte à l'intérieur, près du passage",
+   "Aliments dans des boîtes hermétiques"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/formiche/263248"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "entretien",
+  "probleme": "J'ai rapporté des cafards dans le camping-car, probablement dans un carton",
+  "variantes": [
+   "blatte in camper",
+   "cucarachas en la furgo",
+   "cafard sous l'évier la nuit"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_insectes",
+  "solutions_vues": [
+   "Ne pas embarquer de cartons ou cagettes de magasin",
+   "Pièges et gel appât dans les coins sombres et chauds (derrière le frigo, sous l'évier)",
+   "Supprimer l'humidité et les miettes, contenants à couvercle vissé",
+   "Entreprise de désinsectisation si l'on en voit encore après deux semaines"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/varie/altro-non-sui-camper/problema-con-scarafaggi/271342",
+   "https://www.directoalpaladar.com/limpieza-y-orden/como-exterminar-cucarachas-tu-cocina-todo-que-tienes-saber-para-acabar-ellas-que-no-vuelvan"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Des punaises vertes s'installent dans les joints de portes et les serrures à l'automne",
+  "variantes": [
+   "cimici nel camper",
+   "insectes verts qui bourdonnent"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": "p_insectes",
+  "solutions_vues": [
+   "Insecticide spécial punaises sur les joints et poignées, qui évite leur retour",
+   "Contrôler joints et poignées avant de partir",
+   "Housse respirante pendant l'hivernage"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/cimici-o-puzzole/144063"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Des araignées ont bouché le brûleur ou l'arrivée d'air de mon chauffage ou de mon frigo",
+  "variantes": [
+   "trumragni",
+   "toile d'araignée dans le gicleur",
+   "le frigo ne s'allume plus après l'hiver"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "x_guepes",
+  "solutions_vues": [
+   "Panne classique après un long arrêt",
+   "Regarder les grilles extérieures sans rien démonter",
+   "Nettoyage du brûleur par l'atelier",
+   "Grilles anti-insectes posées à l'extérieur, compatibles avec l'appareil"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/sti-trumragni/275201",
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/ragni/179015"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Les moustiques et moucherons collés sur l'avant du camping-car ne partent plus",
+  "variantes": [
+   "moscerini sulla carrozzeria",
+   "insectes secs sur la capucine",
+   "mosquitos en el frontal"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_lavage",
+  "solutions_vues": [
+   "Nettoyer le jour même, avant que ça sèche au soleil",
+   "Démoustiqueur du commerce, puis cire ou protection qui empêche d'accrocher",
+   "Rouler un peu moins vite réduit fortement les impacts",
+   "Certaines stations de lavage ont un programme anti-moustiques"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/moscerini-ed-altro/274036"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Un rat ou des souris rongent les durites de lave-glace et les fils pendant l'hivernage",
+  "variantes": [
+   "ratos na autocaravana",
+   "topo nella cellula",
+   "fils mangés au garage"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_souris",
+  "solutions_vues": [
+   "Boucher tous les trous entre la cellule et l'extérieur avec de la tôle perforée ou un grillage fin",
+   "Pièges ou postes d'appât relevés après chaque voyage",
+   "Aucun aliment laissé à bord",
+   "Appareil à ultrasons pour véhicule"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=7475",
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/topo-nella-cellula/42220"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "La station refuse de remplir ma bouteille de gaz rechargeable (GPL) en Espagne",
+  "variantes": [
+   "no se puede repostar GLP",
+   "prohibido llenar botellas GLP",
+   "Repsol refuse"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": "p_pleingpl",
+  "solutions_vues": [
+   "La règle espagnole réserve le GPL des pompes à la propulsion : certaines stations refusent, d'autres tolèrent",
+   "Une bouteille fixe avec prise de remplissage extérieure passe mieux qu'une bouteille à la main",
+   "Garder une bouteille classique de secours",
+   "Demander avant de se brancher et changer de station en cas de refus"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/spagna-caricamento-bombola-gas-gpl-frigo-fornell/271162"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "gaz",
+  "probleme": "En Italie, on refuse de remplir mon réservoir de GPL, même homologué sur la carte grise",
+  "variantes": [
+   "bombolone GPL rifiutato",
+   "rifornimento GPL camper vietato"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": "p_pleingpl",
+  "solutions_vues": [
+   "Pratique différente selon les régions (refus signalés dans le Trentin et le Haut-Adige)",
+   "Faire le plein avant d'arriver dans ces régions",
+   "Avoir les papiers d'homologation à portée de main",
+   "Garder une bouteille d'échange locale en secours"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/rifornimento-gpl-che-problema/268880",
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/ricaricare-le-bombole-senza-problemi/269174"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Je n'ai pas le bon embout pour faire le plein de GPL à l'étranger",
+  "variantes": [
+   "adaptateur dish, baïonnette, ACME, euronozzle",
+   "adattatore GPL Spagna"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "p_pleingpl",
+  "solutions_vues": [
+   "Embouts différents selon les pays : l'Espagne mélange deux systèmes",
+   "Acheter le jeu d'embouts avant de partir, en magasin spécialisé",
+   "Dans une station avec pompiste, demander l'embout",
+   "Se faire montrer une première fois : le GPL ne pardonne pas l'improvisation"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/spagna-caricamento-bombola-gas-gpl-frigo-fornell/271162"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "En hiver, mon gaz ne sort plus : j'ai fait le plein de GPL dans le Sud",
+  "variantes": [
+   "bombolone non gassifica",
+   "GPL d'été en montagne",
+   "butane gelé"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "nogas",
+  "solutions_vues": [
+   "Le GPL vendu dans les régions chaudes contient beaucoup de butane, qui ne s'évapore plus par grand froid",
+   "Finir le mélange d'été puis refaire le plein en montagne ou dans un pays froid",
+   "Bouteille de propane d'échange en secours",
+   "Demander à l'atelier un système de réchauffage homologué de la bouteille ou du détendeur"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/basse-temperature-bombolone/275215"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Comment savoir ce qu'il reste dans ma bouteille de gaz ?",
+  "variantes": [
+   "bombole gas misurazione contenuto",
+   "comprobador gas bombona",
+   "peser la bouteille"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "p_gaz",
+  "solutions_vues": [
+   "Testeur à ultrasons posé bien droit contre la paroi, propre : seulement sur bouteilles en acier ou aluminium",
+   "Bouteille composite translucide : on voit le niveau avec une lampe derrière",
+   "Balance sous la bouteille reliée au téléphone",
+   "Noter la date de mise en service pour connaître sa consommation"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/bombole-gas-misurazione-contenuto/275242",
+   "https://www.camperonline.it/forum/tecnica/accessori/sonda-gas/274827",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=8604"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Combien de jours dure une bouteille de gaz en voyage ?",
+  "variantes": [
+   "duración bombona autocaravana",
+   "j'ai peur de manquer de gaz à l'étranger"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_gaz",
+  "solutions_vues": [
+   "Un couple avec chauffage au gazole cite environ 28 à 30 jours pour une petite bouteille composite de 6 kg, en cuisinant peu",
+   "Se brancher au 230 V dès que possible pour économiser le frigo",
+   "Deux bouteilles, une pleine en réserve"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=8137"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "gaz",
+  "probleme": "En France avec une bouteille espagnole ou portugaise : quel raccord me faut-il ?",
+  "variantes": [
+   "gás em França",
+   "redutor de encaixe",
+   "bombona española en Francia"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "p_gazetranger",
+  "solutions_vues": [
+   "Acheter une bouteille du pays et l'adaptateur correspondant (adaptateur, pas un second détendeur)",
+   "Bouteille rechargeable avec embouts si l'on voyage beaucoup",
+   "Tuyau et détendeur contrôlés par un professionnel"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=9691",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=12&t=9656",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=9180"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Le marchand me vend une bouteille avec un détendeur à visser : dois-je l'ajouter au mien ?",
+  "variantes": [
+   "redutor ou adaptador ?",
+   "deux détendeurs l'un après l'autre"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "x_bouteilleraccord",
+  "solutions_vues": [
+   "Non : le véhicule a déjà son détendeur de 30 mbar ; il faut un adaptateur à pression libre",
+   "Le tuyau entre la bouteille et le détendeur doit être un tuyau haute pression",
+   "Faire la première installation par un professionnel"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=12&t=9656",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=8832",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=8014"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Le prix de la bouteille de gaz varie du simple au double selon l'endroit où je l'achète",
+  "variantes": [
+   "bombola 10 kg quanto la pagate",
+   "precio bombona propano gasolinera"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "En Espagne, prix officiel fixé pour la livraison à domicile ; les stations-service et aires ajoutent leur marge",
+   "Changer la bouteille avant d'être à sec pour ne pas acheter au plus cher",
+   "Garder une bouteille de réserve à la maison"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/bombola-10-kg-quanto-la-pagate/274790"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Peut-on embarquer ses bouteilles de gaz sur le ferry (Corse, Sardaigne, Maroc) ?",
+  "variantes": [
+   "bouteilles interdites ferry Corse",
+   "botijas de gás ferries"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": "x_ferry",
+  "solutions_vues": [
+   "Certaines compagnies ont limité ou interdit les bouteilles : lire les conditions avant d'acheter le billet",
+   "Fermer les bouteilles et couper le frigo à gaz pendant la traversée",
+   "Garder le reçu ou le règlement de la compagnie sur soi"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=12&t=8045"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Mon camping-car dépasse les 3,5 tonnes dès qu'on part à quatre avec l'eau et les vélos",
+  "variantes": [
+   "peso en ruta",
+   "fuori peso",
+   "je dépasse de 500 kg",
+   "PTAC, MMA, MMTA"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": "p_poids",
+  "solutions_vues": [
+   "Se peser plein fait sur une balance publique ou en atelier, essieu par essieu",
+   "Voyager avec moins d'eau, vélos et charges lourdes au plus près des essieux",
+   "Demander un certificat pour augmenter le poids autorisé si le châssis le permet",
+   "En cas d'accident, la surcharge pèse plus lourd que l'amende"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/normative/fuori-peso-che-significa-e-cosa-rischiamo/261367",
+   "https://www.camperonline.it/forum/informarsi/normative/controlli-sul-peso-del-camper/269558"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "admin",
+  "probleme": "Peut-on être pesé sur la route, et que se passe-t-il si je suis trop lourd ?",
+  "variantes": [
+   "control de peso Francia",
+   "contrôle à la bascule de l'autoroute"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": "p_poids",
+  "solutions_vues": [
+   "Contrôles rares mais réels : France (péages), frontière d'Irun, Autriche",
+   "L'excédent peut devoir être déchargé sur place avant de repartir",
+   "Vérifier aussi le poids maximal de son propre véhicule s'il est inférieur à 3,5 t"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/normative/fuoripeso-35-t/268265",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=8018"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "admin",
+  "probleme": "Mon permis B me permettra-t-il de conduire un camping-car de 4 250 kg ?",
+  "variantes": [
+   "carnet B 4250",
+   "patente B 42 quintali",
+   "carta de ligeiros 4250"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Règle européenne prévue, mais pas encore appliquée partout : les pays ont jusqu'à fin 2028 environ",
+   "Le véhicule devra lui aussi être homologué à ce poids",
+   "Au Portugal, le permis B permet déjà 4 250 kg sous conditions : vérifier si cela vaut à l'étranger",
+   "En attendant : permis C1"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/normative/novita-su-patente-b-fino-a-42-qli/274863",
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/parlamento-eu-patente-bfino-a-425-t/266109",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=12&t=7706"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "admin",
+  "probleme": "Peut-on faire passer mon camping-car de 3 500 à 3 850 ou 4 250 kg (ou l'inverse) ?",
+  "variantes": [
+   "subir la MMA",
+   "homologação 4250 kg",
+   "rebajar MMA a 3500"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Demander d'abord au constructeur du châssis si une homologation existe pour ce poids",
+   "Passer par un bureau ou un atelier d'homologation, puis contrôle technique",
+   "Attention : permis, vitesse et péage changent au-dessus de 3,5 t",
+   "Baisser le poids oblige souvent à perdre des places ou des équipements"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=7199",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=12&t=7706"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "admin",
+  "probleme": "Le poids de ma carte grise ne correspond pas à la plaque du véhicule : le contrôle technique bloque",
+  "variantes": [
+   "divergência peso bruto DUA",
+   "plaque constructeur différente"
+  ],
+  "type": "admin",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Comparer carte grise, plaque châssis (près du moteur) et plaque du carrossier",
+   "Demander un certificat de conformité au constructeur",
+   "Faire corriger avant la prochaine visite pour ne pas être immobilisé"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=8562"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Jusqu'à quel âge peut-on conduire son camping-car, surtout s'il fait plus de 3,5 t ?",
+  "variantes": [
+   "patente over 65",
+   "dopo 68 anni niente C",
+   "anziani alla guida"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Le renouvellement devient médical et plus fréquent avec l'âge ; règles différentes selon le pays",
+   "Avant d'acheter un plus de 3,5 t, vérifier jusqu'à quand on pourra garder son permis C1",
+   "Garder un véhicule de 3,5 t si l'on approche de l'âge limite",
+   "Se méfier des vidéos alarmistes : lire le texte officiel"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/normative/dopo-68-anni-niente-c-ma-e-vero/265892",
+   "https://www.camperonline.it/forum/informarsi/normative/nuove-regole-per-il-rinnovo-patente-over-65/273396",
+   "https://www.camperonline.it/forum/informarsi/normative/agli-over-85-guinzaglio-corto-meno-di100km-da-casa/274459"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "admin",
+  "probleme": "Au-dessus de 3,5 tonnes, quelles limites de vitesse et quels péages en Espagne ?",
+  "variantes": [
+   "velocidad autocaravana más de 3500",
+   "poids lourd camping-car vitesse"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Jusqu'à 3,5 t : 120 km/h sur autoroute, 90 sur route",
+   "Au-dessus : 90 sur autoroute, 80 sur route",
+   "Autocollants et limites changent dans chaque pays : vérifier avant de passer la frontière"
+  ],
+  "sources": [
+   "https://economistjurist.es/wp-content/uploads/sites/2/2024/07/Instruccion-AUTOCARAVANAS-dgt.pdf"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Tous les combien dois-je passer le contrôle technique en Espagne ou au Portugal ?",
+  "variantes": [
+   "ITV autocaravana",
+   "IPO autocaravana",
+   "revisione camper"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Espagne : camping-car dispensé jusqu'à 4 ans, puis tous les 2 ans, puis chaque année après 10 ans ; fourgon aménagé resté « utilitaire » : chaque année, puis tous les 6 mois après 10 ans",
+   "Portugal : à 4 ans, puis tous les 2 ans jusqu'à 8 ans, puis chaque année (catégorie voiture)",
+   "La date utile est celle de la catégorie écrite sur la carte grise"
+  ],
+  "sources": [
+   "https://www.dgt.es/comunicacion/notas-de-prensa/20260316-trafico-actualiza-instruccion-autocaravanas/index.html",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=12&t=7009"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Mon marchepied électrique, mes jantes ou ma suspension à air sont-ils à déclarer ?",
+  "variantes": [
+   "homologar escalón eléctrico",
+   "suspensão pneumática legalização",
+   "jantes différentes"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Toute modification du véhicule peut être demandée au contrôle : garder factures et certificats",
+   "Une autre taille de jantes ou de voie doit être homologuée",
+   "Demander au vendeur de l'accessoire le dossier d'homologation avant la pose",
+   "La tolérance varie d'un centre à l'autre"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=12&t=9567"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "admin",
+  "probleme": "Contrôle technique : quoi vérifier la veille pour ne pas y retourner ?",
+  "variantes": [
+   "inspeção autocaravana o que verificar",
+   "pasar la ITV sin sorpresas"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Feux, clignotants, pneus, ceintures, essuie-glaces, plaque lisible",
+   "Mémoires de défaut effacées par le garage : certains centres lisent l'ordinateur de bord",
+   "Freins et direction vus à la révision",
+   "Prendre rendez-vous dans un centre qui accepte la hauteur et la longueur"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=8243",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=12&t=6223"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "admin",
+  "probleme": "Mon contrôle technique est tombé à échéance pendant que je suis à l'étranger",
+  "variantes": [
+   "revisione scaduta all'estero",
+   "ITV caducada de viaje"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Regarder la date avant un long voyage et avancer la visite",
+   "Appeler l'assureur pour connaître la conséquence",
+   "Demander au centre du pays de résidence s'il existe une solution de prolongation"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/normative/revisione-camper-scaduta-all-estero/270487"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "famille",
+  "probleme": "Mon camping-car ancien a 5 places sur la carte grise mais seulement 2 ceintures : où mettre mon enfant ?",
+  "variantes": [
+   "AC sin cinturones atrás",
+   "banquettes latérales sans ceinture",
+   "cintos de segurança nos bancos de trás"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Un siège enfant ne se fixe jamais sur une banquette de côté ni sans ceinture",
+   "Avant d'acheter : compter les ceintures, pas les places",
+   "Faire poser un siège homologué avec ceintures par un atelier spécialisé, puis l'inscrire sur la carte grise",
+   "Les règles de siège avant pour enfant changent selon le pays"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=12&t=5965",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=8269",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=12&t=9068"
+  ]
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "J'ai aménagé mon fourgon : comment le faire reconnaître comme camping-car ?",
+  "variantes": [
+   "homologación a autocaravana",
+   "legalizar furgão para autocaravana",
+   "VASP"
+  ],
+  "type": "projet",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Dossier de transformation fait par un professionnel (ingénieur, atelier agréé), gaz et électricité contrôlés",
+   "Préparer l'homologation avant les travaux, pas après",
+   "La catégorie obtenue change le contrôle technique, l'assurance et la vitesse",
+   "Demander au vendeur la preuve d'homologation si l'on achète déjà aménagé"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=8208",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=7180"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "admin",
+  "probleme": "Le fourgon que je veux acheter est encore déclaré comme utilitaire ou véhicule de marché",
+  "variantes": [
+   "venda ambulante",
+   "furgón sin homologar"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Acheter seulement si le vendeur a fait la transformation officielle",
+   "Sinon, compter le prix et le délai du dossier, sans garantie de réussite",
+   "Installation gaz non contrôlée : faire vérifier avant de dormir dedans"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=7180",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=8208"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "J'achète mon premier camping-car d'occasion : que faut-il regarder ?",
+  "variantes": [
+   "check list autocaravana usada",
+   "controlli camper usato",
+   "o que verificar"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "D'abord l'humidité : placards, tour des baies et lanterneaux, coins, sol qui s'enfonce ; appareil de mesure d'humidité",
+   "Tout voir fonctionner : frigo sur les trois énergies (allumé la veille), chauffage, eau chaude, pompe, batterie",
+   "Moteur, courroie, freins, âge des pneus, factures",
+   "Contrôle par un atelier indépendant avant de payer"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=7197",
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/primo-camper-d-epoca-quali-controlli-fare/274017",
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/infiltrazioni-certe-su-tutti-i-camper-usati/273883"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Un camping-car ancien de location : bonne ou mauvaise affaire ?",
+  "variantes": [
+   "camper ex noleggio",
+   "autocaravana de alquiler vendida"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Beaucoup de kilomètres et beaucoup de mains en peu de temps : inspecter mobilier, cassette, pompe, embrayage",
+   "Demander matelas remis à neuf, désinfection de l'eau et factures d'entretien",
+   "Exiger une vraie garantie écrite",
+   "Négocier le prix en conséquence"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/camper-ex-noleggio/268828"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "admin",
+  "probleme": "Comment payer un camping-car d'occasion entre particuliers sans me faire avoir ?",
+  "variantes": [
+   "come pagare camper usato",
+   "estafa compra autocaravana",
+   "faux chèque de banque"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Se retrouver dans une agence bancaire ou un bureau officiel, papiers et argent en même temps",
+   "Virement instantané fait devant le vendeur, plafond relevé la veille auprès de la banque",
+   "Côté vendeur : ne rien remettre tant que l'argent n'est pas visible sur le compte (un papier de virement ne prouve rien)",
+   "Fuir l'acompte demandé pour un véhicule jamais vu"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/come-pagare-camper-usato/272146",
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/truffato-servono-soldi-sul-conto-non-il-bonifico/266900",
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/occhio-alle-truffe/268005"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Combien de temps dure la garantie, et couvre-t-elle le chauffage et le frigo ?",
+  "variantes": [
+   "garantía autocaravana 3 años",
+   "garanzia camper usato",
+   "garantia legal"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "En Espagne, trois ans pour un particulier depuis 2022, porteur et cellule compris",
+   "Occasion achetée à un professionnel italien : garantie de conformité d'un an citée, hors pièces d'usure",
+   "Signaler la panne par écrit dès qu'elle apparaît",
+   "Garder les factures d'entretien annuel et de contrôle d'étanchéité"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/normative/impianto-elettrico-fuori-uso-garanzia/271089"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "admin",
+  "probleme": "J'achète un camping-car en Allemagne ou en France pour l'immatriculer chez moi",
+  "variantes": [
+   "comprar AC em França legalização",
+   "importar autocaravana Alemania",
+   "ISV"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Rapporter facture, carte grise d'origine et certificat de conformité (COC)",
+   "Prévoir assurance temporaire et plaques provisoires pour le retour",
+   "Calculer taxe, contrôle et transport avant de comparer les prix",
+   "Simulateur officiel de taxe du pays d'arrivée"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=8792",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=7743",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=9350"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Louer avant d'acheter : à quoi faire attention ?",
+  "variantes": [
+   "alugar autocaravana",
+   "alquilar para probar"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Essayer un modèle proche de celui que l'on veut, avec le vrai nombre de personnes",
+   "Photographier chaque choc intérieur, extérieur et le toit au départ et au retour",
+   "Vérifier caution, assistance, kilométrage et pays autorisés"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=606",
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/camper-ex-noleggio/268828",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=7203"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "admin",
+  "probleme": "Mon assureur refuse le vol, l'incendie ou le bris de glace parce que mon camping-car a plus de 20 ans",
+  "variantes": [
+   "polizza cristalli camper 20 anni",
+   "niente furto e incendio"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Le refus touche surtout les nouveaux contrats : ne pas résilier avant d'avoir trouvé mieux",
+   "Comparer les contrats spécialisés camping-car et clubs",
+   "Souscrire une garantie séparée ailleurs quand c'est possible",
+   "Pare-brise d'intégral : vérifier le plafond de remboursement"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/assicurazioni-niente-furto-e-incendio/268366",
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/polizza-cristalli-x-camper-20-anni-dove-la-trovo/268067"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Suis-je assuré au Maroc, en Albanie ou en Turquie avec mon contrat ?",
+  "variantes": [
+   "carta verde Marocco barrato",
+   "assurance frontière"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Regarder sur la carte verde si les lettres du pays ne sont pas barrées",
+   "Demander l'extension par écrit avant le départ",
+   "Sinon, assurance achetée à la frontière (environ 200 € pour 3 mois cités au Maroc)",
+   "Vérifier aussi le Sahara occidental, l'assistance et le scooter transporté"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/assicurazioni-che-comprendono-il-marocco/270275",
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/polizza-cristalli-x-camper-20-anni-dove-la-trovo/268067"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "J'ai peur de suspendre l'assurance pendant l'hiver : que perd-on vraiment ?",
+  "variantes": [
+   "sospendere assicurazione camper",
+   "baja temporal seguro"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "On perd souvent aussi le vol et l'incendie alors que le véhicule est stationné",
+   "Demander une formule « garage » ou au kilomètre",
+   "Interdiction de rouler et de se garer sur la voie publique sans assurance"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/rimessaggio-invernale-cosa-fare/268952"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Où garer mon camping-car toute l'année quand j'habite en appartement ?",
+  "variantes": [
+   "guardar autocaravana",
+   "rimessaggio pieno",
+   "aparcamiento invernada"
+  ],
+  "type": "vie",
+  "frequence": 5,
+  "deja": "p_stockage",
+  "solutions_vues": [
+   "Chercher la place avant d'acheter : beaucoup de gardiennages sont complets",
+   "Comparer couvert, horaires d'accès, eau, vidange, électricité et vidéosurveillance",
+   "Terrain privé, hangar agricole ou aire avec forfait annuel",
+   "Aller voir et demander qui est responsable en cas de vol ou d'incendie"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=12&t=9499",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=4115",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=12&t=8532",
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/rimessaggio-coperto-firenze-e-provincia/267904"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Un incendie dans mon gardiennage peut-il détruire mon camping-car, et qui paie ?",
+  "variantes": [
+   "incendio rimessaggio",
+   "feu dans le hangar à camping-cars"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Garder la garantie incendie même quand le véhicule ne roule pas",
+   "Demander l'attestation d'assurance du gardiennage",
+   "Fermer le gaz et couper la batterie avant de le laisser"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/incendio-rimessaggio/272594",
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/rimessaggio-invernale-cosa-fare/268952"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Que faut-il faire avant de laisser le camping-car plusieurs mois sans rouler ?",
+  "variantes": [
+   "rimessaggio invernale cosa fare",
+   "invernar la autocaravana"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "winter",
+  "solutions_vues": [
+   "Vider l'eau, ouvrir robinets et vannes, faire tourner la pompe à vide quelques secondes",
+   "Frigo vidé, portes entrouvertes ; matelas relevés",
+   "Batteries chargées une fois par mois ou maintien de charge",
+   "Le faire rouler ou gonfler les pneus et décharger le poids"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/rimessaggio-invernale-cosa-fare/268952",
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/acqua-e-ghiaccio/275139"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Il a gelé et un robinet de mon camping-car a éclaté",
+  "variantes": [
+   "rubinetti rotti dal ghiaccio",
+   "mitigeur cassé par le gel"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "winter",
+  "solutions_vues": [
+   "Une goutte restée dans un mitigeur suffit : souffler les tuyaux à l'air comprimé basse pression, robinets ouverts",
+   "Laisser toutes les vannes de vidange ouvertes",
+   "Antigel alimentaire spécial camping-car dans les siphons et la cassette",
+   "Remplacement du mitigeur par l'atelier"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/acqua-e-ghiaccio/275139"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Mon vieux camping-car diesel n'a pas de vignette écologique : puis-je entrer en ville ?",
+  "variantes": [
+   "sin etiqueta ambiental",
+   "ZBE autocaravana",
+   "Crit'Air",
+   "Area B"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Vérifier la zone avant l'étape, sur le site officiel de la ville",
+   "Se garer hors zone, près d'une gare ou d'un métro",
+   "Campings et aires en périphérie",
+   "Certaines villes demandent une inscription pour les plaques étrangères"
+  ],
+  "sources": [
+   "https://www.quattroruote.it/guide/multe/area-b-milano.html"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "vie",
+  "probleme": "Où peut-on s'installer longtemps sans être chassé quand on habite son camping-car ?",
+  "variantes": [
+   "viver em autocaravana",
+   "parque de campismo o ano todo",
+   "morar na caravana"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Campings avec tarif au mois ou à l'année",
+   "Terrain privé avec accord écrit et règles de la commune",
+   "Changer souvent de place et ne rien sortir dehors si l'on reste en ville"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=8210",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=8095"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Je vis seul dans mon camping-car dans un quartier peu sûr et j'ai peur la nuit",
+  "variantes": [
+   "viver sozinho na rua",
+   "insécurité la nuit en stationnement"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": "p_vol",
+  "solutions_vues": [
+   "Repérer plusieurs places et partir au moindre doute",
+   "Alarme avec télécommande, serrures supplémentaires à l'intérieur",
+   "Se faire connaître du voisinage ou choisir un camping hors saison"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=8095"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Quels papiers faut-il pour entrer au Maroc avec son camping-car ?",
+  "variantes": [
+   "importación temporal vehículo Marruecos",
+   "dogana Marocco camper",
+   "D16"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Passeport, carte grise au nom du conducteur ou autorisation écrite du propriétaire",
+   "Assurance valable au Maroc",
+   "Déclaration d'admission temporaire du véhicule : la garder jusqu'à la sortie et noter la date limite",
+   "Billet retour ouvert possible auprès d'une agence d'Algésiras"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/rimessaggio-in-marocco/272683"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Puis-je laisser mon camping-car au Maroc et rentrer en avion quelques semaines ?",
+  "variantes": [
+   "dejar autocaravana en Marruecos y coger avión",
+   "rimessaggio in Marocco"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Démarche obligatoire en douane avant de partir : sinon on peut être bloqué à l'aéroport sans son véhicule",
+   "Camping ou parking gardé près de l'aéroport (120 € par mois cités)",
+   "La durée autorisée pour le véhicule est limitée et se cumule sur l'année : vérifier le papier de douane"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/rimessaggio-in-marocco/272683"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "vie",
+  "probleme": "Faire réparer la carrosserie au Maroc pendant l'hiver : bonne idée ?",
+  "variantes": [
+   "carrozzeria Tafraout",
+   "peinture camping-car au Maroc"
+  ],
+  "type": "projet",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Prix très bas cités (320 € au lieu de 2 000 €)",
+   "Voir des travaux déjà faits, écrire le prix et la date avant de commencer",
+   "Garder l'étanchéité, le gaz et les freins pour un atelier reconnu"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/tafraut-marocco-riparazione-camper/265809"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Puis-je acheter du gaz et du butane partout en voyage lointain ?",
+  "variantes": [
+   "butano Argentina",
+   "gas viaggi lunghi"
+  ],
+  "type": "projet",
+  "frequence": 2,
+  "deja": "p_gazetranger",
+  "solutions_vues": [
+   "Penser cuisson et chauffage au gazole ou à l'électricité pour les très longs voyages",
+   "Raccords des pays traversés achetés avant le départ",
+   "Remplissage toujours par un professionnel"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/rifornimento-butano-argentina/269932"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "eau",
+  "probleme": "La borne de service a pris mes pièces et ne donne pas d'eau",
+  "variantes": [
+   "área que no funciona",
+   "meti a moeda e água nem vê-la"
+  ],
+  "type": "vie",
+  "frequence": 5,
+  "deja": "x_combine_borne",
+  "solutions_vues": [
+   "Regarder les avis récents de l'application avant de compter dessus",
+   "Ne jamais arriver à sec : garder 20 litres de réserve",
+   "Photographier la borne et écrire à la mairie qui la gère, pas seulement au fabricant",
+   "Remplir ailleurs : camping, station-service, cimetière selon l'usage local"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=9450"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Peut-on remplir son réservoir d'eau dans une station-service ?",
+  "variantes": [
+   "abastecer água nas bombas",
+   "acqua autogrill"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Toujours demander avant, avec un mot aimable, et faire le plein de gazole en même temps",
+   "Proposer de payer",
+   "Ne pas laver le véhicule ni remplir pendant l'affluence",
+   "Beaucoup d'aires d'autoroute ferment l'eau en hiver"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=12&t=5890",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=8118",
+   "https://www.camperonline.it/forum/viaggiare/aree-di-sosta-campeggi/austria-autostrada-a2-carico-acqua/268931"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Mon robinet d'eau propre a reçu du gazole par erreur (réservoir d'eau)",
+  "variantes": [
+   "gasóleo no depósito de água",
+   "carburant dans l'eau propre"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Ne pas faire tourner la pompe : l'odeur resterait dans tous les tuyaux",
+   "Vidanger par le bouchon du réservoir et récupérer le mélange (déchet à déposer)",
+   "Nettoyage dégraissant spécial réservoirs, plusieurs rinçages, par l'atelier",
+   "Odeur tenace : réservoir et tuyaux à remplacer",
+   "Bouchon de couleur et étiquette « EAU » pour éviter l'erreur"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=8422"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Mon débit d'eau faiblit d'année en année alors que la pompe est neuve",
+  "variantes": [
+   "débito de água na torneira",
+   "calcaire dans les robinets"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "nowater",
+  "solutions_vues": [
+   "Dévisser et rincer les mousseurs et le pommeau",
+   "Nettoyer le petit filtre avant la pompe",
+   "Détartrant spécial circuit d'eau de camping-car",
+   "Contrôle du chauffe-eau par l'atelier"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=9660"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "eau",
+  "probleme": "Des algues poussent dans mon réservoir après un voyage dans le Sud",
+  "variantes": [
+   "algas depósito Marruecos",
+   "acqua serbatoio alghe"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "x_eau_trouble",
+  "solutions_vues": [
+   "Produit de désinfection pour réservoir d'eau de camping-car, dosé à la contenance, puis rinçage complet",
+   "Produit de conservation à chaque plein douteux",
+   "Filtre sur le tuyau de remplissage",
+   "Eau en bouteille pour boire"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/lavaggio-serbatoi/274121"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "eau",
+  "probleme": "Dois-je désinfecter aussi le chauffe-eau et l'eau chaude ?",
+  "variantes": [
+   "sanificazione impianto acqua boiler"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "taste",
+  "solutions_vues": [
+   "Oui, chauffage éteint : faire couler l'eau traitée à chaque robinet, chaud et froid",
+   "Choisir un produit prévu pour camping-car, compatible avec le chauffe-eau",
+   "Rincer deux ou trois fois avant usage",
+   "Le faire au printemps, juste avant de repartir"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/sanificazione-impianto-acqua/251488",
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/lavaggio-serbatoi/274121"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Peut-on chauffer l'eau du camping-car avec le soleil ou avec le moteur ?",
+  "variantes": [
+   "painel solar para aquecer água",
+   "échangeur sur le circuit moteur"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Résistance électrique du chauffe-eau quand on est branché",
+   "Échangeur sur le circuit du moteur, posé par l'atelier : eau chaude à l'arrivée",
+   "Le panneau thermique ajoute poids et complexité, peu proposé",
+   "Le chauffe-eau au gaz reste le plus simple"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=8132",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=7803"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "L'aire refuse que je vide ma cassette si je n'y passe pas la nuit",
+  "variantes": [
+   "se non pernotti non scarichi",
+   "vidange refusée"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "deja": "p_cassette",
+  "solutions_vues": [
+   "Demander le prix du service seul avant d'entrer",
+   "Deuxième cassette pour doubler l'autonomie",
+   "Repérer à l'avance les bornes publiques avec les applications",
+   "Camping hors saison : service payant souvent accepté"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/aree-di-sosta-campeggi/se-non-pernotti-non-scarichi/274289"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "On m'a volé la cassette de mes toilettes au gardiennage",
+  "variantes": [
+   "rubata cassetta wc",
+   "trappe mal fermée"
+  ],
+  "type": "vie",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Fermer à clé toutes les trappes, même celle des toilettes",
+   "Rentrer la cassette à la maison pendant l'hiver",
+   "Serrures renforcées sur les portillons",
+   "Déclarer le vol à l'assurance"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/paauuraaa-e-finestrini/183130"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "Je voudrais un bidet ou une douchette d'hygiène dans mon camping-car",
+  "variantes": [
+   "bidet in camper",
+   "ducha higiénica"
+  ],
+  "type": "projet",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Douchette avec arrêt sur le robinet du lavabo",
+   "Cuvette amovible adaptée aux toilettes de camping-car",
+   "Penser au volume d'eau et au remplissage de la cassette"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/ma-il-bidet/271869"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Où laver mon camping-car sans abîmer les baies et en atteignant le toit ?",
+  "variantes": [
+   "lavadero autocaravanas con rampa",
+   "estação de lavagem AC"
+  ],
+  "type": "manque",
+  "frequence": 5,
+  "deja": "p_lavage",
+  "solutions_vues": [
+   "Stations avec passerelle ou escalier pour accéder au toit, listées sur des cartes participatives",
+   "Vérifier la hauteur avant d'entrer",
+   "Ne pas viser joints, grilles et baies avec la haute pression",
+   "Brosse télescopique et produit spécial camping-car"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/lavaggio-giusto/273691"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Des traces blanches de calcaire restent après chaque lavage",
+  "variantes": [
+   "calcare dopo lavaggio camper",
+   "voile blanc sur la carrosserie"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_carrosserie",
+  "solutions_vues": [
+   "Laver à l'ombre et sécher tout de suite avec une peau ou une raclette souple",
+   "Rincer à l'eau adoucie quand la station le propose",
+   "Cire ou protection qui empêche l'eau de sécher en gouttes"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/lavaggio-giusto/273691"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Peut-on marcher sur le toit de son camping-car pour le nettoyer ou refaire un joint ?",
+  "variantes": [
+   "subir ao tejadilho",
+   "camminare sul tetto"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Beaucoup de toits supportent une personne à certains endroits seulement : lire la notice ou demander à la marque",
+   "Jamais sur la capucine ni sur un lanterneau",
+   "Toit mouillé très glissant : préférer une plateforme",
+   "Les joints de toit se confient à l'atelier"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=8063"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Peut-on rouler avec les lanterneaux entrouverts quand il fait chaud ?",
+  "variantes": [
+   "claraboias abertas em andamento",
+   "oblò aperti in viaggio"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Non pour les grands : le vent force sur les charnières et peut les arracher",
+   "Vérifier la fermeture avant chaque départ",
+   "Aérateur prévu pour rouler ou climatisation de cabine",
+   "Alarme d'ouverture de lanterneau"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=7594"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Je me suis enlisé dans le sable, l'herbe mouillée ou la boue",
+  "variantes": [
+   "camper impantanato",
+   "insabbiato",
+   "atascado en la arena",
+   "atolado"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "deja": "x_patine",
+  "solutions_vues": [
+   "Arrêter tout de suite d'accélérer : chaque tour de roue creuse",
+   "Dégager devant et derrière les roues avec une petite pelle",
+   "Plaques d'adhérence en plastique ou en aluminium, ou chaînes à neige, sous les roues motrices",
+   "Dépannage si le châssis touche le sol"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/camper-impantanato/224037",
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/mi-sono-issabiato/4657",
+   "https://www.alvolante.it/da_sapere/sicurezza/auto-bloccata-nella-sabbia-trucco-per-uscirne-397319"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Comment savoir si l'herbe ou le sable va supporter mon camping-car avant de m'y garer ?",
+  "variantes": [
+   "terrain mou",
+   "fondo erboso con fango"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Faire le tour à pied : si le talon s'enfonce, ne pas y aller",
+   "Se garer roues motrices sur le dur, l'avant vers la sortie",
+   "Partir avant la pluie annoncée",
+   "Plaques posées dès l'arrivée sous les roues"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/camper-impantanato/224037"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Le sable des douches après la plage s'accumule dans mon réservoir d'eaux grises",
+  "variantes": [
+   "sabbia nel serbatoio delle grigie",
+   "arena en la ducha"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Se rincer dehors avec la douchette extérieure ou à la douche de plage",
+   "Filtre fin sur la bonde de douche",
+   "Vider les eaux grises juste après avoir roulé, quand le sable est remué",
+   "Faire remplacer les joints de vanne usés par l'atelier"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/ma-la-sabbia/113317"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Le bord de mer abîme-t-il mon camping-car ? Que faire après un séjour près des vagues ?",
+  "variantes": [
+   "corrosion por sal",
+   "salitre",
+   "sale marino ruggine"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "x_rouille_caisse",
+  "solutions_vues": [
+   "Rincer à l'eau douce la carrosserie et surtout le dessous, sans attendre",
+   "Surveiller freins, échappement, marchepied, porte-vélos et charnières",
+   "Protection anticorrosion du châssis en atelier si l'on vit près de la mer",
+   "Éviter de se garer au ras des embruns"
+  ],
+  "sources": [
+   "https://www.race.es/revision-coche-despues-playa",
+   "https://www.motor16.com/mantenimiento/coche-playa-sal-arena-corrosion-frenos/"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Le sable entre partout : lit, rails de moustiquaire, charnières de baies",
+  "variantes": [
+   "arena por todas partes",
+   "sabbia ovunque"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Tapis extérieur et paillasson de marche, chaussures laissées à l'entrée",
+   "Aspirateur à main 12 V ou rechargeable",
+   "Brosser les rails avant de faire coulisser la moustiquaire, puis lubrifiant sec",
+   "Housse de lit pour la journée"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/ma-la-sabbia/113317"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "eau",
+  "probleme": "Combien de jours peut-on tenir avec un plein d'eau ?",
+  "variantes": [
+   "autonomía de agua camper",
+   "quanti litri al giorno"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "p_eau",
+  "solutions_vues": [
+   "À deux : 8 à 15 litres par jour en faisant très attention, 16 à 30 en usage normal, 40 si l'on se douche à bord chaque jour",
+   "Robinet et pommeau économes avec arrêt",
+   "Vaisselle : tout laver puis rincer une seule fois, dans une bassine, robinet fermé",
+   "Bidons ou poche d'eau de secours"
+  ],
+  "sources": [
+   "https://www.espaciofurgo.com/agua-gas-y-residuos-en-camper-la-guia-definitiva-para-gestionar-los-servicios/",
+   "https://www.consumer.es/viajes/como-organizar-un-viaje-en-autocaravana-ocho-trucos.html"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Les fontaines publiques sont fermées ou à bouton poussoir : comment remplir mon réservoir ?",
+  "variantes": [
+   "fontanelle chiuse",
+   "fuente de botón",
+   "torneira de pressão"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "p_remplissage",
+  "solutions_vues": [
+   "Jeu d'embouts de robinet, dont un raccord souple pour robinet sans filetage",
+   "Arrosoir ou jerrican de 10 litres avec bec souple et petite pompe",
+   "Applications qui filtrent les points d'eau",
+   "Faire le plein au camping ou en station avec le carburant"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/fontanelle-chiuse/268430"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Peut-on vider l'eau de vaisselle ou de douche sur la route si elle est propre ?",
+  "variantes": [
+   "tirar aguas grises",
+   "scaricare le grigie nel tombino",
+   "valvola aperta"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Non : uniquement dans une borne, un camping ou une station équipée",
+   "Espagne : amendes annoncées de 100 à 1 500 €",
+   "Rouler vanne fermée et bouchon en place",
+   "Les grilles de rue vont souvent directement à la rivière"
+  ],
+  "sources": [
+   "https://www.espaciofurgo.com/agua-gas-y-residuos-en-camper-la-guia-definitiva-para-gestionar-los-servicios/",
+   "https://www.ifema.es/noticias/motor/primer-viaje-autocaravana-guia"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Les bornes de vidange des autoroutes sont cadenassées ou bloquées par une voiture",
+  "variantes": [
+   "autostrade impossibile fare C/S",
+   "punto de vaciado cerrado"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Ne pas compter dessus : prévoir une borne hors autoroute",
+   "Espagne : nouveau panneau S-128 qui signale les points de vidange",
+   "Signaler la panne au gestionnaire",
+   "Garder de la marge dans la cassette et les eaux grises"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/autostrade-impossibile-fare-cs/265365",
+   "https://www.camperonline.it/forum/viaggiare/aree-di-sosta-campeggi/austria-autostrada-a2-carico-acqua/268931",
+   "https://www.dgt.es/comunicacion/notas-de-prensa/20260316-trafico-actualiza-instruccion-autocaravanas/index.html"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "Dans une station, où vider les toilettes et où vider les eaux grises ?",
+  "variantes": [
+   "scarico nere o grigie area di servizio",
+   "quel trou pour la cassette ?"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Lire le panneau : grille au sol pour les eaux grises, bouche ou évier marqué WC pour la cassette",
+   "Vider d'abord la cassette, puis rincer avec les eaux grises si la borne accepte les deux",
+   "Jamais avec le robinet d'eau potable en contact",
+   "Gants jetables"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/scarico-acque-in-area-servizio/247599"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "Les lingettes ont bouché la cassette ou la borne de vidange",
+  "variantes": [
+   "salviette umide nella cassetta",
+   "toallitas en el wc químico"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Aucune lingette dans les toilettes, même dite biodégradable : poubelle",
+   "Papier spécial toilettes chimiques",
+   "Produit de dissolution pour cassette puis rinçage",
+   "Atelier si le clapet reste coincé"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/non-gettiamo-le-salviette-umide-nella-cassetta/247729"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "En Espagne, quelle différence entre dormir dans mon camping-car et camper ?",
+  "variantes": [
+   "pernoctar o acampar",
+   "estacionar autocaravana normativa DGT"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Stationné = seules les roues touchent le sol, rien ne dépasse, rien ne coule, pas de bruit : ce qui se passe à l'intérieur ne compte pas",
+   "Store, table, chaises, béquilles ou marchepied gênant = camper",
+   "Cales de roue admises ; au-dessus de 3,5 t, elles sont même obligatoires dans une forte pente. Les rampes de mise à niveau sont à éviter si on veut rester « stationné »",
+   "La mairie peut limiter la durée et interdire de camper : lire les panneaux et le règlement local"
+  ],
+  "sources": [
+   "https://www.dgt.es/comunicacion/notas-de-prensa/20260316-trafico-actualiza-instruccion-autocaravanas/index.html",
+   "https://www.motorpasion.com/revision/autocaravanas-donde-puedes-aparcar-donde-no-esto-que-dice-nueva-normativa-2026",
+   "https://economistjurist.es/wp-content/uploads/sites/2/2024/07/Instruccion-AUTOCARAVANAS-dgt.pdf"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Au Portugal, où ai-je le droit de passer la nuit dans mon camping-car ?",
+  "variantes": [
+   "pernoita autocaravana",
+   "Lei 66/2021",
+   "48 horas mesmo município"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Hors zones protégées : 48 heures maximum dans la même commune, sauf aires autorisées",
+   "Interdit sur le littoral protégé, dans les parcs naturels et les zones Natura 2000, hors lieux autorisés",
+   "La nuit compte de 22 h à 7 h avec quelqu'un à bord",
+   "Amende de 60 à 300 €, de 120 à 600 € en zone protégée ; payer tout de suite donne le minimum"
+  ],
+  "sources": [
+   "https://postal.pt/nacional/aprovada-pernoita-de-autocaravanas-pelo-maximo-de-48-horas/",
+   "https://diariodarepublica.pt/dr/detalhe/lei/66-2021-170083315",
+   "https://postal.pt/nacional/gnr-deteta-51-infracoes-por-caravanismo-ilegal-em-albufeira/"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "J'ai eu une amende dans un parc naturel portugais : puis-je me défendre ?",
+  "variantes": [
+   "contraordenação ICNF",
+   "multa Costa Vicentina"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Lire le délai pour répondre et l'utiliser (droit de réponse écrit)",
+   "Joindre photos, tickets et position",
+   "Amendes de parc naturel plus élevées que celles de la route : 200 à 1 000 € cités",
+   "Associations de camping-caristes pour le modèle de courrier"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=7867"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "En Italie, a-t-on le droit de se garer et de dormir hors des aires ?",
+  "variantes": [
+   "sosta libera camper",
+   "art. 185 codice della strada",
+   "divieto sosta camper"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Oui sur la voie publique, comme une voiture, si seules les roues touchent le sol et que rien ne dépasse",
+   "Pas de store, chaises, ni pieds stabilisateurs",
+   "Vérifier panneaux et parkings payants : une table sortie a coûté cher en Sardaigne",
+   "Une amende sur un arrêté douteux peut se contester avec une association"
+  ],
+  "sources": [
+   "https://www.automobilista.it/cosa-dice-larticolo-185-del-codice-della-strada/",
+   "https://www.camperonline.it/forum/informarsi/normative/multa-salata-in-sardegna-a-scivu/265447"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Une barre de hauteur m'empêche d'entrer dans un parking : est-ce légal ?",
+  "variantes": [
+   "limitatori di altezza",
+   "barrera de altura parking"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Des barres ont été annulées par la justice en Italie (Arona) : signaler le cas à une association",
+   "Ne jamais tenter de passer : mesurer la hauteur réelle, clim et antenne comprises",
+   "Noter la hauteur sur le tableau de bord",
+   "Se rabattre sur une aire"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/normative/sentenza-tar-limitatori-altezza/271191"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Je me suis garé sans déranger et j'ai quand même une amende",
+  "variantes": [
+   "multa por voladizo en la acera",
+   "fuori stallo"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Le porte-à-faux ne doit pas couvrir le trottoir ni sortir de la place",
+   "Éviter arrêts de bus, rues étroites, places fleuries ou pavées",
+   "Photo de la place et des panneaux avant de partir",
+   "Payer vite si l'on a tort, contester avec photos sinon"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/attenti-a-pontevedra-spagna/271596"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Où dormir en sécurité en descendant l'Espagne ou l'Italie par l'autoroute ?",
+  "variantes": [
+   "dormire in autogrill",
+   "área de servicio AP-7 dormir"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Éviter les aires d'autoroute, surtout sur la côte méditerranéenne",
+   "Sortir de l'autoroute vers une aire de camping-cars, un village ou un camping",
+   "Choisir une place avec d'autres camping-cars et de la lumière",
+   "Tout fermer, rien en vue, clé de contact à portée de main"
+  ],
+  "sources": [
+   "https://roadsurfer.com/es/blog/seguridad-en-tu-camper-autocaravana/",
+   "https://www.gov.uk/government/news/holidaymakers-warned-to-watch-out-for-highway-robbers-in-spain"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Quels parkings pour visiter une grande ville sans entrer dans le centre ?",
+  "variantes": [
+   "visitar Lisboa de autocaravana",
+   "aparcar en Madrid con AC",
+   "sosta camper Firenze"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Parking relais près d'un métro, d'un tram ou d'un train",
+   "Aire ou camping de périphérie avec bus",
+   "Ne rien laisser de valeur à bord en journée",
+   "Lire les avis récents : les tolérances changent vite"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=22&t=7740",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=12&t=6027",
+   "https://www.automobilista.it/dove-parcheggiare-a-firenze-evitando-la-ztl-e-le-multe-con-la-telecamera/"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Je suis entré sans le vouloir dans une zone interdite d'un centre-ville italien (ZTL)",
+  "variantes": [
+   "multa ZTL camper",
+   "varco attivo",
+   "télécamera centro storico"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Panneau rond rouge et mention « varco attivo » = ne pas entrer, même si le GPS insiste",
+   "Une amende par passage de caméra, reçue des mois plus tard",
+   "S'arrêter, mettre les feux de détresse et reculer plutôt que franchir",
+   "Régler le GPS pour éviter les centres anciens"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/normative/multa-per-ingresso-in-zona-a-traffico-limitato/111633",
+   "https://www.unipolmove.it/news/ztl-a-firenze-mappa-orari-e-multe/"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Je me retrouve coincé dans une ruelle de village trop étroite",
+  "variantes": [
+   "manovre e strade inagibili",
+   "calles estrechas pueblo blanco"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_gps",
+  "solutions_vues": [
+   "GPS réglé avec longueur, largeur, hauteur et poids réels",
+   "Se garer à l'entrée du village et continuer à pied",
+   "Descendre guider le conducteur, rétroviseurs repliés",
+   "Faire demi-tour dès le premier panneau douteux"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/manovre-e-strade-inagibiliprevederle-ed-evitarle/248107"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Mon voisin d'aire fait tourner sa climatisation ou son groupe toute la nuit",
+  "variantes": [
+   "condizionatore esterno rumoroso",
+   "aire acondicionado del vecino"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Parler poliment, demander une vitesse de nuit",
+   "Choisir une place éloignée des bornes électriques l'été",
+   "Bouchons d'oreilles",
+   "Changer de place : l'usage est souvent autorisé"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/condizionatore-esterno-da-evitare/269744",
+   "https://www.camperonline.it/forum/informarsi/comportamenti/chiusi-in-camper-a-1800mt/273985"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Une bande de jeunes ou une fête à côté de mon camping-car m'empêche de dormir",
+  "variantes": [
+   "tamburelli nella notte",
+   "botellón al lado"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": "x_bruitnuit",
+  "solutions_vues": [
+   "Repérer bars, terrains de fête et parkings de plage avant de s'installer",
+   "Garder le véhicule prêt à partir, sens de la sortie",
+   "Partir sans discuter si l'ambiance tourne mal"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/tamburelli-nella-notte/245877"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Le camping veut garder ma carte d'identité pendant le séjour",
+  "variantes": [
+   "camping che trattengono i documenti"
+  ],
+  "type": "admin",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Demander qu'on la note ou la scanne puis qu'on la rende aussitôt",
+   "Reprendre le document au plus tard le lendemain",
+   "Proposer de payer d'avance"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/camping-che-trattengono-i-documenti-agli-ospiti/249860"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "J'ai dû annuler mon camping réservé : vais-je perdre mes arrhes ?",
+  "variantes": [
+   "caparra campeggio",
+   "cancelar reserva camping"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Lire les conditions d'annulation avant de payer",
+   "Prévenir par écrit avec le justificatif médical",
+   "Demander un avoir plutôt qu'un remboursement",
+   "Assurance annulation si le séjour est cher"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/prenotazione-con-caparra/267533"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Le camping me fait payer l'électricité au compteur alors qu'on me l'avait dite comprise",
+  "variantes": [
+   "electricidad no incluida camping",
+   "corrente a consumo"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Faire écrire le tarif et la quantité comprise dans la confirmation",
+   "Relever le compteur à l'arrivée et au départ",
+   "Limiter chauffage et climatisation électriques"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/campeggio-spagnolo-cambia-il-prezzo-dopo-conferma/258123"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Sur l'autoroute en Espagne, on me fait signe que j'ai un pneu crevé : est-ce une arnaque ?",
+  "variantes": [
+   "robo AP-7 falso pinchazo",
+   "asalto en carretera Barcelona",
+   "truco de la rueda"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Ne pas s'arrêter sur le bas-côté : continuer doucement jusqu'à un lieu éclairé avec du personnel",
+   "Portes verrouillées, rien de visible à l'avant",
+   "Un seul descend, clés en main, l'autre reste à bord",
+   "Appeler le 112"
+  ],
+  "sources": [
+   "https://www.gov.uk/government/news/holidaymakers-warned-to-watch-out-for-highway-robbers-in-spain",
+   "https://www.que.es/2024/05/02/dgt-avisa-robos-carretera/"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Un automobiliste dit que je lui ai cassé son rétroviseur et réclame de l'argent",
+  "variantes": [
+   "truffa dello specchietto",
+   "timo del retrovisor"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Ne jamais payer en liquide",
+   "Proposer un constat et appeler la police (112)",
+   "Photographier la plaque et les véhicules",
+   "Rester dans le véhicule fermé si l'on est seul"
+  ],
+  "sources": [
+   "https://www.tcs.ch/it/camping-viaggi/informazioni-turistiche/utile-da-sapere/consigli-di-viaggio/truffe-stradali.php"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Les voleurs forcent la serrure de la cabine avec un tournevis : comment les en empêcher ?",
+  "variantes": [
+   "scasso serratura Ducato",
+   "forzar cerradura puerta cabina"
+  ],
+  "type": "manque",
+  "frequence": 5,
+  "deja": "p_vol",
+  "solutions_vues": [
+   "Serrures ou barres intérieures sur les portes de cabine",
+   "Plaque de protection autour de la serrure d'origine",
+   "Alarme avec détecteurs aux portes",
+   "Verrou visible sur la porte de cellule"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/tentativo-di-scasso-a-dunkirk/274183",
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/da-dove-entra-il-ladro/265913"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "J'ai peur de tomber nez à nez avec un voleur la nuit",
+  "variantes": [
+   "cosa fare se incontro ladri in camper",
+   "entran a robar mientras duermo"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "deja": "p_vol",
+  "solutions_vues": [
+   "Ne pas chercher l'affrontement : bruit, lumière, klaxon, sirène de l'alarme",
+   "Fermer de l'intérieur pour gagner du temps",
+   "Appeler le 112",
+   "Pouvoir rejoindre le volant depuis la cellule et partir"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/cosa-fare-se-incontro-ladri-in-camper/263892"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "On a volé tout mon camping-car : que faire dans la première heure ?",
+  "variantes": [
+   "camper rubato",
+   "robo de autocaravana",
+   "autocaravana roubada"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Plainte immédiate avec numéro de carte grise, photos et détails particuliers",
+   "Prévenir l'assureur le jour même",
+   "Alerter les sites et groupes spécialisés, les ports et les gardiennages",
+   "Donner la position du traceur à la police, ne pas y aller seul"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/camper-rubato-aiuto/271912"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "securite",
+  "probleme": "Comment protéger mon camping-car contre le vol quand il est au gardiennage ?",
+  "variantes": [
+   "robo en parking de autocaravanas",
+   "furto in rimessaggio"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_vol",
+  "solutions_vues": [
+   "Bloque-volant ou bloque-pédales, traceur caché, coupe-circuit posé par un pro",
+   "Retirer bouteilles, cassette, vélos, télévision et papiers",
+   "Laisser placards ouverts et vides pour montrer qu'il n'y a rien",
+   "Visiter le véhicule au moins une fois par mois"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/da-dove-entra-il-ladro/265913",
+   "https://www.camperonline.it/forum/informarsi/comportamenti/evitare-forse-furti/270820",
+   "https://www.camperonline.it/forum/informarsi/comportamenti/paauuraaa-e-finestrini/183130"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Mon alarme s'est déclenchée au milieu de l'aire et réveille tout le monde",
+  "variantes": [
+   "l'allarme che ti sveglia",
+   "alarma salta sola"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_alarme",
+  "solutions_vues": [
+   "Ne pas activer le détecteur de mouvement avec un animal ou un lanterneau ouvert",
+   "Régler la sensibilité ou n'utiliser que les contacts de portes la nuit",
+   "Pile des détecteurs changée chaque année",
+   "Poseur si cela continue"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/lallarme-che-ti-sveglia/245755"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "J'ai perdu les clés du camping-car en voyage",
+  "variantes": [
+   "perdí las llaves",
+   "mazzo di chiavi camper"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Emporter un double, gardé par une autre personne",
+   "Deux trousseaux séparés : conduite et cellule",
+   "Barillets identiques pour réduire le nombre de clés",
+   "Assistance ou concession de la marque avec les papiers"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/chiavi-del-camper/255380"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Dois-je laisser des objets, des vêtements ou de la nourriture à bord toute l'année ?",
+  "variantes": [
+   "cosa lasciare sempre a bordo"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Vêtements, vaisselle et linge oui ; nourriture seulement dans des boîtes fermées",
+   "Rien d'inflammable ni sous pression en été",
+   "Pas de papiers, pas de clés, pas de télécommande",
+   "Penser au poids"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/cosa-lasciare-sempre-a-bordo-del-camper/265151"
+  ]
+ },
+ {
+  "theme": "famille",
+  "probleme": "Partir en camping-car avec un nouveau-né : à partir de quand et comment s'organiser ?",
+  "variantes": [
+   "salidas con bebés",
+   "neonato in camper",
+   "bebé en autocaravana"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Demander l'avis du pédiatre, puis commencer par une sortie courte près de la maison",
+   "Siège bébé attaché dans un vrai siège avec ceinture, arrêts fréquents",
+   "Chauffage fiable ou ombre et ventilation selon la saison",
+   "Repérer médecins et pharmacies sur la route"
+  ],
+  "sources": [
+   "https://www.camperonline.it/magazine/2011/04/19/in-camper-con-un-neonato/"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "famille",
+  "probleme": "Mon enfant peut-il dormir dans le lit pendant qu'on roule ?",
+  "variantes": [
+   "dormir sin cinturones en ruta",
+   "bambini che dormono in viaggio",
+   "dormir em viagem"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Non : tout le monde attaché sur un siège avec ceinture, c'est la loi et c'est vital en cas de choc",
+   "Siège auto inclinable adapté à l'âge",
+   "Rouler aux heures de sieste, faire plus d'étapes courtes"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=8712",
+   "https://www.camperonline.it/forum/informarsi/comportamenti/dubbio-bambini-e-cinture/237619"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "famille",
+  "probleme": "Le siège auto ne rentre pas à la dinette ou la ceinture est trop courte",
+  "variantes": [
+   "silla auto no me cabe",
+   "seggiolino dinette"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Abaisser ou reculer la table le temps du trajet",
+   "Retirer l'appui du dossier quand il est démontable",
+   "Essayer le siège dans le véhicule avant de l'acheter",
+   "Demander une fixation Isofix d'origine à la commande ou un siège homologué posé par l'atelier"
+  ],
+  "sources": [
+   "https://it.motor1.com/features/660729/camper-viaggiare-bambini-consigli-goboony/"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "famille",
+  "probleme": "Quelle disposition de camping-car choisir avec des enfants en siège auto ?",
+  "variantes": [
+   "salón face to face niños",
+   "cama fija o abatible"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Dinette classique ou en L : les sièges auto restent en place",
+   "Lits fixes ou superposés pour ne pas tout démonter chaque soir",
+   "Vérifier le nombre de vraies places avec ceinture"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/consiglio-camper-per-famiglia-numerosa-cinture/262265"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "famille",
+  "probleme": "Mon chat voyage avec nous : comment éviter le stress, la fugue et les odeurs ?",
+  "variantes": [
+   "viajar con gatos",
+   "il gatto in camper"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "L'habituer camping-car à l'arrêt, puis sur de petits trajets",
+   "Bac à litière fermé calé dans la douche",
+   "Harnais et laisse longue, médaille, puce et petit traceur",
+   "Fermer portes et moustiquaires avant d'ouvrir la caisse"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/il-gatto-in-camper/240588",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=24&t=8686"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "famille",
+  "probleme": "Où installer un très grand chien dans un camping-car, pour dormir et pour rouler ?",
+  "variantes": [
+   "perros grandes en AC",
+   "cane grande nel van"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "deja": "p_chien",
+  "solutions_vues": [
+   "Couchage dans la cabine ou le couloir, gamelle dans le bac de douche",
+   "Harnais attaché à un point de ceinture en roulant",
+   "Housses et tapis lavables",
+   "Soute aménagée seulement si elle est aérée, chauffée et prévue pour cela"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/cani-e-van/272397"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "sante",
+  "probleme": "Quelle protection pour mon chien contre la leishmaniose dans le Sud ?",
+  "variantes": [
+   "leishmaniose cão vacina",
+   "flebotomo Spagna Sardegna"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Voir le vétérinaire plusieurs semaines avant : vaccin en plusieurs doses",
+   "Collier ou pipette répulsive, en complément",
+   "Rentrer le chien au coucher du soleil pendant la saison chaude"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=24&t=4832"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "Suivre un traitement lourd (dialyse, oxygène) et voyager en camping-car : est-ce possible ?",
+  "variantes": [
+   "dializzati in movimento",
+   "ossigenoterapia e camper",
+   "oxígeno en autocaravana"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "En parler au médecin et au fournisseur : le matériel peut parfois être livré à l'étape",
+   "Appareil 12 V et 230 V, batterie et convertisseur dimensionnés avec le magasin",
+   "Étapes branchées réservées, plan B si le courant saute",
+   "Bouteilles d'oxygène : règles strictes, demander au fournisseur"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/disabilita/dializzati-in-movimento/227064",
+   "https://www.camperonline.it/forum/informarsi/disabilita/ossigenoterapia-e-camper/206062"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "Je me fais opérer de la hanche : quand pourrai-je remonter dans le camping-car ?",
+  "variantes": [
+   "protesi all'anca camper",
+   "hernie et pédale d'embrayage"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Le chirurgien décide, surtout pour conduire",
+   "Marche intermédiaire large et poignée solide à l'entrée",
+   "Lit bas, trajets courts, arrêts fréquents",
+   "Demander à la mairie une carte de stationnement provisoire si la marche reste difficile"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/disabilita/protesi-all-anca/268043",
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/ernia-inguinale-hymer-474-ducato-d6-temp-140-cv/268986",
+   "https://www.camperonline.it/forum/informarsi/disabilita/contrassegno-disabili/204534"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "Mon conjoint n'arrive plus à monter la marche d'entrée",
+  "variantes": [
+   "modifica gradino di accesso",
+   "escalón muy alto",
+   "degrau alto"
+  ],
+  "type": "manque",
+  "frequence": 5,
+  "deja": "p_marche",
+  "solutions_vues": [
+   "Marche d'appoint stable et antidérapante",
+   "Marchepied électrique à double marche",
+   "Grande poignée d'entrée",
+   "Plateforme élévatrice étudiée par un atelier spécialisé handicap"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/disabilita/modifica-gradino-di-accesso/135705"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "Comment choisir ou aménager un camping-car pour une personne en fauteuil roulant ?",
+  "variantes": [
+   "camper disabili",
+   "autocaravana accesible"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Constructeurs et ateliers spécialisés : hayon élévateur, portes larges, salle d'eau adaptée",
+   "Essayer en louant un modèle accessible",
+   "Se renseigner sur les aides et la TVA réduite de son pays",
+   "Vérifier l'accès réel des aires avant de partir"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/disabilita/camper-disabili/117534",
+   "https://www.camperonline.it/forum/informarsi/disabilita/camper-puro-con-sollevatore-disabile/192461",
+   "https://www.camperonline.it/forum/informarsi/disabilita/noleggio-camper-accessibile/99052"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "sante",
+  "probleme": "Ma carte de stationnement pour personne handicapée est-elle valable à l'étranger ?",
+  "variantes": [
+   "contrassegno disabili europeo",
+   "tarjeta minusválido extranjero"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Le modèle européen bleu est reconnu dans l'Union ; hors Union, se renseigner",
+   "La faire renouveler avant le départ",
+   "Elle n'ouvre pas partout les centres-villes interdits : déclarer sa plaque à la mairie",
+   "La place réservée doit être assez longue"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/disabilita/permesso-disabili-europeo/214415",
+   "https://www.camperonline.it/forum/informarsi/disabilita/regno-unito-contrassegno-invalidi/128317",
+   "https://www.camperonline.it/forum/informarsi/disabilita/contrassegno-disabili/204534"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "sante",
+  "probleme": "Je vis seul(e) avec un handicap léger : le camping-car est-il fait pour moi ?",
+  "variantes": [
+   "disabile single su un camper"
+  ],
+  "type": "projet",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Chauffage et cuisson sans bouteille lourde (gazole, GPL à remplissage extérieur)",
+   "Boîte automatique, caméra de recul, store électrique",
+   "Commencer dans un camping ouvert à l'année avec services",
+   "Louer une semaine pour essayer"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/disabilita/disabile-single-su-un-camper/263692"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Mon panneau solaire a cessé de charger après un gros orage",
+  "variantes": [
+   "pannello che non carica dopo temporale",
+   "luna sul regolatore di giorno"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_recharge",
+  "solutions_vues": [
+   "Regarder l'écran du régulateur en plein soleil : s'il affiche la nuit, aucun courant n'arrive",
+   "Contrôler le fusible du panneau",
+   "Eau dans le boîtier ou le passage de toit : séchage et étanchéité à l'atelier",
+   "Remplacer un régulateur d'entrée de gamme par un modèle MPPT adapté"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/problema-pannello-solare-che-non-carica/274306"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Un panneau solaire pliable suffit-il quand on n'a rien sur le toit ?",
+  "variantes": [
+   "pannello portatile 160W",
+   "placa solar portátil"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Compter sur bien moins que la puissance annoncée : 100 W donnent autour de 70 W en plein soleil d'été",
+   "Le brancher par une vraie prise solaire extérieure avec régulateur, pas par l'allume-cigare",
+   "À rentrer la nuit et quand on s'absente ; posé dehors, il compte comme du camping",
+   "Panneau de toit posé par le magasin si l'on reste souvent sans branchement"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/dokiopannello-solare-portatile160w/274804"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "energie",
+  "probleme": "Une de mes deux batteries cellule est brûlante quand je suis branché",
+  "variantes": [
+   "batteria AGM calda in carica",
+   "batería hinchada"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_batchauffe",
+  "solutions_vues": [
+   "Débrancher tout de suite la borne et couper le coupe-batterie",
+   "Aérer et ne pas toucher ; odeur d'œuf pourri = sortir",
+   "Batterie morte à remplacer, et en général les deux en même temps",
+   "Faire contrôler le chargeur par l'atelier"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/occhio-alle-batterie/274475"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Mes deux batteries cellule n'ont pas la même tension",
+  "variantes": [
+   "due batterie servizi tensioni diverse"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "batdrain",
+  "solutions_vues": [
+   "Mesurer chacune au repos, au multimètre",
+   "Une batterie fatiguée tire l'autre vers le bas : les changer par paire identique",
+   "Vérifier qu'elles sont bien reliées entre elles (atelier)"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/problema-scarica-anomala-batterie-cellula/274885"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Quel convertisseur et quelle batterie pour une machine à café à dosettes ?",
+  "variantes": [
+   "cafetera e inversor",
+   "macchinetta caffè in camper",
+   "máquina de café 1500W"
+  ],
+  "type": "projet",
+  "frequence": 5,
+  "deja": "p_convertisseur",
+  "solutions_vues": [
+   "Lire la puissance sur la machine : 800 à 1 500 W le plus souvent",
+   "Convertisseur pur sinus avec une marge, certaines machines refusent les autres",
+   "Batterie lithium, plus à l'aise pour les forts appels, avec booster et chargeur adaptés",
+   "Pose avec gros câbles et fusible près de la batterie par un professionnel",
+   "Moins cher : cafetière à gaz ou machine à pression manuelle"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/macchinetta-per-caffe-dov-e-che-la-mettete/274996",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=7398"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "energie",
+  "probleme": "Mon fusible 12 V grille de temps en temps sans raison visible",
+  "variantes": [
+   "fusibile si brucia saltuariamente",
+   "fusible que salta"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "no12v",
+  "solutions_vues": [
+   "Deux causes seulement : court-circuit ou trop de consommation",
+   "Noter ce qui tournait à ce moment et ce qu'on a ajouté récemment",
+   "Ne jamais mettre un fusible plus fort",
+   "Atelier pour suivre le câble qui frotte"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/fusibile-si-brucia-santuariamente/274569"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Quelle rallonge acheter pour la borne du camping ?",
+  "variantes": [
+   "cable de camping 3x2,5",
+   "prolunga campeggio",
+   "extensão CEE"
+  ],
+  "type": "manque",
+  "frequence": 5,
+  "deja": "p_rallonge",
+  "solutions_vues": [
+   "Câble souple caoutchouc 3 x 2,5 mm² de 25 m au maximum avec prises bleues de camping",
+   "La dérouler entièrement, sinon elle chauffe",
+   "Adaptateur vers prise domestique de secours, au sec",
+   "Pas de multiprise sous la pluie"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/allaccio-alla-corrente-elettrica/255522",
+   "https://www.camperonline.it/forum/informarsi/comportamenti/spine-italiane-su-colonnine-area-sosta/259245",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=7925"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Combien de watts de panneaux me faut-il pour rester plusieurs jours sans branchement ?",
+  "variantes": [
+   "dimensionar placas solares",
+   "rendimiento placas invierno"
+  ],
+  "type": "projet",
+  "frequence": 5,
+  "deja": "h_solaire",
+  "solutions_vues": [
+   "Faire la liste des appareils et de leurs heures d'utilisation",
+   "Compter beaucoup moins en hiver et à l'ombre",
+   "Adapter d'abord la batterie à la nuit, puis le panneau à la journée",
+   "Booster pour recharger en roulant"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/dokiopannello-solare-portatile160w/274804"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "energie",
+  "probleme": "Le réducteur ou la minuterie du camping coupe le courant : 3 ou 6 ampères, qu'est-ce que je peux brancher ?",
+  "variantes": [
+   "pocos amperios en el camping",
+   "salta la colonnina"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "p_appareils",
+  "solutions_vues": [
+   "Multiplier les ampères par 230 : 3 A font environ 690 W, 6 A environ 1 380 W",
+   "Un seul gros appareil à la fois",
+   "Passer frigo et chauffe-eau au gaz",
+   "Indicateur de consommation sur la prise"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/campeggio-spagnolo-cambia-il-prezzo-dopo-conferma/258123",
+   "https://www.camperonline.it/forum/informarsi/comportamenti/allaccio-alla-corrente-elettrica/255522"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "cuisson",
+  "probleme": "Le feu de ma gazinière s'éteint dès que je lâche le bouton",
+  "variantes": [
+   "fornello si spegne al rilascio",
+   "el fuego no se queda encendido"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "deja": "burn",
+  "solutions_vues": [
+   "Garder le bouton enfoncé plusieurs secondes, le temps que la sonde chauffe",
+   "Vérifier que le bouton n'appuie pas sur la plaque et s'enfonce à fond",
+   "Nettoyer le brûleur froid avec un produit dégraissant pour cuisine et bien sécher",
+   "Sonde de sécurité à remplacer par l'atelier gaz"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/fornello-cucina/18031",
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/problema-ai-fornelli/15896"
+  ]
+ },
+ {
+  "theme": "cuisson",
+  "probleme": "Un feu s'éteint tout seul au bout de quelques minutes",
+  "variantes": [
+   "fa tic e si spegne",
+   "se apaga a los minutos"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "burn",
+  "solutions_vues": [
+   "Regarder si la flamme touche bien la petite tige de sécurité",
+   "Casserole trop large ou courant d'air qui dévie la flamme",
+   "Atelier gaz pour remplacer ou régler la sonde : ne pas la tordre soi-même"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/problema-ai-fornelli/15896",
+   "https://www.camperonline.it/forum/tecnica/accessori/strano-problema-piano-di-cottura-cramer-risolto/251640"
+  ]
+ },
+ {
+  "theme": "cuisson",
+  "probleme": "Les odeurs de friture restent des jours dans les rideaux et les coussins",
+  "variantes": [
+   "olor a comida en la camper",
+   "odori di cucina"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "deja": "x_hotte",
+  "solutions_vues": [
+   "Lanterneau ouvert au-dessus du feu et baie entrouverte pendant la cuisson",
+   "Couvercle ou grille anti-projections",
+   "Hotte ou ventilateur de toit posé par l'atelier",
+   "Cuisiner dehors quand le lieu l'autorise",
+   "Housses lavables"
+  ],
+  "sources": [
+   "https://www.espaciofurgo.com/condensacion-cero-en-campers-y-caravanas-que-el-vaho-no-te-arruine-la-noche-y-el-dia/"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "cuisson",
+  "probleme": "Quel barbecue emporter en camping-car, et où ai-je le droit de l'allumer ?",
+  "variantes": [
+   "barbacoa sin humo camper",
+   "griglia da campeggio",
+   "churrasco"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": "p_dehors",
+  "solutions_vues": [
+   "Barbecue compact à gaz, électrique ou à charbon ventilé qui fume peu",
+   "Seulement au camping ou là où c'est autorisé : sorti sur un parking, c'est du camping",
+   "Interdictions fréquentes l'été à cause des feux de forêt",
+   "Jamais dedans ni sous un store fermé : monoxyde de carbone"
+  ],
+  "sources": [
+   "https://www.autofacil.es/autocaravanas/autocaravanas-parrillas-grill/187553.html",
+   "https://economistjurist.es/wp-content/uploads/sites/2/2024/07/Instruccion-AUTOCARAVANAS-dgt.pdf"
+  ]
+ },
+ {
+  "theme": "cuisson",
+  "probleme": "Que cuisiner et comment stocker les courses dans une si petite cuisine ?",
+  "variantes": [
+   "cocinar en la camper como en casa",
+   "harta de latas"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "deja": "p_rangement",
+  "solutions_vues": [
+   "Courses pour deux ou trois jours, aliments sortis de leurs emballages",
+   "Glacière en plus pour les boissons, frigo réservé à la viande, au poisson et aux laitages",
+   "Plats en une seule casserole, cocotte rapide pour économiser le gaz",
+   "Épicerie dans des boîtes empilables fermées"
+  ],
+  "sources": [
+   "https://www.motorpasion.com/furgonetas-y-caravanas/estaba-harta-comer-latas-fabada-sandwiches-camper-que-descubri-que-llevando-todo-esto-puedo-cocinar-comer-igual-que-casa"
+  ]
+ },
+ {
+  "theme": "cuisson",
+  "probleme": "Comment transporter la vaisselle et les verres sans casse ni bruit ?",
+  "variantes": [
+   "louça na autocaravana",
+   "la vajilla suena",
+   "piatti che sbattono"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "p_bruits",
+  "solutions_vues": [
+   "Tapis antidérapant entre chaque assiette",
+   "Range-verres et range-assiettes de camping-car",
+   "Vaisselle en mélamine ou en verre incassable",
+   "Objets lourds dans les tiroirs du bas"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=8561"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "cuisson",
+  "probleme": "Peut-on supprimer complètement le gaz et tout faire à l'électricité ?",
+  "variantes": [
+   "AC sem gás",
+   "camper senza gas",
+   "todo eléctrico"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": "p_induction",
+  "solutions_vues": [
+   "Possible sur un projet complet : plaque à induction, frigo à compresseur, chauffage au gazole",
+   "Demande une grosse batterie lithium, un convertisseur, un booster et beaucoup de solaire : prix et poids",
+   "Solution intermédiaire : garder un petit feu à gaz"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=8064"
+  ]
+ },
+ {
+  "theme": "cuisson",
+  "probleme": "Où ranger une machine à café ou un petit électroménager sans qu'il vole en roulant ?",
+  "variantes": [
+   "macchinetta del caffè dove la mettete"
+  ],
+  "type": "manque",
+  "frequence": 2,
+  "deja": "p_appareils",
+  "solutions_vues": [
+   "Placard bas avec tapis antidérapant et sangle",
+   "Support fixé dans le meuble de cuisine",
+   "Petite machine manuelle qui entre dans un tiroir"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/macchinetta-per-caffe-dov-e-che-la-mettete/274996"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "J'ai mis un cache ou un déflecteur sur la cheminée de mon chauffage et il se met en panne la nuit",
+  "variantes": [
+   "deflector tapa Truma peligro",
+   "copricamino lasciato"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "heater",
+  "solutions_vues": [
+   "Retirer tout accessoire non prévu par le fabricant : il bouche ou fait geler la sortie",
+   "Ne garder le cache d'origine que chauffage éteint : lavage, neige, garage",
+   "Faire contrôler la sortie de fumée si l'appareil s'est mis en sécurité"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/saltato-tappo-canna-fumaria/275110"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Un gros « boum » à l'allumage du chauffage, et le capuchon de cheminée a sauté",
+  "variantes": [
+   "saltato tappo canna fumaria",
+   "explosión en salida de humos"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "heater",
+  "solutions_vues": [
+   "Couper le chauffage et fermer la bouteille de gaz, ne pas rallumer",
+   "Sortie bouchée (nid d'insectes, feuilles, glace), vent ou batterie trop faible en cause",
+   "Contrôle complet par l'atelier avant de réutiliser"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/saltato-tappo-canna-fumaria/275110"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Mon chauffage au gazole claque ou ronfle et je dérange toute l'aire",
+  "variantes": [
+   "ruido calefacción gasoil toc toc",
+   "ticchettio pompa Webasto"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "x_bruitnuit",
+  "solutions_vues": [
+   "Le tic-tac est celui de la pompe : support antivibration en caoutchouc",
+   "Silencieux d'échappement et d'aspiration adapté",
+   "Nettoyer la poussière de l'hélice à l'atelier",
+   "Le garder à petite puissance plutôt que marche-arrêt"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/summit-600l-2026-frigorifero-rumorosissimo/274359"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Mon chauffage au gazole s'arrête tout seul quand le réservoir du véhicule est bas",
+  "variantes": [
+   "calefacción no arranca en reserva",
+   "un cuarto de depósito"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "g_web",
+  "solutions_vues": [
+   "Normal : sa prise s'arrête plus haut pour laisser de quoi rouler",
+   "Garder au moins un quart de réservoir",
+   "Refaire le plein puis relancer une ou deux fois, pas plus",
+   "Atelier s'il ne repart pas"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=8211"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "L'air est à 25 °C au plafond et j'ai les pieds gelés",
+  "variantes": [
+   "pés frios",
+   "piedi freddi in camper",
+   "calor arriba frío abajo"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "deja": "p_froid",
+  "solutions_vues": [
+   "Lancer le chauffage tôt et doucement, ventilation à fond au début",
+   "Ouvrir les bouches basses et ne rien poser devant",
+   "Tapis de sol isolant et isolation de la cabine",
+   "Isolation du plancher ou conduit d'air supplémentaire à l'atelier"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=7238"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "La température affichée n'est pas celle qu'il fait vraiment dans la cellule",
+  "variantes": [
+   "dove è il sensore Truma",
+   "termostato no regula"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "heater",
+  "solutions_vues": [
+   "Repérer la petite sonde : éloignée d'une bouche d'air, d'une vitre ou d'un meuble fermé",
+   "Régler deux ou trois degrés de moins ou de plus",
+   "Sonde à déplacer ou à remplacer par l'atelier"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/riscaldamento-truma-combi-domande/275155",
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/stufa-trumatic-3002-non-regola-la-temperatura/274992"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Une odeur de plastique ou d'œuf sort avec l'eau chaude ou l'air chaud",
+  "variantes": [
+   "odore acqua calda Combi",
+   "olor a plástico calefacción"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "taste",
+  "solutions_vues": [
+   "Vider l'eau restée longtemps dans le chauffe-eau et la remplacer",
+   "Produit de nettoyage et de détartrage pour chauffe-eau de camping-car",
+   "Conduits d'air chaud sans ventilation : lancer un peu d'air avec l'eau chaude",
+   "Odeur de brûlé ou de gaz : couper et aller à l'atelier"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/truma-combi-diesel-odore-acqua-calda/275137"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Comment garder la chaleur avec un toit relevable en hiver ?",
+  "variantes": [
+   "tetto a soffietto inverno",
+   "techo elevable frío"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "deja": "p_toitrelevable",
+  "solutions_vues": [
+   "Housse isolante extérieure pour la toile",
+   "Dormir en bas et fermer le toit par grand froid ou vent fort",
+   "Rideau isolant entre le haut et le bas",
+   "Faire sécher la toile avant de refermer longtemps"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/letto-a-soffietto-invernale/271050"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "L'eau coule partout sur les vitres et sous le matelas chaque matin d'hiver",
+  "variantes": [
+   "condensación camper",
+   "condensa portellone",
+   "humidade"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "deja": "humid",
+  "solutions_vues": [
+   "Chauffer doucement toute la nuit, vers 17 à 18 °C, plutôt que par à-coups",
+   "Deux petites ouvertures opposées, même quand il fait froid",
+   "Couvercle sur les casseroles, linge mouillé dehors",
+   "Matelas décollé de la paroi avec un sommier ventilé",
+   "Isolants de vitres ; déshumidificateur à l'arrêt"
+  ],
+  "sources": [
+   "https://www.espaciofurgo.com/condensacion-cero-en-campers-y-caravanas-que-el-vaho-no-te-arruine-la-noche-y-el-dia/",
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/laika-ecovip-21-2006-condensa-portello-lettini/272742"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "De l'eau goutte sans arrêt du petit tuyau sous le camping-car quand l'eau chaude est allumée",
+  "variantes": [
+   "gocciolamento valvola boiler",
+   "pierde agua la válvula Truma"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "nohotwater",
+  "solutions_vues": [
+   "Quelques gouttes pendant la chauffe : sécurité normale",
+   "Vérifier que la vanne antigel n'est pas ouverte (déclenche vers le froid)",
+   "Goutte-à-goutte permanent : soupape entartrée à changer par l'atelier",
+   "Détartrant pour chauffe-eau de camping-car, régulièrement"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/boiler-truma-10-lt-bg10-eliminazione-valvola/273356"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "La vanne antigel de mon chauffe-eau bourdonne très fort",
+  "variantes": [
+   "valvola antigelo che vibra"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "nohotwater",
+  "solutions_vues": [
+   "Couper puis réarmer la vanne une fois",
+   "Contrôler la tension de la batterie",
+   "Remplacement à l'atelier par un modèle mécanique, sans courant"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/valvola-nofrost-che-vibra/274857"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Combien de Go puis-je utiliser à l'étranger avec mon forfait ?",
+  "variantes": [
+   "roaming uso razonable",
+   "roaming UE limite Go"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "p_internet",
+  "solutions_vues": [
+   "Dans l'Union, le forfait marche comme chez soi jusqu'à une limite d'utilisation raisonnable",
+   "La chercher dans le contrat : parfois 10 à 20 Go même si le forfait est illimité",
+   "Télécharger films et cartes en wifi avant de partir",
+   "Carte SIM ou eSIM locale pour un long séjour"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/francia-utilizzo-sim-francese/271047",
+   "https://openvan.camp/es/glossary/mobile-internet-rv"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Une facture énorme après un passage en Andorre, en Suisse ou en Albanie",
+  "variantes": [
+   "Andorra roaming sorpresa",
+   "fuera de la UE datos"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_internet",
+  "solutions_vues": [
+   "Ces pays ne sont pas dans l'itinérance européenne",
+   "Couper les données mobiles avant la frontière",
+   "Carte locale ou eSIM achetée à l'avance (Monténégro : une dizaine d'euros)",
+   "Mettre aussi en mode avion la tablette et le routeur"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/andorra-e-roaming/271699",
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/gestione-e-scelta-esim-su-android-per-montenegro/271116"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Je veux regarder les chaînes et les abonnements de mon pays depuis l'étranger",
+  "variantes": [
+   "VPN canali italiani",
+   "ver TV española en el extranjero"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_tele",
+  "solutions_vues": [
+   "Antenne satellite orientée sur le bon satellite",
+   "Application officielle de la chaîne, certaines fonctionnent partout dans l'Union",
+   "Service VPN payant et reconnu pour les autres",
+   "Téléchargement des programmes avant le départ"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/vpn-per-vedere-canali-italiani-all-estero/274416",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=8533"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "La télévision par internet se fige sans arrêt",
+  "variantes": [
+   "ver TV por internet se corta"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "x_wifi_camping",
+  "solutions_vues": [
+   "Baisser la qualité de l'image",
+   "Partage de connexion du téléphone plutôt que le wifi du camping",
+   "Routeur 4G ou 5G avec antenne de toit",
+   "Clé de lecture alimentée par sa vraie prise 5 V, pas seulement par la télévision"
+  ],
+  "sources": [
+   "https://openvan.camp/es/glossary/mobile-internet-rv"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Ma petite antenne TV intérieure ne capte plus rien",
+  "variantes": [
+   "antena portátil TV no sintoniza",
+   "antenna DVB-T2"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_tele",
+  "solutions_vues": [
+   "Relancer une recherche des chaînes à chaque étape",
+   "La carrosserie bloque le signal : poser l'antenne dehors ou près d'une baie, loin des chargeurs",
+   "Vérifier que la télévision reçoit la nouvelle norme DVB-T2",
+   "Antenne extérieure avec amplificateur 12 V"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/ricezione-tv-disturbata/235159"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Télétravailler depuis mon camping-car : quelle installation pour internet ?",
+  "variantes": [
+   "teletrabajo camper",
+   "nómada digital",
+   "smart working in camper"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": "p_routeur",
+  "solutions_vues": [
+   "Partage du téléphone pour de courtes périodes",
+   "Routeur 4G/5G avec antenne de toit pour travailler tous les jours",
+   "Deux opérateurs différents pour ne jamais être coupé",
+   "Internet par satellite dans les zones sans réseau",
+   "Prévoir l'électricité : ordinateur et routeur toute la journée"
+  ],
+  "sources": [
+   "https://openvan.camp/es/glossary/mobile-internet-rv"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Quelle appli pour trouver une étape ou réserver une aire à l'avance ?",
+  "variantes": [
+   "app aree sosta",
+   "app para pernoctar"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Une application d'avis de voyageurs et une application de réservation d'aires",
+   "Lire les commentaires des dernières semaines",
+   "Télécharger les cartes hors connexion",
+   "Toujours garder une deuxième adresse"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/ottima-app-aree-di-sosta-francia-e-non-solo/274538",
+   "https://www.iatiseguros.com/blog/errores-viaje-camper/"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Le lit de pavillon électrique est coincé en haut ou en bas",
+  "variantes": [
+   "letto basculante non scende",
+   "cama abatible bloqueada"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_lit",
+  "solutions_vues": [
+   "Rien ne doit gêner : couette trop épaisse, porte, dossier de siège",
+   "Vérifier fusible, clé ou bouton de sécurité et tension de batterie",
+   "Manivelle de secours rangée à bord",
+   "Atelier pour les sangles et contacts de fin de course"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/letto-basculante-elettrico-non-scende-project2000/270804"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "cellule",
+  "probleme": "La vitre a explosé ou s'est envolée en roulant",
+  "variantes": [
+   "janela que voa em andamento",
+   "finestra persa in autostrada"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_baie",
+  "solutions_vues": [
+   "S'arrêter en sécurité, gilet et feux de détresse",
+   "Appeler l'assistance pour récupérer les morceaux sur la route : c'est dangereux et on peut être responsable",
+   "Protection provisoire par l'assistance, rouler doucement",
+   "Tour de contrôle des baies et loquets avant chaque départ"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=8008"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Puis-je rouler avec les baies en position « aération » ?",
+  "variantes": [
+   "finestre a metà chiusura in viaggio"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Position verrouillée d'aération : beaucoup le font, mais suivre la notice de la baie",
+   "Jamais avec une baie simplement entrebâillée sur son bras",
+   "Sur autoroute ou sous la pluie : tout fermer"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/finestre-a-meta-chiusura-posso-viaggiare/274199"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "cellule",
+  "probleme": "De l'eau entre par le plancher de la soute quand je roule sous la pluie",
+  "variantes": [
+   "infiltrazione pavimento garage",
+   "agua en el garaje"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_fuite",
+  "solutions_vues": [
+   "Vider la soute et sécher, repérer le côté mouillé",
+   "Regarder les joints de portillons et les passages de câbles",
+   "Reprise du joint sous plancher et protection en atelier",
+   "Testeur d'humidité une fois par an"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/infiltrazione-pavimento-garage-risolto/274529"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Ma climatisation de toit neuve laisse entrer l'eau quand il pleut fort",
+  "variantes": [
+   "entra acqua dal climatizzatore",
+   "gotera aire acondicionado techo"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "x_climgoutte",
+  "solutions_vues": [
+   "Ce n'est jamais « normal »",
+   "Garer le véhicule légèrement penché pour évacuer l'eau en attendant",
+   "Retour chez l'installateur : joint écrasé ou mal serré, sous garantie",
+   "Photos et courrier écrit"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/entra-acqua-dal-nuovo-climatizzatore/274450"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Le plancher devient mou sous mes pieds à côté de la porte",
+  "variantes": [
+   "pavimento marcio",
+   "suelo podrido"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_plancher",
+  "solutions_vues": [
+   "Appuyer partout, regarder dessous, mesurer l'humidité",
+   "Supprimer d'abord la fuite",
+   "Devis d'atelier : injection de résine ou remplacement du panneau",
+   "Ne pas acheter d'occasion sans ce contrôle"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/hymer-camp-55-1990-infiltrazionemarciume-fondo/274114"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "De la mousse verte pousse sur les bords de mon toit",
+  "variantes": [
+   "muschio sul tetto",
+   "musgo en el techo"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_lavage",
+  "solutions_vues": [
+   "Spatule en plastique et brosse souple, sans gratter les joints",
+   "Nettoyant antimousse pour carrosserie de camping-car",
+   "Stationner loin des arbres, faire rouler le véhicule",
+   "Profiter du lavage pour contrôler les joints"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/camper-kentucky-camp-2-muschio-sui-lati-del-tetto/274725"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Les coulures noires reviennent toujours sous les baies et les angles du toit",
+  "variantes": [
+   "strisce nere",
+   "rayas negras"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "deja": "p_lavage",
+  "solutions_vues": [
+   "Nettoyant spécial traces noires",
+   "Petites gouttières ou becs d'écoulement collés au-dessus des baies",
+   "Cire de protection après lavage",
+   "Toit propre : c'est de là que vient la saleté"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/prevenzione-strisce-su-pareti-esterne-cellula/273482"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Quelqu'un a accroché mon camping-car stationné et s'est enfui",
+  "variantes": [
+   "regalo della notte",
+   "golpe en el parking y se fue"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_carrosserie",
+  "solutions_vues": [
+   "Photos, ramasser les morceaux, chercher des témoins et des caméras",
+   "Plainte puis déclaration à l'assurance dans le délai écrit au contrat",
+   "Vérifier que l'eau ne peut pas entrer",
+   "Réparateur spécialisé polyester ou aluminium ; caméra de surveillance à l'arrêt"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/regalo-della-notte/274814"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Mon store s'enroule dans le vide et reste dehors en pleines vacances",
+  "variantes": [
+   "tendalino non rientra",
+   "toldo bloqueado abierto"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "h_store",
+  "solutions_vues": [
+   "Le soutenir à deux et replier les bras avec précaution",
+   "L'attacher solidement avec des sangles avant de rouler, ou appeler l'assistance",
+   "Remplacer le treuil : relever la référence dans le coffre",
+   "Ne jamais le laisser ouvert la nuit ou quand il y a du vent"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/omnistor-v10-che-non-rientra/274133"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Mon marchepied électrique ne sort plus, ou ne rentre plus",
+  "variantes": [
+   "gradino elettrico bloccato",
+   "escalón eléctrico no baja"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "deja": "step",
+  "solutions_vues": [
+   "Vérifier fusible et interrupteur, batterie chargée",
+   "Nettoyer la boue et le sel, lubrifiant sec",
+   "Attention à ne jamais poser le pied dessus quand il est rentré : cela casse l'engrenage",
+   "Moteur ou pignon à l'atelier"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/aiuto-gradino-elettrico-laika-ecovip-3l/273516",
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/scalino-elnagh-doral/274578",
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/gradino-scorrevole-lippert/273899",
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/motore-scalino-project-2000-laika-ecovip-1/265289"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "À quelle pression gonfler mes pneus, et est-ce trop si le garagiste met 5,5 bars ?",
+  "variantes": [
+   "pressione gomme camper",
+   "presión neumáticos camping"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "f_pneus_gonfle",
+  "solutions_vues": [
+   "Lire la pression maximale écrite sur le pneu : certains pneus camping récents ne dépassent pas 4,75 bars",
+   "Peser chaque essieu, puis suivre le tableau du fabricant du pneu",
+   "Contrôler à froid, avant la route",
+   "Surveillance de pression sans fil"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/meccanica/pressione-pneumatici-estate/273973",
+   "https://www.camperonline.it/forum/tecnica/meccanica/pressione-michelin-agilis-camping-cambiata/274063"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Faut-il poser une suspension à air ou renforcer les ressorts ?",
+  "variantes": [
+   "suspensión neumática o ballestas",
+   "soffietti"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": "p_vibre",
+  "solutions_vues": [
+   "Peser d'abord : la suspension n'augmente pas toute seule le poids autorisé",
+   "Soufflets d'aide si l'arrière s'écrase, autour de 1 500 € déclarés en Espagne",
+   "Lame de ressort en plus quand la charge ne change jamais",
+   "Pose et papiers par un atelier"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/meccanica/foglio-di-balestra-aggiuntiva/273609"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Un coussin d'air de ma suspension se dégonfle en quelques minutes",
+  "variantes": [
+   "soffietto che perde",
+   "balona pinchada"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_vibre",
+  "solutions_vues": [
+   "Rouler doucement et moins chargé",
+   "Eau avec produit détecteur de fuite sur les raccords, à l'arrêt",
+   "Remplacer le coussin (souvent la paire) en atelier",
+   "Protéger de la rouille et du sel"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/sospensioni-alko-cambio-soffietto/273963"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Mon fourgon n'a pas de roue de secours : où en mettre une ?",
+  "variantes": [
+   "rueda de repuesto dónde",
+   "ruota di scorta van"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "p_crevaison",
+  "solutions_vues": [
+   "Kit de réparation et compresseur plus assistance pneus",
+   "Support sous châssis ou en soute, prévu pour le modèle",
+   "Support de porte arrière : vérifier la charge et l'homologation",
+   "Petit treuil pour la soulever sans se faire mal au dos"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/qualcosa-per-sollevare-la-ruota-di-scorta/274661"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Le réservoir fait « pschitt » à l'ouverture et le moteur cale ou la jauge se trompe",
+  "variantes": [
+   "serbatoio in depressione",
+   "tappo gasolio sfiato"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "p_carburant",
+  "solutions_vues": [
+   "Ouvrir le bouchon : si l'air entre en sifflant, la mise à l'air est bouchée",
+   "Remplacer le bouchon par le modèle d'origine",
+   "Atelier si la jauge reste fausse"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/meccanica/aria-serbatoio-fiat-ducato-244/273790"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "L'eau stagne sous le pare-brise",
+  "variantes": [
+   "acquario sotto parabrezza",
+   "agua en el vano limpiaparabrisas"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "x_cabine_eau",
+  "solutions_vues": [
+   "Retirer feuilles et sable de la grille sous le pare-brise",
+   "Déboucher les petits trous d'écoulement",
+   "Nettoyer après l'automne et après un voyage de sable",
+   "Atelier si l'eau descend dans la cabine"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/meccanica/acquario-sul-vascone-sotto-parabrezza/274953"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Mon camping-car flotte et part de travers à 80 km/h",
+  "variantes": [
+   "dança na estrada",
+   "sbanda a 80 km/h",
+   "se va de lado"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_vibre",
+  "solutions_vues": [
+   "Pneus : âge, pression, usure",
+   "Charge trop à l'arrière : porte-vélos, soute",
+   "Direction, rotules et amortisseurs en atelier sans attendre",
+   "Suspension d'aide seulement ensuite"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=8773",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=7278"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "J'ai perdu l'unique clé de contact de mon porteur",
+  "variantes": [
+   "smarrimento chiavi",
+   "perdi a única chave"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "x_clecontact",
+  "solutions_vues": [
+   "Déclaration de perte, puis garage de la marque avec papiers du véhicule et pièce d'identité",
+   "Demander que l'ancienne clé soit effacée",
+   "Faire tout de suite un double codé",
+   "Prévenir l'assurance si une clé a été volée"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/meccanica/smarrimento-chiavi/273742"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Rafales de vent sur les ponts et l'autoroute : que faire ?",
+  "variantes": [
+   "raffiche di vento camper",
+   "viento lateral autocaravana"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Ralentir nettement, deux mains sur le volant, anticiper sorties de tunnel et camions",
+   "S'arrêter à l'abri si le véhicule se déporte",
+   "Pas de vélos ni de coffre haut ces jours-là",
+   "Consulter la météo du vent avant l'étape"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/quando-tira-vento/247809",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=7278"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Un pneu arrière a éclaté sur l'autoroute",
+  "variantes": [
+   "rebentamento de pneu",
+   "scoppio pneumatico",
+   "reventón"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "deja": "p_crevaison",
+  "solutions_vues": [
+   "Tenir le volant droit, ne pas freiner fort, laisser ralentir",
+   "S'arrêter derrière la glissière, gilets, appeler l'assistance",
+   "Prévenir : âge, usure (face intérieure aussi), pression et poids contrôlés",
+   "Voir aussi roues jumelées et valves"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=8098",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=7278"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Pourquoi le péage français ou espagnol me fait-il payer le tarif supérieur ?",
+  "variantes": [
+   "classe 3 péage camper",
+   "peaje rueda gemela",
+   "classe 2 o 3"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "France : au-dessus de 3 m de haut on change de classe ; la clim ou l'antenne peut tromper le capteur",
+   "Appuyer sur le bouton d'aide avant de payer, papiers du véhicule en main",
+   "Portugal : les roues arrière jumelées comptent",
+   "Réclamation en ligne avec le reçu"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/francia-altezza-camper-classe-2-o-3/271023",
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/traforo-monte-bianco-con-mansardato/275107",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=7270"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Vignettes, badges et péages en ligne : comment ne rien oublier d'un pays à l'autre ?",
+  "variantes": [
+   "vignetta slovena",
+   "Go-Box Austria",
+   "peajes electrónicos Portugal"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Faire la liste des pays traversés avant le départ",
+   "Acheter seulement sur le site officiel de chaque pays",
+   "Slovénie, Autriche : vignette datée, autre système au-dessus de 3,5 t",
+   "Portugal : enregistrer sa carte bancaire ou un badge à la frontière",
+   "Fermer les comptes et vérifier les débits au retour"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/pedaggi-slovenia-croazia-montenegro-albania/270642",
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/35t-in-austria-gobox-si-oppure-no/273359",
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/addebiti-erronei-autopass-e-oresund/271673"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Voyant de batterie allumé en roulant : puis-je continuer ?",
+  "variantes": [
+   "spia alternatore accesa"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "dash",
+  "solutions_vues": [
+   "Couper frigo 12 V, climatisation et autres gros consommateurs",
+   "Rejoindre un lieu sûr proche, sans couper le moteur",
+   "Faire tester l'alternateur et la courroie avant de remplacer quoi que ce soit"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/meccanica/spia-alternatore-accesa/274754"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Chaînes, chaussettes ou pneus hiver : que faut-il pour l'Italie et l'Autriche ?",
+  "variantes": [
+   "catene per camper",
+   "calze da neve",
+   "gomme 4 stagioni Austria"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_chaines",
+  "solutions_vues": [
+   "Autriche jusqu'à 3,5 t : pneus marqués du flocon sur toutes les roues en conditions d'hiver",
+   "Chaînes à la dimension exacte, essayées à la maison avant le départ",
+   "Chaussettes : légères, vérifier qu'elles sont acceptées dans le pays",
+   "Liquide lave-glace antigel"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/austria-gomme-4seasons-solo-su-un-asse/272488",
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/catene-per-camper/274571"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Rouler à gauche au Royaume-Uni avec mes phares et mon compteur",
+  "variantes": [
+   "adesivi anti abbagliamento UK",
+   "conducir por la izquierda"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Autocollants déflecteurs de phares, vendus aussi sur le ferry",
+   "Repère des vitesses en miles collé près du compteur",
+   "Copilote pour doubler et pour les péages",
+   "Itinéraire avec hauteur réelle en pieds et mètres"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/adesivi-anti-abbagliamento-viaggiando-in-uk/274227"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "C'est notre premier voyage en camping-car : quelles erreurs éviter ?",
+  "variantes": [
+   "primer viaje autocaravana errores",
+   "prima esperienza in camper",
+   "primeira viagem"
+  ],
+  "type": "projet",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Une nuit d'essai près de chez soi avant le grand départ",
+   "Environ 200 km par jour au plus, et deux adresses possibles pour chaque nuit",
+   "Apprendre l'eau, le gaz et l'électricité avec le vendeur ou le loueur, notice à portée de main",
+   "Écrire hauteur, largeur, longueur et poids sur le tableau de bord",
+   "Tour du véhicule avant chaque départ : marche, lanterneaux, câble, placards"
+  ],
+  "sources": [
+   "https://www.ifema.es/noticias/motor/primer-viaje-autocaravana-guia",
+   "https://www.iatiseguros.com/blog/errores-viaje-camper/",
+   "https://www.motorpasion.com/furgonetas-y-caravanas/mi-primer-viaje-camper-fue-como-hacer-master-acelerado-siete-errores-novato-que-hoy-evitaria-pensarlo"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Que faut-il emporter pour un premier long voyage hors de France ?",
+  "variantes": [
+   "attrezzatura Balcani camper",
+   "qué llevar viaje largo"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Assurance valable dans chaque pays traversé et assistance avec rapatriement",
+   "Assurance santé en dehors de l'Union européenne",
+   "Roue de secours ou kit de réparation, compresseur",
+   "Adaptateurs d'eau, de gaz et d'électricité"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/viaggio-nei-balcani-attrezzatura/270493",
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/copertura-sanitaria-in-montenegro/271232"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Peut-on encore dormir hors camping en Grèce avec son camping-car ?",
+  "variantes": [
+   "Grecia nuovi divieti camper",
+   "multa camper Grecia",
+   "acampada libre Grecia"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Depuis 2025 : nuit interdite sur les plages, en forêt, près des sites archéologiques, sur les parkings communaux et les aires de repos",
+   "300 € par personne sur place, davantage devant le tribunal",
+   "Se garer reste possible sur les emplacements prévus ; en ville jusqu'à 7,50 m sans limite de temps",
+   "Dormir dans les campings officiels ; un seul véhicule accueilli chez un particulier"
+  ],
+  "sources": [
+   "https://www.tovima.com/travel/greece-bans-free-camper-vehicle-stays-under-new-traffic-code/amp/",
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/grecia-nuovi-divieti-di-parcheggio-campercaravan/270432"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Peut-on dormir hors camping en Slovénie, en Suisse ou en Croatie ?",
+  "variantes": [
+   "sosta libera Slovenia multa",
+   "Svizzera sostare in libera"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Slovénie : interdit hors des aires prévues, même sans rien sortir",
+   "Suisse : dépend de la commune et des panneaux, jamais table ni chaises dehors",
+   "Se renseigner auprès de l'office de tourisme du lieu",
+   "Réserver près des parcs nationaux en été"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/camper-cani-no-slovenia/271229",
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/svizzera-sostare-in-libera/271039"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Combien de temps puis-je rester dans un autre pays d'Europe avec mon camping-car ?",
+  "variantes": [
+   "permanenza prolungata all'estero",
+   "más de 90 días en España"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Au-delà de trois mois de suite, une inscription sur place est en général demandée",
+   "Garder tickets et factures qui prouvent les dates",
+   "Vérifier la limite de durée du contrat d'assurance et d'assistance",
+   "Demander au consulat avant de passer tout l'hiver au même endroit"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/permanenza-prolungata-all-estero/270442"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "voyage",
+  "probleme": "L'hiver au soleil du Sud : trouverai-je vraiment du beau temps ?",
+  "variantes": [
+   "svernare in Andalusia pioggia",
+   "invierno en el sur"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Pas toujours : pluie, froid et routes inondées certains hivers",
+   "Suivre les alertes météo et éviter les lits de rivière à sec",
+   "Prévoir chauffage, gaz et vêtements chauds",
+   "Garder un itinéraire souple"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/meteo-spagna/272615"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Un incendie ou une inondation menace la région où je suis garé",
+  "variantes": [
+   "incendio nel parco itinerario",
+   "alerta por incendio camping"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Partir tôt, dans le sens indiqué par les secours, sans revenir chercher du matériel",
+   "Installer l'application d'alerte du pays et garder le téléphone allumé",
+   "Ne jamais dormir dans un ravin ou un lit de rivière sec",
+   "Garer toujours le véhicule prêt à sortir"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/scozia-in-senso-orario-causa-incendio/274284",
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/meteo-spagna/272615"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Quels équipements obligatoires pour rouler en Espagne : triangles ou balise lumineuse ?",
+  "variantes": [
+   "baliza V16 autocaravana extranjera",
+   "triángulos 2026"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Depuis le 1er janvier 2026, la balise V16 connectée remplace les triangles pour les véhicules immatriculés en Espagne",
+   "Véhicule étranger : les triangles de son pays restent acceptés d'après la presse spécialisée",
+   "Gilets à portée de main avant de sortir",
+   "Toit en aluminium ou polyester : l'aimant ne tient pas, prévoir où la poser"
+  ],
+  "sources": [
+   "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/Paginas/2025/251125-obligacion-baliza-v16-carretera.aspx",
+   "https://www.carwow.es/noticias/6529/baliza-v16-obligatoria-2026-polemica-dgt"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Faut-il laisser le frigo allumé pendant une traversée en ferry ?",
+  "variantes": [
+   "traghetto frigo batteria acceso",
+   "nevera en el ferry"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "x_ferry",
+  "solutions_vues": [
+   "Jamais au gaz : bouteilles fermées",
+   "Frigo à compresseur sur batterie : souvent accepté, demander à la compagnie",
+   "Bien refroidir le frigo avant et y placer des bouteilles d'eau congelées",
+   "Demander à l'avance une place branchée"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/traghetto-frigo-batteria-acceso-topi/271471"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Voyager avec un chien sur un ferry : où va-t-il pendant la traversée ?",
+  "variantes": [
+   "traghetto con cane",
+   "il cane costa più del camper"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_chien",
+  "solutions_vues": [
+   "Déclarer l'animal à la réservation : billet, cabine ou espace animaux, parfois complets des mois avant",
+   "Ne pas le laisser enfermé dans le véhicule en soute, surtout l'été",
+   "Comparer les compagnies : le billet du chien peut coûter plus que celui du véhicule",
+   "Carnet, puce, muselière et laisse sur soi"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/traghetti-rostock-trelleborg-con-cane/271061",
+   "https://www.camperonline.it/forum/viaggiare/viaggi-in-italia/ticket-sardegna-il-cane-costa-piu-del-camper/274597"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Mon ferry a été annulé ou retardé : que puis-je demander ?",
+  "variantes": [
+   "rimborso traghetto",
+   "ferry cancelado"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Réclamation écrite avec billets et tickets (carburant, péage, nuit)",
+   "Une proposition peut se négocier avant de signer",
+   "Garder un jour de marge avant une reprise du travail"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-in-italia/rimborso-gnv/266970"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Mon scooter 125 est-il autorisé avec mon permis voiture dans les autres pays ?",
+  "variantes": [
+   "conducir moto 125 por Europa",
+   "scooter al seguito patente B"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Non garanti : l'autorisation donnée par son pays avec le permis voiture n'est pas toujours reconnue ailleurs",
+   "Passer le permis moto léger ou se limiter à un 50 cm³ après vérification",
+   "Vérifier aussi vignette écologique et assurance du scooter"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/ztl-in-spagna-del-nord/274181",
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/lez-lione-risolto/272131"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Partir seule en camping-car : comment vaincre la peur de la nuit ?",
+  "variantes": [
+   "viajar sola en camper",
+   "donna sola in camper",
+   "mulher sozinha autocaravana"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "deja": "p_vol",
+  "solutions_vues": [
+   "Commencer par des campings et des pays tranquilles, trajets de 3 à 4 heures",
+   "Choisir la place de jour, jamais une aire d'autoroute ni un bord de route isolé",
+   "S'écouter : changer de place au moindre doute",
+   "Partager sa position avec un proche, téléphone et batterie externe chargés",
+   "Verrous intérieurs et siège conducteur accessible"
+  ],
+  "sources": [
+   "https://vansite.eu/es/blog/alleine-reisen-als-frau",
+   "https://roadsurfer.com/es/blog/acampar-y-viajar-sola-como-mujer-anna-von-reiselustig/"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Où laisser le camping-car plusieurs jours pendant une croisière ou un vol ?",
+  "variantes": [
+   "parcheggio camper crociera",
+   "parking aeropuerto autocaravana"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Aire gardée ou parking d'aéroport acceptant la hauteur, réservé à l'avance",
+   "Concession ou gardiennage proche du port",
+   "Couper gaz et eau, vider le frigo, rien de visible"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/crociera-da-copenaghen/273276"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Rester bloqué dans une montée raide parce que les roues avant patinent",
+  "variantes": [
+   "slitta in salita trazione anteriore",
+   "las ruedas patinan en la cuesta"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "x_patine",
+  "solutions_vues": [
+   "Repartir doucement, désactiver l'antipatinage quelques secondes si le véhicule le permet",
+   "Alléger l'arrière : trop de poids derrière soulage les roues avant",
+   "Repérer la pente avant de descendre vers une aire de bord de mer",
+   "Assistance plutôt qu'insister : l'embrayage chauffe"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-in-italia/tropea-area-sosta-e-campeggi-attenzione/273822"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "On me réclame un péage ou un bac que je n'ai jamais pris",
+  "variantes": [
+   "addebiti erronei autopass",
+   "cargo indebido peaje"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Réclamation en ligne avec dates et lieux : le remboursement est souvent rapide",
+   "Retirer sa plaque du compte ou le fermer après le voyage",
+   "Surveiller son relevé bancaire quelques mois"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/addebiti-erronei-autopass-e-oresund/271673"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Combien coûte une journée de voyage en camping-car ?",
+  "variantes": [
+   "spesa giornaliera camper",
+   "cuánto se gasta al día"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Repère donné par des Italiens : 60 à 80 € par jour sur une semaine ou plus, 100 à 150 € sur un week-end ou en camping",
+   "Postes : carburant, repas, nuits, gaz, péages",
+   "Rouler moins et rester plus longtemps au même endroit",
+   "Garder une réserve pour une panne"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/sondaggio-spesa-giornaliera-in-vacanza/267199"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Que faire des poubelles et du tri quand on change de pays tous les jours ?",
+  "variantes": [
+   "raccolta differenziata in viaggio",
+   "basura en ruta"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Petits sacs séparés, vidés à chaque occasion",
+   "Suivre les couleurs et consignes affichées dans le pays",
+   "Poubelle pliante de porte ou de soute, fermée",
+   "Aucun sac laissé près d'une poubelle pleine"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/spazzaturadifferenziata-all-estero/271370"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Où prendre une douche quand je vis en fourgon sans salle d'eau ?",
+  "variantes": [
+   "ducha en el gimnasio furgo",
+   "doccia vivere in van"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Abonnement à une salle de sport présente dans plusieurs villes",
+   "Piscines, plages équipées, stations-service avec douches, campings",
+   "Douchette extérieure et cabine pliante là où c'est autorisé"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/vivere-in-camper-milano/262562"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Nous ne nous supportons plus à deux dans si peu de place",
+  "variantes": [
+   "convivencia en la autocaravana",
+   "litigi in camper"
+  ],
+  "type": "vie",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Une tâche fixe pour chacun à l'arrivée et au départ",
+   "Deux écrans avec casques plutôt qu'une seule télévision",
+   "Sortir une heure chacun de son côté chaque jour",
+   "Choisir un lit où l'un peut se lever sans réveiller l'autre"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/nuovo-impianto-tv/274454"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "admin",
+  "probleme": "J'ai un accident à l'étranger : quoi faire tout de suite ?",
+  "variantes": [
+   "incidente all'estero rimborso",
+   "accidente en el extranjero"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Constat européen signé et photos larges et de près",
+   "Police si désaccord, blessé ou dégât important : demander le numéro du procès-verbal",
+   "Prévenir son assurance, qui a un correspondant dans chaque pays",
+   "Garder toutes les factures"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/rimborso-per-incidente-all-estero/270470"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Une branche ou une pierre est tombée sur mon camping-car garé",
+  "variantes": [
+   "ramo caído encima autocaravana",
+   "árvore caiu em cima"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Ne pas déplacer avant photos et passage de la police",
+   "Demander l'assurance de la mairie ou du propriétaire de l'arbre par écrit",
+   "Bâche posée par un professionnel si le toit est percé",
+   "Déclarer aussi à son assurance"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=9447"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Une pièce tombée sur l'autoroute a abîmé le dessous de mon véhicule",
+  "variantes": [
+   "detriti in autostrada danni",
+   "objeto en la calzada"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "S'arrêter en lieu sûr et appeler la police ou le gestionnaire tout de suite",
+   "Obtenir une trace écrite de l'objet et de l'endroit",
+   "Photos, puis réclamation au gestionnaire de la route"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/problemi-danni-in-autostrada/264439"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Mon camping-car a pris la grêle chez le concessionnaire ou au gardiennage : qui paie ?",
+  "variantes": [
+   "grandine dal concessionario",
+   "granizo en el parking"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": "p_grele",
+  "solutions_vues": [
+   "Demander par écrit l'assurance du professionnel et le contrat de dépôt",
+   "Vérifier si sa propre assurance couvre la grêle",
+   "Faire expertiser l'étanchéité, pas seulement l'aspect",
+   "Place couverte ou housse renforcée pour la suite"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/grandine-chi-paga/238238",
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/rimor-superbrig-677tc-grandinato/275065"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "admin",
+  "probleme": "L'assistance refuse de remorquer mon camping-car ou rembourse une petite partie",
+  "variantes": [
+   "assistência em viagem limite reboque",
+   "grúa autocaravana no cubre"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Lire avant de partir : poids, hauteur et longueur couverts, plafond par dépannage, nombre d'appels",
+   "Plafonds bas cités au Portugal : 225 € par intervention",
+   "Assistance dédiée aux camping-cars avec rapatriement",
+   "Sur autoroute, seul le dépanneur agréé intervient : garder la facture"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=7091",
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=8703"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Panneau de charge qui dépasse pour les vélos : obligatoire en Espagne et en Italie ?",
+  "variantes": [
+   "placa V20 portabicicletas",
+   "placa carga saliente",
+   "cartello carichi sporgenti"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": "h_portevelos",
+  "solutions_vues": [
+   "Oui, il faut le bon modèle du pays : amende signalée en Espagne quand il manque",
+   "Le fixer bien tendu et propre à l'arrière des vélos",
+   "Vérifier que feux et plaque restent visibles, sinon rampe de feux"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=9523"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "admin",
+  "probleme": "Puis-je porter ma moto ou mon scooter sur un porte-moto à l'arrière ?",
+  "variantes": [
+   "portamotos homologar",
+   "portamoto sbalzo Italia",
+   "porta-motas"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": "p_scooter",
+  "solutions_vues": [
+   "Peser l'essieu arrière chargé : c'est lui qui dépasse en premier",
+   "Porte-moto déclaré sur les papiers, feux et plaque répétés",
+   "Italie : règle stricte sur les porte-motos en porte-à-faux, remorque conseillée",
+   "Soute à scooter : lire la charge maximale et mesurer la porte"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=8018",
+   "https://www.camperonline.it/forum/informarsi/normative/nuova-normativa-portamoto-e-portabiciclette/264480",
+   "https://www.camperonline.it/forum/informarsi/comportamenti/consiglio-su-scooter-e-peso/273938"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "admin",
+  "probleme": "Ma carte d'identité est-elle valable pour passer les frontières ?",
+  "variantes": [
+   "carta d'identità cartacea espatrio 2026"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Vérifier type et date pour chaque pays, avant de réserver",
+   "Italiens : l'ancienne carte en papier n'est plus acceptée à l'étranger depuis le 3 août 2026",
+   "Refaire tôt sa carte ou son passeport",
+   "Copies des papiers dans le téléphone et à la maison"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/viaggiare/viaggi-all-estero/carta-d-identita-cartacea-non-valida-dal-3-ago-26/274287"
+  ]
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "Fourgon ou profilé avec deux enfants : que choisir ?",
+  "variantes": [
+   "van e famiglia",
+   "furgo o autocaravana con niños"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Louer chacun un week-end avant d'acheter",
+   "Compter les vraies places avec ceinture trois points et la charge restante",
+   "Fourgon : facile à garer, mais lits à faire chaque soir",
+   "Capucine ou profilé à lits superposés : plus de place, plus haut et plus lourd"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/van-e-famiglia-connubio-possibile/262490",
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/camper-per-famiglia-5-persone/270649"
+  ]
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "Nous sommes cinq ou six : quel camping-car avec assez de places attachées ?",
+  "variantes": [
+   "camper 6 posti omologati",
+   "autocaravana familia numerosa"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Chercher d'abord les ceintures trois points, puis les lits",
+   "Capucine à double dinette ou lits superposés",
+   "Peser avec toute la famille et l'eau : souvent au-dessus de 3,5 t",
+   "Alternative : caravane et voiture"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/consiglio-camper-per-famiglia-numerosa-cinture/262265",
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/camper-per-famiglia-5-persone/270649"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Ma bouteille de gaz est rangée à l'intérieur, dans l'habitacle : est-ce dangereux ?",
+  "variantes": [
+   "botija de gás no interior",
+   "bombona dentro del habitáculo"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "gasodor",
+  "solutions_vues": [
+   "Placard à gaz fermé côté habitacle et aéré en bas vers l'extérieur, sinon faire modifier par l'atelier",
+   "Fermer la bouteille en roulant et la nuit si rien ne sert",
+   "Détecteur de gaz placé en bas, tuyau et détendeur dans leur date"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=8586"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "J'achète un vieux camping-car : faut-il faire refaire l'installation de gaz ?",
+  "variantes": [
+   "impianto gas vecchio",
+   "revisión de gas autocaravana"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Contrôle d'étanchéité par un professionnel avant la première flamme (70 à 117 € cités en Espagne)",
+   "Flexibles remplacés à leur date, détendeur aussi",
+   "Espagne : contrôle tous les 4 à 5 ans",
+   "Ancien réservoir GPL : date et papiers à vérifier, il peut être périmé ou non déclaré"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/incendio-camper-a-gualdo-tadino/269574",
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/camper-esploso-a-ferrara/265873",
+   "https://www.camperonline.it/forum/informarsi/comportamenti/caricare-gas-su-ford-transit/272079",
+   "https://www.espaciofurgo.com/agua-gas-y-residuos-en-camper-la-guia-definitiva-para-gestionar-los-servicios/"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "securite",
+  "probleme": "Le moteur fume ou prend feu en roulant",
+  "variantes": [
+   "incendio del motore camper",
+   "incendio autocaravana en marcha"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "x_extincteur",
+  "solutions_vues": [
+   "S'arrêter, couper le contact, faire sortir tout le monde loin de la route",
+   "Appeler le 112",
+   "Extincteur seulement au tout début et sans ouvrir grand le capot",
+   "Fermer la bouteille de gaz si c'est sans danger",
+   "Extincteur accessible depuis la porte, vérifié"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/non-viaggiare-con-la-stufa-a-gas-accesa/268674"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "securite",
+  "probleme": "Poudre ou appât contre les fourmis laissé sur l'emplacement : danger pour les animaux ?",
+  "variantes": [
+   "veleno formiche piazzola cane"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_insectes",
+  "solutions_vues": [
+   "Regarder le sol avant d'attacher le chien ou d'installer les enfants",
+   "Boîtes d'appât fermées plutôt que poudre",
+   "Vétérinaire tout de suite si l'animal en a léché"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/informarsi/comportamenti/agli-avvelenatori-da-piazzola/255802"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Peut-on mettre un antigel dans le réservoir d'eaux grises pour aller à la neige ?",
+  "variantes": [
+   "anticongelante depósito águas cinzentas",
+   "antigelo acque grigie"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "c_tank_gel",
+  "solutions_vues": [
+   "Une petite dose dans 80 à 100 litres protège mal",
+   "Rouler vanne ouverte n'est pas permis : vider souvent à la borne",
+   "Réservoir isolé ou chauffé, câble chauffant posé par l'atelier",
+   "Produit antigel prévu pour circuits de camping-car, vidé dans une borne"
+  ],
+  "sources": [
+   "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=8446"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Il me reste de l'eau dans un coude et le robinet a cassé quand même malgré la vidange",
+  "variantes": [
+   "acqua e ghiaccio rubinetti rotti"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "winter",
+  "solutions_vues": [
+   "Ouvrir tous les robinets en position milieu, chaud et froid, vanne du chauffe-eau ouverte",
+   "Faire tourner la pompe quelques secondes à vide pour chasser l'eau",
+   "Purge à l'air par l'atelier avant l'hiver",
+   "Antigel alimentaire pour circuit d'eau"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/acqua-e-ghiaccio/275139"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "La pression monte et l'eau goutte aux robinets quand le chauffe-eau chauffe",
+  "variantes": [
+   "pressione nei tubi con boiler acceso"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "nohotwater",
+  "solutions_vues": [
+   "L'eau chaude gonfle : ouvrir un robinet un instant",
+   "Vase d'expansion à ajouter ou à regonfler par l'atelier",
+   "Soupape de sécurité à contrôler : ne pas attendre qu'un tuyau lâche"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/truma-fa-aumentare-la-pressione-nei-tubi-acqua/274902",
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/problema-pompa-fiamma-aqua-8-vaso-di-espansione/275156"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "eau",
+  "probleme": "La vanne des eaux grises goutte après chaque vidange",
+  "variantes": [
+   "ghigliottina che perde",
+   "gotea la válvula de grises"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_vannegrises",
+  "solutions_vues": [
+   "L'ouvrir et la fermer plusieurs fois avec de l'eau claire pour chasser le débris",
+   "Lubrifiant silicone pour joints de vanne",
+   "Joint neuf posé par l'atelier"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/ghigliottina-delle-acque-grige-che-perde/274677"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Une odeur d'égout remonte de l'évier alors que rien ne fuit",
+  "variantes": [
+   "puzza dalle grigie lavello",
+   "mal olor del fregadero"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "deja": "greydrain",
+  "solutions_vues": [
+   "Verser un peu d'eau dans les bondes : le siphon vide laisse passer l'odeur",
+   "Boucher évier et douche en roulant",
+   "Produit de traitement et de nettoyage pour réservoir d'eaux grises",
+   "Siphon mal remis après une réparation : atelier"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/puzza-grigie/274967"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Je tombe en panne d'essence avec un vieux diesel : pourquoi ne redémarre-t-il pas après le plein ?",
+  "variantes": [
+   "fine gasolio motore vecchio aria",
+   "me quedé sin gasoil"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "x_panneseche",
+  "solutions_vues": [
+   "De l'air est entré dans le circuit : ne pas user la batterie à insister",
+   "Assistance ou atelier pour le purger",
+   "Ne pas laisser le voyant de réserve allumé, surtout si le chauffage prend le même gazole"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/meccanica/ducato-19-td-del-2000-fine-gasolio/274935"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Le voyant de direction s'allume et le volant devient très dur",
+  "variantes": [
+   "servosterzo bloccato Ducato",
+   "dirección asistida falla"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "x_direction",
+  "solutions_vues": [
+   "S'arrêter en sécurité, couper et relancer une fois",
+   "Batterie faible : la faire tester",
+   "Ne pas repartir si la direction reste dure : assistance",
+   "Demander au garage s'il existe un rappel du constructeur"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/meccanica/fiat-ducato-blocco-servosterzo/269396"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Mon frigo passe-t-il tout seul au gaz et se rallume-t-il si la flamme s'éteint ?",
+  "variantes": [
+   "frigo automatico riaccensione gas"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "En automatique, il refait plusieurs essais puis se met en défaut avec un voyant",
+   "Regarder le voyant matin et soir en été",
+   "Défauts répétés : bouteille presque vide, vent, brûleur sale → atelier"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/frigo-trivalente-in-automatico-riaccensione-a-gas/274169"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Mes parois en polyester jaunissent",
+  "variantes": [
+   "pareti ingiallite",
+   "paredes amarillentas"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_carrosserie",
+  "solutions_vues": [
+   "Lavage doux puis polish pour polyester de bateau et de camping-car",
+   "Protection par cire, renouvelée régulièrement",
+   "Lieu sec et aéré : même au garage, l'humidité jaunit",
+   "Peinture par un carrossier si le polissage ne suffit plus"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/pareti-della-cellula-ingiallite/274466"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Comment nettoyer le camping-car après une pluie de sable du Sahara ?",
+  "variantes": [
+   "polvo sahariano lavar",
+   "sabbia del deserto sul camper"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_lavage",
+  "solutions_vues": [
+   "Rincer longuement sans frotter : le sable raye baies et vernis",
+   "Shampoing pour camping-car et gant doux ensuite",
+   "Rincer rails, grille sous le pare-brise et panneau solaire",
+   "Vérifier que les petits trous d'écoulement ne sont pas bouchés"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/meccanica/acquario-sul-vascone-sotto-parabrezza/274953"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "wc",
+  "probleme": "L'été, mes toilettes sentent mauvais alors que je mets du produit",
+  "variantes": [
+   "mal olor cassette en verano",
+   "puzza cassetta estate"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "deja": "c_tank_odeur",
+  "solutions_vues": [
+   "Vider plus souvent quand il fait chaud, sans attendre le voyant",
+   "Un peu plus de produit pour cassette, selon la notice pour temps chaud",
+   "Joint entre la cuvette et la cassette usé : le remplacer",
+   "Nettoyant spécial pour cassette, puis ventilation de cassette posée par le magasin"
+  ],
+  "sources": [
+   "https://www.motor.es/noticias/como-funciona-el-wc-de-una-caravana-202070307.html"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "wc",
+  "probleme": "Toilettes sèches à séparation : est-ce une bonne idée, et où jeter le contenu ?",
+  "variantes": [
+   "WC compostable camper",
+   "wc a secco",
+   "kit wc a separazione"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": "p_wcseches",
+  "solutions_vues": [
+   "Sans eau ni produit : liquides et solides séparés, moins d'odeur et plus d'autonomie",
+   "Liquides dans des toilettes ; solides en sac fermé dans une poubelle si la commune l'accepte",
+   "De 300 à 1 500 € cités pour un modèle complet, moins pour un accessoire d'adaptation",
+   "Essayer d'abord un modèle posé, avant de modifier la salle d'eau"
+  ],
+  "sources": [
+   "https://www.motorpasion.com/furgonetas-y-caravanas/que-odiaba-vacaciones-camper-era-vaciar-wc-quimico-que-descubri-wc-compostable-ahora-tiro-caca-contenedor-basura-organica",
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/kit-wc-a-separazione/273054",
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/installazione-wc-secco/275062"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "La chasse d'eau envoie d'un coup beaucoup trop d'eau",
+  "variantes": [
+   "elettrovalvola toilette troppa acqua"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_chassecoule",
+  "solutions_vues": [
+   "Appuyer brièvement et surveiller le niveau de la cassette",
+   "Électrovanne entartrée ou bloquée : détartrant pour toilettes de camping-car",
+   "Remplacement de l'électrovanne à l'atelier"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/elettrovalvola-toilette/274474"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "La manette d'ouverture des toilettes tourne dans le vide ou une pièce est tombée",
+  "variantes": [
+   "leva ghigliottina wc rotta",
+   "palanca del wc suelta"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_cassetterentre",
+  "solutions_vues": [
+   "Ne pas forcer : retirer la cassette et regarder si une vis ou une pièce est tombée",
+   "Garder les morceaux et comparer avec la vue éclatée du fabricant",
+   "Pièce au détail quand elle existe, sinon cassette neuve ou kit cassette et abattant",
+   "Une cassette de rechange évite de gâcher le séjour"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/cassetta-nereavanza-un-pezzo/274445",
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/piattello-copertura-ghigliottina-cassetta-c-200/273995",
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/ricambio-introvabile-cassetta-c-200/272768"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "La vanne électrique de mon réservoir d'eaux noires ne s'ouvre plus",
+  "variantes": [
+   "serranda nere non si apre",
+   "no abre la válvula de negras"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "x_noires_vidange",
+  "solutions_vues": [
+   "Vérifier fusible et batterie, écouter si le moteur force",
+   "Ne pas remplir davantage : utiliser les toilettes du camping",
+   "Ouverture manuelle de secours par l'atelier, au-dessus d'une borne",
+   "Papier spécial toilettes chimiques pour ne pas bloquer la lame"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/serranda-nere-nautico-laika-che-non-si-apre/273697",
+   "https://www.camperonline.it/forum/tecnica/accessori/esperienze-wc-nautico/270687"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "Tous les combien vider la cassette, et peut-on y mettre du papier normal ?",
+  "variantes": [
+   "cada cuánto vaciar el casete",
+   "carta igienica nella cassetta"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "c_tank_vidange",
+  "solutions_vues": [
+   "Tous les trois ou quatre jours en moyenne, plus souvent à plusieurs ou par forte chaleur",
+   "Papier spécial qui se dissout, jamais de lingettes",
+   "Produit dosé dans la cassette propre avec un peu d'eau"
+  ],
+  "sources": [
+   "https://www.motor.es/noticias/como-funciona-el-wc-de-una-caravana-202070307.html"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "Comment garder mon insuline ou mes médicaments au frais en camping-car l'été ?",
+  "variantes": [
+   "insulina nevera autocaravana",
+   "farmaci in camper caldo"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Lire la notice : insuline neuve au frigo sans la geler, stylo entamé sous 30 °C pendant un mois au plus",
+   "Thermomètre dans le frigo, médicaments loin de la plaque froide",
+   "Trousse isotherme spéciale médicaments pour les sorties",
+   "Jamais dans la boîte à gants ni au soleil",
+   "Demander à son pharmacien avant le départ"
+  ],
+  "sources": [
+   "https://www.ocu.org/salud/medicamentos/consejos/medicamentos-verano"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "Une tique s'est accrochée à moi, à mon enfant ou au chien : que faire ?",
+  "variantes": [
+   "garrapata picadura",
+   "zecca",
+   "carraça"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Tire-tique ou pince fine au ras de la peau, tirer droit et fermement, puis antiseptique",
+   "Ni huile ni produit pour l'endormir : cela augmente le risque",
+   "Fièvre, plaque rouge ou malaise dans les semaines suivantes : médecin",
+   "Prévenir : pantalon long clair, milieu du chemin, répulsif, antiparasitaire du chien"
+  ],
+  "sources": [
+   "https://www.consumer.es/salud/como-prevenir-las-picaduras-de-garrapata-y-que-hacer-si-nos-pica-una.html"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "Embrayage trop dur après une opération : puis-je reprendre le volant ?",
+  "variantes": [
+   "ernia inguinale frizione camper"
+  ],
+  "type": "vie",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Demander au chirurgien une date précise",
+   "Se faire conduire ou louer un véhicule à boîte automatique",
+   "Pédale anormalement dure : la faire contrôler par l'atelier"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/varie/altro-sui-camper/ernia-inguinale-hymer-474-ducato-d6-temp-140-cv/268986"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "L'image de la télé saute quand j'allume la hotte ou un autre appareil",
+  "variantes": [
+   "la tv si spegne con la cappa"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "p_tele",
+  "solutions_vues": [
+   "Batterie faible ou fils trop fins partagés entre les deux appareils",
+   "Mesurer la batterie au multimètre",
+   "Ligne séparée pour la télévision posée par l'atelier"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/accessori/ricezione-tv-disturbata/235159"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Ma pompe à eau se met en route toute seule, robinets fermés",
+  "variantes": [
+   "pompa che riparte da sola",
+   "la bomba salta sola"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "h_pompe",
+  "solutions_vues": [
+   "Chercher une petite fuite : robinet, douchette, dessous du chauffe-eau",
+   "Clapet de la pompe qui laisse redescendre l'eau : atelier",
+   "Couper la pompe la nuit et quand on s'absente"
+  ],
+  "sources": [
+   "https://www.camperonline.it/forum/tecnica/cellula-abitativa/problema-pompa-fiamma-aqua-8-vaso-di-espansione/275156"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Une mairie espagnole a-t-elle le droit d'interdire le stationnement aux camping-cars ?",
+  "variantes": [
+   "prohibido autocaravanas señal",
+   "ordenanza municipal autocaravanas",
+   "multa por aparcar autocaravana"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Depuis l'instruction de mars 2026, la DGT rappelle que la mairie décide où et combien de temps on stationne dans ses rues",
+   "Elle peut limiter la durée et interdire de camper, d'après le Tribunal suprême espagnol",
+   "Lire les panneaux à l'entrée de la ville et demander à la police locale ou à l'office du tourisme",
+   "Des articles de presse disent le contraire : se fier au texte de la DGT",
+   "Amende contestée : garder des photos du panneau et du véhicule"
+  ],
+  "sources": [
+   "https://www.dgt.es/comunicacion/noticias/20260717-el-mundo-del-caravaning-se-pone-al-dia/index.html",
+   "https://www.dgt.es/comunicacion/notas-de-prensa/20260316-trafico-actualiza-instruccion-autocaravanas/index.html"
+  ]
+ }
+]

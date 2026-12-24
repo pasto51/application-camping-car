@@ -1,0 +1,4624 @@
+[
+ {
+  "theme": "energie",
+  "probleme": "Quelle batterie choisir pour la cellule : AGM, gel ou lithium ?",
+  "variantes": [
+   "batterie gel ou lithium",
+   "quelle batterie pour avoir de l'autonomie",
+   "batterie servitude laquelle prendre"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "h_bat",
+  "solutions_vues": [
+   "comparer poids, façon de recharger et prix",
+   "environ 50 % utilisable sur une batterie au plomb, 90 à 95 % sur une lithium",
+   "calculer d'abord sa consommation"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 168704,
+  "sources": [
+   "https://www.youtube.com/watch?v=Epb1xv6lMcc",
+   "https://www.youtube.com/watch?v=mcyMhgXMHys",
+   "https://www.youtube.com/watch?v=G0tcWz1MlsI",
+   "https://www.wikicampers.fr/blog/batterie-lithium-camping-car"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Je veux passer au lithium : que faut-il changer en même temps ?",
+  "variantes": [
+   "remplacer AGM par lithium",
+   "lifepo4 camping car",
+   "est ce que je peux mettre du lithium à la place"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "h_lith",
+  "solutions_vues": [
+   "chargeur, régulateur et booster compatibles lithium",
+   "ne pas la charger en dessous de 0 °C, sauf modèle autochauffant",
+   "pose par un professionnel"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 163154,
+  "sources": [
+   "https://www.youtube.com/watch?v=BtZKOQ62-uY",
+   "https://www.youtube.com/watch?v=E_fIpwBM4mQ",
+   "https://www.youtube.com/watch?v=ch8VgHnQdEE",
+   "https://www.youtube.com/watch?v=dIJTZ_4-UFE",
+   "https://www.wikicampers.fr/blog/batterie-lithium-camping-car"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Ma batterie lithium peut-elle abîmer mon alternateur ?",
+  "variantes": [
+   "cramer son alternateur",
+   "lithium alternateur chauffe",
+   "faut il un dc-dc"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "p_booster",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 128489,
+  "sources": [
+   "https://www.youtube.com/watch?v=mL9_nQNPdIg",
+   "https://www.youtube.com/watch?v=ch8VgHnQdEE",
+   "https://www.youtube.com/watch?v=AOAZk4jSAtg",
+   "https://www.youtube.com/watch?v=xEXOdJNyLy0"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "La batterie de la cellule se vide toute seule",
+  "variantes": [
+   "batterie à plat le matin",
+   "batterie cellule se décharge",
+   "quelque chose pompe la batterie"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": "batdrain",
+  "solutions_vues": [
+   "chercher un appareil resté allumé",
+   "couper le coupe-batterie",
+   "mesurer le courant de fuite au multimètre",
+   "batterie en fin de vie à remplacer"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 78861,
+  "sources": [
+   "https://www.youtube.com/watch?v=ezvpf9emry4",
+   "https://www.youtube.com/watch?v=stmDHtf0Fio",
+   "https://www.youtube.com/watch?v=fKB-OlnCK0I",
+   "https://www.youtube.com/watch?v=Udu5FDXnaKQ",
+   "https://www.camping-car.com/actualites/toute-l-actualite/30943-pannes-de-camping-cars-6-pannes-a-absolument-connaitre/",
+   "https://www.wikicampers.fr/blog/tester-la-batterie-cellule-d-un-camping-car"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Comment savoir si ma batterie est morte avec un multimètre ?",
+  "variantes": [
+   "tester batterie multimètre",
+   "ma batterie est HS ?",
+   "mesurer 12v camping car"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "frequence_vues": 5,
+  "deja": "h_bat",
+  "solutions_vues": [
+   "mesurer la tension au repos, moteur et chargeur coupés",
+   "plus de 12 V au repos attendu",
+   "moniteur de batterie (shunt)"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 3686401,
+  "sources": [
+   "https://www.youtube.com/watch?v=BcFwm0vutbA",
+   "https://www.youtube.com/watch?v=r3hywhsyEWU",
+   "https://www.youtube.com/watch?v=38_VZkuv8sg",
+   "https://www.youtube.com/watch?v=Ni9Y3oqiEWY",
+   "https://www.wikicampers.fr/blog/tester-la-batterie-cellule-d-un-camping-car"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Comment remplacer moi-même la batterie de la cellule ?",
+  "variantes": [
+   "changer batterie cellule",
+   "où est ma batterie auxiliaire",
+   "batterie sous le siège"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": "h_bat",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 81490,
+  "sources": [
+   "https://www.youtube.com/watch?v=cC8vPd3bbpk",
+   "https://www.youtube.com/watch?v=ePT4ITBOMUw",
+   "https://www.youtube.com/watch?v=8b0D21zSLzk"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "La batterie de la cellule ne se recharge pas en roulant",
+  "variantes": [
+   "pas de charge en roulant",
+   "alternateur intelligent euro 6",
+   "séparateur ne marche pas"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "nocharge",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 111030,
+  "sources": [
+   "https://www.youtube.com/watch?v=y3eiCXK7OH8",
+   "https://www.youtube.com/watch?v=ezvpf9emry4",
+   "https://www.youtube.com/watch?v=Mjn3MaZ0GqA",
+   "https://www.youtube.com/watch?v=ozT3ZR59uhM"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Quel panneau solaire choisir, et de quelle puissance ?",
+  "variantes": [
+   "panneau solaire combien de watts",
+   "rigide ou souple",
+   "panneau flexible ou rigide"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "p_autonomie",
+  "solutions_vues": [
+   "choisir la puissance d'après sa consommation",
+   "rigide ou souple selon le toit",
+   "panneau pliable à poser dehors"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 158957,
+  "sources": [
+   "https://www.youtube.com/watch?v=ytJxmFxb24k",
+   "https://www.youtube.com/watch?v=RUcGgs5V6S0",
+   "https://www.youtube.com/watch?v=_F_R_KauCTM",
+   "https://www.youtube.com/watch?v=yEXOu1VTmJw",
+   "https://blog.ypocamp.fr/quel-panneau-solaire-choisir-pour-mon-camping-car",
+   "https://www.wikicampers.fr/blog/investir-dans-un-panneau-solaire-camping-car"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Comment poser un panneau solaire sur le toit ?",
+  "variantes": [
+   "coller panneau solaire toit",
+   "installer panneau solaire soi même",
+   "passage de câble toit"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 126506,
+  "sources": [
+   "https://www.youtube.com/watch?v=yRXmFFIs0mI",
+   "https://www.youtube.com/watch?v=LKzLVNDbxag",
+   "https://www.youtube.com/watch?v=-d2SNw2cqfQ"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Mon panneau solaire ne produit rien ou presque",
+  "variantes": [
+   "panneau solaire charge plus",
+   "0 watt au soleil",
+   "régulateur solaire en panne"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": "h_solaire",
+  "solutions_vues": [
+   "nettoyer et regarder l'état du panneau, chercher une ombre",
+   "mesurer la tension à vide en plein soleil et comparer à l'étiquette",
+   "contrôler câbles, régulateur puis batterie",
+   "peu de soleil en hiver : c'est normal"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 52578,
+  "sources": [
+   "https://www.youtube.com/watch?v=u5XZSchbLKs",
+   "https://www.youtube.com/watch?v=dr0wsJLM0LY",
+   "https://www.youtube.com/watch?v=D2GlNUwudo8",
+   "https://www.youtube.com/watch?v=vi1KkS_6O_0",
+   "https://www.ankersolix.com/fr/blogs/panneau-solaire/comment-tester-un-panneau-solaire-de-camping-car"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Régulateur solaire MPPT ou PWM : lequel prendre ?",
+  "variantes": [
+   "mppt ou pwm",
+   "quel régulateur solaire",
+   "taille du régulateur"
+  ],
+  "type": "projet",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": "h_solaire",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 184760,
+  "sources": [
+   "https://www.youtube.com/watch?v=w_8xIqSzNuw",
+   "https://www.youtube.com/watch?v=O5GiOkrEDcA",
+   "https://www.youtube.com/watch?v=ayhr4RUqwoQ"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Faut-il un booster de charge, et lequel ?",
+  "variantes": [
+   "chargeur dc dc",
+   "booster camping car euro 6",
+   "charger la cellule en roulant plus vite"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "p_booster",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 151506,
+  "sources": [
+   "https://www.youtube.com/watch?v=X8N8w3h5zfU",
+   "https://www.youtube.com/watch?v=y3eiCXK7OH8",
+   "https://www.youtube.com/watch?v=AOAZk4jSAtg",
+   "https://www.youtube.com/watch?v=ezvpf9emry4"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Je veux du 230 V sans être branché : quel convertisseur ?",
+  "variantes": [
+   "convertisseur 12v 220v",
+   "brancher la cafetière sur la batterie",
+   "pur sinus ou pas"
+  ],
+  "type": "manque",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": "p_appareils",
+  "solutions_vues": [
+   "choisir la puissance d'après l'appareil",
+   "pur sinus pour les appareils sensibles",
+   "vérifier que la batterie suit",
+   "éteindre le convertisseur après usage"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 204458,
+  "sources": [
+   "https://www.youtube.com/watch?v=bx3i0Dsb7GI",
+   "https://www.youtube.com/watch?v=BKJT0YooK7o",
+   "https://www.youtube.com/watch?v=m0KWyGhjstE",
+   "https://www.just4camper.fr/fr-fr/blog/convertisseur-12-volts-220-volts-alimentez-vos-appareils-en-voyage",
+   "https://blog.ypocamp.fr/convertisseur-camping-car-points-essentiels-de-securite-a-connaitre"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Station d'énergie portable ou vraie installation : que choisir ?",
+  "variantes": [
+   "ecoflow ou bluetti",
+   "batterie nomade",
+   "power station camping car"
+  ],
+  "type": "projet",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 229838,
+  "sources": [
+   "https://www.youtube.com/watch?v=2u1-v8j_I2c",
+   "https://www.youtube.com/watch?v=0Iy5aZMfO3I",
+   "https://www.youtube.com/watch?v=8VFDOgzi15k",
+   "https://www.youtube.com/watch?v=4FhwFLo2fmI"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "De combien de batterie et de solaire ai-je besoin ?",
+  "variantes": [
+   "calculer ma consommation",
+   "bilan électrique",
+   "combien de jours sans branchement"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": "p_autonomie",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 34405,
+  "sources": [
+   "https://www.youtube.com/watch?v=D2GlNUwudo8",
+   "https://www.youtube.com/watch?v=sS79IffEyiM",
+   "https://www.youtube.com/watch?v=7rSXJzNlo3Y",
+   "https://www.youtube.com/watch?v=L2Z0GFRpTVc"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Je n'ai plus rien qui marche en 12 V dans la cellule",
+  "variantes": [
+   "plus de courant dans la cellule",
+   "panneau de contrôle éteint",
+   "fusible camping car où"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": "no12v",
+  "solutions_vues": [
+   "coupe-batterie resté coupé",
+   "changer un fusible par un fusible de même valeur",
+   "bloc électrique à faire réparer"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 25474,
+  "sources": [
+   "https://www.youtube.com/watch?v=YP0rSm8x5lk",
+   "https://www.youtube.com/watch?v=50OLQa9vMQY",
+   "https://www.youtube.com/watch?v=AteNBg5OzuY",
+   "https://www.youtube.com/watch?v=HfOCsmut5lQ",
+   "https://www.camping-car.com/actualites/toute-l-actualite/30943-pannes-de-camping-cars-6-pannes-a-absolument-connaitre/",
+   "https://www.wikicampers.fr/blog/changer-un-fusible-dans-un-camping-car"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Je ne comprends rien à l'électricité du camping-car",
+  "variantes": [
+   "électricité pour les nuls",
+   "comment marche l'électricité à bord",
+   "12v 230v différence"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 210427,
+  "sources": [
+   "https://www.youtube.com/watch?v=_Mt9G2O-zXo",
+   "https://www.youtube.com/watch?v=D3Hb6BOwpHU",
+   "https://www.youtube.com/watch?v=o9RPOJ3m3ng",
+   "https://www.youtube.com/watch?v=iyVricF7HAQ"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Je ne sais pas lire mon tableau de commande",
+  "variantes": [
+   "boutons au dessus de la porte",
+   "mode d'emploi CBE",
+   "niveau des réservoirs panneau"
+  ],
+  "type": "savoir-faire",
+  "frequence": 1,
+  "frequence_vues": 1,
+  "deja": "p_tableau",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 9048,
+  "sources": [
+   "https://www.youtube.com/watch?v=MyHboTMM4aY",
+   "https://www.youtube.com/watch?v=r1mu62FERgo",
+   "https://www.youtube.com/watch?v=Xpa135wtLx4",
+   "https://www.youtube.com/watch?v=4e6-FUrOI5k"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Comment brancher mon camping-car à la borne ou à la maison ?",
+  "variantes": [
+   "prise bleue P17",
+   "brancher sur prise maison",
+   "adaptateur camping"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": "x_prise_borne",
+  "solutions_vues": [
+   "câble et prise de camping aux normes, déroulé en entier",
+   "adaptateur vendu en magasin d'accessoires",
+   "brancher 24 h avant de partir"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 74113,
+  "sources": [
+   "https://www.youtube.com/watch?v=c8MaLOla2hs",
+   "https://www.youtube.com/watch?v=aby4ciWRdsg",
+   "https://www.youtube.com/watch?v=nXbcE9EQZkY",
+   "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/preparatifs/pannes-de-camping-car-et-depannage.php"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Comment recharger mon vélo électrique sans être au camping ?",
+  "variantes": [
+   "recharger vae camping car",
+   "chargeur vélo 12v",
+   "vélo élec sur batterie"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "p_recharge",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 91359,
+  "sources": [
+   "https://www.youtube.com/watch?v=gIdYWs2ysYY",
+   "https://www.youtube.com/watch?v=bTLaCF0oSCs",
+   "https://www.youtube.com/watch?v=ZfF59a9z1lQ",
+   "https://www.youtube.com/watch?v=xYefjgsJaoY"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Mon micro-ondes ou ma machine à café marcheront-ils sur la batterie ?",
+  "variantes": [
+   "micro onde sans électricité",
+   "nespresso camping car",
+   "sèche cheveux batterie"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": "p_appareils",
+  "solutions_vues": [
+   "convertisseur et batterie dimensionnés",
+   "station d'énergie",
+   "éviter de cumuler les gros appareils"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 56752,
+  "sources": [
+   "https://www.youtube.com/watch?v=4Xrj5QRfJzs",
+   "https://www.youtube.com/watch?v=YZMcr1sP7OQ",
+   "https://www.youtube.com/watch?v=cRVMuLF5W0U",
+   "https://www.youtube.com/watch?v=QlzEMVrBMFg",
+   "https://blog.ypocamp.fr/convertisseur-camping-car-points-essentiels-de-securite-a-connaitre"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "La pile à combustible vaut-elle son prix ?",
+  "variantes": [
+   "efoy avis",
+   "électricité sans soleil",
+   "pile méthanol"
+  ],
+  "type": "projet",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": "g_efoy",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 19903,
+  "sources": [
+   "https://www.youtube.com/watch?v=sXpl6-WL4fE",
+   "https://www.youtube.com/watch?v=5LL77ukgW-g"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Une seule batterie ne me suffit plus",
+  "variantes": [
+   "mettre deux batteries",
+   "batterie en parallèle",
+   "doubler la batterie"
+  ],
+  "type": "projet",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": "p_autonomie",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 22142,
+  "sources": [
+   "https://www.youtube.com/watch?v=OCoo8oZ3AQo",
+   "https://www.youtube.com/watch?v=6yFybQrEDEg",
+   "https://www.youtube.com/watch?v=xpNm6-wqAVE"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Ma pompe à eau ne marche plus",
+  "variantes": [
+   "plus d'eau au robinet",
+   "pompe tourne pas",
+   "pompe immergée hs"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": "h_pompe",
+  "solutions_vues": [
+   "réservoir vide ou jauge fausse",
+   "fusible de la pompe",
+   "nettoyer le filtre",
+   "remplacer la pompe"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 88741,
+  "sources": [
+   "https://www.youtube.com/watch?v=9TM-xmPan5M",
+   "https://www.youtube.com/watch?v=iK5UYiGpuqg",
+   "https://www.youtube.com/watch?v=6freHjNgiPs",
+   "https://www.youtube.com/watch?v=BSyEuDPShmM",
+   "https://www.wikicampers.fr/blog/panne-d-eau-en-camping-car"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Ma pompe à eau tourne sans arrêt ou fait du bruit",
+  "variantes": [
+   "pompe s'arrête plus",
+   "eau par à-coups",
+   "pompe bruyante la nuit"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": "h_pompe",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 88741,
+  "sources": [
+   "https://www.youtube.com/watch?v=9TM-xmPan5M",
+   "https://www.youtube.com/watch?v=JRAFt2DV9-s",
+   "https://www.youtube.com/watch?v=YLp5nJNKQmY",
+   "https://www.youtube.com/watch?v=r9dLmZNYtsE"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Comment faire le plein d'eau et les vidanges sur une aire ?",
+  "variantes": [
+   "aire de service comment ça marche",
+   "où remplir l'eau",
+   "robinet d'eau de l'aire"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 102510,
+  "sources": [
+   "https://www.youtube.com/watch?v=wJ6HVh_VAOs",
+   "https://www.youtube.com/watch?v=_cqcJkcOvBY",
+   "https://www.youtube.com/watch?v=xc8h9mtr198",
+   "https://www.youtube.com/watch?v=6CAEEoXUlpg"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Comment nettoyer et désinfecter le réservoir d'eau propre ?",
+  "variantes": [
+   "nettoyer cuve eau",
+   "réservoir qui sent mauvais",
+   "désinfecter circuit d'eau"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "taste",
+  "solutions_vues": [
+   "vidange complète",
+   "produit de nettoyage pour réservoir, dosé selon la notice",
+   "à l'hivernage et au printemps"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 97115,
+  "sources": [
+   "https://www.youtube.com/watch?v=o_ZAHB_gD7M",
+   "https://www.youtube.com/watch?v=iY8xU5GjO8g",
+   "https://www.youtube.com/watch?v=8u4rQoy5260",
+   "https://blog.ypocamp.fr/comment-nettoyer-reservoir-eau-camping-car"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Il y a du calcaire dans tout mon circuit d'eau",
+  "variantes": [
+   "détartrer camping car",
+   "débit d'eau faible",
+   "chauffe eau entartré"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": "nohotwater",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 217583,
+  "sources": [
+   "https://www.youtube.com/watch?v=acU4QxPqulY",
+   "https://www.youtube.com/watch?v=jHHYfxP9EV0"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Je voudrais boire l'eau du réservoir sans risque",
+  "variantes": [
+   "filtre à eau camping car",
+   "eau potable en voyage",
+   "lampe uv eau"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "p_eaupotable",
+  "solutions_vues": [
+   "filtre sur le circuit ou au remplissage",
+   "lampe UV",
+   "comprimés de conservation"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 122696,
+  "sources": [
+   "https://www.youtube.com/watch?v=8yQTf9HrvhM",
+   "https://www.youtube.com/watch?v=sycC3JQ4T7o",
+   "https://www.youtube.com/watch?v=4lKf8MSC0eY",
+   "https://www.youtube.com/watch?v=IEdNZVTbdcw",
+   "https://blog.ypocamp.fr/eau-potable-bonnes-pratiques"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Je tombe à court d'eau trop vite",
+  "variantes": [
+   "économiser l'eau",
+   "autonomie en eau",
+   "combien de litres par jour"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "frequence_vues": 4,
+  "deja": "p_eau",
+  "solutions_vues": [
+   "douchette économe",
+   "réservoir ou jerrican en plus",
+   "repérer les points d'eau"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 122696,
+  "sources": [
+   "https://www.youtube.com/watch?v=8yQTf9HrvhM",
+   "https://www.youtube.com/watch?v=2ZX9_tuW0tU",
+   "https://www.youtube.com/watch?v=dHI1LSqnzyA",
+   "https://www.youtube.com/watch?v=SmZgCuo0mNo",
+   "https://www.wikicampers.fr/blog/astuces-pour-economiser-eau-en-camping-car"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Où trouver de l'eau, surtout en hiver quand les bornes sont coupées ?",
+  "variantes": [
+   "eau gratuite van",
+   "borne hors gel",
+   "point d'eau hiver"
+  ],
+  "type": "vie",
+  "frequence": 2,
+  "frequence_vues": 4,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 122696,
+  "sources": [
+   "https://www.youtube.com/watch?v=8yQTf9HrvhM",
+   "https://www.youtube.com/watch?v=SmZgCuo0mNo",
+   "https://www.youtube.com/watch?v=lpk0Vv6hVTw"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Mon bac de douche est fissuré",
+  "variantes": [
+   "fissure douche camping car",
+   "receveur cassé",
+   "eau sous la douche"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "p_bacdouche",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 144718,
+  "sources": [
+   "https://www.youtube.com/watch?v=JdJYo2i5Itc",
+   "https://www.youtube.com/watch?v=fM6ShZAwtIw",
+   "https://www.youtube.com/watch?v=SpWQunZptak"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "J'ai une fuite d'eau sous un meuble",
+  "variantes": [
+   "fuite raccord eau",
+   "eau dans le coffre",
+   "sol mouillé"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "p_fuite",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 91120,
+  "sources": [
+   "https://www.youtube.com/watch?v=hIEHvnHXSrg",
+   "https://www.youtube.com/watch?v=Bi5j18JlOPc",
+   "https://www.youtube.com/watch?v=IrJIudaOPa4",
+   "https://www.youtube.com/watch?v=O5j8bckZ7MY"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Mon robinet goutte ou ne lance plus la pompe",
+  "variantes": [
+   "mitigeur camping car",
+   "microrupteur robinet",
+   "changer robinet"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "p_robinet",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 91120,
+  "sources": [
+   "https://www.youtube.com/watch?v=hIEHvnHXSrg",
+   "https://www.youtube.com/watch?v=nJ0E1Q7e2hs",
+   "https://www.youtube.com/watch?v=aJjLRFYDA8A",
+   "https://www.youtube.com/watch?v=QKy1b0NrW3s"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Mon évier et ma douche sentent mauvais",
+  "variantes": [
+   "odeur égout camping car",
+   "siphon évier",
+   "ça pue l'évier"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": "evier",
+  "solutions_vues": [
+   "nettoyer le réservoir d'eaux grises avec un produit spécial",
+   "siphon ou clapet anti-odeurs",
+   "fermer les bondes en roulant"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 47250,
+  "sources": [
+   "https://www.youtube.com/watch?v=fEcnO0ZOiTA",
+   "https://www.youtube.com/watch?v=sgQNbgJYV-4",
+   "https://www.youtube.com/watch?v=NgO_91-6nx4",
+   "https://www.youtube.com/watch?v=nJAUY-3UCSo",
+   "https://blog.ypocamp.fr/vidange-eaux-usees"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Comment vider les eaux grises proprement ?",
+  "variantes": [
+   "vidange eaux usées",
+   "où vider les eaux grises",
+   "vanne eaux usées"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "c_tank_vidange",
+  "solutions_vues": [
+   "seulement sur une aire de vidange",
+   "tuyau de vidange",
+   "vanne à changer si elle goutte"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 95778,
+  "sources": [
+   "https://www.youtube.com/watch?v=qRimVKI7uUs",
+   "https://www.youtube.com/watch?v=O7t3GY1wrr0",
+   "https://www.youtube.com/watch?v=vCr6iIZxaw8",
+   "https://www.youtube.com/watch?v=FVvhIld4jqQ",
+   "https://blog.ypocamp.fr/vidange-eaux-usees"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "J'ai peur que l'eau gèle dans le camping-car",
+  "variantes": [
+   "vidanger avant le gel",
+   "réservoir gelé",
+   "antigel camping car"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "c_tank_gel",
+  "solutions_vues": [
+   "tout vidanger si on ne chauffe pas",
+   "laisser la vanne d'eaux usées ouverte avec un seau dessous",
+   "résistance chauffante sur le réservoir",
+   "réservoir dans un double plancher chauffé"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 166523,
+  "sources": [
+   "https://www.youtube.com/watch?v=T6OtC9M25TY",
+   "https://www.youtube.com/watch?v=N1C6sbPCrds",
+   "https://www.youtube.com/watch?v=pNVya_N6sZs",
+   "https://www.youtube.com/watch?v=db9f7f8c5Qc",
+   "https://www.wikicampers.fr/blog/10-conseils-camping-car-hiver",
+   "https://www.camping-car.com/actualites/toute-l-actualite/28129-en-video-comment-bien-preparer-son-camping-car-a-lhivernage/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Ma jauge d'eau affiche n'importe quoi",
+  "variantes": [
+   "jauge eau propre fausse",
+   "sonde réservoir",
+   "niveau eau toujours plein"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": "c_tank_niveau",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 20475,
+  "sources": [
+   "https://www.youtube.com/watch?v=ab0_5v2d2pI",
+   "https://www.youtube.com/watch?v=ryRlsx9t6HA",
+   "https://www.youtube.com/watch?v=9fRuG3sLEaA"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "Comment vider la cassette des toilettes sans dégoût ?",
+  "variantes": [
+   "vidange wc chimique",
+   "où vider la cassette",
+   "cassette toilettes camping car comment"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": "h_wc",
+  "solutions_vues": [
+   "gants, bouton d'aération, ouverture douce",
+   "tous les 2 à 4 jours",
+   "seulement à un point de vidange"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 83169,
+  "sources": [
+   "https://www.youtube.com/watch?v=Od-UcLyocZ0",
+   "https://www.youtube.com/watch?v=BVMTI6BH0Qg",
+   "https://www.youtube.com/watch?v=cj8PURmjnVk",
+   "https://www.wikicampers.fr/blog/toilettes-en-camping-car",
+   "https://www.camping-car.com/actualites/toute-l-actualite/30943-pannes-de-camping-cars-6-pannes-a-absolument-connaitre/"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "Mes toilettes sentent mauvais",
+  "variantes": [
+   "odeur wc camping car",
+   "ça pue les toilettes",
+   "sog avis"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "h_wc",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 97990,
+  "sources": [
+   "https://www.youtube.com/watch?v=7uc53v960gE",
+   "https://www.youtube.com/watch?v=u5eJDsG0EA0",
+   "https://www.youtube.com/watch?v=WXqGstvXxFw",
+   "https://www.youtube.com/watch?v=8yrJ06Kwkj0"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "Ma cassette fuit ou sa trappe reste coincée",
+  "variantes": [
+   "joint thetford",
+   "cassette qui fuit",
+   "trappe wc bloquée"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "h_wc",
+  "solutions_vues": [
+   "nettoyer et graisser le joint avec un produit adapté",
+   "changer le joint",
+   "débloquer la trappe sans forcer"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 95168,
+  "sources": [
+   "https://www.youtube.com/watch?v=xbNJ2OLT_r8",
+   "https://www.youtube.com/watch?v=axzR6YV6aXY",
+   "https://www.youtube.com/watch?v=iHiWbkZVSgI",
+   "https://www.youtube.com/watch?v=NDtzZ2vyAzc",
+   "https://www.camping-car.com/actualites/toute-l-actualite/30943-pannes-de-camping-cars-6-pannes-a-absolument-connaitre/"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "La chasse d'eau ne marche plus",
+  "variantes": [
+   "électrovanne thetford",
+   "pas d'eau dans les wc",
+   "chasse d'eau faible"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "h_wc",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 122886,
+  "sources": [
+   "https://www.youtube.com/watch?v=lYRY57HGEkI",
+   "https://www.youtube.com/watch?v=uPj2ilITsuE",
+   "https://www.youtube.com/watch?v=eSmPmQjPiI8",
+   "https://www.youtube.com/watch?v=VUIX8t4xCco"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "Faut-il passer aux toilettes sèches ?",
+  "variantes": [
+   "toilettes sèches avis",
+   "séparation urine",
+   "remplacer wc chimique"
+  ],
+  "type": "projet",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": "p_wcseches",
+  "solutions_vues": [
+   "toilettes à séparation",
+   "kit de transformation des toilettes d'origine",
+   "plus d'autonomie, mais un vidage à organiser"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 193105,
+  "sources": [
+   "https://www.youtube.com/watch?v=x1YIE4oOb9o",
+   "https://www.youtube.com/watch?v=Zw5rh0EUYW4",
+   "https://www.youtube.com/watch?v=FzB38WM-PCE",
+   "https://www.youtube.com/watch?v=leeru054WAk",
+   "https://blog.ypocamp.fr/les-differents-types-de-toilettes-camping-car-fourgon-van"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "J'ai peur du gaz : comment ça marche sans danger ?",
+  "variantes": [
+   "sécurité gaz camping car",
+   "fermer le gaz en roulant",
+   "gaz pour débutant"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "gasodor",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 94050,
+  "sources": [
+   "https://www.youtube.com/watch?v=UkUyyir09s0",
+   "https://www.youtube.com/watch?v=e9sQEBOT9Bs",
+   "https://www.youtube.com/watch?v=vj9YGXeE-Zw"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Comment changer la bouteille de gaz ?",
+  "variantes": [
+   "changer bouteille gaz",
+   "sens du filetage",
+   "bouteille vide"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": "h_gaz",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 37106,
+  "sources": [
+   "https://www.youtube.com/watch?v=2U178yFLe7I",
+   "https://www.youtube.com/watch?v=-K9c3a_EN-A",
+   "https://www.youtube.com/watch?v=g3wCe6u_9DM"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Je tombe en panne de gaz en pleine nuit",
+  "variantes": [
+   "savoir combien il reste de gaz",
+   "niveau bouteille gaz",
+   "inverseur automatique"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "p_gaz",
+  "solutions_vues": [
+   "appareil à ultrasons qui montre le niveau",
+   "deux bouteilles et bascule automatique",
+   "balance sous la bouteille"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 94050,
+  "sources": [
+   "https://www.youtube.com/watch?v=UkUyyir09s0",
+   "https://www.youtube.com/watch?v=lg4nyvc5aOs",
+   "https://www.youtube.com/watch?v=-ecS62XGuZE",
+   "https://www.youtube.com/watch?v=S5yCVO8jRcg",
+   "https://blog.ypocamp.fr/comment-optimiser-mon-niveau-de-gaz-en-camping-car",
+   "https://www.wikicampers.fr/blog/10-conseils-camping-car-hiver"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "GPL ou bouteilles : est-ce rentable ?",
+  "variantes": [
+   "réservoir gpl camping car",
+   "gaslow avis",
+   "recharger bouteille gpl"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "p_pleingpl",
+  "solutions_vues": [
+   "rentable si on consomme beaucoup de gaz",
+   "adaptateurs pour l'étranger",
+   "pose par un professionnel"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 129038,
+  "sources": [
+   "https://www.youtube.com/watch?v=8vcROTmvFFU",
+   "https://www.youtube.com/watch?v=597B_-WKs3M",
+   "https://www.youtube.com/watch?v=KiIev_Rtitg",
+   "https://www.youtube.com/watch?v=Av7ToHf2_J0",
+   "https://blog.ypocamp.fr/equipement/gpl-avantages-inconvenients"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Le gaz se coupe en hiver alors que la bouteille n'est pas vide",
+  "variantes": [
+   "détendeur gelé",
+   "huile dans le détendeur",
+   "truma s'éteint la nuit"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": "nogas",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 21839,
+  "sources": [
+   "https://www.youtube.com/watch?v=PNz9h05EyE8",
+   "https://www.youtube.com/watch?v=FUgmZsk0yis"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "À l'étranger, ma bouteille de gaz ne se remplace pas",
+  "variantes": [
+   "bouteille gaz espagne",
+   "gaz portugal",
+   "adaptateur gaz europe"
+  ],
+  "type": "manque",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": "p_gazetranger",
+  "solutions_vues": [
+   "kit d'adaptateurs européens",
+   "acheter une bouteille sur place",
+   "GPL"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 20965,
+  "sources": [
+   "https://www.youtube.com/watch?v=f12zHMZyI3k",
+   "https://www.youtube.com/watch?v=fy9GHYvG55c",
+   "https://www.wikicampers.fr/blog/les-differents-adaptateurs-gaz-electricite-par-pays-europeens"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Mes tuyaux de gaz sont-ils encore bons ?",
+  "variantes": [
+   "lyre de gaz date",
+   "tuyau gaz périmé",
+   "détendeur trop vieux"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 15821,
+  "sources": [
+   "https://www.youtube.com/watch?v=WNfg2s48lUM",
+   "https://www.youtube.com/watch?v=atGwIhWSJEY",
+   "https://www.youtube.com/watch?v=xvrJAm005As"
+  ]
+ },
+ {
+  "theme": "cuisson",
+  "probleme": "La flamme de ma plaque s'éteint dès que je lâche le bouton",
+  "variantes": [
+   "thermocouple plaque",
+   "gaz ne reste pas allumé",
+   "feu qui tient pas"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "frequence_vues": 5,
+  "deja": "plaque",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 200067,
+  "sources": [
+   "https://www.youtube.com/watch?v=gkx8whQHQPk",
+   "https://www.youtube.com/watch?v=MFwcHd0HHeU",
+   "https://www.youtube.com/watch?v=F_rkIVcOoko"
+  ]
+ },
+ {
+  "theme": "cuisson",
+  "probleme": "Je n'ai pas de four : comment cuire au four ?",
+  "variantes": [
+   "four omnia",
+   "cuire du pain en camping car",
+   "four sur plaque"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 57700,
+  "sources": [
+   "https://www.youtube.com/watch?v=1kpSqhUpHig",
+   "https://www.youtube.com/watch?v=tEefuBuHzyE",
+   "https://www.youtube.com/watch?v=G2hGxM89eJU"
+  ]
+ },
+ {
+  "theme": "cuisson",
+  "probleme": "Que cuisiner avec deux feux et peu de place ?",
+  "variantes": [
+   "recettes camping car",
+   "repas facile van",
+   "cuisine petit budget"
+  ],
+  "type": "vie",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 26466,
+  "sources": [
+   "https://www.youtube.com/watch?v=BJjyBxeS9jw",
+   "https://www.youtube.com/watch?v=N37KDE6xzZo",
+   "https://www.youtube.com/watch?v=Ej_dzpTgetg"
+  ]
+ },
+ {
+  "theme": "cuisson",
+  "probleme": "Quel barbecue ou quelle plancha emporter ?",
+  "variantes": [
+   "barbecue camping car",
+   "cadac",
+   "plancha gaz"
+  ],
+  "type": "projet",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": "p_dehors",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 19667,
+  "sources": [
+   "https://www.youtube.com/watch?v=SwIi0KiYQhE",
+   "https://www.youtube.com/watch?v=fj73oqNXN-8",
+   "https://www.youtube.com/watch?v=nE0ix5rYvAg"
+  ]
+ },
+ {
+  "theme": "cuisson",
+  "probleme": "Peut-on cuisiner à l'induction sans camping ?",
+  "variantes": [
+   "plaque induction batterie",
+   "stop au gaz",
+   "tout électrique"
+  ],
+  "type": "projet",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": "p_induction",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 30724,
+  "sources": [
+   "https://www.youtube.com/watch?v=YZMcr1sP7OQ",
+   "https://www.youtube.com/watch?v=cRVMuLF5W0U",
+   "https://www.youtube.com/watch?v=QlzEMVrBMFg",
+   "https://www.youtube.com/watch?v=ULTHlvm8GTY"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Mon frigo trois énergies ne fait plus de froid",
+  "variantes": [
+   "frigo trimixte panne",
+   "frigo camping car marche pas",
+   "frigo ok en 220 pas au gaz"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": "h_frigo",
+  "solutions_vues": [
+   "vérifier la source choisie : gaz, 12 V ou 230 V",
+   "mettre le véhicule à plat",
+   "bouteille ouverte et pleine",
+   "fusible",
+   "nettoyage du brûleur à l'atelier"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 333783,
+  "sources": [
+   "https://www.youtube.com/watch?v=imRkBO7zee0",
+   "https://www.youtube.com/watch?v=ricC-Sh7HDY",
+   "https://www.youtube.com/watch?v=TkJyaAOBmR4",
+   "https://www.youtube.com/watch?v=qGtAU_GUi4I",
+   "https://www.wikicampers.fr/blog/que-faire-en-cas-de-panne-de-refrigerateur",
+   "https://blog.ypocamp.fr/entretien/frigo"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Mon frigo ne tient pas quand il fait chaud",
+  "variantes": [
+   "frigo canicule",
+   "ventilateur grille frigo",
+   "frigo pas froid été"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": "p_frigochaud",
+  "solutions_vues": [
+   "ventilateur derrière les grilles",
+   "se garer frigo à l'ombre",
+   "retirer les caches d'hiver des grilles",
+   "le mettre en route la veille"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 240072,
+  "sources": [
+   "https://www.youtube.com/watch?v=nRwKYfU1Tsk",
+   "https://www.youtube.com/watch?v=iXP6nZtjQfU",
+   "https://www.youtube.com/watch?v=VxXclIJ8j04",
+   "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/preparatifs/pannes-de-camping-car-et-depannage.php"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Frigo à absorption ou à compression : lequel est le mieux ?",
+  "variantes": [
+   "frigo 12v ou gaz",
+   "remplacer trimixte par compression",
+   "frigo compresseur batterie"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [
+   "compression : seulement électrique, prend moins de place",
+   "absorption : autonome et silencieux au gaz, mais peine par forte chaleur et demande un véhicule à plat"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 79766,
+  "sources": [
+   "https://www.youtube.com/watch?v=qa12iLAmcv0",
+   "https://www.youtube.com/watch?v=-i8JdSWJDIU",
+   "https://www.youtube.com/watch?v=CwqOmU9l4G8",
+   "https://www.youtube.com/watch?v=BGMg84OnRZI",
+   "https://blog.ypocamp.fr/quel-frigo-choisir-pour-mon-camping-car"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Je ne sais pas quelle énergie choisir sur mon frigo",
+  "variantes": [
+   "frigo 12v en roulant",
+   "frigo gaz à l'arrêt",
+   "auto ou manuel frigo"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": null,
+  "solutions_vues": [
+   "12 V en roulant, 230 V branché, gaz à l'arrêt"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 164195,
+  "sources": [
+   "https://www.youtube.com/watch?v=Zsfvp-wc5z4",
+   "https://www.youtube.com/watch?v=-uBWHtO8Deo",
+   "https://www.youtube.com/watch?v=BU8ZsYkVaDw",
+   "https://www.youtube.com/watch?v=uiMMajDiN0Y",
+   "https://www.wikicampers.fr/blog/que-faire-en-cas-de-panne-de-refrigerateur"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Quelle glacière électrique prendre ?",
+  "variantes": [
+   "glacière compresseur",
+   "glacière pour van",
+   "frigo portable"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": "p_glaciere",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 74580,
+  "sources": [
+   "https://www.youtube.com/watch?v=4YANCH6qNa0",
+   "https://www.youtube.com/watch?v=zupoQTBA-sc",
+   "https://www.youtube.com/watch?v=M9DlDKdXb6g"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Je ne sais pas régler mon chauffage Truma",
+  "variantes": [
+   "mode d'emploi truma combi",
+   "cp plus comment ça marche",
+   "allumer chauffage camping car"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": "g_truma",
+  "solutions_vues": [
+   "choisir l'énergie : gaz, électricité ou les deux",
+   "régler air et eau séparément",
+   "notice du fabricant"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 217989,
+  "sources": [
+   "https://www.youtube.com/watch?v=Hby9UXZuqGE",
+   "https://www.youtube.com/watch?v=TqtQAhfbxIs",
+   "https://www.youtube.com/watch?v=IRu7D1Yx1dc",
+   "https://www.youtube.com/watch?v=pc6bdDFimNs",
+   "https://blog.ypocamp.fr/entretien/chauffe-eau"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Mon Truma affiche une erreur ou ne redémarre pas",
+  "variantes": [
+   "truma E517H",
+   "reset truma",
+   "truma bloqué"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": "h_trumacodes",
+  "solutions_vues": [
+   "remettre à zéro",
+   "bouteille vide ou fermée",
+   "cheminée dégagée",
+   "atelier"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 68127,
+  "sources": [
+   "https://www.youtube.com/watch?v=XIusKZNkC1g",
+   "https://www.youtube.com/watch?v=VFcAtdHnv4s",
+   "https://www.youtube.com/watch?v=B0RFb3j5dVY",
+   "https://blog.ypocamp.fr/panneau-de-controle-truma-comment-resoudre-les-codes-erreurs-w-255-h-et-w-517-h"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Mon chauffe-eau se vide tout seul dès qu'il fait froid",
+  "variantes": [
+   "vanne frostcontrol",
+   "eau coule sous le camping car",
+   "truma vidange automatique"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": "c_tank_gel",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 49025,
+  "sources": [
+   "https://www.youtube.com/watch?v=T2pqWMl1WJY",
+   "https://www.youtube.com/watch?v=MxmD6dlS7SE",
+   "https://www.youtube.com/watch?v=xB8lwQR6hCk"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Je n'ai plus d'eau chaude",
+  "variantes": [
+   "chauffe eau camping car panne",
+   "eau tiède",
+   "pas d'eau chaude"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "nohotwater",
+  "solutions_vues": [
+   "gaz fermé ou bouteille vide",
+   "chauffe-eau vide",
+   "mise en route du chauffe-eau à revoir"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 122937,
+  "sources": [
+   "https://www.youtube.com/watch?v=j-7sm-HPu0Y",
+   "https://www.youtube.com/watch?v=kQ3DMh_xPe4",
+   "https://www.youtube.com/watch?v=SPS9LMFNi0M",
+   "https://www.youtube.com/watch?v=Lre9limkc14",
+   "https://www.camping-car.com/actualites/toute-l-actualite/30943-pannes-de-camping-cars-6-pannes-a-absolument-connaitre/",
+   "https://www.wikicampers.fr/blog/chauffe-eau-camping-car"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Chauffage au gaz ou au gazole : lequel choisir ?",
+  "variantes": [
+   "truma ou webasto",
+   "chauffage gasoil van",
+   "quel chauffage camping car"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 103580,
+  "sources": [
+   "https://www.youtube.com/watch?v=-Iih-aPrVxI",
+   "https://www.youtube.com/watch?v=fdC9mNrhKOA",
+   "https://www.youtube.com/watch?v=cQLTLLAcl1o",
+   "https://www.youtube.com/watch?v=FbrG6Dx-664"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Les chauffages au gazole « chinois » sont-ils fiables ?",
+  "variantes": [
+   "chauffage chinois erreur",
+   "vevor chauffage",
+   "chinasto"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "g_web",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 177709,
+  "sources": [
+   "https://www.youtube.com/watch?v=Xfyp6Wa_noI",
+   "https://www.youtube.com/watch?v=-c_lpUtT3wE",
+   "https://www.youtube.com/watch?v=LACO1SQhVKg",
+   "https://www.youtube.com/watch?v=cWpjuYGpDvc"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Mon chauffage au gazole s'encrasse, fume ou ne démarre plus",
+  "variantes": [
+   "autoterm erreur 13",
+   "webasto fume",
+   "bougie chauffage diesel"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": "g_web",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 36178,
+  "sources": [
+   "https://www.youtube.com/watch?v=S57pSfNGPfU",
+   "https://www.youtube.com/watch?v=FMhoAdUkNKY",
+   "https://www.youtube.com/watch?v=N9hZyq7mPTA",
+   "https://www.youtube.com/watch?v=cWpjuYGpDvc"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Je ne sais pas utiliser mon chauffage Alde",
+  "variantes": [
+   "alde 3020",
+   "changer liquide alde",
+   "chauffage central camping car"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": "p_alde",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 24722,
+  "sources": [
+   "https://www.youtube.com/watch?v=m10-SYsD4Bg",
+   "https://www.youtube.com/watch?v=q74sgDkhVyc",
+   "https://www.youtube.com/watch?v=xr_ljWxhLX0"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Puis-je me chauffer seulement à l'électricité ?",
+  "variantes": [
+   "chauffage électrique batterie",
+   "radiateur d'appoint camping car",
+   "chauffer sans gaz"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": "p_appoint",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 71579,
+  "sources": [
+   "https://www.youtube.com/watch?v=Qium0Bb45RU",
+   "https://www.youtube.com/watch?v=mmvUKBPZGWw",
+   "https://www.youtube.com/watch?v=tgrX5eGT5VI"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Je voudrais l'eau chaude dans mon fourgon",
+  "variantes": [
+   "chauffe eau van",
+   "douche chaude fourgon",
+   "boiler 12v"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 94957,
+  "sources": [
+   "https://www.youtube.com/watch?v=7aNe4YwgnAk",
+   "https://www.youtube.com/watch?v=phQVAC-q1Jg",
+   "https://www.youtube.com/watch?v=2flE3tskVLk",
+   "https://www.youtube.com/watch?v=Qs3dPLp4UZo"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "J'ai froid dans mon camping-car",
+  "variantes": [
+   "froid la nuit camping car",
+   "isoler la cabine",
+   "volets isolants"
+  ],
+  "type": "manque",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": "p_froid",
+  "solutions_vues": [
+   "volets isolants extérieurs sur la cabine",
+   "rideau entre la cabine et la cellule",
+   "bouches d'air chaud dégagées",
+   "ne jamais boucher les aérations"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 183194,
+  "sources": [
+   "https://www.youtube.com/watch?v=hXF-uha_M4A",
+   "https://www.youtube.com/watch?v=tqISuTI3qu0",
+   "https://www.youtube.com/watch?v=QqWkP1p839c",
+   "https://www.youtube.com/watch?v=9o_oGaJvmg0",
+   "https://blog.ypocamp.fr/jai-froid-dans-mon-camping-car-nos-solutions-de-larrivee-sur-laire-jusquau-depart",
+   "https://blog.ypocamp.fr/equipements-isolation-complete",
+   "https://www.youtube.com/watch?v=g_d0HUhh5w0"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Il y a de la condensation partout le matin",
+  "variantes": [
+   "condensation van",
+   "humidité camping car hiver",
+   "eau sur les vitres"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "frequence_vues": 2,
+  "deja": "humid",
+  "solutions_vues": [
+   "aérer un peu, même en hiver",
+   "déshumidificateur ou absorbeur",
+   "décoller les coussins des parois"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 28141,
+  "sources": [
+   "https://www.youtube.com/watch?v=krWeAZvotPs",
+   "https://www.youtube.com/watch?v=RLJaZGyCRBI",
+   "https://www.youtube.com/watch?v=qTx6ATkGKA0",
+   "https://www.youtube.com/watch?v=1D30Kh4K5KI",
+   "https://blog.ypocamp.fr/7-astuces-pour-reduire-l-humidite-dans-un-camping-car",
+   "https://www.youtube.com/watch?v=Vffl418IHLs"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Je veux passer l'hiver ou aller dans le grand froid",
+  "variantes": [
+   "camping car -20",
+   "hiver en van",
+   "arctique en van"
+  ],
+  "type": "projet",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": "p_froid",
+  "solutions_vues": [
+   "protéger les réservoirs du gel",
+   "deux bouteilles de gaz",
+   "pneus d'hiver",
+   "renoncer et repartir quand il fait trop froid"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 481811,
+  "sources": [
+   "https://www.youtube.com/watch?v=y4srl-LUCh0",
+   "https://www.youtube.com/watch?v=pVLuVTh3g1c",
+   "https://www.youtube.com/watch?v=ttJtqtAt3f0",
+   "https://www.youtube.com/watch?v=vxe1Jh_fH2I",
+   "https://www.wikicampers.fr/blog/10-conseils-camping-car-hiver"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Il fait trop chaud dans mon camping-car l'été",
+  "variantes": [
+   "canicule camping car",
+   "dormir quand il fait chaud",
+   "ventilateur camping car"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "frequence_vues": 2,
+  "deja": "p_chaleur",
+  "solutions_vues": [
+   "se garer à l'ombre, sortir le store",
+   "ventilateur de toit",
+   "rafraîchisseur à eau",
+   "climatisation"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 34985,
+  "sources": [
+   "https://www.youtube.com/watch?v=HX0dzYnxH7c",
+   "https://www.youtube.com/watch?v=-QIVpRp7cJs",
+   "https://www.youtube.com/watch?v=ly2Ouk8MO4U",
+   "https://www.youtube.com/watch?v=P0pFPHHKkio",
+   "https://blog.ypocamp.fr/5-conseils-pour-lutter-contre-les-fortes-chaleurs-en-camping-car",
+   "https://blog.ypocamp.fr/climatisation-camping-car-cabine-ventilateur"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Quelle climatisation choisir pour le camping-car ?",
+  "variantes": [
+   "clim de toit",
+   "clim truma ou dometic",
+   "faut il une clim"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "h_clim",
+  "solutions_vues": [
+   "climatisation de toit, de coffre ou portable",
+   "vérifier la puissance de la borne",
+   "pose par l'atelier"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 132389,
+  "sources": [
+   "https://www.youtube.com/watch?v=hWN4xbXELw4",
+   "https://www.youtube.com/watch?v=5f66MahH1wY",
+   "https://www.youtube.com/watch?v=aaFXsndMJ4k",
+   "https://blog.ypocamp.fr/climatisation-camping-car-cabine-ventilateur",
+   "https://blog.ypocamp.fr/aide-choix-climatisation-camping-car"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "La climatisation peut-elle marcher sans branchement ?",
+  "variantes": [
+   "clim 12v",
+   "clim sur batterie",
+   "clim autonome"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 144216,
+  "sources": [
+   "https://www.youtube.com/watch?v=umOCfYnt0z0",
+   "https://www.youtube.com/watch?v=ll8J5v4qteI",
+   "https://www.youtube.com/watch?v=anekd-scK7w"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "J'ai peur d'une infiltration d'eau dans les parois",
+  "variantes": [
+   "infiltration camping car",
+   "test humidité",
+   "auréole au plafond"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "frequence_vues": 3,
+  "deja": "h_eau",
+  "solutions_vues": [
+   "contrôle d'humidité chaque année",
+   "chercher auréoles, odeur, parois qui gondolent",
+   "reprise des joints ou de la paroi par un professionnel"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 51638,
+  "sources": [
+   "https://www.youtube.com/watch?v=35y_ejWfecY",
+   "https://www.youtube.com/watch?v=YSTaT7krrpo",
+   "https://www.youtube.com/watch?v=yck-HQDZ4Jg",
+   "https://www.youtube.com/watch?v=sx0CzPabr8s",
+   "https://blog.ypocamp.fr/degat-problemes-infiltration-eau-camping-car",
+   "https://www.wikicampers.fr/blog/controle-dhumidite-camping-car",
+   "https://www.wikicampers.fr/blog/litige-vente-camping-car"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Comment refaire les joints et l'étanchéité du toit ?",
+  "variantes": [
+   "sikaflex camping car",
+   "quel mastic pour le toit",
+   "refaire joints"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": "h_eau",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 311687,
+  "sources": [
+   "https://www.youtube.com/watch?v=HM_i7lchnww",
+   "https://www.youtube.com/watch?v=wWOeqYRWsTQ",
+   "https://www.youtube.com/watch?v=IoTIOUx9fzs",
+   "https://www.youtube.com/watch?v=PIyqu620SRg"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Mon lanterneau est fendu, fuit ou s'est envolé",
+  "variantes": [
+   "changer lanterneau",
+   "lanterneau arraché",
+   "skydome"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "frequence_vues": 5,
+  "deja": "lant",
+  "solutions_vues": [
+   "remplacer le lanterneau et refaire son joint",
+   "vérifier la fermeture avant de rouler"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 330500,
+  "sources": [
+   "https://www.youtube.com/watch?v=J6FvorQPPaE",
+   "https://www.youtube.com/watch?v=hauZ_XZwPFw",
+   "https://www.youtube.com/watch?v=YLVSobiKotw",
+   "https://www.youtube.com/watch?v=rb-KnDriiuQ",
+   "https://www.wikicampers.fr/blog/comment-ouvrir-ou-fermer-les-lanterneaux-et-les-baies-laterales"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Ma fenêtre est rayée, ne tient plus ouverte ou est à changer",
+  "variantes": [
+   "baie rayée",
+   "compas de baie",
+   "changer fenêtre camping car"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": "p_baie",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 191170,
+  "sources": [
+   "https://www.youtube.com/watch?v=ydox6Np8uck",
+   "https://www.youtube.com/watch?v=1uqs5LRHSEk",
+   "https://www.youtube.com/watch?v=GrzWBmsSBOo",
+   "https://www.youtube.com/watch?v=hGO3RfkWLPQ"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Mon store de fenêtre ou de cabine ne remonte plus",
+  "variantes": [
+   "store remis cassé",
+   "ressort store",
+   "moustiquaire bloquée"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "p_storeplisse",
+  "solutions_vues": [
+   "retendre le ressort",
+   "changer le fil",
+   "kit de réparation ou store neuf",
+   "tirer doucement par le milieu"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 95980,
+  "sources": [
+   "https://www.youtube.com/watch?v=WV5aw75Op6k",
+   "https://www.youtube.com/watch?v=qAQ6uU7tmVQ",
+   "https://www.youtube.com/watch?v=Fs_WnmOmfXQ",
+   "https://www.youtube.com/watch?v=a5Uu6u4wOH4",
+   "https://www.wikicampers.fr/blog/comment-ouvrir-ou-fermer-les-lanterneaux-et-les-baies-laterales"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Ma porte de cellule est bloquée ou sa serrure est cassée",
+  "variantes": [
+   "serrure hartal",
+   "porte camping car s'ouvre plus",
+   "charnière porte"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": "p_porte",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 43760,
+  "sources": [
+   "https://www.youtube.com/watch?v=LooJOne5cx8",
+   "https://www.youtube.com/watch?v=Uq_BGtjzWSc",
+   "https://www.youtube.com/watch?v=0vyhtTgwpYA",
+   "https://www.youtube.com/watch?v=XCXVE36jj4I"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Mon lit électrique est bloqué",
+  "variantes": [
+   "lit pavillon bloqué",
+   "lit descend plus",
+   "moteur du lit"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": "bedlift",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 67698,
+  "sources": [
+   "https://www.youtube.com/watch?v=kDu3rAPdzMI",
+   "https://www.youtube.com/watch?v=67TjHG-Fy5o",
+   "https://www.youtube.com/watch?v=M6F-BoMy9Q0",
+   "https://www.youtube.com/watch?v=NBhqPCwNfrQ"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Tout grince et claque quand je roule",
+  "variantes": [
+   "bruits parasites",
+   "meubles qui grincent",
+   "vaisselle qui claque"
+  ],
+  "type": "vie",
+  "frequence": 2,
+  "frequence_vues": 1,
+  "deja": "p_bruits",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 9352,
+  "sources": [
+   "https://www.youtube.com/watch?v=9SmYt0f7qf4",
+   "https://www.youtube.com/watch?v=4FdasahL-0I"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Je manque de place pour ranger",
+  "variantes": [
+   "rangement camping car",
+   "astuces rangement van",
+   "organiser la soute"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "p_rangement",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 116566,
+  "sources": [
+   "https://www.youtube.com/watch?v=NSavlRTHZBk",
+   "https://www.youtube.com/watch?v=ncXqtazCfUs",
+   "https://www.youtube.com/watch?v=TaMUcTixkGQ",
+   "https://www.youtube.com/watch?v=6qJH_KEIpP0"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "La paroi ou le polyester est fissuré ou enfoncé",
+  "variantes": [
+   "réparer carrosserie cellule",
+   "fissure polyester",
+   "choc camping car"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": "p_carrosserie",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 56959,
+  "sources": [
+   "https://www.youtube.com/watch?v=1YcoSug9kHU",
+   "https://www.youtube.com/watch?v=PPzA72vjick",
+   "https://www.youtube.com/watch?v=HuoWO66CK-M",
+   "https://www.youtube.com/watch?v=ntALElcT0Ec"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Comment utiliser et entretenir un toit relevable ?",
+  "variantes": [
+   "toit relevable avis",
+   "toile toit relevable",
+   "fermer le toit"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [
+   "faire sécher la toile avant de fermer",
+   "isolant pour la toile"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 53600,
+  "sources": [
+   "https://www.youtube.com/watch?v=yZ1wSe1OBsU",
+   "https://www.youtube.com/watch?v=S9Cn2C5b504",
+   "https://blog.ypocamp.fr/equipements-isolation-complete"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Mon camping-car annonce une panne d'AdBlue",
+  "variantes": [
+   "défaut adblue",
+   "démarrage impossible dans 1000 km",
+   "adblue camping car"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": "p_adblue",
+  "solutions_vues": [
+   "faire l'appoint avec un produit neuf",
+   "lecture du défaut à l'atelier",
+   "demander une prise en charge au constructeur"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 443915,
+  "sources": [
+   "https://www.youtube.com/watch?v=FoeefICtICM",
+   "https://www.youtube.com/watch?v=osEgs6Y7__4",
+   "https://www.youtube.com/watch?v=yKwDcHXkdOM",
+   "https://www.youtube.com/watch?v=YzMYjvCbpjY",
+   "https://www.camping-car.com/actualites/toute-l-actualite/25259-vos-pires-souvenirs-en-camping-car/"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Un voyant moteur s'allume ou le moteur perd sa puissance",
+  "variantes": [
+   "mode dégradé ducato",
+   "voyant orange moteur",
+   "perte de puissance"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "frequence_vues": 5,
+  "deja": "p_modedegrade",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 1409745,
+  "sources": [
+   "https://www.youtube.com/watch?v=z3gQ3aI-VAI",
+   "https://www.youtube.com/watch?v=XBgz4HjPTuo",
+   "https://www.youtube.com/watch?v=ZPuIQc4fQEA",
+   "https://www.youtube.com/watch?v=el2ZjQ1mGOA"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Mon camping-car ne démarre plus",
+  "variantes": [
+   "batterie moteur à plat",
+   "câbles de démarrage",
+   "démarre pas après l'hiver"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "frequence_vues": 5,
+  "deja": "start",
+  "solutions_vues": [
+   "booster de démarrage ou câbles",
+   "maintenir la charge à l'arrêt",
+   "batterie à changer"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 1084134,
+  "sources": [
+   "https://www.youtube.com/watch?v=BBhXM_6hjlI",
+   "https://www.youtube.com/watch?v=MUIh3vISLu0",
+   "https://www.youtube.com/watch?v=_PzyDR9jvjs",
+   "https://www.wikicampers.fr/blog/demarrer-un-camping-car",
+   "https://www.camping-car.com/actualites/toute-l-actualite/25259-vos-pires-souvenirs-en-camping-car/"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Quelle pression et quels pneus pour mon camping-car ?",
+  "variantes": [
+   "pression pneu camping car",
+   "pneus CP ou C",
+   "quatre saisons"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "tyres",
+  "solutions_vues": [
+   "pression selon l'étiquette du véhicule",
+   "pneus CP faits pour le camping-car",
+   "valves rigides : les valves en caoutchouc plafonnent vers 4,5 bars",
+   "surveillance de pression"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 93034,
+  "sources": [
+   "https://www.youtube.com/watch?v=3iLP2OfEMxg",
+   "https://www.youtube.com/watch?v=jvlPLMgRNh4",
+   "https://www.youtube.com/watch?v=qaaWI1LvE80",
+   "https://www.youtube.com/watch?v=nYR525EBzsE",
+   "https://blog.ypocamp.fr/pneus-camping-car-vans-reponse-aux-questions",
+   "https://www.wikicampers.fr/blog/lentretien-des-pneus-les-4-conseils-dun-specialiste"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "J'ai crevé et je n'ai pas de roue de secours",
+  "variantes": [
+   "crevaison camping car",
+   "kit anti crevaison",
+   "changer une roue camping car"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": "p_crevaison",
+  "solutions_vues": [
+   "se mettre en sécurité",
+   "assistance de l'assurance",
+   "kit anti-crevaison ou roue de secours"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 19508,
+  "sources": [
+   "https://www.youtube.com/watch?v=-1JN5Zn9v0M",
+   "https://www.youtube.com/watch?v=5A7rMUQLv1I",
+   "https://www.youtube.com/watch?v=7MZidq8MaH8",
+   "https://www.camping-car.com/actualites/toute-l-actualite/30943-pannes-de-camping-cars-6-pannes-a-absolument-connaitre/",
+   "https://www.camping-car.com/actualites/toute-l-actualite/25259-vos-pires-souvenirs-en-camping-car/"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Mon camping-car s'affaisse à l'arrière ou balance",
+  "variantes": [
+   "suspension pneumatique avis",
+   "coussins d'air",
+   "tangage camping car"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "p_balan",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 131903,
+  "sources": [
+   "https://www.youtube.com/watch?v=FUuydh9Ou1k",
+   "https://www.youtube.com/watch?v=KiLiXDkG5bs",
+   "https://www.youtube.com/watch?v=jwRqie93SDc",
+   "https://www.youtube.com/watch?v=sN5-ItElbpE"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Quel entretien pour le moteur : vidange, courroie ?",
+  "variantes": [
+   "vidange ducato",
+   "quand changer la distribution",
+   "révision camping car prix"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": null,
+  "solutions_vues": [
+   "suivre le carnet du constructeur",
+   "travail d'atelier pour la courroie"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 113975,
+  "sources": [
+   "https://www.youtube.com/watch?v=YmfMNmGgE7M",
+   "https://www.youtube.com/watch?v=mJFupsOTPbM",
+   "https://www.youtube.com/watch?v=h9gfH8OeaEg",
+   "https://www.youtube.com/watch?v=iOlYzSpYJOs",
+   "https://blog.ypocamp.fr/combien-coute-un-camping-car-a-lannee-calcul-complet-2026",
+   "https://blog.ypocamp.fr/entretien/vidange-huile-moteur"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Quels sont les défauts connus du Ducato et des autres porteurs ?",
+  "variantes": [
+   "fiat ducato fiabilité",
+   "eau sur le moteur ducato",
+   "points faibles transit"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 54479,
+  "sources": [
+   "https://www.youtube.com/watch?v=qVofqmoX5_c",
+   "https://www.youtube.com/watch?v=ZEi0Qp1R1HU",
+   "https://www.youtube.com/watch?v=WS8Diw-4qfg",
+   "https://www.youtube.com/watch?v=MnTk3TQP3Ik"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Ma porte latérale coulissante ferme mal",
+  "variantes": [
+   "roulette porte ducato",
+   "porte fourgon dure",
+   "régler porte latérale"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "frequence_vues": 5,
+  "deja": "p_coulissante",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 213454,
+  "sources": [
+   "https://www.youtube.com/watch?v=1tps9wM2ns0",
+   "https://www.youtube.com/watch?v=WXT8hZNYFZA",
+   "https://www.youtube.com/watch?v=bNIK8FHd5BQ"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "J'ai peur de conduire un camping-car pour la première fois",
+  "variantes": [
+   "conduire camping car débutant",
+   "gabarit",
+   "porte à faux"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "p_manoeuvre",
+  "solutions_vues": [
+   "doubler les distances de sécurité",
+   "élargir les virages",
+   "se faire guider en marche arrière",
+   "caméra de recul"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 177979,
+  "sources": [
+   "https://www.youtube.com/watch?v=2prT7Qc8-B8",
+   "https://www.youtube.com/watch?v=xormk3mn2WM",
+   "https://www.youtube.com/watch?v=_9zL63b9HmM",
+   "https://www.youtube.com/watch?v=gInNqFIgVIQ",
+   "https://www.wikicampers.fr/blog/comment-conduire-un-camping-car",
+   "https://blog.ypocamp.fr/reglementations-pour-circuler-et-stationner-en-camping-car"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Mes freins chauffent dans une descente de col",
+  "variantes": [
+   "freins qui fument",
+   "frein moteur",
+   "descendre un col en camping car"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": "x_descente",
+  "solutions_vues": [
+   "rétrograder avant la descente",
+   "s'arrêter et laisser refroidir"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 17695,
+  "sources": [
+   "https://www.youtube.com/watch?v=GLyvQiHZjfQ",
+   "https://www.youtube.com/watch?v=r_6MLXvgALg",
+   "https://www.youtube.com/watch?v=t3sFh08EuWg",
+   "https://www.wikicampers.fr/blog/comment-conduire-un-camping-car"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Faut-il des chaînes ou des pneus neige, et comment les mettre ?",
+  "variantes": [
+   "loi montagne camping car",
+   "mettre des chaînes",
+   "chaussettes neige"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "x_neige",
+  "solutions_vues": [
+   "équipement demandé du 1er novembre au 31 mars dans certaines communes de montagne",
+   "s'entraîner à monter les chaînes avant de partir"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 138055,
+  "sources": [
+   "https://www.youtube.com/watch?v=lOsClgu9veE",
+   "https://www.youtube.com/watch?v=aSx8DqdkoNw",
+   "https://www.youtube.com/watch?v=kwRSGQtDFJc",
+   "https://www.youtube.com/watch?v=GLyvQiHZjfQ",
+   "https://www.wikicampers.fr/blog/loi-montagne-ce-quil-faut-savoir"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Je suis embourbé et je n'arrive pas à repartir",
+  "variantes": [
+   "enlisé dans l'herbe",
+   "plaques de désenlisement",
+   "patine sur l'herbe mouillée"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": "x_patine",
+  "solutions_vues": [
+   "plaques de désenlisement",
+   "ne pas s'arrêter sur l'herbe mouillée",
+   "assistance"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 35308,
+  "sources": [
+   "https://www.youtube.com/watch?v=nwQMKYHH_Ks",
+   "https://www.youtube.com/watch?v=ArcpFORkJsg",
+   "https://www.camping-car.com/actualites/toute-l-actualite/25259-vos-pires-souvenirs-en-camping-car/"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Il y a une tempête : puis-je rouler ou dormir ici ?",
+  "variantes": [
+   "vent camping car",
+   "rouler avec du vent",
+   "camping car qui se renverse"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": null,
+  "solutions_vues": [
+   "s'abriter",
+   "rentrer le store",
+   "ne pas rouler en alerte"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 115751,
+  "sources": [
+   "https://www.youtube.com/watch?v=N9YD3gV7wFA",
+   "https://www.youtube.com/watch?v=XbCBUPAHJTM",
+   "https://blog.ypocamp.fr/communaute/preparation-tempete-camping-car-van"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Combien vais-je payer au péage, et quelle voie prendre ?",
+  "variantes": [
+   "péage classe 2 ou 3",
+   "télépéage camping car",
+   "hauteur 3 mètres péage"
+  ],
+  "type": "admin",
+  "frequence": 2,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 42337,
+  "sources": [
+   "https://www.youtube.com/watch?v=Mu57Hc5HwWo",
+   "https://www.youtube.com/watch?v=tEGFII68E-8",
+   "https://www.youtube.com/watch?v=CqKaL_x_KIw"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Comment ouvrir et fermer mon store sans le casser ?",
+  "variantes": [
+   "store fiamma mode d'emploi",
+   "store banne pluie",
+   "rentrer le store"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "h_store",
+  "solutions_vues": [
+   "dérouler avec la manivelle, sortir vite les pieds",
+   "incliner pour l'eau de pluie",
+   "sangles contre le vent, ou le rentrer"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 96564,
+  "sources": [
+   "https://www.youtube.com/watch?v=F38yO3EcFB4",
+   "https://www.youtube.com/watch?v=r6CTalHyz54",
+   "https://www.youtube.com/watch?v=rtzy1egLIBk",
+   "https://www.youtube.com/watch?v=eZFyO_pUgOk",
+   "https://www.wikicampers.fr/blog/baisser-store-camping-car"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Mon store extérieur est bloqué ou de travers",
+  "variantes": [
+   "régler store fiamma",
+   "store ne s'enroule plus",
+   "toile de store déchirée"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "h_store",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 105163,
+  "sources": [
+   "https://www.youtube.com/watch?v=lXkFX4l-ouc",
+   "https://www.youtube.com/watch?v=kFXNG1GmLQ4"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Quel porte-vélos pour mon camping-car ou mon fourgon ?",
+  "variantes": [
+   "porte vélo électrique lourd",
+   "porte vélo attelage",
+   "porte vélo porte arrière"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": "h_portevelos",
+  "solutions_vues": [
+   "vérifier le poids permis, surtout pour les vélos électriques",
+   "sur paroi, sur attelage ou dans la soute"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 58867,
+  "sources": [
+   "https://www.youtube.com/watch?v=PItIGW3SPgM",
+   "https://www.youtube.com/watch?v=F9fNU5eZz4o",
+   "https://www.youtube.com/watch?v=njr1sAz-dII",
+   "https://www.youtube.com/watch?v=z8GsEBWvZiE",
+   "https://blog.ypocamp.fr/quel-porte-velo-choisir-pour-mon-camping-car"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Je veux emmener un scooter ou une petite voiture",
+  "variantes": [
+   "porte moto",
+   "remorque scooter",
+   "tracter une voiture"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": "p_scooter",
+  "solutions_vues": [
+   "porte-moto, remorque ou soute",
+   "vérifier le poids à l'arrière et le permis"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 64011,
+  "sources": [
+   "https://www.youtube.com/watch?v=1z23n20rCFQ",
+   "https://www.youtube.com/watch?v=0Y8OCITfW6U",
+   "https://www.youtube.com/watch?v=SPPZRdpfImk",
+   "https://www.youtube.com/watch?v=P_43BdOq6TQ",
+   "https://www.wikicampers.fr/blog/permis-conduire-camping-car",
+   "https://blog.ypocamp.fr/permis-camping-car-poids-lourd"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Puis-je poser un attelage sur mon camping-car ?",
+  "variantes": [
+   "attelage camping car prix",
+   "PTRA",
+   "homologation attelage"
+  ],
+  "type": "projet",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 35885,
+  "sources": [
+   "https://www.youtube.com/watch?v=T3krQdvUyIE",
+   "https://www.youtube.com/watch?v=JnSDfnAkqWc",
+   "https://www.youtube.com/watch?v=mdkqqyGkIw8"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Mon marchepied électrique ne sort plus ou ne rentre plus",
+  "variantes": [
+   "marche pied thule",
+   "marchepied bloqué",
+   "alarme marchepied"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": "step",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 29571,
+  "sources": [
+   "https://www.youtube.com/watch?v=IUsWSV_2qAY",
+   "https://www.youtube.com/watch?v=rudXAiD7BCQ",
+   "https://www.youtube.com/watch?v=qXm0-JyVUUw",
+   "https://www.youtube.com/watch?v=lBpWLdNzjzg"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Quel auvent choisir et comment le monter ?",
+  "variantes": [
+   "auvent gonflable",
+   "auvent fourgon",
+   "tarp"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": "p_ombre",
+  "solutions_vues": [
+   "auvent gonflable plus rapide à monter",
+   "store ou toile légère si on bouge tous les jours"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 52023,
+  "sources": [
+   "https://www.youtube.com/watch?v=O_QuMsDkNbI",
+   "https://www.youtube.com/watch?v=F2iRsFVOpOU",
+   "https://www.youtube.com/watch?v=Yd5qdsh8APs",
+   "https://blog.ypocamp.fr/store-auvent-pour-mon-camping-car-que-choisir"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Mon camping-car n'est pas à plat",
+  "variantes": [
+   "cales camping car",
+   "vérins hydrauliques prix",
+   "dormir la tête en bas"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": "p_niveau",
+  "solutions_vues": [
+   "cales de niveau",
+   "béquilles",
+   "vérins hydrauliques posés par un professionnel"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 46849,
+  "sources": [
+   "https://www.youtube.com/watch?v=kFkgELSVFd0",
+   "https://www.youtube.com/watch?v=3-lEsQ7VbNA",
+   "https://www.youtube.com/watch?v=Oc_aU_mni8Y",
+   "https://www.youtube.com/watch?v=xi9tRC2rfJo",
+   "https://blog.ypocamp.fr/comment-mettre-a-niveau-et-stabiliser-mon-camping-car"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Je veux la télé partout : antenne, satellite ou internet ?",
+  "variantes": [
+   "tv en camping car",
+   "tnt sat",
+   "télé par internet"
+  ],
+  "type": "projet",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": "p_tele",
+  "solutions_vues": [
+   "TNT en France, satellite à l'étranger",
+   "télévision par internet avec un forfait",
+   "téléviseur 12 V"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 213634,
+  "sources": [
+   "https://www.youtube.com/watch?v=U2ILJsZ_qMc",
+   "https://www.youtube.com/watch?v=ct3On83yXCg",
+   "https://www.youtube.com/watch?v=F07CUOdtKxQ",
+   "https://www.youtube.com/watch?v=5RRlqk8TQvU",
+   "https://www.wikicampers.fr/blog/panne-de-tv-en-camping-car"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Je n'arrive pas à régler mon antenne satellite",
+  "variantes": [
+   "pointer parabole",
+   "antenne automatique cherche",
+   "pas de signal satellite"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "frequence_vues": 2,
+  "deja": "e_man_pointage",
+  "solutions_vues": [
+   "se garer sans arbre ni immeuble devant",
+   "fusible de la parabole",
+   "pointeur de satellite"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 39463,
+  "sources": [
+   "https://www.youtube.com/watch?v=eCdaklcLfBQ",
+   "https://www.youtube.com/watch?v=7YFUOjz9OVg",
+   "https://www.youtube.com/watch?v=HnS7a92fVbQ",
+   "https://www.youtube.com/watch?v=X7fhu92D3Gs",
+   "https://www.wikicampers.fr/blog/panne-de-tv-en-camping-car",
+   "https://blog.ypocamp.fr/les-pannes-tv-en-camping-car-et-leurs-solutions"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Comment avoir internet dans le camping-car ?",
+  "variantes": [
+   "wifi camping car",
+   "routeur 4g",
+   "clé 4g"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "p_internet",
+  "solutions_vues": [
+   "partage de connexion du téléphone",
+   "routeur 4G ou 5G avec une carte",
+   "antenne de toit"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 97154,
+  "sources": [
+   "https://www.youtube.com/watch?v=MWs5PfHEYmc",
+   "https://www.youtube.com/watch?v=VU8S_RrRUWg",
+   "https://www.youtube.com/watch?v=Qppe1ZCuFoo",
+   "https://www.youtube.com/watch?v=9Sn4wEYhEnY",
+   "https://www.wikicampers.fr/blog/avoir-internet-en-camping-car"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Starlink vaut-il le coup en camping-car ?",
+  "variantes": [
+   "starlink mini 12v",
+   "internet par satellite",
+   "abonnement starlink nomade"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "frequence_vues": 2,
+  "deja": "p_starlink",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 14770,
+  "sources": [
+   "https://www.youtube.com/watch?v=AK3180UU0O0",
+   "https://www.youtube.com/watch?v=LIyPddrGZmI",
+   "https://www.youtube.com/watch?v=qSs8qc6EC5g"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Comment éviter une grosse facture de téléphone à l'étranger ?",
+  "variantes": [
+   "roaming",
+   "eSIM voyage",
+   "hors forfait"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 62347,
+  "sources": [
+   "https://www.youtube.com/watch?v=ibQHJPvmGdM",
+   "https://www.youtube.com/watch?v=79ykGkELfJA",
+   "https://www.youtube.com/watch?v=jXtY96gGz2U"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Mon GPS m'envoie dans des rues trop étroites",
+  "variantes": [
+   "gps camping car",
+   "application gps poids lourd",
+   "hauteur pont"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": "p_gps",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 57975,
+  "sources": [
+   "https://www.youtube.com/watch?v=Bh0ech47x0A",
+   "https://www.youtube.com/watch?v=JyH5-TDbi-8"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Quelle caméra de recul poser ?",
+  "variantes": [
+   "caméra de recul sans fil",
+   "camera recul camping car",
+   "écran rétro"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "p_manoeuvre",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 91666,
+  "sources": [
+   "https://www.youtube.com/watch?v=dQebGl4c6Hg",
+   "https://www.youtube.com/watch?v=EtPSdtpIggs",
+   "https://www.youtube.com/watch?v=EGMBcrzEZvs"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Je veux un écran avec CarPlay ou Android Auto",
+  "variantes": [
+   "autoradio ducato",
+   "carplay camping car",
+   "changer poste"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": "p_carplay",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 46480,
+  "sources": [
+   "https://www.youtube.com/watch?v=otngXmaDci0",
+   "https://www.youtube.com/watch?v=4k7K30xvs98",
+   "https://www.youtube.com/watch?v=kMTWCjP7UBs"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Quelles applications installer sur mon téléphone ?",
+  "variantes": [
+   "applis camping car",
+   "application aires",
+   "appli vanlife"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 70979,
+  "sources": [
+   "https://www.youtube.com/watch?v=OVa7QSispmk",
+   "https://www.youtube.com/watch?v=qF6Ghar0WS8",
+   "https://www.youtube.com/watch?v=sI4RvahTIsw",
+   "https://www.youtube.com/watch?v=bSG0Uqtguk0"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "J'ai peur du cambriolage",
+  "variantes": [
+   "vol camping car",
+   "cambriolé sur autoroute",
+   "protéger camping car"
+  ],
+  "type": "manque",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": "p_vol",
+  "solutions_vues": [
+   "antivol de portes de cabine",
+   "serrures renforcées",
+   "alarme",
+   "coffre",
+   "ne rien laisser en vue",
+   "aires surveillées la nuit"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 360126,
+  "sources": [
+   "https://www.youtube.com/watch?v=gljSZ7Emo8o",
+   "https://www.youtube.com/watch?v=uRZRRoHqAWQ",
+   "https://www.youtube.com/watch?v=pXZoB2NUGuw",
+   "https://www.youtube.com/watch?v=P6fRbgeAWpg",
+   "https://www.wikicampers.fr/blog/antivol-camping-car",
+   "https://blog.ypocamp.fr/agression-vol-camping-car-van-nos-astuces-de-securite",
+   "https://www.wikicampers.fr/blog/ou-dormir-en-securite-en-camping-car"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Comment retrouver mon camping-car s'il est volé ?",
+  "variantes": [
+   "traceur gps",
+   "balise camping car",
+   "tracker sans abonnement"
+  ],
+  "type": "manque",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": "p_vol",
+  "solutions_vues": [
+   "traceur GPS avec ou sans abonnement"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 35571,
+  "sources": [
+   "https://www.youtube.com/watch?v=gQGNDv-hu64",
+   "https://www.youtube.com/watch?v=McuGlGl-mbc",
+   "https://www.youtube.com/watch?v=Baf-IkNQeHE",
+   "https://www.youtube.com/watch?v=A5VIYGHKcWc",
+   "https://blog.ypocamp.fr/agression-vol-camping-car-van-nos-astuces-de-securite"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Peut-on être endormi au gaz pendant la nuit ?",
+  "variantes": [
+   "gaz soporifique",
+   "gazé dans son camping car",
+   "détecteur gaz soporifique"
+  ],
+  "type": "vie",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 36850,
+  "sources": [
+   "https://www.youtube.com/watch?v=RY2Uhq0xJpM"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Comment me protéger du monoxyde de carbone ?",
+  "variantes": [
+   "détecteur co",
+   "intoxication camping car",
+   "où mettre le détecteur"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "frequence_vues": 2,
+  "deja": "p_detecteur",
+  "solutions_vues": [
+   "détecteur de monoxyde de carbone",
+   "ne jamais boucher les aérations",
+   "entretien du chauffage"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 26450,
+  "sources": [
+   "https://www.youtube.com/watch?v=1On_fG8838Q",
+   "https://www.youtube.com/watch?v=zrDNkOc_3M8",
+   "https://www.youtube.com/watch?v=Pi7ph8wB7pI",
+   "https://www.youtube.com/watch?v=rS7esE1o1UA",
+   "https://www.wikicampers.fr/blog/comment-entretenir-le-chauffage-d-un-camping-car",
+   "https://blog.ypocamp.fr/jai-froid-dans-mon-camping-car-nos-solutions-de-larrivee-sur-laire-jusquau-depart"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Que faire si le feu prend dans le camping-car ?",
+  "variantes": [
+   "incendie camping car",
+   "extincteur",
+   "couverture anti feu"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [
+   "sortir d'abord tout le monde",
+   "extincteur et couverture anti-feu à portée",
+   "détecteur de fumée"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 63454,
+  "sources": [
+   "https://www.youtube.com/watch?v=rxg9TqdXErU",
+   "https://www.youtube.com/watch?v=kdln7ypkpnM",
+   "https://www.youtube.com/watch?v=6abtxyLAQBo",
+   "https://www.wikicampers.fr/blog/securite-camping-car"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "J'ai peur la nuit sur une aire",
+  "variantes": [
+   "dormir en sécurité",
+   "rôdeurs aire",
+   "où dormir sans risque"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "frequence_vues": 5,
+  "deja": null,
+  "solutions_vues": [
+   "aire ou camping surveillé",
+   "chez l'habitant",
+   "partir si on ne se sent pas bien"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 360126,
+  "sources": [
+   "https://www.youtube.com/watch?v=gljSZ7Emo8o",
+   "https://www.youtube.com/watch?v=uRZRRoHqAWQ",
+   "https://www.youtube.com/watch?v=pXZoB2NUGuw",
+   "https://www.wikicampers.fr/blog/ou-dormir-en-securite-en-camping-car",
+   "https://www.youtube.com/watch?v=8SAGVUi6S0k"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Je prépare un voyage au Maroc",
+  "variantes": [
+   "maroc camping car conseils",
+   "ferry algésiras tanger",
+   "douane maroc camping car"
+  ],
+  "type": "projet",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": null,
+  "solutions_vues": [
+   "passer par le ferry en Espagne",
+   "papiers du véhicule et passage en douane",
+   "nuits en camping, en aire de station-service ou chez l'habitant"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 250037,
+  "sources": [
+   "https://www.youtube.com/watch?v=JfARl1eDu5o",
+   "https://www.youtube.com/watch?v=-L1vl1P9e0Y",
+   "https://www.youtube.com/watch?v=Q9_2BM7FIOs",
+   "https://www.youtube.com/watch?v=gYB1fM6rdjU",
+   "https://www.youtube.com/watch?v=rbpnUzh7FPI",
+   "https://blog.ypocamp.fr/destination/afrique/reglementation-routiere-maroc",
+   "https://www.wikicampers.fr/blog/ferry-et-camping-car"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Je prépare la Norvège, le cap Nord ou la Laponie",
+  "variantes": [
+   "cap nord camping car",
+   "norvège budget",
+   "ferry norvège"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 70431,
+  "sources": [
+   "https://www.youtube.com/watch?v=pVLuVTh3g1c",
+   "https://www.youtube.com/watch?v=J0gv6N2njqM",
+   "https://www.youtube.com/watch?v=ttJtqtAt3f0",
+   "https://www.youtube.com/watch?v=Nr3Rws_0j9I"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Je pars en Espagne ou au Portugal pour l'hiver",
+  "variantes": [
+   "espagne camping car hiver",
+   "portugal où dormir",
+   "andalousie camping car"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [
+   "distinguer stationner et camper",
+   "campings et aires l'hiver",
+   "règles à vérifier avant de partir"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 72462,
+  "sources": [
+   "https://www.youtube.com/watch?v=IER7FpXcfxk",
+   "https://www.youtube.com/watch?v=wM2U4qVVOo8",
+   "https://www.youtube.com/watch?v=PLqatF5oy3E",
+   "https://www.youtube.com/watch?v=JZMsuuYRyB0",
+   "https://www.youtube.com/watch?v=gyt-vKcvrV0",
+   "https://blog.ypocamp.fr/voyage-en-camping-car-en-espagne-les-regles-a-connaitre"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "J'ai peur des zones interdites dans les villes italiennes",
+  "variantes": [
+   "ZTL italie",
+   "amende italie camping car",
+   "sardaigne"
+  ],
+  "type": "admin",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 26539,
+  "sources": [
+   "https://www.youtube.com/watch?v=5dhlsVFbQho",
+   "https://www.youtube.com/watch?v=B8lqeBOE-XY",
+   "https://www.youtube.com/watch?v=k8soVtFfR5U",
+   "https://www.youtube.com/watch?v=0aBwbwM2-9U"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Je pars en Angleterre, en Écosse ou en Irlande : conduire à gauche",
+  "variantes": [
+   "conduire à gauche camping car",
+   "irlande où dormir",
+   "angleterre budget"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 96762,
+  "sources": [
+   "https://www.youtube.com/watch?v=1i8L-HY36qE",
+   "https://www.youtube.com/watch?v=sYdebMJyIyk",
+   "https://www.youtube.com/watch?v=DHliePeHiZo"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Je prépare la Corse ou la Sardaigne",
+  "variantes": [
+   "corse camping car interdit",
+   "ferry corse camping car",
+   "où dormir en corse"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "frequence_vues": 4,
+  "deja": null,
+  "solutions_vues": [
+   "campings plutôt que nuits sur les parkings",
+   "traversée réservée tôt"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 161865,
+  "sources": [
+   "https://www.youtube.com/watch?v=ecBXbII_x8Y",
+   "https://www.youtube.com/watch?v=5dhlsVFbQho",
+   "https://www.youtube.com/watch?v=zK1DsJty0b4",
+   "https://www.youtube.com/watch?v=qLWc_qKaY0s",
+   "https://www.wikicampers.fr/blog/ferry-et-camping-car"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Je veux aller en Islande, en Turquie, dans les Balkans ou en Tunisie",
+  "variantes": [
+   "road trip islande van",
+   "turquie camping car",
+   "albanie camping car"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 72271,
+  "sources": [
+   "https://www.youtube.com/watch?v=wxn5N97QYnI",
+   "https://www.youtube.com/watch?v=SCK-yhMD2YM",
+   "https://www.youtube.com/watch?v=69BWlN4f99w",
+   "https://www.youtube.com/watch?v=i4ldnGfJMRw"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Comment se passe le ferry avec un camping-car ?",
+  "variantes": [
+   "hauteur ferry",
+   "gaz sur le ferry",
+   "réserver ferry camping car"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": "x_ferry",
+  "solutions_vues": [
+   "réserver tôt en été",
+   "donner la vraie hauteur et longueur, porte-vélos compris",
+   "papiers à portée de main"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 51639,
+  "sources": [
+   "https://www.youtube.com/watch?v=Q9_2BM7FIOs",
+   "https://www.youtube.com/watch?v=o1RKdBUa6w8",
+   "https://www.youtube.com/watch?v=I2DCJP8Ro6w",
+   "https://www.youtube.com/watch?v=OIitwMXRarA",
+   "https://www.wikicampers.fr/blog/ferry-et-camping-car"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Quelles vignettes et quels péages en Autriche et en Suisse ?",
+  "variantes": [
+   "vignette suisse camping car",
+   "go box autriche",
+   "plus de 3,5 t autriche"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 82682,
+  "sources": [
+   "https://www.youtube.com/watch?v=J8kJQrWdeTo",
+   "https://www.youtube.com/watch?v=CqcCB_SYccI",
+   "https://www.youtube.com/watch?v=CzWEXzxJZ1M"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Puis-je envoyer mon camping-car en Amérique ?",
+  "variantes": [
+   "shipping halifax",
+   "tour du monde camping car",
+   "bateau amérique"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 42897,
+  "sources": [
+   "https://www.youtube.com/watch?v=tEm1INksppI",
+   "https://www.youtube.com/watch?v=K5X2j7J6HtE"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Partir au ski en camping-car",
+  "variantes": [
+   "caravaneige",
+   "aire station de ski",
+   "chauffage nuit neige"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [
+   "aires et campings de montagne ouverts l'hiver",
+   "équipement neige obligatoire selon la commune",
+   "réserve de gaz"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 47980,
+  "sources": [
+   "https://www.youtube.com/watch?v=-gVhAlCISbU",
+   "https://www.youtube.com/watch?v=U6xm_fkLDS8",
+   "https://www.youtube.com/watch?v=EFnX8W6R1So",
+   "https://www.wikicampers.fr/blog/loi-montagne-ce-quil-faut-savoir"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Où ai-je le droit de me garer et de dormir ?",
+  "variantes": [
+   "stationner camping car loi",
+   "dormir sur un parking",
+   "différence camper stationner"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "frequence_vues": 4,
+  "deja": null,
+  "solutions_vues": [
+   "se garer comme une voiture, rien dehors, sans cales",
+   "respecter la durée fixée par la commune",
+   "camper seulement là où c'est prévu"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 100492,
+  "sources": [
+   "https://www.youtube.com/watch?v=vFnqLhGx8og",
+   "https://www.youtube.com/watch?v=D4ZuNKb6IuA",
+   "https://www.youtube.com/watch?v=xmplivyeplo",
+   "https://www.youtube.com/watch?v=2TnNHk2T35c",
+   "https://www.wikicampers.fr/blog/differences-entre-stationner-camper-camping",
+   "https://blog.ypocamp.fr/reglementations-pour-circuler-et-stationner-en-camping-car"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Ma commune interdit les camping-cars : est-ce légal ?",
+  "variantes": [
+   "mairie interdit camping car",
+   "barre de hauteur parking",
+   "arrêté anti camping car"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "frequence_vues": 4,
+  "deja": null,
+  "solutions_vues": [
+   "demander l'arrêté à la mairie",
+   "contacter une association de camping-caristes"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 100492,
+  "sources": [
+   "https://www.youtube.com/watch?v=vFnqLhGx8og",
+   "https://www.youtube.com/watch?v=Ull4djnCNcI",
+   "https://www.youtube.com/watch?v=Z9JMJghvQ2w",
+   "https://www.youtube.com/watch?v=j-4xqcignkk",
+   "https://www.wikicampers.fr/blog/differences-entre-stationner-camper-camping"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Le bivouac et le camping sauvage sont-ils permis ?",
+  "variantes": [
+   "dormir dans la nature",
+   "bivouac van loi",
+   "parc naturel camping car"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 85527,
+  "sources": [
+   "https://www.youtube.com/watch?v=QQT458DIbz4",
+   "https://www.youtube.com/watch?v=rrsjRpFIt-E"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Où dormir gratuitement ?",
+  "variantes": [
+   "aire gratuite",
+   "france passion avis",
+   "park4night"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [
+   "aires municipales gratuites",
+   "accueil chez des producteurs avec France Passion",
+   "applications"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 70979,
+  "sources": [
+   "https://www.youtube.com/watch?v=OVa7QSispmk",
+   "https://www.youtube.com/watch?v=-RcuAXzGLAo",
+   "https://www.youtube.com/watch?v=rshcqD9oPYo",
+   "https://www.youtube.com/watch?v=qF6Ghar0WS8",
+   "https://www.wikicampers.fr/blog/france-passion-etapes-gourmandes-terroir",
+   "https://www.wikicampers.fr/blog/ou-dormir-en-securite-en-camping-car"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Les réseaux d'aires payantes valent-ils leur prix ?",
+  "variantes": [
+   "camping car park arnaque",
+   "carte pass étape",
+   "aire payante"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [
+   "eau, électricité, vidange et barrière",
+   "voir les places libres en ligne"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 47123,
+  "sources": [
+   "https://www.youtube.com/watch?v=-RcuAXzGLAo",
+   "https://www.youtube.com/watch?v=6HXCVluNjUk",
+   "https://www.youtube.com/watch?v=gXCrAHKfrFU",
+   "https://www.youtube.com/watch?v=5HYhfoT1ya8",
+   "https://www.wikicampers.fr/blog/le-reseau-des-aires-de-camping-car-park"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Comment utiliser une borne de service ?",
+  "variantes": [
+   "flot bleu borne",
+   "jeton borne",
+   "raccord robinet"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "frequence_vues": 4,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 102510,
+  "sources": [
+   "https://www.youtube.com/watch?v=wJ6HVh_VAOs",
+   "https://www.youtube.com/watch?v=_cqcJkcOvBY",
+   "https://www.youtube.com/watch?v=xc8h9mtr198",
+   "https://www.youtube.com/watch?v=6CAEEoXUlpg"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Combien coûte la vie en camping-car chaque mois ?",
+  "variantes": [
+   "budget vanlife",
+   "vivre en camping car prix",
+   "combien par mois"
+  ],
+  "type": "vie",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": null,
+  "solutions_vues": [
+   "carburant, nourriture, assurance, entretien",
+   "garder une réserve pour les pannes"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 220142,
+  "sources": [
+   "https://www.youtube.com/watch?v=5GRCjFQjtZo",
+   "https://www.youtube.com/watch?v=ZHWbHcuAjEc",
+   "https://www.youtube.com/watch?v=uH_9Ol9rXVs",
+   "https://www.youtube.com/watch?v=lyE2L66Wew8",
+   "https://blog.ypocamp.fr/combien-coute-un-camping-car-a-lannee-calcul-complet-2026"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Je veux tout quitter pour vivre à l'année en camping-car",
+  "variantes": [
+   "vivre en camping car",
+   "vie nomade",
+   "vivre en van avec 1000 euros"
+  ],
+  "type": "projet",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": null,
+  "solutions_vues": [
+   "louer et essayer avant de vendre sa maison",
+   "prévoir adresse, courrier, santé"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 421999,
+  "sources": [
+   "https://www.youtube.com/watch?v=Palp4cevZ3o",
+   "https://www.youtube.com/watch?v=cEIixBv1OhM",
+   "https://www.youtube.com/watch?v=3kH_vd8nr20",
+   "https://www.youtube.com/watch?v=SBFBiMgTfHc",
+   "https://www.wikicampers.fr/blog/tout-quitter-pour-vivre-en-camping-car",
+   "https://www.youtube.com/watch?v=QRv8LRFSRq4"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Est-ce que je vais regretter mon achat ?",
+  "variantes": [
+   "regret camping car",
+   "pourquoi ils revendent",
+   "fini la vanlife"
+  ],
+  "type": "vie",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 421999,
+  "sources": [
+   "https://www.youtube.com/watch?v=F8gB9H04FHs",
+   "https://www.youtube.com/watch?v=Palp4cevZ3o",
+   "https://www.youtube.com/watch?v=2Iu_knR5tCE",
+   "https://www.youtube.com/watch?v=SBFBiMgTfHc",
+   "https://www.youtube.com/watch?v=QRv8LRFSRq4",
+   "https://www.youtube.com/watch?v=aPyphExx3WM",
+   "https://www.youtube.com/watch?v=hZb-DeVmBlI"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Quelles erreurs éviter quand on débute ?",
+  "variantes": [
+   "débuter en camping car",
+   "premier voyage",
+   "erreurs de débutant"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": null,
+  "solutions_vues": [
+   "faire une première sortie près de chez soi",
+   "apprendre eau, gaz, électricité avant de partir",
+   "liste de contrôle avant chaque départ"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 720954,
+  "sources": [
+   "https://www.youtube.com/watch?v=CyBmexPaE3Q",
+   "https://www.youtube.com/watch?v=29uZsYLvXuc",
+   "https://www.youtube.com/watch?v=BfbmAyqh8K8",
+   "https://www.youtube.com/watch?v=Cmw6pSEfdag",
+   "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/preparatifs/pannes-de-camping-car-et-depannage.php",
+   "https://blog.ypocamp.fr/8-conseil-campingcariste-debutant-camping-car"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Que faut-il emporter et acheter au début ?",
+  "variantes": [
+   "accessoires indispensables",
+   "liste camping car",
+   "équipement de base"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 98896,
+  "sources": [
+   "https://www.youtube.com/watch?v=b5mkl-sNA5Y",
+   "https://www.youtube.com/watch?v=NLKYoz0N970",
+   "https://www.youtube.com/watch?v=pXP3-WqvYIo",
+   "https://www.youtube.com/watch?v=s7LgdD-fJS0"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "J'ai peur de voyager seule",
+  "variantes": [
+   "femme seule en van",
+   "vanlife solo",
+   "solitude camping car"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [
+   "choisir des lieux habités ou des campings",
+   "garder un téléphone chargé",
+   "rejoindre des groupes"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 88745,
+  "sources": [
+   "https://www.youtube.com/watch?v=Jt04JRjDG4g",
+   "https://www.youtube.com/watch?v=zZvcH3VtCXE",
+   "https://www.youtube.com/watch?v=OvLvaLmMdyo",
+   "https://blog.ypocamp.fr/communaute/temoignage-voyage-solo-femme",
+   "https://www.wikicampers.fr/blog/ou-dormir-en-securite-en-camping-car"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Comment laver et sécher mon linge en voyage ?",
+  "variantes": [
+   "mini machine à laver",
+   "laverie",
+   "sécher linge van"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [
+   "laveries",
+   "petite machine ou sac de lavage",
+   "étendoir pliant"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 83716,
+  "sources": [
+   "https://www.youtube.com/watch?v=jPrjtVq_btE",
+   "https://www.youtube.com/watch?v=CrMFiaH7MEY",
+   "https://www.youtube.com/watch?v=Tcg1R9RIfgs",
+   "https://www.youtube.com/watch?v=O045B6O293A",
+   "https://www.wikicampers.fr/blog/astuce-pour-laver-son-linge-en-camping-car"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Comment se laver avec peu d'eau ou sans douche ?",
+  "variantes": [
+   "douche van",
+   "douche solaire",
+   "se laver sans douche"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": null,
+  "solutions_vues": [
+   "douche courte avec pommeau économe",
+   "douche portable",
+   "piscines et campings"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 134351,
+  "sources": [
+   "https://www.youtube.com/watch?v=vv3eo35BfIU",
+   "https://www.youtube.com/watch?v=7aNe4YwgnAk",
+   "https://www.youtube.com/watch?v=phQVAC-q1Jg",
+   "https://www.youtube.com/watch?v=HwAseL3psiM",
+   "https://www.wikicampers.fr/blog/astuces-pour-economiser-eau-en-camping-car"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Je dors mal dans mon camping-car",
+  "variantes": [
+   "matelas trop dur",
+   "surmatelas",
+   "matelas van"
+  ],
+  "type": "manque",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": "p_lit",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 14298,
+  "sources": [
+   "https://www.youtube.com/watch?v=StaUj6D_U-o",
+   "https://www.youtube.com/watch?v=u8URr4AOzOE",
+   "https://www.youtube.com/watch?v=pZGcFSsu-gY",
+   "https://www.youtube.com/watch?v=5wGMLtahkEc"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Les moustiques et les insectes entrent partout",
+  "variantes": [
+   "moustiques van",
+   "moustiquaire porte",
+   "fourmis camping car"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "frequence_vues": 4,
+  "deja": "p_moustiques",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 90126,
+  "sources": [
+   "https://www.youtube.com/watch?v=LzkP-5U9i-A",
+   "https://www.youtube.com/watch?v=a5Uu6u4wOH4",
+   "https://www.youtube.com/watch?v=icHuR_tas5I",
+   "https://www.youtube.com/watch?v=lOhFNruafiw"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Puis-je télétravailler sur la route ?",
+  "variantes": [
+   "travailler en van",
+   "job vanlife",
+   "bureau camping car"
+  ],
+  "type": "vie",
+  "frequence": 2,
+  "frequence_vues": 4,
+  "deja": "p_internet",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 97154,
+  "sources": [
+   "https://www.youtube.com/watch?v=MWs5PfHEYmc",
+   "https://www.youtube.com/watch?v=VU8S_RrRUWg",
+   "https://www.youtube.com/watch?v=Qppe1ZCuFoo",
+   "https://www.youtube.com/watch?v=5MHp0-CoKRg"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Des voisins se tiennent mal sur l'aire",
+  "variantes": [
+   "incivilités camping car",
+   "voisins bruyants aire",
+   "sans gêne"
+  ],
+  "type": "vie",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 20041,
+  "sources": [
+   "https://www.youtube.com/watch?v=N6DhVnLgVOk",
+   "https://www.youtube.com/watch?v=rryDAaKZ7e0"
+  ]
+ },
+ {
+  "theme": "famille",
+  "probleme": "Comment voyager en camping-car avec des enfants ?",
+  "variantes": [
+   "camping car famille",
+   "lits superposés",
+   "occuper les enfants"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "frequence_vues": 5,
+  "deja": null,
+  "solutions_vues": [
+   "étapes courtes choisies avec eux",
+   "une ceinture par enfant",
+   "lits fixes"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 332409,
+  "sources": [
+   "https://www.youtube.com/watch?v=1A0wwnbqXGg",
+   "https://www.youtube.com/watch?v=5TbWr8kxLNM",
+   "https://www.youtube.com/watch?v=ORjXpN6PeIE",
+   "https://www.youtube.com/watch?v=DN1IRjBfCA0",
+   "https://blog.ypocamp.fr/voyager-en-camping-car-avec-des-enfants"
+  ]
+ },
+ {
+  "theme": "famille",
+  "probleme": "Puis-je attacher un siège auto dans la cellule ?",
+  "variantes": [
+   "isofix camping car",
+   "siège bébé banquette",
+   "siège auto van"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "frequence_vues": 5,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 223842,
+  "sources": [
+   "https://www.youtube.com/watch?v=qUAxjJHu4Ic",
+   "https://www.youtube.com/watch?v=K60-NTMPEJo",
+   "https://www.youtube.com/watch?v=erPjKaYx0xE",
+   "https://www.youtube.com/watch?v=kshrh_RbsmA"
+  ]
+ },
+ {
+  "theme": "famille",
+  "probleme": "Je pars avec mon chien",
+  "variantes": [
+   "chien en camping car",
+   "chien seul chaleur",
+   "caisse chien soute"
+  ],
+  "type": "vie",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": "p_chien",
+  "solutions_vues": [
+   "l'attacher ou le mettre en caisse en roulant",
+   "jamais seul en plein soleil",
+   "puce et passeport européen"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 29752,
+  "sources": [
+   "https://www.youtube.com/watch?v=N_N6s6AmZic",
+   "https://www.youtube.com/watch?v=VN1zxNIAKjs",
+   "https://www.youtube.com/watch?v=e9q60ktTFZM",
+   "https://www.wikicampers.fr/blog/amenagement-camping-car-pour-chien",
+   "https://blog.ypocamp.fr/voyage-securite-animal-de-compagnie"
+  ]
+ },
+ {
+  "theme": "famille",
+  "probleme": "Je pars avec mon chat",
+  "variantes": [
+   "chat en van",
+   "chat camping car fugue",
+   "litière camping car"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [
+   "l'habituer petit à petit",
+   "harnais et puce",
+   "litière à place fixe"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 53550,
+  "sources": [
+   "https://www.youtube.com/watch?v=tSY6FgMQuTA",
+   "https://www.youtube.com/watch?v=7K4KJeIKkFo",
+   "https://www.youtube.com/watch?v=LLkLclulRQo",
+   "https://blog.ypocamp.fr/voyage-securite-animal-de-compagnie"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "Je me déplace difficilement ou en fauteuil : quel camping-car ?",
+  "variantes": [
+   "camping car handicapé",
+   "camping car pmr",
+   "siège pivotant sortant"
+  ],
+  "type": "projet",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 34032,
+  "sources": [
+   "https://www.youtube.com/watch?v=GenV_9kfjjo",
+   "https://www.youtube.com/watch?v=9Biclkr8ZBU",
+   "https://www.youtube.com/watch?v=0rAMS9xANpA"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "J'achète d'occasion : que vérifier pour ne pas me faire avoir ?",
+  "variantes": [
+   "acheter camping car occasion",
+   "vice caché",
+   "test humidité occasion"
+  ],
+  "type": "projet",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": null,
+  "solutions_vues": [
+   "contrôle d'humidité récent",
+   "frigo et chauffage allumés avant la visite",
+   "carnet d'entretien et factures",
+   "âge des pneus"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 302125,
+  "sources": [
+   "https://www.youtube.com/watch?v=xTfiGlpUlEE",
+   "https://www.youtube.com/watch?v=v04bqAYaw9c",
+   "https://www.youtube.com/watch?v=44SZUROMwR8",
+   "https://www.youtube.com/watch?v=fA2DvAA4h5w",
+   "https://www.wikicampers.fr/blog/points-a-verifier-achat-camping-car-occasion",
+   "https://www.wikicampers.fr/blog/litige-vente-camping-car",
+   "https://blog.ypocamp.fr/achat/fourgon-van/attention-erreurs"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Mon camping-car a des défauts : que puis-je demander ?",
+  "variantes": [
+   "vice caché camping car",
+   "garantie refusée",
+   "annuler la vente"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": null,
+  "solutions_vues": [
+   "écrire au vendeur avec des preuves",
+   "expert indépendant",
+   "protection juridique de l'assurance",
+   "l'infiltration est citée comme le problème le plus fréquent"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 155914,
+  "sources": [
+   "https://www.youtube.com/watch?v=QordONqXebY",
+   "https://www.youtube.com/watch?v=AZecvZG0o7w",
+   "https://www.wikicampers.fr/blog/annuler-vente-camping-car",
+   "https://www.wikicampers.fr/blog/litige-vente-camping-car"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Quel type de véhicule choisir : van, fourgon, profilé ou intégral ?",
+  "variantes": [
+   "fourgon ou camping car",
+   "profilé ou intégral",
+   "quel camping car pour deux"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "frequence_vues": 5,
+  "deja": null,
+  "solutions_vues": [
+   "louer pour essayer",
+   "partir de son usage : ville, hiver, famille"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 199891,
+  "sources": [
+   "https://www.youtube.com/watch?v=_oYtNCKnYZM",
+   "https://www.youtube.com/watch?v=oVEaW7ox5gk",
+   "https://www.youtube.com/watch?v=SxsHZW263LA",
+   "https://www.youtube.com/watch?v=s3s4l_YGPpY",
+   "https://www.wikicampers.fr/blog/fourgon-vs-camping-car-quel-vehicule-est-le-plus-confortable",
+   "https://blog.ypocamp.fr/achat/fourgon-van/amenagement-conseils"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Je cherche un camping-car avec un petit budget",
+  "variantes": [
+   "camping car pas cher",
+   "moins de 15000 euros",
+   "vieux camping car"
+  ],
+  "type": "projet",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 315110,
+  "sources": [
+   "https://www.youtube.com/watch?v=1zkagO4rXY4",
+   "https://www.youtube.com/watch?v=h_r_IJgd9Zo",
+   "https://www.youtube.com/watch?v=ukbIRKFY0po",
+   "https://www.youtube.com/watch?v=b4FPoupvFZ0",
+   "https://www.youtube.com/watch?v=SChWYZZVBzA"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Suis-je en surcharge, et qu'est-ce que je risque ?",
+  "variantes": [
+   "peser camping car",
+   "charge utile",
+   "3,5 t dépassé"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "p_poids",
+  "solutions_vues": [
+   "se peser chargé, essieu par essieu",
+   "PTAC moins poids à vide",
+   "alléger l'eau et la soute"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 134858,
+  "sources": [
+   "https://www.youtube.com/watch?v=x3Bpf7RzfTw",
+   "https://www.youtube.com/watch?v=m9uNvSB1yeM",
+   "https://www.youtube.com/watch?v=DVY4znIRD4I",
+   "https://www.youtube.com/watch?v=nJ0vH64GU_Y",
+   "https://blog.ypocamp.fr/poids-camping-car-charge-utile-vehicule-loisirs",
+   "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/preparatifs/pannes-de-camping-car-et-depannage.php"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Quel permis pour un camping-car de plus de 3,5 tonnes ?",
+  "variantes": [
+   "permis C1",
+   "permis B 4,25 t",
+   "camping car poids lourd"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [
+   "permis C1 au-delà de 3,5 t",
+   "réforme européenne du permis B à 4,25 t à venir : date à vérifier"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 61047,
+  "sources": [
+   "https://www.youtube.com/watch?v=3loGIfAC0NI",
+   "https://www.youtube.com/watch?v=aSYuifSVWcQ",
+   "https://www.youtube.com/watch?v=STFnz3xpyag",
+   "https://www.wikicampers.fr/blog/permis-conduire-camping-car",
+   "https://blog.ypocamp.fr/permis-camping-car-poids-lourd"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Quel permis et quel poids pour tracter une remorque ?",
+  "variantes": [
+   "remorque 750 kg",
+   "B96",
+   "PTRA camping car"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [
+   "permis B avec une remorque jusqu'à 750 kg",
+   "formation B96 ou permis BE au-delà"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 64011,
+  "sources": [
+   "https://www.youtube.com/watch?v=1z23n20rCFQ",
+   "https://www.youtube.com/watch?v=P_43BdOq6TQ",
+   "https://www.youtube.com/watch?v=nWM024Ugk7w",
+   "https://www.youtube.com/watch?v=RzIwZNgIURU",
+   "https://blog.ypocamp.fr/permis-camping-car-poids-lourd"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Combien de personnes puis-je transporter ?",
+  "variantes": [
+   "places carte grise",
+   "ceintures camping car",
+   "ajouter une place"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [
+   "case S.1 de la carte grise",
+   "une ceinture par passager"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 62973,
+  "sources": [
+   "https://www.youtube.com/watch?v=K60-NTMPEJo",
+   "https://www.youtube.com/watch?v=kshrh_RbsmA",
+   "https://www.wikicampers.fr/blog/securite-camping-car"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Ai-je le droit d'entrer en ville : ZFE et vignette Crit'Air ?",
+  "variantes": [
+   "zfe camping car",
+   "crit air",
+   "interdit de centre ville"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "frequence_vues": 1,
+  "deja": null,
+  "solutions_vues": [
+   "commander la vignette sur le site officiel",
+   "vérifier la règle de chaque ville, elle change souvent"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 2494,
+  "sources": [
+   "https://www.youtube.com/watch?v=1ZzCh8T7ZpM",
+   "https://www.youtube.com/watch?v=RE96L57y5PM",
+   "https://www.youtube.com/watch?v=iIMXvHrKsh4",
+   "https://www.wikicampers.fr/blog/vignette-critair-camping-car"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "J'ai peur des contrôles et des amendes",
+  "variantes": [
+   "amende camping car",
+   "gendarmes camping car",
+   "interdit en 2027"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": null,
+  "solutions_vues": [
+   "surcharge, stationnement, place assise, objets dehors",
+   "vérifier les vraies règles : beaucoup de titres font peur"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 109631,
+  "sources": [
+   "https://www.youtube.com/watch?v=D4ZuNKb6IuA",
+   "https://www.youtube.com/watch?v=xmplivyeplo",
+   "https://www.youtube.com/watch?v=2TnNHk2T35c",
+   "https://www.camping-car.com/actualites/toute-l-actualite/25259-vos-pires-souvenirs-en-camping-car/",
+   "https://www.youtube.com/watch?v=jwDBEGVumJM",
+   "https://www.youtube.com/watch?v=s3GwyjdxlKk"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Quelle adresse donner quand on vit sur la route ?",
+  "variantes": [
+   "domiciliation",
+   "courrier vanlife",
+   "impôts sans domicile"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": null,
+  "solutions_vues": [
+   "adresse d'un proche",
+   "domiciliation par la commune ou une société",
+   "réexpédition du courrier"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 90115,
+  "sources": [
+   "https://www.youtube.com/watch?v=JD2KVJxa9WM",
+   "https://www.youtube.com/watch?v=_PXFagpGkj8",
+   "https://www.youtube.com/watch?v=mKLuGiSsCbU",
+   "https://www.youtube.com/watch?v=sIr7xVtEhhA",
+   "https://www.wikicampers.fr/blog/tout-quitter-pour-vivre-en-camping-car"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Mon assurance est-elle trop chère, et suis-je bien couvert ?",
+  "variantes": [
+   "assurance camping car prix",
+   "assurance contenu",
+   "assurance vol"
+  ],
+  "type": "admin",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": null,
+  "solutions_vues": [
+   "comparer plusieurs assureurs",
+   "lire les garanties contenu, assistance et bris de glace"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 34820,
+  "sources": [
+   "https://www.youtube.com/watch?v=b9u5_yyDEN0",
+   "https://www.youtube.com/watch?v=LTbyvs-xv0w",
+   "https://www.youtube.com/watch?v=0rm_sb_HHEs",
+   "https://www.youtube.com/watch?v=MZ21lJyQud4",
+   "https://www.wikicampers.fr/blog/bien-choisir-son-assurance-camping-car"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Le contrôle technique va-t-il passer ?",
+  "variantes": [
+   "contrôle technique camping car",
+   "refus contrôle",
+   "gaz contrôle technique"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 48151,
+  "sources": [
+   "https://www.youtube.com/watch?v=boIN-AFrqZc",
+   "https://www.youtube.com/watch?v=FDyljf9R6tM",
+   "https://www.youtube.com/watch?v=AYz6cl4PtNg",
+   "https://www.youtube.com/watch?v=oRS4yUO2G7M"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Dois-je faire homologuer mon fourgon aménagé en VASP ?",
+  "variantes": [
+   "vasp obligatoire",
+   "dossier dreal",
+   "qualigaz"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "frequence_vues": 2,
+  "deja": null,
+  "solutions_vues": [
+   "dossier à déposer auprès de l'administration",
+   "contrôle du gaz par un organisme"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 38205,
+  "sources": [
+   "https://www.youtube.com/watch?v=FRTcZfruGGk",
+   "https://www.youtube.com/watch?v=45kmAIDMtJo",
+   "https://www.youtube.com/watch?v=jpMQJohv0Mw",
+   "https://www.youtube.com/watch?v=1rBI7XGUz9g",
+   "https://syskb.com/homologation-vasp-van-amenage/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Comment vendre mon camping-car au bon prix ?",
+  "variantes": [
+   "vendre camping car particulier",
+   "dépôt vente",
+   "cote camping car"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [
+   "particulier, dépôt-vente ou mandataire",
+   "dossier d'entretien et test d'humidité"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 42078,
+  "sources": [
+   "https://www.youtube.com/watch?v=iXzb4YgqS7c",
+   "https://www.youtube.com/watch?v=ItthXtRlLRE",
+   "https://www.youtube.com/watch?v=oc_26WtTXJQ",
+   "https://www.youtube.com/watch?v=9IZuRdj3-lU",
+   "https://www.wikicampers.fr/blog/comment-vendre-son-camping-car"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Puis-je louer mon camping-car pour l'amortir ?",
+  "variantes": [
+   "louer son camping car",
+   "yescapa avis",
+   "rentabilité location"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 40170,
+  "sources": [
+   "https://www.youtube.com/watch?v=qaaJpDBCMy4",
+   "https://www.youtube.com/watch?v=BRaRG76UrDA",
+   "https://www.youtube.com/watch?v=ovZf6KKHFOs"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Est-ce le bon moment pour acheter ?",
+  "variantes": [
+   "prix camping car baisse",
+   "crise camping car",
+   "décote"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 42078,
+  "sources": [
+   "https://www.youtube.com/watch?v=iXzb4YgqS7c",
+   "https://www.youtube.com/watch?v=ItthXtRlLRE",
+   "https://www.youtube.com/watch?v=gwqfAFaSL9w"
+  ]
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "Je veux aménager un fourgon moi-même : par où commencer ?",
+  "variantes": [
+   "aménager son fourgon",
+   "plan aménagement van",
+   "ordre des travaux"
+  ],
+  "type": "projet",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 501628,
+  "sources": [
+   "https://www.youtube.com/watch?v=XIGGr4aXyRc",
+   "https://www.youtube.com/watch?v=V3NAOb5H2WY",
+   "https://www.youtube.com/watch?v=huNvl1aGOqo",
+   "https://www.youtube.com/watch?v=BdD9vZ5OCKQ"
+  ]
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "Quel isolant pour mon fourgon ?",
+  "variantes": [
+   "armaflex",
+   "liège van",
+   "isolation fourgon condensation"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "frequence_vues": 5,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 483408,
+  "sources": [
+   "https://www.youtube.com/watch?v=pBsgubkPBdw",
+   "https://www.youtube.com/watch?v=JQU2r2J0Xao",
+   "https://www.youtube.com/watch?v=zyJcc3L9RGw",
+   "https://www.youtube.com/watch?v=jJGWUTQjIZs",
+   "https://www.youtube.com/watch?v=r-tVCCr-3p4"
+  ]
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "Comment fixer les meubles et le lit dans un fourgon ?",
+  "variantes": [
+   "meubles van",
+   "lit peigne",
+   "lit relevable"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "frequence_vues": 5,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 259859,
+  "sources": [
+   "https://www.youtube.com/watch?v=GKdXtV4Cu84",
+   "https://www.youtube.com/watch?v=DDzyz_tetHw",
+   "https://www.youtube.com/watch?v=AppidVo-frU",
+   "https://www.youtube.com/watch?v=l5PwM3C72_M"
+  ]
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "J'ai peur de percer mon toit",
+  "variantes": [
+   "poser lanterneau",
+   "découper tôle",
+   "rouille trou"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "frequence_vues": 5,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 330500,
+  "sources": [
+   "https://www.youtube.com/watch?v=J6FvorQPPaE",
+   "https://www.youtube.com/watch?v=YLVSobiKotw",
+   "https://www.youtube.com/watch?v=-QIVpRp7cJs",
+   "https://www.youtube.com/watch?v=ly2Ouk8MO4U"
+  ]
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "Comment faire l'électricité, l'eau et le gaz d'un fourgon ?",
+  "variantes": [
+   "schéma électrique van",
+   "circuit d'eau fourgon",
+   "gaz aux normes van"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 156196,
+  "sources": [
+   "https://www.youtube.com/watch?v=D3Hb6BOwpHU",
+   "https://www.youtube.com/watch?v=mXZKso3CqoM",
+   "https://www.youtube.com/watch?v=o9RPOJ3m3ng",
+   "https://www.youtube.com/watch?v=iyVricF7HAQ"
+  ]
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "L'intérieur de mon camping-car est démodé",
+  "variantes": [
+   "relooking camping car",
+   "covering meuble",
+   "rénover camping car"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "frequence_vues": 5,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 203645,
+  "sources": [
+   "https://www.youtube.com/watch?v=52o0ZMiZhxU",
+   "https://www.youtube.com/watch?v=ukbIRKFY0po",
+   "https://www.youtube.com/watch?v=b4FPoupvFZ0",
+   "https://www.youtube.com/watch?v=kiykRfeXhG8"
+  ]
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "Je voudrais des sièges de cabine qui tournent",
+  "variantes": [
+   "siège pivotant ducato",
+   "embase pivotante"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 52934,
+  "sources": [
+   "https://www.youtube.com/watch?v=WwVVaRWVwTI",
+   "https://www.youtube.com/watch?v=r8qlABwOBbY",
+   "https://www.youtube.com/watch?v=BBRp8PazU7I"
+  ]
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "Vaut-il le coup d'avoir un 4x4 ?",
+  "variantes": [
+   "van 4x4",
+   "fourgon tout terrain",
+   "traction neige"
+  ],
+  "type": "projet",
+  "frequence": 2,
+  "frequence_vues": 3,
+  "deja": null,
+  "solutions_vues": [
+   "pneus adaptés et plaques souvent suffisants",
+   "prix, poids et consommation en plus"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 47436,
+  "sources": [
+   "https://www.youtube.com/watch?v=azpLZKKUIXw",
+   "https://www.youtube.com/watch?v=HIqC-RbIw-I",
+   "https://blog.ypocamp.fr/achat/camping-car-fourgon-4x4"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Que faire avant de ranger mon camping-car pour l'hiver ?",
+  "variantes": [
+   "hivernage",
+   "camping car dehors l'hiver",
+   "batterie l'hiver"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "frequence_vues": 4,
+  "deja": "p_stockage",
+  "solutions_vues": [
+   "vider toute l'eau",
+   "charger les batteries, tout couper",
+   "frigo ouvert, coussins décollés, absorbeur d'humidité",
+   "pneus bien gonflés"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 166523,
+  "sources": [
+   "https://www.youtube.com/watch?v=T6OtC9M25TY",
+   "https://www.youtube.com/watch?v=PQl_EKTYEcY",
+   "https://www.youtube.com/watch?v=pNVya_N6sZs",
+   "https://www.youtube.com/watch?v=-04-dxVTsJA",
+   "https://www.camping-car.com/actualites/toute-l-actualite/28129-en-video-comment-bien-preparer-son-camping-car-a-lhivernage/",
+   "https://www.camping-car.com/actualites/toute-l-actualite/31086-preparer-son-camping-car-a-lhivernage-deuxieme-partie-linterieur/",
+   "https://blog.ypocamp.fr/conseil-entretien-batterie-servitude-cellule-camping-car"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Que vérifier au printemps avant de repartir ?",
+  "variantes": [
+   "remise en route",
+   "sortie d'hivernage",
+   "préparer camping car"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "frequence_vues": 4,
+  "deja": "winter",
+  "solutions_vues": [
+   "désinfecter le réservoir",
+   "batteries, pneus, gaz, date des contrôles"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 98896,
+  "sources": [
+   "https://www.youtube.com/watch?v=b5mkl-sNA5Y",
+   "https://www.youtube.com/watch?v=s7LgdD-fJS0",
+   "https://www.youtube.com/watch?v=62la82YbjiU",
+   "https://www.youtube.com/watch?v=X1kTViOf5co",
+   "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/preparatifs/pannes-de-camping-car-et-depannage.php",
+   "https://blog.ypocamp.fr/comment-nettoyer-reservoir-eau-camping-car"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Mon camping-car a des coulures noires et un toit vert",
+  "variantes": [
+   "laver camping car",
+   "nettoyer toit",
+   "coulures noires"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "frequence_vues": 3,
+  "deja": "p_lavage",
+  "solutions_vues": [
+   "nettoyant spécial camping-car",
+   "perche avec brosse douce",
+   "pas de jet trop près des joints"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 73095,
+  "sources": [
+   "https://www.youtube.com/watch?v=XtDjsqTVcK8",
+   "https://www.youtube.com/watch?v=Tw4dQw9yBx4",
+   "https://www.youtube.com/watch?v=mjRotueMuQg",
+   "https://www.youtube.com/watch?v=JH7TFKC2SSU",
+   "https://blog.ypocamp.fr/nettoyage-conseil-comment-entretenir-camping-car-interieur-exterieur"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Ma carrosserie est terne ou jaunie",
+  "variantes": [
+   "polish camping car",
+   "rénover gelcoat",
+   "jaunissement plastique"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "frequence_vues": 2,
+  "deja": null,
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 34492,
+  "sources": [
+   "https://www.youtube.com/watch?v=HuoWO66CK-M",
+   "https://www.youtube.com/watch?v=ntALElcT0Ec"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "J'ai des souris dans mon camping-car",
+  "variantes": [
+   "souris camping car",
+   "crottes",
+   "rongeurs hivernage"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "frequence_vues": 1,
+  "deja": "p_souris",
+  "solutions_vues": [],
+  "confiance": "faible",
+  "vues_max": 10280,
+  "sources": [
+   "https://www.youtube.com/watch?v=vfVY4ECLP0M",
+   "https://www.youtube.com/watch?v=8-ZkveWuaIc",
+   "https://www.youtube.com/watch?v=T-_7mPiUfmY"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Quel entretien faire moi-même chaque année ?",
+  "variantes": [
+   "entretien annuel",
+   "contrôle étanchéité obligatoire",
+   "carnet d'entretien"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "frequence_vues": 4,
+  "deja": null,
+  "solutions_vues": [
+   "contrôle d'étanchéité annuel",
+   "frigo, chauffage et gaz par un professionnel"
+  ],
+  "confiance": "moyenne",
+  "vues_max": 165952,
+  "sources": [
+   "https://www.youtube.com/watch?v=sAwndnLC2To",
+   "https://www.youtube.com/watch?v=9HySNXcdcko",
+   "https://www.youtube.com/watch?v=oxvLfSefcuo",
+   "https://www.youtube.com/watch?v=eObV93fXvGM",
+   "https://www.wikicampers.fr/blog/controle-dhumidite-camping-car",
+   "https://blog.ypocamp.fr/entretien/frigo"
+  ]
+ }
+]
