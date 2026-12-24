@@ -1,0 +1,3569 @@
+[
+ {
+  "id": "branche-tombee-vehicule",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Une branche ou une pierre est tombée sur mon camping-car garé",
+  "mots": [
+   "arbre tombé",
+   "branche sur le toit",
+   "pierre tombée",
+   "tuile",
+   "garé sous un arbre",
+   "dégât pendant que j'étais garé",
+   "tempête",
+   "qui paie"
+  ],
+  "reponse": "Photographiez tout avant de bouger quoi que ce soit, puis déclarez à votre assurance sous 5 jours ouvrés. Elle paie si vous avez une garantie tempête ou tous risques. Le propriétaire de l'arbre (voisin, mairie, camping) ne paie que si l'arbre était mal entretenu.",
+  "verifier": [
+   {
+    "quoi": "Le danger",
+    "comment": "Regardez l'arbre et les fils au-dessus, sans monter sur le toit.",
+    "si": "Une autre branche menace ou un fil est touché : restez loin et appelez le 18 ou le 112."
+   },
+   {
+    "quoi": "Votre contrat",
+    "comment": "Cherchez « tempête », « événements climatiques » ou « tous risques ».",
+    "si": "Assurance au tiers simple : rien pour votre véhicule, sauf si un responsable est prouvé."
+   },
+   {
+    "quoi": "L'état de l'arbre",
+    "comment": "Photographiez la cassure : bois creux, pourri, branches déjà mortes.",
+    "si": "Ces photos servent à prouver un mauvais entretien."
+   },
+   {
+    "quoi": "Le toit et les baies",
+    "comment": "Regardez dedans, plafond et placards du haut.",
+    "si": "Goutte ou trace : l'eau entre, faites protéger tout de suite."
+   }
+  ],
+  "etapes": [
+   "Prenez des photos larges, puis de près, avec la date et le lieu.",
+   "Notez les témoins et gardez le bulletin météo du jour.",
+   "Prévenez le propriétaire de l'arbre par écrit : mairie, voisin, gérant du camping ou du parking.",
+   "Déclarez à votre assurance sous 5 jours ouvrés.",
+   "Faites poser une protection contre la pluie, sans réparation définitive avant l'expert.",
+   "Demandez un contrôle d'étanchéité du toit avec le devis."
+  ],
+  "solutions": [
+   {
+    "nom": "Bâche de protection pour camping-car",
+    "pour": "Toit ou baie abîmé, en attendant l'atelier",
+    "plus": "Arrête l'eau tout de suite",
+    "moins": "Ne se garde pas en roulant",
+    "budget": "Petit budget",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Expertise par l'assurance",
+    "pour": "Dégât important",
+    "plus": "Gratuite pour vous",
+    "moins": "Attendre l'expert avant de réparer",
+    "budget": "Franchise du contrat",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Atelier camping-car",
+    "pour": "Toit, lanterneau, panneau solaire, joints",
+    "plus": "Contrôle de l'étanchéité en même temps",
+    "moins": "Délai parfois long",
+    "budget": "Selon devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Déclaration : 5 jours ouvrés en général ; 30 jours après la parution de l'arrêté si l'état de catastrophe naturelle est reconnu (Groupama, Matmut)"
+  ],
+  "attention": "Une tempête vraiment exceptionnelle libère le propriétaire de l'arbre : c'est alors votre propre assurance qui compte.",
+  "astuce": "Vent fort annoncé ? Quittez l'emplacement sous les arbres, même si l'ombre est belle.",
+  "voir": [
+   "accident-sinistre",
+   "assureur-refuse-payer",
+   "infiltration-assurance",
+   "degats-chez-professionnel"
+  ],
+  "sources": [
+   {
+    "url": "https://leocare.eu/fr/blog/arbre-tombe-voiture-garee-qui-paie/",
+    "titre": "Arbre tombé sur une voiture garée : qui paie ?",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.groupama.fr/conseils/habitation/sinistre-chute-d-un-arbre-sur-une-maison-qui-prend-en-charge",
+    "titre": "Chute d'un arbre : qui prend en charge ?",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.matmut.fr/assurance/habitation/conseils/chute-arbre-quelles-consequences",
+    "titre": "Chute d'arbre : quelles conséquences ?",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "loueur-garde-caution",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Le loueur garde ma caution ou me facture des dégâts",
+  "mots": [
+   "caution non rendue",
+   "dépôt de garantie",
+   "location camping-car litige",
+   "rayure location",
+   "état des lieux",
+   "retenue abusive",
+   "franchise location",
+   "dégât déjà là au départ"
+  ],
+  "reponse": "Demandez par écrit la preuve du dégât et la facture ou le devis : le loueur doit justifier ce qu'il garde. S'il n'a rien noté au retour, c'est à lui de prouver que c'est vous. Sans accord : lettre recommandée, puis médiateur (gratuit).",
+  "verifier": [
+   {
+    "quoi": "L'état des lieux de départ",
+    "comment": "Relisez la feuille et vos photos du départ.",
+    "si": "Le défaut y est déjà : envoyez-les, la retenue doit tomber."
+   },
+   {
+    "quoi": "L'état des lieux de retour",
+    "comment": "A-t-il été fait avec vous, et signé ?",
+    "si": "Rien de noté au retour : au loueur de prouver."
+   },
+   {
+    "quoi": "La somme retenue",
+    "comment": "Comparez avec la franchise écrite au contrat.",
+    "si": "Plus que la franchise : demandez l'explication ligne par ligne."
+   },
+   {
+    "quoi": "Vos assurances",
+    "comment": "Regardez votre carte bancaire et l'option « rachat de franchise ».",
+    "si": "Elles peuvent rembourser la franchise."
+   }
+  ],
+  "etapes": [
+   "Écrivez au loueur : date, contrat, photos, somme réclamée, délai pour répondre.",
+   "Demandez le devis ou la facture de réparation.",
+   "Location par une plateforme : ouvrez aussi le litige dans votre espace client, avec les photos.",
+   "Pas de réponse : lettre recommandée avec avis de réception.",
+   "Toujours rien : saisissez le médiateur de la consommation indiqué dans le contrat.",
+   "En dernier : association de consommateurs, puis tribunal."
+  ],
+  "solutions": [
+   {
+    "nom": "Photos et film datés, au départ et au retour",
+    "pour": "Toutes les locations",
+    "plus": "La meilleure preuve, gratuite",
+    "moins": "10 minutes à prendre",
+    "budget": "Gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Rachat de franchise",
+    "pour": "Location courte, conducteur peu habitué",
+    "plus": "Réduit la somme à payer",
+    "moins": "Exclusions : toit, dessous, pneus, vitres",
+    "budget": "Selon loueur",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Médiateur de la consommation",
+    "pour": "Loueur professionnel qui refuse",
+    "plus": "Gratuit",
+    "moins": "Il faut avoir écrit avant",
+    "budget": "Gratuit",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Pas d'accord avec l'état des lieux de retour ? Ne le signez pas tel quel, ou écrivez votre désaccord dessus. Sans état des lieux au départ, le véhicule est supposé reçu en bon état.",
+  "astuce": "Au départ, filmez le toit, le dessous du pare-chocs, les vitres, les jantes et l'intérieur des placards.",
+  "voir": [
+   "louer-camping-car",
+   "loueur-ferme-apres-paiement",
+   "louer-pour-essayer"
+  ],
+  "sources": [
+   {
+    "url": "https://www.inc-conso.fr/content/location-de-voiture-aupres-dun-professionnel",
+    "titre": "Location de voiture auprès d'un professionnel (INC)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.quechoisir.org/conseils-location-de-voiture-que-faire-quand-ca-se-passe-mal-n57593",
+    "titre": "Location de voiture : que faire quand ça se passe mal",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "loueur-ferme-apres-paiement",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Le loueur a fermé alors que j'ai déjà payé mes vacances",
+  "mots": [
+   "location annulée",
+   "loueur en faillite",
+   "loueur en liquidation",
+   "agence fermée",
+   "argent perdu location",
+   "acompte location",
+   "plus de réponse du loueur"
+  ],
+  "reponse": "Contactez votre banque le jour même : selon la carte, un paiement peut parfois être contesté. Déclarez ensuite votre créance au mandataire judiciaire, dans les 2 mois. Soyez prêt à ne pas tout récupérer.",
+  "verifier": [
+   {
+    "quoi": "L'entreprise est-elle vraiment en faillite ?",
+    "comment": "Cherchez son nom sur bodacc.fr, le journal officiel des entreprises.",
+    "si": "Procédure ouverte : notez la date et le nom du mandataire."
+   },
+   {
+    "quoi": "Comment avez-vous payé ?",
+    "comment": "Carte, virement, plateforme, chèques-vacances.",
+    "si": "Carte ou plateforme : une contestation est parfois possible. Virement : presque jamais."
+   },
+   {
+    "quoi": "Vos assurances",
+    "comment": "Carte bancaire, assurance annulation, protection juridique.",
+    "si": "Cherchez « défaillance du prestataire »."
+   }
+  ],
+  "etapes": [
+   "Rassemblez contrat, preuve de paiement et messages.",
+   "Appelez la banque et demandez une contestation du paiement (« rétrofacturation »).",
+   "Réservation par une plateforme : demandez-lui le remboursement ou un autre véhicule.",
+   "Écrivez au mandataire en recommandé : somme due, preuves. Faites-le dans les 2 mois de la parution au Bodacc.",
+   "Ne versez rien de plus, même si on vous promet un remplacement."
+  ],
+  "solutions": [
+   {
+    "nom": "Contestation auprès de la banque",
+    "pour": "Paiement par carte",
+    "plus": "Rapide à demander",
+    "moins": "Pas garanti : dépend de la carte et de la banque",
+    "budget": "Gratuit ou option payante",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Déclaration de créance",
+    "pour": "Tous les cas",
+    "plus": "Vous garde une chance d'être payé",
+    "moins": "Souvent peu ou rien au bout",
+    "budget": "Prix du recommandé",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Assurance annulation qui cite la faillite du loueur",
+    "pour": "Prochaine location chère",
+    "plus": "Vous protège vraiment",
+    "moins": "À lire avant : ce n'est pas toujours prévu",
+    "budget": "Selon contrat",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Déclaration de créance : 2 mois après la parution du jugement au Bodacc (INC, Que Choisir)"
+  ],
+  "attention": "Méfiez-vous d'une personne qui vous appelle pour « débloquer » votre remboursement contre des frais : c'est une arnaque.",
+  "astuce": "La prochaine fois : payez par carte, un petit acompte, et le reste le plus tard possible.",
+  "voir": [
+   "loueur-garde-caution",
+   "vendeur-faillite",
+   "louer-camping-car"
+  ],
+  "sources": [
+   {
+    "url": "https://www.inc-conso.fr/node/15452",
+    "titre": "Entreprise en difficulté : quels recours ? (INC)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.quechoisir.org/faillite-des-entreprises-n24992/",
+    "titre": "Faillite des entreprises",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.adac.de/news/reise-ihre-rechte-bei-camper-pleite/",
+    "titre": "Vos droits quand un loueur de vans fait faillite",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "vendeur-faillite",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Mon concessionnaire fait faillite : mon acompte, mon véhicule, ma garantie ?",
+  "mots": [
+   "concession fermée",
+   "liquidation judiciaire",
+   "acompte perdu",
+   "camping-car pas livré",
+   "dépôt-vente faillite",
+   "vendeur disparu",
+   "garantie faillite"
+  ],
+  "reponse": "Ne versez plus rien, et déclarez votre créance au mandataire judiciaire dans les 2 mois. Votre garantie du fabricant continue : adressez-vous directement à la marque. Un crédit lié à l'achat ne se rembourse pas tant que le véhicule n'est pas livré.",
+  "verifier": [
+   {
+    "quoi": "La procédure",
+    "comment": "Cherchez l'entreprise sur bodacc.fr.",
+    "si": "Redressement : elle peut encore livrer. Liquidation : elle s'arrête."
+   },
+   {
+    "quoi": "Votre crédit",
+    "comment": "Lisez le contrat : l'achat du camping-car est-il écrit dessus ?",
+    "si": "Oui (crédit affecté) : rien à payer avant la livraison. Non (prêt personnel) : il faut rembourser quand même."
+   },
+   {
+    "quoi": "Votre véhicule est chez lui (atelier, dépôt-vente)",
+    "comment": "Retrouvez la feuille de dépôt et la carte grise.",
+    "si": "Demandez tout de suite sa restitution au mandataire, par écrit."
+   }
+  ],
+  "etapes": [
+   "Rassemblez bon de commande, preuves de paiement et courriers.",
+   "Envoyez la déclaration de créance en recommandé avec avis de réception.",
+   "Demandez au mandataire si votre commande sera livrée : il a un mois pour répondre.",
+   "Prévenez la banque si vous avez un crédit.",
+   "Écrivez au constructeur : numéro de série, date d'achat, panne en cours.",
+   "Demandez-lui quel autre atelier peut suivre la garantie."
+  ],
+  "solutions": [
+   {
+    "nom": "Déclaration de créance",
+    "pour": "Acompte versé, travaux payés",
+    "plus": "Obligatoire pour espérer un remboursement",
+    "moins": "Les clients passent après l'État et les salariés",
+    "budget": "Prix du recommandé",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Protection juridique",
+    "pour": "Grosse somme en jeu",
+    "plus": "Un juriste vous aide",
+    "moins": "À vérifier dans vos contrats auto ou maison",
+    "budget": "Souvent déjà payée",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Avocat",
+    "pour": "Véhicule bloqué ou créance refusée",
+    "plus": "Suit la procédure",
+    "moins": "Coût",
+    "budget": "Selon dossier",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Déclaration de créance : 2 mois après la parution au Bodacc",
+   "Réponse du mandataire sur la suite du contrat : 1 mois"
+  ],
+  "attention": "Passé 2 mois, votre demande peut être refusée. N'attendez pas une lettre : elle n'arrive pas toujours.",
+  "astuce": "Avant d'acheter : petit acompte, payé par carte, et le solde seulement contre le véhicule, les clés et les papiers.",
+  "voir": [
+   "payer-occasion-securise",
+   "garantie-conformite",
+   "neuf-plein-de-defauts",
+   "loueur-ferme-apres-paiement"
+  ],
+  "sources": [
+   {
+    "url": "https://www.inc-conso.fr/node/15452",
+    "titre": "Entreprise en difficulté : quels recours ? (INC)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.quechoisir.org/faillite-des-entreprises-n24992/",
+    "titre": "Faillite des entreprises",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.quechoisir.org/conseils-faillite-d-entreprise-comment-annuler-le-paiement-n45424/",
+    "titre": "Faillite d'entreprise : comment annuler le paiement",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "boutique-en-ligne-pas-livre",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "J'ai commandé un accessoire en ligne et il n'arrive pas",
+  "mots": [
+   "colis pas reçu",
+   "site internet ne livre pas",
+   "commande jamais arrivée",
+   "remboursement commande",
+   "colis perdu",
+   "site arnaque accessoires",
+   "marqué livré mais pas reçu",
+   "retour refusé",
+   "droit de rétractation"
+  ],
+  "reponse": "Le vendeur est responsable jusqu'à ce que vous ayez le colis en main. Sans date annoncée, il a 30 jours. Ensuite, donnez-lui par écrit un dernier délai, puis annulez : il doit vous rembourser tout sous 14 jours.",
+  "verifier": [
+   {
+    "quoi": "La date promise",
+    "comment": "Relisez le courriel de commande.",
+    "si": "Pas de date : comptez 30 jours après la commande."
+   },
+   {
+    "quoi": "Le suivi du colis",
+    "comment": "Regardez le site du transporteur, vos voisins, le point relais.",
+    "si": "« Livré » mais pas reçu : écrivez au vendeur, pas au transporteur."
+   },
+   {
+    "quoi": "Vous voulez rendre l'article",
+    "comment": "Reçu depuis moins de 14 jours ?",
+    "si": "Oui : vous pouvez changer d'avis sans donner de raison. Écrivez-le au vendeur."
+   },
+   {
+    "quoi": "Le site",
+    "comment": "Cherchez l'adresse, le numéro d'entreprise et des avis récents.",
+    "si": "Rien de tout cela, prix très bas : pensez à une arnaque."
+   }
+  ],
+  "etapes": [
+   "Écrivez au service client et gardez une copie.",
+   "Retard : lettre recommandée ou courriel qui fixe un dernier délai raisonnable.",
+   "Toujours rien : annulez par écrit et demandez le remboursement total.",
+   "Pas de réponse : médiateur indiqué dans les conditions de vente du site.",
+   "Site fantôme : contactez la banque, portez plainte et signalez sur signal.conso.gouv.fr."
+  ],
+  "solutions": [
+   {
+    "nom": "Lettre recommandée",
+    "pour": "Vendeur qui tarde",
+    "plus": "Date certaine, elle fait souvent bouger",
+    "moins": "Quelques jours d'attente",
+    "budget": "Quelques euros",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Contestation du paiement par la banque",
+    "pour": "Vendeur muet, payé par carte",
+    "plus": "Peut rendre l'argent",
+    "moins": "Pas toujours inclus dans la carte",
+    "budget": "Selon la banque",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Magasin d'accessoires de camping-car",
+    "pour": "Besoin avant le départ",
+    "plus": "Vous repartez avec la pièce et un conseil",
+    "moins": "Prix parfois plus haut",
+    "budget": "Selon produit",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Livraison : 30 jours au plus sans date annoncée",
+   "Remboursement après annulation : 14 jours, puis somme augmentée",
+   "Droit de changer d'avis (achat à distance) : 14 jours"
+  ],
+  "attention": "Le colis arrive abîmé ? Notez-le sur le bon et écrivez au vendeur tout de suite, photos à l'appui.",
+  "astuce": "Partez en voyage avec une marge : ne commandez pas une pièce indispensable à moins d'un mois du départ.",
+  "voir": [
+   "arnaque-achat",
+   "garantie-conformite",
+   "courrier-voyage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.justice.fr/fiche/achat-distance-livraison-bien-execution-prestation",
+    "titre": "Achat à distance : livraison du bien (Service Public)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.justice.fr/fiche/achat-distance-e-commerce-demarches-recours-cas-litige",
+    "titre": "Achat à distance : recours en cas de litige (Service Public)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "ct-perime-en-voyage",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Mon contrôle technique tombe pendant que je suis en voyage",
+  "mots": [
+   "contrôle technique périmé",
+   "ct expiré à l'étranger",
+   "contrôle dépassé",
+   "date de contrôle dépassée",
+   "voyage long contrôle technique",
+   "rouler sans contrôle technique"
+  ],
+  "reponse": "Avancez-le : vous pouvez passer le contrôle avant la date, même plusieurs mois avant, et partir tranquille. Il n'existe pas de délai de grâce : une fois la date passée, l'amende est de 135 €, même avec un rendez-vous pris.",
+  "verifier": [
+   {
+    "quoi": "La date limite",
+    "comment": "Regardez le dernier procès-verbal ou le timbre sur la carte grise.",
+    "si": "Elle tombe pendant le voyage : prenez rendez-vous avant de partir."
+   },
+   {
+    "quoi": "Vous êtes déjà parti",
+    "comment": "Pouvez-vous rentrer ou passer par un centre français agréé avant la date ?",
+    "si": "Sinon, appelez votre assureur et demandez une réponse écrite."
+   },
+   {
+    "quoi": "Contre-visite en attente",
+    "comment": "Regardez le délai sur la feuille.",
+    "si": "Vous avez 2 mois pour la faire."
+   }
+  ],
+  "etapes": [
+   "Prenez rendez-vous un à deux mois avant le départ, pour avoir le temps de réparer.",
+   "Demandez un centre qui accepte la hauteur et le poids du véhicule.",
+   "Gardez le procès-verbal dans le véhicule, avec une photo sur le téléphone.",
+   "Date dépassée au retour : prenez rendez-vous dans la ville d'arrivée et roulez le moins possible."
+  ],
+  "solutions": [
+   {
+    "nom": "Contrôle avancé",
+    "pour": "Voyage de plusieurs mois",
+    "plus": "Aucun souci en route",
+    "moins": "La prochaine date avance aussi",
+    "budget": "Prix d'un contrôle normal",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Visite de préparation au garage",
+    "pour": "Véhicule de plus de 6 ans",
+    "plus": "Évite la contre-visite avant le départ",
+    "moins": "Un rendez-vous de plus",
+    "budget": "Selon garage",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Amende : 135 € (90 € payée vite, 375 € en retard) ; pas de point retiré (Service-Public.fr)",
+   "La carte grise peut être gardée par la police, avec 7 jours pour faire le contrôle"
+  ],
+  "attention": "L'assurance reste valable pour les dégâts causés aux autres. Mais elle peut refuser de payer les vôtres si un défaut non vu au contrôle a causé l'accident.",
+  "astuce": "Un contrôle passé dans un autre pays ne remplace pas à coup sûr le contrôle français : posez la question avant de compter dessus.",
+  "voir": [
+   "controle-technique",
+   "ct-preparer-la-veille",
+   "grand-voyage-preparer",
+   "papiers-voyage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33354",
+    "titre": "Défaut de contrôle technique : quelles sanctions ? (Service Public)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.maif.fr/vehicule-mobilite/guide-assurance-auto/rouler-sans-controle-technique",
+    "titre": "Rouler sans contrôle technique (MAIF)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.groupama.fr/assurance-auto/conseils/rouler-sans-controle-technique",
+    "titre": "Rouler sans contrôle technique (Groupama)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "payer-occasion-securise",
+  "theme": "admin",
+  "type": "savoir-faire",
+  "titre": "Comment payer (ou être payé) sans se faire avoir pour une occasion ?",
+  "mots": [
+   "chèque de banque",
+   "virement instantané",
+   "paiement camping-car occasion",
+   "faux chèque",
+   "vendre en sécurité",
+   "acompte particulier",
+   "espèces",
+   "séquestre"
+  ],
+  "reponse": "Le plus sûr aujourd'hui : le virement instantané, fait sur place, au moment où les clés et les papiers changent de main. Sinon, un chèque de banque vérifié par téléphone avec la banque. Jamais de chèque ordinaire, jamais d'argent avant d'avoir vu le véhicule.",
+  "verifier": [
+   {
+    "quoi": "Le véhicule et le vendeur",
+    "comment": "Le nom sur la pièce d'identité est-il celui de la carte grise ?",
+    "si": "Non : pas de paiement."
+   },
+   {
+    "quoi": "Le compte qui reçoit",
+    "comment": "Le nom affiché par votre banque est-il celui du vendeur ?",
+    "si": "Différent : arrêtez tout."
+   },
+   {
+    "quoi": "Votre plafond",
+    "comment": "Demandez à la banque, quelques jours avant, de relever la limite.",
+    "si": "Sinon le virement sera bloqué le jour J."
+   },
+   {
+    "quoi": "Le chèque de banque",
+    "comment": "Cherchez vous-même le numéro de l'agence, jamais celui du chèque.",
+    "si": "Banque fermée ou injoignable : repoussez la vente."
+   }
+  ],
+  "etapes": [
+   "Prenez rendez-vous un jour où les banques sont ouvertes, pas le dimanche ni un jour férié.",
+   "Contrôlez véhicule, papiers et contrôle technique avant de parler d'argent.",
+   "Signez la déclaration de cession à deux.",
+   "Faites le virement instantané devant l'autre personne.",
+   "Vendeur : ouvrez votre propre application et regardez que l'argent est bien là. Un message ou une capture d'écran ne prouve rien.",
+   "Donnez les clés et les papiers seulement à ce moment."
+  ],
+  "solutions": [
+   {
+    "nom": "Virement instantané",
+    "pour": "Acheteur et vendeur avec une application bancaire",
+    "plus": "Quelques secondes, impossible à annuler",
+    "moins": "Plafond à relever avant",
+    "budget": "Pas plus cher qu'un virement normal",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Chèque de banque",
+    "pour": "Banque sans virement instantané",
+    "plus": "L'argent est mis de côté par la banque",
+    "moins": "Il existe des faux : appeler la banque",
+    "budget": "Petits frais",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Vente par un professionnel (dépôt-vente, mandat)",
+    "pour": "Vous ne voulez pas gérer",
+    "plus": "Il encaisse et fait les papiers",
+    "moins": "Prend une commission",
+    "budget": "Commission",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Virement instantané : 10 secondes au plus, au même prix qu'un virement classique depuis janvier 2025"
+  ],
+  "attention": "Virement classique : « parti » ne veut pas dire « arrivé », et il peut revenir en arrière. Attendez de voir l'argent sur le compte.",
+  "astuce": "Un vendeur pressé, un acheteur qui ne veut pas voir le véhicule, un transporteur qui vient le chercher : trois signes d'arnaque.",
+  "voir": [
+   "arnaque-achat",
+   "arnaque-vente",
+   "papiers-achat",
+   "vendre-camping-car"
+  ],
+  "sources": [
+   {
+    "url": "https://www.inc-conso.fr/content/vendre-ou-acheter-un-vehicule-doccasion-conseils-pour-securiser-la-transaction",
+    "titre": "Vendre ou acheter d'occasion : sécuriser la transaction (INC)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.maif.fr/vehicule-mobilite/guide-achat-voiture/securiser-paiement",
+    "titre": "Sécuriser le paiement (MAIF)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.moneyvox.fr/banque/actualites/101061/je-vends-ma-voiture-est-ce-risque-etre-paye-par-virement-instantane",
+    "titre": "Être payé par virement instantané : est-ce risqué ?",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "neuf-plein-de-defauts",
+  "theme": "admin",
+  "type": "panne",
+  "titre": "Mon camping-car neuf est plein de défauts et on se renvoie la balle",
+  "mots": [
+   "défauts véhicule neuf",
+   "toujours à l'atelier",
+   "sav ne répond pas",
+   "garantie refusée",
+   "concessionnaire constructeur",
+   "maladies de jeunesse",
+   "liste de défauts",
+   "déçu camping-car neuf"
+  ],
+  "reponse": "C'est fréquent, et ça se règle surtout par écrit. Votre interlocuteur est le vendeur : c'est lui qui doit la garantie légale de 2 ans, même s'il vous renvoie vers la marque. Envoyez-lui une liste datée avec photos, et demandez un délai de réparation.",
+  "verifier": [
+   {
+    "quoi": "Quelle partie est en panne ?",
+    "comment": "Porteur (moteur, freins), cellule (meubles, joints), ou un appareil (chauffage, frigo).",
+    "si": "Porteur : réseau de la marque du volant. Cellule et appareils : le vendeur."
+   },
+   {
+    "quoi": "Est-ce urgent ?",
+    "comment": "Eau qui entre, gaz, freins, électricité.",
+    "si": "Oui : arrêtez d'utiliser, écrivez le jour même. Non : regroupez dans la liste."
+   },
+   {
+    "quoi": "La date de livraison",
+    "comment": "Regardez le bon de livraison.",
+    "si": "Moins de 2 ans : le défaut est supposé présent dès l'achat."
+   }
+  ],
+  "etapes": [
+   "Faites une liste numérotée : défaut, date, photo, où.",
+   "Envoyez-la au vendeur par courriel, puis en recommandé s'il ne répond pas.",
+   "Demandez une date de rendez-vous et une date de fin.",
+   "À chaque passage, exigez une feuille avec les travaux demandés et faits.",
+   "Mettez le constructeur en copie : cela évite le « c'est pas moi ».",
+   "Pas réparé au bout de 30 jours, ou panne qui revient : vous pouvez demander une baisse de prix ou le remboursement.",
+   "Refus : médiateur, puis conciliateur ou tribunal, avec la protection juridique."
+  ],
+  "solutions": [
+   {
+    "nom": "Dossier écrit et photos",
+    "pour": "Tous les cas",
+    "plus": "Gratuit, il fait tout avancer",
+    "moins": "Un peu de temps",
+    "budget": "Gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Rendez-vous de fin de saison",
+    "pour": "Petits défauts non urgents",
+    "plus": "Tout est fait en une fois, hors vacances",
+    "moins": "Attendre l'automne",
+    "budget": "Gratuit sous garantie",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Expert automobile indépendant",
+    "pour": "Gros défaut contesté",
+    "plus": "Un avis qui compte devant un juge",
+    "moins": "À payer d'avance",
+    "budget": "Devis à demander",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Garantie légale de conformité : 2 ans, due par le vendeur",
+   "64 % des lecteurs d'une revue allemande ont eu un problème dans l'année ; les meubles sont le premier souci des véhicules de moins de 4 ans (promobil, 2025)"
+  ],
+  "attention": "Ne laissez pas traîner jusqu'à la fin de la garantie : un défaut signalé par oral ne compte pas.",
+  "astuce": "Faites un premier week-end près du concessionnaire dans le mois qui suit la livraison, et servez-vous de tout.",
+  "voir": [
+   "garantie-conformite",
+   "reparation-qui-traine",
+   "garantie-commerciale",
+   "vendeur-faillite"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/neu-gekauft-schon-defekt-die-haeufigsten-probleme-junger-wohnmobile/",
+    "titre": "Neuf et déjà en panne : les problèmes les plus fréquents",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.justice.fr/fiche/garantie-legale-conformite",
+    "titre": "Garantie légale de conformité (Service Public)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "baisser-ptac",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Puis-je baisser le PTAC de mon camping-car à 3 500 kg ?",
+  "mots": [
+   "changer le ptac",
+   "réduire le ptac",
+   "déclasser 3500",
+   "repasser au permis b",
+   "plus de 3,5 tonnes",
+   "retarage",
+   "poids lourd en léger"
+  ],
+  "reponse": "Oui, souvent, surtout si le constructeur a prévu les deux poids pour votre modèle. Mais votre charge utile baisse d'autant : pesez d'abord le véhicule plein. S'il dépasse 3 500 kg, l'opération ne sert à rien.",
+  "verifier": [
+   {
+    "quoi": "Le poids réel",
+    "comment": "Pesez-le chargé pour partir, avec les passagers.",
+    "si": "Plus de 3 500 kg : gardez le PTAC actuel ou allégez beaucoup."
+   },
+   {
+    "quoi": "Ce que le constructeur prévoit",
+    "comment": "Demandez à votre concession si le modèle existe aussi en 3 500 kg.",
+    "si": "Oui : c'est surtout du papier. Non : dossier technique plus long."
+   },
+   {
+    "quoi": "Votre permis",
+    "comment": "Regardez la catégorie sur votre permis.",
+    "si": "B : 3 500 kg au plus aujourd'hui, sauf ancien permis (voir la fiche permis)."
+   }
+  ],
+  "etapes": [
+   "Demandez à la marque de la cellule ou du porteur une attestation pour le nouveau PTAC.",
+   "Faites poser la nouvelle plaque de poids par l'atelier.",
+   "Selon le dossier, passez par la DREAL (service de l'État qui valide les véhicules).",
+   "Demandez la nouvelle carte grise en ligne, dans le mois.",
+   "Prévenez l'assurance."
+  ],
+  "solutions": [
+   {
+    "nom": "Alléger sans rien changer",
+    "pour": "Vous dépassez de peu",
+    "plus": "Gratuit, garde la charge utile",
+    "moins": "Il faut trier",
+    "budget": "Gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Passage au PTAC du constructeur",
+    "pour": "Modèle prévu en deux poids",
+    "plus": "Vitesses, péages et permis d'un véhicule léger",
+    "moins": "Très peu de charge utile",
+    "budget": "Devis à demander",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Permis C1 ou formation",
+    "pour": "Véhicule vraiment lourd",
+    "plus": "Vous roulez en règle avec tout votre matériel",
+    "moins": "Temps et coût",
+    "budget": "Selon auto-école",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Carte grise à refaire : 1 mois après la modification (Service-Public.fr)"
+  ],
+  "attention": "Un véhicule à 3 500 kg sur le papier mais à 3 700 kg sur la balance est en surcharge : amende, et souci avec l'assurance en cas d'accident.",
+  "astuce": "D'après la profession, un véhicule prévu dès l'origine en plusieurs PTAC peut changer autant de fois que nécessaire : utile avant une vente.",
+  "voir": [
+   "augmenter-ptac",
+   "peser-camping-car",
+   "permis-425",
+   "alleger-camping-car",
+   "plus-35t-europe"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/reglementation/23220-changement-de-ptac-autorise/",
+    "titre": "Changement de PTAC autorisé",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.eplaque.fr/carte-grise/ptac-carte-grise",
+    "titre": "PTAC et carte grise",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1478",
+    "titre": "Véhicule modifié et carte grise (Service Public)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "rappels-ducato-jumper-boxer-movano",
+  "theme": "porteur",
+  "type": "panne",
+  "titre": "Rappels Ducato, Jumper, Boxer, Movano : suis-je concerné ?",
+  "mots": [
+   "rappel ducato",
+   "rappel boxer",
+   "rappel jumper",
+   "rappel movano",
+   "odeur de gazole",
+   "fuite de gasoil",
+   "risque d'incendie",
+   "siège pivotant rappel",
+   "direction assistée ducato 2023"
+  ],
+  "reponse": "Donnez le numéro du véhicule (case E de la carte grise) à un concessionnaire de la marque : lui seul peut répondre, et la réparation est gratuite. Trois rappels récents touchent le gazole ou les sièges. Odeur de gazole ou flaque : ne roulez plus avant d'avoir appelé.",
+  "verifier": [
+   {
+    "quoi": "Fourgon 2.2 diesel de décembre 2025 à août 2026",
+    "comment": "Avis d'octobre 2026 : pièce du circuit de gazole mal serrée.",
+    "si": "Concernés : Boxer 02/12/2025 au 17/08/2026, Jumper 02/12/2025 au 31/07/2026, Movano 03/02 au 29/07/2026, Ducato 14 au 31/07/2026."
+   },
+   {
+    "quoi": "Fourgon fabriqué fin 2024 ou en 2025",
+    "comment": "Avis de janvier 2026 : tuyau de retour de gazole.",
+    "si": "Concernés : Movano 06/11/2024 au 23/07/2025, Jumper 07/01 au 22/07/2025, Boxer 04/02 au 21/07/2025, Ducato 19/03 au 04/07/2025, Toyota Proace Max 01/10/2024 au 19/06/2025."
+   },
+   {
+    "quoi": "Ducato camping-car avec sièges cabine pivotants",
+    "comment": "Avis de février 2026 : vis de la plaque pivotante abîmées.",
+    "si": "Concerné : fabriqué entre le 23/11/2020 et le 18/11/2025, avec les sièges « Captain Chair »."
+   },
+   {
+    "quoi": "Modèle 2023",
+    "comment": "Rappel annoncé en Allemagne : tuyau de direction assistée.",
+    "si": "Direction qui durcit ou fuite d'huile : arrêtez-vous et appelez."
+   }
+  ],
+  "etapes": [
+   "Notez le numéro à 17 caractères de la case E.",
+   "Tapez-le sur le site de la marque du volant, page « rappels ».",
+   "Concerné : prenez rendez-vous dans son réseau, en donnant la hauteur du véhicule.",
+   "Demandez une feuille qui prouve la réparation.",
+   "Refaites la recherche deux fois par an : la liste change."
+  ],
+  "solutions": [
+   {
+    "nom": "Vérification par le numéro du véhicule",
+    "pour": "Tous",
+    "plus": "Gratuit, réponse en quelques minutes",
+    "moins": "Le site peut être en retard : appelez aussi",
+    "budget": "Gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Réparation du rappel",
+    "pour": "Véhicule concerné",
+    "plus": "Gratuite, même sans garantie et même acheté d'occasion",
+    "moins": "Tous les ateliers n'ont pas la place pour un camping-car",
+    "budget": "Gratuit",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Les dates donnent une idée : dans une même période, tous les véhicules ne sont pas touchés"
+  ],
+  "attention": "Odeur de gazole, flaque ou fumée : garez-vous, moteur coupé, tout le monde dehors, loin du véhicule. Feu : 18 ou 112.",
+  "astuce": "Acheté d'occasion ? Le courrier du rappel est peut-être parti chez l'ancien propriétaire. Vérifiez vous-même.",
+  "voir": [
+   "ct-rappel-constructeur",
+   "rappels-vivaro-proace-scudo",
+   "rappels-sprinter",
+   "rappels-transit"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/fiabilite-quatre-porteurs-stellantis-au-rappel-pour-des-risques-dincendie/",
+    "titre": "Quatre porteurs Stellantis au rappel pour des risques d'incendie",
+    "langue": "fr"
+   },
+   {
+    "url": "https://lautomobiliste.fr/01/11/2026/rappel-jumper-boxer-ducato-fuite-gazole-incendie-novembre-2026/",
+    "titre": "Rappel Jumper, Boxer, Ducato : fuite de gazole",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/rappels%202026v260707.pdf",
+    "titre": "Liste des rappels de véhicules 2026 (ministère de l'Écologie)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/rueckruf-stellantis-lenkprobleme-weiten-sich-aus/",
+    "titre": "Rappel Stellantis : problèmes de direction",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "rappels-sprinter",
+  "theme": "porteur",
+  "type": "panne",
+  "titre": "Rappels Mercedes Sprinter : suis-je concerné ?",
+  "mots": [
+   "rappel sprinter",
+   "airbag sprinter",
+   "takata sprinter",
+   "fusible ventilation sprinter",
+   "risque d'incendie sprinter",
+   "ncv3",
+   "vs30"
+  ],
+  "reponse": "Deux grands rappels à connaître : les airbags avant (véhicules de 2005 à 2017) et le fusible de la ventilation de cabine (mars 2017 à novembre 2020). Donnez le numéro de la case E à un atelier Mercedes : la réparation est gratuite.",
+  "verifier": [
+   {
+    "quoi": "Sprinter de 2005 à 2017",
+    "comment": "Demandez si les airbags conducteur et passager ont été changés.",
+    "si": "Non : prenez rendez-vous vite, des morceaux de métal peuvent être projetés en cas de choc."
+   },
+   {
+    "quoi": "Sprinter de mars 2017 à novembre 2020",
+    "comment": "Demandez si le fusible de ventilation et son câble ont été changés.",
+    "si": "Non : risque de surchauffe et d'incendie, à faire rapidement."
+   },
+   {
+    "quoi": "Achat d'occasion",
+    "comment": "Demandez la preuve des rappels au vendeur.",
+    "si": "Pas de preuve : l'atelier Mercedes peut le lire avec le numéro."
+   }
+  ],
+  "etapes": [
+   "Notez le numéro à 17 caractères de la case E.",
+   "Appelez un atelier Mercedes utilitaires, ou utilisez la page « rappels » de la marque.",
+   "Prenez rendez-vous en donnant la hauteur et la longueur.",
+   "Gardez la feuille de réparation pour le contrôle technique et la revente."
+  ],
+  "solutions": [
+   {
+    "nom": "Vérification par le numéro du véhicule",
+    "pour": "Tous les Sprinter",
+    "plus": "Gratuit",
+    "moins": "Quelques minutes",
+    "budget": "Gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Réparation du rappel",
+    "pour": "Véhicule concerné",
+    "plus": "Gratuite, une à deux heures pour le fusible",
+    "moins": "Délai de rendez-vous",
+    "budget": "Gratuit",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Airbags : 198 139 véhicules dans le monde, fabriqués de 2005 à 2017",
+   "Fusible de ventilation : 315 246 véhicules, fabriqués de mars 2017 à novembre 2020"
+  ],
+  "attention": "Odeur de brûlé quand la ventilation de cabine tourne : coupez-la, garez-vous et appelez la marque.",
+  "astuce": "Un camping-car roule peu : beaucoup de rappels n'ont jamais été faits, même dix ans après.",
+  "voir": [
+   "ct-rappel-constructeur",
+   "rappels-ducato-jumper-boxer-movano",
+   "verifier-occasion"
+  ],
+  "sources": [
+   {
+    "url": "https://www.autoservicepraxis.de/rueckrufe/artikel/mercedes-rueckrufe-brandgefahr-und-airbagprobleme-beim-sprinter-3355275",
+    "titre": "Rappels Mercedes : risque d'incendie et airbags du Sprinter",
+    "langue": "de"
+   },
+   {
+    "url": "https://mbpassion.de/2023/03/rueckruf-brandgefahr-fuer-ueber-315-000-sprinter-modelle/",
+    "titre": "Rappel de plus de 315 000 Sprinter",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "rappels-transit",
+  "theme": "porteur",
+  "type": "panne",
+  "titre": "Rappels Ford Transit et Transit Custom : suis-je concerné ?",
+  "mots": [
+   "rappel transit",
+   "rappel transit custom",
+   "transit boîte automatique incendie",
+   "banquette transit custom",
+   "batterie transit odeur œuf pourri",
+   "hayon transit qui tombe",
+   "rappel nugget"
+  ],
+  "reponse": "Plusieurs rappels Ford datent de 2026 : câblage, batterie, banquette, hayon. Tapez le numéro de la case E de la carte grise sur la page « rappels » de Ford : la réponse est immédiate et la réparation gratuite.",
+  "verifier": [
+   {
+    "quoi": "Transit à boîte automatique 10 rapports",
+    "comment": "Fabriqué entre le 10/05/2024 et le 11/10/2025 ?",
+    "si": "Un faisceau peut frotter et faire un court-circuit : risque d'incendie."
+   },
+   {
+    "quoi": "Transit ou Transit Custom avec batterie AGM",
+    "comment": "Fabriqué entre le 04/08/2021 et le 08/12/2025 ? Odeur d'œuf pourri, sifflement ou siège chaud ?",
+    "si": "Aérez, sortez, ne rechargez pas la batterie et appelez Ford."
+   },
+   {
+    "quoi": "Transit Custom double cabine",
+    "comment": "Fabriqué entre le 08/07 et le 08/09/2025 ?",
+    "si": "Soudure de banquette à contrôler : n'y asseyez personne avant la réponse."
+   },
+   {
+    "quoi": "Transit Custom, Tourneo Custom, Courier avec hayon",
+    "comment": "Fabriqué entre le 16/07 et le 11/09/2026 ?",
+    "si": "Le hayon peut retomber d'un coup : ne restez pas dessous."
+   }
+  ],
+  "etapes": [
+   "Notez le numéro à 17 caractères de la case E.",
+   "Tapez-le sur la page « rappels » de Ford France.",
+   "Concerné : appelez un concessionnaire et demandez s'il faut arrêter de rouler.",
+   "Gardez la preuve de la réparation."
+  ],
+  "solutions": [
+   {
+    "nom": "Vérification par le numéro du véhicule",
+    "pour": "Tous les Transit",
+    "plus": "Gratuit, immédiat",
+    "moins": "Seul le numéro compte, pas le modèle",
+    "budget": "Gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Réparation du rappel",
+    "pour": "Véhicule concerné",
+    "plus": "Gratuite",
+    "moins": "Hauteur du véhicule à annoncer",
+    "budget": "Gratuit",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Odeur d'œuf pourri dans la cabine : ce gaz est toxique. Sortez, laissez les portes ouvertes et ne revenez pas avant que l'odeur ait disparu.",
+  "astuce": "Un aménagement posé par un artisan n'enlève pas le droit au rappel du véhicule de base.",
+  "voir": [
+   "ct-rappel-constructeur",
+   "rappels-vivaro-proace-scudo",
+   "rappels-ducato-jumper-boxer-movano"
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/rappels%202026v260707.pdf",
+    "titre": "Liste des rappels de véhicules 2026 (ministère de l'Écologie)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://lautomobiliste.fr/19/12/2026/ford-tourneo-transit-rappel-26s72-hayon-verins-france/",
+    "titre": "Ford rappelle quatre modèles Tourneo et Transit",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "rappels-vivaro-proace-scudo",
+  "theme": "porteur",
+  "type": "panne",
+  "titre": "Rappels Vivaro, Expert, Jumpy, Scudo, Proace, Zafira : suis-je concerné ?",
+  "mots": [
+   "rappel vivaro",
+   "rappel proace",
+   "rappel scudo",
+   "rappel expert",
+   "rappel jumpy",
+   "rappel zafira life",
+   "rappel spacetourer",
+   "rappel traveller",
+   "fuite gazole van",
+   "van qui cale"
+  ],
+  "reponse": "Ces petits vans sont le même véhicule sous plusieurs marques, et ils ont eu trois rappels en 2026 : fuite de gazole, câble de batterie, poulie de pompe à eau. Vérifiez avec le numéro de la case E auprès de la marque. Réparation gratuite.",
+  "verifier": [
+   {
+    "quoi": "Diesel 1.5 fabriqué de fin juillet à début octobre 2025",
+    "comment": "Avis de janvier 2026 : fuite possible sur la rampe d'injection.",
+    "si": "Odeur de gazole : arrêtez le moteur, ne roulez plus."
+   },
+   {
+    "quoi": "Van fabriqué entre le 06/06/2025 et le 22/01/2026 (Scudo : dès le 15/10/2025)",
+    "comment": "Avis de mai 2026 : câble de batterie qui peut toucher le démarreur.",
+    "si": "Fumée sous le capot : tout le monde dehors, appelez le 18."
+   },
+   {
+    "quoi": "Diesel 1.5 fabriqué d'octobre 2025 à début mars 2026",
+    "comment": "Avis de mars et mai 2026 : poulie de pompe à eau.",
+    "si": "Perte de puissance : garez-vous, le moteur peut s'arrêter."
+   }
+  ],
+  "etapes": [
+   "Notez le numéro à 17 caractères de la case E.",
+   "Vérifiez sur le site de la marque écrite sur le volant.",
+   "Concerné : demandez au téléphone si vous pouvez rouler jusqu'à l'atelier.",
+   "Sinon, demandez un remorquage à la marque.",
+   "Gardez la feuille de réparation."
+  ],
+  "solutions": [
+   {
+    "nom": "Vérification par le numéro du véhicule",
+    "pour": "Tous ces vans",
+    "plus": "Gratuit",
+    "moins": "À refaire de temps en temps",
+    "budget": "Gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Réparation du rappel",
+    "pour": "Véhicule concerné",
+    "plus": "Gratuite",
+    "moins": "Délai de rendez-vous",
+    "budget": "Gratuit",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Les dates varient un peu selon la marque : seul le numéro du véhicule fait foi"
+  ],
+  "attention": "Odeur de gazole ou fumée : on sort d'abord, on cherche ensuite.",
+  "astuce": "Votre van aménagé porte un nom de carrossier ? Regardez le volant : c'est cette marque qui fait le rappel.",
+  "voir": [
+   "ct-rappel-constructeur",
+   "rappels-ducato-jumper-boxer-movano",
+   "rappels-transit"
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/rappels%202026v260707.pdf",
+    "titre": "Liste des rappels de véhicules 2026 (ministère de l'Écologie)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "rappel-toit-relevable",
+  "theme": "exterieur",
+  "type": "panne",
+  "titre": "Le becquet avant de mon toit relevable bouge ou se décolle",
+  "mots": [
+   "spoiler toit relevable",
+   "déflecteur de toit",
+   "becquet fourgon",
+   "rappel toit relevable",
+   "pièce du toit qui se décolle",
+   "toit relevable font vendôme randger"
+  ],
+  "reponse": "Ne prenez pas la route : la pièce peut s'envoler. Un rappel de janvier 2026 concerne justement ce collage sur plusieurs marques de fourgons à toit relevable. Appelez votre concession : la réparation est gratuite si vous êtes concerné.",
+  "verifier": [
+   {
+    "quoi": "La pièce bouge-t-elle ?",
+    "comment": "Véhicule arrêté, sur un escabeau stable, poussez doucement le becquet à la main.",
+    "si": "Elle bouge ou un bord se soulève : le véhicule reste garé."
+   },
+   {
+    "quoi": "Votre marque",
+    "comment": "Font Vendôme, Randger, Karmann, Benimar, Challenger, Chausson, Eura-Mobil, CI, Roller Team, Elnagh, McLouis.",
+    "si": "Dans la liste et toit relevable : appelez même si rien ne bouge."
+   },
+   {
+    "quoi": "Un bruit nouveau en roulant",
+    "comment": "Sifflement ou claquement au-dessus du pare-brise.",
+    "si": "Arrêtez-vous dès que possible et regardez."
+   }
+  ],
+  "etapes": [
+   "Photographiez la pièce et le bord décollé.",
+   "Appelez la concession avec le numéro du véhicule et la date d'achat.",
+   "Demandez une réponse écrite : concerné ou non.",
+   "Faites recoller et contrôler l'étanchéité en atelier."
+  ],
+  "solutions": [
+   {
+    "nom": "Réparation du rappel",
+    "pour": "Marque et modèle concernés",
+    "plus": "Gratuite",
+    "moins": "Attendre le rendez-vous",
+    "budget": "Gratuit",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Collage professionnel",
+    "pour": "Véhicule non concerné",
+    "plus": "Colle et temps de séchage maîtrisés",
+    "moins": "À payer",
+    "budget": "Devis à demander",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Avis européen SR/00267/26, publié en janvier 2026"
+  ],
+  "attention": "Pas de sangle ni de collage maison pour « rentrer quand même » : la pièce peut blesser quelqu'un derrière vous.",
+  "astuce": "Passez la main sur le becquet et sur les joints du toit à chaque départ de grand voyage.",
+  "voir": [
+   "ct-rappel-constructeur",
+   "toit-relevable-hiver",
+   "controle-etancheite-annuel"
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/rappels%202026v260707.pdf",
+    "titre": "Liste des rappels de véhicules 2026 (ministère de l'Écologie)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "region-sinistree",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Incendie ou inondation dans ma région de vacances : j'y vais, et qui me rembourse ?",
+  "mots": [
+   "feux de forêt vacances",
+   "camping évacué",
+   "camping fermé remboursement",
+   "inondation vacances",
+   "annuler à cause d'un incendie",
+   "route fermée",
+   "zone sinistrée",
+   "tempête camping"
+  ],
+  "reponse": "N'y allez pas tant que la préfecture le demande : vous gêneriez les secours. Si le camping ferme ou est évacué, il doit rembourser les nuits non fournies. S'il reste ouvert et que vous préférez annuler, ce sont les conditions de la réservation qui comptent.",
+  "verifier": [
+   {
+    "quoi": "La situation ce jour",
+    "comment": "Site de la préfecture, mairie, Météo-France, Bison Futé.",
+    "si": "Accès interdit ou route coupée : changez de région."
+   },
+   {
+    "quoi": "Votre camping",
+    "comment": "Appelez-le : est-il ouvert, fermé, évacué ?",
+    "si": "Fermé ou évacué : remboursement des nuits perdues."
+   },
+   {
+    "quoi": "Votre assurance annulation",
+    "comment": "Cherchez « catastrophe naturelle », « accès impossible ».",
+    "si": "C'est écrit : déclarez avec le message officiel comme preuve."
+   }
+  ],
+  "etapes": [
+   "Gardez l'arrêté, le SMS d'alerte ou un article daté : c'est votre preuve.",
+   "Écrivez au camping : nuits non faites, somme demandée.",
+   "Avoir ou report proposé : acceptez seulement si cela vous va, et par écrit.",
+   "Réservation par une plateforme : ouvrez un dossier dans votre espace client.",
+   "Sur place, évacué : suivez les secours, laissez auvent et mobilier, et ne revenez pas chercher des affaires sans autorisation."
+  ],
+  "solutions": [
+   {
+    "nom": "Changer de région",
+    "pour": "Séjour pas encore commencé",
+    "plus": "Vous gardez vos vacances",
+    "moins": "Une autre place à trouver",
+    "budget": "Selon trajet",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Report proposé par le camping",
+    "pour": "Séjour annulé, dates souples",
+    "plus": "Aucune perte",
+    "moins": "Validité à lire",
+    "budget": "Gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Assurance annulation",
+    "pour": "Séjour réservé cher et longtemps avant",
+    "plus": "Couvre des cas que le camping ne rembourse pas",
+    "moins": "À lire : les événements garantis sont listés",
+    "budget": "Selon contrat",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Les nuits déjà passées restent dues ; seules les nuits non fournies se remboursent"
+  ],
+  "attention": "Une peur ou une fumée au loin ne donne pas droit au remboursement si le camping peut vous accueillir.",
+  "astuce": "Le camping-car a un avantage : on peut partir en dix minutes. Garez-vous dans le sens de la sortie.",
+  "voir": [
+   "securite-feu-de-foret",
+   "securite-crue-inondation",
+   "vehicule-inonde",
+   "camping-reservation"
+  ],
+  "sources": [
+   {
+    "url": "https://www.toutsurmesfinances.com/actualites/a/location-de-vacances-annulee-qui-peut-etre-rembourse-apres-les-incendies-en-gironde-et-dans-les-landes",
+    "titre": "Location annulée après les incendies : qui est remboursé ?",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.consoglobe.com/feux-de-foret-quels-droits-apres-une-evacuation-cg",
+    "titre": "Feux de forêt : quels droits après une évacuation ?",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "vehicule-inonde",
+  "theme": "admin",
+  "type": "panne",
+  "titre": "Mon camping-car a pris l'eau dans une inondation",
+  "mots": [
+   "véhicule inondé",
+   "crue",
+   "eau dans la cabine",
+   "catastrophe naturelle",
+   "camping-car noyé",
+   "coulée de boue",
+   "assurance inondation"
+  ],
+  "reponse": "Ne mettez pas le contact et ne démarrez pas : l'eau aspirée peut casser le moteur. Photographiez la hauteur d'eau, appelez l'assistance et déclarez tout de suite à l'assurance. Au tiers simple, votre véhicule n'est en général pas couvert.",
+  "verifier": [
+   {
+    "quoi": "La hauteur d'eau",
+    "comment": "Regardez la trace sur les portes et les sièges.",
+    "si": "Au-dessus des sièges : véhicule souvent irréparable."
+   },
+   {
+    "quoi": "La cellule",
+    "comment": "Plancher, prises, batterie, chauffage sous une banquette, coffre à gaz.",
+    "si": "Touchés par l'eau : rien ne se rallume avant un contrôle."
+   },
+   {
+    "quoi": "Votre contrat",
+    "comment": "« Catastrophes naturelles » ou « événements climatiques ».",
+    "si": "L'un des deux : vous êtes couvert, moins la franchise."
+   }
+  ],
+  "etapes": [
+   "Attendez que l'eau soit partie et que l'accès soit autorisé.",
+   "Fermez la bouteille de gaz et ne branchez pas le 230 V.",
+   "Prenez des photos : véhicule, trace d'eau, objets abîmés.",
+   "Appelez l'assistance pour le remorquage.",
+   "Déclarez à l'assurance, sans attendre l'arrêté de catastrophe naturelle.",
+   "Gardez les objets abîmés jusqu'au passage de l'expert.",
+   "Faites contrôler gaz, électricité et étanchéité avant de dormir dedans."
+  ],
+  "solutions": [
+   {
+    "nom": "Remorquage et expertise",
+    "pour": "Tous les cas",
+    "plus": "Pris en charge selon contrat",
+    "moins": "Attendre l'expert",
+    "budget": "Franchise",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Déshumidificateur d'air pour véhicule de loisirs",
+    "pour": "Eau peu profonde, après accord de l'expert",
+    "plus": "Limite moisissures et odeurs",
+    "moins": "Ne remplace pas un contrôle du plancher",
+    "budget": "Moyen",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Contrôle complet de la cellule",
+    "pour": "Eau dans la cellule",
+    "plus": "Gaz, 230 V, batteries, isolation",
+    "moins": "Peut dépasser la valeur du véhicule",
+    "budget": "Devis à demander",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Franchise fixée par la loi pour une catastrophe naturelle : 380 €",
+   "Déclaration : au plus tard 30 jours après la parution de l'arrêté"
+  ],
+  "attention": "Batterie lithium mouillée : ne la rechargez pas, laissez le véhicule dehors et prévenez l'atelier.",
+  "astuce": "Rangez la carte grise, le contrat et les factures en photo sur votre téléphone : après une crue, les papiers ont disparu.",
+  "voir": [
+   "securite-crue-inondation",
+   "region-sinistree",
+   "assureur-refuse-payer",
+   "assurance-choisir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.matmut.fr/assurance/auto/conseils/inondation-assurance-auto-prise-charge",
+    "titre": "Voiture inondée : que faire ? (Matmut)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3078",
+    "titre": "Assurance et catastrophe naturelle (Service Public)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "assureur-refuse-assurer",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Aucun assureur ne veut assurer mon camping-car",
+  "mots": [
+   "assurance refusée",
+   "résilié par l'assurance",
+   "malus trop élevé",
+   "camping-car ancien refusé",
+   "fourgon aménagé refusé",
+   "bureau central de tarification",
+   "trouver une assurance",
+   "bris de glace refusé véhicule ancien",
+   "trop vieux pour être assuré"
+  ],
+  "reponse": "Vous avez un recours : le Bureau central de tarification (BCT) oblige l'assureur de votre choix à vous prendre, au tiers. Il faut un refus, ou 15 jours sans réponse, puis écrire au BCT dans les 15 jours qui suivent.",
+  "verifier": [
+   {
+    "quoi": "Pourquoi ce refus ?",
+    "comment": "Demandez la raison par écrit.",
+    "si": "Fourgon non homologué, malus, résiliation, conducteur récent : la solution n'est pas la même."
+   },
+   {
+    "quoi": "Votre relevé d'informations",
+    "comment": "Demandez-le à votre dernier assureur.",
+    "si": "Il doit être à jour : c'est lui que tout le monde regarde."
+   },
+   {
+    "quoi": "Ce qui est refusé",
+    "comment": "Tout le contrat, ou seulement vol, incendie et bris de glace parce que le véhicule est ancien ?",
+    "si": "Seulement ces garanties : le BCT ne peut rien. Comparez les contrats pour camping-cars anciens."
+   },
+   {
+    "quoi": "Type d'assureur",
+    "comment": "Avez-vous essayé un courtier spécialisé en camping-cars ?",
+    "si": "Non : commencez par là, il accepte des profils que d'autres refusent."
+   }
+  ],
+  "etapes": [
+   "Demandez trois devis : assureur habituel, spécialiste du camping-car, courtier.",
+   "Toujours refusé : choisissez un assureur et demandez deux exemplaires du formulaire de souscription.",
+   "Envoyez-en un en recommandé à son siège, gardez l'autre.",
+   "Refus ou silence de 15 jours : écrivez au BCT en recommandé, dans les 15 jours.",
+   "Attendez la décision, environ 2 mois.",
+   "Ne roulez pas avant : même garé, un véhicule en état de rouler doit être assuré."
+  ],
+  "solutions": [
+   {
+    "nom": "Courtier spécialisé",
+    "pour": "Malus, véhicule ancien ou aménagé",
+    "plus": "Connaît les assureurs qui acceptent",
+    "moins": "Prix plus haut, exclusions à lire",
+    "budget": "Selon profil",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Bureau central de tarification",
+    "pour": "Aucun assureur n'accepte",
+    "plus": "Gratuit, l'assureur est obligé",
+    "moins": "Seulement l'assurance au tiers, au prix fixé par le BCT",
+    "budget": "Gratuit",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Silence de l'assureur pendant 15 jours = refus",
+   "Délai pour saisir le BCT : 15 jours après le refus",
+   "Décision : environ 2 mois (INC)"
+  ],
+  "attention": "Ne cachez ni un accident ni un aménagement pour être accepté : en cas de sinistre, rien ne serait payé.",
+  "astuce": "Assurez-vous d'avoir une réponse écrite de l'assurance AVANT de payer un véhicule ancien ou aménagé.",
+  "voir": [
+   "assurance-choisir",
+   "assurance-obligatoire",
+   "assureur-refuse-payer",
+   "fourgon-assurance-travaux"
+  ],
+  "sources": [
+   {
+    "url": "https://www.inc-conso.fr/content/refuse-dassurer-votre-vehicule",
+    "titre": "Un assureur refuse d'assurer votre véhicule (INC)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.justice.fr/fiche/faire-assurances-refusent-assurer-vehicule",
+    "titre": "Que faire si les assurances refusent ? (Service Public)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "assureur-refuse-payer",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Mon assurance refuse de payer ou me propose trop peu",
+  "mots": [
+   "sinistre refusé",
+   "usure normale",
+   "expert assurance",
+   "contre-expertise",
+   "indemnisation trop basse",
+   "véhicule irréparable",
+   "vei",
+   "store cassé tempête",
+   "gel non couvert",
+   "médiateur assurance"
+  ],
+  "reponse": "Demandez le refus par écrit, avec la ligne du contrat qui l'explique. Envoyez ensuite vos preuves au service réclamation : il a 2 mois pour répondre. Sans accord, saisissez gratuitement le médiateur de l'assurance.",
+  "verifier": [
+   {
+    "quoi": "« Usure normale »",
+    "comment": "Avez-vous une date, une photo, une alerte météo, un choc visible ?",
+    "si": "Oui : le dégât est soudain, contestez. Non : un joint usé est rarement couvert."
+   },
+   {
+    "quoi": "Store ou accessoire cassé par le vent",
+    "comment": "Est-il écrit au contrat ? La garantie « événements climatiques » y est-elle ?",
+    "si": "Un store laissé ouvert malgré une alerte peut être refusé."
+   },
+   {
+    "quoi": "Dégâts de gel",
+    "comment": "Cherchez « gel », « vidange », « chauffage » dans le contrat.",
+    "si": "Vidange demandée l'hiver : montrez la photo datée ou la facture d'hivernage."
+   },
+   {
+    "quoi": "Valeur trop basse",
+    "comment": "Cherchez des annonces du même modèle, même année.",
+    "si": "Envoyez-les avec vos factures d'accessoires."
+   }
+  ],
+  "etapes": [
+   "Relisez votre contrat et l'écrit de l'assureur, ligne par ligne.",
+   "Répondez à votre conseiller, par écrit, avec vos preuves.",
+   "Puis écrivez au service réclamation (adresse dans le contrat).",
+   "Désaccord sur le montant : demandez l'avis de votre propre expert.",
+   "Après 2 mois ou un second refus : médiateur de l'assurance.",
+   "En dernier, le tribunal. Vous avez 2 ans à partir du sinistre."
+  ],
+  "solutions": [
+   {
+    "nom": "Réclamation écrite puis médiateur",
+    "pour": "Tous les refus",
+    "plus": "Gratuit",
+    "moins": "Plusieurs mois",
+    "budget": "Gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Expert automobile que vous choisissez",
+    "pour": "Véhicule sous-évalué ou dit irréparable",
+    "plus": "Parle le même langage que l'expert de l'assurance",
+    "moins": "À votre charge, sauf si le contrat le prévoit",
+    "budget": "Devis à demander",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Protection juridique",
+    "pour": "Grosse somme",
+    "plus": "Paie une partie des frais",
+    "moins": "À vérifier dans vos contrats",
+    "budget": "Souvent déjà payée",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Réponse du service réclamation : 2 mois au plus",
+   "Délai pour agir contre l'assureur : 2 ans"
+  ],
+  "attention": "N'acceptez pas une offre et ne signez rien sous la pression : vous avez le droit de la refuser.",
+  "astuce": "Chaque année, prenez dix photos datées du véhicule, dedans et dehors, et gardez les factures. En cas de sinistre, ce dossier vaut de l'argent.",
+  "voir": [
+   "accident-sinistre",
+   "infiltration-assurance",
+   "assurance-choisir",
+   "branche-tombee-vehicule",
+   "eau-hivernage-circuit"
+  ],
+  "sources": [
+   {
+    "url": "https://www.justice.fr/fiche/assurance-auto-vehicule-moteur-recours-cas-litiges-assureur",
+    "titre": "Assurance auto : recours en cas de litige (Service Public)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.justice.fr/fiche/assurance-auto-se-deroule-expertise",
+    "titre": "Comment se déroule l'expertise ? (Service Public)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.groupama.fr/assurance/conseils/mediation-assurance/",
+    "titre": "Médiation de l'assurance (Groupama)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "adblue-prise-en-charge",
+  "theme": "porteur",
+  "type": "panne",
+  "titre": "Panne d'AdBlue hors garantie : la marque peut-elle payer ?",
+  "mots": [
+   "réservoir adblue",
+   "pompe adblue",
+   "adblue en panne ducato",
+   "démarrage impossible adblue",
+   "prise en charge stellantis",
+   "remboursement adblue",
+   "urée"
+  ],
+  "reponse": "Parfois. Le groupe Fiat, Peugeot, Citroën, Opel s'est engagé à payer une partie des réservoirs d'AdBlue en panne, jusqu'à 8 ans après la fabrication. Demandez-le par écrit avant de faire réparer : tous les véhicules n'y ont pas droit.",
+  "verifier": [
+   {
+    "quoi": "L'âge et les kilomètres",
+    "comment": "Première mise en circulation, compteur.",
+    "si": "Fabriqué entre janvier 2014 et août 2020 et moins de 8 ans : faites la demande."
+   },
+   {
+    "quoi": "Le vrai défaut",
+    "comment": "Faites lire les défauts par un garage.",
+    "si": "Capteur ou réservoir : demande possible. Mauvais liquide ou réservoir vide : non."
+   },
+   {
+    "quoi": "Déjà réparé ?",
+    "comment": "Retrouvez la facture d'un réparateur agréé.",
+    "si": "Nouvelle panne en moins de 24 mois ou 50 000 km : demandez la prise en charge totale."
+   }
+  ],
+  "etapes": [
+   "Ne laissez pas le compteur « démarrage impossible » arriver à zéro : allez au garage avant.",
+   "Demandez un devis dans le réseau de la marque.",
+   "Demandez en même temps une participation du constructeur, avec le carnet d'entretien.",
+   "Refus : écrivez au service client de la marque, puis au médiateur.",
+   "Gardez le devis, les défauts lus et toutes les réponses."
+  ],
+  "solutions": [
+   {
+    "nom": "Participation du constructeur",
+    "pour": "Véhicule de moins de 8 ans",
+    "plus": "De 30 à 90 % des pièces selon l'âge et les kilomètres",
+    "moins": "Main-d'œuvre presque pas couverte",
+    "budget": "Reste à payer selon le cas",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Réparation par un spécialiste AdBlue",
+    "pour": "Hors prise en charge",
+    "plus": "Parfois moins cher que le réservoir complet",
+    "moins": "Garantie à demander par écrit",
+    "budget": "Devis à demander",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Réparation citée : 1 000 à 3 000 € (Camping-car.com)",
+   "Prise en charge annoncée fin 2024 : 100 % des pièces avant 5 ans et 150 000 km, 30 à 90 % entre 5 et 8 ans (Que Choisir)"
+  ],
+  "attention": "Faire supprimer le système est interdit et bloque au contrôle technique.",
+  "astuce": "Un camping-car roule peu et l'AdBlue vieillit : roulez une vraie heure de temps en temps et évitez les bidons ouverts.",
+  "voir": [
+   "adblue-remplir",
+   "garantie-commerciale",
+   "reparation-qui-traine"
+  ],
+  "sources": [
+   {
+    "url": "https://www.quechoisir.org/actualite-additif-adblue-vers-une-indemnisation-n148198",
+    "titre": "Additif AdBlue : vers une indemnisation",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/30234-problemes-dadblue-stellantis-accepte-le-sav-hors-garantie/",
+    "titre": "Problèmes d'AdBlue : Stellantis accepte le SAV hors garantie",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "cout-annuel-camping-car",
+  "theme": "admin",
+  "type": "savoir-faire",
+  "titre": "Combien coûte un camping-car par an, sans compter les voyages ?",
+  "mots": [
+   "budget annuel",
+   "coût d'entretien",
+   "frais par an",
+   "assurance par an",
+   "décote",
+   "gardiennage prix",
+   "combien ça coûte à l'arrêt"
+  ],
+  "reponse": "Assurance, entretien et place de stationnement font ensemble environ 1 100 à 3 700 € par an, avant le premier kilomètre. Le vrai gros coût ne se voit pas : la perte de valeur, très forte la première année d'un véhicule neuf.",
+  "verifier": [
+   {
+    "quoi": "Où dort-il ?",
+    "comment": "Chez vous, ou dans un garage payant ?",
+    "si": "Gardiennage : ajoutez-le tout de suite au budget."
+   },
+   {
+    "quoi": "Son âge",
+    "comment": "Plus de 10 ans ?",
+    "si": "Gardez une réserve de 1 000 à 2 000 € par an pour les réparations."
+   },
+   {
+    "quoi": "Vos nuits par an",
+    "comment": "Comptez-les honnêtement.",
+    "si": "Peu de nuits : comparez avec le prix d'une location."
+   }
+  ],
+  "etapes": [
+   "Notez assurance, entretien du moteur, contrôle d'étanchéité, gaz, place, produits.",
+   "Ajoutez contrôle technique (tous les 2 ans) et pneus, divisés par le nombre d'années.",
+   "Ajoutez la perte de valeur.",
+   "Divisez le total par le nombre de nuits : vous avez le prix réel d'une nuit."
+  ],
+  "solutions": [
+   {
+    "nom": "Occasion de quelques années",
+    "pour": "Vous voulez limiter la perte de valeur",
+    "plus": "La grosse décote est déjà passée",
+    "moins": "Garantie plus courte",
+    "budget": "Prix d'achat plus bas",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Assurance adaptée à l'usage (hivernage, kilomètres)",
+    "pour": "Vous roulez peu",
+    "plus": "Baisse la cotisation",
+    "moins": "Garanties réduites à l'arrêt",
+    "budget": "Selon contrat",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Louer au lieu d'acheter",
+    "pour": "Quelques semaines par an, hors été",
+    "plus": "Aucun frais fixe",
+    "moins": "Cher en plein été",
+    "budget": "Selon saison",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Assurance 300 à 1 500 €, entretien 500 à 1 000 €, place abritée 300 à 1 200 € par an (campercontact, chiffres allemands)",
+   "Place en gardiennage : environ 300 € par an ; contrôle technique : environ 95 € (Matmut)",
+   "Perte de valeur : 10 à 20 % la première année, puis 5 à 10 % par an"
+  ],
+  "attention": "Ne mettez pas toutes vos économies dans l'achat : sans réserve, la première panne vous bloque.",
+  "astuce": "Un tableau d'une page avec vos dépenses de l'année aide aussi à vendre : l'acheteur voit que tout a été suivi.",
+  "voir": [
+   "depenser-moins",
+   "budget-annee",
+   "budget-voyage",
+   "neuf-ou-occasion",
+   "louer-pour-essayer"
+  ],
+  "sources": [
+   {
+    "url": "https://www.campercontact.com/de/blog/wohnmobil-kosten",
+    "titre": "Combien coûte un camping-car par an ?",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.matmut.fr/assurance/camping-car/conseils/camping-car-budget-annuel",
+    "titre": "Quel budget pour un camping-car ? (Matmut)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/kaufberatung/wohnmobil-kaufen-oder-mieten/",
+    "titre": "Acheter ou louer ?",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "accident-etranger",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "J'ai un accident à l'étranger : quoi faire tout de suite ?",
+  "mots": [
+   "accident hors de france",
+   "constat étranger",
+   "accrochage en espagne",
+   "accident en italie",
+   "constat en deux langues",
+   "assurance étrangère",
+   "police accident voyage"
+  ],
+  "reponse": "Mettez tout le monde en sécurité, appelez le 112 s'il y a un blessé, puis remplissez un constat papier. Il a les mêmes cases dans toutes les langues. Ne signez que ce que vous comprenez, et déclarez à votre assurance sous 5 jours ouvrés.",
+  "verifier": [
+   {
+    "quoi": "Blessé, désaccord ou gros dégât ?",
+    "comment": "Appelez la police du pays et ne bougez pas les véhicules.",
+    "si": "Demandez le numéro ou une copie du rapport."
+   },
+   {
+    "quoi": "L'autre véhicule",
+    "comment": "Photo de la plaque, du permis et de l'attestation d'assurance.",
+    "si": "Il refuse ou s'enfuit : notez la plaque et portez plainte sur place."
+   },
+   {
+    "quoi": "Votre camping-car roule-t-il encore ?",
+    "comment": "Feux, roues, fuite, odeur de gaz.",
+    "si": "Doute : bouteille fermée et assistance."
+   }
+  ],
+  "etapes": [
+   "Gilets, feux de détresse, triangle, bouteille de gaz fermée.",
+   "Photos larges, puis des dégâts, des plaques et des panneaux.",
+   "Constat papier : même modèle partout en Europe, cochez les cases, faites le croquis.",
+   "Pas d'accord : écrivez-le dans « observations », en français.",
+   "Appelez votre assistance, puis envoyez le constat sous 5 jours ouvrés.",
+   "Au retour, demandez à votre assureur le représentant en France de l'assureur étranger : il doit répondre sous 3 mois."
+  ],
+  "solutions": [
+   {
+    "nom": "Constat papier vierge à bord, en deux exemplaires",
+    "pour": "Avant tout voyage",
+    "plus": "Mêmes cases dans toutes les langues",
+    "moins": "À demander à l'assureur",
+    "budget": "Gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Caméra de tableau de bord",
+    "pour": "Beaucoup de route",
+    "plus": "Preuve neutre",
+    "moins": "Interdite ou limitée dans certains pays",
+    "budget": "Petit à moyen budget",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Assistance du contrat",
+    "pour": "Véhicule immobilisé",
+    "plus": "Dépannage, hôtel, retour",
+    "moins": "Plafonds pour un camping-car",
+    "budget": "Compris dans le contrat",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Réponse de l'assureur étranger : 3 mois au plus, en Europe",
+   "Déclaration à votre assureur : 5 jours ouvrés"
+  ],
+  "attention": "Le constat sur téléphone (e-constat) ne marche pas pour un accident à l'étranger : il faut le papier.",
+  "astuce": "Remplissez à l'avance la partie « assuré » du constat : au bord de la route, on tremble et on se trompe.",
+  "voir": [
+   "accident-sinistre",
+   "assurance-hors-europe",
+   "vehicule-epave-hors-europe",
+   "remorquage-camping-car",
+   "assureur-refuse-payer"
+  ],
+  "sources": [
+   {
+    "url": "https://europa.eu/youreurope/citizens/vehicles/insurance/accident/index_fr.htm",
+    "titre": "Accident à l'étranger (site officiel de l'Union européenne)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2683",
+    "titre": "Accident de la route à l'étranger (Service Public)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "petit-budget-achat",
+  "theme": "admin",
+  "type": "projet",
+  "titre": "Je cherche un camping-car avec un petit budget",
+  "mots": [
+   "camping-car pas cher",
+   "moins de 15000 euros",
+   "moins de 20000 euros",
+   "vieux camping-car",
+   "premier camping-car petit prix",
+   "camping-car ancien"
+  ],
+  "reponse": "À moins de 20 000 €, il est difficile de trouver un camping-car en bon état : cherchez chez les particuliers, acceptez l'âge, jamais l'humidité. Gardez une réserve pour les pneus, les batteries et l'entretien. Sinon, regardez un petit fourgon ou une location.",
+  "verifier": [
+   {
+    "quoi": "L'humidité",
+    "comment": "Faites mesurer les parois et le plancher.",
+    "si": "Paroi molle ou odeur de moisi : partez, même si le prix baisse."
+   },
+   {
+    "quoi": "Le moteur et le châssis",
+    "comment": "Factures, courroie, rouille dessous, contrôle technique de moins de 6 mois.",
+    "si": "Aucune facture : baissez fortement votre offre ou passez votre chemin."
+   },
+   {
+    "quoi": "Le budget complet",
+    "comment": "Ajoutez carte grise, assurance, pneus, batterie, gaz, petites réparations.",
+    "si": "Le total dépasse : cherchez un modèle moins cher, pas un crédit plus gros."
+   },
+   {
+    "quoi": "Les zones à circulation limitée",
+    "comment": "Regardez la vignette Crit'Air du véhicule.",
+    "si": "Vieux diesel : certaines villes sont fermées."
+   }
+  ],
+  "etapes": [
+   "Fixez le prix total, puis gardez-en une partie pour les travaux.",
+   "Cherchez en automne et en hiver, quand il y a moins d'acheteurs.",
+   "Comparez dix annonces du même modèle.",
+   "Visitez de jour, moteur froid, avec quelqu'un qui connaît.",
+   "Payez une inspection avant de signer.",
+   "Vérifiez que l'assurance l'accepte avant de payer."
+  ],
+  "solutions": [
+   {
+    "nom": "Camping-car ancien, simple et sec, chez un particulier",
+    "pour": "Couple ou famille bricoleuse",
+    "plus": "Le moins cher à l'achat",
+    "moins": "Pas de garantie, pannes à prévoir",
+    "budget": "Autour de 20 000 € et moins",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Fourgon ou van peu équipé",
+    "pour": "Seul ou en couple",
+    "plus": "Moins de choses à réparer",
+    "moins": "Confort simple",
+    "budget": "Selon âge",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Occasion chez un professionnel",
+    "pour": "Vous ne bricolez pas",
+    "plus": "Garantie légale",
+    "moins": "Plus cher, peu de vieux modèles",
+    "budget": "Au-dessus de 20 000 € le plus souvent",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Location deux semaines par an",
+    "pour": "Peu de vacances",
+    "plus": "Aucun frais à l'année",
+    "moins": "Rien à revendre",
+    "budget": "Selon saison",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "« Difficile, voire impossible » de trouver une occasion convenable à moins de 20 000 € (Camping-car.com)"
+  ],
+  "attention": "Un prix très bas, un vendeur pressé, un paiement avant la visite : c'est une arnaque.",
+  "astuce": "Préférez un véhicule laid mais sec et bien suivi à un véhicule repeint sans facture.",
+  "voir": [
+   "verifier-occasion",
+   "humidite-achat",
+   "payer-occasion-securise",
+   "arnaque-achat",
+   "van-amateur-occasion",
+   "cout-annuel-camping-car"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/29461-nos-conseils-pour-bien-acheter-un-camping-car-doccasion/",
+    "titre": "Bien acheter un camping-car d'occasion",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.campercontact.com/de/blog/wohnmobil-kosten",
+    "titre": "Combien coûte un camping-car par an ?",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "achat-ex-location",
+  "theme": "admin",
+  "type": "savoir-faire",
+  "titre": "Acheter un camping-car qui a servi à la location : bonne ou mauvaise affaire ?",
+  "mots": [
+   "ex-location",
+   "ancien véhicule de loueur",
+   "fin de saison loueur",
+   "camping-car de location à vendre",
+   "beaucoup de kilomètres",
+   "déjà loué"
+  ],
+  "reponse": "Souvent une bonne affaire : il est récent, entretenu et vendu avec garantie par un professionnel. Mais il a eu beaucoup d'utilisateurs. Regardez surtout ce qui s'use à chaque location : meubles, WC, pompe, embrayage, sièges, carrosserie.",
+  "verifier": [
+   {
+    "quoi": "Le carnet et les factures",
+    "comment": "Demandez l'entretien, les sinistres et les contrôles d'étanchéité.",
+    "si": "Un sinistre sur le toit ou l'arrière : mesure d'humidité obligatoire."
+   },
+   {
+    "quoi": "L'intérieur",
+    "comment": "Ouvrez chaque porte, tiroir, robinet ; asseyez-vous et couchez-vous partout.",
+    "si": "Charnières et tiroirs fatigués : faites-les reprendre avant la vente."
+   },
+   {
+    "quoi": "La conduite",
+    "comment": "Essai avec démarrage en côte et marche arrière.",
+    "si": "Odeur ou patinage : embrayage à négocier."
+   },
+   {
+    "quoi": "La garantie",
+    "comment": "Demandez la durée, écrite, et qui répare.",
+    "si": "Vendeur professionnel : garantie légale de 2 ans."
+   }
+  ],
+  "etapes": [
+   "Contactez les loueurs dès l'hiver ou le printemps pour être prévenu.",
+   "Visitez en septembre et octobre, à la fin de la saison.",
+   "Comparez avec le même modèle vendu par un particulier.",
+   "Demandez matelas et WC remis en état, et circuit d'eau désinfecté.",
+   "Faites écrire les petits défauts et leur réparation sur le bon de commande."
+  ],
+  "solutions": [
+   {
+    "nom": "Achat au loueur",
+    "pour": "Vous acceptez quelques traces",
+    "plus": "Prix plus bas, historique connu",
+    "moins": "Kilométrage élevé pour l'âge",
+    "budget": "Selon modèle",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Achat en concession d'un ancien véhicule de loueur",
+    "pour": "Vous voulez un interlocuteur proche",
+    "plus": "Remis en état avant la vente",
+    "moins": "Un peu plus cher",
+    "budget": "Selon modèle",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Les loueurs revendent souvent après 18 mois, entre septembre et avril ; un grand loueur vend dès 5 000 km (Camping-car.com)"
+  ],
+  "attention": "Demandez si la garantie du constructeur suit bien le véhicule malgré l'usage en location : certaines l'excluent.",
+  "astuce": "Louez exactement ce modèle un week-end avant d'acheter, et demandez si le prix sera déduit de l'achat.",
+  "voir": [
+   "verifier-occasion",
+   "humidite-achat",
+   "neuf-ou-occasion",
+   "garantie-conformite",
+   "quand-acheter"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/29276-nos-conseils-pour-acheter-un-camping-car-de-location/",
+    "titre": "Acheter un camping-car de location",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camper.help/gebrauchtkauf-und-gebrauchtverkauf-eines-wohnmobils/",
+    "titre": "Acheter et vendre un camping-car d'occasion",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "quand-acheter",
+  "theme": "admin",
+  "type": "projet",
+  "titre": "Est-ce le bon moment pour acheter un camping-car ?",
+  "mots": [
+   "prix qui baissent",
+   "meilleure période",
+   "quand acheter",
+   "attendre pour acheter",
+   "prix du neuf",
+   "marché de l'occasion",
+   "négocier"
+  ],
+  "reponse": "Personne ne peut prédire les prix. Mais dans l'année, l'automne et l'hiver sont plus favorables à l'acheteur : les loueurs vendent leur parc et il y a moins de visiteurs. Au printemps, tout le monde cherche en même temps.",
+  "verifier": [
+   {
+    "quoi": "Votre besoin",
+    "comment": "Voyage prévu dans les 6 mois ?",
+    "si": "Non : prenez le temps, cherchez de septembre à février."
+   },
+   {
+    "quoi": "Le prix du modèle",
+    "comment": "Notez dix annonces du même modèle pendant un mois.",
+    "si": "Les mêmes annonces restent : il y a de la place pour négocier."
+   },
+   {
+    "quoi": "Un véhicule en stock",
+    "comment": "Demandez depuis quand il est là.",
+    "si": "Plusieurs mois : demandez une remise ou des accessoires."
+   }
+  ],
+  "etapes": [
+   "Fixez votre budget total, réserve comprise.",
+   "Louez le type de véhicule qui vous plaît, hors saison.",
+   "Suivez les prix quelques semaines.",
+   "Visitez en automne ou en hiver, sous la pluie si possible : les fuites se voient.",
+   "Négociez des choses utiles : batterie, store, révision, reprise.",
+   "N'achetez jamais le jour même sous la pression d'une « offre salon »."
+  ],
+  "solutions": [
+   {
+    "nom": "Occasion en automne ou en hiver",
+    "pour": "Vous n'êtes pas pressé",
+    "plus": "Moins de concurrence",
+    "moins": "Moins de choix en concession",
+    "budget": "Selon modèle",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Ancien véhicule de location, septembre à avril",
+    "pour": "Récent et prêt à partir",
+    "plus": "Prix mesuré, garantie",
+    "moins": "Il a beaucoup servi",
+    "budget": "Selon modèle",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Neuf en stock",
+    "pour": "Vous voulez du neuf vite",
+    "plus": "Pas d'attente, remise possible",
+    "moins": "Options déjà choisies",
+    "budget": "Selon modèle",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "En 2025, en France : 68 041 camping-cars d'occasion vendus (+3,5 %) et 26 328 véhicules neufs immatriculés, stable (Wikicampers)"
+  ],
+  "attention": "Une « offre valable aujourd'hui » n'est pas une raison d'acheter. Dans un salon, il n'y a en général pas de droit de changer d'avis.",
+  "astuce": "Le meilleur moment, c'est quand vous avez vu dix véhicules et loué au moins une fois.",
+  "voir": [
+   "neuf-ou-occasion",
+   "salon-retractation",
+   "achat-ex-location",
+   "regretter-achat",
+   "petit-budget-achat"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/statistiques-des-ventes-de-camping-cars-vans-et-fourgons-neufs-et-doccasion/",
+    "titre": "Le marché des véhicules de loisirs en France",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/29276-nos-conseils-pour-acheter-un-camping-car-de-location/",
+    "titre": "Acheter un camping-car de location",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "duree-vehicule-hors-europe",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Combien de temps mon camping-car peut-il rester au Maroc, en Tunisie, en Turquie ou en Algérie ?",
+  "mots": [
+   "180 jours maroc",
+   "6 mois maroc",
+   "admission temporaire",
+   "amende douane maroc",
+   "permis de circulation tunisie",
+   "titre de passage en douane algérie",
+   "prolonger séjour véhicule",
+   "turquie 3 mois véhicule"
+  ],
+  "reponse": "Maroc : 180 jours par année civile, en une ou plusieurs fois. Tunisie et Turquie : 3 mois. Algérie : 90 jours. Ces jours comptent même si le véhicule reste garé, et la durée permise pour vous, la personne, peut être plus courte.",
+  "verifier": [
+   {
+    "quoi": "Le papier de douane",
+    "comment": "Lisez la date de sortie écrite à l'entrée.",
+    "si": "Notez-la dans votre téléphone avec un rappel 15 jours avant."
+   },
+   {
+    "quoi": "Vos jours déjà utilisés",
+    "comment": "Comptez tous les séjours depuis le 1er janvier (Maroc).",
+    "si": "180 atteints : le véhicule doit être sorti."
+   },
+   {
+    "quoi": "Votre durée à vous",
+    "comment": "Maroc et Algérie : 90 jours pour un touriste.",
+    "si": "Plus long : demandez l'autorisation sur place, bien avant la fin."
+   }
+  ],
+  "etapes": [
+   "À l'entrée, faites vérifier le nom, la plaque et la date sur le papier.",
+   "Rangez-le avec la carte grise, et photographiez-le.",
+   "À la sortie, vérifiez que la douane a bien enregistré le départ du véhicule.",
+   "En retard ? Allez de vous-même à la douane avant la date, ou dès que possible."
+  ],
+  "solutions": [
+   {
+    "nom": "Sortir avant la date",
+    "pour": "Tous les cas",
+    "plus": "Aucun souci",
+    "moins": "Un trajet de bateau",
+    "budget": "Prix du bateau",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Régulariser à la douane",
+    "pour": "Panne, maladie, retard",
+    "plus": "Évite une saisie",
+    "moins": "Amende possible",
+    "budget": "Selon retard",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Maroc, retard : 1 000 dirhams jusqu'à 30 jours, 2 500 jusqu'à 60, 5 000 jusqu'à 180, 10 000 au-delà (circulaire des douanes 2025, écrite pour les Marocains de l'étranger)"
+  ],
+  "attention": "Passé la date, le véhicule n'a plus le droit de rouler au Maroc, sauf pour rejoindre la sortie avec une autorisation.",
+  "astuce": "Un séjour d'hiver à cheval sur le 31 décembre se compte sur deux années : demandez confirmation à la douane à l'entrée.",
+  "voir": [
+   "tunisie-voyage",
+   "vehicule-epave-hors-europe",
+   "vehicule-prete-etranger",
+   "assurance-hors-europe",
+   "papiers-voyage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.finances.gov.ma/Publication/adii/2025/circulaire_96034.pdf",
+    "titre": "Admission temporaire des véhicules au Maroc (circulaire des douanes, 2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/conseils-aux-voyageurs-informations-utiles",
+    "titre": "Tunisie : informations utiles (France Diplomatie)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/algerie/conseils-aux-voyageurs-informations-utiles",
+    "titre": "Algérie : informations utiles (France Diplomatie)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/turquie/conseils-aux-voyageurs-informations-utiles",
+    "titre": "Turquie : informations utiles (France Diplomatie)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "vehicule-epave-hors-europe",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Mon camping-car est accidenté ou volé au Maroc, en Tunisie ou en Turquie : puis-je rentrer sans lui ?",
+  "mots": [
+   "véhicule épave tunisie",
+   "vol camping-car maroc",
+   "rentrer sans le véhicule",
+   "rapatriement camping-car",
+   "douane véhicule abandonné",
+   "véhicule inscrit sur le passeport"
+  ],
+  "reponse": "Pas sans passer par la douane : le véhicule est inscrit à votre nom à l'entrée. Faites d'abord constater l'accident ou le vol par la police, puis allez à la douane avec ce papier. Sans cela, vous risquez d'être bloqué ou de payer des taxes.",
+  "verifier": [
+   {
+    "quoi": "Tunisie, véhicule détruit",
+    "comment": "Il doit être remorqué jusqu'à la douane.",
+    "si": "Elle écrit un procès-verbal d'abandon et annule le tampon du passeport : vous pouvez partir."
+   },
+   {
+    "quoi": "Turquie",
+    "comment": "Ne bougez pas le véhicule avant le constat de la police, et gardez-en une copie.",
+    "si": "Portez-la à la douane, qui donne un papier pour quitter le pays sans lui. Vol : gardez l'attestation de police."
+   },
+   {
+    "quoi": "Maroc, véhicule très abîmé",
+    "comment": "Demandez le « dédouanement pour la ferraille » au bureau le plus proche.",
+    "si": "Allez-y de vous-même et avant la date de sortie : pas d'amende."
+   },
+   {
+    "quoi": "Maroc, véhicule volé",
+    "comment": "Plainte à la police, puis douane.",
+    "si": "Vous restez redevable des taxes : demandez à l'assureur un engagement écrit."
+   },
+   {
+    "quoi": "Votre assistance",
+    "comment": "Cherchez « rapatriement du véhicule » et « droits de douane ».",
+    "si": "Non prévu : appelez quand même, elle connaît les démarches."
+   }
+  ],
+  "etapes": [
+   "Faites un constat ou une plainte le jour même, et gardez l'original.",
+   "Appelez l'assistance et l'assurance avant tout remorquage.",
+   "Prenez des photos sous tous les angles et du numéro de châssis.",
+   "Rassemblez papier de douane, carte grise, constat, rapport d'expert.",
+   "Allez à la douane et ne quittez pas le pays sans un papier qui libère votre nom.",
+   "Bloqué ? Contactez le consulat de France."
+  ],
+  "solutions": [
+   {
+    "nom": "Assistance avec rapatriement du véhicule",
+    "pour": "Avant de partir hors d'Europe",
+    "plus": "Elle organise et avance les frais",
+    "moins": "Plafond à lire : un camping-car est lourd",
+    "budget": "Selon contrat",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Garantie des droits de douane",
+    "pour": "Maroc, Tunisie",
+    "plus": "Évite une très grosse facture",
+    "moins": "Rare : à demander par écrit",
+    "budget": "Selon contrat",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Maroc, vol : un engagement de régulariser peut être signé, valable un an (circulaire des douanes 2025)"
+  ],
+  "attention": "N'abandonnez jamais le véhicule et ne le vendez pas sur place : c'est interdit et vous restez responsable.",
+  "astuce": "Avant le départ, demandez à l'assureur, par courriel : « Que payez-vous si mon véhicule est détruit au Maroc ? »",
+  "voir": [
+   "assurance-hors-europe",
+   "duree-vehicule-hors-europe",
+   "accident-etranger",
+   "vol-camping-car",
+   "remorquage-camping-car"
+  ],
+  "sources": [
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/conseils-aux-voyageurs-informations-utiles",
+    "titre": "Tunisie : informations utiles (France Diplomatie)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/turquie/conseils-aux-voyageurs-informations-utiles",
+    "titre": "Turquie : informations utiles (France Diplomatie)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.finances.gov.ma/Publication/adii/2025/circulaire_96034.pdf",
+    "titre": "Admission temporaire des véhicules au Maroc (circulaire des douanes, 2025)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "vehicule-prete-etranger",
+  "theme": "voyage",
+  "type": "admin",
+  "titre": "Je pars à l'étranger avec un camping-car prêté ou loué : quels papiers ?",
+  "mots": [
+   "véhicule pas à mon nom",
+   "camping-car d'un ami",
+   "camping-car de mes parents",
+   "procuration véhicule",
+   "camping-car de location maroc",
+   "autorisation du propriétaire"
+  ],
+  "reponse": "Emportez une autorisation écrite du propriétaire, avec une copie de sa pièce d'identité, et l'original de la carte grise. Pour un véhicule loué, il faut l'accord écrit du loueur pour chaque pays. Hors d'Europe, vérifiez la règle avant de réserver le bateau.",
+  "verifier": [
+   {
+    "quoi": "L'assurance",
+    "comment": "Le contrat accepte-t-il un autre conducteur, dans ce pays ?",
+    "si": "Demandez l'accord écrit, avec les dates."
+   },
+   {
+    "quoi": "Le loueur",
+    "comment": "Cherchez « pays autorisés » dans le contrat.",
+    "si": "Pays absent : ni assurance ni assistance."
+   },
+   {
+    "quoi": "Maroc",
+    "comment": "Le véhicule sera inscrit au nom de celui qui entre avec.",
+    "si": "Il doit repartir avec cette personne. Et ses jours déjà passés cette année comptent."
+   },
+   {
+    "quoi": "Turquie, Tunisie, Algérie",
+    "comment": "Consultez le site du consulat.",
+    "si": "Une autorisation signée devant une autorité peut être demandée."
+   }
+  ],
+  "etapes": [
+   "Écrivez l'autorisation : propriétaire, conducteur, véhicule, plaque, pays, dates, signature.",
+   "Joignez la copie de la pièce d'identité du propriétaire.",
+   "Faites légaliser la signature si le pays le demande.",
+   "Gardez originaux et photos séparés.",
+   "Faites un état des lieux avec photos avant de prendre le véhicule."
+  ],
+  "solutions": [
+   {
+    "nom": "Autorisation écrite du propriétaire",
+    "pour": "Véhicule prêté, toute l'Europe",
+    "plus": "Gratuite, évite un long contrôle",
+    "moins": "À refaire pour chaque voyage",
+    "budget": "Gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Signature légalisée ou traduite",
+    "pour": "Hors d'Europe",
+    "plus": "Acceptée plus facilement",
+    "moins": "Délai de quelques jours",
+    "budget": "Petit budget",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Loueur qui accepte le pays par écrit",
+    "pour": "Location",
+    "plus": "Assurance et assistance valables",
+    "moins": "Peu de loueurs acceptent le Maghreb",
+    "budget": "Supplément fréquent",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Au Maroc, la personne inscrite à la douane ne peut pas repartir sans le véhicule : ne prenez pas ce rôle à la légère.",
+  "astuce": "Mettez aussi le numéro de téléphone du propriétaire sur l'autorisation : un douanier peut l'appeler.",
+  "voir": [
+   "assurance-pret",
+   "papiers-voyage",
+   "duree-vehicule-hors-europe",
+   "louer-camping-car"
+  ],
+  "sources": [
+   {
+    "url": "https://www.finances.gov.ma/Publication/adii/2025/circulaire_96034.pdf",
+    "titre": "Admission temporaire des véhicules au Maroc (circulaire des douanes, 2025)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "objet-route-degats",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "J'ai roulé sur un objet ou dans un nid-de-poule : qui paie les dégâts ?",
+  "mots": [
+   "objet sur l'autoroute",
+   "morceau de pneu",
+   "pièce tombée d'un camion",
+   "nid de poule",
+   "dessous du véhicule abîmé",
+   "jante cassée",
+   "pare-chocs arraché par un objet"
+  ],
+  "reponse": "Si l'objet est tombé d'un véhicule que l'on peut identifier, c'est son assurance qui paie. Sinon, c'est la vôtre, si vous avez une garantie dommages. Pour un trou dans la route, demandez réparation au gestionnaire : mairie, département ou société d'autoroute.",
+  "verifier": [
+   {
+    "quoi": "D'où vient l'objet ?",
+    "comment": "Notez plaque, couleur et société du véhicule, heure et témoins.",
+    "si": "Identifié : donnez tout à la police et à votre assurance."
+   },
+   {
+    "quoi": "La route",
+    "comment": "Photo du trou, avec un repère, et des panneaux.",
+    "si": "Danger non signalé : le gestionnaire peut être responsable."
+   },
+   {
+    "quoi": "Le dessous du véhicule",
+    "comment": "Regardez pneus, jantes, réservoirs, tuyaux de gaz, vidanges.",
+    "si": "Fuite, odeur de gaz ou direction qui tire : ne repartez pas."
+   }
+  ],
+  "etapes": [
+   "Garez-vous en sécurité. Sur autoroute : derrière la barrière, et appelez depuis une borne.",
+   "Notez la route, le point kilométrique, le sens et l'heure.",
+   "Prenez des photos, sans marcher sur la chaussée.",
+   "Demandez que la police ou l'exploitant note l'objet ou le trou.",
+   "Déclarez à votre assurance sous 5 jours ouvrés et gardez les pièces abîmées.",
+   "Trou dans la route : écrivez au gestionnaire avec photos, constat et devis."
+  ],
+  "solutions": [
+   {
+    "nom": "Assurance du véhicule qui a perdu l'objet",
+    "pour": "Plaque connue",
+    "plus": "Pas de franchise, pas de malus",
+    "moins": "Il faut l'identifier",
+    "budget": "Gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Votre garantie dommages",
+    "pour": "Objet sans propriétaire",
+    "plus": "Payé sans chercher de coupable",
+    "moins": "Franchise, malus possible",
+    "budget": "Franchise",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Demande au gestionnaire de la route",
+    "pour": "Trou, route mal entretenue",
+    "plus": "Gratuite à demander",
+    "moins": "Longue, preuve à apporter",
+    "budget": "Gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Contrôle du dessous à l'atelier",
+    "pour": "Choc sous le plancher",
+    "plus": "Voit les fuites et les tuyaux pincés",
+    "moins": "À payer d'avance",
+    "budget": "Devis à demander",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Délai pour demander réparation au gestionnaire : 4 ans"
+  ],
+  "attention": "Ne descendez jamais ramasser l'objet sur l'autoroute, même pour la preuve.",
+  "astuce": "Un camping-car a des tuyaux et des réservoirs sous le plancher : après un choc dessous, fermez la bouteille de gaz et faites vérifier avant de la rouvrir.",
+  "voir": [
+   "accident-sinistre",
+   "assureur-refuse-payer",
+   "assurance-choisir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.assurland.com/assurance-auto/sinistres/indemnisation-voiture-accidentee/collision-avec-un-objet-sur-la-route.html",
+    "titre": "Collision avec un objet sur la route : qui indemnise ?",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.lecomparateurassurance.com/assurance-auto/contrat/indemnisation/mauvais-entretien-routes-nid-poule-indemnisation-prejudice",
+    "titre": "Mauvais entretien des routes : indemnisation",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "degats-chez-professionnel",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Mon camping-car a été abîmé chez le garagiste, au dépôt-vente ou au gardiennage",
+  "mots": [
+   "grêle chez le concessionnaire",
+   "rayure au garage",
+   "dégât pendant l'hivernage",
+   "véhicule abîmé en réparation",
+   "gardien responsable",
+   "dépôt-vente dégât"
+  ],
+  "reponse": "Un professionnel à qui vous confiez le véhicule doit vous le rendre dans l'état où il l'a reçu. En cas de dégât, c'est à lui de montrer qu'il a pris les précautions normales. Demandez par écrit l'assurance de l'entreprise, avant de reprendre le véhicule.",
+  "verifier": [
+   {
+    "quoi": "L'état à l'arrivée",
+    "comment": "Retrouvez vos photos et l'ordre de réparation.",
+    "si": "Rien n'était noté : cela joue pour vous."
+   },
+   {
+    "quoi": "Le contrat de gardiennage",
+    "comment": "Location d'une simple place, ou garde du véhicule ?",
+    "si": "Simple place : le professionnel doit beaucoup moins."
+   },
+   {
+    "quoi": "La grêle ou la tempête",
+    "comment": "Y avait-il une alerte météo avant ?",
+    "si": "Oui : le professionnel aurait dû protéger le véhicule."
+   }
+  ],
+  "etapes": [
+   "Prenez les photos sur place, avant de partir, avec un témoin.",
+   "Faites écrire le dégât sur le bon de sortie ou la facture.",
+   "Envoyez une lettre : dégât, date, demande de déclaration à son assurance.",
+   "Prévenez aussi votre assurance sous 5 jours ouvrés.",
+   "Demandez un contrôle d'étanchéité : après la grêle, un toit peut fuir plus tard.",
+   "Refus : expert, médiateur de la consommation, puis tribunal."
+  ],
+  "solutions": [
+   {
+    "nom": "Assurance du professionnel",
+    "pour": "Dégât pendant la garde",
+    "plus": "Pas de franchise pour vous",
+    "moins": "Il doit la déclarer",
+    "budget": "Gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Votre assurance",
+    "pour": "Le professionnel refuse ou tarde",
+    "plus": "Plus rapide, elle se retourne contre lui",
+    "moins": "Franchise avancée",
+    "budget": "Franchise",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Place couverte pour l'hiver",
+    "pour": "Régions à grêle",
+    "plus": "Évite le problème",
+    "moins": "Plus cher qu'une place dehors",
+    "budget": "Selon région",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Cour d'appel de Chambéry, 23 juin 2026 : la grêle annoncée par une alerte orange n'excuse pas le garagiste qui a laissé les véhicules dehors"
+  ],
+  "attention": "Ne signez pas « rien à signaler » en reprenant les clés avant d'avoir fait le tour, toit compris.",
+  "astuce": "À chaque dépôt, envoyez vos photos par courriel au professionnel : elles sont datées et il les a reçues.",
+  "voir": [
+   "gardiennage",
+   "reparation-qui-traine",
+   "branche-tombee-vehicule",
+   "assureur-refuse-payer"
+  ],
+  "sources": [
+   {
+    "url": "https://consultation.avocat.fr/blog/sylvie-marcilly/article-2984113-vehicule-confie-a-un-garagiste-qui-est-responsable-des-dommages-causes-par-la-grele.html",
+    "titre": "Véhicule confié à un garagiste : qui est responsable des dégâts de grêle ?",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "modifications-a-declarer",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Marchepied, jantes, suspension à air : faut-il déclarer mes modifications ?",
+  "mots": [
+   "homologation accessoires",
+   "jantes 16 pouces",
+   "suspension à air homologuée",
+   "coussins d'air carte grise",
+   "marchepied électrique",
+   "modifier son camping-car",
+   "contrôle technique modification",
+   "accessoires autorisés"
+  ],
+  "reponse": "Une modification qui change une donnée du véhicule (poids, dimensions, roues, freins, suspension, énergie) doit être validée, et la carte grise refaite dans le mois. Un accessoire de confort posé proprement ne demande rien. Dans le doute, demandez le papier d'homologation au magasin avant la pose.",
+  "verifier": [
+   {
+    "quoi": "Rien à déclarer en général",
+    "comment": "Téléviseur, meuble, panneau solaire, caméra, coussin, petit marchepied.",
+    "si": "Gardez la facture, et vérifiez le poids total."
+   },
+   {
+    "quoi": "Les roues",
+    "comment": "Taille prévue par le constructeur du porteur ? Indice de charge au moins égal ?",
+    "si": "Oui : gardez une preuve écrite. Non : ne montez pas."
+   },
+   {
+    "quoi": "La suspension",
+    "comment": "Le kit a-t-il un certificat pour votre modèle exact ?",
+    "si": "Non : le contrôle technique et l'assurance peuvent poser problème."
+   },
+   {
+    "quoi": "À déclarer",
+    "comment": "Nouveau PTAC, places assises en plus, carburant changé (GPL), fourgon devenu camping-car.",
+    "si": "Dossier avec la DREAL, puis nouvelle carte grise."
+   }
+  ],
+  "etapes": [
+   "Avant d'acheter, demandez : « Est-ce homologué pour mon véhicule ? Donnez-moi le document. »",
+   "Faites poser par un professionnel ce qui touche roues, freins, suspension et attelage.",
+   "Prévenez l'assurance par écrit, avec la facture.",
+   "Rangez factures et certificats avec la carte grise.",
+   "Changement de données : demandez la nouvelle carte grise en ligne, dans le mois."
+  ],
+  "solutions": [
+   {
+    "nom": "Accessoire avec certificat pour votre modèle",
+    "pour": "Suspension, attelage, jantes",
+    "plus": "Aucune discussion au contrôle",
+    "moins": "Choix plus limité",
+    "budget": "Selon produit",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Pose par un atelier",
+    "pour": "Tout ce qui touche à la sécurité",
+    "plus": "Facture qui prouve le travail",
+    "moins": "Main-d'œuvre",
+    "budget": "Devis à demander",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Dossier de validation à la DREAL",
+    "pour": "Vraie transformation",
+    "plus": "Tout est en règle",
+    "moins": "Long",
+    "budget": "Voir la fiche PTAC",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Nouvelle carte grise : 1 mois après la transformation (Service-Public.fr)"
+  ],
+  "attention": "Une modification cachée peut vous faire perdre l'indemnité après un accident.",
+  "astuce": "Pour les roues, la question est encore discutée entre spécialistes : demandez l'avis écrit du réseau du porteur ou de votre centre de contrôle technique.",
+  "voir": [
+   "coussins-air",
+   "augmenter-ptac",
+   "places-carte-grise",
+   "homologuer-fourgon",
+   "ct-preparer-la-veille"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1478",
+    "titre": "Véhicule modifié et carte grise (Service Public)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/reglementation/28466-oui-on-peut-changer-les-jantes-de-son-camping-car-pour-passer-du-15-au-16/",
+    "titre": "Changer les jantes de son camping-car : avis d'un lecteur, ancien carrossier",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "ct-preparer-la-veille",
+  "theme": "admin",
+  "type": "savoir-faire",
+  "titre": "Contrôle technique : que vérifier la veille pour ne pas y retourner ?",
+  "mots": [
+   "préparer le contrôle technique",
+   "éviter la contre-visite",
+   "recalé au contrôle technique",
+   "fumée pollution contrôle",
+   "ampoule grillée",
+   "points faibles ducato",
+   "rotule usée",
+   "frein à main",
+   "opacité"
+  ],
+  "reponse": "Un quart d'heure suffit pour éviter les défauts bêtes : une ampoule, un essuie-glace, un pneu, une plaque sale. Faites voir les freins, la direction et la suspension au garage un mois avant. Diesel : arrivez moteur bien chaud.",
+  "verifier": [
+   {
+    "quoi": "Tous les feux",
+    "comment": "À deux, ou devant un mur : croisement, route, stop, clignotants, recul, brouillard, plaque.",
+    "si": "Une ampoule éteinte : remplacez-la avant."
+   },
+   {
+    "quoi": "Pneus",
+    "comment": "Usure, coupures, pression, mêmes pneus sur un essieu.",
+    "si": "Témoin d'usure atteint : à changer."
+   },
+   {
+    "quoi": "Vue du conducteur",
+    "comment": "Pare-brise, rétroviseurs, essuie-glaces, lave-glace.",
+    "si": "Fissure devant le conducteur : faites réparer avant."
+   },
+   {
+    "quoi": "Tableau de bord",
+    "comment": "Mettez le contact, puis démarrez.",
+    "si": "Voyant moteur, airbag ou freins allumé : garage d'abord."
+   },
+   {
+    "quoi": "Ceintures",
+    "comment": "Tirez et bloquez chacune, aussi dans la cellule.",
+    "si": "Elle ne se bloque pas ou s'effiloche : à remplacer."
+   },
+   {
+    "quoi": "Dessous",
+    "comment": "Taches au sol, bruits en braquant, frein à main qui tient en côte.",
+    "si": "Fuite ou claquement : atelier."
+   }
+  ],
+  "etapes": [
+   "Un mois avant : révision ou pré-contrôle au garage, avec un regard sur les rotules, les freins et l'échappement.",
+   "Choisissez un centre qui accepte la hauteur, la longueur et le poids.",
+   "La veille : niveaux, plaques propres, capot et trappes qui s'ouvrent.",
+   "Videz les eaux, fermez le gaz, dégagez l'accès au numéro de châssis.",
+   "Le jour même, diesel : roulez une vingtaine de minutes sur voie rapide, moteur chaud, à régime soutenu.",
+   "Prenez la carte grise et les factures de réparation."
+  ],
+  "solutions": [
+   {
+    "nom": "Ampoules et balais d'essuie-glace",
+    "pour": "À vérifier avant chaque contrôle",
+    "plus": "Évite la contre-visite la plus bête",
+    "moins": "Aucun",
+    "budget": "Petit budget",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Pré-contrôle au garage",
+    "pour": "Véhicule de plus de 6 à 8 ans",
+    "plus": "Souvent gratuit dans les centres auto",
+    "moins": "Il peut trouver des travaux",
+    "budget": "Gratuit ou petit budget",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Nettoyage du moteur ou du filtre à particules",
+    "pour": "Fumée ou refus pour pollution",
+    "plus": "Évite parfois un filtre neuf",
+    "moins": "À faire après un diagnostic, pas au hasard",
+    "budget": "Devis à demander",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Contre-visite : 2 mois pour réparer et revenir",
+   "Points souvent relevés sur les porteurs âgés : feux, fuites d'huile et freins ; suspension sur Ducato, Boxer, Jumper ; rotules et frein à main sur Sprinter ; feux et frein à main sur Master (contrôles allemands)"
+  ],
+  "attention": "Faire effacer un voyant sans réparer ne sert à rien : il revient, parfois pendant la visite.",
+  "astuce": "Passez le contrôle deux mois avant la date limite : vous gardez du temps pour réparer sans être immobilisé.",
+  "voir": [
+   "controle-technique",
+   "ct-perime-en-voyage",
+   "ct-gaz-cellule",
+   "ct-rappel-constructeur",
+   "ct-fourgon-refuse"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/22240-12-conseils-pour-votre-controle-technique/",
+    "titre": "12 conseils pour votre contrôle technique",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.quechoisir.org/actualite-controle-technique-controle-des-fumees-renforce-n67623",
+    "titre": "Contrôle technique : contrôle des fumées renforcé",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/kaufberatung/basisfahrzeug-gebrauchte-wohnmobile-maengelreport/",
+    "titre": "Points faibles des porteurs d'occasion",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/fahrzeuge/sprinter-ducato-co-diese-maengel-treffen-camper-am-haertesten/",
+    "titre": "Sprinter, Ducato et autres : les défauts les plus fréquents",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "camera-recul-clignote",
+  "theme": "multimedia",
+  "type": "panne",
+  "titre": "L'image de ma caméra de recul clignote, saute ou disparaît",
+  "mots": [
+   "caméra qui saute",
+   "image qui coupe",
+   "écran noir marche arrière",
+   "pas de signal caméra",
+   "caméra embuée",
+   "image floue recul",
+   "faux contact caméra"
+  ],
+  "reponse": "Cherchez d'abord du côté du câble : il se plie à chaque ouverture de la porte arrière et finit par se couper à la charnière. Bougez la porte pendant que la caméra marche : si l'image change, vous avez trouvé.",
+  "verifier": [
+   {
+    "quoi": "La porte ou le hayon arrière",
+    "comment": "Image allumée, frein serré, une personne ouvre et ferme doucement.",
+    "si": "L'image saute : câble abîmé au passage de la charnière."
+   },
+   {
+    "quoi": "Les feux de recul",
+    "comment": "Enclenchez la marche arrière et faites regarder derrière.",
+    "si": "Feux éteints aussi : c'est le contact de marche arrière, pas la caméra."
+   },
+   {
+    "quoi": "L'objectif",
+    "comment": "Regardez s'il est sale ou plein de buée.",
+    "si": "Sale : nettoyez. Buée à l'intérieur : caméra à remplacer."
+   },
+   {
+    "quoi": "Caméra sans fil",
+    "comment": "Essayez moteur arrêté, puis moteur en marche.",
+    "si": "Coupures moteur en marche : signal gêné ou alimentation faible."
+   },
+   {
+    "quoi": "L'écran",
+    "comment": "Appuyez doucement sur la prise derrière l'écran.",
+    "si": "L'image revient : prise mal enfoncée."
+   }
+  ],
+  "etapes": [
+   "Nettoyez l'objectif avec un produit pour vitres et un tissu microfibre.",
+   "Faites l'essai de la porte arrière.",
+   "Rebranchez la prise de l'écran.",
+   "Notez quand l'image se coupe : porte, bosse, pluie, chaleur. L'atelier trouvera plus vite.",
+   "Faites réparer le câble à la charnière, avec un passage souple neuf."
+  ],
+  "solutions": [
+   {
+    "nom": "Réparation du câble",
+    "pour": "Image qui saute avec la porte",
+    "plus": "Moins cher qu'une caméra neuve",
+    "moins": "À faire proprement, étanche",
+    "budget": "Petit à moyen budget",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Caméra étanche neuve pour camping-car",
+    "pour": "Buée ou image noire",
+    "plus": "Image nette, la nuit aussi",
+    "moins": "Vérifier qu'elle va avec l'écran",
+    "budget": "Moyen",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Caméra sans fil",
+    "pour": "Câble trop long à refaire",
+    "plus": "Pose plus simple",
+    "moins": "Image moins stable qu'avec un fil",
+    "budget": "Moyen",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Une caméra qui peut lâcher n'est pas une aide : faites-vous guider par quelqu'un jusqu'à la réparation.",
+  "astuce": "Collez un repère de couleur sur le bord du toit arrière : utile quand l'écran devient noir.",
+  "voir": [
+   "multimedia-camera-recul",
+   "exterieur-accroche-parking"
+  ],
+  "sources": [
+   {
+    "url": "https://kfz-dietrich.com/blog/auto-rueckfahrkamera-funktioniert-nicht-werkstatt/",
+    "titre": "Caméra de recul en panne : causes et diagnostic",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/probleme-camera-de-recul-camping-car/49073",
+    "titre": "Problème de caméra de recul sur camping-car (forum)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "cles-perdues-en-voyage",
+  "theme": "securite",
+  "type": "panne",
+  "titre": "J'ai perdu les clés du camping-car en voyage",
+  "mots": [
+   "clé perdue",
+   "clé volée",
+   "enfermé dehors",
+   "clé tombée à l'eau",
+   "trousseau perdu",
+   "clé de cabine perdue",
+   "refaire une clé"
+  ],
+  "reponse": "Refaites calmement votre trajet, puis appelez votre assistance : elle peut vous dépanner ou remorquer le véhicule. Déclarez la perte à la police, surtout si la clé a été volée. Un double gardé par une autre personne aurait tout réglé : prévoyez-le.",
+  "verifier": [
+   {
+    "quoi": "Où est le double ?",
+    "comment": "Chez vous, chez un proche, dans un coffre à code ?",
+    "si": "À la maison : l'envoi par transporteur est souvent la solution la moins chère."
+   },
+   {
+    "quoi": "Quelle clé ?",
+    "comment": "Cabine (démarrage) ou cellule (porte, coffres) ?",
+    "si": "Cellule seule : un serrurier ou un lot de barillets suffit."
+   },
+   {
+    "quoi": "Perdue ou volée ?",
+    "comment": "Papiers avec l'adresse ou la plaque dans le même sac ?",
+    "si": "Oui : ne laissez pas le véhicule seul, faites changer les serrures."
+   },
+   {
+    "quoi": "Votre carte bancaire",
+    "comment": "Demandez si elle rembourse les clés perdues.",
+    "si": "Certaines cartes le font, l'assurance auto rarement."
+   }
+  ],
+  "etapes": [
+   "Retournez aux derniers endroits et laissez votre numéro : accueil, commerces, objets trouvés.",
+   "Appelez l'assistance avant un serrurier trouvé au hasard sur internet.",
+   "Faites la déclaration de perte, ou la plainte en cas de vol.",
+   "Clé de démarrage : appelez un concessionnaire de la marque du porteur, avec carte grise et pièce d'identité.",
+   "Demandez de désactiver la clé perdue.",
+   "Au retour, refaites tout de suite un double."
+  ],
+  "solutions": [
+   {
+    "nom": "Double envoyé par un proche",
+    "pour": "Double resté à la maison",
+    "plus": "Pas de clé neuve à payer",
+    "moins": "Un à plusieurs jours d'attente",
+    "budget": "Prix de l'envoi",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Assistance du contrat",
+    "pour": "Véhicule bloqué",
+    "plus": "Dépannage ou remorquage",
+    "moins": "Parfois rien à moins de 50 km de chez vous",
+    "budget": "Compris dans le contrat",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Serrurier ou lot de barillets de cellule",
+    "pour": "Porte ou coffres de la cellule",
+    "plus": "Rapide, une seule clé pour tout",
+    "moins": "À poser un par un",
+    "budget": "Moyen",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Clé neuve chez le concessionnaire",
+    "pour": "Clé de démarrage perdue",
+    "plus": "Clé reconnue par le véhicule",
+    "moins": "Plusieurs jours pour une clé électronique",
+    "budget": "De quelques dizaines à plusieurs centaines d'euros",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Clé électronique : plusieurs jours de délai (MAIF)"
+  ],
+  "attention": "Si le véhicule est volé après la perte des clés, l'assurance demandera la déclaration : faites-la le jour même.",
+  "astuce": "Photographiez les numéros des clés et gardez deux trousseaux séparés : un pour conduire, un pour la cellule.",
+  "voir": [
+   "securite-double-cles",
+   "cles-doubles",
+   "vol-camping-car",
+   "remorquage-camping-car"
+  ],
+  "sources": [
+   {
+    "url": "https://www.maif.fr/vehicule-mobilite/guide-assurance-auto/perte-cle-voiture",
+    "titre": "Perte de clé de voiture (MAIF)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.matmut.fr/assurance/auto/conseils/cle-voiture-perdue",
+    "titre": "Clé de voiture perdue : que faire ? (Matmut)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.allianz.fr/assurance-particulier/vehicules/assurance-auto/conseils-pratiques/refaire-cle-voiture.html",
+    "titre": "Refaire une clé de voiture (Allianz)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "sanitaires-camping-sales",
+  "theme": "vie",
+  "type": "manque",
+  "titre": "Les sanitaires du camping sont sales : que faire ?",
+  "mots": [
+   "douches sales",
+   "toilettes sales camping",
+   "hygiène camping",
+   "camping mal entretenu",
+   "mycose douche",
+   "réclamation camping",
+   "sanitaires fermés"
+  ],
+  "reponse": "Dites-le tout de suite à l'accueil, avec une photo : souvent, un nettoyage suit. Rien ne change ? Demandez un geste ou partez plus tôt. Et gardez votre douche et vos toilettes prêtes : c'est l'avantage du camping-car.",
+  "verifier": [
+   {
+    "quoi": "L'heure",
+    "comment": "Est-ce juste avant le passage du ménage ?",
+    "si": "Regardez l'affiche des horaires et revenez après."
+   },
+   {
+    "quoi": "Un autre bloc",
+    "comment": "Demandez s'il y a un second bâtiment.",
+    "si": "Il est souvent plus calme et plus propre."
+   },
+   {
+    "quoi": "Avant de réserver",
+    "comment": "Lisez les avis de moins de 3 mois, avec le mot « sanitaires ».",
+    "si": "Plusieurs plaintes récentes : choisissez ailleurs."
+   }
+  ],
+  "etapes": [
+   "Signalez à l'accueil, poliment, en montrant la photo.",
+   "Demandez à quelle heure ce sera nettoyé.",
+   "Rien ne bouge : demandez un remboursement des nuits restantes et partez.",
+   "Gros problème : écrivez au camping en recommandé, avec photos.",
+   "Sans réponse après 2 mois : médiateur indiqué par le camping, gratuit."
+  ],
+  "solutions": [
+   {
+    "nom": "Sandales de douche et trousse suspendue",
+    "pour": "Tous les campings",
+    "plus": "Rien ne touche le sol",
+    "moins": "À faire sécher",
+    "budget": "Petit budget",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Votre douche et vos toilettes de bord",
+    "pour": "Bloc sale ou fermé",
+    "plus": "Toujours propres",
+    "moins": "Eau et cassette à gérer",
+    "budget": "Déjà à bord",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Emplacement avec sanitaire privé",
+    "pour": "Séjour long, famille",
+    "plus": "Rien à partager",
+    "moins": "Plus cher",
+    "budget": "Supplément par nuit",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Médiateur : possible après une réclamation écrite sans réponse, dans l'année"
+  ],
+  "attention": "N'utilisez pas le même bac pour la vaisselle et pour la cassette des toilettes, même si quelqu'un l'a fait avant vous.",
+  "astuce": "Allez-y juste après le passage du ménage, en milieu de matinée ou d'après-midi : c'est plus propre et plus tranquille.",
+  "voir": [
+   "eau-sans-douche",
+   "camping-ou-aire",
+   "camping-reservation"
+  ],
+  "sources": [
+   {
+    "url": "https://www.campings.com/fr/content/tout-savoir-sur-le-camping/faq-camping/que-faire-si-le-camping-est-insalubre",
+    "titre": "Que faire si le camping est insalubre ?",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.consoglobe.com/litige-camping-cg",
+    "titre": "Litige au camping : comment s'en sortir ?",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "bombe-lacrymogene-voyage",
+  "theme": "securite",
+  "type": "savoir-faire",
+  "titre": "Puis-je emporter une bombe lacrymogène dans mon camping-car ?",
+  "mots": [
+   "gaz lacrymogène",
+   "spray au poivre",
+   "se défendre",
+   "arme de défense",
+   "maroc bombe lacrymogène",
+   "portugal bombe lacrymogène",
+   "couteau dans le camping-car",
+   "matraque"
+  ],
+  "reponse": "Laissez-la à la maison. En France, la transporter sans raison valable est interdit, et « me défendre » ne suffit pas. Au Maroc et au Portugal, elle est strictement interdite : un camping-cariste a passé des heures en garde à vue.",
+  "verifier": [
+   {
+    "quoi": "En avez-vous une à bord ?",
+    "comment": "Regardez portières, boîte à gants, chevet.",
+    "si": "Oui : sortez-la avant tout voyage."
+   },
+   {
+    "quoi": "Vos couteaux",
+    "comment": "Sont-ils des couteaux de cuisine, rangés dans la cuisine ?",
+    "si": "Couteau de chasse ou poignard à portée de main : à laisser."
+   },
+   {
+    "quoi": "Le pays",
+    "comment": "Lisez la page « Conseils aux voyageurs ».",
+    "si": "Chaque pays a sa règle, et la douane l'applique."
+   }
+  ],
+  "etapes": [
+   "Retirez la bombe avant le départ.",
+   "Rangez les couteaux de cuisine dans leur tiroir, les outils dans leur caisse.",
+   "Remplacez-la par des moyens permis partout : alarme, verrous, lumière, sirène de poche.",
+   "En cas de menace : restez enfermé, klaxonnez, démarrez, appelez le 112."
+  ],
+  "solutions": [
+   {
+    "nom": "Sirène personnelle et lampe puissante",
+    "pour": "Peur la nuit",
+    "plus": "Permises, elles font fuir et réveillent",
+    "moins": "Ne bloquent pas une porte",
+    "budget": "Petit budget",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Verrous de cabine et de cellule",
+    "pour": "Tous",
+    "plus": "On dort mieux",
+    "moins": "À fermer chaque soir",
+    "budget": "Moyen",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Alarme de camping-car",
+    "pour": "Aires et parkings",
+    "plus": "Prévient avant l'ouverture",
+    "moins": "Réglage à apprendre",
+    "budget": "Moyen à élevé",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "France : amende jusqu'à 750 € pour un transport sans raison valable (Service-Public.fr)"
+  ],
+  "attention": "Un voleur peut retourner l'arme contre vous, et le gaz dans une cellule fermée vous touche en premier.",
+  "astuce": "Clé sur le contact, passage libre et rideaux de cabine faciles à ouvrir : partir reste la meilleure défense.",
+  "voir": [
+   "peur-la-nuit",
+   "securite-verrous-cellule",
+   "securite-alarme-choisir",
+   "papiers-voyage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33658",
+    "titre": "Peut-on porter une arme pour se défendre ? (Service Public)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-informations-utiles",
+    "titre": "Maroc : informations utiles (France Diplomatie)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/25363-les-bombes-lacrymogenes-interdites-au-portugal/",
+    "titre": "Bombes lacrymogènes interdites au Portugal",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "plaque-carte-grise-differente",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Le poids de ma carte grise n'est pas celui de la plaque du véhicule",
+  "mots": [
+   "plaque constructeur",
+   "ptac différent",
+   "deux plaques",
+   "plaque du carrossier",
+   "erreur carte grise",
+   "contrôle technique identification",
+   "numéro de série illisible"
+  ],
+  "reponse": "Un camping-car a souvent deux plaques : celle du porteur et celle du fabricant de la cellule. C'est la dernière, celle du camping-car fini, qui doit correspondre à la carte grise. Si le chiffre est faux, faites corriger la carte grise avant de vendre ou de partir.",
+  "verifier": [
+   {
+    "quoi": "La carte grise",
+    "comment": "Case F.2 : poids maximum. Case E : numéro du véhicule.",
+    "si": "Notez les deux."
+   },
+   {
+    "quoi": "Les plaques",
+    "comment": "Sous le capot, dans l'entrée de porte cabine ou près de la marche.",
+    "si": "Deux plaques, deux poids : comparez celle qui porte le nom de la marque du camping-car."
+   },
+   {
+    "quoi": "Le numéro du véhicule",
+    "comment": "Même numéro partout, lettre par lettre ?",
+    "si": "Différent : n'achetez pas, ou faites vérifier tout de suite."
+   }
+  ],
+  "etapes": [
+   "Photographiez les deux plaques et la carte grise.",
+   "Demandez au constructeur de la cellule un certificat de conformité ou une attestation de poids.",
+   "Demandez la correction de la carte grise en ligne, avec ce document.",
+   "Plaque abîmée ou absente : demandez un duplicata au constructeur.",
+   "En attendant, respectez toujours le poids le plus bas."
+  ],
+  "solutions": [
+   {
+    "nom": "Attestation du constructeur",
+    "pour": "Poids différent",
+    "plus": "Document accepté par l'administration",
+    "moins": "Parfois payant, quelques semaines",
+    "budget": "Selon marque",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Correction de la carte grise",
+    "pour": "Erreur de saisie",
+    "plus": "Règle le problème pour la vente",
+    "moins": "Dossier en ligne",
+    "budget": "Souvent gratuit si l'erreur vient de l'administration",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Au contrôle technique, une plaque manquante, illisible ou différente est un défaut mineur : pas de contre-visite pour ce seul point (instruction technique de 2022)"
+  ],
+  "attention": "Un numéro de véhicule gratté ou différent peut cacher un vol : ne signez rien.",
+  "astuce": "À l'achat, faites ce contrôle avant même d'ouvrir la cellule : il prend deux minutes.",
+  "voir": [
+   "baisser-ptac",
+   "augmenter-ptac",
+   "papiers-achat",
+   "ct-fourgon-refuse",
+   "controle-technique"
+  ],
+  "sources": [
+   {
+    "url": "https://fna.fr/wp-content/uploads/2023/05/IT-VL-F0K-IDENTIFICATION-20220729-1.pdf",
+    "titre": "Contrôle technique : identification du véhicule (instruction technique)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.pays-de-la-loire.developpement-durable.gouv.fr/IMG/pdf/glossaire_van_amenage-2.pdf",
+    "titre": "Glossaire des véhicules aménagés (DREAL Pays de la Loire)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "garantie-loin-du-vendeur",
+  "theme": "admin",
+  "type": "savoir-faire",
+  "titre": "En voyage, un autre concessionnaire doit-il réparer sous garantie ?",
+  "mots": [
+   "garantie autre concession",
+   "acheté ailleurs",
+   "concessionnaire refuse la garantie",
+   "garantie à l'étranger",
+   "panne en voyage sous garantie",
+   "garantie vie à l'année",
+   "garantie usage permanent"
+  ],
+  "reponse": "Pour le porteur (moteur, boîte, freins), oui en général : tout le réseau de la marque applique la garantie. Pour la cellule et les appareils, il faut l'accord du vendeur ou du fabricant avant les travaux. Demandez toujours cet accord par écrit.",
+  "verifier": [
+   {
+    "quoi": "Quelle garantie ?",
+    "comment": "Porteur, cellule ou appareil : trois livrets différents.",
+    "si": "Cherchez « réseau », « étranger » et « accord préalable »."
+   },
+   {
+    "quoi": "L'usage prévu",
+    "comment": "Le livret parle-t-il d'usage de loisir ou occasionnel ?",
+    "si": "Vous vivez dedans toute l'année : demandez une réponse écrite avant d'acheter."
+   },
+   {
+    "quoi": "Peut-on attendre ?",
+    "comment": "Panne gênante ou dangereuse ?",
+    "si": "Gênante : notez, photographiez, écrivez au vendeur, et réparez au retour."
+   }
+  ],
+  "etapes": [
+   "Appelez le vendeur, puis envoyez photos et description par courriel.",
+   "Demandez-lui un accord écrit et l'adresse d'un atelier proche.",
+   "Appareil (chauffage, frigo) : appelez aussi le service du fabricant, qui a son propre réseau.",
+   "Faites faire un devis et envoyez-le avant les travaux.",
+   "Gardez la facture détaillée et les pièces remplacées."
+  ],
+  "solutions": [
+   {
+    "nom": "Réseau de la marque du porteur",
+    "pour": "Moteur, boîte, freins",
+    "plus": "Garantie valable partout, souvent aussi à l'étranger",
+    "moins": "Place limitée pour un camping-car",
+    "budget": "Gratuit sous garantie",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Service du fabricant de l'appareil",
+    "pour": "Chauffage, frigo, WC",
+    "plus": "Techniciens formés",
+    "moins": "Rendez-vous parfois long",
+    "budget": "Gratuit sous garantie",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Réparation payée puis remboursée",
+    "pour": "Vendeur d'accord par écrit",
+    "plus": "Le voyage continue",
+    "moins": "Avance d'argent",
+    "budget": "Selon panne",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Garantie légale : 2 ans, due par le vendeur, qui a 30 jours pour réparer (Service Public)"
+  ],
+  "attention": "Une réparation faite sans prévenir est la première raison de refus : l'accord d'abord, les travaux ensuite.",
+  "astuce": "L'entretien du moteur chez un garagiste hors réseau n'annule pas la garantie, s'il suit le carnet et que vous gardez les factures.",
+  "voir": [
+   "garantie-conformite",
+   "garantie-commerciale",
+   "garantie-etancheite",
+   "neuf-plein-de-defauts"
+  ],
+  "sources": [
+   {
+    "url": "https://www.justice.fr/fiche/garantie-legale-conformite",
+    "titre": "Garantie légale de conformité (Service Public)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.quechoisir.org/actualite-automobile-reparation-hors-reseau-garantie-conservee-n6667",
+    "titre": "Réparation hors réseau, garantie conservée",
+    "langue": "fr"
+   },
+   {
+    "url": "https://mobiliteclub.fr/votre-mobilite/reglementation/ping-pong-entre-lorganisme-de-garantie-et-le-constructeur-dun-camping-car/",
+    "titre": "Camping-car : entre l'organisme de garantie et le constructeur",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "courant-coupe-absence-gel",
+  "theme": "chauffage",
+  "type": "savoir-faire",
+  "titre": "Le courant du camping coupe pendant mon absence : comment éviter que tout gèle ?",
+  "mots": [
+   "coupure de courant",
+   "borne qui disjoncte la nuit",
+   "chauffage électrique arrêté",
+   "alerte température",
+   "surveiller la température à distance",
+   "hiver au camping",
+   "gel pendant l'absence"
+  ],
+  "reponse": "Ne comptez jamais sur le 230 V seul quand il gèle. Réglez le chauffage sur gaz, ou gaz et électricité ensemble, avec une bouteille pleine. Ajoutez une alerte de température sur votre téléphone, et quelqu'un sur place qui peut aller voir.",
+  "verifier": [
+   {
+    "quoi": "Votre chauffage",
+    "comment": "Dans la notice : que fait-il quand le 230 V s'arrête, et quand il revient ?",
+    "si": "S'il s'éteint et ne repart pas seul : passez au gaz avant de partir."
+   },
+   {
+    "quoi": "L'essai",
+    "comment": "Un jour où vous êtes là, débranchez le câble pendant une heure.",
+    "si": "Le chauffage continue : c'est bon. Sinon, vous le savez."
+   },
+   {
+    "quoi": "Le gaz et la batterie",
+    "comment": "Bouteille pleine de propane, batterie chargée.",
+    "si": "Même au gaz, le ventilateur a besoin de la batterie."
+   },
+   {
+    "quoi": "La borne",
+    "comment": "Combien d'ampères ? Quels appareils branchés ?",
+    "si": "Elle coupe dès que vous ajoutez un radiateur : baissez la puissance."
+   }
+  ],
+  "etapes": [
+   "Absence courte : chauffage à 10-12 °C au gaz ou en mode mixte, placards d'eau ouverts, pompe coupée.",
+   "Laissez votre numéro à l'accueil et au voisin.",
+   "Réglez une alerte sous 5 °C sur le téléphone.",
+   "Absence de plus de deux ou trois jours, ou grand froid : videz toute l'eau, c'est la seule vraie sécurité."
+  ],
+  "solutions": [
+   {
+    "nom": "Mode gaz, ou gaz et électricité",
+    "pour": "Chauffage qui le permet",
+    "plus": "Rien à acheter",
+    "moins": "Consomme du gaz",
+    "budget": "Prix du gaz",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Vider l'eau avant de partir",
+    "pour": "Longue absence",
+    "plus": "Plus rien ne peut geler",
+    "moins": "Un quart d'heure de travail",
+    "budget": "Gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Capteur de température relié au téléphone",
+    "pour": "Absences fréquentes",
+    "plus": "Prévient à distance",
+    "moins": "Réseau mobile et abonnement à vérifier",
+    "budget": "Moyen",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Inverseur automatique entre deux bouteilles",
+    "pour": "Hiver sur place",
+    "plus": "Le gaz ne s'arrête pas la nuit",
+    "moins": "À poser par un professionnel",
+    "budget": "Moyen",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Jamais de radiateur électrique d'appoint allumé sans personne à bord.",
+  "astuce": "Choisissez une alarme qui a sa propre batterie : celle qui dépend du 230 V se tait quand il coupe.",
+  "voir": [
+   "couper-chauffage-absence",
+   "chauffage-a-distance",
+   "gel-surprise",
+   "eau-empecher-gel"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/7-winterpannen-im-wohnmobil-vermeiden-sie-diese-kleinen-fehler/",
+    "titre": "Sept pannes d'hiver en camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/systemes-de-chauffage-.php",
+    "titre": "Systèmes de chauffage pour camping-cars (TCS)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/module-de-temperature-e-temperature.html",
+    "titre": "Module de surveillance de la température pour camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ }
+]

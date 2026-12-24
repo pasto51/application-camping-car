@@ -14,7 +14,14 @@
    "assistance interdite autoroute",
    "tarif dépannage autoroute",
    "tomber en panne sur la voie rapide",
-   "je suis en panne que faire"
+   "je suis en panne que faire",
+   "Je tombe en panne sur l'autoroute, que faire",
+   "panne autoroute camping car",
+   "dépannage camping car prix",
+   "remorquage camping car",
+   "dépanneuse trop petite",
+   "assistance camping car",
+   "plus de 3,5t dépannage"
   ],
   "reponse": "Mettez-vous à l'abri derrière la glissière, puis appelez depuis une borne orange (ou le 112). En France, seul un dépanneur agréé a le droit de venir sur l'autoroute : votre assistance vous rembourse ensuite, elle ne vient pas. Jusqu'à 3,5 tonnes, le prix est fixé par l'État ; au-dessus, il est libre.",
   "verifier": [
@@ -115,7 +122,9 @@
    "voyant rouge je m'arrête",
    "dépannage camping-car",
    "ça marche plus",
-   "panne de moteur"
+   "panne de moteur",
+   "fine gasolio motore vecchio aria",
+   "me quedé sin gasoil"
   ],
   "reponse": "Mettez d'abord les personnes à l'abri, signalez le véhicule, puis cherchez la panne. Le gilet se met avant de sortir, le triangle se pose si le véhicule gêne. Un voyant rouge ou un bruit qui touche les freins ou la direction : on ne repart pas.",
   "verifier": [
@@ -216,7 +225,11 @@
    "assistance 0 km",
    "garantie dépannage poids longueur",
    "dépanneuse poids lourd",
-   "l'assurance veut pas venir"
+   "l'assurance veut pas venir",
+   "dépanneuse camping-car",
+   "assistance refuse camping-car",
+   "longueur maximum assistance",
+   "poids maximum dépannage"
   ],
   "reponse": "Pas toujours. Beaucoup de contrats s'arrêtent à 3,5 tonnes, et certains fixent une longueur, une hauteur ou une somme maximum. Lisez trois lignes de votre contrat avant de partir : poids, dimensions, plafond de remorquage.",
   "verifier": [
@@ -400,7 +413,20 @@
    "batterie morte",
    "démarreur portable",
    "ponter les batteries",
-   "batterie du porteur"
+   "batterie du porteur",
+   "Mon camping-car ne démarre plus",
+   "démarre pas",
+   "ça broute et cale",
+   "démarre et s'arrête",
+   "clé pas reconnue",
+   "clic au démarrage",
+   "moteur muet",
+   "code clé",
+   "en panne sur l'aire",
+   "clac clac et rien",
+   "batterie faible par -25",
+   "démarrage impossible au ski",
+   "démarre pas après l'hiver"
   ],
   "reponse": "Rouge sur le plus, noir sur une masse métallique du moteur, jamais directement sur le moins de la batterie à plat. Sur beaucoup de fourgons, la batterie est sous le plancher de la cabine, mais une prise « plus » est prévue sous le capot, sous une petite trappe.",
   "verifier": [
@@ -512,7 +538,9 @@
    "clé en croix",
    "où mettre le cric",
    "roue de secours sous le véhicule",
-   "treuil roue de secours"
+   "treuil roue de secours",
+   "treuil de roue de secours bloqué",
+   "roue de secours coincée"
   ],
   "reponse": "Faites-le seulement sur un sol plat et dur, loin de la circulation, et si vous avez déjà essayé une fois. Sinon, appelez l'assistance : la roue est lourde, le véhicule aussi, et sur l'autoroute c'est interdit de fait.",
   "verifier": [
@@ -612,7 +640,14 @@
    "vis dans le pneu",
    "réparer un pneu",
    "compresseur 12v pneu",
-   "mèche pneu"
+   "mèche pneu",
+   "Quel compresseur pour mes pneus",
+   "compresseur 12v camping car",
+   "gonfleur camping car",
+   "gonfler à 5 bars",
+   "station qui monte à 5 bars",
+   "compresseur qui chauffe",
+   "manomètre"
   ],
   "reponse": "Il bouche un petit trou dans la bande de roulement (4 mm au plus) pour aller au garage, à 80 km/h maximum. Il ne répare ni un flanc coupé, ni un pneu qui a roulé à plat. Ne retirez pas le clou.",
   "verifier": [
@@ -716,7 +751,20 @@
    "crevaison en vacances",
    "pneu introuvable",
    "faut-il une roue de secours",
-   "kit ou roue de secours"
+   "kit ou roue de secours",
+   "kit anti-crevaison",
+   "crevaison autoroute",
+   "bombe crevaison",
+   "rueda de repuesto dónde",
+   "ruota di scorta van",
+   "Je n'ai pas de roue de secours",
+   "roue de secours ou kit",
+   "crevaison camping car",
+   "où mettre une roue de secours",
+   "cric camping car",
+   "bombe anti crevaison",
+   "changer une roue 3,5 tonnes",
+   "changer une roue camping car"
   ],
   "reponse": "Pas pour des vacances en Europe, si vous avez un kit prévu pour utilitaire, un compresseur assez fort et une assistance qui dépanne votre poids. Pour les pistes, le grand Nord ou les pays peu équipés, emportez une vraie roue ou au moins un pneu de votre taille.",
   "verifier": [
@@ -818,7 +866,20 @@
    "118r",
    "changer les pneus",
    "marque de pneu",
-   "pneu renforcé"
+   "pneu renforcé",
+   "pneu CP ou C",
+   "pneu hiver camping-car taille",
+   "CP-Reifen C-Reifen",
+   "CP banden camper",
+   "Pneus camping-car (CP), camionnette (C), hiver ou 4 saisons",
+   "michelin agilis camper",
+   "pneu 4 saisons camping car",
+   "pneus cp obligatoires",
+   "pneu hiver",
+   "pneus m+s",
+   "3pmsf",
+   "changer de dimension",
+   "pneu neige"
   ],
   "reponse": "Les pneus marqués CP sont faits pour les camping-cars : ils supportent une forte charge en permanence et de longs arrêts. Ils ne sont pas obligatoires ; des pneus C (camionnette) sont permis si la taille, l'indice de charge et l'indice de vitesse sont ceux de vos papiers.",
   "verifier": [
@@ -923,7 +984,21 @@
    "pression à froid",
    "pression selon le poids",
    "tableau de pression",
-   "bandenspanning"
+   "bandenspanning",
+   "pression pneus 5,5 bar",
+   "bandenspanning camper",
+   "mesurer à froid",
+   "pressione gomme camper",
+   "presión neumáticos camping",
+   "Quelle pression mettre dans mes pneus",
+   "pression pneu camping car",
+   "pneus cp",
+   "gonfler ducato",
+   "pression à vide ou en charge",
+   "pression pneus avant arrière",
+   "Quelle pression et quels pneus pour mon camping-car",
+   "pneus CP ou C",
+   "quatre saisons"
   ],
   "reponse": "Partez toujours de l'étiquette du véhicule ou de la notice. Pour des pneus CP sur un fourgon de 3,5 t, c'est souvent 5 à 5,5 bars. Si vos essieux pesés sont bien plus légers que le maximum, le fabricant du pneu peut donner une pression plus basse, plus confortable.",
   "verifier": [
@@ -1043,7 +1118,15 @@
    "lire la date sur un pneu",
    "pneus vieux mais pas usés",
    "durée de vie pneu",
-   "reifenalter"
+   "reifenalter",
+   "âge pneus camping-car",
+   "pneus craquelés",
+   "Reifenalter Wohnmobil",
+   "Quand faut-il changer les pneus",
+   "pneus 6 ans",
+   "pneus de camping car usés",
+   "pneu déformé après l'hiver",
+   "pneu éclaté"
   ],
   "reponse": "Cherchez « DOT » sur le flanc : les quatre derniers chiffres donnent la semaine et l'année (2721 = 27e semaine de 2021). Un constructeur de camping-cars demande de changer à 6 ans, le TCS (automobile-club suisse) à 8 ans, Continental à 10 ans au plus tard, roue de secours comprise, même s'il reste du dessin.",
   "verifier": [
@@ -1150,7 +1233,25 @@
    "moteur cassé courroie",
    "courroie âge",
    "30000 km et 8 ans",
-   "chaîne ou courroie"
+   "chaîne ou courroie",
+   "courroie Ducato 2.3 âge",
+   "Zahnriemen Wohnmobil Alter",
+   "courroie 10 ans 30 000 km",
+   "distributieriem camper",
+   "Quand changer la courroie de distribution",
+   "kit distribution",
+   "courroie ou chaine",
+   "prix distribution",
+   "peu de kilomètres mais vieux",
+   "pompe à eau distribution",
+   "courroie de distribution ducato 2.3",
+   "courroie distribution temps ou km",
+   "kit distribution camping-car",
+   "je roule peu faut-il changer la courroie",
+   "Quel entretien pour le moteur : vidange, courroie",
+   "vidange ducato",
+   "quand changer la distribution",
+   "révision camping car prix"
   ],
   "reponse": "Oui : elle vieillit même à l'arrêt. Sur un Ducato à courroie, un grand réseau de garages conseille de la changer tous les 5 ans, même avec peu de kilomètres. Si elle casse, le moteur peut être détruit.",
   "verifier": [
@@ -1203,6 +1304,11 @@
     "url": "https://www.ad.fr/guides/guide-conseil/distribution/courroie-de-distribution-fiat-ducato-quand-la-changer-et-a-quel-prix",
     "titre": "AD : courroie de distribution du Fiat Ducato, quand et à quel prix",
     "langue": "fr"
+   },
+   {
+    "url": "https://kfz-dietrich.com/blog/fiat-ducato-wohnmobil-basis-typische-probleme/",
+    "titre": "Atelier Dietrich : faiblesses connues du Ducato 2.3",
+    "langue": "de"
    }
   ],
   "confiance": "élevée"
@@ -1430,7 +1536,11 @@
    "tremblement",
    "plomb d'équilibrage",
    "tire d'un côté",
-   "vibre entre 80 et 100"
+   "vibre entre 80 et 100",
+   "vibration 90 km/h",
+   "ça tremble à 80",
+   "vibration caisse ducato",
+   "volant moteur bi-masse"
   ],
   "reponse": "Le volant tremble seulement à vitesse élevée : équilibrage. Le véhicule tire d'un côté ou les pneus s'usent sur un bord : géométrie. Ça tremble seulement en freinant : disques de frein.",
   "verifier": [
@@ -1530,7 +1640,13 @@
    "ça tape au démarrage",
    "flat spot",
    "standplatten",
-   "volant vibre après des mois sans rouler"
+   "volant vibre après des mois sans rouler",
+   "méplats pneus stockage",
+   "vierkante banden camper",
+   "Le volant vibre après des mois sans rouler",
+   "pneu aplati",
+   "méplat pneu",
+   "vibration après hivernage"
   ],
   "reponse": "Souvent, oui : après des semaines sans bouger, le pneu garde un petit plat là où il touchait le sol. Un plat léger s'efface en roulant, pneus à la bonne pression. S'il reste après quelques dizaines de kilomètres, faites contrôler les pneus.",
   "verifier": [
@@ -1621,7 +1737,14 @@
    "pneu qui chauffe",
    "reifenplatzer",
    "que faire si un pneu éclate",
-   "reventón"
+   "reventón",
+   "Un pneu arrière a éclaté sur l'autoroute",
+   "rebentamento de pneu",
+   "scoppio pneumatico",
+   "Un pneu peut-il éclater à cause de la chaleur",
+   "éclatement pneu autoroute été",
+   "pression pneus canicule",
+   "pneu vieux camping-car"
   ],
   "reponse": "Un pneu éclate surtout quand il est trop vieux, pas assez gonflé ou trop chargé, puis que la chaleur s'ajoute. La veille du départ, contrôlez les trois : pression à froid, date, poids sur l'essieu arrière.",
   "verifier": [
@@ -1743,7 +1866,16 @@
    "adblue périmé",
    "où acheter de l'adblue",
    "bidon adblue hiver",
-   "adblue camping-car qui dort"
+   "adblue camping-car qui dort",
+   "AdBlue -11 degrés",
+   "bidon AdBlue éclaté",
+   "L’AdBlue a cristallisé après des mois d’arrêt",
+   "cristaux blancs AdBlue",
+   "AdBlue vieux",
+   "AdBlue kristallisiert Wohnmobil",
+   "L'AdBlue gèle-t-il en hiver",
+   "adblue -11",
+   "voyant adblue par grand froid"
   ],
   "reponse": "C'est le liquide du bouchon bleu, à part du gazole, sur les diesels récents. Remplissez dès la première alerte : réservoir vide, le moteur ne redémarre plus. Essuyez tout ce qui déborde, car il sèche en cristaux qui bouchent.",
   "verifier": [
@@ -1861,7 +1993,10 @@
    "odeur de brûlé en roulant",
    "décalaminage",
    "fap encrassé",
-   "partikelfilter"
+   "partikelfilter",
+   "FAP camping-car",
+   "régénération interrompue",
+   "DPF Wohnmobil Kurzstrecke"
   ],
   "reponse": "Le filtre se nettoie tout seul, mais seulement quand l'échappement est très chaud. Après plusieurs petits trajets, faites un vrai parcours sur route ou autoroute, moteur chaud, à allure stable. C'est gratuit et cela suffit le plus souvent.",
   "verifier": [
@@ -1963,7 +2098,11 @@
    "vidange",
    "huile ducato",
    "mon moteur boit de l'huile",
-   "voyant de pression d'huile"
+   "voyant de pression d'huile",
+   "Le voyant de pression d’huile ou de température s’allume",
+   "voyant rouge huile",
+   "moteur qui surchauffe",
+   "aiguille de température"
   ],
   "reponse": "Véhicule à plat, moteur arrêté depuis 30 minutes : le niveau doit être entre les deux repères de la jauge. En ajouter un peu entre deux vidanges est normal. N'utilisez que l'huile dont la norme est écrite dans votre notice.",
   "verifier": [
@@ -2042,7 +2181,18 @@
    "boue noire dans le gazole",
    "ratés du moteur après l'hiver",
    "dieselpest",
-   "eau dans le filtre à gazole"
+   "eau dans le filtre à gazole",
+   "peste du diesel",
+   "diesel bacterie camper",
+   "eau dans le gasoil",
+   "voyant filtre gazole",
+   "purger filtre gasoil",
+   "présence eau carburant",
+   "Après un plein douteux, mon moteur démarre puis cale",
+   "mauvais gasoil",
+   "gazole sale",
+   "injecteurs hs après un plein",
+   "mode dégradé après station"
   ],
   "reponse": "Oui, s'il y a un peu d'eau dans le réservoir : des microbes s'y installent et forment une boue qui bouche le filtre. La parade est simple : réservoir bien rempli avant l'arrêt, et rouler de temps en temps.",
   "verifier": [
@@ -2130,7 +2280,12 @@
    "monter sur les cales embrayage",
    "démarrage en côte",
    "ça sent le brûlé en manoeuvre",
-   "broute en marche arrière"
+   "broute en marche arrière",
+   "embrayage usé camping-car",
+   "moteur s'emballe quand j'accélère",
+   "combien de km un embrayage",
+   "capteur pédale embrayage ducato",
+   "contacteur d'embrayage"
   ],
   "reponse": "L'embrayage s'use surtout dans les manœuvres lentes : marche arrière en côte, montée sur les cales, démarrages répétés. Faites court, choisissez la marche avant quand c'est possible, et laissez refroidir s'il y a une odeur.",
   "verifier": [
@@ -2148,6 +2303,11 @@
     "quoi": "La pédale",
     "comment": "Elle reste au plancher ou change de hauteur.",
     "si": "Commande hydraulique en cause : atelier, évitez de rouler."
+   },
+   {
+    "quoi": "Régulateur muet ou démarrage refusé, pédale à fond ?",
+    "comment": "Essayez plusieurs fois.",
+    "si": "Le petit capteur en haut de la pédale : échange rapide en atelier."
    }
   ],
   "etapes": [
@@ -2186,6 +2346,7 @@
   "attention": "Un embrayage qui patine peut vous laisser en travers de la route en pleine montée : ne partez pas en montagne avec.",
   "astuce": "Sur certains Ducato, un broutement en marche arrière dans la pente est un défaut connu : en parler au réseau avant de payer.",
   "voir": [
+   "marche-arriere-broute",
    "p_embrayage",
    "x_marchearriere",
    "p_manoeuvre",
@@ -2207,6 +2368,11 @@
     "url": "https://www.camping-car-plus.com/equipement-exterieur/exterieur-cabine-cellule/cales-et-stabilisation/",
     "titre": "Camping-car Plus : prix des cales et plaques (décembre 2026)",
     "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/probleme-de-capteur-de-la-pedale-d-embrayage-sur-fiat-ducato/466426",
+    "titre": "Forum du Routard : capteur de pédale d'embrayage du Ducato",
+    "langue": "fr"
    }
   ],
   "confiance": "moyenne"
@@ -2226,7 +2392,22 @@
    "liquide bleu",
    "mettre de l'eau dans le radiateur",
    "antigel laponie",
-   "mauvais liquide sous le capot"
+   "mauvais liquide sous le capot",
+   "J'ai mis le mauvais liquide sous le capot",
+   "lave glace dans le liquide de refroidissement",
+   "eau dans l'huile",
+   "mauvais liquide",
+   "liquide de frein",
+   "trompé de bouchon moteur",
+   "erreur bocal",
+   "L'antigel de mon moteur protège-t-il assez pour la Laponie",
+   "liquide de refroidissement -40",
+   "antigel moteur grand froid",
+   "Mon liquide de refroidissement baisse sans fuite visible",
+   "perte de liquide de refroidissement",
+   "niveau d'eau moteur qui baisse",
+   "refroidisseur egr fuite",
+   "je remets du liquide souvent"
   ],
   "reponse": "Contrôle moteur froid seulement : le niveau doit être entre les repères du petit réservoir transparent. Prenez le liquide dont la norme est dans la notice : la couleur ne suffit pas, et on ne mélange pas deux types.",
   "verifier": [
@@ -2421,7 +2602,22 @@
    "frein moteur boîte auto",
    "vidange boîte automatique",
    "à-coups boîte robotisée",
-   "rapport non disponible"
+   "rapport non disponible",
+   "Comfort-Matic panne",
+   "vitesse non disponible Ducato",
+   "Gang nicht verfügbar",
+   "Ma boîte robotisée ou automatique fait des à-coups",
+   "boite comfortmatic",
+   "boite auto ducato",
+   "boite robotisée panne",
+   "passe pas les vitesses",
+   "durashift",
+   "boite powershift",
+   "comfort matic en panne",
+   "boite robotisée ducato",
+   "rapport indisponible",
+   "ne passe plus les vitesses comfortmatic",
+   "le moteur ne démarre pas avec la boîte robotisée"
   ],
   "reponse": "En ville et sur le plat, laissez-la faire. En longue descente, passez en manuel et descendez un ou deux rapports pour ne pas user les freins. En montée ou très chargé, utilisez la touche montagne si vous l'avez.",
   "verifier": [
@@ -2511,7 +2707,23 @@
    "rouille sous le véhicule",
    "ducato qui rouille",
    "unterbodenschutz",
-   "après un séjour à la mer"
+   "après un séjour à la mer",
+   "corrosion por sal",
+   "salitre",
+   "sale marino ruggine",
+   "Mon châssis rouille",
+   "antirouille châssis",
+   "rouille ducato",
+   "corrosion longeron",
+   "sel de mer",
+   "sel sur les routes",
+   "traiter le dessous",
+   "blaxon",
+   "Où regarder la rouille sur un porteur d’occasion",
+   "rouille passage de roue",
+   "corrosion châssis camping-car",
+   "rouille bas de caisse",
+   "vérifier rouille avant achat"
   ],
   "reponse": "Le sel de mer et le sel des routes sont les deux ennemis. Lavez le dessous après chaque séjour à la neige ou à la mer, puis faites poser une cire ou un traitement sur les parties en acier. Un véhicule neuf en profite le plus.",
   "verifier": [
@@ -2603,7 +2815,18 @@
    "antigel gazole",
    "-20 gazole",
    "plein d'été en montagne",
-   "winterdiesel"
+   "winterdiesel",
+   "gazole d’été dans le réservoir",
+   "Sommerdiesel Winter",
+   "plein de gazole hiver avant hivernage",
+   "gasoil gelé",
+   "moteur cale après quelques minutes par -17",
+   "filtre à gazole bouché par la paraffine",
+   "diesel figé",
+   "gazole arctique",
+   "gazole hiver",
+   "diesel polaire",
+   "plein avant le ski"
   ],
   "reponse": "Le gazole vendu en France du 1er novembre au 31 mars tient jusqu'à − 15 °C environ. Le piège, c'est un plein fait l'été, en automne ou dans un pays chaud. Refaites le plein sur place, dans la région froide, avant la première nuit.",
   "verifier": [
@@ -2701,7 +2924,11 @@
    "gazole dans le réservoir d'eau",
    "adblue dans le gazole",
    "trompé de pistolet",
-   "trompé de bouchon"
+   "trompé de bouchon",
+   "J’ai mis de l’AdBlue dans le réservoir de gazole",
+   "adblue dans le gasoil",
+   "erreur adblue gazole",
+   "trompé de réservoir"
   ],
   "reponse": "Ne démarrez pas, ne mettez même pas le contact : le mélange partirait dans le moteur. Faites pousser le véhicule, appelez l'assistance et faites vider le réservoir. Moteur jamais démarré, la réparation reste simple.",
   "verifier": [
@@ -2971,7 +3198,16 @@
    "dos d'âne",
    "entrée de parking en pente",
    "attelage qui frotte",
-   "überhang"
+   "überhang",
+   "porte-à-faux arrière",
+   "talonner rampe",
+   "Überhang setzt auf Fähre",
+   "L'arrière ou le dessous racle aux bosses",
+   "ça frotte en bas",
+   "racle sur le ferry",
+   "roulettes porte à faux",
+   "dos d'âne camping car",
+   "sortie de parking trop raide"
   ],
   "reponse": "Passez au pas et droit, ou légèrement en biais si la place le permet, avec quelqu'un dehors qui regarde. Alléger l'arrière fait remonter le véhicule tout de suite. Si cela touche souvent, des coussins d'air réglables relèvent l'arrière.",
   "verifier": [
@@ -3076,7 +3312,18 @@
    "lames fatiguées",
    "luftfederung",
    "coussin qui se dégonfle",
-   "charger plus lourd avec des coussins"
+   "charger plus lourd avec des coussins",
+   "suspensión neumática o ballestas",
+   "soffietti",
+   "arrière affaissé",
+   "renforcer la suspension",
+   "tangage",
+   "boudins arrière",
+   "camping car qui balance",
+   "amortisseurs",
+   "Mon camping-car s'affaisse à l'arrière ou balance",
+   "suspension pneumatique avis",
+   "tangage camping car"
   ],
   "reponse": "Ils aident les ressorts d'origine : l'arrière remonte, le véhicule penche moins et touche moins. Ils n'augmentent pas le poids permis. Si l'arrière est bas parce que vous êtes trop chargé, videz d'abord.",
   "verifier": [
@@ -3389,7 +3636,10 @@
    "peur dans les ronds-points",
    "élargisseurs de voie",
    "flotte à 80",
-   "tangue"
+   "tangue",
+   "dança na estrada",
+   "sbanda a 80 km/h",
+   "se va de lado"
   ],
   "reponse": "Commencez par ce qui est gratuit : pneus à la bonne pression, objets lourds en bas et entre les essieux, rien sur le toit, 10 km/h de moins. S'il penche encore : amortisseurs, puis coussins d'air.",
   "verifier": [
@@ -3506,7 +3756,14 @@
    "combien de kilos dans la soute",
    "charge essieu",
    "3500 kg mais essieu dépassé",
-   "achslast"
+   "achslast",
+   "charge maximum soute garage",
+   "vélos électriques trop lourds",
+   "surcharge essieu arrière",
+   "porte-à-faux camping-car",
+   "surcharge essieu",
+   "essieu arrière dépassé",
+   "amende surcharge essieu"
   ],
   "reponse": "C'est très courant, et c'est interdit même si le total est bon. Tout ce qui est derrière l'essieu arrière pèse plus que son poids, car cela fait bascule. Avancez les objets lourds entre les deux essieux.",
   "verifier": [
@@ -3921,7 +4178,11 @@
    "charge utile dépassée",
    "voyager léger",
    "dépasse 3,5 tonnes à quatre",
-   "kilos en trop"
+   "kilos en trop",
+   "peso en ruta",
+   "fuori peso",
+   "je dépasse de 500 kg",
+   "PTAC, MMA, MMTA"
   ],
   "reponse": "Commencez par l'eau : rouler avec 20 litres au lieu de 120 fait gagner 100 kg d'un coup, gratuitement. Ensuite la deuxième bouteille de gaz, la roue de secours, les réserves de nourriture et les livres.",
   "verifier": [
@@ -4035,7 +4296,16 @@
    "position route 20 litres",
    "robinet de trop plein",
    "eaux usées en roulant",
-   "fahrstellung"
+   "fahrstellung",
+   "Faut-il rouler avec le réservoir d’eau plein",
+   "poids eau camping-car",
+   "rouler réservoir plein ou vide",
+   "Fahrwasser",
+   "1 litre = 1 kg",
+   "eau pendant la route",
+   "réservoir plein en roulant",
+   "20 litres en roulant",
+   "poids de l'eau"
   ],
   "reponse": "Roulez avec peu : 20 à 40 litres pour les arrêts, puis le plein à l'arrivée. Rouler plein n'est pas interdit tant que ni le total ni un essieu ne dépasse la plaque. Les eaux usées et la cassette se vident toujours avant le départ.",
   "verifier": [
@@ -4219,7 +4489,10 @@
    "mal aux fesses",
    "confort conduite",
    "lombaires",
-   "mal après la route"
+   "mal après la route",
+   "siège conducteur trop haut",
+   "mal de dos conduite",
+   "Fahrersitz Ducato zu hoch"
   ],
   "reponse": "Réglez avant d'acheter : fesses au fond, cuisses posées jusque près du genou, pieds bien à plat. Si vos pieds pendent, le siège est trop haut pour vous. Un coussin adapté coûte bien moins cher qu'un siège neuf.",
   "verifier": [
@@ -4335,7 +4608,14 @@
    "gazole trop cher",
    "consommation intégral",
    "mode éco",
-   "13 litres aux 100"
+   "13 litres aux 100",
+   "Consommation : pourquoi je bois 13 litres aux 100",
+   "consommation camping car",
+   "conso ducato",
+   "réduire la consommation",
+   "gasoil trop cher",
+   "combien consomme un intégral",
+   "rouler moins vite"
   ],
   "reponse": "La vitesse d'abord : à 85 km/h, un camping-car mesuré par promobil buvait 9,3 litres aux 100 ; à 105 km/h, 11,9 ; à 120 km/h, 16,5. Lever le pied fait gagner plus que n'importe quel accessoire.",
   "verifier": [
@@ -4441,7 +4721,12 @@
    "camping-car qui dort",
    "programme d'entretien",
    "entretien au temps",
-   "mon camping-car roule peu"
+   "mon camping-car roule peu",
+   "Mon camping-car roule peu : que faut-il surveiller",
+   "véhicule qui dort",
+   "roulements qui rouillent",
+   "courroie de distribution âge",
+   "clim qui ne sert pas"
   ],
   "reponse": "Oui. Sur un véhicule qui dort, c'est le temps qui use : huile, liquide de frein, courroie, batterie, pneus. Suivez les années du plan d'entretien, pas seulement les kilomètres.",
   "verifier": [
@@ -4634,7 +4919,10 @@
    "vérifications avant long trajet",
    "outils à emporter",
    "pièces à emporter",
-   "panne évitable"
+   "panne évitable",
+   "contrôle avant départ camping-car",
+   "batterie faible huile basse",
+   "vakantiecheck camper"
   ],
   "reponse": "Deux semaines avant pour ce qui se répare, dix minutes la veille pour le reste. Pneus, huile, liquide de refroidissement, freins, feux, batterie : ce sont eux qui gâchent les vacances.",
   "verifier": [],
@@ -4717,7 +5005,11 @@
    "bruit de ferraille",
    "bruit sous le véhicule",
    "ça grince",
-   "lames de ressort qui grincent"
+   "lames de ressort qui grincent",
+   "bruit sous le camping-car",
+   "claquement en passant les vitesses",
+   "couinement au démarrage",
+   "cognement sur les bosses"
   ],
   "reponse": "Notez quand il apparaît : c'est ce qui permet de trouver. Un bruit qui suit la vitesse vient des roues ; s'il suit le régime du moteur, du moteur ; au freinage, des freins ; sur les bosses, de la suspension ou de la cellule.",
   "verifier": [
@@ -4829,7 +5121,14 @@
    "roues jumelées",
    "heckantrieb",
    "ducato ou sprinter",
-   "quel porteur"
+   "quel porteur",
+   "Mon camping-car traction avant patine dans les côtes enneigées",
+   "camping-car patine sur la neige",
+   "roues avant qui patinent",
+   "coincé dans la neige",
+   "traction ou propulsion camping-car",
+   "patiner dans la boue",
+   "ducato patine"
   ],
   "reponse": "La traction avant va à la plupart des gens : plancher bas, plus de charge, moins chère. La propulsion est meilleure très chargé, en côte ou avec une remorque. Le 4x4 sert surtout à ceux qui quittent vraiment les routes.",
   "verifier": [
@@ -4924,7 +5223,10 @@
    "130 ch trop juste",
    "stage 1",
    "reprog",
-   "agrandir le réservoir ducato"
+   "agrandir le réservoir ducato",
+   "Reprogrammer le moteur, est-ce une bonne idée",
+   "consommation après reprog",
+   "plus de couple"
   ],
   "reponse": "Cela donne plus de force en côte, mais avec un risque pour la garantie, l'assurance et la conformité du véhicule. Cherchez d'abord pourquoi il manque de force : surcharge, filtre à air, turbo ou mode dégradé.",
   "verifier": [
@@ -5014,7 +5316,13 @@
    "batterie grand froid",
    "laisser tourner le moteur pour se chauffer",
    "ça démarre pas par grand froid",
-   "motorvärmare"
+   "motorvärmare",
+   "Je veux un chauffe-moteur pour démarrer par -30 °C",
+   "block heater",
+   "prise chauffe moteur scandinavie",
+   "Defa Calix",
+   "moteur au ralenti en hiver",
+   "chauffer avec le moteur"
   ],
   "reponse": "Quatre choses comptent : une batterie en forme, un antigel moteur mesuré, une huile à la bonne norme et du gazole acheté sur place. Un équipage suédois raconte que son Fiat a démarré à − 30 °C sans réchauffeur : c'est un confort, surtout pour qui y retourne souvent.",
   "verifier": [
@@ -5134,7 +5442,16 @@
    "pneus tout terrain",
    "protection sous moteur",
    "préparer le véhicule pour le désert",
-   "tôle ondulée"
+   "tôle ondulée",
+   "filtre à air plein de sable",
+   "poussière moteur désert",
+   "camping-car n'avance plus après piste",
+   "contrôle avant voyage chaleur",
+   "niveaux avant Maroc",
+   "révision camping-car été",
+   "suspension fourgon qui tape",
+   "pneus tout-terrain camping-car",
+   "rehausser fourgon aménagé"
   ],
   "reponse": "Sur route goudronnée, rien de spécial : une révision un mois avant et des pneus en bon état. Pour des kilomètres de piste, changez le filtre à air plus souvent, emportez-en un, et prenez des pneus solides dans une taille courante.",
   "verifier": [
@@ -5238,7 +5555,22 @@
    "est-ce dur à conduire",
    "prise en main",
    "différence avec une voiture",
-   "débutant"
+   "débutant",
+   "premier voyage camping-car",
+   "débutant camping-car",
+   "Anfängerfehler Wohnmobil",
+   "j’ai peur de conduire",
+   "J'ai peur de conduire un engin aussi gros",
+   "peur de conduire un camping car",
+   "débuter conduite",
+   "apprendre à conduire",
+   "stage de conduite camping car",
+   "ma femme n'ose pas conduire",
+   "premier trajet",
+   "stressé au volant",
+   "gabarit",
+   "conduire camping car débutant",
+   "porte à faux"
   ],
   "reponse": "Sur un grand parking vide, une demi-heure, véhicule chargé. Freiner, tourner serré, reculer, regarder l'arrière balayer : ensuite la route paraît simple. Trois choses changent : il est plus haut, plus long et il s'arrête moins vite.",
   "verifier": [
@@ -5428,7 +5760,11 @@
    "largeur avec rétroviseurs",
    "trottoir",
    "se centrer dans la voie",
-   "2,30 m"
+   "2,30 m",
+   "Comment garder le camping-car au milieu de sa voie",
+   "trop large sur la route",
+   "rétroviseurs qui frôlent",
+   "largeur camping-car conduite"
   ],
   "reponse": "Regardez loin devant, au milieu de votre voie, pas le bord. Puis contrôlez dans les deux rétroviseurs : la ligne doit être à la même distance de chaque côté.",
   "verifier": [
@@ -5518,7 +5854,13 @@
    "je n'ai pas vu la voiture",
    "rétroviseur grand angle",
    "caméra latérale",
-   "amende autocollant"
+   "amende autocollant",
+   "Faut-il coller les autocollants d'angles morts",
+   "sticker angle mort",
+   "autocollant angles morts camping car",
+   "135 euros angle mort",
+   "angle mort poids lourd",
+   "camping car 3,5t autocollant"
   ],
   "reponse": "Vous ne voyez ni juste derrière, ni le long du flanc droit, ni une voiture collée à votre portière. Les autocollants « angles morts » sont obligatoires en France au-dessus de 3,5 tonnes, camping-cars étrangers compris. À 3,5 tonnes ou moins, ils ne le sont pas.",
   "verifier": [
@@ -5764,7 +6106,16 @@
    "reculer seul",
    "entrer en marche arrière",
    "place étroite",
-   "parking en épi"
+   "parking en épi",
+   "J’aimerais ne plus rien rater en marche arrière",
+   "radar de recul camping-car",
+   "angle mort arrière",
+   "Je ne vois rien derrière quand je recule",
+   "angle mort",
+   "rétroviseur grand angle",
+   "reculer camping car",
+   "personne pour me guider",
+   "j'ai reculé dans un muret"
   ],
   "reponse": "Descendez et regardez avant de reculer : c'est le réflexe des chauffeurs. Reculez ensuite au pas, avec de petits coups de volant, et arrêtez-vous dès que vous ne savez plus.",
   "verifier": [
@@ -5876,7 +6227,10 @@
    "guidage",
    "signaux",
    "co-pilote",
-   "manœuvre en couple"
+   "manœuvre en couple",
+   "guider en marche arrière",
+   "gestes pour garer le camping-car",
+   "manœuvre à deux"
   ],
   "reponse": "Mettez-vous d'accord sur cinq signes avant de bouger, et une seule personne guide. Règle d'or : le conducteur ne voit plus le guide, il s'arrête.",
   "verifier": [
@@ -5968,7 +6322,12 @@
    "route de montagne étroite",
    "croisement impossible",
    "ruelle de village",
-   "single track"
+   "single track",
+   "route étroite Écosse",
+   "single track road",
+   "se croiser route de montagne",
+   "manovre e strade inagibili",
+   "calles estrechas pueblo blanco"
   ],
   "reponse": "Sur une route trop étroite, c'est au plus grand de faciliter le passage : au-delà de 2 m de large ou 7 m de long, vous ralentissez, vous serrez ou vous vous arrêtez pour laisser passer les plus petits. En montagne, celui qui descend s'arrête le premier.",
   "verifier": [
@@ -6173,7 +6532,10 @@
    "demi-tour impossible",
    "rue piétonne",
    "tramway",
-   "traverser une ville"
+   "traverser une ville",
+   "multa ZTL camper",
+   "varco attivo",
+   "télécamera centro storico"
   ],
   "reponse": "Ne vous enfoncez pas plus loin. Arrêtez-vous dès qu'il y a de la place, feux de détresse, puis cherchez sur la carte la rue la plus large qui sort de la ville : boulevard, voie des bus, avenue de la gare.",
   "verifier": [
@@ -6266,7 +6628,10 @@
    "boîte robotisée en côte",
    "lacets",
    "18 %",
-   "caravane de voitures derrière moi"
+   "caravane de voitures derrière moi",
+   "moteur chauffe canicule",
+   "voyant température camping-car",
+   "radiateur bouché sable"
   ],
   "reponse": "Rapport court et moteur qui tourne vite, sans pied au plancher : le ventilateur et la pompe à eau travaillent mieux. Laissez doubler ceux qui suivent, et arrêtez-vous avant que l'aiguille n'arrive au rouge.",
   "verifier": [
@@ -6363,7 +6728,20 @@
    "ça chauffe aux roues",
    "rétrograder",
    "boîte auto en descente",
-   "voie de détresse"
+   "voie de détresse",
+   "Mes freins sentent le chaud dans une longue descente",
+   "descente col camping-car",
+   "freins qui chauffent",
+   "afdaling camper remmen",
+   "Comment descendre un col sans chauffer les freins",
+   "descente montagne camping car",
+   "col 15%",
+   "peur des cols",
+   "grossglockner",
+   "descente raide",
+   "odeur de frein",
+   "Mes freins chauffent dans une descente de col",
+   "descendre un col en camping car"
   ],
   "reponse": "Descendez dans le rapport avec lequel vous seriez monté. C'est le moteur qui retient, les freins ne font que des coups courts et fermes, puis on relâche pour qu'ils refroidissent.",
   "verifier": [
@@ -6469,7 +6847,22 @@
    "volant qui tire",
    "tempête",
    "bora",
-   "écart sur l'autoroute"
+   "écart sur l'autoroute",
+   "vent violent camping-car",
+   "rafales sur l'autoroute",
+   "camping-car renversé par le vent",
+   "tenir la route avec du vent",
+   "raffiche di vento camper",
+   "viento lateral autocaravana",
+   "camping car vent latéral",
+   "coup de vent camion",
+   "rafales autoroute",
+   "tempête sur la route",
+   "mistral camping car",
+   "ça déporte",
+   "vent camping car",
+   "rouler avec du vent",
+   "camping car qui se renverse"
   ],
   "reponse": "Ralentissez, les deux mains sur le volant, et reprenez sans gestes brusques. Vigilance orange pour le vent, ou plus d'un écart de voie : quittez la route et attendez. Un camping-car vide et haut est plus sensible qu'un camping-car chargé bas.",
   "verifier": [
@@ -6571,7 +6964,14 @@
    "dépassement camion",
    "autoroute qui secoue",
    "le fourgon bouge",
-   "caravane qui balance"
+   "caravane qui balance",
+   "Le camping-car est aspiré quand un camion me double",
+   "appel d'air camion",
+   "coup de volant quand un camion passe",
+   "suspension pneumatique camping-car",
+   "coup de vent camion",
+   "arrière affaissé",
+   "tenue de route"
   ],
   "reponse": "C'est normal : le camion pousse l'air devant lui, puis l'aspire à l'arrière. Tenez le volant fermement, décalez-vous un peu vers la droite de votre voie avant qu'il arrive, et n'essayez pas de corriger d'un grand coup.",
   "verifier": [
@@ -6667,7 +7067,10 @@
    "pluie battante",
    "vitesse sous la pluie",
    "flaque",
-   "hydroplanage"
+   "hydroplanage",
+   "pluie Maroc route glissante",
+   "première pluie patinoire",
+   "sable mouillé sur la route"
   ],
   "reponse": "Vingt km/h de moins et deux fois plus de distance, feux de croisement allumés. Si le volant devient léger, la voiture flotte : lâchez l'accélérateur, tenez le volant droit et ne freinez pas.",
   "verifier": [
@@ -6691,7 +7094,8 @@
    "Feux de croisement, pas l'antibrouillard arrière, qui éblouit sous la pluie.",
    "Évitez les ornières pleines d'eau, roulez entre elles si la voie le permet.",
    "Suivez les traces de celui qui précède, à bonne distance.",
-   "Ne traversez pas une route inondée."
+   "Ne traversez pas une route inondée.",
+   "Pays sec, premières gouttes : sable, poussière et eau font une patinoire. Ralentissez fort la première heure."
   ],
   "solutions": [
    {
@@ -6738,6 +7142,11 @@
     "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
     "titre": "Code de la route, édition du 22 décembre 2026",
     "langue": "fr"
+   },
+   {
+    "url": "https://camper.help/marokko-mit-dem-camper/",
+    "titre": "Camper.help : le Maroc en camping-car",
+    "langue": "de"
    }
   ],
   "confiance": "élevée"
@@ -6823,7 +7232,15 @@
    "la remorque glisse",
    "conduite hiver",
    "doser l'accélérateur",
-   "partir au ski"
+   "partir au ski",
+   "Je suis bloqué par la neige ou le verglas",
+   "neige camping car",
+   "bloqué neige",
+   "verglas",
+   "chaînes ducato",
+   "chaussettes neige",
+   "chaînes roues jumelées",
+   "camping car au ski route"
   ],
   "reponse": "Tout doit être lent : pas d'à-coup de volant, de frein ni d'accélérateur. Pneus hiver ou quatre saisons marqués 3PMSF aux quatre roues, chaînes à bord, et un avant assez chargé.",
   "verifier": [
@@ -7032,7 +7449,23 @@
    "autriche hiver",
    "quels équipements neige",
    "3PMSF",
-   "amende loi montagne"
+   "amende loi montagne",
+   "pneus neige obligatoires Autriche",
+   "Winterreifenpflicht Wohnmobil",
+   "chaînes plus de 3,5 t Norvège",
+   "chaînes à neige camping-car",
+   "taille des chaînes",
+   "chaussettes neige",
+   "catene per camper",
+   "calze da neve",
+   "gomme 4 stagioni Austria",
+   "chaînes obligatoires Norvège",
+   "pneus neige Norvège camping-car plus de 3,5 t",
+   "Puis-je utiliser des chaussettes à neige sur mon camping-car",
+   "chaussettes neige camping-car",
+   "alternative aux chaînes",
+   "loi montagne camping car",
+   "mettre des chaînes"
   ],
   "reponse": "Pour quelques jours en France : quatre pneus marqués 3PMSF, ou une paire de chaînes ou de chaussettes à bord. Pour la haute montagne ou le Nord : les deux. Les chaussettes dépannent, les chaînes tiennent dans la pente et sur la glace tassée.",
   "verifier": [
@@ -7233,7 +7666,10 @@
    "balai télescopique",
    "amende neige toit",
    "poids de la neige",
-   "lanterneau cassé neige"
+   "lanterneau cassé neige",
+   "plaque de glace sur le toit",
+   "neige qui tombe en roulant",
+   "amende neige sur le toit"
   ],
   "reponse": "Oui. Une plaque qui s'envole peut casser le pare-brise de celui qui suit, et c'est vous le responsable. Balai télescopique souple, du sol ou d'une échelle bien tenue, jamais debout sur un toit gelé.",
   "verifier": [],
@@ -7312,7 +7748,19 @@
    "plaques de désenlisement",
    "tracteur",
    "s'embourber",
-   "anti-patinage"
+   "anti-patinage",
+   "camper impantanato",
+   "insabbiato",
+   "atascado en la arena",
+   "atolado",
+   "embourbé",
+   "enlisé",
+   "ensablé",
+   "roue qui patine",
+   "plaques de désensablage",
+   "coincé sur un camping",
+   "Je suis embourbé et je n'arrive pas à repartir",
+   "patine sur l'herbe mouillée"
   ],
   "reponse": "Partez doucement, en deuxième, sans vous arrêter ni patiner. Dès que les roues creusent, arrêtez tout : chaque tour vous enfonce de plusieurs centimètres.",
   "verifier": [
@@ -7409,7 +7857,14 @@
    "dune",
    "plaques de sable",
    "erg",
-   "maroc piste"
+   "maroc piste",
+   "Je suis ensablé : comment sortir",
+   "camping-car dans le sable",
+   "enlisé à la plage",
+   "plaques de désensablage",
+   "pression pneus sable fourgon",
+   "dégonfler les pneus piste",
+   "regonfler avec compresseur"
   ],
   "reponse": "Restez sur ce qui est tassé et déjà roulé, sans vous arrêter dans une montée ni braquer fort. Baissez la pression des pneus avant d'entrer sur le sable mou, jamais une fois coincé jusqu'aux essieux.",
   "verifier": [
@@ -7597,7 +8052,11 @@
    "feux de croisement",
    "rouler de nuit",
    "éclairage faible",
-   "arriver tard"
+   "arriver tard",
+   "Puis-je rouler de nuit au Maroc ou en Tunisie",
+   "conduite de nuit Maroc",
+   "dromadaire sur la route",
+   "route sans éclairage"
   ],
   "reponse": "Évitez, surtout entre deux heures et cinq heures du matin. Arriver de nuit dans un endroit inconnu, c'est la moitié des ennuis : barrières, ruelles, sol mou. Arrivez avant la tombée du jour.",
   "verifier": [
@@ -7699,7 +8158,14 @@
    "sieste",
    "longue route",
    "combien d'heures par jour",
-   "coup de barre"
+   "coup de barre",
+   "fatigue conduite",
+   "mal au dos en conduisant",
+   "siège inconfortable",
+   "étape trop longue",
+   "combien de km par jour",
+   "s'endormir au volant",
+   "bruit en cabine"
   ],
   "reponse": "Quand les yeux piquent, il est déjà trop tard : arrêtez-vous dans les dix minutes. Une sieste de 15 à 20 minutes répare, le café et la musique ne font que masquer.",
   "verifier": [
@@ -7848,7 +8314,18 @@
    "amende vitesse",
    "vitesse avec remorque",
    "régulateur",
-   "100 sur nationale"
+   "100 sur nationale",
+   "Qu’est-ce qui change au volant au-dessus de 3,5 t",
+   "vitesse plus de 3,5 t",
+   "interdiction de doubler camping-car",
+   "Überholverbot Wohnmobil 3,5 t",
+   "À quelle vitesse ai-je le droit de rouler",
+   "limitation vitesse camping car",
+   "80 ou 90",
+   "vitesse plus de 3,5t",
+   "camping car 130",
+   "amende excès de vitesse camping car",
+   "disque de vitesse"
   ],
   "reponse": "Jusqu'à 3,5 tonnes, un camping-car suit les mêmes limites qu'une voiture. Au-dessus : 110 sur autoroute, 100 sur route à chaussées séparées, 80 ailleurs. Et dans les faits, 95 à 100 km/h va mieux au véhicule, aux pneus et au porte-monnaie.",
   "verifier": [
@@ -7925,7 +8402,9 @@
    "distance avec la voiture de devant",
    "freins faibles",
    "freiner plein",
-   "ABS"
+   "ABS",
+   "freiner sur verglas",
+   "distance d'arrêt camping-car hiver"
   ],
   "reponse": "Un camping-car chargé met plus de place à s'arrêter qu'une voiture : à 100 km/h, 46 mètres pour l'un, 34 pour l'autre, sur sol sec et avec un essai parfait. Comptez deux secondes derrière le véhicule qui précède, quatre sous la pluie.",
   "verifier": [
@@ -8004,7 +8483,27 @@
    "trop haut pour la voie",
    "machine péage erreur",
    "interphone péage",
-   "payé trop cher péage"
+   "payé trop cher péage",
+   "classe 3 péage camper",
+   "peaje rueda gemela",
+   "classe 2 o 3",
+   "classe péage camping car",
+   "classe 2 ou 3",
+   "péage hauteur 3 m",
+   "classe erreur télépéage",
+   "badge télépéage camping car",
+   "badge classe 3",
+   "a79",
+   "a13 a14 flux libre",
+   "péage sans barrière",
+   "flux libre pas payé",
+   "aliae",
+   "amende péage",
+   "72 heures pour payer",
+   "portique autoroute",
+   "Combien vais-je payer au péage, et quelle voie prendre",
+   "péage classe 2 ou 3",
+   "hauteur 3 mètres péage"
   ],
   "reponse": "Prenez une voie marquée d'un « t » sans barre de hauteur, ou une voie avec carte bancaire. Jamais une voie limitée à 2 mètres. Mauvais prix affiché : n'insérez pas la carte, appuyez sur l'interphone.",
   "verifier": [
@@ -8107,7 +8606,18 @@
    "itinéraire hauteur",
    "application GPS",
    "trajet le plus court",
-   "chemin trop étroit"
+   "chemin trop étroit",
+   "Comment éviter les ponts bas et les petites rues",
+   "hauteur camping car pont",
+   "tunnel trop bas",
+   "coincé dans un village",
+   "rue trop étroite",
+   "route interdite",
+   "application gabarit",
+   "hauteur tunnel voûte",
+   "Google Maps piste Maroc",
+   "GPS camping-car mauvaise route",
+   "carte hors ligne désert"
   ],
   "reponse": "Un GPS de voiture ne connaît pas votre taille. Réglez-le sur « trajet le plus rapide », jamais sur « le plus court », et vérifiez les derniers kilomètres en photo satellite avant de partir.",
   "verifier": [
@@ -8209,7 +8719,10 @@
    "vitesse avec remorque",
    "reculer avec une remorque",
    "flèche",
-   "attelage"
+   "attelage",
+   "Comment charger une remorque pour qu’elle ne balance pas",
+   "remorque qui louvoie",
+   "flèche remorque"
   ],
   "reponse": "Le lourd se met au-dessus de l'essieu de la remorque, un peu vers l'avant. Trop de poids à l'arrière, et elle se met à balancer. Dans ce cas : levez le pied, tenez le volant droit, ne freinez pas fort.",
   "verifier": [
@@ -8487,7 +9000,10 @@
    "assurance animal sauvage",
    "animal percuté",
    "biche",
-   "collision gibier"
+   "collision gibier",
+   "rennes sur la route Laponie",
+   "collision élan",
+   "animaux sur la route Finlande"
   ],
   "reponse": "Panneau d'animal, lisière de bois, aube et crépuscule : ralentissez. Un animal traverse : freinez fort en ligne droite, ne braquez pas. Un camping-car se couche plus vite qu'il n'évite.",
   "verifier": [
@@ -8831,7 +9347,10 @@
    "bris de glace",
    "la fissure s'agrandit",
    "réparer un impact",
-   "contrôle technique pare-brise"
+   "contrôle technique pare-brise",
+   "Un caillou a fait un éclat dans mon pare-brise",
+   "impact pare-brise camping-car",
+   "fissure pare-brise intégral"
   ],
   "reponse": "Un petit éclat se répare vite si vous agissez tout de suite. Une fissure, elle, demande un pare-brise neuf. Sur un intégral, la vitre est très grande et plus longue à trouver : ne laissez pas grandir un éclat.",
   "verifier": [
@@ -8882,8 +9401,7 @@
   "astuce": "",
   "voir": [
    "p_sifflement",
-   "controle-technique",
-   "eau-parebrise"
+   "controle-technique"
   ],
   "sources": [
    {
@@ -8913,7 +9431,11 @@
    "coque de rétro",
    "rétroviseur électrique",
    "rétroviseur qui pend",
-   "rétroviseur gauche"
+   "rétroviseur gauche",
+   "On m’a cassé un rétroviseur dans une rue étroite",
+   "rétroviseur arraché",
+   "protection de rétroviseur",
+   "miroir cassé camping-car"
   ],
   "reponse": "En camping-car, sans vue directe vers l'arrière, il vous faut les deux. Pour quelques kilomètres, bloquez ce qui pend et roulez lentement jusqu'à un magasin ou un garage.",
   "verifier": [
@@ -9015,7 +9537,13 @@
    "projectile",
    "télé en roulant",
    "la porte du frigo s'ouvre",
-   "caler la vaisselle"
+   "caler la vaisselle",
+   "frigo ouvert en roulant",
+   "oublié de verrouiller",
+   "checklist avant départ",
+   "placard qui s'ouvre en roulant",
+   "boîte de conserve tombée",
+   "ranger les objets lourds"
   ],
   "reponse": "Un objet posé devient un projectile au premier gros freinage. Rien sur la table, rien sur le lit pavillon, le lourd en bas. Puis un tour des portes et un coup sec sur chaque tiroir avant de partir.",
   "verifier": [
@@ -9124,7 +9652,14 @@
    "pieds gelés",
    "buée pare-brise en roulant",
    "chauffage ducato",
-   "porte de cabine froide"
+   "porte de cabine froide",
+   "chauffage cabine faible",
+   "pieds froids conducteur",
+   "Fahrerhausheizung Ducato schwach",
+   "Les passagers arrière gèlent en roulant l’hiver",
+   "froid à l'arrière en roulant",
+   "chauffer la cellule en route",
+   "chauffage arrière conduite"
   ],
   "reponse": "Le chauffage d'un utilitaire n'est pas fait pour chauffer toute la cellule. Fermez l'air qui vient de derrière par un rideau, faites étancher les courants d'air du bas de porte et couvrez le sol.",
   "verifier": [
@@ -9227,7 +9762,11 @@
    "tempête de neige",
    "attendre à la barrière",
    "cap nord hiver",
-   "col fermé l'hiver"
+   "col fermé l'hiver",
+   "convoi Norvège col fermé",
+   "Ledebil",
+   "convoi cap Nord",
+   "col fermé Norvège"
   ],
   "reponse": "En Norvège, quand la tempête empêche de rouler seul, on passe un col en file derrière un chasse-neige, avec un second derrière. On attend à la barrière, réservoir plein. Une barrière fermée ne se contourne jamais.",
   "verifier": [
@@ -9394,7 +9933,15 @@
    "2.2 bluehdi",
    "moteur à éviter",
    "porteur camping-car",
-   "maladie du ducato"
+   "maladie du ducato",
+   "fiabilité ducato 2.3",
+   "moteur fiat ou ford",
+   "transit fiable",
+   "multijet 130",
+   "quel porteur choisir",
+   "fiat ducato fiabilité",
+   "eau sur le moteur ducato",
+   "points faibles transit"
   ],
   "reponse": "Aucun n'est parfait. Un carnet d'entretien complet et des rappels faits comptent plus que la marque. Chaque porteur a ses points faibles connus : regardez ceux du vôtre et faites-les surveiller à la révision.",
   "verifier": [
@@ -9502,7 +10049,26 @@
    "micro-coupures sous la pluie",
    "plancher conducteur humide",
    "moquette cabine mouillée",
-   "auvent ducato"
+   "auvent ducato",
+   "eau compartiment moteur fourgon",
+   "tuyau d'écoulement pare-brise",
+   "rouille boîte de vitesses",
+   "L'eau stagne sous le pare-brise",
+   "acquario sotto parabrezza",
+   "agua en el vano limpiaparabrisas",
+   "infiltration baie de pare-brise ducato",
+   "eau sur les injecteurs",
+   "joint bas de pare-brise décollé",
+   "auvent ducato fuite",
+   "eau dans la boite à fusibles moteur",
+   "x250 eau moteur",
+   "Mon Ducato a des micro-coupures quand il pleut",
+   "moteur coupe sous la pluie",
+   "accélérateur qui coupe",
+   "coupure moteur humidité",
+   "témoin préchauffage qui s'allume en roulant",
+   "eau sous les pieds du conducteur",
+   "ducato 8 humidité plancher"
   ],
   "reponse": "C'est un défaut connu, surtout sur les modèles sortis à partir de 2006. L'eau s'accumule au pied du pare-brise, puis tombe sur les injecteurs et les prises électriques. Videz les feuilles de la grille à chaque saison et faites poser la protection prévue.",
   "verifier": [
@@ -9608,7 +10174,24 @@
    "voyant moteur orange",
    "p0401",
    "p2454",
-   "moteur bridé"
+   "moteur bridé",
+   "EGR Ducato",
+   "perte de puissance camping-car",
+   "moteur en mode secours vanne EGR",
+   "Mon moteur manque de puissance (FAP, EGR)",
+   "fap bouché",
+   "vanne egr",
+   "plus de puissance",
+   "dépasse pas 80",
+   "filtre à particules",
+   "faire controler moteur ducato",
+   "capteur fap",
+   "voyant moteur qui va et vient",
+   "double egr ducato",
+   "p0401 ducato",
+   "twin egr",
+   "mode dégradé ducato",
+   "voyant orange moteur"
   ],
   "reponse": "Le moteur se protège : il limite sa force. Sur un Ducato, les causes les plus citées sont la vanne EGR encrassée, le capteur de pression du filtre à particules, puis le filtre lui-même. Faites lire le code avant de changer une pièce.",
   "verifier": [
@@ -9730,7 +10313,18 @@
    "coupure moteur",
    "a calé et ne repart pas",
    "capteur vilebrequin",
-   "le moteur monte et descend tout seul"
+   "le moteur monte et descend tout seul",
+   "perte de puissance fourgon",
+   "Mon moteur coupe d'un coup en roulant",
+   "moteur s'arrête en roulant",
+   "coupure moteur ducato",
+   "cale en roulant",
+   "perte totale de puissance",
+   "arrêt brutal",
+   "moteur qui cale à l'arrêt",
+   "coupure moteur en roulant",
+   "ducato s'éteint au stop",
+   "moteur s'arrête tout seul"
   ],
   "reponse": "Mettez-vous en sécurité d'abord : clignotant, bas-côté, frein plus dur à enfoncer car l'aide disparaît. Contact coupé, attendez cinq minutes et réessayez une fois. S'il repart, roulez jusqu'au garage le plus proche, pas jusqu'à la maison.",
   "verifier": [
@@ -9842,13 +10436,21 @@
    "intervalle courroie transit",
    "moteur ford cassé",
    "injecteurs transit",
-   "distribution ford"
+   "distribution ford",
+   "wet belt transit",
+   "courroie dans l'huile ford",
+   "courroie ecoblue",
+   "voyant huile transit ecoblue",
+   "injecteur ford transit 2.0",
+   "essoufflement à l'accélération transit",
+   "injecteurs hs transit camping-car",
+   "ford refuse garantie injecteurs"
   ],
   "reponse": "Sur ce moteur, la courroie tourne dans l'huile. En vieillissant, elle s'effrite et peut boucher le graissage : le moteur casse sans prévenir. Changez-la avant la limite en années, sans attendre les kilomètres, et ne repoussez jamais une vidange.",
   "verifier": [
    {
     "quoi": "Votre moteur est-il concerné ?",
-    "comment": "2.0 diesel EcoBlue, Transit et Transit Custom depuis 2016.",
+    "comment": "2.0 diesel EcoBlue, sur Transit et Transit Custom.",
     "si": "Demandez l'intervalle exact au réseau avec le numéro du véhicule."
    },
    {
@@ -9949,7 +10551,13 @@
    "expert",
    "jumpy",
    "vivaro",
-   "poulie pompe à eau"
+   "poulie pompe à eau",
+   "poulie pompe à eau 1.5",
+   "courroie de distribution décalée proace",
+   "rappel vivaro 2026 moteur",
+   "chaine arbre a cames 1.5 bluehdi",
+   "dv5 chaine",
+   "bruit de chaine pössl campster"
   ],
   "reponse": "Si votre van a un 1.5 diesel fabriqué entre 2017 et février 2023, une chaîne trop étroite peut s'allonger puis casser. Un rappel existe depuis juillet 2025 : donnez le numéro du véhicule au réseau, le contrôle est gratuit.",
   "verifier": [
@@ -10021,7 +10629,7 @@
   "id": "vw-180-biturbo",
   "theme": "porteur",
   "type": "panne",
-  "titre": "Mon Volkswagen T5 ou T6 de 180 ch consomme beaucoup d'huile",
+  "titre": "Mon Volkswagen T5 ou T6 à deux turbos (180 ch et plus) consomme beaucoup d'huile",
   "mots": [
    "california 180 ch",
    "t5 180 ch",
@@ -10033,7 +10641,14 @@
    "multivan moteur cassé",
    "liquide de refroidissement qui baisse",
    "fuite adblue t6",
-   "van volkswagen"
+   "van volkswagen",
+   "cfca huile",
+   "bitdi 180 consommation huile",
+   "t5 180 ch moteur cassé",
+   "california 180 ch fiabilité",
+   "cxeb cxec",
+   "adblue qui coule sous le van",
+   "conduite adblue transporter"
   ],
   "reponse": "Sur ces moteurs à deux turbos, une consommation d'huile qui monte est l'alerte à ne pas manquer : des moteurs ont cassé avant 100 000 km. Notez chaque appoint et faites contrôler le refroidisseur EGR.",
   "verifier": [
@@ -10125,7 +10740,19 @@
    "7g tronic",
    "batterie sprinter qui se vide",
    "sprinter perd sa puissance en côte",
-   "vidange boîte auto sprinter"
+   "vidange boîte auto sprinter",
+   "7g tronic sprinter",
+   "9g tronic vidange",
+   "huile de boite à vie",
+   "Mon Sprinter claque quelques secondes au démarrage à froid",
+   "bruit de chaine sprinter",
+   "om651 chaine",
+   "claquement à froid sprinter",
+   "bruit métallique au démarrage",
+   "actionneur de turbo",
+   "turbo sprinter mode dégradé",
+   "perte de puissance en montée",
+   "turbo daily 2.3"
   ],
   "reponse": "Quatre pannes connues, dont trois peu chères si elles sont prises tôt. Un claquement de quelques secondes au démarrage à froid est la plus sérieuse : ne roulez plus loin avant un contrôle de la chaîne.",
   "verifier": [
@@ -10242,7 +10869,13 @@
    "embrayage iveco",
    "daily perte de puissance",
    "voyant abs daily",
-   "daily batterie vide"
+   "daily batterie vide",
+   "pédale embrayage molle",
+   "fuite sous la boite daily",
+   "vibration arbre de transmission",
+   "palier de transmission daily",
+   "cognement sous le plancher iveco",
+   "propulsion vibration"
   ],
   "reponse": "Le Daily pousse par l'arrière : un long arbre tourne sous le plancher. Une vibration ou un cognement qui suit la vitesse vient souvent de son palier central. Une pédale molle vient d'une fuite de la commande d'embrayage. Les deux se réparent en atelier.",
   "verifier": [
@@ -10264,7 +10897,7 @@
    {
     "quoi": "Feux et voyants",
     "comment": "ABS ou ESP allumé ?",
-    "si": "Capteur de roue arrière ou câblage, fréquent sur les 2006 à 2014."
+    "si": "Capteur de roue ou câblage : lecture des défauts."
    }
   ],
   "etapes": [],
@@ -10332,7 +10965,13 @@
    "siège trafic qui grince",
    "nissan nv300",
    "fiat talento",
-   "opel vivaro b"
+   "opel vivaro b",
+   "trafic ne démarre pas froid",
+   "humidité admission trafic",
+   "trafic 1.6 dci démarrage",
+   "Le turbo de mon Renault Trafic a lâché",
+   "turbo trafic 3",
+   "turbo cassé trafic"
   ],
   "reponse": "Sur le Trafic 3 et ses jumeaux, de l'humidité peut s'accumuler dans l'arrivée d'air et empêcher le démarrage. N'insistez pas : la batterie se vide. Faites sécher et contrôler en atelier, puis roulez assez longtemps pour chauffer le moteur.",
   "verifier": [
@@ -10398,6 +11037,2243 @@
     "url": "https://www.promobil.de/kaufberatung/basisfahrzeug-gebrauchte-wohnmobile-maengelreport/",
     "titre": "promobil : défauts relevés au contrôle technique, porteur par porteur",
     "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "ducato-boite-9",
+  "theme": "porteur",
+  "type": "panne",
+  "titre": "La boîte automatique 9 rapports de mon Ducato allume des voyants et passe en mode secours",
+  "mots": [
+   "boîte 9 rapports",
+   "voyant boîte jaune",
+   "voyant boîte rouge",
+   "ducato automatique panne",
+   "mise à jour boîte fiat",
+   "convertisseur de couple",
+   "ducato série 8",
+   "mode secours boîte automatique",
+   "9-gang automatik",
+   "boite 9 rapports ducato",
+   "voyant boite jaune rouge ducato",
+   "zf 9 ducato panne",
+   "mise à jour boite auto fiat 2024",
+   "convertisseur de couple ducato"
+  ],
+  "reponse": "C'est un problème connu des camping-cars lourds sur Ducato automatique fabriqués entre septembre 2020 et septembre 2024. Une mise à jour existe : demandez-la dans le réseau Fiat Professional avec le numéro du véhicule, avant les vacances.",
+  "verifier": [
+   {
+    "quoi": "La couleur du voyant",
+    "comment": "Jaune ou rouge ?",
+    "si": "Jaune : roulez doucement jusqu'au garage. Rouge : arrêt et assistance."
+   },
+   {
+    "quoi": "Votre véhicule est-il visé ?",
+    "comment": "Boîte automatique 9 rapports, date de fabrication, poids.",
+    "si": "Surtout les plus de 3,5 tonnes."
+   },
+   {
+    "quoi": "La mise à jour est-elle faite ?",
+    "comment": "Facture ou réponse écrite du réseau.",
+    "si": "Occasion sans preuve : demandez-la avant de signer."
+   }
+  ],
+  "etapes": [
+   "Notez les kilomètres, la pente et la chaleur au moment de l'alerte.",
+   "Arrêtez-vous au frais une demi-heure : la chaleur de l'huile de boîte joue.",
+   "En montée, passez en manuel et gardez un rapport bas."
+  ],
+  "solutions": [
+   {
+    "nom": "Mise à jour du moteur et de la boîte",
+    "pour": "Tous les véhicules visés",
+    "plus": "Gratuite et rapide, environ 30 minutes",
+    "moins": "Ne règle pas tous les cas",
+    "budget": "0 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Contrôle de l'huile et du convertisseur",
+    "pour": "L'alerte revient après la mise à jour",
+    "plus": "Trouve la vraie cause",
+    "moins": "Immobilisation",
+    "budget": "sous garantie ou sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Des ateliers ont voulu la faire payer ou ne la connaissaient pas : demandez confirmation à Fiat Professional. Gardez chaque facture et écrivez au réseau à chaque alerte.",
+  "astuce": "",
+  "voir": [
+   "boite-automatique",
+   "p_boiteauto",
+   "ct-rappel-constructeur",
+   "reparation-qui-traine"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/fiat-ducato-9-gang-automatik-softwareupdate/",
+    "titre": "promobil : mise à jour de la boîte 9 rapports du Ducato",
+    "langue": "de"
+   },
+   {
+    "url": "https://vanomobil.be/en/blog/fiat-ducato-recall/",
+    "titre": "Vanomobil : problème de la boîte automatique du Ducato",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.campingtrend.nl/nieuws/campers-voorkom-problemen-fiat-automatische-versnellingsbak/",
+    "titre": "Campingtrend : boîte automatique Fiat, éviter les problèmes",
+    "langue": "nl"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "adblue-compte-a-rebours",
+  "theme": "porteur",
+  "type": "panne",
+  "titre": "Message AdBlue : « démarrage impossible dans … km ». Que faire ?",
+  "mots": [
+   "compte à rebours adblue",
+   "démarrage impossible dans 300 km",
+   "défaut adblue réservoir plein",
+   "ne redémarrera plus",
+   "capteur nox",
+   "erreur système antipollution",
+   "adblue plein mais message",
+   "panne adblue garantie",
+   "réservoir adblue à changer",
+   "scr",
+   "kein motorstart",
+   "AdBlue compte à rebours",
+   "kein Motorstart in 300 km",
+   "SCR Ducato erreur",
+   "Problème d'AdBlue : message ou erreur de remplissage",
+   "adblue",
+   "ad blue vide",
+   "défaut adblue",
+   "démarrage impossible dans 1000 km",
+   "mis de l'adblue dans le gasoil",
+   "adblue cristallisé",
+   "ou trouver adblue",
+   "supprimer adblue",
+   "Mon réservoir d’AdBlue est plein mais le message reste",
+   "adblue plein mais voyant",
+   "capteur adblue",
+   "compte à rebours adblue après plein",
+   "cristaux adblue",
+   "Mon camping-car annonce une panne d'AdBlue",
+   "adblue camping car"
+  ],
+  "reponse": "Photographiez le message, notez les kilomètres et allez à l'atelier avant la fin du compte. À zéro, le moteur roule encore, mais ne redémarre plus une fois coupé. En rajouter dans un réservoir déjà plein ne sert à rien.",
+  "verifier": [
+   {
+    "quoi": "Le niveau",
+    "comment": "Message « remplir » ou message « défaut » ?",
+    "si": "Remplir : au moins 5 litres. Défaut : c'est une panne, pas un manque."
+   },
+   {
+    "quoi": "La batterie moteur",
+    "comment": "Tension au repos, moteur froid.",
+    "si": "Sous 12,4 volts : rechargez-la. Une tension basse crée de faux défauts."
+   },
+   {
+    "quoi": "Sous le véhicule",
+    "comment": "Croûte blanche ou goutte claire.",
+    "si": "Fuite d'AdBlue : atelier, rincez à l'eau."
+   },
+   {
+    "quoi": "L'âge et les kilomètres",
+    "comment": "Date de livraison, carnet.",
+    "si": "Marques Stellantis : une aide existe même après la garantie."
+   }
+  ],
+  "etapes": [
+   "Ne coupez pas le moteur au milieu de nulle part pendant les derniers kilomètres.",
+   "Demandez à lire le défaut avant toute pièce : capteur, chauffage du réservoir, injecteur ou pompe.",
+   "Ne faites pas effacer le défaut sans chercher la cause : le compte repart.",
+   "Demande de prise en charge : par écrit, avec factures d'entretien."
+  ],
+  "solutions": [
+   {
+    "nom": "Recharger la batterie et refaire un contact",
+    "pour": "Batterie faible, message récent",
+    "plus": "Gratuit",
+    "moins": "Marche seulement si c'est un faux défaut",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Capteur, injecteur ou joint",
+    "pour": "Défaut confirmé",
+    "plus": "Évite le réservoir complet",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Réservoir complet",
+    "pour": "Pompe et capteur dedans, sur beaucoup de modèles",
+    "plus": "Règle le défaut",
+    "moins": "Cher",
+    "budget": "1 000 à 3 000 € cités",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Citroën, Peugeot, Fiat, Opel : prise en charge à 100 % avant 5 ans et 150 000 km, puis de moins en moins jusqu'à 8 ans.",
+   "Guide Citroën : en cas de panne, 400 km avant blocage. D'autres modèles annoncent d'autres distances : lisez votre écran."
+  ],
+  "attention": "Boîtier qui supprime l'AdBlue : interdit, refusé au contrôle technique. AdBlue versé dans le gazole : ne mettez pas le contact.",
+  "astuce": "",
+  "voir": [
+   "p_adblue",
+   "adblue-remplir",
+   "erreur-carburant",
+   "sprinter-defauts",
+   "trafic-defauts"
+  ],
+  "sources": [
+   {
+    "url": "https://kfz-dietrich.com/blog/fiat-ducato-2-3-multijet-adblue-scr-notlauf-diagnose/",
+    "titre": "Atelier Dietrich : AdBlue et compte à rebours sur Ducato",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/30234-problemes-dadblue-stellantis-accepte-le-sav-hors-garantie/",
+    "titre": "Camping-Car Magazine : prise en charge des pannes d'AdBlue Stellantis",
+    "langue": "fr"
+   },
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
+    "langue": "fr"
+   },
+   {
+    "url": "https://sprinterpedia.pages.dev/faults/adblue-scr-problems",
+    "titre": "Sprinterpedia : AdBlue du Sprinter",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "injecteurs-joints",
+  "theme": "porteur",
+  "type": "panne",
+  "titre": "Croûte noire, souffle ou odeur de gaz au-dessus du moteur : joints d'injecteurs",
+  "mots": [
+   "joint d'injecteur",
+   "injecteur qui fuit",
+   "tic tic moteur",
+   "tchouc tchouc",
+   "odeur d'échappement dans la cabine",
+   "croûte noire",
+   "injecteur soudé",
+   "cuivre injecteur",
+   "moteur qui souffle",
+   "odeur de gazole moteur",
+   "joint injecteur cuivre Ducato",
+   "tchouc tchouc moteur",
+   "bruit de souffle injecteur",
+   "black death sprinter",
+   "odeur de gaz d'échappement en cabine",
+   "tic tic injecteur",
+   "cuivre injecteur ducato"
+  ],
+  "reponse": "Le petit joint de cuivre sous un injecteur laisse passer les gaz du moteur. Pris tôt, c'est un joint. Pris tard, l'injecteur se colle dans la culasse et la facture grimpe : faites-le voir dans le mois.",
+  "verifier": [
+   {
+    "quoi": "Regardez",
+    "comment": "Moteur froid, capot ouvert, lampe.",
+    "si": "Croûte noire et dure autour d'un injecteur : fuite."
+   },
+   {
+    "quoi": "Écoutez",
+    "comment": "Moteur froid qui démarre, sans rien toucher.",
+    "si": "Souffle ou « tic-tic » régulier qui suit le régime : fuite."
+   },
+   {
+    "quoi": "Sentez",
+    "comment": "Odeur d'échappement dans la cabine ?",
+    "si": "Aérez, vitres ouvertes, et atelier tout de suite."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Joint neuf et siège nettoyé",
+    "pour": "Fuite récente",
+    "plus": "Le moins cher",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Injecteur remis en état",
+    "pour": "Injecteur usé, ralenti irrégulier",
+    "plus": "Moins cher qu'un neuf",
+    "moins": "À recoder au véhicule",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Injecteur neuf",
+    "pour": "Injecteur cassé",
+    "plus": "Remet à zéro",
+    "moins": "Demandez une preuve et deux devis",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Fuites constatées surtout entre 100 000 et 150 000 km sur le Ducato 2.3."
+  ],
+  "attention": "Gaz d'échappement dans la cabine : danger d'intoxication. Ne dormez pas moteur allumé et ne roulez pas vitres fermées.",
+  "astuce": "",
+  "voir": [
+   "ducato-eau-moteur",
+   "sprinter-defauts",
+   "bruit-nouveau",
+   "fumee-echappement"
+  ],
+  "sources": [
+   {
+    "url": "https://sprinterpedia.pages.dev/faults/injector-problems",
+    "titre": "Sprinterpedia : injecteurs du Sprinter",
+    "langue": "en"
+   },
+   {
+    "url": "https://kfz-dietrich.com/blog/fiat-ducato-wohnmobil-basis-typische-probleme/",
+    "titre": "Atelier Dietrich : faiblesses connues du Ducato 2.3",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.transitcenter.uk/iveco-daily-common-faults-t-93.html",
+    "titre": "Transit Center : défauts connus de l'Iveco Daily",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "fumee-echappement",
+  "theme": "porteur",
+  "type": "panne",
+  "titre": "Mon échappement fume noir, blanc ou bleu",
+  "mots": [
+   "fumée noire",
+   "fumée blanche",
+   "fumée bleue",
+   "ça fume au démarrage",
+   "moteur qui fume",
+   "fumée épaisse",
+   "brûle de l'huile",
+   "injecteur hs",
+   "turbo qui fume",
+   "vapeur blanche",
+   "Mon moteur fume noir ou blanc",
+   "mercedes 316 fumée",
+   "fume au démarrage",
+   "turbo"
+  ],
+  "reponse": "La couleur dit presque tout. Noir : trop de gazole ou pas assez d'air. Blanc qui reste moteur chaud : eau ou gazole mal brûlé. Bleu : huile. Une vapeur blanche les premières minutes par temps froid est normale.",
+  "verifier": [
+   {
+    "quoi": "Noir en accélérant",
+    "comment": "Le filtre à air est-il propre ?",
+    "si": "Sinon : durite d'air, vanne EGR, turbo ou injecteur."
+   },
+   {
+    "quoi": "Blanc épais moteur chaud",
+    "comment": "Le liquide de refroidissement baisse-t-il ?",
+    "si": "Oui : arrêt, joint de culasse ou refroidisseur EGR."
+   },
+   {
+    "quoi": "Bleu",
+    "comment": "L'huile baisse-t-elle ?",
+    "si": "Turbo ou moteur usé : atelier vite."
+   },
+   {
+    "quoi": "Blanc avec odeur, une fois de temps en temps",
+    "comment": "Voyant du filtre à particules ?",
+    "si": "Souvent le nettoyage automatique : continuez à rouler."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Filtre à air neuf",
+    "pour": "Fumée noire, filtre sale",
+    "plus": "Pas cher",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Lecture des défauts et test d'étanchéité de l'air",
+    "pour": "Fumée noire, force en moins",
+    "plus": "Trouve une durite fendue",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Contrôle de pression du refroidissement",
+    "pour": "Fumée blanche, liquide qui baisse",
+    "plus": "Évite la casse",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Moteur qui s'emballe avec une grosse fumée bleue : coupez le contact, sortez et éloignez-vous.",
+  "astuce": "",
+  "voir": [
+   "fap-petits-trajets",
+   "liquide-refroidissement",
+   "huile-moteur",
+   "p_modedegrade"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/fumee-noir-a-bas-regime-sur-316-cdi/277836",
+    "titre": "Forum du Routard : fumée noire à bas régime",
+    "langue": "fr"
+   },
+   {
+    "url": "https://haynes.com/en-gb/tips-tutorials/fiat-ducato-mk3-common-problems-2006-2014",
+    "titre": "Haynes : problèmes fréquents du Ducato 2006-2014",
+    "langue": "en"
+   },
+   {
+    "url": "https://sprinterpedia.pages.dev/faults/egr-problems",
+    "titre": "Sprinterpedia : vanne EGR du Sprinter",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "fuite-gazole",
+  "theme": "porteur",
+  "type": "panne",
+  "titre": "Ça sent le gazole sous le capot ou il y a une flaque grasse",
+  "mots": [
+   "odeur de gazole",
+   "fuite de gazole",
+   "flaque gazole",
+   "filtre à gazole fuit",
+   "filtre à gazole éclaté",
+   "rappel fuite gazole",
+   "risque incendie ducato",
+   "tuyau de retour",
+   "durite gazole",
+   "jumper boxer rappel incendie",
+   "filtre à gasoil éclaté",
+   "fuite filtre gazole ducato",
+   "boitier filtre gasoil fendu"
+  ],
+  "reponse": "N'essayez pas de rentrer : arrêtez le moteur, éloignez tout le monde et appelez l'assistance. Le gazole sur une pièce chaude peut prendre feu, et sur la route il fait glisser les motos. Plusieurs utilitaires récents sont rappelés pour cela.",
+  "verifier": [
+   {
+    "quoi": "Où est la goutte ?",
+    "comment": "Moteur arrêté, carton propre dessous.",
+    "si": "Grasse, claire, odeur forte : gazole."
+   },
+   {
+    "quoi": "Votre véhicule est-il rappelé ?",
+    "comment": "2.2 diesel récent : Jumper, Boxer, Ducato, Movano.",
+    "si": "Donnez le numéro du véhicule au réseau, même sans fuite."
+   },
+   {
+    "quoi": "Travaux récents ?",
+    "comment": "Filtre à gazole changé il y a peu ?",
+    "si": "Retour au garage : joint ou boîtier."
+   }
+  ],
+  "etapes": [
+   "Gaz fermé, frigo à flamme éteint, personne ne fume.",
+   "Extincteur à portée de main, sans ouvrir le capot s'il y a de la fumée.",
+   "Ne roulez pas, même deux kilomètres."
+  ],
+  "solutions": [
+   {
+    "nom": "Réparation du rappel",
+    "pour": "Véhicule visé",
+    "plus": "Gratuite",
+    "moins": "Rendez-vous à prendre",
+    "budget": "0 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Filtre, joint ou tuyau neuf",
+    "pour": "Fuite confirmée",
+    "plus": "Souvent simple",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Extincteur au format véhicule",
+    "pour": "Tous",
+    "plus": "Gagne une minute",
+    "moins": "À contrôler chaque année",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Rappel du 30 octobre 2026 : Jumper du 2 décembre 2025 au 31 juillet 2026, Boxer du 2 décembre 2025 au 17 août 2026, Ducato du 14 au 31 juillet 2026.",
+   "Autre rappel, véhicules de fin 2024 à mi-2025 : tuyau de retour de gazole trop rigide, 15 à 90 minutes d'atelier."
+  ],
+  "attention": "Un même filtre qui éclate deux fois : faites mesurer la pression, ce n'est pas le filtre le coupable.",
+  "astuce": "",
+  "voir": [
+   "rappels-porteurs",
+   "p_flaque",
+   "panne-route",
+   "ct-rappel-constructeur"
+  ],
+  "sources": [
+   {
+    "url": "https://lautomobiliste.fr/01/11/2026/rappel-jumper-boxer-ducato-fuite-gazole-incendie-novembre-2026/",
+    "titre": "L'Automobiliste : rappel Jumper, Boxer, Ducato, fuite de gazole",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/ducato-rueckruf-bei-stellantis-brandgefahr-bei-wohnmobilen/",
+    "titre": "promobil : rappel Stellantis, tuyau de retour de gazole",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/31342-campagne-de-rappel-les-chassis-stellantis-dans-le-viseur/",
+    "titre": "Camping-Car Magazine : rappels des châssis Stellantis",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/panne-filtre-a-gazoil/21302",
+    "titre": "Forum du Routard : filtre à gazole éclaté",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "rappels-porteurs",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Les rappels de sécurité à connaître sur les porteurs de camping-cars (fin 2026)",
+  "mots": [
+   "rappel ducato",
+   "rappel jumper",
+   "rappel boxer",
+   "rappel movano",
+   "rappel transit",
+   "rappel sprinter",
+   "rappel vivaro",
+   "mon véhicule est-il rappelé",
+   "rappel siège pivotant",
+   "rappel direction assistée",
+   "campagne de rappel",
+   "rapel fiat",
+   "Mon porteur est-il concerné par un rappel du constructeur",
+   "campagne de rappel camping-car",
+   "défaut constructeur",
+   "Y a-t-il un rappel constructeur sur mon camping-car",
+   "rappel fiat",
+   "rappel ducato euro 6",
+   "risque d'incendie rappel",
+   "rappel ford transit",
+   "courrier du constructeur"
+  ],
+  "reponse": "Un rappel non fait peut finir en incendie ou en panne de direction. Seul le numéro du véhicule tranche : lisez la rubrique E de la carte grise au téléphone au réseau de la marque. La réparation est gratuite, même sur une occasion.",
+  "verifier": [
+   {
+    "quoi": "Le châssis",
+    "comment": "Appelez Fiat, Citroën, Peugeot, Opel, Ford, Mercedes, Renault, Iveco ou Volkswagen.",
+    "si": "Un rappel ouvert : demandez une date et la durée."
+   },
+   {
+    "quoi": "La cellule",
+    "comment": "Appelez aussi la marque du camping-car.",
+    "si": "Elle a ses propres rappels, à part."
+   },
+   {
+    "quoi": "L'occasion",
+    "comment": "Demandez la preuve des rappels faits.",
+    "si": "Pas de preuve : appelez avant de signer."
+   }
+  ],
+  "etapes": [
+   "Direction de plus en plus dure, odeur de gazole ou de brûlé : ne roulez plus avant le contrôle.",
+   "Demandez un rendez-vous écrit et gardez l'attestation dans le carnet."
+  ],
+  "solutions": [
+   {
+    "nom": "Appel au réseau avec le numéro du véhicule",
+    "pour": "Tous, une fois par an",
+    "plus": "Gratuit, deux minutes",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Réparation du rappel",
+    "pour": "Véhicule visé",
+    "plus": "Gratuite",
+    "moins": "Certains réseaux refusent les grands véhicules : demandez la hauteur de l'atelier",
+    "budget": "0 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Fuite de gazole, 2.2 récents : Jumper, Boxer et Ducato (octobre 2026). Tuyau de retour de gazole : les mêmes et Movano, véhicules de fin 2024 à mi-2025.",
+   "Direction assistée, tuyau qui fuit : environ 50 000 Ducato, Jumper, Boxer, Movano (rappel de 2024).",
+   "Siège pivotant à grands accoudoirs : Ducato pour camping-cars de novembre 2020 à novembre 2025, vis à contrôler.",
+   "1.5 BlueHDi de 2017 à février 2023 : chaîne.",
+   "Transit : batterie sous le siège, août 2021 à décembre 2025, odeur d'œuf pourri ; boîte automatique 10 rapports, mai 2024 à octobre 2025.",
+   "Sprinter : fusible de ventilation (2017-2020), airbags (2005-2017).",
+   "Vivaro, Proace, Scudo : fuite de gazole ou câble de batterie, véhicules de mi-2025 à début 2026."
+  ],
+  "attention": "Odeur d'œuf pourri dans la cabine : gaz toxique d'une batterie. Sortez, aérez, n'y dormez pas.",
+  "astuce": "",
+  "voir": [
+   "ct-rappel-constructeur",
+   "fuite-gazole",
+   "chaine-15-bluehdi",
+   "ducato-boite-9",
+   "p_siege"
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/rappels%202026v260707.pdf",
+    "titre": "Ministère des Transports : rappels de véhicules 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://lautomobiliste.fr/01/11/2026/rappel-jumper-boxer-ducato-fuite-gazole-incendie-novembre-2026/",
+    "titre": "L'Automobiliste : rappel Jumper, Boxer, Ducato, fuite de gazole",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/rueckruf-stellantis-lenkprobleme-weiten-sich-aus/",
+    "titre": "promobil : rappel de la direction assistée Ducato et cousins",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.autoservicepraxis.de/rueckrufe/artikel/mercedes-rueckrufe-brandgefahr-und-airbagprobleme-beim-sprinter-3355275",
+    "titre": "autoservicepraxis : rappels du Sprinter, fusible et airbags",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/30789-rappel-geant-stellantis-bluehdi-quels-camping-cars-fourgons-ou-vans-sont-concernes/",
+    "titre": "Camping-Car Magazine : rappel du 1.5 BlueHDi, véhicules concernés",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "voyants-apres-accessoire",
+  "theme": "porteur",
+  "type": "panne",
+  "titre": "Depuis la pose d'un accessoire, des voyants bizarres s'allument ou le compteur clignote",
+  "mots": [
+   "voyants après pose",
+   "compteur kilométrique clignote",
+   "odomètre clignote",
+   "km qui clignotent",
+   "autoradio changé voyant",
+   "attelage posé voyant",
+   "alarme posée défaut",
+   "alignement proxi",
+   "faux contact",
+   "panne électronique après montage",
+   "faux contacts après pose accessoire",
+   "défaut électronique après montage",
+   "CAN-Bus Fehler Nachrüstung",
+   "Le compteur kilométrique de mon Ducato clignote",
+   "odomètre clignote ducato",
+   "compteur clignote autoradio changé"
+  ],
+  "reponse": "Les calculateurs du véhicule se parlent : un appareil ajouté au mauvais endroit les perturbe. Débranchez l'accessoire par son fusible et regardez si tout redevient normal. Le poseur doit reprendre son travail.",
+  "verifier": [
+   {
+    "quoi": "Quoi et quand ?",
+    "comment": "Autoradio, alarme, attelage, caméra, booster : date de pose.",
+    "si": "Voyant apparu juste après : c'est la première piste."
+   },
+   {
+    "quoi": "Fusible retiré",
+    "comment": "Contact coupé, retirez le fusible de l'accessoire, redémarrez.",
+    "si": "Tout s'éteint : c'est lui. Rien ne change : lecture des défauts."
+   },
+   {
+    "quoi": "Les kilomètres clignotent sur un Ducato ?",
+    "comment": "Avec un voyant de ceinture ou d'airbag ?",
+    "si": "Le véhicule voit un boîtier inconnu ou un défaut d'airbag : réseau, avec l'outil de la marque."
+   },
+   {
+    "quoi": "La batterie moteur",
+    "comment": "Test si elle a plus de 5 ans.",
+    "si": "Une tension faible allume aussi des voyants."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Retour chez le poseur",
+    "pour": "Accessoire récent",
+    "plus": "Gratuit s'il a mal branché",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Configuration du véhicule refaite par le réseau",
+    "pour": "Compteur qui clignote",
+    "plus": "Reconnaît le nouvel appareil",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Faisceau prévu pour le modèle",
+    "pour": "Attelage, autoradio",
+    "plus": "Aucun fil coupé",
+    "moins": "Plus cher qu'un fil volant",
+    "budget": "sur devis",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "On ne pique pas un fil au hasard sur le véhicule. Un voyant de frein ou de direction n'est jamais « à cause de l'autoradio » tant qu'on n'a pas vérifié.",
+  "astuce": "",
+  "voir": [
+   "dash",
+   "airbag-voyant",
+   "start"
+  ],
+  "sources": [
+   {
+    "url": "https://www.motorhomefun.co.uk/forum/threads/fiat-ducato-x250-odometer-flashing.215877/",
+    "titre": "Forum MotorhomeFun : compteur qui clignote sur Ducato",
+    "langue": "en"
+   },
+   {
+    "url": "https://kfz-dietrich.com/blog/fiat-ducato-wohnmobil-basis-typische-probleme/",
+    "titre": "Atelier Dietrich : faiblesses connues du Ducato 2.3",
+    "langue": "de"
+   },
+   {
+    "url": "https://kfz-dietrich.com/blog/fiat-ducato-2-3-multijet-adblue-scr-notlauf-diagnose/",
+    "titre": "Atelier Dietrich : AdBlue et compte à rebours sur Ducato",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "airbag-voyant",
+  "theme": "porteur",
+  "type": "panne",
+  "titre": "Le voyant d'airbag reste allumé",
+  "mots": [
+   "voyant airbag",
+   "airbag siège pivotant",
+   "airbag ducato",
+   "témoin airbag",
+   "siège tournant airbag",
+   "voyant ceinture",
+   "airbag contrôle technique",
+   "coussin gonflable",
+   "fiche jaune sous le siège",
+   "Mon voyant d'airbag reste allumé",
+   "voyant airbag ducato",
+   "airbag siège passager",
+   "faux contact airbag",
+   "airbag allumé après avoir tourné le siège",
+   "contrôle technique airbag"
+  ],
+  "reponse": "Très souvent, c'est la prise sous un siège qui a bougé en le tournant. Tant que le voyant brûle, l'airbag peut ne pas s'ouvrir. Ne touchez pas à la fiche vous-même : atelier, c'est rapide.",
+  "verifier": [
+   {
+    "quoi": "Depuis quand ?",
+    "comment": "Siège tourné, avancé, affaires rangées dessous ?",
+    "si": "Oui : la prise ou le câble est en cause."
+   },
+   {
+    "quoi": "Ce qui traîne sous le siège",
+    "comment": "Chaussures, câbles, bouteille.",
+    "si": "Retirez tout sans tirer sur les fils."
+   },
+   {
+    "quoi": "Un enfant à l'avant ?",
+    "comment": "Siège dos à la route.",
+    "si": "Jamais avec un airbag actif, et le voyant ne dit pas lequel est en panne."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Contrôle de la prise et effacement du défaut",
+    "pour": "Voyant après avoir tourné le siège",
+    "plus": "Rapide",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Câble plus long prévu pour siège pivotant",
+    "pour": "Prise tirée à chaque fois",
+    "plus": "Évite que cela revienne",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Un airbag peut s'ouvrir pendant une réparation : personne ne débranche rien à la maison. Le voyant allumé fait refuser le contrôle technique.",
+  "astuce": "",
+  "voir": [
+   "dash",
+   "p_siege",
+   "controle-technique",
+   "voyants-apres-accessoire"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/reinitialisation-de-lalarme-airbag-sur-ducato-multijet-130/261284",
+    "titre": "Forum du Routard : alarme airbag du Ducato",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.autoservicepraxis.de/rueckrufe/artikel/mercedes-rueckrufe-brandgefahr-und-airbagprobleme-beim-sprinter-3355275",
+    "titre": "autoservicepraxis : rappels du Sprinter, fusible et airbags",
+    "langue": "de"
+   },
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "cles-perdues",
+  "theme": "porteur",
+  "type": "panne",
+  "titre": "J'ai perdu la clé du camping-car, et c'était la seule",
+  "mots": [
+   "clé perdue",
+   "perdu les clés",
+   "clé cassée",
+   "double de clé",
+   "clé codée",
+   "clé volée",
+   "serrurier camping-car",
+   "code de la clé",
+   "enfermé dehors",
+   "plus de clé de contact",
+   "J'ai perdu l'unique clé de contact de mon porteur",
+   "smarrimento chiavi",
+   "perdi a única chave"
+  ],
+  "reponse": "Le réseau de la marque peut refaire une clé codée, sur place ou après remorquage. Il lui faut la carte grise et votre pièce d'identité. Prenez-en deux d'un coup : la prochaine fois, ce sera gratuit.",
+  "verifier": [
+   {
+    "quoi": "Carte de code",
+    "comment": "Petite carte avec un numéro, dans la pochette des papiers.",
+    "si": "Trouvée : la clé sera plus rapide et moins chère."
+   },
+   {
+    "quoi": "Volée ou perdue ?",
+    "comment": "Volée, ou perdue avec vos papiers ?",
+    "si": "Plainte, assurance prévenue, ancienne clé à effacer."
+   },
+   {
+    "quoi": "L'assurance ou l'assistance",
+    "comment": "Lisez « perte de clés ».",
+    "si": "Souvent un remorquage ou un double compris."
+   }
+  ],
+  "etapes": [
+   "Fouillez avant tout : soutes, lit, poches, sable autour du véhicule.",
+   "Appelez l'assistance, puis le réseau de la marque.",
+   "Demandez que la clé perdue soit effacée du véhicule."
+  ],
+  "solutions": [
+   {
+    "nom": "Double de clé gardé par le compagnon de voyage",
+    "pour": "Tous",
+    "plus": "La meilleure assurance",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Clé refaite par le réseau",
+    "pour": "Plus aucune clé",
+    "plus": "Marche à coup sûr",
+    "moins": "Délai de plusieurs jours, remorquage",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Serrurier automobile",
+    "pour": "Clé coincée dedans ou perdue, loin d'un garage",
+    "plus": "Vient sur place",
+    "moins": "Vérifiez le prix avant",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne cachez pas de double sous le véhicule : c'est là que les voleurs cherchent.",
+  "astuce": "",
+  "voir": [
+   "x_clecontact",
+   "assistance",
+   "panne-etranger",
+   "securite-traceur-choisir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/meccanica/smarrimento-chiavi/273742",
+    "titre": "CamperOnLine : perte de la seule clé",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.amv.fr/docs/Docs/DG_CAMPINGCARAssistance_EA.pdf",
+    "titre": "Exemple de contrat d'assistance camping-car (AMV / Europ Assistance)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "jauge-compteurs",
+  "theme": "porteur",
+  "type": "panne",
+  "titre": "Ma jauge de gazole ou mes compteurs disent n'importe quoi",
+  "mots": [
+   "jauge gazole fausse",
+   "compteur en panne",
+   "aiguille folle",
+   "panne sèche jauge",
+   "compteur de vitesse bloqué",
+   "tableau de bord éteint",
+   "bouchon réservoir pschitt",
+   "réservoir en dépression",
+   "sonde de réservoir",
+   "jauge bloquée",
+   "serbatoio in depressione",
+   "tappo gasolio sfiato",
+   "Ma jauge ou mes compteurs déraillent",
+   "jauge gasoil fausse",
+   "tableau de bord ducato",
+   "compteur en miles",
+   "panne d'essence jauge"
+  ],
+  "reponse": "Ne faites plus confiance à l'aiguille : comptez les kilomètres et refaites le plein à mi-réservoir. Ensuite, dans l'ordre : fusible et batterie, bouchon du réservoir, puis sonde à l'atelier.",
+  "verifier": [
+   {
+    "quoi": "Tout le tableau de bord ou une aiguille ?",
+    "comment": "Contact mis, regardez les autres cadrans.",
+    "si": "Tout : fusible, batterie ou calculateur. Une seule : sa sonde."
+   },
+   {
+    "quoi": "Le bouchon",
+    "comment": "Ouvrez-le : sifflement fort ?",
+    "si": "L'air n'entre plus : le moteur peut caler et la jauge mentir. Bouchon neuf d'origine."
+   },
+   {
+    "quoi": "Après un plein",
+    "comment": "L'aiguille monte-t-elle vraiment à fond ?",
+    "si": "Non : sonde fatiguée."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Compter les kilomètres depuis le plein",
+    "pour": "En attendant la réparation",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Bouchon de réservoir neuf",
+    "pour": "Sifflement à l'ouverture",
+    "plus": "Simple",
+    "moins": "Modèle exact du véhicule",
+    "budget": "sur devis",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Sonde de réservoir",
+    "pour": "Aiguille fausse",
+    "plus": "Règle la cause",
+    "moins": "Réservoir parfois à descendre",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Sur un Jumper, la réserve s'allume à 10 ou 12 litres : moins de 100 km pour un gros véhicule."
+  ],
+  "attention": "Compteur de vitesse arrêté : le GPS donne la vitesse, mais le contrôle technique et la loi veulent un compteur qui marche.",
+  "astuce": "",
+  "voir": [
+   "x_panneseche",
+   "p_carburant",
+   "dash",
+   "voyants-apres-accessoire"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/compteur-camping-car-ne-fonctionne-plus/126693",
+    "titre": "Forum du Routard : compteur en panne",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/panne-de-jauge-a-gazoil-camping-car/246972",
+    "titre": "Forum du Routard : jauge à gazole",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/meccanica/aria-serbatoio-fiat-ducato-244/273790",
+    "titre": "CamperOnLine : air dans le réservoir du Ducato",
+    "langue": "it"
+   },
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "marche-arriere-broute",
+  "theme": "porteur",
+  "type": "panne",
+  "titre": "Mon camping-car broute et tremble en marche arrière, surtout en côte",
+  "mots": [
+   "broute en marche arrière",
+   "tremble en marche arrière",
+   "saute en marche arrière",
+   "ducato secoue en reculant",
+   "embrayage qui broute",
+   "recule par à-coups",
+   "ruckeln rückwärtsgang",
+   "levier de vitesse saute en marche arrière",
+   "broutement marche arrière Ducato",
+   "embrayage saccade recul",
+   "Ruckeln beim Rückwärtsfahren",
+   "Mon embrayage patine ou tremble en marche arrière",
+   "embrayage camping car",
+   "marche arrière qui broute",
+   "pédale molle",
+   "récepteur d'embrayage",
+   "ça sent le chaud en manoeuvre",
+   "tremblement marche arrière ducato",
+   "ça broute en marche arrière",
+   "mon ducato saute en reculant",
+   "marche arrière qui tremble",
+   "embrayage qui vibre en reculant",
+   "x250 marche arrière"
+  ],
+  "reponse": "C'est un trait connu du Ducato et de ses cousins, surtout les 2006 à 2008 : la marche arrière est longue, il recule vite, on fait patiner l'embrayage. Reculez très court, sur du plat, et montez les côtes en marche avant. Si l'embrayage patine aussi en avant, atelier.",
+  "verifier": [
+   {
+    "quoi": "Sur du plat",
+    "comment": "Reculez doucement, pédale relevée tout à fait dès que possible.",
+    "si": "Aucun tremblement : c'est la pente et le poids, pas une panne."
+   },
+   {
+    "quoi": "En marche avant, en côte",
+    "comment": "En quatrième, accélérez fort.",
+    "si": "Le moteur monte sans que le véhicule avance plus vite : embrayage usé."
+   },
+   {
+    "quoi": "L'odeur",
+    "comment": "Ça sent le brûlé ?",
+    "si": "Arrêtez la manœuvre 15 minutes."
+   },
+   {
+    "quoi": "Le bruit",
+    "comment": "Claquements sous le moteur ?",
+    "si": "Support de moteur ou de boîte à contrôler."
+   }
+  ],
+  "etapes": [
+   "Choisissez l'emplacement où l'on entre en marche arrière en descente.",
+   "Ne tirez pas le véhicule sur ses cales en marche arrière : montez dessus en avant.",
+   "Notez les tremblements par écrit si le véhicule est sous garantie."
+  ],
+  "solutions": [
+   {
+    "nom": "Changer la façon de manœuvrer",
+    "pour": "Tremblement en côte seulement",
+    "plus": "Gratuit, l'embrayage dure",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Demander au réseau s'il existe une amélioration pour votre numéro de véhicule",
+    "pour": "Tremblement sur le plat",
+    "plus": "Peut être pris en charge",
+    "moins": "L'embrayage est une pièce d'usure, souvent hors garantie",
+    "budget": "0 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Embrayage neuf",
+    "pour": "Il patine en marche avant",
+    "plus": "Règle le problème",
+    "moins": "Immobilisation",
+    "budget": "600 à 1 100 € cités pour un Ducato",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "embrayage-menager",
+   "p_embrayage",
+   "reculer",
+   "x_marchearriere"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/werkstatt/ruckeln-beim-rueckwaertsfahren/",
+    "titre": "promobil : le Ducato qui broute en marche arrière",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/motricite-marche-arriere-ducato-130-cv-2007/4986",
+    "titre": "Forum du Routard : marche arrière du Ducato 130 ch",
+    "langue": "fr"
+   },
+   {
+    "url": "https://totalrenting.es/problemas/fiat-problemas/ducato-problemas/",
+    "titre": "Total Renting : pannes du Fiat Ducato",
+    "langue": "es"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "suspension-grince",
+  "theme": "porteur",
+  "type": "panne",
+  "titre": "La suspension arrière grince ou couine sur les ralentisseurs",
+  "mots": [
+   "ça couine à l'arrière",
+   "grincement lames de ressort",
+   "bruit suspension",
+   "essieu arrière qui grince",
+   "silentbloc",
+   "couinement dos d'âne",
+   "bruit à l'arrière en roulant",
+   "lames qui grincent",
+   "Les lames de ressort grincent",
+   "grincement arrière",
+   "couinement suspension",
+   "ça grince sur les dos d'âne",
+   "lames de suspension bruit",
+   "bruit châssis",
+   "La suspension arrière de mon camping-car grince ou couine",
+   "bruit suspension ralentisseur",
+   "silentbloc arrière ducato"
+  ],
+  "reponse": "Le plus souvent, c'est de la poussière entre les lames de ressort ou un bloc de caoutchouc sec. Lavez le dessous à l'eau, puis roulez : si le bruit disparaît sous la pluie, vous avez trouvé l'endroit. S'il revient, l'atelier change les caoutchoucs.",
+  "verifier": [
+   {
+    "quoi": "Sous la pluie",
+    "comment": "Le bruit disparaît-il ?",
+    "si": "Oui : lames ou caoutchoucs. Non : amortisseur, meuble ou échappement."
+   },
+   {
+    "quoi": "À l'arrêt",
+    "comment": "Une personne monte et descend du marchepied, l'autre écoute dehors.",
+    "si": "Vous entendez de quel côté cela vient."
+   },
+   {
+    "quoi": "Regardez sans vous glisser dessous",
+    "comment": "Lampe, lames visibles derrière la roue.",
+    "si": "Lame fendue ou décalée : ne roulez plus."
+   },
+   {
+    "quoi": "Dans la cellule ?",
+    "comment": "Appuyez sur les meubles pendant qu'une autre personne conduit.",
+    "si": "Un meuble grince souvent plus fort qu'un ressort."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Lavage du dessous",
+    "pour": "Après une piste ou l'hiver",
+    "plus": "Chasse poussière, gravier et sel",
+    "moins": "",
+    "budget": "quelques euros",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Graisse spéciale lames de ressort, en bombe",
+    "pour": "Grincement léger",
+    "plus": "Peu cher",
+    "moins": "À refaire",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Caoutchoucs neufs et serrage au bon couple",
+    "pour": "Le bruit revient",
+    "plus": "Règle la cause, d'après un propriétaire de Ducato 2014",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "On ne desserre pas les axes de lames pour graisser : un axe mal serré peut faire perdre la tenue de l'essieu. Jamais dessous sur un simple cric.",
+  "astuce": "",
+  "voir": [
+   "amortisseurs",
+   "bruit-nouveau",
+   "bruit-cabine",
+   "coussins-air"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/grincement-lames-de-ressorts-ou-chassis-camping-car/14208",
+    "titre": "Forum du Routard : grincement des lames",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/suspensions-camping-car-qui-couinent/380032",
+    "titre": "Forum du Routard : suspensions qui couinent",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/bruit-camping-car/243920",
+    "titre": "Forum du Routard : bruit à l'arrière",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "coussin-air-fuite",
+  "theme": "porteur",
+  "type": "panne",
+  "titre": "Un coussin d'air se dégonfle, l'arrière penche",
+  "mots": [
+   "coussin qui se dégonfle",
+   "boudin percé",
+   "suspension pneumatique qui perd",
+   "soufflet percé",
+   "penche d'un côté",
+   "compresseur suspension ne démarre pas",
+   "manomètre suspension à zéro",
+   "fuite d'air suspension",
+   "luftfeder verliert luft",
+   "soffietto che perde",
+   "balona pinchada"
+  ],
+  "reponse": "Regonflez et regardez le manomètre une heure plus tard. S'il baisse vite, ne chargez pas l'arrière et roulez doucement jusqu'à l'atelier. La fuite est souvent dans un raccord ou un tuyau, moins cher que le coussin.",
+  "verifier": [
+   {
+    "quoi": "Un côté ou les deux ?",
+    "comment": "Lisez les deux cadrans.",
+    "si": "Un seul : coussin ou raccord de ce côté. Les deux : compresseur, fusible ou circuit commun."
+   },
+   {
+    "quoi": "Où ça fuit",
+    "comment": "Bombe détectrice de fuites sur les raccords accessibles, sans passer dessous.",
+    "si": "Des bulles : raccord à refaire."
+   },
+   {
+    "quoi": "Le compresseur ne tourne pas",
+    "comment": "Contact mis, fusible du compresseur, bouton du tableau de bord.",
+    "si": "Fusible grillé deux fois : atelier."
+   },
+   {
+    "quoi": "Le coussin",
+    "comment": "Trace de frottement, craquelures ?",
+    "si": "Coussin à remplacer, et cause du frottement à corriger."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Bombe détectrice de fuites",
+    "pour": "Trouver le raccord",
+    "plus": "Quelques minutes",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Raccord ou tuyau refait",
+    "pour": "Bulles au raccord",
+    "plus": "Peu cher",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Paire de coussins neufs",
+    "pour": "Coussin craquelé ou percé",
+    "plus": "Les deux vieillissent ensemble",
+    "moins": "Faire refaire le réglage de hauteur",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Coussin à plat : l'arrière peut toucher la butée et taper. Ne prenez pas l'autoroute chargé ainsi.",
+  "astuce": "",
+  "voir": [
+   "coussins-air",
+   "suspension-integrale",
+   "essieu-arriere-surcharge",
+   "fusible-trouver"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/cellula-abitativa/sospensioni-alko-cambio-soffietto/273963",
+    "titre": "CamperOnLine : coussin de suspension qui se dégonfle",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/suspension-goldschmitt-pb-compresseur/249280",
+    "titre": "Forum du Routard : compresseur de suspension",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "freins-arriere",
+  "theme": "porteur",
+  "type": "panne",
+  "titre": "Freins arrière faibles, déséquilibrés ou grippés, souvent vus au contrôle technique",
+  "mots": [
+   "freins arrière grippés",
+   "freinage déséquilibré",
+   "étrier grippé",
+   "roue qui chauffe",
+   "frein à main faible",
+   "contrôle technique freins",
+   "insuffisance de freinage arrière",
+   "tambours",
+   "frein resté serré",
+   "odeur de frein",
+   "Ducato fuite d’huile",
+   "contre-visite freins feux",
+   "rouille conduites de frein",
+   "TÜV-Report Transporter",
+   "Mes freins arrière sont déséquilibrés ou grippés",
+   "freins arrière al-ko",
+   "frein grippé",
+   "contre visite freins",
+   "frein tambour",
+   "roue chaude",
+   "frein colle après l'hiver",
+   "répartiteur freinage"
+  ],
+  "reponse": "Un camping-car qui dort laisse rouiller ses freins. Faites ouvrir et nettoyer les freins arrière avant de changer quoi que ce soit. Entre deux voyages, roulez une demi-heure par mois avec quelques freinages francs, sur route vide.",
+  "verifier": [
+   {
+    "quoi": "Après 20 minutes de route",
+    "comment": "Approchez la main de chaque roue, sans toucher.",
+    "si": "Une roue bien plus chaude : frein qui reste serré, atelier."
+   },
+   {
+    "quoi": "Le véhicule tire-t-il d'un côté au freinage ?",
+    "comment": "Route droite, vide, à 50 km/h.",
+    "si": "Oui : étrier ou flexible, sans attendre."
+   },
+   {
+    "quoi": "Le frein à main",
+    "comment": "Sur une petite pente, combien de crans ?",
+    "si": "Beaucoup de crans : réglage ou câble."
+   },
+   {
+    "quoi": "Le niveau du liquide",
+    "comment": "Entre mini et maxi.",
+    "si": "Il baisse : usure ou fuite. Ne complétez pas sans contrôle."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Rouler et freiner chaque mois",
+    "pour": "Véhicule qui dort",
+    "plus": "Évite la rouille",
+    "moins": "",
+    "budget": "le gazole",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Démontage, nettoyage et graissage des étriers",
+    "pour": "Déséquilibre au contrôle",
+    "plus": "Suffit parfois",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Étrier, câble ou garnitures neufs",
+    "pour": "Pièce bloquée",
+    "plus": "Freinage retrouvé",
+    "moins": "Par paire sur l'essieu",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Au contrôle technique allemand, les freins, les feux arrière et les fuites d'huile sont les défauts qui montent le plus après six ans."
+  ],
+  "attention": "Pour un long hivernage : véhicule calé, première vitesse, frein à main desserré s'il est à plat. Un frein qui sent le chaud : arrêt, laissez refroidir, n'arrosez pas.",
+  "astuce": "",
+  "voir": [
+   "freins-entretien",
+   "p_freins",
+   "p_freinmain",
+   "controle-technique",
+   "immobilisation-hiver"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/freins-arrieres-ducato-laika-alko/287873",
+    "titre": "Forum du Routard : freins arrière au contrôle technique",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/fahrzeuge/sprinter-ducato-co-diese-maengel-treffen-camper-am-haertesten/",
+    "titre": "promobil : défauts des porteurs après six ans",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/kaufberatung/basisfahrzeug-gebrauchte-wohnmobile-maengelreport/",
+    "titre": "promobil : défauts relevés au contrôle technique, porteur par porteur",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.transitcenter.uk/iveco-daily-common-faults-t-93.html",
+    "titre": "Transit Center : défauts connus de l'Iveco Daily",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "feux-gabarit-klaxon",
+  "theme": "porteur",
+  "type": "panne",
+  "titre": "Feux de gabarit, klaxon ou lave-glace en panne avant le contrôle technique",
+  "mots": [
+   "feux de gabarit",
+   "petits feux orange",
+   "feux de côté",
+   "feux de position en haut",
+   "klaxon en panne",
+   "klaxon camping-car",
+   "lave-glace ne marche plus",
+   "contrôle technique refusé klaxon",
+   "ampoule gabarit",
+   "feux latéraux",
+   "Mes feux de gabarit ne marchent plus",
+   "feux du haut éteints",
+   "feux de gabarit camping car",
+   "petits feux de toit",
+   "fusible feux gabarit",
+   "feu plein d'eau",
+   "klaxon marche pas",
+   "contre visite",
+   "refus controle technique",
+   "lave glace en panne",
+   "feu de plaque",
+   "réglage phares"
+  ],
+  "reponse": "Faites le tour du véhicule à deux, une semaine avant le contrôle. Un seul feu éteint : ampoule ou eau dedans. Tout un côté : fusible ou masse. Ce sont des réparations de quelques minutes si on les voit à temps.",
+  "verifier": [
+   {
+    "quoi": "Un feu ou tout un côté ?",
+    "comment": "Feux de position allumés, tour complet.",
+    "si": "Un seul : ampoule ou contact. Un côté entier : les feux avant et arrière du même côté marchent-ils ? Non : fusible. Oui : masse ou câble de la cellule."
+   },
+   {
+    "quoi": "Où est le fusible ?",
+    "comment": "Boîtier du porteur au pied du volant, puis boîtier de la cellule sous un siège ou une banquette.",
+    "si": "Remplacez par la même valeur."
+   },
+   {
+    "quoi": "Le klaxon",
+    "comment": "Appuyez moteur tournant, une personne devant.",
+    "si": "Un clic mais pas de son : avertisseur. Rien : fusible, relais ou volant."
+   },
+   {
+    "quoi": "Le lave-glace",
+    "comment": "Entendez-vous la pompe ?",
+    "si": "Oui : niveau, gicleur bouché ou gelé. Non : fusible."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Ampoules et fusibles de rechange",
+    "pour": "Tous",
+    "plus": "À bord, on règle cela sur le parking",
+    "moins": "",
+    "budget": "quelques euros",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Feu de gabarit complet à LED homologué",
+    "pour": "Feu plein d'eau ou cassé",
+    "plus": "Dure longtemps",
+    "moins": "Prendre la même forme pour couvrir le trou",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Avertisseur neuf",
+    "pour": "Klaxon muet",
+    "plus": "Rapide",
+    "moins": "Sur Ducato, il est caché derrière le pare-chocs",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Produit lave-glace hiver",
+    "pour": "Gicleurs gelés",
+    "plus": "Marche par grand froid",
+    "moins": "",
+    "budget": "quelques euros",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Fusible qui grille deux fois : ne mettez pas plus fort, il y a un court-circuit. Atelier.",
+  "astuce": "",
+  "voir": [
+   "p_feux",
+   "controle-technique",
+   "fusible-trouver",
+   "checklist-depart"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/feux-de-gabarit-camping-car/276243",
+    "titre": "Forum du Routard : feux de gabarit d'un côté",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/klaxon-ducato/282006",
+    "titre": "Forum du Routard : klaxon du Ducato refusé au contrôle",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/fahrzeuge/sprinter-ducato-co-diese-maengel-treffen-camper-am-haertesten/",
+    "titre": "promobil : défauts des porteurs après six ans",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "pneus-cloutes",
+  "theme": "porteur",
+  "type": "projet",
+  "titre": "Faut-il des pneus cloutés pour le Grand Nord ?",
+  "mots": [
+   "pneus à clous",
+   "pneus cloutés",
+   "piggdekk",
+   "spikes",
+   "glace norvège",
+   "cap nord hiver pneus",
+   "laponie pneus",
+   "pneus hiver qui glissent sur la glace",
+   "pneus cloutés camping-car",
+   "Spikes Wohnmobil",
+   "verglas Norvège",
+   "pneus hiver Suède",
+   "pneus neige Scandinavie obligation",
+   "profondeur des pneus Suède",
+   "Mes pneus cloutés sont-ils autorisés partout sur ma route",
+   "pneus clous Allemagne",
+   "clous interdits",
+   "taxe pneus cloutés Oslo"
+  ],
+  "reponse": "Pour des routes déneigées avec de bons pneus hiver et des chaînes à bord, beaucoup de voyageurs s'en passent. Au nord du cercle polaire, sur la glace lisse, les clous changent tout. Si vous en mettez, il en faut sur les quatre roues.",
+  "verifier": [
+   {
+    "quoi": "Où et quand ?",
+    "comment": "Côte sud en mars, ou Laponie en janvier ?",
+    "si": "Côte : pneus hiver et chaînes. Laponie : clous à étudier."
+   },
+   {
+    "quoi": "Votre taille de pneu existe-t-elle en clouté ?",
+    "comment": "Appelez un marchand de pneus sur place.",
+    "si": "Souvent plus facile à trouver là-bas qu'en France."
+   },
+   {
+    "quoi": "Les pays traversés",
+    "comment": "Demandez à un club automobile si chaque pays les autorise, et à quelles dates.",
+    "si": "Un seul pays les refuse : faites-les monter en Scandinavie, comme le font des habitués."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Bons pneus hiver, 4 mm au moins, et chaînes",
+    "pour": "Voyage avec souplesse de dates",
+    "plus": "Permis partout",
+    "moins": "Glace lisse délicate",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Chaînes à neige avec pointes",
+    "pour": "Quelques cols ou pentes gelées",
+    "plus": "Se retirent",
+    "moins": "50 km/h au plus",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Pneus cloutés montés sur place",
+    "pour": "Tout l'hiver dans le nord",
+    "plus": "La meilleure tenue sur glace",
+    "moins": "Bruit, péage dans certaines villes, à démonter avant le retour",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Norvège, sud et centre : du 1er novembre au premier dimanche après le lundi de Pâques.",
+   "Norvège, Nordland, Troms et Finnmark : du 16 octobre au 30 avril.",
+   "Une taxe est à payer à Oslo, Bergen et Trondheim.",
+   "Plus de 3,5 t en Norvège : chaînes obligatoires à bord en hiver."
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "laponie-hiver",
+   "verglas",
+   "chaines-ou-chaussettes",
+   "pneus-4-saisons",
+   "gazole-hiver"
+  ],
+  "sources": [
+   {
+    "url": "https://www.naf.no/bilhold/dekk/bruk-av-piggdekk",
+    "titre": "Automobile-club norvégien : pneus cloutés et chaînes",
+    "langue": "no"
+   },
+   {
+    "url": "https://www.pincamp.de/magazin/inspiration/camper-stories/skandinavien-winter-wonderland",
+    "titre": "Pincamp : la Scandinavie en camping-car l'hiver",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "carburant-maghreb",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Gazole et AdBlue au Maroc et en Tunisie avec un diesel récent",
+  "mots": [
+   "gazole tunisie",
+   "gasoil 50",
+   "gazole maroc",
+   "diesel maroc qualité",
+   "adblue maroc",
+   "adblue tunisie",
+   "euro 6 maroc",
+   "soufre gazole",
+   "stations service sud tunisie",
+   "gazole 50 ppm Tunisie",
+   "gasoil sans soufre Maroc",
+   "FAP diesel mauvais gazole"
+  ],
+  "reponse": "Au Maroc, on trouve du gazole presque partout. En Tunisie, demandez le « gasoil 50 », pauvre en soufre, surtout vendu dans les villes. Partez avec le réservoir d'AdBlue plein : il est bien plus rare que le gazole.",
+  "verifier": [
+   {
+    "quoi": "Votre moteur a-t-il un filtre à particules ou de l'AdBlue ?",
+    "comment": "Bouchon bleu, carnet.",
+    "si": "Oui : seulement du gazole pauvre en soufre."
+   },
+   {
+    "quoi": "Votre autonomie",
+    "comment": "Kilomètres possibles avec un plein.",
+    "si": "Dans le sud, refaites le plein à la moitié."
+   },
+   {
+    "quoi": "Le nom sur la pompe",
+    "comment": "50 ou autre ?",
+    "si": "Dans le doute, demandez à la station avant de servir."
+   }
+  ],
+  "etapes": [
+   "Plein de gazole et d'AdBlue juste avant le bateau.",
+   "Grandes stations de ville de préférence, ticket gardé.",
+   "Filtre à gazole de rechange à bord pour un long voyage.",
+   "Révision et filtres changés au retour."
+  ],
+  "solutions": [
+   {
+    "nom": "Pleins dans les grandes stations",
+    "pour": "Tous",
+    "plus": "Meilleur débit, moins d'eau dans la cuve",
+    "moins": "",
+    "budget": "prix du carburant",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Bidon d'AdBlue fermé",
+    "pour": "Plus de 3 000 km sur place",
+    "plus": "Tranquillité",
+    "moins": "S'abîme à la chaleur : au frais, pas plusieurs mois",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Filtre à gazole de votre modèle",
+    "pour": "Long voyage dans le sud",
+    "plus": "Un garage local peut le monter",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Un couple au Maroc a eu l'alerte 2 500 km avant le blocage et a trouvé des bidons d'AdBlue dans une grande station de Guelmim.",
+   "Dans le sud tunisien, il peut y avoir 100 km entre deux stations."
+  ],
+  "attention": "Ne mettez jamais autre chose que de l'AdBlue dans son réservoir, même « en dépannage ».",
+  "astuce": "",
+  "voir": [
+   "adblue-remplir",
+   "gazole-contamine",
+   "moteur-chaleur-pistes",
+   "maroc-desert",
+   "tunisie-voyage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/conseils-aux-voyageurs-informations-utiles",
+    "titre": "Ministère des Affaires étrangères : Tunisie, informations utiles",
+    "langue": "fr"
+   },
+   {
+    "url": "https://generationvoyage.fr/camping-car-tunisie/",
+    "titre": "Génération Voyage : la Tunisie en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camper.help/marokko-mit-dem-camper/",
+    "titre": "Camper.help : le Maroc en camping-car",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "panneaux-interdiction",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Panneau « 3,5 t », camion barré, hauteur, largeur : est-ce que cela me concerne ?",
+  "mots": [
+   "panneau 3,5 t",
+   "panneau 3 tonnes 5",
+   "camion barré",
+   "interdit aux camions",
+   "interdiction poids lourds",
+   "je fais 3500 kg pile",
+   "panneau camping-car barré",
+   "panneau hauteur",
+   "panneau largeur",
+   "ptac panneau",
+   "B8",
+   "B13",
+   "panonceau",
+   "Le panneau 3,5 tonnes me concerne-t-il",
+   "panneau interdit 3,5t",
+   "panneau camion camping car"
+  ],
+  "reponse": "Un camion dessiné vise le transport de marchandises : pas vous. Un nombre de tonnes écrit dans le rond vise tout le monde : on compare avec le poids autorisé de votre carte grise. À 3 500 kg pile, « 3,5 t » ne vous arrête pas.",
+  "verifier": [
+   {
+    "quoi": "Un dessin ou un nombre ?",
+    "comment": "Regardez dans le rond rouge.",
+    "si": "Camion : marchandises. Nombre avec « t » : tous les véhicules."
+   },
+   {
+    "quoi": "Votre poids autorisé",
+    "comment": "Case F.2 de la carte grise.",
+    "si": "Plus haut que le nombre : passage interdit, même à vide."
+   },
+   {
+    "quoi": "Une hauteur ou une largeur",
+    "comment": "Votre mesure réelle, antenne, clim et rétroviseurs compris.",
+    "si": "Plus que le nombre : demi-tour."
+   },
+   {
+    "quoi": "Le petit panneau dessous",
+    "comment": "Heures, dessin, distance.",
+    "si": "Il réduit ou précise l'interdiction."
+   },
+   {
+    "quoi": "Un camping-car dessiné",
+    "comment": "Souvent du stationnement.",
+    "si": "Lisez ce qui est écrit dessous : durée, heures, nuit."
+   }
+  ],
+  "etapes": [
+   "Notez vos trois nombres sur une étiquette au tableau de bord : hauteur, largeur, poids autorisé.",
+   "Avec une remorque, c'est le poids de l'ensemble qui compte."
+  ],
+  "solutions": [
+   {
+    "nom": "Étiquette de gabarit collée en cabine",
+    "pour": "Tous",
+    "plus": "On n'oublie plus",
+    "moins": "",
+    "budget": "quelques euros",
+    "qui": "magasin"
+   },
+   {
+    "nom": "GPS réglé aux dimensions du véhicule",
+    "pour": "Longs trajets, petites routes",
+    "plus": "Prévient avant l'entrée du village",
+    "moins": "Ne connaît pas tous les panneaux",
+    "budget": "à partir de 390 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Une caravane ou une remorque de plus de 250 kg a son propre panneau, même sous 3,5 t."
+  ],
+  "attention": "Sur un pont, l'interdiction de poids protège votre vie : ne la discutez jamais.",
+  "astuce": "",
+  "voir": [
+   "pl-35t",
+   "pont-bas",
+   "routes-etroites",
+   "vitesse-plus-35t",
+   "centre-ville"
+  ],
+  "sources": [
+   {
+    "url": "https://www.angers.fr/ressources_opendata/SIG/presciptions_geomatique/annexe_nomenclature_panneaux.pdf",
+    "titre": "Arrêté du 24 novembre 1967, annexe : le sens officiel de chaque panneau (version 2012)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/panneau-interdiction-3-5-t-et-camping-cars/159925",
+    "titre": "Forum du Routard : panneau 3,5 t et camping-cars",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "frein-main-gele",
+  "theme": "porteur",
+  "type": "panne",
+  "titre": "Mon frein à main est gelé, le camping-car ne bouge plus",
+  "mots": [
+   "frein à main gelé",
+   "frein à main collé par le gel",
+   "roue bloquée par le gel",
+   "roues arrière bloquées",
+   "handbremse festgefroren",
+   "handrem vastgevroren",
+   "bloqué après une nuit à -10",
+   "frein collé",
+   "roue bloquée après une nuit à -10",
+   "roues arrière bloquées le matin"
+  ],
+  "reponse": "Avancez et reculez très doucement, quelques centimètres : cela suffit souvent. Si une roue traîne encore, arrêtez-vous et attendez le redoux ou l'assistance. La prochaine nuit, garez en vitesse, avec des cales, frein à main desserré.",
+  "verifier": [
+   {
+    "quoi": "Est-ce bien le frein ?",
+    "comment": "Regardez les pneus : pris dans la glace au sol ?",
+    "si": "Oui : dégagez avec une pelle et du produit dégivrant."
+   },
+   {
+    "quoi": "Une roue tourne-t-elle ?",
+    "comment": "Quelqu'un regarde dehors pendant que vous bougez de 20 cm.",
+    "si": "Une roue glisse sans tourner : n'insistez pas, le pneu s'abîme."
+   },
+   {
+    "quoi": "Le frein revient-il ?",
+    "comment": "Après quelques mètres, touchez la pédale doucement.",
+    "si": "Freinage normal : repartez."
+   }
+  ],
+  "etapes": [
+   "Avant la nuit, roulez quelques minutes en freinant légèrement : les freins sèchent.",
+   "Garez sur du plat, première ou P, deux cales.",
+   "Pas de frein à main serré après un lavage, une flaque ou de la neige fondue."
+  ],
+  "solutions": [
+   {
+    "nom": "Cales de roue",
+    "pour": "Toutes les nuits de gel",
+    "plus": "Remplacent le frein à main",
+    "moins": "",
+    "budget": "20 à 85 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Produit dégivrant et pelle",
+    "pour": "Séjour d'hiver",
+    "plus": "Libère les pneus",
+    "moins": "",
+    "budget": "9 € la pelle",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Câble de frein neuf",
+    "pour": "Cela revient à chaque gel",
+    "plus": "L'eau est entrée dans la gaine",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Jamais d'eau chaude ni de flamme sur un frein.",
+  "astuce": "",
+  "voir": [
+   "immobilisation-hiver",
+   "freins-arriere",
+   "p_freinmain",
+   "x_freinelec",
+   "stationner-gel"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/7-winterpannen-im-wohnmobil-vermeiden-sie-diese-kleinen-fehler/",
+    "titre": "promobil : sept pannes d'hiver, dont le frein à main gelé",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/talvivinkkien-muistilista/",
+    "titre": "Club finlandais de camping-caristes : conseils d'hiver",
+    "langue": "fi"
+   },
+   {
+    "url": "https://campingsverige.se/vintercamping",
+    "titre": "Camping Sverige : camping d'hiver",
+    "langue": "sv"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "kit-neige",
+  "theme": "conduite",
+  "type": "manque",
+  "titre": "Quel matériel emporter pour ne pas rester bloqué dans la neige ?",
+  "mots": [
+   "matériel hiver",
+   "équipement hiver camping-car",
+   "pelle à neige",
+   "liste de secours neige",
+   "partir au ski camping-car",
+   "kit grand froid",
+   "corde de remorquage",
+   "balai à neige",
+   "liste de secours grand froid"
+  ],
+  "reponse": "L'essentiel tient dans un bac : chaînes à votre taille, pelle, balai à long manche, gants, lampe frontale et couvertures. Rangez-le en cabine ou près de la porte, pas au fond d'une soute gelée.",
+  "verifier": [
+   {
+    "quoi": "Vos chaînes vont-elles sur vos roues ?",
+    "comment": "Taille lue sur le pneu, essai de montage chez vous.",
+    "si": "Trop courtes ou trop larges : échange avant le départ."
+   },
+   {
+    "quoi": "La soute s'ouvre-t-elle par grand froid ?",
+    "comment": "Serrure et joints.",
+    "si": "Produit pour serrures et joints avant l'hiver."
+   },
+   {
+    "quoi": "Pouvez-vous tenir une nuit bloqués ?",
+    "comment": "Gaz, eau, nourriture, couvertures, plein.",
+    "si": "Non : complétez avant la montagne."
+   }
+  ],
+  "etapes": [
+   "Pour rouler : chaînes, tapis étanche pour s'agenouiller, gants, gilet, lampe frontale.",
+   "Pour se dégager : pelle, plaques d'accroche, corde de remorquage.",
+   "Pour voir : balai télescopique, grattoir, produit dégivrant.",
+   "Pour repartir : câbles ou booster de démarrage.",
+   "Pour attendre : couvertures, boissons, réserve de gaz."
+  ],
+  "solutions": [
+   {
+    "nom": "Pelle solide et balai à long manche",
+    "pour": "Tous",
+    "plus": "Dégage la roue, le toit, la porte",
+    "moins": "",
+    "budget": "dès 9 € la pelle",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Chaînes à la taille exacte",
+    "pour": "Montagne, pays nordiques",
+    "plus": "Souvent obligatoires à bord",
+    "moins": "À essayer chez soi",
+    "budget": "dès 48 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Plaques d'accroche",
+    "pour": "Herbe et neige",
+    "plus": "Évitent la dépanneuse",
+    "moins": "Encombrantes",
+    "budget": "12 à 30 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Booster de démarrage",
+    "pour": "Grand froid, seul au monde",
+    "plus": "Démarre sans aide",
+    "moins": "À recharger tous les 2 ou 3 mois",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "monter-chaines",
+   "chaines-ou-chaussettes",
+   "neige-conduite",
+   "demarrer-cables",
+   "gazole-hiver",
+   "laponie-hiver"
+  ],
+  "sources": [
+   {
+    "url": "https://bilweb.se/nyheter/radgivaren-ger-tips-infor-vinterresan-med-husbilen",
+    "titre": "Bilweb : préparer un voyage d'hiver en camping-car",
+    "langue": "sv"
+   },
+   {
+    "url": "https://moottori.fi/uutinen/karavaanarin-abc-matkailuajoneuvo-ymparivuotisessa-kaytossa-tata-se-vaatii/",
+    "titre": "Moottori : le camping-car toute l'année",
+    "langue": "fi"
+   },
+   {
+    "url": "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/liikkeelle-talvella/",
+    "titre": "Club finlandais de camping-caristes : prendre la route l'hiver",
+    "langue": "fi"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "tempete-sable",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Je suis pris dans une tempête de sable",
+  "mots": [
+   "tempête de sable",
+   "vent de sable",
+   "chergui",
+   "sirocco",
+   "mur de poussière",
+   "sandsturm",
+   "je ne vois plus la route sable",
+   "عاصفة رملية",
+   "vent de sable camping-car",
+   "chergui route",
+   "sable sur le pare-brise"
+  ],
+  "reponse": "Sortez de la route le plus loin possible, arrêtez-vous, serrez le frein à main et éteignez tous les feux. C'est surprenant, mais des feux allumés attirent les autres véhicules droit sur vous. Attendez : souvent, cela ne dure que quelques minutes.",
+  "verifier": [
+   {
+    "quoi": "Vous la voyez arriver ?",
+    "comment": "Mur brun à l'horizon.",
+    "si": "N'y entrez pas : arrêtez-vous dans un village ou une station."
+   },
+   {
+    "quoi": "Pouvez-vous quitter la chaussée ?",
+    "comment": "Bas-côté dur et plat ?",
+    "si": "Oui : loin de la route, feux éteints, pied hors du frein. Non : roulez au pas, feux allumés, jusqu'à un endroit sûr."
+   },
+   {
+    "quoi": "Après",
+    "comment": "Plaques de sable sur la route ?",
+    "si": "Traversez lentement, sans freiner ni braquer."
+   }
+  ],
+  "etapes": [
+   "Fermez vitres, lanterneaux et arrivée d'air de la cabine.",
+   "Restez attachés à l'intérieur.",
+   "Rideau ou volet extérieur sur le pare-brise si vous restez longtemps : le sable raye.",
+   "Ensuite : filtre à air contrôlé, essuie-glaces nettoyés avant de les lancer à sec."
+  ],
+  "solutions": [
+   {
+    "nom": "Filtre à air de rechange",
+    "pour": "Voyage au désert",
+    "plus": "Le moteur garde sa force",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Protection extérieure de pare-brise",
+    "pour": "Bivouac exposé",
+    "plus": "Évite les rayures",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne vous arrêtez jamais sur la voie, même « juste une minute ».",
+  "astuce": "",
+  "voir": [
+   "sable",
+   "moteur-chaleur-pistes",
+   "sable-poussiere",
+   "brouillard",
+   "maroc-desert"
+  ],
+  "sources": [
+   {
+    "url": "https://www.weather.gov/safety/wind-dust-storm",
+    "titre": "Service météo des États-Unis : conduire dans une tempête de poussière",
+    "langue": "en"
+   },
+   {
+    "url": "https://syarah.com/carsguide/desert-trip-car/",
+    "titre": "Syarah : préparer sa voiture pour le désert",
+    "langue": "ar"
+   },
+   {
+    "url": "https://blog.piecesetpneus.com/?p=163470",
+    "titre": "Pièces et Pneus : rouler dans la poussière et le désert",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "voyant-batterie-roulant",
+  "theme": "porteur",
+  "type": "panne",
+  "titre": "Le voyant rouge de batterie s'allume en roulant",
+  "mots": [
+   "voyant batterie en roulant",
+   "voyant batterie rouge",
+   "alternateur en panne",
+   "batterie ne charge plus en roulant",
+   "courroie d'accessoires",
+   "témoin de charge",
+   "spia alternatore accesa",
+   "voyant batterie s'éteint en accélérant",
+   "Voyant de batterie allumé en roulant : puis-je continuer"
+  ],
+  "reponse": "L'alternateur ne charge plus : vous roulez sur la réserve de la batterie. Coupez clim, chauffage de vitre et prises, ne coupez pas le moteur, et rejoignez un lieu sûr proche. Si la direction ou la température changent aussi, arrêtez-vous tout de suite.",
+  "verifier": [
+   {
+    "quoi": "Un autre signe ?",
+    "comment": "Volant dur, aiguille de température qui monte, bruit de lanière.",
+    "si": "Courroie cassée : arrêt immédiat, sinon le moteur chauffe."
+   },
+   {
+    "quoi": "Il s'éteint en accélérant ?",
+    "comment": "Au ralenti, puis à 2 000 tours.",
+    "si": "Oui : alternateur fatigué ou courroie qui glisse."
+   },
+   {
+    "quoi": "La tension",
+    "comment": "Voltmètre sur prise 12 V ou multimètre, moteur tournant.",
+    "si": "13,7 à 14,7 volts : ça charge. Sous 13 : ça ne charge pas."
+   }
+  ],
+  "etapes": [
+   "Débranchez frigo sur 12 V, booster et chargeurs.",
+   "De jour, sans pluie, c'est le mieux : les phares et les essuie-glaces vident la batterie.",
+   "Faites mesurer avant d'acheter : un propriétaire a changé deux alternateurs pour rien."
+  ],
+  "solutions": [
+   {
+    "nom": "Test de charge",
+    "pour": "Voyant qui va et vient",
+    "plus": "Dit quelle pièce est en cause",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Courroie neuve",
+    "pour": "Courroie usée ou qui siffle",
+    "plus": "Peu cher",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Alternateur remis à neuf",
+    "pour": "Panne confirmée",
+    "plus": "Moins cher que le neuf",
+    "moins": "Vérifiez qu'il convient à un booster ou au lithium",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne débranchez jamais la batterie moteur tournant : l'électronique peut griller.",
+  "astuce": "",
+  "voir": [
+   "p_batmoteur",
+   "mesurer-alternateur",
+   "dash",
+   "demarrer-cables",
+   "lithium-alternateur"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/meccanica/spia-alternatore-accesa/274754",
+    "titre": "CamperOnLine : voyant d'alternateur allumé",
+    "langue": "it"
+   },
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.ad.fr/guides/guide-conseil/batterie-alternateur-demarreur/tension-batterie-voiture",
+    "titre": "AD : la tension d'une batterie",
+    "langue": "fr"
    }
   ],
   "confiance": "moyenne"

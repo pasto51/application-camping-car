@@ -2929,10 +2929,10 @@
    "camping-car lourd",
    "panneau 3,5 t",
    "interdit aux camions",
-   "vitesse 90",
    "permis c1",
    "4,25 t",
-   "péage poids lourd"
+   "péage poids lourd",
+   "vitesse plus de 3,5 t"
   ],
   "reponse": "Vos vitesses baissent, le péage passe en classe 3, et les panneaux qui indiquent un poids vous concernent. À l’étranger, plusieurs pays demandent un boîtier ou un péage spécial.",
   "verifier": [
@@ -2976,7 +2976,8 @@
    }
   ],
   "chiffres": [
-   "Au-dessus de 3,5 t : 90 km/h sur autoroute et routes à chaussées séparées, 80 ailleurs (06/2026)"
+   "De 3,5 à 12 t, sans remorque : 110 km/h sur autoroute, 100 sur route à deux chaussées séparées, 80 ailleurs (article R413-8-1 du Code de la route)",
+   "Avec une remorque, ensemble de plus de 3,5 t : 90 km/h sur autoroute"
   ],
   "attention": "Le poids réel compte pour l’amende de surcharge, le poids autorisé compte pour les panneaux et le péage.",
   "astuce": "",
@@ -2990,11 +2991,6 @@
   ],
   "sources": [
    {
-    "url": "https://www.groupama.fr/assurance-camping-car/conseils/legislation/",
-    "titre": "Groupama — Réglementation des camping-cars (16/06/2026)",
-    "langue": "fr"
-   },
-   {
     "url": "https://www.digischool.fr/cours/panneaux-d-interdiction-d-acces-bte3",
     "titre": "digiSchool — Panneaux d’interdiction d’accès (B13 : poids autorisé)",
     "langue": "fr"
@@ -3002,6 +2998,16 @@
    {
     "url": "https://www.vinci-autoroutes.com/fr/classes-vehicules",
     "titre": "Vinci Autoroutes — Classes de véhicules au péage",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/reglementation/20985-regles-de-circulation-en-camping-car",
+    "titre": "Camping-car.com — Règles de circulation en camping-car (13/02/2018)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE12581.pdf",
+    "titre": "Assemblée nationale — réponse n° 12581 sur les ensembles de plus de 3,5 t",
     "langue": "fr"
    }
   ],
@@ -8411,7 +8417,7 @@
    "chien maroc",
    "chien turquie"
   ],
-  "reponse": "Trois choses pour toute l’Europe : une puce, un vaccin contre la rage fait depuis 21 jours, un passeport européen. Pour l’Irlande, la Finlande, Malte, la Norvège et la Grande-Bretagne, le chien doit en plus avoir un vermifuge noté par un vétérinaire juste avant.",
+  "reponse": "Trois choses pour toute l’Europe : une puce, un vaccin contre la rage fait depuis 21 jours, un passeport européen. Pour l’Irlande, la Finlande, Malte, la Norvège et la Grande-Bretagne, le chien doit en plus avoir un vermifuge noté par un vétérinaire juste avant. Pour le Maroc, la Turquie et d'autres pays hors de la liste européenne, il faut aussi une prise de sang faite des mois avant, sinon l'animal peut rester bloqué au retour.",
   "verifier": [
    {
     "quoi": "L’ordre",
