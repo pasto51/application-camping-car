@@ -1686,5 +1686,907 @@
    }
   ],
   "confiance": "moyenne"
+ },
+ {
+  "id": "baie-envolee",
+  "theme": "cellule",
+  "type": "panne",
+  "titre": "Ma fenêtre ou mon lanterneau s'est envolé en roulant",
+  "mots": [
+   "baie envolée",
+   "fenêtre arrachée",
+   "vitre perdue sur l'autoroute",
+   "lanterneau arraché",
+   "lanterneau envolé",
+   "baie tombée toute seule",
+   "vitre décollée",
+   "fenêtre camping-car explosée",
+   "dôme de toit perdu",
+   "janela que voa"
+  ],
+  "reponse": "Arrêtez-vous en sécurité et ne retournez jamais chercher les morceaux à pied sur la route. Signalez-les : le téléphone orange, ou le 112. Ensuite, fermez le trou avec une bâche et une plaque, puis commandez la même baie avec ses mesures.",
+  "verifier": [
+   {
+    "quoi": "Les dégâts autour",
+    "comment": "Une voiture a-t-elle été touchée ?",
+    "si": "Oui : constat et assurance tout de suite."
+   },
+   {
+    "quoi": "Ce qui a lâché",
+    "comment": "Reste-t-il la vitre intérieure ? Les charnières sont-elles en place ?",
+    "si": "Vitre extérieure seule partie : les deux couches se sont décollées. C'est l'âge, pas un oubli."
+   },
+   {
+    "quoi": "Les autres baies",
+    "comment": "Poussez doucement les bords de chaque vitre.",
+    "si": "Un bord s'ouvre ou bâille : elle est la prochaine. Ne roulez pas ainsi."
+   }
+  ],
+  "etapes": [
+   "Mettez les gilets, tout le monde derrière la glissière, feux de détresse.",
+   "Roulez doucement jusqu'à un abri. Couvrez l'ouverture par l'extérieur avec une bâche solide, bien sanglée.",
+   "Photos : trou, cadre, morceaux, étiquette gravée dans un coin de la vitre.",
+   "Appelez l'assurance : le bris de glace couvre souvent baies et lanterneau, relisez le contrat.",
+   "Notez marque, largeur et hauteur du cadre avant d'appeler le magasin."
+  ],
+  "solutions": [
+   {
+    "nom": "Bâche de secours et sangles",
+    "pour": "finir le voyage au sec",
+    "plus": "peu cher, se garde à bord",
+    "moins": "ne tient pas sur autoroute",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Baie ou dôme d'occasion",
+    "pour": "modèle ancien ou arrêté",
+    "plus": "moins cher",
+    "moins": "à trouver aux mêmes mesures",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Vitre ou lanterneau neuf",
+    "pour": "cadre en bon état",
+    "plus": "étanche et garanti",
+    "moins": "délai de commande",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Recollage par l'atelier",
+    "pour": "vitre décollée mais entière",
+    "plus": "garde la baie d'origine",
+    "moins": "tenue à surveiller",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Cas raconté en 2016 : la vitre extérieure est partie à 90 km/h et a touché deux voitures"
+  ],
+  "attention": "Une baie ou un lanterneau mal verrouillé part en roulant : faites le tour avant chaque départ.",
+  "astuce": "Une fois par an, regardez le bord de toutes les vitres doubles : un voile ou une bulle annonce le décollement.",
+  "voir": [
+   "p_baie",
+   "baie-remplacer",
+   "lant",
+   "lanterneau-rouler-ouvert",
+   "panne-autoroute"
+  ],
+  "sources": [
+   {
+    "url": "https://www.campingcarportugal.com/forum/viewtopic.php?f=17&t=8008",
+    "titre": "CampingCar Portugal : vitre partie en roulant sur un pont",
+    "langue": "pt"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/camping-car-une-baie-tombe-toute-seule/278655",
+    "titre": "Routard : une baie tombe toute seule",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/comment-securiser-un-lanterneau-contre-le-vent/269016",
+    "titre": "Routard : lanterneau et vent",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "chauffagiste-trouver",
+  "theme": "chauffage",
+  "type": "admin",
+  "titre": "Je ne trouve personne pour réparer mon chauffage",
+  "mots": [
+   "réparateur Truma",
+   "réparateur Webasto",
+   "chauffagiste camping-car",
+   "personne ne répare mon chauffage",
+   "station-service chauffage",
+   "délai trop long chauffage",
+   "concession refuse réparer",
+   "technicien chauffage camping-car"
+  ],
+  "reponse": "Ne cherchez pas un vendeur de camping-cars : cherchez un atelier agréé par la marque de l'appareil. Chaque fabricant en donne la liste sur son site, en France et à l'étranger. Un chauffagiste de maison, lui, ne peut pas y toucher.",
+  "verifier": [
+   {
+    "quoi": "La marque et le modèle",
+    "comment": "Lisez la plaque sur l'appareil ou la notice.",
+    "si": "Sans eux, personne ne pourra vous répondre."
+   },
+   {
+    "quoi": "L'énergie",
+    "comment": "Gaz ou gazole ?",
+    "si": "Gazole : les ateliers de poids lourds et de bateaux réparent aussi ces chauffages."
+   },
+   {
+    "quoi": "Le code affiché",
+    "comment": "Photographiez le tableau de commande.",
+    "si": "Donnez-le au téléphone : la bonne pièce sera commandée avant votre venue."
+   }
+  ],
+  "etapes": [
+   "Cherchez « revendeurs » ou « service » sur le site du fabricant, puis tapez votre code postal.",
+   "Appelez trois ateliers, même à deux heures de route, avec modèle, année, code et photos.",
+   "Demandez un diagnostic d'abord, la réparation ensuite.",
+   "Appelez aussi le service client du fabricant : il connaît les ateliers disponibles.",
+   "Réservez la révision au printemps : l'automne est plein."
+  ],
+  "solutions": [
+   {
+    "nom": "Atelier agréé de la marque",
+    "pour": "panne, code, garantie",
+    "plus": "pièces et formation",
+    "moins": "délais en saison",
+    "budget": "diagnostic facturé",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Atelier de poids lourds ou de bateaux",
+    "pour": "chauffage au gazole",
+    "plus": "souvent plus rapide",
+    "moins": "ne fait pas le gaz",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Chauffage électrique d'appoint",
+    "pour": "attendre le rendez-vous",
+    "plus": "dépanne tout de suite",
+    "moins": "il faut une borne",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Truma annonçait en Europe 1 800 partenaires, dont près de 500 ateliers de service"
+  ],
+  "attention": "N'achetez pas de pièce avant le diagnostic, et ne démontez jamais un appareil à gaz.",
+  "astuce": "En voyage, le même site du fabricant donne les ateliers du pays où vous êtes.",
+  "voir": [
+   "heater",
+   "chauffage-panne-nuit"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/26871-lequipementier-truma-recompense-pour-la-qualite-de-son-sav/",
+    "titre": "Camping-car.com : le réseau de service Truma",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.webasto.com/fr",
+    "titre": "Webasto : trouver un revendeur",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/leserfrage-heizung-schwache-heizleistung-fehlermeldung/",
+    "titre": "Promobil : quand confier son chauffage à un technicien",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "chauffage-gaz-mais-pas-cuisiniere",
+  "theme": "chauffage",
+  "type": "panne",
+  "titre": "La cuisinière marche, mais le chauffage dit qu'il n'a pas de gaz",
+  "mots": [
+   "chauffage pas de gaz mais plaque marche",
+   "défaut gaz chauffage",
+   "plaque fonctionne chauffage non",
+   "flamme de la cuisinière baisse",
+   "manque de pression gaz",
+   "détendeur faible",
+   "chauffage se met en défaut bouteille pleine"
+  ],
+  "reponse": "La plaque a besoin de peu de gaz, le chauffage de beaucoup. Faites l'essai : allumez un feu, puis lancez le chauffage. Si la flamme s'écrase, c'est le détendeur ou l'arrivée de gaz ; si elle reste belle, c'est le chauffage lui-même.",
+  "verifier": [
+   {
+    "quoi": "La flamme témoin",
+    "comment": "Un feu allumé, lancez le chauffage et regardez.",
+    "si": "Elle s'écrase : bouteille, tuyau ou détendeur. Elle ne bouge pas : chauffage, donc atelier."
+   },
+   {
+    "quoi": "La bouteille",
+    "comment": "Est-elle ouverte en grand et assez lourde ? Est-ce du propane ?",
+    "si": "Presque vide, ou du butane au froid : changez-la."
+   },
+   {
+    "quoi": "Le robinet du chauffage",
+    "comment": "Dans la cellule, le robinet marqué d'un radiateur est-il ouvert ?",
+    "si": "Fermé : ouvrez-le et relancez une fois."
+   },
+   {
+    "quoi": "Le tuyau",
+    "comment": "Dans le coffre, est-il plié ou écrasé ?",
+    "si": "Oui : remettez-le droit sans forcer."
+   }
+  ],
+  "etapes": [
+   "Éteignez le chauffage, attendez cinq minutes, relancez une seule fois.",
+   "Essayez avec l'autre bouteille.",
+   "Notez le code ou le clignotement du tableau.",
+   "Toujours pareil : fermez la bouteille et prenez rendez-vous."
+  ],
+  "solutions": [
+   {
+    "nom": "Bouteille de propane pleine",
+    "pour": "froid ou fin de bouteille",
+    "plus": "règle beaucoup de cas",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Détendeur neuf et filtre à gaz",
+    "pour": "flamme qui s'écrase",
+    "plus": "protège toute l'installation",
+    "moins": "pose par un professionnel",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Révision du chauffage",
+    "pour": "flamme normale",
+    "plus": "trouve la vraie panne",
+    "moins": "délai en automne",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Odeur de gaz : bouteille fermée, tout le monde dehors, aucun interrupteur. Ne démontez rien.",
+  "astuce": "",
+  "voir": [
+   "heater",
+   "p_flammejaune",
+   "nogas",
+   "gaz-detendeur-givre",
+   "gaz-filtre",
+   "chauffagiste-trouver",
+   "chauffage-panne-nuit"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/werkstatt/leserfrage-heizung-schwache-heizleistung-fehlermeldung/",
+    "titre": "Promobil : chauffage faible, l'essai de la flamme de cuisson",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "batterie-brulante-charge",
+  "theme": "energie",
+  "type": "panne",
+  "titre": "Ma batterie est brûlante quand elle charge",
+  "mots": [
+   "batterie très chaude",
+   "batterie brûlante borne",
+   "batterie chauffe en charge",
+   "batterie gonflée",
+   "9 volts batterie",
+   "une batterie sur deux chauffe",
+   "élément en court-circuit",
+   "batterie AGM chaude",
+   "charge ne s'arrête jamais"
+  ],
+  "reponse": "Coupez la charge tout de suite et sortez : une batterie brûlante peut dégager un gaz qui explose. Le plus souvent, elle est en fin de vie, avec une partie en court-circuit. Elle ne se répare pas, elle se remplace.",
+  "verifier": [
+   {
+    "quoi": "La chaleur",
+    "comment": "Approchez la main sans toucher.",
+    "si": "Tiède : normal. Brûlante, gonflée ou odeur d'œuf pourri : on arrête tout."
+   },
+   {
+    "quoi": "Laquelle",
+    "comment": "Deux batteries : sont-elles toutes les deux chaudes ?",
+    "si": "Une seule : c'est elle la malade. Les deux : le chargeur est à contrôler aussi."
+   },
+   {
+    "quoi": "La tension, une fois froide",
+    "comment": "Lisez-la après quelques heures sans charge.",
+    "si": "Vers 9 ou 10 volts : une partie est morte."
+   }
+  ],
+  "etapes": [
+   "Débranchez la borne en coupant d'abord son disjoncteur. Couvrez le panneau solaire.",
+   "Coupez le 12 V au bouton général. Ouvrez portes et coffre. Aucune flamme, aucune cigarette.",
+   "Laissez refroidir plusieurs heures avant d'approcher.",
+   "Faites isoler ou retirer la mauvaise batterie. On peut finir le voyage sur l'autre.",
+   "Faites contrôler le chargeur avant d'en poser une neuve."
+  ],
+  "solutions": [
+   {
+    "nom": "Batterie du même type",
+    "pour": "une seule batterie",
+    "plus": "remise en route rapide",
+    "moins": "contrôler le chargeur avant",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Deux batteries neuves identiques",
+    "pour": "batteries en parallèle",
+    "plus": "elles vieillissent ensemble",
+    "moins": "prix double",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Batterie lithium avec booster de charge",
+    "pour": "batteries à changer de toute façon",
+    "plus": "plus légère, plus d'énergie",
+    "moins": "il faut aussi un chargeur adapté",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Cas raconté en août 2026 : la batterie malade était à 9 volts et prenait 2 à 3 ampères sans jamais s'arrêter"
+  ],
+  "attention": "Fumée, gonflement ou sifflement : éloignez-vous et appelez le 112. Ne rechargez jamais une batterie abîmée, même pour essayer.",
+  "astuce": "Une charge qui ne finit jamais, batteries pleines, est le premier signe : regardez-la de temps en temps à la borne.",
+  "voir": [
+   "odeur-chaleur-couper",
+   "p_batchauffe",
+   "chaleur-batterie",
+   "une-ou-deux-batteries"
+  ],
+  "sources": [
+   {
+    "url": "https://inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6120.pdf",
+    "titre": "INRS : charge des batteries au plomb, risque d'explosion",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/accessori/occhio-alle-batterie/274475",
+    "titre": "CamperOnLine : une batterie sur deux brûlante (08/2026)",
+    "langue": "it"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "wc-manette-dans-le-vide",
+  "theme": "wc",
+  "type": "panne",
+  "titre": "La manette des toilettes tourne dans le vide ou une pièce est tombée",
+  "mots": [
+   "manette wc tourne dans le vide",
+   "levier toilettes cassé",
+   "trappe toilettes ne s'ouvre plus",
+   "clapet wc bloqué",
+   "pièce tombée sous la cassette",
+   "leva ghigliottina rotta",
+   "vis dans le compartiment cassette",
+   "lame des toilettes"
+  ],
+  "reponse": "Ne forcez pas : la manette s'est détachée de la trappe, ou la cassette est mal en place. Sortez la cassette, regardez sous les toilettes et gardez tous les morceaux. C'est souvent une petite pièce, pas des toilettes à changer.",
+  "verifier": [
+   {
+    "quoi": "La cassette",
+    "comment": "Sortez-la et remettez-la bien droite, jusqu'au clic.",
+    "si": "La trappe marche : elle était de travers."
+   },
+   {
+    "quoi": "La trappe sur la cassette sortie",
+    "comment": "Tournez à la main la molette de la cassette.",
+    "si": "Dure ou bloquée : le problème est sur la cassette. Libre : il est sur les toilettes."
+   },
+   {
+    "quoi": "Le compartiment",
+    "comment": "Lampe : vis, rondelle, bout de plastique ?",
+    "si": "Une pièce au sol : le pivot de la manette s'est dévissé."
+   }
+  ],
+  "etapes": [
+   "Mettez des gants et videz la cassette avant tout.",
+   "Photographiez les pièces trouvées et l'endroit vide.",
+   "Relevez le modèle des toilettes, écrit dans le compartiment.",
+   "Montrez photos et modèle au magasin : le fabricant publie des schémas.",
+   "En attendant, utilisez les toilettes du camping."
+  ],
+  "solutions": [
+   {
+    "nom": "Lubrifiant pour joints de toilettes de camping-car",
+    "pour": "trappe dure",
+    "plus": "quelques euros, une fois par saison",
+    "moins": "ne répare pas la casse",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Mécanisme de manette ou de trappe",
+    "pour": "pièce cassée",
+    "plus": "bien moins cher que des toilettes",
+    "moins": "il faut le modèle et le bon côté",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Kit neuf cassette et abattant",
+    "pour": "toilettes anciennes, joint usé aussi",
+    "plus": "tout repart à neuf",
+    "moins": "plus cher",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne tirez pas la cassette de force si la trappe est restée ouverte : elle casse et tout se renverse.",
+  "astuce": "",
+  "voir": [
+   "p_cassetterentre",
+   "p_cassette",
+   "wc-tartre"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/accessori/cassetta-nereavanza-un-pezzo/274445",
+    "titre": "CamperOnLine : manette des toilettes et pièces tombées (08/2026)",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.motorhomefun.co.uk/forum/threads/thetford-cassette-problem.272970/post-5311747",
+    "titre": "MotorhomeFun : trappe qui s'ouvre mal, butée cassée",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "wc-vanne-electrique-noires",
+  "theme": "wc",
+  "type": "panne",
+  "titre": "La vanne électrique de mes eaux noires ne s'ouvre plus",
+  "mots": [
+   "vanne électrique eaux noires",
+   "vidange électrique bloquée",
+   "réservoir eaux noires ne se vide plus",
+   "moteur de vanne",
+   "serranda nere",
+   "bouton de vidange ne marche plus",
+   "wc réservoir fixe vanne"
+  ],
+  "reponse": "Appuyez et écoutez. Aucun bruit : c'est le courant ou le moteur. Un bruit sans ouverture : la vanne est collée ou décrochée. Arrêtez d'utiliser les toilettes, puis atelier : il peut l'ouvrir à la main.",
+  "verifier": [
+   {
+    "quoi": "Le bruit",
+    "comment": "Une personne appuie, l'autre écoute sous le véhicule.",
+    "si": "Rien : fusible, batterie ou moteur. Le moteur force : vanne coincée."
+   },
+   {
+    "quoi": "Le courant",
+    "comment": "La batterie de cellule est-elle chargée ? Le fusible est-il bon ?",
+    "si": "Fusible grillé : remplacez-le une fois, par la même valeur. Il regrille : atelier."
+   },
+   {
+    "quoi": "Le niveau",
+    "comment": "Le réservoir est-il presque plein ?",
+    "si": "N'ajoutez plus rien, même pas de l'eau."
+   }
+  ],
+  "etapes": [
+   "Essayez une fois moteur en marche : la tension est meilleure.",
+   "Froid : attendez que tout soit dégelé, n'insistez pas.",
+   "Roulez doucement jusqu'à l'atelier, réservoir plein : c'est lourd.",
+   "Prévenez au téléphone que le réservoir est plein : l'atelier se place près d'une vidange."
+  ],
+  "solutions": [
+   {
+    "nom": "Produit de nettoyage pour réservoir d'eaux noires",
+    "pour": "vanne lente ou qui colle",
+    "plus": "entretien simple",
+    "moins": "ne débloque pas un moteur mort",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Moteur de vanne neuf",
+    "pour": "aucun bruit",
+    "plus": "garde le réservoir",
+    "moins": "travail sale, donc facturé",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Commande manuelle de secours",
+    "pour": "voyages lointains",
+    "plus": "on peut toujours vider",
+    "moins": "à faire poser",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "N'ouvrez pas la vanne vous-même par-dessous : tout le réservoir tombe d'un coup.",
+  "astuce": "Vider souvent, réservoir presque plein, avec beaucoup d'eau : la vanne reste propre.",
+  "voir": [
+   "x_noires_vidange",
+   "p_fusible"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/cellula-abitativa/serranda-nere-nautico-laika-che-non-si-apre/273697",
+    "titre": "CamperOnLine : vanne électrique d'eaux noires bloquée (05/2026)",
+    "langue": "it"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "wc-chasse-trop-eau",
+  "theme": "wc",
+  "type": "panne",
+  "titre": "La chasse d'eau envoie d'un coup beaucoup trop d'eau",
+  "mots": [
+   "trop d'eau dans les toilettes",
+   "chasse d'eau trop forte",
+   "jet trop puissant wc",
+   "elettrovalvola toilette",
+   "cassette pleine trop vite",
+   "claquement chasse d'eau",
+   "électrovanne wc"
+  ],
+  "reponse": "Une petite vanne électrique règle l'arrivée d'eau. Si le débit change d'un coup, avec un claquement sec, elle est entartrée ou usée, ou le petit embout du jet est parti. En attendant, appuyez très brièvement.",
+  "verifier": [
+   {
+    "quoi": "Le bruit",
+    "comment": "Écoutez à l'appui.",
+    "si": "Un claquement sec et nouveau : la vanne."
+   },
+   {
+    "quoi": "Le jet",
+    "comment": "Regardez d'où sort l'eau dans la cuvette.",
+    "si": "Un jet droit au lieu du tour de cuvette : l'embout manque ou est cassé."
+   },
+   {
+    "quoi": "Les robinets",
+    "comment": "Le débit est-il plus fort partout ?",
+    "si": "Partout : c'est la pompe ou un réglage de pression, pas les toilettes."
+   }
+  ],
+  "etapes": [
+   "Coupez la pompe entre deux passages si l'eau continue de couler.",
+   "Videz la cassette plus souvent : elle se remplit bien plus vite.",
+   "Passez un détartrant pour toilettes de camping-car.",
+   "Pas mieux : faites remplacer la vanne, on y arrive par le compartiment de la cassette."
+  ],
+  "solutions": [
+   {
+    "nom": "Détartrant pour toilettes de camping-car",
+    "pour": "eau calcaire, première idée",
+    "plus": "pas cher",
+    "moins": "sans effet si la pièce est usée",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Vanne électrique neuve",
+    "pour": "claquement ou eau qui ne s'arrête pas",
+    "plus": "règle la panne",
+    "moins": "il faut le modèle exact",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "p_chassecoule",
+   "wc-tartre",
+   "eau-detartrer"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/accessori/elettrovalvola-toilette/274474",
+    "titre": "CamperOnLine : trop d'eau à la chasse (08/2026)",
+    "langue": "it"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "chauffe-eau-goutte-dessous",
+  "theme": "eau",
+  "type": "panne",
+  "titre": "De l'eau goutte sous le camping-car quand l'eau chaude est allumée",
+  "mots": [
+   "goutte sous le véhicule eau chaude",
+   "petit tuyau qui goutte",
+   "soupape chauffe-eau",
+   "valvola boiler gocciola",
+   "vanne antigel vibre",
+   "vanne qui bourdonne",
+   "pression monte quand l'eau chauffe",
+   "robinet goutte quand le chauffe-eau marche",
+   "eau sous le camping-car"
+  ],
+  "reponse": "L'eau qui chauffe gonfle : quelques gouttes pendant la chauffe sont normales, la sécurité fait son travail. Si ça coule sans arrêt, ou même à froid, une vanne est entartrée ou ouverte. Coupez la pompe et vérifiez-la.",
+  "verifier": [
+   {
+    "quoi": "Quand ça goutte",
+    "comment": "Seulement pendant que l'eau chauffe ?",
+    "si": "Oui, quelques gouttes : normal. Tout le temps : vanne à contrôler."
+   },
+   {
+    "quoi": "La vanne antigel",
+    "comment": "Température du coffre et position du bouton.",
+    "si": "Sous 7 °C environ, elle s'ouvre toute seule : c'est voulu."
+   },
+   {
+    "quoi": "Un bourdonnement",
+    "comment": "Vient-il de la vanne, pompe coupée ?",
+    "si": "Batterie faible ou vanne électrique usée."
+   },
+   {
+    "quoi": "Les robinets",
+    "comment": "Gouttent-ils aussi pendant la chauffe ?",
+    "si": "La pression monte trop : le circuit n'a pas de place pour l'eau qui gonfle."
+   }
+  ],
+  "etapes": [
+   "Ouvrez un robinet d'eau chaude une seconde pendant la chauffe : la pression retombe.",
+   "Coupez la pompe quand vous ne tirez pas d'eau.",
+   "Manœuvrez la vanne deux ou trois fois : un grain de tartre part souvent ainsi.",
+   "Bourdonnement : coupez-la, réarmez-la une fois, contrôlez la batterie.",
+   "Détartrez le circuit si l'eau est dure."
+  ],
+  "solutions": [
+   {
+    "nom": "Détartrant pour chauffe-eau de camping-car",
+    "pour": "eau calcaire",
+    "plus": "entretien complet",
+    "moins": "à bien rincer",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Vase d'expansion",
+    "pour": "robinets qui gouttent, pompe à pression",
+    "plus": "moins de bruit aussi",
+    "moins": "réglage à faire",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Vanne neuve",
+    "pour": "fuite continue ou bourdonnement",
+    "plus": "pièce courante",
+    "moins": "il faut le modèle exact",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne bouchez jamais ce petit tuyau et ne supprimez pas la vanne : sans elle, le chauffe-eau peut éclater.",
+  "astuce": "",
+  "voir": [
+   "eau-vanne-antigel-chauffe-eau",
+   "eau-vase-expansion",
+   "eau-detartrer",
+   "nohotwater"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/cellula-abitativa/boiler-truma-10-lt-bg10-eliminazione-valvola/273356",
+    "titre": "CamperOnLine : la vanne du chauffe-eau goutte (03/2026)",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/accessori/truma-fa-aumentare-la-pressione-nei-tubi-acqua/274902",
+    "titre": "CamperOnLine : la pression monte quand l'eau chauffe",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/accessori/valvola-nofrost-che-vibra/274857",
+    "titre": "CamperOnLine : vanne antigel qui vibre (10/2026)",
+    "langue": "it"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "pluie-de-sable",
+  "theme": "entretien",
+  "type": "savoir-faire",
+  "titre": "Pluie de sable du Sahara ou traces blanches : comment laver sans rayer ?",
+  "mots": [
+   "pluie de sable",
+   "sable du Sahara",
+   "poussière rouge camping-car",
+   "traces de calcaire après lavage",
+   "voile blanc carrosserie",
+   "polvo sahariano",
+   "peinture rayée par le sable",
+   "boue sous le pare-brise",
+   "laver camping-car sable"
+  ],
+  "reponse": "Rincez longtemps, à l'eau seule, avant de toucher : le sable frotté raye les baies et la peinture. Lavez ensuite avec un shampoing pour camping-car, puis séchez aussitôt. C'est l'eau qui sèche seule qui laisse le voile blanc.",
+  "verifier": [
+   {
+    "quoi": "Les vitres",
+    "comment": "Passez-vous l'éponge à sec ?",
+    "si": "Jamais : baies en plastique rayées pour toujours."
+   },
+   {
+    "quoi": "Sous le pare-brise",
+    "comment": "Regardez la grille au pied des essuie-glaces.",
+    "si": "Boue ou feuilles : les trous se bouchent et l'eau reste, parfois jusque dans la cabine."
+   },
+   {
+    "quoi": "L'eau de lavage",
+    "comment": "Laisse-t-elle un voile blanc ?",
+    "si": "Eau dure : cherchez une station avec rinçage à l'eau adoucie."
+   }
+  ],
+  "etapes": [
+   "Garez-vous à l'ombre, carrosserie froide.",
+   "Rincez de haut en bas, toit compris si une rampe le permet, sans monter dessus.",
+   "Shampoing et gant doux, rincés souvent. Haute pression loin des joints, des baies et des grilles.",
+   "Dégagez la grille sous le pare-brise, les rails de porte et les joints.",
+   "Rincez, puis séchez avec une raclette souple ou une peau.",
+   "N'actionnez pas les essuie-glaces avant d'avoir rincé le pare-brise."
+  ],
+  "solutions": [
+   {
+    "nom": "Shampoing pour camping-car et gant doux",
+    "pour": "chaque lavage",
+    "plus": "ne raye pas",
+    "moins": "demande du temps",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Raclette souple et serviette de séchage",
+    "pour": "voile blanc",
+    "plus": "évite le polissage",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Cire ou protection pour camping-car",
+    "pour": "une à deux fois par an",
+    "plus": "le sable et le calcaire collent moins",
+    "moins": "carrosserie bien propre avant",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Polissage professionnel",
+    "pour": "voile ou peinture ternie",
+    "plus": "redonne le brillant",
+    "moins": "prix",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Lavage permis seulement sur une aire de lavage : la rue et la nature sont interdites presque partout.",
+  "astuce": "Vent de sable annoncé : garez l'arrière face au vent et fermez les grilles.",
+  "voir": [
+   "p_lavage",
+   "p_carrosserie",
+   "retour-plage-desert",
+   "sable-poussiere"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/cellula-abitativa/lavaggio-giusto/273691",
+    "titre": "CamperOnLine : éviter le voile de calcaire (05/2026)",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/meccanica/acquario-sul-vascone-sotto-parabrezza/274953",
+    "titre": "CamperOnLine : eau bloquée sous le pare-brise (11/2026)",
+    "langue": "it"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "ville-nord-hiver",
+  "theme": "stationnement",
+  "type": "savoir-faire",
+  "titre": "Où garer mon camping-car dans une ville du Nord en hiver ?",
+  "mots": [
+   "parking Tromsø camping-car",
+   "garer camping-car ville neige",
+   "parking souterrain trop bas",
+   "déneigement stationnement interdit",
+   "stationner Norvège hiver",
+   "EasyPark",
+   "aurores boréales parking",
+   "amende parking Norvège"
+  ],
+  "reponse": "Pas dans le centre : les parkings couverts sont trop bas et la rue est limitée à une ou deux heures. Prenez un camping relié en bus, ou un parking en plein air où vous tenez dans une seule case.",
+  "verifier": [
+   {
+    "quoi": "La hauteur",
+    "comment": "Lisez-la à l'entrée et comparez avec la vôtre.",
+    "si": "À Tromsø : 2,20 m dans le tunnel, 2 m dans l'autre parking. Seul un fourgon très bas passe."
+   },
+   {
+    "quoi": "La case",
+    "comment": "Tenez-vous entre les lignes, porte-vélos compris ?",
+    "si": "Non : amende probable, même un dimanche."
+   },
+   {
+    "quoi": "Le déneigement",
+    "comment": "Panneaux provisoires, horaires, tas de neige frais ?",
+    "si": "Partez avant l'heure écrite : la voiture est enlevée ou enfermée par la neige."
+   }
+  ],
+  "etapes": [
+   "Installez l'application de paiement du pays avant de partir : beaucoup de villes n'ont plus de pièces.",
+   "Lisez les heures payantes, souvent aussi le samedi.",
+   "Laissez le passage du chasse-neige, des trottoirs et des entrées.",
+   "Aurores boréales : arrêtez-vous sur un vrai parking, jamais sur la route ni sur une place de croisement.",
+   "La nuit, dormez en camping ouvert l'hiver, avec une borne."
+  ],
+  "solutions": [
+   {
+    "nom": "Camping près d'un bus",
+    "pour": "visite de la ville",
+    "plus": "électricité et douches",
+    "moins": "à réserver l'hiver",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Parking en plein air payant",
+    "pour": "quelques heures",
+    "plus": "simple",
+    "moins": "case souvent trop courte",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Tromsø : rue payante du lundi au vendredi de 8 h à 20 h, le samedi de 8 h à 18 h"
+  ],
+  "attention": "",
+  "astuce": "Garez-vous l'avant vers la sortie : reculer dans la neige fraîche bloque vite.",
+  "voir": [
+   "ville-stationner",
+   "ville-interdite",
+   "norvege",
+   "laponie-hiver",
+   "convoi-col-ferme"
+  ],
+  "sources": [
+   {
+    "url": "https://www.visittromso.no/travel/getting-around/parking",
+    "titre": "Visit Tromsø : se garer en ville",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
  }
 ]
