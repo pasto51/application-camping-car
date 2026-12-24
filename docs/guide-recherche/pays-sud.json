@@ -1,0 +1,1834 @@
+[
+ {
+  "id": "france",
+  "pays": "France",
+  "nuit": "Dormir dans un camping-car garé comme une voiture est permis sur la voie publique, tant qu'il n'est ni dangereux, ni gênant, ni abusif (plus de 7 jours au même endroit, moins si la commune l'a décidé). MAIS le maire peut l'interdire par arrêté dans certaines rues ou à certaines heures (souvent la nuit, au bord de la mer) : un panneau l'indique. L'interdiction doit être justifiée et limitée ; les juges en ont annulé certaines (Chamrousse, 2026) et validé d'autres (Royan, Biscarrosse, Mont-Dore, Utah Beach). Interdit : s'installer pour camper sur les rivages de la mer, dans les sites classés ou inscrits, près des monuments historiques et à moins de 200 m d'un captage d'eau potable. Amende pour un arrêté non respecté : 35 € (75 € si elle est majorée), 45 jours pour payer ou contester. Camper sur une plage ou un site protégé coûte beaucoup plus cher, jusqu'à 1 500 €. Aires d'autoroute : dormir est permis pour se reposer, une nuit, 24 heures au plus en général (lisez le panneau à l'entrée).",
+  "camper_stationner": "Stationner : les 4 pneus au sol, rien de sorti, aucune eau qui coule. Camper : sortir le store, la table, les chaises, les vérins ou les cales. Camper est interdit sur la voie publique et sur les aires d'autoroute (le réseau Vinci cite aussi les cales). Sur un terrain privé, il faut l'accord de la personne qui en a l'usage, et que la commune ne l'interdise pas. Une interdiction de camper dans la commune ne compte que si elle est affichée en mairie ET sur des panneaux aux entrées habituelles du secteur.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "50 (30 dans presque tout Paris)",
+    "route": "80 (90 dans certains départements : suivez les panneaux)",
+    "voie_rapide": "110 (100 sous la pluie)",
+    "autoroute": "130 (110 sous la pluie)"
+   },
+   "plus_3t5": {
+    "ville": "50",
+    "route": "80",
+    "voie_rapide": "100",
+    "autoroute": "110"
+   }
+  },
+  "peages": "La hauteur décide du prix. Classe 2 : entre 2 et 3 m de haut ET 3,5 t maximum. Classe 3 : 3 m ou plus, OU plus de 3,5 t avec 2 essieux. Le coffre de toit, les vélos et l'antenne ne comptent pas. Exemple donné pour Paris–Marseille : environ 110 € en classe 2, 160 € en classe 3. Si la machine vous met en classe 3 à tort, appelez avec le bouton AVANT de payer ; chez Vinci, un badge « camping-car » aide. Péages sans barrière (A79, A13-A14, une sortie de l'A4 à Boulay, A69) : payez en ligne dans les 72 heures, sinon 90 € en plus (10 € si vous réglez dans les 15 jours), puis 375 € après 2 mois.",
+  "villes_zones": "Les zones à faibles émissions (ZFE) existent TOUJOURS : leur suppression a été annulée par le Conseil constitutionnel le 21 mai 2026. Il y en a environ 25. Achetez la vignette Crit'Air uniquement sur certificat-air.gouv.fr. Situation au 24 décembre 2026 : • Paris (à l'intérieur de l'A86) : Crit'Air 3, 4, 5 et non classés interdits de 8 h à 20 h, du lundi au vendredi (tous les jours pour les plus de 3,5 t) ; un laissez-passer donne 24 jours par an ; les amendes sont repoussées au 1er janvier 2028, mais rouler sans vignette peut déjà être puni. • Lyon : seuls Crit'Air 0, 1 et 2 passent (formule « petit rouleur » : 52 jours par an). • Strasbourg : 4, 5 et non classés interdits jour et nuit ; Crit'Air 3 prévu au 1er janvier 2027, report d'un an annoncé mais pas encore officiel à notre dernière lecture. • Rennes : Crit'Air 5 interdit à partir du 1er janvier 2027. • Toulouse et Rouen : 4, 5 et non classés. • Bordeaux : non classés seulement. • Grenoble : période sans amende jusqu'au 30 juin 2027. • Montpellier : Crit'Air 3 interdit, amendes suspendues jusqu'au 1er janvier 2027, la suite n'était pas confirmée. Il n'y a pas de dispense nationale pour les camping-cars : certaines villes en accordent, à demander avant. Amende : 68 € jusqu'à 3,5 t, 135 € au-dessus. Regardez toujours le site de la ville avant d'entrer.",
+  "obligatoire": [
+   "Un gilet jaune à portée de main dans la cabine et un triangle",
+   "Plus de 3,5 t : autocollants « angles morts » homologués, sur les deux côtés et à l'arrière (135 € d'amende). Les modèles avec un dessin de camping-car ne sont pas conformes",
+   "De 3,5 à 12 t : les disques de vitesse à l'arrière",
+   "Du 1er novembre au 31 mars dans les communes de montagne concernées : pneus hiver ou chaînes",
+   "Permis B jusqu’à 3,5 t. Au-dessus : permis C1, ou permis B obtenu avant le 20 janvier 1975 avec le code 79 inscrit dessus (à demander avant de partir à l’étranger)",
+   "L'éthylotest n'est plus obligatoire"
+  ],
+  "hiver": "Loi montagne : du 1er novembre au 31 mars, dans des communes de 34 départements (liste faite par chaque préfet, panneaux à l'entrée). Il faut 4 pneus hiver marqués du symbole montagne à trois pics avec flocon (3PMSF), OU des chaînes ou chaussettes à neige pour au moins 2 roues motrices. À la date de vérification, aucun texte ne fixe encore d'amende pour l'équipement manquant, mais vous pouvez être empêché de monter, et c'est votre sécurité. Essayez de monter vos chaînes au sec avant de partir.",
+  "gaz": "Bouteilles échangeables partout (stations, grandes surfaces, magasins de bricolage), chacune dans sa marque. Pompes GPL : embout « coupelle », seulement pour les réservoirs et bouteilles rechargeables homologués.",
+  "electricite": "Aires et campings : prise européenne bleue à 3 broches le plus souvent, parfois la prise domestique ; gardez un adaptateur dans le véhicule. Demandez toujours l'ampérage de la borne : il dit ce que vous pouvez brancher en même temps.",
+  "eau_vidange": "Videz seulement sur une aire de services ou une borne prévue. Certaines aires d'autoroute ont des bornes gratuites. Vider dans la nature, dans la rue ou dans une grille d'eau de pluie est interdit : l'amende peut aller jusqu'à 1 500 €, avec saisie possible du véhicule.",
+  "animaux": "Rien à faire de spécial pour circuler en France, sauf l'identification obligatoire. Plages, parcs nationaux et réserves : beaucoup interdisent les chiens, même en laisse, surtout l'été. Ferry pour la Corse : voir la fiche Corse.",
+  "papiers": "Permis, carte grise, attestation d'assurance. Contrôle technique à jour. Le permis B jusqu'à 4,25 t pour les camping-cars est voté par l'Union européenne, mais la France a jusqu'à novembre 2028 pour l'écrire dans la loi et il s'appliquera au plus tard fin 2029 : ce n'est PAS permis aujourd'hui.",
+  "sante_urgences": "112 (partout, tous secours), 15 SAMU, 17 police, 18 pompiers, 114 par SMS pour les personnes sourdes ou malentendantes.",
+  "argent": "Euro. Beaucoup de bornes et d'aires n'acceptent que la carte ; gardez quelques pièces pour les anciennes bornes.",
+  "dangers": [
+   "Barres de hauteur, ponts bas et rues étroites : notez votre hauteur exacte sur le pare-soleil",
+   "Vols sur les aires d'autoroute et les parkings de sites très visités : rien de visible, ne pas dormir isolé sur une grande aire",
+   "Bords de mer et de rivière : crues et grandes marées",
+   "Été : interdiction de feu et de barbecue près des forêts, routes de massifs fermées les jours de grand risque"
+  ],
+  "meilleure_periode": "Avril à juin et septembre-octobre : doux et moins de monde. Le littoral est très encadré du 1er mai au 30 septembre. Hiver : le sud est plus doux (environ 5 °C de moyenne en janvier à Marseille, −7 °C à Chamonix).",
+  "bon_a_savoir": [
+   "Une barre de hauteur sans arrêté municipal derrière n'est pas valable",
+   "Un seul réseau d'aires avec carte d'accès annonce plus de 800 aires en Europe ; France Passion (adhésion) ouvre 2 200 fermes, vignobles et ateliers d'artisans",
+   "Si vous recevez une amende d'arrêté municipal, demandez l'arrêté en mairie et prenez en photo les panneaux avant de payer ou de contester",
+   "Paris : la vitesse sur le périphérique est de 50 km/h",
+   "Alcool : 0,5 g/l au plus, 0,2 g/l pour les permis de moins de 3 ans",
+   "Les appareils qui détectent les radars sont interdits"
+  ],
+  "arnaques_pieges": [
+   "Faux SMS « péage à payer » ou « vignette Crit'Air » : tapez vous-même l'adresse officielle, ne cliquez jamais sur le lien",
+   "Sites qui revendent la vignette Crit'Air plus cher",
+   "Péages sans barrière : rien ne vous arrête, l'oubli coûte 90 €",
+   "Dormir en règle ne vous protège pas si le véhicule est gênant : la taille compte (places, virages, sorties)"
+  ],
+  "sources": [
+   {
+    "url": "https://www.senat.fr/questions/base/2025/qSEQ250504932.html",
+    "titre": "Stationnement des camping-cars : réponse du ministère au Sénat (17 juillet 2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.senat.fr/questions/base/2024/qSEQ241001232.html",
+    "titre": "Pouvoirs du maire sur les camping-cars : réponse du ministère au Sénat (7 août 2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.entreprises.gouv.fr/fr/tourisme/conseils-strategie/terrains-de-camping-declares",
+    "titre": "Lieux où le camping est interdit, code de l'urbanisme (ministère de l'Économie)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://kohenavocats.fr/2026/11/29/interdiction-stationnement-camping-car-loi-arrete-maire-contester-amende/",
+    "titre": "Arrêté du maire, R417, R111-32 à R111-34 et jugements récents (cabinet d'avocats, 29 novembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.matmut.fr/assurance/camping-car/conseils/reglementation-stationner-camping-car",
+    "titre": "Stationner en camping-car : 7 jours, règles des mairies",
+    "langue": "fr"
+   },
+   {
+    "url": "https://edito.seloger.com/tendances/vacances/legal-de-dormir-plages-francaises-article-23689_2.html",
+    "titre": "Dormir sur les plages françaises : ce que dit la loi",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/conseils/securite/camping-cars-reussir-votre-pause-sur-autoroute/",
+    "titre": "Pause et vidange sur les aires d'autoroute (Vinci Autoroutes)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.letribunaldunet.fr/automobile/illegal-dormir-sur-aire-autoroute.html",
+    "titre": "Dormir sur une aire d'autoroute",
+    "langue": "fr"
+   },
+   {
+    "url": "https://kohenavocats.com/vitesse-camping-car-poids-lourd-limite-3-5-tonnes-flashe-que-faire/",
+    "titre": "Vitesses des camping-cars de plus de 3,5 t (article R413-8-1)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/frankreich/fahrzeug/",
+    "titre": "France en véhicule : limites, équipements, règles (ADAC, automobile club allemand, page lue en décembre 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.maire-info.com/lois/zfe-zan-conseil-constitutionnel-sauve-deux-dispositifs-controverses-article-30811",
+    "titre": "Les ZFE maintenues par le Conseil constitutionnel (21 mai 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/entreprendre/vosdroits/F38025",
+    "titre": "Zones à faibles émissions (service public, 5 octobre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.paris.fr/zfe",
+    "titre": "ZFE de Paris (Ville de Paris)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://kohenavocats.com/zfe-grand-paris-2027-crit-air-3-amende-avant-2028/",
+    "titre": "Grand Paris : arrêté du 30 novembre 2026, amendes repoussées à 2028 (12 décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.economiematin.fr/zfe-2027-crit-air-interdiction-voiture-rennes-strasbourg",
+    "titre": "ZFE en 2027 : Rennes, Strasbourg (21 décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.strasbourg.eu/fr/-/zfe-vers-un-report-de-l-interdiction-des-crit-air-3",
+    "titre": "Strasbourg : vers un report du Crit'Air 3 (ville de Strasbourg)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://zfe.grandlyon.com/app/uploads/2026/03/Flyer-particulier-ZFE-2026.pdf",
+    "titre": "ZFE de Lyon pour les particuliers (Grand Lyon, mars 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.connexionfrance.com/driving/changes-coming-to-several-french-low-emission-zones-in-2027/824972",
+    "titre": "Changements de ZFE prévus en 2027 (30 octobre 2026)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.tourcampingcar.com/zfe-camping-car-reglementation/",
+    "titre": "ZFE et camping-cars, tableau par ville (5 août 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.toutsurmesfinances.com/argent/a/regles-de-la-vignette-critair-restrictions-et-amendes-par-ville",
+    "titre": "Amendes Crit'Air par ville",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A14389",
+    "titre": "Équipements d'hiver obligatoires en montagne (service public, 20 octobre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.senat.fr/questions/base/2025/qSEQ251106613.html",
+    "titre": "Loi montagne : pas encore de sanction (réponse au Sénat, 12 février 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://ulys.com/blog/classes-vehicules-peage-tout-comprendre-2026/",
+    "titre": "Classes de véhicules au péage (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/conseils/autoroute-mode-demploi/camping-car-passage-peage/",
+    "titre": "Camping-car : passer au péage (Vinci Autoroutes)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18559",
+    "titre": "Péage sans barrière : payer dans les 72 heures (service public)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.ecologie.gouv.fr/peage-flux-libre",
+    "titre": "Péage en flux libre (ministère)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
+    "titre": "Gilet et triangle obligatoires (service public)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/autocollant-angle-mort.php",
+    "titre": "Autocollants angles morts en France (Touring Club Suisse)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.justice.gouv.fr/sites/default/files/2023-10/Annexe%204_Focus%20DACG%20-%20La%20r%C3%A9pression%20du%20d%C3%A9p%C3%B4t%20sauvage%20du%20stockage%20et%20du%20trafic%20illicites%20de%20d%C3%A9chets%2006-10-23.pdf",
+    "titre": "Amendes pour rejet sauvage (ministère de la Justice, octobre 2023)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/conduire-un-camping-car-de-425-t-avec-un-permis-b-ca-se-precise/",
+    "titre": "Permis B et camping-car de 4,25 t : calendrier",
+    "langue": "fr"
+   },
+   {
+    "url": "https://pro.campingcarpark.com/app/uploads/2026/06/Dossier_Presse_2026_CAMPING_CAR_PARK_compressed.pdf",
+    "titre": "Réseau d'aires : chiffres 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
+    "titre": "Numéros d'urgence (service public)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.justice.fr/fiche/vehicules-on-conduire-permis-b",
+    "titre": "Ce qu'on peut conduire avec le permis B, code 79 (justice.fr)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.france-passion.com/",
+    "titre": "France Passion : étapes chez les producteurs",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mylpg.eu/adapters/",
+    "titre": "Embouts de remplissage GPL par pays",
+    "langue": "en"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "élevée"
+ },
+ {
+  "id": "espagne",
+  "pays": "Espagne",
+  "nuit": "Depuis le 1er octobre 2026, la règle est écrite dans le code de la route espagnol : un camping-car a le droit de stationner comme les autres véhicules, avec des personnes à l'intérieur, s'il ne sort rien, s'il repose sur ses pneus (cales permises) et si aucune eau ne coule. Mais chaque commune peut limiter les heures, les zones et la durée : lisez les panneaux. Le camping sauvage reste interdit presque partout. Bord de mer : stationner ou camper sur la plage et la zone littorale protégée est interdit ; les amendes varient beaucoup selon les régions et les sources (de 50 € à plusieurs milliers d'euros), nous ne pouvons pas donner un montant sûr. Ibiza : en saison, il faut une réservation dans un des rares campings pour débarquer avec un camping-car, avec des amendes annoncées jusqu'à 30 000 €. Environ mille aires dans le pays.",
+  "camper_stationner": "Stationner : tout tient dans l'emprise du véhicule, pneus au sol, cales de sécurité permises, rien ne coule. Camper : auvent, table, chaises, vérins, ou une fenêtre qui dépasse. C'est la différence qui décide de l'amende.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "20, 30 ou 50 selon la rue (30 sur les rues à une seule voie par sens)",
+    "route": "90",
+    "voie_rapide": "120 (autovía)",
+    "autoroute": "120"
+   },
+   "plus_3t5": {
+    "ville": "20, 30 ou 50 selon la rue",
+    "route": "80",
+    "voie_rapide": "90 (autovía)",
+    "autoroute": "90"
+   }
+  },
+  "peages": "Les « autovías » (A-…) sont en général gratuites, les « autopistas » (AP-…) parfois payantes. Devenues gratuites : AP-7 entre La Jonquera et Alicante, AP-2, AP-4 et, depuis novembre 2026, AP-68. Prix : tarif « léger » sans roues arrière jumelées, tarif « lourd » avec roues jumelées, quel que soit le poids. Cartes prépayées et Maestro refusées ; les voies de télépéage portent le signe VIA-T. Au Pays basque, l'AP-636 n'a pas de barrière : enregistrez votre plaque avant ou après le passage.",
+  "villes_zones": "Zones à faibles émissions (ZBE) dans beaucoup de villes de plus de 50 000 habitants. Souvent interdits en semaine de 7 h à 20 h : essence avant Euro 3 et diesel avant Euro 4. Les véhicules étrangers n'ont pas l'étiquette espagnole : • Barcelone : inscription obligatoire AVANT de venir (7 €, jusqu'à 15 jours d'attente) ; sinon un ticket à la journée à 5 €, 24 par an. • Madrid : toute la ville est en zone à faibles émissions ; les vieux véhicules sans étiquette venus d'ailleurs restent interdits en 2027 (200 € d'amende). Nous n'avons pas pu lire la page officielle sur les plaques étrangères : renseignez-vous auprès de la ville avant d'entrer. • Bilbao (centre, en semaine de 7 h à 20 h), Palma et Saint-Sébastien demandent aussi une inscription. Le plus simple : camping à l'extérieur et transports en commun.",
+  "obligatoire": [
+   "Un gilet dans la cabine (à mettre avant de descendre sur la route)",
+   "Deux triangles pour les véhicules étrangers (90 € d'amende sinon, d'après le ministère français)",
+   "Panneau 50 × 50 cm rouge et blanc si le porte-vélos ou un objet dépasse à l'arrière",
+   "La balise lumineuse V16 connectée est obligatoire depuis le 1er janvier 2026 SEULEMENT pour les véhicules immatriculés en Espagne"
+  ],
+  "hiver": "Pas de date fixe, mais des couleurs. Niveau rouge : chaînes ou pneus hiver marqués 3PMSF (montagne à trois pics avec flocon) obligatoires, et circulation INTERDITE aux plus de 3,5 t. Nouveau panneau R-412b : pneus 3PMSF seulement, les chaînes ne suffisent plus ; quatre autoroutes de montagne appliquent déjà cette règle en niveau rouge (A-23, A-67, A-6, AP-66). Le marquage M+S seul ne suffit plus. Jusqu'à 3,5 t : pneus 3PMSF sur toutes les roues ; au-dessus : au moins à l'avant et sur les roues motrices. Avec des chaînes : 50 km/h au plus.",
+  "gaz": "Les bouteilles de gaz changent de pays en pays : une bouteille française ne s'échange pas ici. Partez avec des bouteilles pleines, ou emportez un kit d'adaptateurs européens (environ 25 €, magasin d'accessoires) pour brancher une bouteille achetée sur place. Remplir une bouteille ordinaire à la pompe GPL est interdit et dangereux. Raccord espagnol différent (adaptateur « D4 »). GPL : embout « Euroconnector ».",
+  "electricite": "Prises domestiques compatibles avec les françaises. Au camping, prise européenne bleue en général : gardez l'adaptateur.",
+  "eau_vidange": "Aires signalées par le panneau S-128 (vidange). Laisser couler de l'eau en stationnement suffit à être en infraction. L'eau peut être rationnée l'été dans le sud et aux îles.",
+  "animaux": "Chien, chat, furet : puce électronique, passeport européen fait par le vétérinaire et vaccin contre la rage à jour. Après un tout premier vaccin (dès 12 semaines), il faut attendre 21 jours avant de voyager. Cinq animaux au maximum. Gardez l'animal attaché ou en caisse pendant le trajet.",
+  "papiers": "Carte d'identité, permis, carte grise, attestation d'assurance (gardez-la imprimée).",
+  "sante_urgences": "112 pour tout. Demandez la carte européenne d'assurance maladie (gratuite, sur votre compte ameli) 2 à 3 semaines avant le départ : sans elle, il faut avancer les frais. L'hôpital public soigne gratuitement les urgences avec cette carte ; une clinique privée non.",
+  "argent": "Euro. Une amende payée dans les 20 jours est réduite de moitié.",
+  "dangers": [
+   "Vols avec ruse sur la route (voir les pièges) et vols en hausse à Barcelone et aux Baléares",
+   "Au retour du Maroc, inspectez le véhicule (dessous, garage, toit) : quelqu'un a pu s'y cacher",
+   "Incendies de forêt et très fortes chaleurs l'été (jusqu'à 46 °C relevés à Séville)"
+  ],
+  "meilleure_periode": "Sud : octobre à avril (16 °C de moyenne en avril à Séville, 9 °C en janvier). Nord et Pyrénées : mai à septembre. Évitez l'Andalousie en juillet-août.",
+  "bon_a_savoir": [
+   "Alcool : 0,5 g/l (0,3 pour les permis de moins de 2 ans)",
+   "Quand vous doublez un véhicule arrêté au bord de la route (panne, accident) : laissez 1,5 m et roulez 20 km/h sous la limite",
+   "Remorquer un véhicule en panne avec un autre véhicule est interdit : appelez un dépanneur",
+   "Appareils qui détectent les radars interdits, même éteints",
+   "Depuis octobre 2026, les conditions du stationnement en camping-car sont écrites noir sur blanc : gardez l'article 92.4 du « Reglamento General de Circulación » sur votre téléphone"
+  ],
+  "arnaques_pieges": [
+   "Sur l'AP-7 entre la frontière et Barcelone : quelqu'un fait semblant d'être en panne, ou vous montre votre roue ou votre pot d'échappement. Ne vous arrêtez pas sur la chaussée ; aux bornes d'appel, vérifiez que la dépanneuse est bien celle qu'on vous envoie",
+   "Entrer dans une zone à faibles émissions sans s'être inscrit : amende, même avec une bonne vignette Crit'Air (elle ne vaut rien en Espagne)"
+  ],
+  "sources": [
+   {
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+    "titre": "Règlement général de la circulation, articles 48, 92 et 156 (journal officiel espagnol, version du 26 juin 2026)",
+    "langue": "es"
+   },
+   {
+    "url": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-autocaravana/",
+    "titre": "Voyager en camping-car (direction espagnole du trafic, DGT)",
+    "langue": "es"
+   },
+   {
+    "url": "https://www.dgt.es/comunicacion/notas-de-prensa/20260316-trafico-actualiza-instruccion-autocaravanas/index.html",
+    "titre": "Nouvelle instruction sur les camping-cars (DGT, 16 mars 2026)",
+    "langue": "es"
+   },
+   {
+    "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/muevete-con-seguridad/normas-de-trafico/PROT-2026-04-Autocaravanas.pdf",
+    "titre": "Instruction PROT 2026/04 sur les camping-cars (DGT)",
+    "langue": "es"
+   },
+   {
+    "url": "https://www.dgt.es/comunicacion/noticias/20260717-el-mundo-del-caravaning-se-pone-al-dia/index.html",
+    "titre": "Le monde du caravaning se met à jour (DGT, 17 juillet 2026)",
+    "langue": "es"
+   },
+   {
+    "url": "https://www.motorpasion.com/furgonetas-y-caravanas/ibiza-le-ha-declarado-guerra-a-campers-multa-30-000-euros-dormir-cualquier-lugar-que-no-sea-uno-sus-cinco-campings",
+    "titre": "Ibiza : camping-cars seulement avec réservation (2026)",
+    "langue": "es"
+   },
+   {
+    "url": "https://www.race.es/multa-por-aparcar-en-la-playa",
+    "titre": "Amende pour stationnement sur la plage (RACE, automobile club)",
+    "langue": "es"
+   },
+   {
+    "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/paginas/2025/251125-obligacion-baliza-v16-carretera.aspx",
+    "titre": "Balise V16 obligatoire au 1er janvier 2026 (gouvernement espagnol)",
+    "langue": "es"
+   },
+   {
+    "url": "https://ajuntament.barcelona.cat/qualitataire/ca/zona-de-baixes-emissions/vehicles-amb-matricula-estrangera",
+    "titre": "Barcelone : véhicules étrangers (mairie)",
+    "langue": "ca"
+   },
+   {
+    "url": "https://www.motor16.com/las-ultimas-noticias/moratoria-etiqueta-madrid-coches-sin-zbe/",
+    "titre": "Madrid : véhicules sans étiquette en 2027 (décembre 2026)",
+    "langue": "es"
+   },
+   {
+    "url": "https://www.motorpasion.com/furgonetas-y-caravanas/dgt-cambia-normas-para-camper-cuando-hay-nieve-cadenas-no-siempre-sirven",
+    "titre": "Neige : nouvelles règles pour camping-cars (26 novembre 2026)",
+    "langue": "es"
+   },
+   {
+    "url": "https://www.motorpasion.com/revision/confirmado-dgt-prohibe-cadenas-cuando-hay-nieve",
+    "titre": "Neige : routes où les chaînes sont interdites (décembre 2026)",
+    "langue": "es"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/maut-vignette/spanien/",
+    "titre": "Espagne : péages, vignettes et zones (ADAC, page lue en décembre 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/spanien/fahrzeug/",
+    "titre": "Espagne en véhicule : limites, équipements, règles (ADAC, automobile club allemand, page lue en décembre 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/files/files/pdf/cav/Espagne%20-%20Minist%C3%A8re%20de%20l%27Europe%20et%20des%20Affaires%20%C3%A9trang%C3%A8res.pdf",
+    "titre": "Conseils aux voyageurs Espagne (ministère français des Affaires étrangères, 9 décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21374",
+    "titre": "Voyager à l'étranger avec son animal de compagnie (service public, vérifié le 28 avril 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/les-differents-adaptateurs-gaz-electricite-par-pays-europeens",
+    "titre": "Adaptateurs gaz et électricité par pays européen (27 février 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mylpg.eu/adapters/",
+    "titre": "Embouts de remplissage GPL par pays",
+    "langue": "en"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "élevée"
+ },
+ {
+  "id": "portugal",
+  "pays": "Portugal",
+  "nuit": "« Passer la nuit » veut dire rester dans le véhicule de 22 h à 7 h. C'est interdit dans les zones protégées (Natura 2000), les parcs naturels et tout le littoral couvert par un plan côtier, sauf aux endroits autorisés : 120 à 600 €. Ailleurs, sans règle locale, vous pouvez rester 48 heures au plus dans la même commune (60 à 300 € sinon). Certaines communes sont plus strictes : à Vila do Bispo (Sagres), seulement les campings et les aires. La côte de l'Algarve et de l'Alentejo est contrôlée.",
+  "camper_stationner": "Stationner sans rien sortir : permis là où les voitures le peuvent, avec les limites ci-dessus. Camper (sortir du matériel, dépasser l'emprise, vider des eaux) : 30 à 150 €.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "50",
+    "route": "90",
+    "voie_rapide": "100",
+    "autoroute": "120"
+   },
+   "plus_3t5": {
+    "ville": "50",
+    "route": "80",
+    "voie_rapide": "90",
+    "autoroute": "100"
+   }
+  },
+  "peages": "Le prix dépend de la hauteur au-dessus de l'essieu avant : presque tous les camping-cars à 2 essieux sont en classe 2 (1,10 m ou plus), ceux à 3 essieux en classe 3. Autoroutes à portiques électroniques seulement (par exemple A4 près de Porto, A17, A19, A28, A29, A33, A41, A42) : prenez EASYToll à la frontière (votre carte bancaire est liée à la plaque, 30 jours), une carte prépayée Tollcard ou un badge Via Verde Visitors. Gratuites : A22 (Algarve) et les autres depuis 2025, A25 depuis 2026. Certaines autoroutes refusent la carte bancaire (A7, A8, A11, A15, A17) : gardez des espèces.",
+  "villes_zones": "Lisbonne, en semaine de 7 h à 21 h : le centre (zone 1) est interdit aux véhicules d'avant 2000, la zone plus large (zone 2) à ceux d'avant 1996. Pas d'inscription à faire. Centres historiques de Porto, Coimbra et Chaves fermés aux véhicules.",
+  "obligatoire": [
+   "Triangle et gilet",
+   "Certificat d'immatriculation, permis et assurance à bord",
+   "Amendes à payer sur place, sinon le véhicule peut être retenu"
+  ],
+  "hiver": "Aucune obligation de pneus hiver trouvée : suivez les panneaux en montagne. Les chaînes se montent seulement sur une route couverte de neige ou de glace ; pneus à clous interdits.",
+  "gaz": "Les bouteilles de gaz changent de pays en pays : une bouteille française ne s'échange pas ici. Partez avec des bouteilles pleines, ou emportez un kit d'adaptateurs européens (environ 25 €, magasin d'accessoires) pour brancher une bouteille achetée sur place. Remplir une bouteille ordinaire à la pompe GPL est interdit et dangereux. Raccord portugais différent (adaptateur « D3 »). GPL : embout « Euroconnector ».",
+  "electricite": "Prises domestiques compatibles avec les françaises. Prise bleue au camping.",
+  "eau_vidange": "Seulement sur les aires et campings. Vider ailleurs : 30 à 150 €.",
+  "animaux": "Chien, chat, furet : puce électronique, passeport européen fait par le vétérinaire et vaccin contre la rage à jour. Après un tout premier vaccin (dès 12 semaines), il faut attendre 21 jours avant de voyager. Cinq animaux au maximum.",
+  "papiers": "Carte d'identité, permis, carte grise, assurance.",
+  "sante_urgences": "112 pour tout, en mer : +351 214 401 919. Demandez la carte européenne d'assurance maladie (gratuite, sur votre compte ameli) 2 à 3 semaines avant le départ : sans elle, il faut avancer les frais.",
+  "argent": "Euro. Gardez des espèces : certaines autoroutes ne prennent pas la carte bancaire.",
+  "dangers": [
+   "Du 1er juin au 30 septembre : aucun feu ni barbecue en forêt, interdit aussi de fumer sur les routes forestières, amende annoncée jusqu'à 300 €. Consultez fogos.pt avant de vous garer en zone boisée",
+   "Ne vous garez pas en forêt l'été : une seule issue, le feu va vite",
+   "Mer froide, courants et vagues dangereuses ; n'approchez pas du rivage par tempête (Nazaré). Se baigner drapeau rouge : jusqu'à 250 € d'amende",
+   "Vols à la tire en forte hausse dans les lieux touristiques et les transports de Lisbonne",
+   "Pays sujet aux tremblements de terre"
+  ],
+  "meilleure_periode": "Algarve : octobre à avril (13 °C de moyenne en janvier, 16 °C en avril). Nord : mai à octobre, plus pluvieux l'hiver.",
+  "bon_a_savoir": [
+   "Alcool : 0,5 g/l (0,2 pour les permis de moins de 3 ans)",
+   "Les panneaux avec une limite de 48 h existent, mais l'absence de panneau ne veut pas dire que tout est permis : la règle nationale s'applique"
+  ],
+  "arnaques_pieges": [
+   "Portique électronique sans badge ni EASYToll : l'amende arrive des mois plus tard",
+   "Prendre un ticket d'autoroute et rester plus de 12 heures : le ticket n'est plus valable"
+  ],
+  "sources": [
+   {
+    "url": "https://www.madeira.gov.pt//Portals/27/Documentos/Legislacao/2021_08_24_Lei_66_2021_ModificaoRegimedeEstacionamentoPernoitaeAparcamentodeAutocaravanasalterandooCodigodaEstrada.pdf",
+    "titre": "Loi 66/2021 : stationner et passer la nuit en camping-car (texte officiel, 24 août 2021)",
+    "langue": "pt"
+   },
+   {
+    "url": "https://diariodarepublica.pt/dr/detalhe/edital/1667-2025-940848271",
+    "titre": "Règlement de Vila do Bispo (journal officiel, 6 octobre 2025)",
+    "langue": "pt"
+   },
+   {
+    "url": "https://openvan.camp/en/news/law/espagne-et-portugal-ou-dormir-en-campingcar-cet",
+    "titre": "Où dormir au Portugal et en Espagne : loi toujours en vigueur (2026)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/maut-vignette/portugal/",
+    "titre": "Portugal : péages, vignettes et zones (ADAC, page lue en décembre 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/portugal/fahrzeug/",
+    "titre": "Portugal en véhicule : limites, équipements, règles (ADAC, automobile club allemand, page lue en décembre 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/files/files/pdf/cav/Portugal%20-%20Minist%C3%A8re%20de%20l%27Europe%20et%20des%20Affaires%20%C3%A9trang%C3%A8res.pdf",
+    "titre": "Conseils aux voyageurs Portugal (ministère français des Affaires étrangères, 16 décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21374",
+    "titre": "Voyager à l'étranger avec son animal de compagnie (service public, vérifié le 28 avril 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/les-differents-adaptateurs-gaz-electricite-par-pays-europeens",
+    "titre": "Adaptateurs gaz et électricité par pays européen (27 février 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mylpg.eu/adapters/",
+    "titre": "Embouts de remplissage GPL par pays",
+    "langue": "en"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "élevée"
+ },
+ {
+  "id": "italie",
+  "pays": "Italie",
+  "nuit": "Le code de la route italien dit qu'un camping-car garé sur ses roues, sans rien sortir et sans rien laisser couler, n'est pas en train de camper. Mais chaque commune décide où et combien de temps il peut rester, et beaucoup l'interdisent au bord de la mer et dans les villages connus. Le camping hors des lieux prévus est interdit presque partout. Amendes vues en 2026 : 42 à 100 € dans une station toscane, 500 € sur une plage de Sardaigne. Cherchez les « aree di sosta » (aires équipées), souvent payantes et bien situées. Voir aussi les fiches Sardaigne et Sicile.",
+  "camper_stationner": "Stationner : roues au sol, aucun objet dehors, aucun rejet, l'emprise du véhicule. Camper : store, table, chaises, vérins, ou un tuyau qui coule. Un vérin suffit à changer de catégorie.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "50",
+    "route": "90",
+    "voie_rapide": "110 (90 sous la pluie ou la neige)",
+    "autoroute": "130 (110 sous la pluie ou la neige)"
+   },
+   "plus_3t5": {
+    "ville": "50",
+    "route": "80",
+    "voie_rapide": "80",
+    "autoroute": "100"
+   }
+  },
+  "peages": "Autoroutes presque toutes payantes : prenez un ticket à l'entrée, payez à la sortie. Un camping-car à 2 essieux est en classe B dès que la hauteur à l'essieu avant dépasse 1,30 m. Gratuit : A2 entre Salerne et Reggio de Calabre. Autoroutes sans barrière (A33, A36, A59, A60, A21 par endroits) : payez en ligne dans les 15 jours, avant de rentrer. Tunnels depuis la France : Fréjus 73,40 € l'aller, 92,30 € l'aller-retour ; Mont-Blanc souvent fermé pour travaux, vérifiez les dates.",
+  "villes_zones": "LE piège italien : les ZTL. Presque tous les centres historiques sont fermés aux véhicules, surveillés par caméra. Vous passez, vous recevez l'amende chez vous des mois plus tard. Si vous avez une réservation dans la zone, donnez votre plaque à l'hébergement avant d'arriver : il peut souvent la déclarer. • Milan : la zone B couvre presque toute la ville (diesel jusqu'à Euro 5 et essence jusqu'à Euro 3 interdits du lundi au vendredi de 7 h 30 à 19 h 30, véhicules de plus de 12 m aussi) ; la zone C, au centre, est payante. • Florence : deux zones, dont une grande, le « Scudo Verde », surveillée jour et nuit par 77 caméras depuis avril 2025 (Euro 0 et 1 interdits, Euro 2 annoncés). • Nord de l'Italie (Lombardie, Piémont, Vénétie, Émilie-Romagne) : d'octobre à avril, beaucoup de villes interdisent les vieux diesels. Règle simple : garez-vous dehors et prenez le bus ou le tram.",
+  "obligatoire": [
+   "Triangle et gilet (à porter hors des villes)",
+   "Panneau 50 × 50 cm si quelque chose dépasse à l'arrière (porte-vélos…)",
+   "Feux de croisement allumés le jour sur autoroute et voies rapides",
+   "Du 15 novembre au 15 avril : pneus hiver ou chaînes sur les routes signalées"
+  ],
+  "hiver": "Les pneus M+S sont acceptés. Période nationale annoncée : 15 novembre 2026 – 15 avril 2027, sur les routes et autoroutes signalées par des panneaux ; en Haut-Adige et sur l'A22 toute la région ; en Vallée d'Aoste du 15 octobre au 15 avril.",
+  "gaz": "Les bouteilles de gaz changent de pays en pays : une bouteille française ne s'échange pas ici. Partez avec des bouteilles pleines, ou emportez un kit d'adaptateurs européens (environ 25 €, magasin d'accessoires) pour brancher une bouteille achetée sur place. Remplir une bouteille ordinaire à la pompe GPL est interdit et dangereux. Raccord italien différent (adaptateur « D1 »). GPL : embout « coupelle » comme en France, mais remplir une bouteille ordinaire est interdit.",
+  "electricite": "Prise européenne bleue au camping en général. Les prises domestiques italiennes peuvent être différentes des nôtres : un adaptateur est utile.",
+  "eau_vidange": "Videz dans les « aree di sosta » équipées ou au camping. Laisser couler de l'eau suffit à perdre le droit de stationner.",
+  "animaux": "Chien, chat, furet : puce électronique, passeport européen fait par le vétérinaire et vaccin contre la rage à jour. Après un tout premier vaccin (dès 12 semaines), il faut attendre 21 jours avant de voyager. Cinq animaux au maximum.",
+  "papiers": "Carte d'identité, permis, carte grise, assurance.",
+  "sante_urgences": "112 pour tout. Demandez la carte européenne d'assurance maladie (gratuite, sur votre compte ameli) 2 à 3 semaines avant le départ : sans elle, il faut avancer les frais.",
+  "argent": "Euro. Amende payée dans les 5 jours : 30 % de moins. Elle peut vous être réclamée pendant 5 ans.",
+  "dangers": [
+   "Côte amalfitaine : route INTERDITE aux camping-cars et aux caravanes. Capri, Ischia et Procida : pas de véhicules des non-résidents en saison",
+   "Vols fréquents dans les camping-cars : parkings gardés, rien de visible",
+   "Coup du pneu crevé, près des grandes villes et sur les aires : ne vous arrêtez pas pour un inconnu",
+   "Volcans (région de Naples, Etna, Stromboli) et tremblements de terre",
+   "Incendies l'été dans le sud"
+  ],
+  "meilleure_periode": "Avril à juin et septembre-octobre. Sud agréable dès mars. Évitez les îles en août.",
+  "bon_a_savoir": [
+   "Alcool : 0,5 g/l, zéro pour les permis de moins de 3 ans",
+   "Appareils qui détectent les radars interdits",
+   "Un nouveau code de la route a été approuvé par le gouvernement à l'automne 2026 : il n'est PAS encore en vigueur",
+   "Interdit de fumer dans le véhicule avec un enfant ou une femme enceinte",
+   "Interdit de remorquer soi-même un véhicule sur l'autoroute"
+  ],
+  "arnaques_pieges": [
+   "ZTL : la caméra n'attend pas, même pour rejoindre votre camping",
+   "Acheter une contrefaçon dans la rue (sac, lunettes) : jusqu'à 10 000 € d'amende pour l'acheteur",
+   "Vol de sac par la vitre au feu rouge, en scooter : rien sur le siège passager"
+  ],
+  "sources": [
+   {
+    "url": "https://aci.gov.it/codice-della-strada/art-185/",
+    "titre": "Article 185 du code de la route : stationner et camper (Automobile Club d'Italia)",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.sicurauto.it/news/codice-della-strada/sosta-camper-normativa-italiana-e-divieti/",
+    "titre": "Stationnement des camping-cars : règles et interdictions",
+    "langue": "it"
+   },
+   {
+    "url": "https://documenti.camera.it/leg19/dossier/testi/TR0264vol1.htm",
+    "titre": "Réforme du code de la route, en projet (Chambre des députés, 2026)",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.tcs.ch/it/camping-viaggi/informazioni-turistiche/utile-da-sapere/norme-per-i-veicoli/zone-traffico-limitato-italia.php",
+    "titre": "Zones ZTL en Italie (Touring Club Suisse)",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.evz.de/en/travelling-motor-vehicles/motor-vehicles/limited-traffic-zone-in-italy.html",
+    "titre": "ZTL et amendes à l'étranger (Centre européen des consommateurs)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/maut-vignette/italien/",
+    "titre": "Italie : péages, vignettes et zones (ADAC, page lue en décembre 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/italien/fahrzeug/",
+    "titre": "Italie en véhicule : limites, équipements, règles (ADAC, automobile club allemand, page lue en décembre 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.sicurauto.it/news/codice-della-strada/lista-completa-strade-con-obbligo-pneumatici-invernali-2026-2027/",
+    "titre": "Pneus hiver 2026-2027 en Italie",
+    "langue": "it"
+   },
+   {
+    "url": "https://openvan.camp/en/news/ban/la-sosta-di-un-camper-diventa-campeggio-la",
+    "titre": "Amendes récentes en Italie (2026)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/files/files/pdf/cav/Italie%20-%20Minist%C3%A8re%20de%20l%27Europe%20et%20des%20Affaires%20%C3%A9trang%C3%A8res.pdf",
+    "titre": "Conseils aux voyageurs Italie (ministère français des Affaires étrangères, 15 septembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21374",
+    "titre": "Voyager à l'étranger avec son animal de compagnie (service public, vérifié le 28 avril 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/les-differents-adaptateurs-gaz-electricite-par-pays-europeens",
+    "titre": "Adaptateurs gaz et électricité par pays européen (27 février 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mylpg.eu/adapters/",
+    "titre": "Embouts de remplissage GPL par pays",
+    "langue": "en"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "élevée"
+ },
+ {
+  "id": "grece",
+  "pays": "Grèce",
+  "nuit": "La règle a changé deux fois en un an, vérifiez avant de partir. En 2025, une loi a interdit le camping et les camping-cars installés sur la voie publique, les plages, les forêts et les sites archéologiques. En 2026, la police grecque a envoyé une consigne qui adoucit les choses, d'après une association de camping-caristes et la presse grecque : en ville, un camping-car jusqu'à 7,50 m peut stationner sans limite de durée là où les voitures le peuvent ; plus long, 24 heures au plus ; hors des villes, pas de limite de 24 heures sauf panneau. À condition de ne rien sortir. Nous n'avons pas pu lire le texte officiel de cette consigne : en cas de contrôle, le policier garde le dernier mot. Plages, forêts et sites archéologiques : n'y dormez pas. Amendes annoncées pour camping interdit : 300 à 3 000 €.",
+  "camper_stationner": "Stationner, sans auvent, table ni chaise : permis, ce n'est pas du camping. Dès que vous sortez quelque chose : camping, interdit hors des campings et des aires prévues.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "30, sauf panneau",
+    "route": "90 (110 par endroits)",
+    "voie_rapide": "",
+    "autoroute": "130"
+   },
+   "plus_3t5": {
+    "ville": "30, sauf panneau",
+    "route": "80",
+    "voie_rapide": "",
+    "autoroute": "80"
+   }
+  },
+  "peages": "Autoroutes payantes par barrières successives : à chaque barrière, un petit montant, en espèces ou par carte. Un camping-car de plus de 2,20 m de haut passe en classe 3 (2,70 m sur la Via Egnatia, au nord). Pont de Rio-Antirio : 23,70 €. Tunnel de Preveza-Aktio : 7,50 €.",
+  "villes_zones": "Centre d'Athènes : circulation alternée (« Daktylios ») ; les véhicules étrangers en sont dispensés pendant leurs 40 premiers jours en Grèce. Le plus simple : laisser le camping-car au camping et prendre le métro.",
+  "obligatoire": [
+   "Triangle, trousse de secours et extincteur : obligatoires d'après le ministère français (un automobile club précise que l'extincteur ne concerne en général pas les étrangers, mais conseille de l'avoir)",
+   "Gilet conseillé",
+   "Constat fait par la police en cas d'accident avec un tiers"
+  ],
+  "hiver": "Pas d'obligation générale de pneus hiver. Il peut neiger en montagne et dans le nord. Avec des chaînes : 50 km/h au plus. Pneus à clous interdits.",
+  "gaz": "Les bouteilles de gaz changent de pays en pays : une bouteille française ne s'échange pas ici. Partez avec des bouteilles pleines, ou emportez un kit d'adaptateurs européens (environ 25 €, magasin d'accessoires) pour brancher une bouteille achetée sur place. Remplir une bouteille ordinaire à la pompe GPL est interdit et dangereux. Raccord différent (adaptateurs « D1 » et « D2 »). GPL : embout « coupelle ».",
+  "electricite": "Prises domestiques compatibles avec les françaises. Prise bleue au camping.",
+  "eau_vidange": "Peu d'aires de services : prévoyez de vider au camping. De nouvelles aires communales (« Camper Stops ») sont annoncées. L'eau est rare dans les îles l'été.",
+  "animaux": "Chien, chat, furet : puce électronique, passeport européen fait par le vétérinaire et vaccin contre la rage à jour. Après un tout premier vaccin (dès 12 semaines), il faut attendre 21 jours avant de voyager. Cinq animaux au maximum. Des chiens errants vivent en meute : gardez le vôtre en laisse et ne les approchez pas.",
+  "papiers": "Carte d'identité, permis, carte grise, assurance. Attention si vous venez par la route des Balkans (Serbie, Macédoine du Nord, Albanie…) : hors Union européenne, vérifiez la carte verte et les règles pour les animaux.",
+  "sante_urgences": "112 pour tout, 100 police, 166 ambulance, 199 pompiers. Demandez la carte européenne d'assurance maladie (gratuite, sur votre compte ameli) 2 à 3 semaines avant le départ : sans elle, il faut avancer les frais. Bons hôpitaux surtout à Athènes et Thessalonique ; dans les îles, l'offre est très variable : assurance rapatriement utile.",
+  "argent": "Euro. Gardez des espèces pour les péages et les petits commerces.",
+  "dangers": [
+   "Routes secondaires abîmées, virages, animaux ; les accidents mortels sont nombreux en Crète",
+   "Incendies l'été : consultez la carte du risque et activez les alertes par SMS",
+   "Tremblements de terre et inondations soudaines",
+   "Avant de monter sur le ferry du retour, inspectez tout le véhicule : une personne cachée à bord peut vous valoir de très lourdes poursuites",
+   "Vols dans les véhicules près des sites touristiques"
+  ],
+  "meilleure_periode": "Avril à juin et septembre à octobre (15 °C de moyenne en avril à Athènes, 19 °C en octobre). Juillet-août : très chaud (pointes au-dessus de 40 °C) et ferries pleins.",
+  "bon_a_savoir": [
+   "Rond-point : sauf panneau, c'est celui qui ENTRE qui a la priorité ; de plus en plus de ronds-points sont signalés comme chez nous",
+   "Bordure de trottoir jaune : interdit de se garer ; bleue : payant ; blanche : gratuit",
+   "Alcool : 0,5 g/l ; 0,2 au plus (zéro selon une source) pour les permis de moins de 2 ans",
+   "Interdit de fumer dans le véhicule avec un enfant de moins de 12 ans",
+   "Dormir dans son camping-car sur le pont du ferry (« camping à bord ») n'existe plus vers la Grèce : prenez une cabine ou un fauteuil",
+   "Au moment de réserver, déclarez la longueur et la hauteur exactes, porte-vélos, attelage, coffre et antenne compris : le véhicule peut être mesuré au port et la différence facturée. Pendant la traversée : gaz fermé aux bouteilles, frigo au gaz éteint, garage fermé (prévoyez cabine ou fauteuil). Bouteilles de gaz : 3 au maximum, 47 kg en tout. Un véhicule qui roule au GPL doit être déclaré."
+  ],
+  "arnaques_pieges": [
+   "La police n'encaisse pas l'amende sur place : ne donnez jamais d'espèces à quelqu'un qui le demande",
+   "Les règles lues sur les forums datent souvent d'avant 2026"
+  ],
+  "sources": [
+   {
+    "url": "https://www.iefimerida.gr/ellada/trohospita-ta-nea-dedomena",
+    "titre": "Camping-cars : les nouvelles règles (presse grecque, 2026)",
+    "langue": "el"
+   },
+   {
+    "url": "https://greekreporter.com/2026/06/04/greece-regulations-motorhomes/",
+    "titre": "La Grèce assouplit les règles des camping-cars (4 juin 2026)",
+    "langue": "en"
+   },
+   {
+    "url": "https://greekreporter.com/2025/05/01/greece-bans-caravan-parking-public-spaces-new-law/",
+    "titre": "La loi de 2025 : interdiction sur la voie publique (1er mai 2025)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.protothema.gr/greece/article/1641667/alitheies-kai-psemata-gia-diakopes-me-trohospita/",
+    "titre": "Vrai et faux sur les vacances en camping-car (mai 2025)",
+    "langue": "el"
+   },
+   {
+    "url": "https://www.iefimerida.gr/ellada/telos-anohi-eleytheroy-kampingk-eleghoi-syllipseis-prostima",
+    "titre": "Camping libre : contrôles et amendes",
+    "langue": "el"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/maut-vignette/griechenland/",
+    "titre": "Grèce : péages, vignettes et zones (ADAC, page lue en décembre 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/griechenland/fahrzeug/",
+    "titre": "Grèce en véhicule : limites, équipements, règles (ADAC, automobile club allemand, page lue en décembre 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/files/files/pdf/cav/Gr%C3%A8ce%20-%20Minist%C3%A8re%20de%20l%27Europe%20et%20des%20Affaires%20%C3%A9trang%C3%A8res.pdf",
+    "titre": "Conseils aux voyageurs Grèce (ministère français des Affaires étrangères, 15 septembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://fr.netferry.com/blog/comment-prendre-le-ferry-en-camping-car-ou-a-moto",
+    "titre": "Prendre le ferry en camping-car (conditions vérifiées le 25 novembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21374",
+    "titre": "Voyager à l'étranger avec son animal de compagnie (service public, vérifié le 28 avril 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/les-differents-adaptateurs-gaz-electricite-par-pays-europeens",
+    "titre": "Adaptateurs gaz et électricité par pays européen (27 février 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mylpg.eu/adapters/",
+    "titre": "Embouts de remplissage GPL par pays",
+    "langue": "en"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "moyenne"
+ },
+ {
+  "id": "suisse",
+  "pays": "Suisse",
+  "nuit": "Pas de règle unique : chaque canton et chaque commune décide. Dormir une nuit pour se reposer est toléré à certains endroits, interdit à d'autres ; un tribunal a déjà confirmé une amende communale pour une nuit en camping-car. Toujours interdit : réserves naturelles, zones de protection de la faune, districts francs, parc national. Sur un terrain privé, demandez au propriétaire. Le bon réflexe : appeler la commune ou la police locale. Beaucoup de campings et d'aires existent.",
+  "camper_stationner": "Se garer sur une place blanche payante ou bleue avec disque est permis dans la limite indiquée. Hors des localités, il est interdit de se garer sur les routes principales. Rester la nuit est contrôlé dans la plupart des localités.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "50",
+    "route": "80",
+    "voie_rapide": "100",
+    "autoroute": "120"
+   },
+   "plus_3t5": {
+    "ville": "50",
+    "route": "80",
+    "voie_rapide": "100",
+    "autoroute": "100"
+   }
+  },
+  "peages": "Jusqu'à 3,5 t : vignette obligatoire sur les autoroutes. Vignette 2027 : 40 francs (45 € achetée à l'étranger), valable du 1er décembre 2026 au 31 janvier 2028 ; à coller ou électronique, attachée à la plaque. Une remorque a besoin de sa propre vignette. PLUS de 3,5 t : pas de vignette, mais une taxe poids lourds forfaitaire sur TOUTES les routes, à payer en ligne avant d'entrer (3,25 francs par jour, 25 au minimum ; 58,50 par mois ; 650 par an). Tunnel du Grand-Saint-Bernard en plus, jusqu'à 3,5 t et entre 2 et 3 m de haut : 50 francs l'aller, 80 l'aller-retour. Autres tunnels payants : regardez hauteur et largeur (Livigno : 3,60 m et 2,55 m au plus).",
+  "villes_zones": "Genève : seulement les jours de pic de pollution, de 6 h à 22 h, une grande partie de la ville demande un macaron selon la pollution du véhicule. Votre vignette française Crit'Air y est reconnue, d'après le canton : gardez-la collée. Le reste du temps, rien à faire. Zones bleues : disque obligatoire, une heure en général.",
+  "obligatoire": [
+   "Triangle à portée de main ; gilet fortement conseillé",
+   "Feux de croisement ou feux de jour allumés toute l'année",
+   "Plus de 3,5 t : extincteur de 6 kg facile à attraper et cale de roue",
+   "Porte-vélos arrière : 20 cm de dépassement au plus de chaque côté"
+  ],
+  "hiver": "Pas d'obligation à date fixe, mais si vous gênez la circulation sur la neige avec des pneus inadaptés, c'est l'amende, et en cas d'accident on peut vous reprocher vos pneus d'été. Le panneau « Chaînes à neige obligatoires » impose des chaînes sur au moins 2 roues motrices. Certains cols ferment l'hiver : vérifiez avant de partir.",
+  "gaz": "Les bouteilles de gaz changent de pays en pays : une bouteille française ne s'échange pas ici. Partez avec des bouteilles pleines, ou emportez un kit d'adaptateurs européens (environ 25 €, magasin d'accessoires) pour brancher une bouteille achetée sur place. Remplir une bouteille ordinaire à la pompe GPL est interdit et dangereux. La Suisse a son propre raccord (adaptateur « D1 »). GPL : embout « ACME » ou « coupelle » selon la station.",
+  "electricite": "Prises domestiques suisses différentes : adaptateur indispensable. Prise bleue au camping le plus souvent.",
+  "eau_vidange": "Seulement au camping et sur les aires équipées.",
+  "animaux": "La Suisse suit les règles européennes pour les animaux : puce, passeport européen et vaccin contre la rage à jour (21 jours d'attente après un premier vaccin). Le retour en France ne demande pas de prise de sang.",
+  "papiers": "Carte d'identité ou passeport, permis, carte grise, assurance. La Suisse n'est pas dans l'Union européenne : la douane limite ce que vous pouvez emporter (nourriture, alcool, tabac) : vérifiez avant.",
+  "sante_urgences": "112, 117 police, 118 pompiers, 144 ambulance, 1414 secours en montagne par hélicoptère, 140 dépannage. La carte européenne d'assurance maladie marche en Suisse. ATTENTION : l'ambulance et l'hélicoptère sont souvent à votre charge, jusqu'à plusieurs milliers d'euros : prenez une assurance qui couvre le secours en montagne.",
+  "argent": "Franc suisse. La vignette se paie en euros à la frontière, mais la monnaie est rendue en francs. Les prix sont élevés, réparations comprises.",
+  "dangers": [
+   "Cols étroits interdits aux caravanes ou aux véhicules de plus de 2,50 m de large (Klausen, Nufenen, Schelten, Weissenstein…)",
+   "Descentes longues : roulez en petite vitesse pour ne pas brûler les freins",
+   "Amendes très élevées, retrait de permis possible"
+  ],
+  "meilleure_periode": "Juin à septembre, quand les cols sont ouverts. L'hiver : véhicule bien isolé et gaz propane.",
+  "bon_a_savoir": [
+   "En montagne, celui qui monte passe avant celui qui descend ; les cars et les camions passent avant les voitures",
+   "Alcool : 0,5 g/l, 0,1 pour les permis récents",
+   "GPS qui signale les radars : interdit, à désactiver avant la frontière",
+   "Le permis B jusqu'à 4,25 t est annoncé pour 2029 : pas encore permis"
+  ],
+  "arnaques_pieges": [
+   "Faux sites de vignette électronique, plus chers que le prix officiel : passez par le portail officiel de la douane suisse (Via)",
+   "Oublier que la vignette ne suffit pas au-dessus de 3,5 t"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/en-camping-car-a-travers-la-suisse.php",
+    "titre": "En camping-car à travers la Suisse (Touring Club Suisse)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/assets/docs/presse/2026/communiqu-de-presse-camping-sauvage.pdf",
+    "titre": "Camping sauvage : ce qui est permis (Touring Club Suisse, 13 juillet 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/preparatifs/faire-du-camping-sauvage-en-suisse.php",
+    "titre": "Faire du camping sauvage en Suisse (Touring Club Suisse)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.ge.ch/lors-pics-pollution-circulation-differenciee-stick-air/questions-frequentes",
+    "titre": "Genève : pics de pollution et vignette Crit'Air (canton de Genève)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/maut-vignette/schweiz/",
+    "titre": "Suisse : péages, vignettes et zones (ADAC, page lue en décembre 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/schweiz/fahrzeug/",
+    "titre": "Suisse en véhicule : limites, équipements, règles (ADAC, automobile club allemand, page lue en décembre 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/files/files/pdf/cav/Suisse%20-%20Minist%C3%A8re%20de%20l%27Europe%20et%20des%20Affaires%20%C3%A9trang%C3%A8res.pdf",
+    "titre": "Conseils aux voyageurs Suisse (ministère français des Affaires étrangères, 15 septembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.douane.gouv.fr/sites/default/files/2026-06/23/NI%20DGAL%20importation%20animaux%20cgnie%20MAJ%20Juin%202026.pdf",
+    "titre": "Entrée des animaux de compagnie en France et dans l'Union européenne (ministère de l'Agriculture, juin 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/les-differents-adaptateurs-gaz-electricite-par-pays-europeens",
+    "titre": "Adaptateurs gaz et électricité par pays européen (27 février 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mylpg.eu/adapters/",
+    "titre": "Embouts de remplissage GPL par pays",
+    "langue": "en"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "élevée"
+ },
+ {
+  "id": "belgique",
+  "pays": "Belgique",
+  "nuit": "Dormir dans un camping-car correctement garé est permis en principe, sauf interdiction locale (affichée par la commune) ; la côte et la Flandre sont strictes, et la ville de Gand l'interdit la nuit sur la voie publique. Camper sur la rue (cales de mise à niveau, vérins, auvent) est interdit. Le plus sûr : une aire prévue ou un camping. L'automobile club allemand, plus prudent, dit que le camping libre est interdit.",
+  "camper_stationner": "Stationner sans rien sortir : oui, avec les limites de temps du panneau. Un véhicule de plus de 7,5 t : 8 heures au plus en agglomération. Au-delà de 1,65 m de haut, laissez 20 m avant un feu ou un panneau. Panneau E9h : emplacement réservé aux camping-cars.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "50 (30 dans presque tout Bruxelles)",
+    "route": "70 en Flandre et à Bruxelles, 90 en Wallonie",
+    "voie_rapide": "120",
+    "autoroute": "120"
+   },
+   "plus_3t5": {
+    "ville": "50 (30 à Bruxelles)",
+    "route": "70 en Flandre et à Bruxelles, 90 en Wallonie",
+    "voie_rapide": "90",
+    "autoroute": "90"
+   }
+  },
+  "peages": "Rien à payer aujourd'hui sur les autoroutes. MAIS une vignette électronique arrive le 1er mai 2027 pour TOUS les véhicules de moins de 3,5 t, étrangers compris, sur autoroutes et routes nationales : 9 € pour 24 heures, 12 € pour 10 jours, 19 € par mois, 30 € pour 2 mois, 100 € par an (un quart de plus pour les moteurs jusqu'à Euro 3). Achat ouvert en avril 2027. Annonce de décembre 2026 : elle peut encore changer. Tunnel de Liefkenshoek à Anvers : 25 € au-dessus de 3 m de haut (8 € en dessous).",
+  "villes_zones": "Bruxelles, Anvers et Gand sont des zones à faibles émissions, jour et nuit, tous les jours. Un véhicule étranger doit s'INSCRIRE avant (gratuit). • Bruxelles : depuis janvier 2026, diesel jusqu'à Euro 5 et essence jusqu'à Euro 2 interdits ; inscription dans les 5 jours suivant l'entrée ; un camping-car peut demander une dérogation en ligne ; laissez-passer à la journée 35 €, 24 fois par an ; amendes 150 € sans inscription, 350 € pour un véhicule interdit. • Anvers et Gand : diesel jusqu'à Euro 4 et essence jusqu'à Euro 1 interdits ; la même inscription vaut pour les deux ; laissez-passer à la journée 35 à 45 € selon les sources, 12 fois par an.",
+  "obligatoire": [
+   "Gilet (à porter sur l'autoroute), triangle",
+   "Charge qui dépasse de plus de 1 m à l'arrière : panneau rouge et blanc 50 × 50 cm"
+  ],
+  "hiver": "Pas d'obligation de pneus hiver. Ardennes : neige possible, chaînes seulement sur route enneigée.",
+  "gaz": "Les bouteilles de gaz changent de pays en pays : une bouteille française ne s'échange pas ici. Partez avec des bouteilles pleines, ou emportez un kit d'adaptateurs européens (environ 25 €, magasin d'accessoires) pour brancher une bouteille achetée sur place. Remplir une bouteille ordinaire à la pompe GPL est interdit et dangereux. Raccord différent (adaptateur « D4 »). GPL : embout « ACME ».",
+  "electricite": "Prises domestiques compatibles avec les françaises. Prise bleue au camping.",
+  "eau_vidange": "Sur les aires équipées et au camping seulement.",
+  "animaux": "Chien, chat, furet : puce électronique, passeport européen fait par le vétérinaire et vaccin contre la rage à jour. Après un tout premier vaccin (dès 12 semaines), il faut attendre 21 jours avant de voyager. Cinq animaux au maximum.",
+  "papiers": "Carte d'identité, permis, carte grise, assurance.",
+  "sante_urgences": "112 (ambulance, pompiers), 101 police, 070 245 245 centre antipoison. Demandez la carte européenne d'assurance maladie (gratuite, sur votre compte ameli) 2 à 3 semaines avant le départ : sans elle, il faut avancer les frais.",
+  "argent": "Euro. Beaucoup de parkings se paient par application ou SMS.",
+  "dangers": [
+   "Pickpockets dans les gares de Bruxelles, surtout Bruxelles-Midi",
+   "Priorité à droite : soyez très attentif ; les trams passent toujours en premier",
+   "Beaucoup de camions près des frontières le dimanche soir"
+  ],
+  "meilleure_periode": "Mai à septembre (19 °C de moyenne en juillet à Bruxelles, 3 °C en janvier).",
+  "bon_a_savoir": [
+   "Alcool : 0,5 g/l ; 0,2 prévu en 2027 pour les permis de moins de 3 ans",
+   "Interdit de fumer dans le véhicule avec un mineur",
+   "Un nouveau code de la route (« code de la voie publique ») était prévu, son entrée en vigueur est repoussée au 1er juin 2027",
+   "En Flandre, les panneaux sont en néerlandais seulement"
+  ],
+  "arnaques_pieges": [
+   "Entrer dans Bruxelles sans inscription : l'amende arrive en France",
+   "GPS : réglez-le pour éviter les zones à faibles émissions, sinon il peut vous faire traverser Bruxelles ou Anvers"
+  ],
+  "sources": [
+   {
+    "url": "https://www.vrt.be/vrtnws/nl/2024/07/23/parkeren-camper-kampeerwagen/",
+    "titre": "Garer un camping-car : ce qui est permis (télévision publique VRT, mis à jour en février 2025)",
+    "langue": "nl"
+   },
+   {
+    "url": "https://stad.gent/nl/mobiliteit-openbare-werken/parkeren/parkeren-op-straat/aanhangwagen-autocar-mobilhome-motor-vrachtwagen-parkeren",
+    "titre": "Gand : stationnement des camping-cars (ville de Gand)",
+    "langue": "nl"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/reglementation/belgique-fini-la-gratuite-pour-circuler-bientot-une-vignette-obligatoire-pour-les-camping-cars/",
+    "titre": "Vignette belge au 1er mai 2027 (22 décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.vrt.be/vrtnws/fr/2026/07/10/une-vignette-autoroutiere-pour-tous-les-belges-et-les-etrangers/",
+    "titre": "Une vignette pour tous, Belges et étrangers (10 juillet 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://mobilit.belgium.be/fr/route/conduire/code-de-la-voie-publique",
+    "titre": "Nouveau code de la voie publique (service public fédéral)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/maut-vignette/belgien/",
+    "titre": "Belgique : péages, vignettes et zones (ADAC, page lue en décembre 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/belgien/fahrzeug/",
+    "titre": "Belgique en véhicule : limites, équipements, règles (ADAC, automobile club allemand, page lue en décembre 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/files/files/pdf/cav/Belgique%20-%20Minist%C3%A8re%20de%20l%27Europe%20et%20des%20Affaires%20%C3%A9trang%C3%A8res.pdf",
+    "titre": "Conseils aux voyageurs Belgique (ministère français des Affaires étrangères, 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21374",
+    "titre": "Voyager à l'étranger avec son animal de compagnie (service public, vérifié le 28 avril 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/les-differents-adaptateurs-gaz-electricite-par-pays-europeens",
+    "titre": "Adaptateurs gaz et électricité par pays européen (27 février 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mylpg.eu/adapters/",
+    "titre": "Embouts de remplissage GPL par pays",
+    "langue": "en"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "élevée"
+ },
+ {
+  "id": "luxembourg",
+  "pays": "Luxembourg",
+  "nuit": "Dormir hors des emplacements prévus est interdit en principe ; amende de 24 à 1 000 €. Utilisez les campings et les aires (7,50 à 30 € la nuit). Le gouvernement veut en créer davantage. L'automobile club allemand confirme : camping libre interdit.",
+  "camper_stationner": "Garer le véhicule sans dormir : oui, là où les panneaux le permettent (disque ou horodateur dans les localités).",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "50",
+    "route": "90",
+    "voie_rapide": "",
+    "autoroute": "130 (110 sous la pluie)"
+   },
+   "plus_3t5": {
+    "ville": "50",
+    "route": "75",
+    "voie_rapide": "",
+    "autoroute": "90"
+   }
+  },
+  "peages": "Nous n'avons trouvé ni péage ni vignette pour les camping-cars, mais pas de page officielle qui le confirme.",
+  "villes_zones": "Pas de zone à faibles émissions trouvée.",
+  "obligatoire": [
+   "Gilet à mettre avant de descendre sur autoroute ou voie rapide",
+   "Charge qui dépasse de plus de 1 m : signal rouge ou rouge et clair, réfléchissant la nuit"
+  ],
+  "hiver": "Pneus hiver ou quatre saisons (M+S ou 3PMSF) OBLIGATOIRES dès qu'il y a neige, verglas ou gel sur la route, avec contrôles fréquents. La police conseille de les monter d'octobre à Pâques.",
+  "gaz": "Les bouteilles de gaz changent de pays en pays : une bouteille française ne s'échange pas ici. Partez avec des bouteilles pleines, ou emportez un kit d'adaptateurs européens (environ 25 €, magasin d'accessoires) pour brancher une bouteille achetée sur place. Remplir une bouteille ordinaire à la pompe GPL est interdit et dangereux. Raccord différent. GPL : embout « ACME ».",
+  "electricite": "Prises domestiques en général compatibles. Prise bleue au camping.",
+  "eau_vidange": "Aires et campings seulement.",
+  "animaux": "Chien, chat, furet : puce électronique, passeport européen fait par le vétérinaire et vaccin contre la rage à jour. Après un tout premier vaccin (dès 12 semaines), il faut attendre 21 jours avant de voyager. Cinq animaux au maximum.",
+  "papiers": "Carte d'identité, permis, carte grise, assurance.",
+  "sante_urgences": "112 (secours), 113 police. Demandez la carte européenne d'assurance maladie (gratuite, sur votre compte ameli) 2 à 3 semaines avant le départ : sans elle, il faut avancer les frais.",
+  "argent": "Euro. Carburant moins cher qu'en France : début décembre 2026, le gazole était à environ 1,83 € au Luxembourg contre 2,05 € en France. Faites le plein en passant.",
+  "dangers": [
+   "Heures de pointe des travailleurs frontaliers"
+  ],
+  "meilleure_periode": "Mai à septembre.",
+  "bon_a_savoir": [
+   "Alcool : 0,5 g/l, 0,2 pour les permis de moins de 2 ans",
+   "Transports publics gratuits dans tout le pays : laissez le camping-car au camping"
+  ],
+  "arnaques_pieges": [
+   "Rouler en pneus d'été un jour de neige : amende, même pour un simple passage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.lesfrontaliers.lu/detente/camping-sauvage-le-luxembourg-veut-creer-davantage-daires-pour-les-camping-cars/",
+    "titre": "Camping sauvage : amendes et nouvelles aires",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.lesfrontaliers.lu/consommation/comparatif-des-prix-des-carburants-au-luxembourg-france-belgique-allemagne-au-3-decembre-2026/",
+    "titre": "Prix des carburants comparés (3 décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/luxemburg/fahrzeug/",
+    "titre": "Luxembourg en véhicule : limites, équipements, règles (ADAC, automobile club allemand, page lue en décembre 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/files/files/pdf/cav/Luxembourg%20-%20Minist%C3%A8re%20de%20l%27Europe%20et%20des%20Affaires%20%C3%A9trang%C3%A8res.pdf",
+    "titre": "Conseils aux voyageurs Luxembourg (ministère français des Affaires étrangères, 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21374",
+    "titre": "Voyager à l'étranger avec son animal de compagnie (service public, vérifié le 28 avril 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/les-differents-adaptateurs-gaz-electricite-par-pays-europeens",
+    "titre": "Adaptateurs gaz et électricité par pays européen (27 février 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mylpg.eu/adapters/",
+    "titre": "Embouts de remplissage GPL par pays",
+    "langue": "en"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "moyenne"
+ },
+ {
+  "id": "andorre",
+  "pays": "Andorre",
+  "nuit": "Dormir en camping-car hors des campings et des aires autorisées est interdit dans TOUT le pays depuis 2025. Amende de 600 € (300 € si elle est payée tout de suite), avec blocage possible du véhicule ; appliquée depuis fin mai 2026. Où dormir : campings (Canillo, La Massana, Andorre-la-Vieille) et aires prévues ; l'hiver 2026-2027, une aire payante de 40 places à El Tarter, à réserver sur place par QR code. L'interdiction a été levée quelques jours pour de grands événements sportifs.",
+  "camper_stationner": "Se garer la journée : oui, sur les parkings prévus dans chaque commune. Dormir, sortir l'auvent ou les vérins : seulement au camping ou sur une aire autorisée.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "50",
+    "route": "90",
+    "voie_rapide": "",
+    "autoroute": "pas d'autoroute"
+   },
+   "plus_3t5": {
+    "ville": "50",
+    "route": "90",
+    "voie_rapide": "",
+    "autoroute": "pas d'autoroute"
+   }
+  },
+  "peages": "Pas d'autoroute. Le tunnel d'Envalira évite le col en venant de France : 14,20 € l'aller entre 2 et 3 m de haut et jusqu'à 3,5 t, 16,30 € au-dessus de 3 m ou de 3,5 t (2 essieux). Côté français, le tunnel du Puymorens est payant aussi.",
+  "villes_zones": "Pas de zone à faibles émissions trouvée. L'office du tourisme donne la liste des parkings de jour pour camping-cars, commune par commune.",
+  "obligatoire": [
+   "Gilet si vous descendez du véhicule",
+   "Du 1er novembre au 15 mai : pneus neige ou chaînes à bord, sur tout le réseau"
+  ],
+  "hiver": "Équipement obligatoire du 1er novembre au 15 mai. Route « jaune » : pneus hiver ou chaînes, 60 km/h au plus. Route « rouge » : chaînes pour tous, 30 km/h. Avec des chaînes, 50 km/h au plus. Règle lue sur le document officiel de 2025 ; pas de version 2026-2027 trouvée. L'accès depuis la France (Pas de la Case) peut fermer.",
+  "gaz": "Partez avec vos bouteilles pleines : nous n'avons pas trouvé d'information sûre sur l'échange des bouteilles françaises. L'hiver, seulement du propane.",
+  "electricite": "Prises compatibles avec les françaises.",
+  "eau_vidange": "Au camping ou sur les aires ; l'hiver, demandez avant si la borne d'eau est ouverte (gel).",
+  "animaux": "Hors Union européenne, mais traité comme elle pour le retour : passeport européen, puce, vaccin contre la rage à jour.",
+  "papiers": "Carte d'identité ou passeport : l'Andorre n'est ni dans l'Union européenne ni dans Schengen, il y a une douane. Achats de tabac, alcool et parfum limités au retour : demandez les franchises avant d'acheter.",
+  "sante_urgences": "110 police, 116 urgences médicales, 118 pompiers. La carte européenne d'assurance maladie NE marche PAS : demandez à votre caisse le formulaire SE 130-04 avant de partir.",
+  "argent": "Euro. Les chèques sont refusés, même pour payer une amende. Gazole 1,55 €, essence 1,32 € au 20 décembre 2026.",
+  "dangers": [
+   "Neige et verglas brusques, tunnel à 2 000 m et col à 2 500 m d'altitude : le passage peut être coupé",
+   "Descentes longues : petite vitesse, freins qui chauffent"
+  ],
+  "meilleure_periode": "Juin à septembre ; l'hiver, seulement bien équipé.",
+  "bon_a_savoir": [
+   "En montagne, celui qui monte passe avant celui qui descend",
+   "Alcool : 0,5 g/l"
+  ],
+  "arnaques_pieges": [
+   "Dormir sur un parking de station de ski, longtemps toléré, coûte maintenant 600 €"
+  ],
+  "sources": [
+   {
+    "url": "https://visitandorra.com/en/visitor-information/accommodations/discover-andorra-by-motorhome",
+    "titre": "Venir en camping-car, règles et aires (office du tourisme d'Andorre)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.alto.ad/transport/2026/07/andorra-motorhome-camping-no-fines-checks",
+    "titre": "Règles et contrôles des camping-cars (juillet 2026)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.motorpasion.com/furgonetas-y-caravanas/600-euros-multa-dormir-fuera-zonas-habilitadas-asi-se-complica-ir-a-esquiar-a-andorra-autocaravana",
+    "titre": "600 € d'amende hors des aires, places d'El Tarter (14 décembre 2026)",
+    "langue": "es"
+   },
+   {
+    "url": "https://visitandorra.com/content/dam/visitandorra/ca/assets/documents/el-temps/Mobilitat%20a%20l%27hivern%202025_fra.pdf",
+    "titre": "Circuler en hiver (gouvernement d'Andorre, 2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/andorra/fahrzeug/",
+    "titre": "Andorre en véhicule : limites, équipements, règles (ADAC, automobile club allemand, page lue en décembre 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://tuneldenvalira.com/en/rates",
+    "titre": "Tarifs du tunnel d'Envalira (exploitant)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/files/files/pdf/cav/Andorre%20-%20Minist%C3%A8re%20de%20l%27Europe%20et%20des%20Affaires%20%C3%A9trang%C3%A8res.pdf",
+    "titre": "Conseils aux voyageurs Andorre (ministère français des Affaires étrangères, 15 septembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.douane.gouv.fr/sites/default/files/2026-06/23/NI%20DGAL%20importation%20animaux%20cgnie%20MAJ%20Juin%202026.pdf",
+    "titre": "Entrée des animaux de compagnie en France et dans l'Union européenne (ministère de l'Agriculture, juin 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/les-differents-adaptateurs-gaz-electricite-par-pays-europeens",
+    "titre": "Adaptateurs gaz et électricité par pays européen (27 février 2026)",
+    "langue": "fr"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "élevée"
+ },
+ {
+  "id": "monaco",
+  "pays": "Monaco",
+  "nuit": "On n'y dort pas en camping-car. Le ministère français indique que le transit des caravanes est interdit et que le stationnement des camping-cars est réglementé ; l'automobile club allemand précise qu'ils ne peuvent pas se garer sur la voie publique. Garez-vous en France et venez en train ou en bus.",
+  "camper_stationner": "Sans objet : ni l'un ni l'autre sur la voie publique.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "50 (30 ou 70 par endroits)",
+    "route": "",
+    "voie_rapide": "",
+    "autoroute": ""
+   },
+   "plus_3t5": {
+    "ville": "50 (30 ou 70 par endroits)",
+    "route": "",
+    "voie_rapide": "",
+    "autoroute": ""
+   }
+  },
+  "peages": "Aucun dans la principauté ; l'autoroute française A8 qui y mène est payante.",
+  "villes_zones": "Pas de zone à inscription trouvée ; c'est la taille du véhicule qui bloque.",
+  "obligatoire": [
+   "Les équipements français suffisent"
+  ],
+  "hiver": "Climat doux, pas de règle particulière trouvée.",
+  "gaz": "Mêmes bouteilles qu'en France, à prendre avant d'y aller.",
+  "electricite": "Comme en France.",
+  "eau_vidange": "Aucune aire trouvée : videz en France.",
+  "animaux": "Monaco est traité comme un pays de l'Union européenne pour les animaux : passeport européen et vaccin contre la rage à jour.",
+  "papiers": "Carte d'identité ou passeport sur soi, carte grise, permis, assurance.",
+  "sante_urgences": "Police 17, pompiers 18 (numéros donnés par le ministère), 112. Demandez la carte européenne d'assurance maladie (gratuite, sur votre compte ameli) 2 à 3 semaines avant le départ : sans elle, il faut avancer les frais.",
+  "argent": "Euro. Carburant autour de 1,92 € l'essence et 2,05 € le gazole au 20 décembre 2026.",
+  "dangers": [
+   "Rues étroites, tunnels et parkings souterrains trop bas"
+  ],
+  "meilleure_periode": "Hors Grand Prix automobile et grands salons : les abords sont saturés.",
+  "bon_a_savoir": [
+   "Alcool : 0,5 g/l au plus"
+  ],
+  "arnaques_pieges": [
+   "Suivre un GPS de voiture jusqu'au centre : demi-tour difficile"
+  ],
+  "sources": [
+   {
+    "url": "https://www.diplomatie.gouv.fr/files/files/pdf/cav/Monaco%20-%20Minist%C3%A8re%20de%20l%27Europe%20et%20des%20Affaires%20%C3%A9trang%C3%A8res.pdf",
+    "titre": "Conseils aux voyageurs Monaco (ministère français des Affaires étrangères, fiche 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/monaco/fahrzeug/",
+    "titre": "Monaco en véhicule : limites, équipements, règles (ADAC, automobile club allemand, page lue en décembre 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.douane.gouv.fr/sites/default/files/2026-06/23/NI%20DGAL%20importation%20animaux%20cgnie%20MAJ%20Juin%202026.pdf",
+    "titre": "Entrée des animaux de compagnie en France et dans l'Union européenne (ministère de l'Agriculture, juin 2026)",
+    "langue": "fr"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "moyenne"
+ },
+ {
+  "id": "maroc",
+  "pays": "Maroc",
+  "nuit": "Beaucoup de campings et de parkings gardés (« gardiennage »), souvent peu chers : autour de 100 à 150 dirhams la nuit (environ 9 à 14 €) dans les campings cités par la presse en 2025. Pour dormir hors camping, la loi n'est pas claire : nous n'avons pas trouvé de texte national officiel de 2026. À Tafraout, des habitants et des associations ont demandé en 2025 aux autorités d'agir contre les camping-cars installés hors des campings. Le ministère français recommande de NE PAS dormir dans un endroit isolé, au bord d'une route ou sur une plage : vols avec effraction et agressions signalés. Choisissez un camping ou un parking gardé.",
+  "camper_stationner": "Se garer en ville : oui, souvent avec un gardien à qui l'on donne quelques dirhams. S'installer pour plusieurs jours sur un terrain public ou une plage : mal vu, et vous pouvez être prié de partir.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "40 (jusqu'à 60 selon les panneaux)",
+    "route": "100 ; 70 si le véhicule fait plus de 2,20 m de large, d'après l'automobile club allemand",
+    "voie_rapide": "",
+    "autoroute": "120 ; 70 si plus de 2,20 m de large, même source"
+   },
+   "plus_3t5": {
+    "ville": "40 (jusqu'à 60 selon les panneaux)",
+    "route": "70 si plus de 2,20 m de large ; sinon non vérifié",
+    "voie_rapide": "",
+    "autoroute": "70 si plus de 2,20 m de large ; sinon non vérifié"
+   }
+  },
+  "peages": "Il existe des autoroutes à péage ; nous n'avons pas pu vérifier les tarifs ni les classes pour un camping-car. Gardez des dirhams sur vous.",
+  "villes_zones": "Les vieilles villes (médinas) ne se visitent pas en camping-car : garez-vous à l'extérieur, sur un parking gardé.",
+  "obligatoire": [
+   "Passeport valable pour TOUT le séjour (le ministère ne délivre pas de laissez-passer sinon)",
+   "Assurance qui couvre le Maroc (carte verte) : certains contrats l'excluent ; sinon, une assurance temporaire s'achète à la frontière",
+   "Autocollant du pays (F) à l'arrière du véhicule",
+   "L'autorisation temporaire du véhicule, à garder avec les papiers"
+  ],
+  "hiver": "Pas d'obligation trouvée. Neige possible dans l'Atlas : demandez si les cols sont ouverts avant de monter. Nuits froides dans l'intérieur (jusqu'à −4 °C relevés à Marrakech).",
+  "gaz": "Partez avec vos bouteilles pleines et faites contrôler l'installation avant le départ. Nous n'avons pas trouvé de source sûre et récente sur les raccords des bouteilles marocaines (les avis de voyageurs se contredisent) : demandez conseil au magasin d'accessoires avant de partir. Ne laissez personne remplir une bouteille ordinaire dans la rue ou à une pompe : c'est dangereux.",
+  "electricite": "Prises compatibles avec les françaises. Au camping, demandez l'ampérage de la prise avant de brancher un appareil puissant.",
+  "eau_vidange": "Videz les toilettes et les eaux usées au camping ou sur une aire équipée seulement : les dégâts sur la nature sont le premier reproche des habitants. Pour boire, prenez de l'eau en bouteille ou un filtre adapté.",
+  "animaux": "Le plus important se prépare AVANT de partir. Pour rentrer en France, votre chien, chat ou furet doit avoir une puce, un vaccin contre la rage à jour et une prise de sang qui prouve que le vaccin a marché (« titrage antirabique », au moins 0,5 UI/ml), faite au moins 30 jours après le vaccin, dans un laboratoire agréé par l'Union européenne. Si elle est faite et notée dans le passeport avant de quitter l'Union européenne, il n'y a pas d'attente au retour, et elle reste valable tant que les rappels sont faits à temps. Si elle est faite sur place, il faut attendre 3 mois avant de rentrer. Ne laissez pas passer la date du rappel pendant le voyage : un rappel fait sur place oblige à demander un certificat sanitaire. Prenez rendez-vous chez le vétérinaire au moins 3 mois avant le départ. Attention aussi aux meutes de chiens errants, y compris en ville, et à la rage : ne laissez pas votre animal courir libre.",
+  "papiers": "Passeport, permis français (valable un an de séjour), carte grise à votre nom ou autorisation du propriétaire, assurance. Séjour : 90 jours au plus sans visa. VÉHICULE : il est inscrit sur votre passeport ou à la douane ; vous ne pouvez PAS repartir sans lui, même en cas de vol ou d'accident grave. Au retour, vérifiez que la douane a bien noté la sortie. Durée d'entrée du véhicule : 3 mois renouvelable une fois d'après le ministère français, 6 mois par année civile d'après d'autres sources : demandez à la douane à l'arrivée. Les drones sont interdits, saisis à la frontière avec amende.",
+  "sante_urgences": "Police 19 (en ville), gendarmerie 177 (hors ville), pompiers 15, urgences médicales 141. Les hôpitaux et cliniques peuvent demander le paiement complet avant la sortie. La carte européenne ne vaut rien ici : prenez une assurance avec rapatriement AVANT de partir. Vaccin contre la rage à discuter avec un médecin.",
+  "argent": "Dirham marocain. Carburant au 20 décembre 2026 : gazole environ 15,55 dirhams, essence 14,35. Il est facile à trouver en ville, plus rare dans les campagnes : faites le plein avant de partir vers le sud. Carburant en jerrican à déclarer en douane à l'entrée.",
+  "dangers": [
+   "Ne pas rouler la nuit : piétons, animaux, charrettes et véhicules sans lumières",
+   "Rif (nord) : pas de petites routes la nuit, ne vous arrêtez pas quand on vous fait signe",
+   "Jets de pierres depuis des ponts signalés sur certains axes",
+   "Longue descente avant Agadir sur l'autoroute de Marrakech : freins et vitesse",
+   "Tremblements de terre (Haut Atlas)",
+   "Sahara occidental : voir la fiche Mauritanie"
+  ],
+  "meilleure_periode": "Octobre à avril (19 °C de moyenne en avril à Agadir, 17 °C à Marrakech ; 14 °C et 10 °C en janvier). Évitez Marrakech et l'intérieur l'été (pointes au-dessus de 45 °C).",
+  "bon_a_savoir": [
+   "Alcool au volant : zéro",
+   "Rond-point : priorité à droite, sauf panneau",
+   "Bordure rouge et blanche : interdit de se garer",
+   "Sur une route étroite, si vous êtes large ou long, ralentissez et serrez à droite pour laisser passer",
+   "Barrages de police fréquents : ralentissez, arrêtez-vous au signe, restez aimable",
+   "Constat d'accident : il s'achète dans les bureaux de tabac ; ne signez rien que vous ne comprenez pas"
+  ],
+  "arnaques_pieges": [
+   "Laisser le véhicule au Maroc et rentrer en avion : vous seriez accusé de l'avoir vendu",
+   "Rapporter en France un colis pour quelqu'un rencontré sur place : refusez toujours",
+   "Bombe lacrymogène et armes blanches : interdites, même pour se défendre"
+  ],
+  "sources": [
+   {
+    "url": "https://www.diplomatie.gouv.fr/files/files/pdf/cav/Maroc%20-%20Minist%C3%A8re%20de%20l%27Europe%20et%20des%20Affaires%20%C3%A9trang%C3%A8res.pdf",
+    "titre": "Conseils aux voyageurs Maroc (ministère français des Affaires étrangères, 18 novembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/marokko/fahrzeug/",
+    "titre": "Maroc en véhicule : limites, équipements, règles (ADAC, automobile club allemand, page lue en décembre 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://fr.le360.ma/economie/tourisme-le-camping-une-niche-qui-peine-a-se-structurer_RLCGQLM3RVD3PALX5NTKPCXPZA/",
+    "titre": "Campings au Maroc : prix et fréquentation (13 août 2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.bladi.net/maroc-abus-touristes-caravanes-camping-cars-denonces,112786.html",
+    "titre": "Tafraout : habitants excédés par le camping sauvage (26 janvier 2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.bladi.net/mre-procuration-suffit-entrer-voiture-maroc,121323.html",
+    "titre": "Voiture au Maroc : règles de la douane et procuration (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.demarchesmaroc.com/admission-temporaire-voiture/",
+    "titre": "Durée d'entrée d'un véhicule : 6 mois par année civile (source non officielle)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.douane.gouv.fr/sites/default/files/2026-06/23/NI%20DGAL%20importation%20animaux%20cgnie%20MAJ%20Juin%202026.pdf",
+    "titre": "Entrée des animaux de compagnie en France et dans l'Union européenne (ministère de l'Agriculture, juin 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/les-differents-adaptateurs-gaz-electricite-par-pays-europeens",
+    "titre": "Adaptateurs gaz et électricité par pays européen (27 février 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://fr.netferry.com/blog/comment-prendre-le-ferry-en-camping-car-ou-a-moto",
+    "titre": "Prendre le ferry en camping-car (conditions vérifiées le 25 novembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "moyenne"
+ },
+ {
+  "id": "tunisie",
+  "pays": "Tunisie",
+  "nuit": "Attention, règle stricte : le camping sauvage est puni et peut mener à l'expulsion du pays, d'après le ministère français. Dormez dans un camping, sur le parking d'un hôtel avec son accord ou sur un parking gardé. Si la garde nationale vous demande de partir, partez.",
+  "camper_stationner": "Se garer la journée : oui. S'installer pour la nuit hors d'un lieu autorisé : considéré comme du camping sauvage.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "50 (source non officielle)",
+    "route": "90 (70 à Djerba)",
+    "voie_rapide": "",
+    "autoroute": "110"
+   },
+   "plus_3t5": {
+    "ville": "50 (source non officielle)",
+    "route": "90 (70 à Djerba)",
+    "voie_rapide": "",
+    "autoroute": "110"
+   }
+  },
+  "peages": "Autoroutes à péage aux barrières, en dinars.",
+  "villes_zones": "Médinas à pied. Limite de 30 km/h près des écoles, d'après une association de sécurité routière.",
+  "obligatoire": [
+   "Passeport valable encore au moins 3 mois après l'entrée (la carte d'identité n'est plus acceptée depuis 2025)",
+   "Permis de circulation du véhicule, délivré à l'entrée pour 3 mois, à garder : on vous le demande à la sortie",
+   "Assurance qui couvre la Tunisie (vérifiez la carte verte), valable 3 mois ; sinon, assurance à prendre sur place"
+  ],
+  "hiver": "Doux sur la côte (11 °C de moyenne en janvier à Tunis). Pas d'obligation trouvée.",
+  "gaz": "Nous n'avons pas vérifié les raccords locaux : partez avec vos bouteilles pleines. GPL : embout « coupelle ».",
+  "electricite": "Nous n'avons pas vérifié le type de prise dans les campings : emportez un adaptateur universel.",
+  "eau_vidange": "Au camping seulement. Buvez de l'eau en bouteille.",
+  "animaux": "Le plus important se prépare AVANT de partir. Pour rentrer en France, votre chien, chat ou furet doit avoir une puce, un vaccin contre la rage à jour et une prise de sang qui prouve que le vaccin a marché (« titrage antirabique », au moins 0,5 UI/ml), faite au moins 30 jours après le vaccin, dans un laboratoire agréé par l'Union européenne. Si elle est faite et notée dans le passeport avant de quitter l'Union européenne, il n'y a pas d'attente au retour, et elle reste valable tant que les rappels sont faits à temps. Si elle est faite sur place, il faut attendre 3 mois avant de rentrer. Ne laissez pas passer la date du rappel pendant le voyage : un rappel fait sur place oblige à demander un certificat sanitaire. Prenez rendez-vous chez le vétérinaire au moins 3 mois avant le départ. La rage augmente dans le pays, évitez les chiens errants.",
+  "papiers": "Passeport, pas de visa jusqu'à 3 mois, permis français, carte grise, assurance. Vous ne pouvez pas vendre le véhicule. S'il est détruit dans un accident, il doit être remorqué à la douane, qui annule le tampon : sans ce papier, vous risquez d'être bloqué à la sortie. Pas de sortie d'argent liquide au-delà de l'équivalent de 5 000 dinars sans l'avoir déclaré à l'entrée.",
+  "sante_urgences": "Police 197, pompiers et protection civile 198, SAMU 190. La carte européenne ne vaut rien ici : assurance avec rapatriement indispensable.",
+  "argent": "Dinar tunisien. Bureaux de change nombreux, distributeurs dans les villes, carte acceptée surtout dans les hôtels. Gazole environ 0,66 € le litre, essence 0,75 € au 20 décembre 2026.",
+  "dangers": [
+   "Zones INTERDITES par le ministère : tout le sud proche de la Libye et de l'Algérie, et les montagnes de l'ouest (Chambi, Semema, Mghila, Selloum, Orbata)",
+   "Sud, au-delà d'une ligne Rjim Maatoug – Ben Guerdane : à éviter",
+   "Ne roulez pas la nuit",
+   "Ne vous garez pas dans un lieu désert (plage, parc) la nuit"
+  ],
+  "meilleure_periode": "Mars à mai et octobre-novembre (16 °C de moyenne en avril, 21 °C en octobre à Tunis).",
+  "bon_a_savoir": [
+   "Traversées depuis Marseille et Gênes : réservez longtemps à l'avance pour l'été, contrôle du passeport au port de départ",
+   "Au moment de réserver, déclarez la longueur et la hauteur exactes, porte-vélos, attelage, coffre et antenne compris : le véhicule peut être mesuré au port et la différence facturée. Pendant la traversée : gaz fermé aux bouteilles, frigo au gaz éteint, garage fermé (prévoyez cabine ou fauteuil). Bouteilles de gaz : 3 au maximum, 47 kg en tout. Un véhicule qui roule au GPL doit être déclaré."
+  ],
+  "arnaques_pieges": [
+   "Stupéfiants : prison ferme, même pour quelques grammes : vérifiez ce qu'on vous confie",
+   "Laisser expirer le permis de circulation du véhicule : passage obligé à la douane"
+  ],
+  "sources": [
+   {
+    "url": "https://www.diplomatie.gouv.fr/files/files/pdf/cav/Tunisie%20-%20Minist%C3%A8re%20de%20l%27Europe%20et%20des%20Affaires%20%C3%A9trang%C3%A8res.pdf",
+    "titre": "Conseils aux voyageurs Tunisie (ministère français des Affaires étrangères, 13 mars 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://ulysse.com/news/tunisie-passeport-3-mois-validite-ete-2026",
+    "titre": "Tunisie : passeport valable 3 mois après l'entrée (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.visa-algerie.com/?p=28672",
+    "titre": "Vitesse en Tunisie (site d'information, non officiel)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://fr.allafrica.com/stories/202603060249.html",
+    "titre": "Traversées Marseille et Gênes 2026 (mars 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/tunesien/fahrzeug/",
+    "titre": "Tunisie en véhicule : limites, équipements, règles (ADAC, automobile club allemand, page lue en décembre 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.douane.gouv.fr/sites/default/files/2026-06/23/NI%20DGAL%20importation%20animaux%20cgnie%20MAJ%20Juin%202026.pdf",
+    "titre": "Entrée des animaux de compagnie en France et dans l'Union européenne (ministère de l'Agriculture, juin 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://fr.netferry.com/blog/comment-prendre-le-ferry-en-camping-car-ou-a-moto",
+    "titre": "Prendre le ferry en camping-car (conditions vérifiées le 25 novembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mylpg.eu/adapters/",
+    "titre": "Embouts de remplissage GPL par pays",
+    "langue": "en"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "moyenne"
+ },
+ {
+  "id": "algerie",
+  "pays": "Algérie",
+  "nuit": "Nous n'avons trouvé AUCUN texte officiel sur la nuit en camping-car en Algérie. Peu de voyageurs étrangers s'y rendent ainsi. Dormez dans un camping, un hôtel avec parking gardé, ou chez des hôtes, et prévenez la police ou la gendarmerie locale. Dans le Sahara, un guide ou une escorte est obligatoire.",
+  "camper_stationner": "Pas de règle trouvée : appliquez la prudence, ne sortez rien, ne restez pas isolé.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "non vérifié",
+    "route": "non vérifié",
+    "voie_rapide": "non vérifié",
+    "autoroute": "non vérifié"
+   },
+   "plus_3t5": {
+    "ville": "non vérifié",
+    "route": "non vérifié",
+    "voie_rapide": "non vérifié",
+    "autoroute": "non vérifié"
+   }
+  },
+  "peages": "Rien de vérifié sur les péages.",
+  "villes_zones": "Nous n'avons pas trouvé de règle vérifiée. Entrez dans les grandes villes de jour seulement.",
+  "obligatoire": [
+   "Visa OBLIGATOIRE, à demander au consulat avant de partir",
+   "Assurance auto à acheter à la douane du port, plus un titre de passage en douane (TPD) valable 90 jours pour le véhicule",
+   "Drones, jumelles et GPS : soumis à une autorisation très stricte. Laissez drone et jumelles en France, et demandez au consulat pour le GPS du véhicule"
+  ],
+  "hiver": "Pas d'obligation trouvée. Au Sahara, prévoyez l'eau, la nourriture et une protection contre le soleil en toute saison.",
+  "gaz": "Nous n'avons pas vérifié les raccords locaux : partez avec vos bouteilles pleines. GPL : embout « coupelle ».",
+  "electricite": "Prises européennes en 220 V.",
+  "eau_vidange": "Rien de vérifié : emportez de l'eau et videz dans un lieu privé avec accord.",
+  "animaux": "Le plus important se prépare AVANT de partir. Pour rentrer en France, votre chien, chat ou furet doit avoir une puce, un vaccin contre la rage à jour et une prise de sang qui prouve que le vaccin a marché (« titrage antirabique », au moins 0,5 UI/ml), faite au moins 30 jours après le vaccin, dans un laboratoire agréé par l'Union européenne. Si elle est faite et notée dans le passeport avant de quitter l'Union européenne, il n'y a pas d'attente au retour, et elle reste valable tant que les rappels sont faits à temps. Si elle est faite sur place, il faut attendre 3 mois avant de rentrer. Ne laissez pas passer la date du rappel pendant le voyage : un rappel fait sur place oblige à demander un certificat sanitaire. Prenez rendez-vous chez le vétérinaire au moins 3 mois avant le départ. Des règles sanitaires supplémentaires existent pour l'entrée : demandez à la compagnie et au consulat.",
+  "papiers": "Passeport et visa, permis français (90 jours), carte grise, TPD du véhicule. Pour le grand Sud, un visa peut être donné à l'arrivée si vous voyagez en groupe avec une agence agréée (30 jours au plus). Frontière avec le Maroc fermée depuis 1994 ; toutes les zones de frontière sont interdites. Déclarez toute somme d'au moins 1 000 € en entrant et en sortant.",
+  "sante_urgences": "Appelez les numéros donnés par votre hôtel ou l'ambassade : nous n'avons pas de numéro unique vérifié. Assurance avec rapatriement indispensable.",
+  "argent": "Dinar algérien, retraits difficiles. Changez vos euros officiellement et gardez les reçus, demandés à la sortie. Les dinars ne peuvent pas être sortis du pays par un visiteur.",
+  "dangers": [
+   "Toutes les frontières et le Sahara sans guide : INTERDITS par le ministère français",
+   "Plusieurs régions du nord (Aïn Defla, Batna, Aurès, Sétif) déconseillées",
+   "Ne photographiez ni bâtiments officiels ni militaires",
+   "Routes de montagne et routes secondaires : risque de vols ; restez sur les grands axes, de jour",
+   "Tremblements de terre",
+   "Peu d'aires de repos et de postes de secours sur les autoroutes"
+  ],
+  "meilleure_periode": "Printemps et automne dans le nord ; hiver pour le Sahara, seulement avec une agence.",
+  "bon_a_savoir": [
+   "Nouveau code de la route depuis mai 2026, avec de fortes amendes (téléphone à la main, vitesse) : nous n'avons pas pu lire les limites de vitesse, suivez les panneaux",
+   "Filmer pour un blog peut être vu comme du journalisme : dites-le dans la demande de visa"
+  ],
+  "arnaques_pieges": [
+   "Entrer sans TPD ou le laisser expirer : le véhicule peut être bloqué",
+   "Changer de l'argent dans la rue : sans reçu officiel, problème à la douane"
+  ],
+  "sources": [
+   {
+    "url": "https://www.diplomatie.gouv.fr/files/files/pdf/cav/Alg%C3%A9rie%20-%20Minist%C3%A8re%20de%20l%27Europe%20et%20des%20Affaires%20%C3%A9trang%C3%A8res.pdf",
+    "titre": "Conseils aux voyageurs Algérie (ministère français des Affaires étrangères, 15 septembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tsa-algerie.com/algerie-prison-fortes-amendesle-nouveau-code-de-la-route-en-vigueur/",
+    "titre": "Nouveau code de la route algérien (20 mai 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.douane.gouv.fr/sites/default/files/2026-06/23/NI%20DGAL%20importation%20animaux%20cgnie%20MAJ%20Juin%202026.pdf",
+    "titre": "Entrée des animaux de compagnie en France et dans l'Union européenne (ministère de l'Agriculture, juin 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mylpg.eu/adapters/",
+    "titre": "Embouts de remplissage GPL par pays",
+    "langue": "en"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "faible"
+ },
+ {
+  "id": "mauritanie-sahara-occidental",
+  "pays": "Mauritanie et Sahara occidental",
+  "nuit": "Dormez dans un camping, une auberge ou un parking gardé, en ville. Au Sahara occidental, le ministère français demande de rester sur la route goudronnée de la côte et de demander l'accord de la gendarmerie pour s'en écarter. En Mauritanie, ne dormez jamais isolé hors des villes.",
+  "camper_stationner": "Pas de règle nationale trouvée. Le risque n'est pas l'amende, c'est l'insécurité et les mines.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "non vérifié",
+    "route": "non vérifié",
+    "voie_rapide": "non vérifié",
+    "autoroute": "non vérifié"
+   },
+   "plus_3t5": {
+    "ville": "non vérifié",
+    "route": "non vérifié",
+    "voie_rapide": "non vérifié",
+    "autoroute": "non vérifié"
+   }
+  },
+  "peages": "Rien de vérifié.",
+  "villes_zones": "Pas de zone à faibles émissions trouvée. Le ministère signale beaucoup d'accidents graves : animaux sur la route, conduite imprudente, sable sur le goudron.",
+  "obligatoire": [
+   "Visa mauritanien : demande en ligne AVANT (anrpts.gov.mr), puis visa à la frontière, 55 €, une entrée, 30 jours",
+   "Assurance obligatoire, à acheter à l'entrée : un voyageur a payé environ 1 260 ouguiyas pour 10 jours pour un camping-car (récit non daté)",
+   "Démarches de transit auprès de la douane marocaine, plusieurs mois avant",
+   "Deux véhicules, eau et carburant de réserve dès qu'on quitte le goudron"
+  ],
+  "hiver": "C'est la bonne saison : environ 18 °C de moyenne en janvier à Dakhla. Vents de sable possibles.",
+  "gaz": "Rien de vérifié sur place : arrivez avec des bouteilles pleines.",
+  "electricite": "Rien de vérifié : comptez sur votre propre autonomie (batterie et panneaux solaires, très efficaces ici : le soleil de janvier à Dakhla donne 2 fois et demie plus qu'à Marseille).",
+  "eau_vidange": "Faites le plein d'eau avant la frontière. Videz seulement au camping.",
+  "animaux": "Le plus important se prépare AVANT de partir. Pour rentrer en France, votre chien, chat ou furet doit avoir une puce, un vaccin contre la rage à jour et une prise de sang qui prouve que le vaccin a marché (« titrage antirabique », au moins 0,5 UI/ml), faite au moins 30 jours après le vaccin, dans un laboratoire agréé par l'Union européenne. Si elle est faite et notée dans le passeport avant de quitter l'Union européenne, il n'y a pas d'attente au retour, et elle reste valable tant que les rappels sont faits à temps. Si elle est faite sur place, il faut attendre 3 mois avant de rentrer. Ne laissez pas passer la date du rappel pendant le voyage : un rappel fait sur place oblige à demander un certificat sanitaire. Prenez rendez-vous chez le vétérinaire au moins 3 mois avant le départ.",
+  "papiers": "Passeport valable, visa, permis, carte grise. Le véhicule est inscrit sur le passeport : il faut le présenter à la sortie, ou le papier officiel qui prouve ce qu'il est devenu. En cas d'accident avec blessé, garde à vue possible. Il n'y a pas de constat à l'amiable : ne déplacez pas les véhicules, attendez la police.",
+  "sante_urgences": "Police 17, pompiers 18, gendarmerie 119, SAMU 101. Assurance avec hospitalisation et rapatriement indispensable. Vaccin contre la fièvre jaune fortement recommandé, traitement contre le paludisme à voir avec un médecin.",
+  "argent": "Ouguiya mauritanienne. Prévoyez des espèces ; les chèques sont refusés et les distributeurs sont dans certaines banques seulement.",
+  "dangers": [
+   "Route de frontière (« no man's land ») : la piste entre les deux postes est MINÉE de chaque côté. Restez sur la trace, ne descendez pas, passez de jour (poste ouvert de 8 h à 18 h)",
+   "Zones interdites par le ministère : près du Mali, nord de Zouérate, est du pays ; le reste de la frontière déconseillé",
+   "Ne roulez jamais la nuit",
+   "Alcool totalement interdit, jusqu'à la prison ; porc interdit",
+   "Fièvre hémorragique signalée : ne touchez pas les animaux, même morts"
+  ],
+  "meilleure_periode": "Novembre à février.",
+  "bon_a_savoir": [
+   "Le passage peut être bloqué plusieurs heures ou jours par des manifestations : gardez eau, nourriture et carburant",
+   "Les autorités peuvent imposer une escorte payante si vous transportez du matériel"
+  ],
+  "arnaques_pieges": [
+   "« Aide » payante aux postes : les démarches officielles se font aux guichets",
+   "S'écarter de la piste « pour gagner du temps » : mines"
+  ],
+  "sources": [
+   {
+    "url": "https://www.diplomatie.gouv.fr/files/files/pdf/cav/Mauritanie%20-%20Minist%C3%A8re%20de%20l%27Europe%20et%20des%20Affaires%20%C3%A9trang%C3%A8res.pdf",
+    "titre": "Conseils aux voyageurs Mauritanie (ministère français des Affaires étrangères, 9 novembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/files/files/pdf/cav/Maroc%20-%20Minist%C3%A8re%20de%20l%27Europe%20et%20des%20Affaires%20%C3%A9trang%C3%A8res.pdf",
+    "titre": "Conseils aux voyageurs Maroc et Sahara occidental (ministère français des Affaires étrangères, 18 novembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://awaywiththesteiners.com/morocco-mauritania-border-crossing/",
+    "titre": "Passer la frontière en camping-car (récit de voyageurs, prix à vérifier)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.douane.gouv.fr/sites/default/files/2026-06/23/NI%20DGAL%20importation%20animaux%20cgnie%20MAJ%20Juin%202026.pdf",
+    "titre": "Entrée des animaux de compagnie en France et dans l'Union européenne (ministère de l'Agriculture, juin 2026)",
+    "langue": "fr"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "moyenne"
+ },
+ {
+  "id": "corse",
+  "pays": "Corse",
+  "nuit": "Dormir en camping-car hors d'un camping ou d'une aire prévue est interdit la nuit, de 22 h à 6 h : amende de 135 € à 1 500 €. C'est la règle annoncée par les autorités à l'été 2023 ; nous n'avons pas trouvé d'arrêté plus récent, mais rien n'indique un assouplissement. De nombreuses communes ajoutent leur propre arrêté, et les terrains du Conservatoire du littoral (68 sites) sont surveillés par des gardes. En été, réservez votre camping à l'avance.",
+  "camper_stationner": "Même différence que sur le continent : garé sans rien sortir, vous stationnez ; store, table ou cales, vous campez. En Corse, la nuit hors des lieux prévus est traitée comme du camping sauvage.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "50",
+    "route": "80 (suivez les panneaux)",
+    "voie_rapide": "110 (rare)",
+    "autoroute": "pas d'autoroute en Corse"
+   },
+   "plus_3t5": {
+    "ville": "50",
+    "route": "80",
+    "voie_rapide": "100 (rare)",
+    "autoroute": "pas d'autoroute en Corse"
+   }
+  },
+  "peages": "Aucun péage, aucune autoroute.",
+  "villes_zones": "Centres anciens étroits : garez-vous à l'entrée. Des voyageurs signalent que le centre de Corte est interdit aux camping-cars (source non officielle).",
+  "obligatoire": [
+   "Les mêmes équipements que sur le continent : gilet, triangle, autocollants angles morts au-dessus de 3,5 t"
+  ],
+  "hiver": "La loi montagne s'applique aussi en Corse dans les communes désignées, du 1er novembre au 31 mars : pneus hiver ou chaînes. Il peut faire froid en altitude alors qu'il fait doux sur la côte.",
+  "gaz": "Mêmes bouteilles que sur le continent, mais moins de points de vente en montagne : partez avec une bouteille pleine. Rappel ferry : 3 bouteilles au plus, 47 kg en tout, robinets fermés.",
+  "electricite": "Comme sur le continent.",
+  "eau_vidange": "Peu d'aires de services : videz et faites le plein d'eau au camping. L'eau est précieuse en été. Rejeter ailleurs est puni comme sur le continent.",
+  "animaux": "Déclarez l'animal à la réservation, même si le billet est gratuit. Selon les compagnies : à bord en laisse et muselé, ou au chenil à réserver ; deux compagnies sur trois interdisent de le laisser dans le véhicule, La Méridionale l'autorise. Comptez à partir de 19 € par traversée pour un chien chez Corsica Ferries. Emportez muselière, laisse courte, eau, et le passeport ou carnet avec le vaccin contre la rage à jour (indispensable si vous passez par l'Italie).",
+  "papiers": "Carte d'identité ou passeport pour le bateau. Si vous passez par l'Italie : passeport européen pour l'animal.",
+  "sante_urgences": "112, 15, 17, 18, 114 comme en France. En montagne et l'été, les secours peuvent être longs : gardez eau et téléphone chargé.",
+  "argent": "Euro. Ferry : à partir de 96 € l'aller simple annoncé pour un camping-car (tarif d'appel, très variable selon la date et la longueur).",
+  "dangers": [
+   "Routes de montagne étroites, balcons et rochers en surplomb : roulez doucement, laissez passer, évitez les heures de pointe. Nous n'avons pas trouvé de liste officielle des routes interdites aux camping-cars : suivez les panneaux de largeur et de longueur",
+   "Incendies de forêt l'été : aucun feu, aucun barbecue près de la végétation",
+   "Crues soudaines des rivières : ne vous garez pas dans un lit de rivière, même sec",
+   "Animaux en liberté sur la route"
+  ],
+  "meilleure_periode": "Mai, juin et septembre : doux (Ajaccio : 14 °C de moyenne en avril, 18 °C en octobre), mer agréable en septembre, moins de monde. Évitez juillet-août si vous n'aimez pas réserver.",
+  "bon_a_savoir": [
+   "Lignes les plus prises en camping-car : Nice–Ajaccio, Livourne–Bastia et Savone–Bastia (ces deux-là depuis l'Italie) ; il existe aussi des départs de Marseille et de Toulon",
+   "Au moment de réserver, déclarez la longueur et la hauteur exactes, porte-vélos, attelage, coffre et antenne compris : le véhicule peut être mesuré au port et la différence facturée. Pendant la traversée : gaz fermé aux bouteilles, frigo au gaz éteint, garage fermé (prévoyez cabine ou fauteuil). Bouteilles de gaz : 3 au maximum, 47 kg en tout. Un véhicule qui roule au GPL doit être déclaré.",
+   "Certaines compagnies demandent un justificatif que le véhicule est bien un camping-car (carte grise)",
+   "Au-delà de 5 m de long et 1,90 m de haut, on passe au tarif camping-car chez une des compagnies : la hauteur du coffre de toit change le prix",
+   "Présentez-vous tôt : 90 minutes à 2 heures avant selon le port et la compagnie"
+  ],
+  "arnaques_pieges": [
+   "Tarif « voiture » choisi à la réservation avec un camping-car : différence à payer au port, ou refus s'il n'y a plus de place",
+   "Parkings de plage ouverts le jour et interdits la nuit"
+  ],
+  "sources": [
+   {
+    "url": "https://www.corsenetinfos.corsica/La-Corse-lutte-contre-les-dangers-du-camping-sauvage_a72485.html",
+    "titre": "La Corse contre le camping sauvage : horaires et amendes (18 juillet 2023)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.senat.fr/questions/base/2025/qSEQ250504932.html",
+    "titre": "Pouvoirs des maires (réponse au Sénat, 17 juillet 2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A14389",
+    "titre": "Loi montagne : départements concernés (service public, 20 octobre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://fr.netferry.com/blog/comment-prendre-le-ferry-en-camping-car-ou-a-moto",
+    "titre": "Prendre le ferry en camping-car (conditions vérifiées le 25 novembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.lameridionale.fr/sites/default/files/media/document/2026-06/260611_Meridionale-grille_tarifaire-Corse.pdf",
+    "titre": "Tarifs Corse, justificatif camping-car (La Méridionale, juin 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://fr.netferry.com/blog/comment-voyager-en-ferry-avec-son-chien-ou-son-chat-regles-des-compagnies-cabines-et-papiers",
+    "titre": "Prendre le ferry avec un chien ou un chat : règles par compagnie",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/frankreich/fahrzeug/",
+    "titre": "France en véhicule : limites, équipements, règles (ADAC, automobile club allemand, page lue en décembre 2026)",
+    "langue": "de"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "moyenne"
+ },
+ {
+  "id": "sardaigne",
+  "pays": "Sardaigne (Italie)",
+  "nuit": "Plus sévère que le reste de l'Italie. Une loi de la région interdit de camper, camping-car compris, hors des campings, des aires équipées et des emplacements prévus (stations-service, fermes d'accueil équipées). Aires de repos équipées : 48 heures de suite au plus. Amende : 100 à 250 €, doublée en cas de récidive ; les communes ajoutent les leurs : 50 amendes de 300 € à Baunei en deux mois en 2025, 500 € annoncés sur une plage d'Alghero en 2026. Les gardes passent le soir et tôt le matin.",
+  "camper_stationner": "Se garer la journée sans rien sortir : permis là où aucun panneau ne l'interdit. Dormir ou sortir du matériel hors des lieux prévus : considéré comme du camping libre, interdit.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "50",
+    "route": "90",
+    "voie_rapide": "110 (90 sous la pluie)",
+    "autoroute": "pas d'autoroute à péage"
+   },
+   "plus_3t5": {
+    "ville": "50",
+    "route": "80",
+    "voie_rapide": "80",
+    "autoroute": ""
+   }
+  },
+  "peages": "Nous n'avons trouvé aucun péage sur l'île (en Italie, ils sont sur le continent et en Sicile).",
+  "villes_zones": "Centres historiques fermés par caméra (ZTL) dans les villes, comme partout en Italie : garez-vous dehors.",
+  "obligatoire": [
+   "Les mêmes équipements qu'en Italie : triangle, gilet, panneau 50 × 50 cm si quelque chose dépasse à l'arrière",
+   "Réservation pour certaines plages (Punta Molentis, par exemple) : regardez le site de la commune"
+  ],
+  "hiver": "Hiver doux sur la côte (12 °C de moyenne en janvier à Cagliari). Vérifiez avant de partir que le camping ou l'aire est ouvert hors saison.",
+  "gaz": "Les bouteilles de gaz changent de pays en pays : une bouteille française ne s'échange pas ici. Partez avec des bouteilles pleines, ou emportez un kit d'adaptateurs européens (environ 25 €, magasin d'accessoires) pour brancher une bouteille achetée sur place. Remplir une bouteille ordinaire à la pompe GPL est interdit et dangereux. Raccord italien (adaptateur « D1 »). Bouteilles pleines avant de prendre le bateau.",
+  "electricite": "Prise bleue au camping. Un adaptateur pour prise italienne est utile.",
+  "eau_vidange": "Dans les aires équipées et les campings. Des vidanges dans les égouts et la nature ont été dénoncées par la presse : c'est une des raisons des contrôles.",
+  "animaux": "Chien, chat, furet : puce électronique, passeport européen fait par le vétérinaire et vaccin contre la rage à jour. Après un tout premier vaccin (dès 12 semaines), il faut attendre 21 jours avant de voyager. Cinq animaux au maximum. Sur les ferries, réservez une cabine « animaux » ou une place au chenil : elles partent vite.",
+  "papiers": "Carte d'identité (l'île fait partie de l'Italie), permis, carte grise, assurance.",
+  "sante_urgences": "112 pour tout. Demandez la carte européenne d'assurance maladie (gratuite, sur votre compte ameli) 2 à 3 semaines avant le départ : sans elle, il faut avancer les frais.",
+  "argent": "Euro.",
+  "dangers": [
+   "Petites pistes vers les plages : allez voir à pied avant de vous engager, un demi-tour peut être impossible",
+   "Incendies l'été : aucun feu, et ne bloquez jamais une piste",
+   "Côte est (Baunei, Orosei, Ogliastra) : routes de montagne et contrôles fréquents"
+  ],
+  "meilleure_periode": "Avril à juin, septembre et octobre (15 °C de moyenne en avril, 21 °C en octobre à Cagliari).",
+  "bon_a_savoir": [
+   "Interdit de ramasser et d'emporter du sable, des galets et des coquillages : 500 à 3 000 € d'amende",
+   "Ferries depuis l'Italie (Gênes, Livourne, Piombino) et depuis la Corse : Bonifacio – Santa Teresa di Gallura, environ 1 heure, camping-cars acceptés, à réserver",
+   "Au moment de réserver, déclarez la longueur et la hauteur exactes, porte-vélos, attelage, coffre et antenne compris : le véhicule peut être mesuré au port et la différence facturée. Pendant la traversée : gaz fermé aux bouteilles, frigo au gaz éteint, garage fermé (prévoyez cabine ou fauteuil). Bouteilles de gaz : 3 au maximum, 47 kg en tout. Un véhicule qui roule au GPL doit être déclaré."
+  ],
+  "arnaques_pieges": [
+   "« Tout le monde dort là » n'est pas une autorisation : à Baunei, 50 amendes en deux mois sur des lieux connus",
+   "Ferry réservé au tarif voiture : différence à payer au port"
+  ],
+  "sources": [
+   {
+    "url": "https://web.unica.it/static/resources/cms/documents/LR16del2017.pdf",
+    "titre": "Loi régionale 16 du 28 juillet 2017, articles 21, 22 et amendes",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.unionesarda.it/3-minuti-con/camper-la-stagione-delle-multe-in-sardegna-lz9rs4dp",
+    "titre": "La saison des amendes en Sardaigne (L'Unione Sarda, 14 octobre 2025)",
+    "langue": "it"
+   },
+   {
+    "url": "https://openvan.camp/en/news/ban/la-sosta-di-un-camper-diventa-campeggio-la",
+    "titre": "Amendes récentes en Italie (2026)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/files/files/pdf/cav/Italie%20-%20Minist%C3%A8re%20de%20l%27Europe%20et%20des%20Affaires%20%C3%A9trang%C3%A8res.pdf",
+    "titre": "Conseils aux voyageurs Italie (ramassage du sable et des coquillages) (ministère français des Affaires étrangères, 15 septembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.traghettilines.it/it/sardegna/traghetti-bonifacio-santa-teresa.aspx",
+    "titre": "Ferry Bonifacio – Santa Teresa di Gallura",
+    "langue": "it"
+   },
+   {
+    "url": "https://fr.netferry.com/blog/comment-prendre-le-ferry-en-camping-car-ou-a-moto",
+    "titre": "Prendre le ferry en camping-car (conditions vérifiées le 25 novembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://fr.netferry.com/blog/comment-voyager-en-ferry-avec-son-chien-ou-son-chat-regles-des-compagnies-cabines-et-papiers",
+    "titre": "Prendre le ferry avec un chien ou un chat : règles par compagnie",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/italien/fahrzeug/",
+    "titre": "Italie en véhicule : limites, équipements, règles (ADAC, automobile club allemand, page lue en décembre 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/maut-vignette/italien/",
+    "titre": "Italie : péages, vignettes et zones (ADAC, page lue en décembre 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21374",
+    "titre": "Voyager à l'étranger avec son animal de compagnie (service public, vérifié le 28 avril 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/les-differents-adaptateurs-gaz-electricite-par-pays-europeens",
+    "titre": "Adaptateurs gaz et électricité par pays européen (27 février 2026)",
+    "langue": "fr"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "élevée"
+ },
+ {
+  "id": "sicile",
+  "pays": "Sicile (Italie)",
+  "nuit": "Règles italiennes : se garer sur ses roues sans rien sortir n'est pas camper, mais chaque commune décide, et beaucoup de stations balnéaires l'interdisent l'été. Nous n'avons pas trouvé de loi régionale comme en Sardaigne : regardez les panneaux et l'arrêté de la commune. Le plus simple : une aire équipée ou un camping ; vérifiez qu'ils sont ouverts, une aire de la côte est (Calatabiano) a fermé en janvier 2026.",
+  "camper_stationner": "Comme en Italie : roues au sol, rien dehors, rien qui coule = stationner ; un seul objet dehors = camper.",
+  "vitesse": {
+   "moins_3t5": {
+    "ville": "50",
+    "route": "90",
+    "voie_rapide": "110 (90 sous la pluie)",
+    "autoroute": "130 (110 sous la pluie)"
+   },
+   "plus_3t5": {
+    "ville": "50",
+    "route": "80",
+    "voie_rapide": "80",
+    "autoroute": "100"
+   }
+  },
+  "peages": "Payantes seulement : A20 Messine–Palerme et A18 Messine–Catane. Le passage du détroit de Messine pour un camping-car (jusqu'à 5 personnes, tarif de décembre 2026) : 62,20 € l'aller, 78,80 € l'aller-retour sous 3 jours, 106,70 € sous 90 jours, moins cher la nuit ; les plus longs véhicules paient plus. Le prix change chaque mois : regardez avant.",
+  "villes_zones": "Palerme : centre à accès limité, payant, contrôlé par caméra. Dans les autres villes historiques, cherchez le panneau « ZTL » avant d'entrer et garez-vous en périphérie.",
+  "obligatoire": [
+   "Mêmes équipements qu'en Italie"
+  ],
+  "hiver": "Des routes de montagne imposent pneus hiver ou chaînes, surtout autour de l'Etna et sur l'autoroute A19 à l'intérieur, du 15 novembre au 15 mars l'an dernier : les panneaux font foi.",
+  "gaz": "Les bouteilles de gaz changent de pays en pays : une bouteille française ne s'échange pas ici. Partez avec des bouteilles pleines, ou emportez un kit d'adaptateurs européens (environ 25 €, magasin d'accessoires) pour brancher une bouteille achetée sur place. Remplir une bouteille ordinaire à la pompe GPL est interdit et dangereux. Raccord italien (adaptateur « D1 »).",
+  "electricite": "Prise bleue au camping, adaptateur utile pour les prises italiennes.",
+  "eau_vidange": "Aires équipées et campings.",
+  "animaux": "Chien, chat, furet : puce électronique, passeport européen fait par le vétérinaire et vaccin contre la rage à jour. Après un tout premier vaccin (dès 12 semaines), il faut attendre 21 jours avant de voyager. Cinq animaux au maximum.",
+  "papiers": "Carte d'identité, permis, carte grise, assurance.",
+  "sante_urgences": "112 pour tout. Demandez la carte européenne d'assurance maladie (gratuite, sur votre compte ameli) 2 à 3 semaines avant le départ : sans elle, il faut avancer les frais.",
+  "argent": "Euro.",
+  "dangers": [
+   "L'Etna et le Stromboli ont des périodes de forte activité : ne vous approchez pas sans guide, suivez les consignes",
+   "Tremblements de terre : lisez les consignes du ministère avant de partir",
+   "Vols dans les véhicules : préférez un parking gardé et ne laissez rien de visible",
+   "Rues étroites des vieux villages : garez-vous à l'entrée"
+  ],
+  "meilleure_periode": "Mars à juin et octobre-novembre (15 °C de moyenne en avril, 20 °C en octobre à Palerme). Hiver doux sur la côte (10 °C).",
+  "bon_a_savoir": [
+   "Îles Égades (Favignana) : véhicules des non-résidents interdits du 15 juin au 30 septembre 2026, règle revue chaque année"
+  ],
+  "arnaques_pieges": [
+   "Passer une zone à accès limité pour « juste déposer » : l'amende arrive en France des mois plus tard",
+   "Coup du pneu crevé, comme dans le reste de l'Italie : ne vous arrêtez pas pour un inconnu"
+  ],
+  "sources": [
+   {
+    "url": "https://aci.gov.it/codice-della-strada/art-185/",
+    "titre": "Article 185 du code de la route italien (Automobile Club d'Italia)",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.carontetourist.it/en/strait-messina/rates-camper",
+    "titre": "Tarifs camping-car du détroit de Messine (décembre 2026)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.regione.sicilia.it/sites/default/files/2026-04/D.P.%20n.%2083%20del%2017.04.2026.pdf",
+    "titre": "Interdiction des véhicules à Favignana (Région Sicile, 17 avril 2026)",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.sicurauto.it/news/codice-della-strada/lista-completa-strade-con-obbligo-pneumatici-invernali-2026-2027/",
+    "titre": "Pneus hiver en Italie : routes concernées",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/maut-vignette/italien/",
+    "titre": "Italie : péages, vignettes et zones (ADAC, page lue en décembre 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/italien/fahrzeug/",
+    "titre": "Italie en véhicule : limites, équipements, règles (ADAC, automobile club allemand, page lue en décembre 2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/files/files/pdf/cav/Italie%20-%20Minist%C3%A8re%20de%20l%27Europe%20et%20des%20Affaires%20%C3%A9trang%C3%A8res.pdf",
+    "titre": "Conseils aux voyageurs Italie (ministère français des Affaires étrangères, 15 septembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21374",
+    "titre": "Voyager à l'étranger avec son animal de compagnie (service public, vérifié le 28 avril 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/les-differents-adaptateurs-gaz-electricite-par-pays-europeens",
+    "titre": "Adaptateurs gaz et électricité par pays européen (27 février 2026)",
+    "langue": "fr"
+   }
+  ],
+  "verifie_le": "2026-12-24",
+  "confiance": "moyenne"
+ }
+]

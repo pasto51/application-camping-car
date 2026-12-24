@@ -505,7 +505,7 @@
    "permis B78",
    "location camping-car boite manuelle"
   ],
-  "reponse": "Non, pas tant que le code 78 est sur votre permis. Il faut suivre une courte formation en auto-école pour le faire retirer, ou choisir un camping-car à boîte automatique.",
+  "reponse": "Non, pas tant que le code 78 est sur votre permis. Il faut suivre une formation de 7 heures en auto-école, sans nouvel examen, ou choisir un camping-car à boîte automatique.",
   "verifier": [
    {
     "quoi": "Le code sur le permis",
@@ -537,21 +537,28 @@
     "qui": "magasin"
    }
   ],
-  "chiffres": [],
+  "chiffres": [
+   "Formation de 7 heures ; depuis le 1er mars 2024, plus besoin d'attendre 3 mois après le permis (Service-Public.fr, 28/02/2024)"
+  ],
   "attention": "Rouler en boîte manuelle avec le code 78 est une infraction, et l'assurance peut refuser d'indemniser vos dégâts.",
-  "astuce": "",
+  "astuce": "Dès la fin de la formation, l'attestation et votre permis suffisent pour conduire une boîte manuelle : pas besoin d'attendre la nouvelle carte.",
   "voir": [
    "permis-b-35",
    "louer-camping-car"
   ],
   "sources": [
    {
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17176",
+    "titre": "Service-Public.fr — Formation boîte manuelle pour le permis boîte automatique (28/02/2024)",
+    "langue": "fr"
+   },
+   {
     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2827",
     "titre": "Service-Public.fr — Permis B, codes et restrictions (page vérifiée le 09/03/2026)",
     "langue": "fr"
    }
   ],
-  "confiance": "moyenne"
+  "confiance": "élevée"
  },
  {
   "id": "validite-permis",
@@ -1990,7 +1997,7 @@
     "nom": "Intégral",
     "pour": "Longs séjours, hiver",
     "plus": "Vue panoramique, volume, isolation souvent meilleure",
-    "moins": "Prix, pare-brise coûteux, poids",
+    "moins": "Prix, poids, moins de choix",
     "budget": "à partir de 70 000 € neuf (assureur, prix indicatif)",
     "qui": "magasin"
    }
@@ -3966,7 +3973,7 @@
     "nom": "Crédit affecté",
     "pour": "Achat chez un professionnel",
     "plus": "Vente annulée si le crédit est refusé, remboursement après livraison",
-    "moins": "200 à 75 000 € au plus dans ce cadre protégé",
+    "moins": "Jusqu'à 100 000 € dans ce cadre protégé, au-delà moins de protections",
     "budget": "",
     "qui": "magasin"
    },
@@ -3980,8 +3987,9 @@
    }
   ],
   "chiffres": [
+   "Depuis le 20 novembre 2026, le crédit à la consommation protège jusqu'à 100 000 € au lieu de 75 000 € (Service-Public.fr)",
    "Rétractation : 14 jours calendaires (Service-Public.fr, 25/06/2025 et 12/06/2026)",
-   "Depuis le 20 novembre 2026, la location avec option d'achat est mieux encadrée : TAEG réel et comparaison avec le prix du véhicule"
+   "Location avec option d'achat : le TAEG doit être affiché depuis le 20 novembre 2026 et ne peut dépasser 10,99 % au 4e trimestre 2026 (La finance pour tous, 20/11/2026)"
   ],
   "attention": "En location avec option d'achat, vous n'avez pas le droit de vendre ni de transformer le véhicule sans l'accord du loueur : ni panneau solaire percé dans le toit, ni attelage.",
   "astuce": "",
@@ -3991,6 +3999,16 @@
    "gage-opposition"
   ],
   "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N96",
+    "titre": "Service-Public.fr — Réforme du crédit à la consommation depuis le 20 novembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.lafinancepourtous.com/2026/11/20/credit-a-la-consommation-la-reforme-en-10-questions-reponses/",
+    "titre": "La finance pour tous — La réforme en 10 questions (20/11/2026)",
+    "langue": "fr"
+   },
    {
     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2434",
     "titre": "Service-Public.fr — Crédit affecté (page vérifiée le 25/06/2025)",
@@ -4381,7 +4399,7 @@
    {
     "quoi": "Le temps à y passer",
     "comment": "Comptez ménage, état des lieux, mise en main, entretien.",
-    "si": "Une mise en main sérieuse prend au moins une heure."
+    "si": "Prévoyez du temps à chaque départ et à chaque retour."
    }
   ],
   "etapes": [
@@ -5075,7 +5093,7 @@
   "chiffres": [
    "Seuils 2026 pour les voitures : 108 g de CO2 par km et 1 500 kg, plafond commun de 80 000 € (Service-Public.fr, 21/02 et 01/03/2026)"
   ],
-  "attention": "Transformer un VP en VASP après l'achat ne rend pas le malus déjà payé.",
+  "attention": "Le vendeur dit « pas de malus » ? Faites écrire le genre exact (VASP ou VP) sur le bon de commande.",
   "astuce": "",
   "voir": [
    "choisir-type",
@@ -5143,9 +5161,15 @@
   "astuce": "",
   "voir": [
    "malus-camping-car",
-   "arnaque-achat"
+   "arnaque-achat",
+   "belgique-vignette"
   ],
   "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/reglementation/belgique-fini-la-gratuite-pour-circuler-bientot-une-vignette-obligatoire-pour-les-camping-cars/",
+    "titre": "Camping-car.com — Belgique : vignette obligatoire (22/12/2026)",
+    "langue": "fr"
+   },
    {
     "url": "https://bofip.impots.gouv.fr/bofip/6038-PGP.html",
     "titre": "BOFiP — Taxe sur les résidences mobiles terrestres (abrogée)",
@@ -5846,7 +5870,7 @@
    {
     "quoi": "Le conducteur",
     "comment": "Âge et années de permis demandés ?",
-    "si": "Souvent 23 ans et 3 ans de permis chez les plateformes."
+    "si": "Exemple d'une grande plateforme : 23 ans et 3 ans de permis au moins."
    },
    {
     "quoi": "La franchise et la caution",
@@ -5901,7 +5925,7 @@
   "chiffres": [
    "Le loueur doit inclure la responsabilité civile ; les dégâts au véhicule et le vol sont en option (Service-Public.fr, 18/09/2025)"
   ],
-  "attention": "Une hauteur de 2,80 m à 3,20 m ne passe pas sous beaucoup de parkings : c'est l'accident le plus courant en location.",
+  "attention": "Un camping-car ne passe pas sous beaucoup de parkings, ponts et barrières : lisez la hauteur du véhicule avant chaque passage.",
   "astuce": "Restez la première nuit à moins d'une heure du loueur : une question se règle en dix minutes.",
   "voir": [
    "choisir-type",
@@ -5915,8 +5939,8 @@
     "langue": "fr"
    },
    {
-    "url": "https://www.wikicampers.fr/blog/achat-camping-car-controles-a-effectuer/",
-    "titre": "Wikicampers — conseils aux camping-caristes (2022)",
+    "url": "https://www.wikicampers.fr/blog/permis-conduire-camping-car",
+    "titre": "Wikicampers — Permis et âge pour louer un camping-car",
     "langue": "fr"
    }
   ],
@@ -6150,8 +6174,8 @@
   ],
   "sources": [
    {
-    "url": "https://www.laposte.fr/reexpedition-courrier-colis",
-    "titre": "La Poste — Réexpédition du courrier (tarifs lus en extrait de recherche, page non ouverte)",
+    "url": "https://www.laposte.fr/demenager/tarifs-transfert-courrier",
+    "titre": "La Poste — Tarifs du transfert de courrier (lus en extrait de recherche, page non ouverte)",
     "langue": "fr"
    },
    {
@@ -6259,7 +6283,7 @@
   "etapes": [
    "Mettez à jour carte Vitale et mutuelle avant le départ.",
    "Gardez votre médecin traitant et utilisez la téléconsultation.",
-   "Loin de chez vous, dites que vous êtes « hors de votre résidence habituelle » pour être bien remboursé.",
+   "Loin de chez vous, demandez au médecin de cocher « Hors résidence » : vous êtes remboursé normalement.",
    "Notez groupe sanguin, allergies et traitements sur une fiche à bord."
   ],
   "solutions": [
@@ -6297,6 +6321,11 @@
     "langue": "fr"
    },
    {
+    "url": "https://www.ameli.fr/assure/remboursements/etre-bien-rembourse/medecin-traitant-parcours-soins-coordonnes",
+    "titre": "Ameli — Médecin traitant et parcours de soins (lu en extrait de recherche)",
+    "langue": "fr"
+   },
+   {
     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17317",
     "titre": "Service-Public.fr — Domiciliation des personnes sans domicile stable (page vérifiée le 10/10/2024)",
     "langue": "fr"
@@ -6323,7 +6352,7 @@
    {
     "quoi": "La carte européenne",
     "comment": "Regardez la date : elle est limitée dans le temps.",
-    "si": "Une carte par personne, enfants compris. À demander 3 semaines avant."
+    "si": "Une carte par personne, valable 2 ans au plus. À demander au moins 20 jours avant."
    },
    {
     "quoi": "Le rapatriement",
@@ -6375,6 +6404,11 @@
     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F213",
     "titre": "Service-Public.fr — Remboursement des soins à l'étranger (page vérifiée le 07/08/2026)",
     "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34441",
+    "titre": "Service-Public.fr — Carte européenne d'assurance maladie (page vérifiée le 22/10/2026)",
+    "langue": "fr"
    }
   ],
   "confiance": "élevée"
@@ -6407,7 +6441,7 @@
    },
    {
     "quoi": "Votre temps",
-    "comment": "Pouvez-vous assurer deux à trois heures de travail par jour ?",
+    "comment": "Pouvez-vous assurer un vrai temps de travail chaque jour ?",
     "si": "Sinon, école à chaque étape."
    }
   ],
@@ -6437,7 +6471,7 @@
    }
   ],
   "chiffres": [
-   "Autorisation valable un an, à redemander (Service-Public.fr, 30/01/2026)"
+   "Autorisation accordée en principe pour une année scolaire (Service-Public.fr, 30/01/2026)"
   ],
   "attention": "Partir sans autorisation expose à une mise en demeure de réinscrire l'enfant.",
   "astuce": "Gardez les cahiers, photos et dates : c'est ce que regarde l'inspecteur.",
@@ -6625,7 +6659,7 @@
   "chiffres": [
    "La carte d'identité est gratuite (Service-Public.fr, 08/04/2026)"
   ],
-  "attention": "Perdue ou volée : déclarez-le tout de suite, le renouvellement devient payant.",
+  "attention": "Perdue ou volée : déclarez-le tout de suite avant d'en demander une autre.",
   "astuce": "",
   "voir": [
    "domiciliation",
@@ -6766,7 +6800,7 @@
    "3 mois après le décès (Service-Public.fr, 13/01/2025)"
   ],
   "attention": "Méfiez-vous des acheteurs qui se présentent très vite après un décès avec un prix « cash ».",
-  "astuce": "Prenez votre temps : beaucoup de concessions acceptent de garder le véhicule quelques semaines et de vous réexpliquer son fonctionnement.",
+  "astuce": "Prenez votre temps : demandez à votre concession si elle peut garder le véhicule quelques semaines et vous réexpliquer son fonctionnement.",
   "voir": [
    "vendre-camping-car",
    "declarer-cession",
@@ -6842,7 +6876,7 @@
    },
    {
     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31218",
-    "titre": "Service-Public.fr — Retirer un nom de la carte grise (page vérifiée le lu en extrait, 12/2026)",
+    "titre": "Service-Public.fr — Retirer un nom de la carte grise (page vérifiée le 20/10/2025)",
     "langue": "fr"
    }
   ],
@@ -7070,5 +7104,204 @@
    }
   ],
   "confiance": "élevée"
+ },
+ {
+  "id": "carte-grise-perdue",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "J'ai perdu ma carte grise ou on me l'a volée",
+  "mots": [
+   "carte grise perdue",
+   "carte grise volée",
+   "duplicata",
+   "certificat provisoire",
+   "papiers volés"
+  ],
+  "reponse": "Demandez un duplicata en ligne : vous recevez un certificat provisoire qui permet de rouler un mois, en France seulement. Si elle a été volée, passez d'abord à la gendarmerie ou au commissariat.",
+  "verifier": [
+   {
+    "quoi": "Perte ou vol",
+    "comment": "Vol : faites la déclaration avant la demande.",
+    "si": "À l'étranger : déclarez sur place, puis de nouveau au retour en France."
+   },
+   {
+    "quoi": "Le contrôle technique",
+    "comment": "Est-il à jour ?",
+    "si": "Dépassé : la preuve peut vous être demandée, prenez rendez-vous."
+   },
+   {
+    "quoi": "Le contrat",
+    "comment": "Véhicule en location avec option d'achat ?",
+    "si": "C'est l'organisme propriétaire qui fait la demande."
+   }
+  ],
+  "etapes": [
+   "Déclarez le vol si besoin et gardez le papier.",
+   "Demandez le duplicata sur le site ANTS avec FranceConnect.",
+   "Imprimez le certificat provisoire.",
+   "Suivez l'envoi du nouveau titre."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Coût : 13,76 €, taxe et envoi compris (Service-Public.fr, 20/10/2025) ; certificat provisoire d'un mois (Service-Public.fr, 19/06/2026)"
+  ],
+  "attention": "Le certificat provisoire ne vaut pas à l'étranger : attendez la carte avant de passer la frontière. Si vous retrouvez l'ancienne, détruisez-la.",
+  "astuce": "Gardez une photo de la carte grise dans le téléphone, et ne laissez jamais l'original dans le camping-car garé.",
+  "voir": [
+   "papiers-controle-route",
+   "plainte",
+   "carte-grise-achat"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1726",
+    "titre": "Service-Public.fr — Perte, vol ou détérioration de la carte grise (page vérifiée le 19/06/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31218",
+    "titre": "Service-Public.fr — Coût d'un nouveau certificat (page vérifiée le 20/10/2025)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "belgique-vignette",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Faut-il une vignette pour traverser la Belgique en camping-car ?",
+  "mots": [
+   "Belgique",
+   "vignette belge",
+   "péage Belgique",
+   "autoroute belge",
+   "Pays-Bas",
+   "2027"
+  ],
+  "reponse": "Pas encore, mais oui à partir du 1er mai 2027 : une vignette numérique, liée à la plaque, sera demandée aux camping-cars de moins de 3,5 t, sur autoroutes et routes nationales.",
+  "verifier": [
+   {
+    "quoi": "La date du voyage",
+    "comment": "Avant ou après le 1er mai 2027 ?",
+    "si": "Après : achetez-la avant la frontière."
+   },
+   {
+    "quoi": "Votre poids",
+    "comment": "Plus de 3,5 t ?",
+    "si": "La règle n'est pas encore claire : vérifiez sur le site officiel avant de partir."
+   },
+   {
+    "quoi": "Votre norme Euro",
+    "comment": "Case V.9 de la carte grise.",
+    "si": "Le prix en dépend."
+   }
+  ],
+  "etapes": [
+   "Attendez l'ouverture de la vente officielle, annoncée pour avril 2027.",
+   "Saisissez la plaque et le pays sans erreur.",
+   "Gardez la preuve d'achat dans le téléphone."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "De 9 € pour un jour à 125 € pour un an selon la norme Euro ; 70 € d'amende prévue (Camping-car.com, 22/12/2026)"
+  ],
+  "attention": "Tout site qui vend déjà cette vignette fin 2026 est une arnaque.",
+  "astuce": "",
+  "voir": [
+   "taxes-rumeurs",
+   "critair-zfe"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/reglementation/belgique-fini-la-gratuite-pour-circuler-bientot-une-vignette-obligatoire-pour-les-camping-cars/",
+    "titre": "Camping-car.com — Belgique : bientôt une vignette obligatoire (22/12/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "terrain-achete",
+  "theme": "admin",
+  "type": "admin",
+  "titre": "Puis-je acheter un terrain pour y vivre ou y poser mon camping-car ?",
+  "mots": [
+   "terrain",
+   "acheter terrain",
+   "terrain agricole",
+   "terrain de loisirs",
+   "habiter sur un terrain",
+   "déclaration préalable"
+  ],
+  "reponse": "Acheter, oui. S'y installer, pas librement : au-delà de 3 mois par an, il faut une déclaration préalable, et certains secteurs l'interdisent totalement. Demandez l'avis écrit de la mairie avant de signer.",
+  "verifier": [
+   {
+    "quoi": "Le zonage",
+    "comment": "Demandez le plan local d'urbanisme et un certificat d'urbanisme.",
+    "si": "Zone agricole, naturelle, inondable, littoral, site classé : souvent refusé."
+   },
+   {
+    "quoi": "La durée",
+    "comment": "Additionnez tous les séjours de l'année.",
+    "si": "Plus de 3 mois : déclaration préalable en mairie."
+   },
+   {
+    "quoi": "Les réseaux",
+    "comment": "Eau, électricité, assainissement : qui les autorise, à quel prix ?",
+    "si": "Un terrain non constructible peut n'avoir droit à aucun raccordement."
+   }
+  ],
+  "etapes": [
+   "Voyez la mairie avant le vendeur.",
+   "Faites écrire dans le compromis la condition « autorisation obtenue ».",
+   "Prévoyez où vider eaux usées et cassette."
+  ],
+  "solutions": [
+   {
+    "nom": "Emplacement à l'année dans un camping",
+    "pour": "Vous voulez un point fixe",
+    "plus": "Eau, électricité, vidange",
+    "moins": "Règlement et loyer",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Terrain privé prêté pour de courts séjours",
+    "pour": "Moins de 3 mois par an",
+    "plus": "Simple, avec l'accord du propriétaire",
+    "moins": "Pas une solution de vie à l'année",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Camping interdit, sauf dérogation, sur les rivages de la mer, dans les sites classés ou inscrits et à moins de 200 m d'un captage d'eau potable (code de l'urbanisme, article R. 111-33)"
+  ],
+  "attention": "« Terrain de loisirs idéal camping-car » dans une annonce n'est pas une autorisation. Une installation interdite peut finir devant le tribunal.",
+  "astuce": "",
+  "voir": [
+   "stationner-jardin",
+   "vivre-annee",
+   "loger-proche"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31477",
+    "titre": "Service-Public.fr — Caravane ou mobil-home sur un terrain (page vérifiée le 08/04/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://kohenavocats.fr/2026/11/29/interdiction-stationnement-camping-car-loi-arrete-maire-contester-amende/",
+    "titre": "Cabinet d'avocats — Stationner ou camper : loi et décisions de justice (29/11/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://kohenavocats.fr/?p=2179213",
+    "titre": "Cabinet d'avocats — Camping-car ou caravane sur son terrain (règles au 25/11/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
  }
 ]
