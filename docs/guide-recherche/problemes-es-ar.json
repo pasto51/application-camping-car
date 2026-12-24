@@ -1,0 +1,1605 @@
+[
+ {
+  "theme": "climat",
+  "probleme": "Il fait encore 28 °C à minuit et je n'arrive pas à dormir",
+  "variantes": [
+   "nuit trop chaude dans le fourgon",
+   "la chaleur ne redescend pas le soir"
+  ],
+  "type": "vie",
+  "frequence": 5,
+  "deja": "p_chaleur",
+  "solutions_vues": [
+   "choisir l'étape d'après la température la plus basse de la nuit, pas la plus haute du jour",
+   "prendre de l'altitude",
+   "entrée d'air basse et sortie haute avec petit ventilateur 12 V"
+  ],
+  "sources": [
+   "https://www.espaciofurgo.com/dormir-camper-ola-calor-40-grados-verano/",
+   "https://roadsurfer.com/es/blog/10-consejos-para-sobrellevar-una-ola-de-calor/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "climat",
+  "probleme": "Je me suis garé à l'ombre le matin et j'étais en plein soleil l'après-midi",
+  "variantes": [
+   "ombre qui tourne",
+   "mal garé pour la chaleur"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_chaleur",
+  "solutions_vues": [
+   "chercher l'ombre de l'après-midi, bien plus utile que celle du matin"
+  ],
+  "sources": [
+   "https://www.espaciofurgo.com/dormir-camper-ola-calor-40-grados-verano/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "climat",
+  "probleme": "Le parking en goudron rend la chaleur toute la nuit",
+  "variantes": [
+   "bitume brûlant la nuit",
+   "sol qui rend la chaleur"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "préférer terre, gravier ou herbe rase",
+   "s'éloigner des murs au soleil"
+  ],
+  "sources": [
+   "https://www.espaciofurgo.com/dormir-camper-ola-calor-40-grados-verano/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "climat",
+  "probleme": "Le pare-brise transforme la cabine en four",
+  "variantes": [
+   "cabine brûlante au soleil",
+   "quel isolant de pare-brise"
+  ],
+  "type": "manque",
+  "frequence": 5,
+  "deja": "p_chaleur",
+  "solutions_vues": [
+   "protection posée à l'extérieur du pare-brise plutôt qu'à l'intérieur",
+   "stores baissés côté soleil"
+  ],
+  "sources": [
+   "https://www.espaciofurgo.com/dormir-camper-ola-calor-40-grados-verano/",
+   "https://www.autofacil.es/consejos-mantener-temperatura-autocaravana/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "climat",
+  "probleme": "J'ai acheté une petite clim portable et elle vide la batterie",
+  "variantes": [
+   "clim portable décevante",
+   "clim sur batterie"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "calculer la consommation d'une nuit avant d'acheter",
+   "ventilateur d'abord"
+  ],
+  "sources": [
+   "https://www.espaciofurgo.com/dormir-camper-ola-calor-40-grados-verano/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "climat",
+  "probleme": "En entrant dans le camping-car resté au soleil, l'air est étouffant et la clim met une éternité",
+  "variantes": [
+   "la clim n'arrive pas à refroidir au départ",
+   "chaleur accumulée dans la cellule"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "ouvrir tout pendant les premières minutes pour chasser l'air chaud",
+   "ensuite seulement fermer et mettre la clim vers 24 °C"
+  ],
+  "sources": [
+   "https://www.autofacil.es/consejos-mantener-temperatura-autocaravana/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "sante",
+  "probleme": "Quelqu'un a mal à la tête et des vertiges après une journée très chaude à bord",
+  "variantes": [
+   "coup de chaleur en camping-car",
+   "malaise dû à la chaleur"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "reconnaître les signes, mettre au frais, faire boire, appeler les secours si l'état s'aggrave"
+  ],
+  "sources": [
+   "https://roadsurfer.com/es/blog/10-consejos-para-sobrellevar-una-ola-de-calor/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Mon frigo tourne sans arrêt depuis la vague de chaleur",
+  "variantes": [
+   "frigo qui ne s'arrête plus en été"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_frigochaud",
+  "solutions_vues": [
+   "garer les grilles du frigo du côté de l'ombre",
+   "ne pas y mettre de plats chauds"
+  ],
+  "sources": [
+   "https://www.espaciofurgo.com/dormir-camper-ola-calor-40-grados-verano/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Sur la piste en gravier, tout tremble et les placards se dévissent",
+  "variantes": [
+   "tôle ondulée",
+   "route de gravier longue distance",
+   "les vibrations cassent tout"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "40 à 60 km/h sur gravier",
+   "resserrer meubles et fixations chaque soir",
+   "grande distance avec le véhicule de devant"
+  ],
+  "sources": [
+   "https://rodando-van.com/ruta-40-argentina/",
+   "https://www.rionegro.com.ar/voy-turismo/armar-un-motorhome-para-la-patagonia-claves-de-homologacion-y-el-secreto-de-la-primera-hora-de-viaje-4588309/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Il y a plus de 200 km entre deux stations et j'ai peur de tomber en panne sèche",
+  "variantes": [
+   "stations rares",
+   "pays très étendu carburant"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": "x_panneseche",
+  "solutions_vues": [
+   "faire le plein à chaque station, même à moitié plein"
+  ],
+  "sources": [
+   "https://rodando-van.com/ruta-40-argentina/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Des rafales de côté me poussent hors de ma file",
+  "variantes": [
+   "vent de travers",
+   "portière arrachée par le vent"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "ralentir ou s'arrêter",
+   "tenir la portière à deux mains et se garer face au vent"
+  ],
+  "sources": [
+   "https://rodando-van.com/ruta-40-argentina/",
+   "https://www.autofacil.es/conducir-tu-primera-autocaravana-o-camper-de-alquiler-es-emocionante-pero-tambien-delicado/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Des animaux en liberté sont sur la route au crépuscule",
+  "variantes": [
+   "moutons, chevaux ou lamas sur la route"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "ne pas rouler à la nuit tombée",
+   "un animal en annonce d'autres"
+  ],
+  "sources": [
+   "https://rodando-van.com/ruta-40-argentina/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Je cherche une douche quand il n'y a pas de camping à cent kilomètres",
+  "variantes": [
+   "se doucher en station-service"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "grandes stations-service avec douches",
+   "hôtels ou restaurants qui louent une place et les douches"
+  ],
+  "sources": [
+   "https://rodando-van.com/ruta-40-argentina/",
+   "https://elviajemehizoami.com/marruecos-en-autocaravana/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "J'aménage mon fourgon et je ne sais pas où mettre l'eau et les batteries",
+  "variantes": [
+   "répartir le poids dans l'aménagement",
+   "plan de poids"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "faire le plan des poids avant la première découpe",
+   "réservoir d'eau bas et au centre"
+  ],
+  "sources": [
+   "https://www.rionegro.com.ar/voy-turismo/armar-un-motorhome-para-la-patagonia-claves-de-homologacion-y-el-secreto-de-la-primera-hora-de-viaje-4588309/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "eau",
+  "probleme": "La pompe à eau se met en route toute seule, robinets fermés",
+  "variantes": [
+   "pompe qui tourne la nuit",
+   "pompe qui redémarre"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "h_pompe",
+  "solutions_vues": [
+   "y voir d'abord une fuite, qui pourrit le plancher en silence",
+   "couper la pompe en partant et la nuit"
+  ],
+  "sources": [
+   "https://www.rionegro.com.ar/voy-turismo/armar-un-motorhome-para-la-patagonia-claves-de-homologacion-y-el-secreto-de-la-primera-hora-de-viaje-4588309/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "eau",
+  "probleme": "Les tuyaux d'évacuation à emboîter ont cassé avec le gel",
+  "variantes": [
+   "évacuation fendue par le gel"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "winter",
+  "solutions_vues": [
+   "vider aussi les siphons et les évacuations avant l'hiver"
+  ],
+  "sources": [
+   "https://www.rionegro.com.ar/voy-turismo/armar-un-motorhome-para-la-patagonia-claves-de-homologacion-y-el-secreto-de-la-primera-hora-de-viaje-4588309/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "vie",
+  "probleme": "Vivre à l'année dedans me fatigue : corvées, manque de place, solitude",
+  "variantes": [
+   "vivre en camping-car à temps plein",
+   "burn-out du voyage"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "rester plusieurs jours au même endroit",
+   "budget de secours",
+   "contacts réguliers"
+  ],
+  "sources": [
+   "https://www.rionegro.com.ar/sociedad/beneficios-y-desafios-de-vivir-en-un-motorhome-a-tiempo-completo-3773072/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "securite",
+  "probleme": "La serrure de ma porte s'ouvre avec presque rien, j'ai peur de laisser le camping-car",
+  "variantes": [
+   "serrure d'origine trop faible",
+   "peur du vol"
+  ],
+  "type": "manque",
+  "frequence": 5,
+  "deja": "p_vol",
+  "solutions_vues": [
+   "verrou supplémentaire visible sur la porte de cellule et sur la soute",
+   "blocage des portes de cabine"
+  ],
+  "sources": [
+   "https://clickhouse.cl/blogs/seguridad/vivir-sobre-ruedas-es-la-libertad-lo-que-revela-los-motorhomes-en-chile-y-el-desafio-de-la-seguridad-en-ruta",
+   "https://micasaconruedas.com/blog/como-aumentar-la-seguridad-antirobos-en-nuestras-autocaravanas-y-campers/",
+   "https://viajandoconmanuela.com/autocaravaning/seguridad-en-la-autocaravana/",
+   "https://vvelascocorreduria.es/blog/2018/02/22/consejos-pernoctar-autocaravanas/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "securite",
+  "probleme": "On force les fenêtres plutôt que la porte",
+  "variantes": [
+   "baie forcée",
+   "fenêtre point faible"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "p_vol",
+  "solutions_vues": [
+   "bloqueurs de baies",
+   "alarme avec contacts magnétiques",
+   "jamais de barreaux : il faut pouvoir sortir en cas de feu"
+  ],
+  "sources": [
+   "https://micasaconruedas.com/blog/como-aumentar-la-seguridad-antirobos-en-nuestras-autocaravanas-y-campers/",
+   "https://mvaseguradores.com/noticias/como-evitar-que-te-roben-en-la-autocaravana/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "securite",
+  "probleme": "J'ai été cambriolé, et l'alarme n'était même pas allumée",
+  "variantes": [
+   "alarme pas activée",
+   "vol pendant une courte absence"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_vol",
+  "solutions_vues": [
+   "prendre l'habitude de l'allumer même pour cinq minutes",
+   "alarme de périmètre pour la nuit"
+  ],
+  "sources": [
+   "https://vvelascocorreduria.es/blog/2018/02/22/consejos-pernoctar-autocaravanas/",
+   "https://mvaseguradores.com/noticias/como-evitar-que-te-roben-en-la-autocaravana/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "securite",
+  "probleme": "Je veux pouvoir retrouver mon camping-car s'il est volé",
+  "variantes": [
+   "traceur caché",
+   "GPS antivol"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": "x_traceur",
+  "solutions_vues": [
+   "traceur GPS caché, avec sa propre batterie"
+  ],
+  "sources": [
+   "https://viajandoconmanuela.com/autocaravaning/seguridad-en-la-autocaravana/",
+   "https://micasaconruedas.com/blog/como-aumentar-la-seguridad-antirobos-en-nuestras-autocaravanas-y-campers/",
+   "https://mvaseguradores.com/noticias/como-evitar-que-te-roben-en-la-autocaravana/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "securite",
+  "probleme": "Je suis en panne loin de tout, sans réseau",
+  "variantes": [
+   "pas de réseau en panne",
+   "isolé sans téléphone"
+  ],
+  "type": "vie",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "prévenir quelqu'un de l'itinéraire",
+   "voyager à deux véhicules sur les pistes"
+  ],
+  "sources": [
+   "https://clickhouse.cl/blogs/seguridad/vivir-sobre-ruedas-es-la-libertad-lo-que-revela-los-motorhomes-en-chile-y-el-desafio-de-la-seguridad-en-ruta",
+   "https://furgobidaiak.eus/consejos-para-viajar-a-marruecos-en-furgoneta/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "securite",
+  "probleme": "J'ai retrouvé des inconnus installés dans mon camping-car",
+  "variantes": [
+   "camping-car squatté",
+   "quelqu'un dort dans mon véhicule"
+  ],
+  "type": "admin",
+  "frequence": 1,
+  "deja": null,
+  "solutions_vues": [
+   "ne pas entrer de force",
+   "appeler la police tout de suite, papiers du véhicule en main"
+  ],
+  "sources": [
+   "https://www.adslzone.net/e-movilidad/noticias-en-marcha/vacaciones-autocaravana-okupado-acciones-legales/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "voyage",
+  "probleme": "À la douane du Maroc, le véhicule est inscrit à mon nom : puis-je repartir sans lui ?",
+  "variantes": [
+   "rentrer en avion en laissant le camping-car au Maroc",
+   "véhicule lié au passeport"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "non, sauf dépôt officiel sous douane",
+   "partir avec un véhicule dont on est propriétaire, sinon une autorisation"
+  ],
+  "sources": [
+   "https://elviajemehizoami.com/marruecos-en-autocaravana/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "admin",
+  "probleme": "Le camping-car n'est pas à mon nom et je veux passer la frontière",
+  "variantes": [
+   "véhicule prêté à l'étranger",
+   "autorisation du propriétaire"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "autorisation écrite, à faire valider avant de partir (les récits diffèrent sur la forme)"
+  ],
+  "sources": [
+   "https://elviajemehizoami.com/marruecos-en-autocaravana/",
+   "https://furgobidaiak.eus/consejos-para-viajar-a-marruecos-en-furgoneta/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Le gardien du parking me demande plus que prévu au matin",
+  "variantes": [
+   "parking gardé Maroc prix",
+   "négocier la nuit"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "se mettre d'accord sur le prix de la nuit avant de couper le moteur"
+  ],
+  "sources": [
+   "https://elviajemehizoami.com/marruecos-en-autocaravana/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "sante",
+  "probleme": "Mon chien revient du Maroc et on me demande une prise de sang contre la rage",
+  "variantes": [
+   "chien hors Europe retour",
+   "test anticorps rage"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "faire le test chez le vétérinaire plusieurs mois avant le départ"
+  ],
+  "sources": [
+   "https://elviajemehizoami.com/marruecos-en-autocaravana/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "porteur",
+  "probleme": "J'ai fait le plein dans une petite station et le moteur tourne mal",
+  "variantes": [
+   "mauvais gazole à l'étranger"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "prendre le carburant dans les stations de grandes marques"
+  ],
+  "sources": [
+   "https://furgobidaiak.eus/consejos-para-viajar-a-marruecos-en-furgoneta/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Le GPS m'a envoyé dans les ruelles du souk",
+  "variantes": [
+   "GPS ruelles étroites",
+   "coincé dans une médina"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "viser un parking à l'entrée de la ville et finir à pied",
+   "GPS réglé aux dimensions du véhicule"
+  ],
+  "sources": [
+   "https://furgobidaiak.eus/consejos-para-viajar-a-marruecos-en-furgoneta/",
+   "https://www.autofacil.es/conducir-tu-primera-autocaravana-o-camper-de-alquiler-es-emocionante-pero-tambien-delicado/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "voyage",
+  "probleme": "J'ai payé la traversée le double en l'achetant le jour même",
+  "variantes": [
+   "prix du ferry dernière minute"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": "x_ferry",
+  "solutions_vues": [
+   "réserver à l'avance"
+  ],
+  "sources": [
+   "https://furgobidaiak.eus/consejos-para-viajar-a-marruecos-en-furgoneta/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "sante",
+  "probleme": "Ma carte européenne d'assurance maladie ne marche pas au Maroc",
+  "variantes": [
+   "soins hors Europe",
+   "assurance santé Maroc"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "prendre une assurance voyage avant de partir"
+  ],
+  "sources": [
+   "https://www.raidoviajeros.com/ruta-por-marruecos-hacia-el-desierto-en-autocaravana-8-dias/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Mon forfait m'a coûté très cher dès la sortie de l'Europe",
+  "variantes": [
+   "itinérance hors Europe",
+   "carte SIM locale"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "couper les données avant la frontière",
+   "carte SIM ou eSIM locale"
+  ],
+  "sources": [
+   "https://www.raidoviajeros.com/ruta-por-marruecos-hacia-el-desierto-en-autocaravana-8-dias/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Pour mon premier voyage, j'ai conduit comme avec une voiture et tout a volé dans les placards",
+  "variantes": [
+   "erreurs de débutant",
+   "objets qui tombent en roulant"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "tour du véhicule avant de partir",
+   "tout ranger et verrouiller",
+   "freiner plus tôt"
+  ],
+  "sources": [
+   "https://www.motorpasion.com/furgonetas-y-caravanas/mi-primer-viaje-camper-fue-como-hacer-master-acelerado-siete-errores-novato-que-hoy-evitaria-pensarlo",
+   "https://www.autofacil.es/conducir-tu-primera-autocaravana-o-camper-de-alquiler-es-emocionante-pero-tambien-delicado/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Je pars réservoir d'eau plein et je suis en surcharge",
+  "variantes": [
+   "poids de l'eau",
+   "trop lourd au départ"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "p_poids",
+  "solutions_vues": [
+   "100 litres d'eau, c'est 100 kg",
+   "partir avec le strict nécessaire et remplir sur place"
+  ],
+  "sources": [
+   "https://www.motorpasion.com/furgonetas-y-caravanas/mi-primer-viaje-camper-fue-como-hacer-master-acelerado-siete-errores-novato-que-hoy-evitaria-pensarlo"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Je ne connais plus la hauteur de mon camping-car devant un pont",
+  "variantes": [
+   "hauteur sur le tableau de bord",
+   "passer sous un pont"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "écrire la hauteur sur une étiquette au tableau de bord"
+  ],
+  "sources": [
+   "https://www.autofacil.es/conducir-tu-primera-autocaravana-o-camper-de-alquiler-es-emocionante-pero-tambien-delicado/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "energie",
+  "probleme": "Après l'hiver, ma batterie est morte alors que tout était éteint",
+  "variantes": [
+   "batterie vide au printemps",
+   "consommation cachée"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "deja": "p_batmoteur",
+  "solutions_vues": [
+   "chercher ce qui reste allumé : alarme, détecteur de gaz, traceur, régulateur",
+   "plomb rangé plein"
+  ],
+  "sources": [
+   "https://www.motorpasion.com/furgonetas-y-caravanas/no-mueves-tu-camper-invierno-ojo-bateria-como-no-tomes-precauciones-puedes-encontrarte-buena-averia-dentro-unos-meses",
+   "https://www.espaciofurgo.com/puesta-a-punto-postinvierno-la-guia-definitiva-para-volver-a-dejar-tu-camper-o-autocaravana-perfecta/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "energie",
+  "probleme": "Comment ranger ma batterie lithium pour l'hiver ?",
+  "variantes": [
+   "lithium hivernage",
+   "lithium plein ou à moitié"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "h_lith",
+  "solutions_vues": [
+   "la laisser entre 50 et 70 % et la débrancher",
+   "ne pas la charger quand elle est gelée"
+  ],
+  "sources": [
+   "https://www.motorpasion.com/furgonetas-y-caravanas/no-mueves-tu-camper-invierno-ojo-bateria-como-no-tomes-precauciones-puedes-encontrarte-buena-averia-dentro-unos-meses"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Je sors le camping-car au printemps : dans quel ordre tout vérifier ?",
+  "variantes": [
+   "remise en route de printemps"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "winter",
+  "solutions_vues": [
+   "carton propre sous le véhicule la veille pour voir une fuite",
+   "eau, gaz, batteries, pneus"
+  ],
+  "sources": [
+   "https://www.espaciofurgo.com/puesta-a-punto-postinvierno-la-guia-definitiva-para-volver-a-dejar-tu-camper-o-autocaravana-perfecta/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "admin",
+  "probleme": "En Espagne, ai-je le droit de mettre mes cales et de dormir sur un parking ?",
+  "variantes": [
+   "dormir en Espagne règle 2026",
+   "stationner ou camper Espagne"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "rien ne dépasse, seulement les roues et les cales au sol, aucun rejet",
+   "vérifier l'arrêté de la commune, du littoral et des parcs"
+  ],
+  "sources": [
+   "https://www.motor16.com/legislacion/autocaravana-estacionamiento-nuevo-rgc/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Après un épisode de sable du Sahara, le moteur manque de force et consomme plus",
+  "variantes": [
+   "filtre à air bouché par le sable",
+   "poussière dans l'admission"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "faire regarder le filtre à air et le filtre de cabine",
+   "les changer plus tôt que prévu au bord de mer et sous le sable"
+  ],
+  "sources": [
+   "https://www.motor16.com/las-ultimas-noticias/filtros-coche-calima-salinidad/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "admin",
+  "probleme": "Mon camping-car a été refusé au contrôle à cause d'un équipement ajouté",
+  "variantes": [
+   "accessoire non déclaré contrôle technique",
+   "gaz et prise 230 V au contrôle"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "demander avant la pose ce qui doit être déclaré",
+   "garder les certificats"
+  ],
+  "sources": [
+   "https://www.motor16.com/las-ultimas-noticias/itv-autocaravanas-campers-plazos-masa",
+   "https://www.asandac.com.es/2022/04/07/informacion-y-actualizacion-sobre-manual-de-reforma-en-itv-autocaravanas/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "eau",
+  "probleme": "J'ai versé du gazole dans le réservoir d'eau",
+  "variantes": [
+   "carburant dans l'eau propre"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "p_carburant",
+  "solutions_vues": [
+   "n'ouvrir aucun robinet, ne pas lancer la pompe",
+   "vidange et nettoyage par un professionnel"
+  ],
+  "sources": [
+   "https://blog.yescapa.es/consejos-practicos/equipamiento-y-mantenimiento/p/socorro-meti-gasolina-deposito-agua-autocaravana"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "cellule",
+  "probleme": "La clé tourne de plus en plus dur dans la serrure de la cellule",
+  "variantes": [
+   "serrure qui accroche",
+   "serrure grippée"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_serrure",
+  "solutions_vues": [
+   "lubrifiant sec au graphite pour serrures",
+   "jamais d'huile ni de graisse : elles collent la poussière"
+  ],
+  "sources": [
+   "https://www.reparamostucaravana.es/en/uncategorized/trucos-para-autocaravanas/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Les joints des baies et des portes deviennent secs et collent",
+  "variantes": [
+   "joint caoutchouc sec",
+   "entretenir les joints"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "x_baie_collee",
+  "solutions_vues": [
+   "produit d'entretien pour caoutchouc une fois par an"
+  ],
+  "sources": [
+   "https://www.reparamostucaravana.es/en/uncategorized/trucos-para-autocaravanas/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "eau",
+  "probleme": "En été, une odeur d'égout remonte quand je démarre",
+  "variantes": [
+   "odeur eaux grises en roulant",
+   "ça sent mauvais dès qu'on roule"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_odeurdouche",
+  "solutions_vues": [
+   "vider avant de rouler et rincer",
+   "fermer les bondes pour la route",
+   "vanne toujours fermée en roulant"
+  ],
+  "sources": [
+   "https://www.reparamostucaravana.es/en/uncategorized/trucos-para-autocaravanas/",
+   "https://www.reparamostucaravana.es/en/consejos/olores-autocaravana/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "eau",
+  "probleme": "Mon réservoir d'eaux grises ne se vide jamais complètement",
+  "variantes": [
+   "reste d'eaux usées au fond"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "greydrain",
+  "solutions_vues": [
+   "cale sous la roue opposée pendant la vidange"
+  ],
+  "sources": [
+   "https://www.reparamostucaravana.es/en/uncategorized/trucos-para-autocaravanas/",
+   "https://autocamperly.com/blog/consejos/depositos-aguas-campers-autocaravanas/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "eau",
+  "probleme": "Combien de jours puis-je garder l'eau dans le réservoir ?",
+  "variantes": [
+   "eau qui stagne"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "c_tank_odeur",
+  "solutions_vues": [
+   "3 à 5 jours sans traitement, moins s'il fait chaud"
+  ],
+  "sources": [
+   "https://autocamperly.com/blog/consejos/depositos-aguas-campers-autocaravanas/"
+  ],
+  "langue": "es"
+ },
+ {
+  "theme": "securite",
+  "probleme": "J'ai laissé des bombes aérosol, un briquet et une batterie externe dans le camping-car en plein soleil",
+  "variantes": [
+   "objets dangereux au soleil",
+   "bombe qui explose à la chaleur"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "les emporter ou les ranger au frais : bombes, gel hydroalcoolique, parfum, briquets, batteries, cartouches de gaz"
+  ],
+  "sources": [
+   "https://www.emaratalyoum.com/local-section/accidents/2026-06-20-1.2057360",
+   "https://www.emaratalyoum.com/local-section/other/2021-08-13-1.1523890",
+   "https://www.emaratalyoum.com/local-section/other/2023-06-10-1.1756704"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "climat",
+  "probleme": "Ma clim tourne mais l'air sort à peine frais en pleine chaleur",
+  "variantes": [
+   "clim tiède en été",
+   "clim qui ne refroidit pas"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "deja": "h_clim",
+  "solutions_vues": [
+   "filtre et grille extérieure pleins de poussière",
+   "courant trop faible à la borne ou par une rallonge trop longue",
+   "ombre sur l'appareil"
+  ],
+  "sources": [
+   "https://easycarvan.com/forum/topic/%D9%85%D9%83%D9%8A%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%B1%D9%81%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%AA%D8%B1%D9%87%D9%88%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-%D8%A7%D9%84%D8%A3%D9%86%D9%88%D8%A7%D8%B9%D8%8C-%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%D8%8C-%D9%88%D9%83%D9%85-%D8%AA%D8%AD%D8%AA%D8%A7%D8%AC%D8%9F-1786551996258",
+   "https://easycarvan.com/knowledge/article/338"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "climat",
+  "probleme": "La clim s'arrête au bout de quelques minutes à midi, puis repart plus tard",
+  "variantes": [
+   "clim qui se coupe par forte chaleur",
+   "compresseur qui coupe"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "h_clim",
+  "solutions_vues": [
+   "l'appareil se protège de la surchauffe : nettoyer la grille du dehors, le mettre à l'ombre",
+   "vérifier la tension"
+  ],
+  "sources": [
+   "https://easycarvan.com/knowledge/article/365"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "climat",
+  "probleme": "Ma clim de toit goutte dans le lit, surtout après des pistes poussiéreuses",
+  "variantes": [
+   "eau qui coule de la clim en marche",
+   "clim qui fuit à l'intérieur"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "x_climgoutte",
+  "solutions_vues": [
+   "se garer à plat",
+   "filtre propre et ventilation plus forte",
+   "faire dégager l'évacuation bouchée par la poussière"
+  ],
+  "sources": [
+   "https://easycarvan.com/knowledge/article/359",
+   "https://easycarvan.com/forum/topic/%D9%85%D9%83%D9%8A%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%B1%D9%81%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%AA%D8%B1%D9%87%D9%88%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-%D8%A7%D9%84%D8%A3%D9%86%D9%88%D8%A7%D8%B9%D8%8C-%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%D8%8C-%D9%88%D9%83%D9%85-%D8%AA%D8%AD%D8%AA%D8%A7%D8%AC%D8%9F-1786551996258"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "climat",
+  "probleme": "À l'arrière, mes enfants étouffent en roulant alors que la clim de cabine marche",
+  "variantes": [
+   "clim cellule en roulant",
+   "chaleur à l'arrière pendant la route"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "la clim de cabine n'est pas faite pour toute la cellule",
+   "partir cellule déjà fraîche, baies couvertes côté soleil"
+  ],
+  "sources": [
+   "https://easycarvan.com/knowledge/article/364"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "climat",
+  "probleme": "Mon toit en métal chauffe tellement que la clim n'en vient pas à bout",
+  "variantes": [
+   "toit brûlant",
+   "isolant réfléchissant inutile"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "un film réfléchissant ne sert que face à une lame d'air",
+   "couleur claire, ombre au-dessus du toit"
+  ],
+  "sources": [
+   "https://easycarvan.com/forum/topic/%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D8%AA%D8%AD%D9%88%D9%91%D9%84-%D8%B3%D9%82%D9%81-%D8%A7%D9%84%D9%83%D8%B1%D9%81%D8%A7%D9%86-%D8%A5%D9%84%D9%89-%D9%81%D8%B1%D9%86-%D9%85%D8%B9%D8%AF%D9%86%D9%8A-%D9%81%D9%8A-%D8%B5%D9%8A%D9%81-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%D8%9F-1787103595790"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "climat",
+  "probleme": "Mon ventilateur de toit ne rafraîchit rien l'après-midi",
+  "variantes": [
+   "ventilateur de toit inutile le jour",
+   "quand allumer le ventilateur"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "chaud",
+  "solutions_vues": [
+   "l'allumer une à deux heures après le coucher du soleil",
+   "ouvrir une seule fenêtre basse, loin du ventilateur"
+  ],
+  "sources": [
+   "https://easycarvan.com/forum/topic/%D9%85%D8%B1%D9%88%D8%AD%D8%A9-%D8%B3%D9%82%D9%81-%D8%A7%D9%84%D9%83%D8%B1%D9%81%D8%A7%D9%86-%D9%87%D9%84-%D8%AA%D8%BA%D9%86%D9%8A-%D8%B9%D9%86-%D8%A7%D9%84%D9%85%D9%83%D9%8A%D9%81-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D9%8A%D9%84%D8%9F-1796217139545",
+   "https://easycarvan.com/forum/topic/%D9%86%D9%88%D8%A7%D9%81%D8%B0-%D8%A7%D9%84%D9%83%D8%B1%D9%81%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%AA%D8%B1%D9%87%D9%88%D9%85-%D8%B9%D8%A7%D9%84%D9%8A%D8%A9-%D8%A3%D9%85-%D8%A8%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%AC%D9%84%D8%B3%D8%A9%D8%9F-%D8%A7%D9%84%D8%AA%D9%87%D9%88%D9%8A%D8%A9-%D8%A8%D8%AF%D9%88%D9%86-%D9%85%D9%83%D9%8A%D9%81-1797729493024"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "eau",
+  "probleme": "En août, l'eau du robinet froid sort chaude",
+  "variantes": [
+   "réservoir d'eau brûlant",
+   "eau froide tiède en été"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "deja": "c_tank_odeur",
+  "solutions_vues": [
+   "mettre la première eau de côté",
+   "ombre côté réservoir, isolation du réservoir et des tuyaux",
+   "boire de l'eau en bouteille gardée au frais"
+  ],
+  "sources": [
+   "https://easycarvan.com/knowledge/article/410"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "eau",
+  "probleme": "L'eau chaude sent l'œuf pourri, mais pas la froide",
+  "variantes": [
+   "odeur du chauffe-eau",
+   "odeur seulement à l'eau chaude"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "taste",
+  "solutions_vues": [
+   "le chauffe-eau est en cause, pas le réservoir : vidange, nettoyage, contrôle en atelier"
+  ],
+  "sources": [
+   "https://easycarvan.com/forum/topic/%D8%B1%D9%8A%D8%AD%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D8%A1-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D8%B1%D9%81%D8%A7%D9%86-%D9%88%D8%B7%D8%B9%D9%85%D9%87-%D8%A7%D9%84%D8%BA%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8-%D9%88%D8%A7%D9%84%D8%AD%D9%84-1796217139543"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "eau",
+  "probleme": "La pompe se remet en route toute seule quand il fait très chaud",
+  "variantes": [
+   "pompe qui repart sans raison"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "h_pompe",
+  "solutions_vues": [
+   "mouchoir sec sur chaque raccord pour trouver la goutte",
+   "grain de sable dans le clapet",
+   "soupape du chauffe-eau qui goutte"
+  ],
+  "sources": [
+   "https://easycarvan.com/forum/topic/%D9%85%D8%B6%D8%AE%D8%A9-%D9%85%D8%A7%D8%A1-%D8%A7%D9%84%D9%83%D8%B1%D9%81%D8%A7%D9%86-%D8%AA%D8%B4%D8%AA%D8%BA%D9%84-%D9%88%D8%AA%D8%B7%D9%81%D9%8A-%D9%84%D8%AD%D8%A7%D9%84%D9%87%D8%A7-%D8%A7%D9%84%D8%AA%D8%B4%D8%AE%D9%8A%D8%B5-1796217139544"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "eau",
+  "probleme": "Puis-je remplir mon réservoir avec l'eau d'un puits ?",
+  "variantes": [
+   "eau de puits",
+   "point d'eau dans le désert"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "bouillir tue les microbes mais n'enlève ni le sel, ni les nitrates, ni le carburant",
+   "sinon, la garder pour laver"
+  ],
+  "sources": [
+   "https://easycarvan.com/knowledge/article/399"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "wc",
+  "probleme": "On ne trouve nulle part où vider la cassette pendant un long voyage",
+  "variantes": [
+   "pas de vidange hors d'Europe",
+   "cassette pleine au désert"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "compter les jours d'autonomie avant de partir",
+   "jamais dans le sable ni sur la plage",
+   "demander à un camping gardé"
+  ],
+  "sources": [
+   "https://easycarvan.com/forum/topic/%D8%AA%D9%81%D8%B1%D9%8A%D8%BA-%D8%AE%D8%B2%D8%A7%D9%86-%D8%A7%D9%84%D8%B5%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D8%B1%D9%81%D8%A7%D9%86-%D8%A3%D9%8A%D9%86-%D8%AA%D9%81%D8%B1%D9%91%D8%BA%D9%87-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%D8%9F-1796099980490"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "energie",
+  "probleme": "Après une nuit de vent de sable, mes panneaux solaires ne donnent plus que la moitié",
+  "variantes": [
+   "poussière sur les panneaux",
+   "panneau sale rendement"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "h_solaire",
+  "solutions_vues": [
+   "eau d'abord, éponge douce ensuite, panneau froid",
+   "jamais frotter à sec",
+   "pas de liquide vaisselle, qui laisse un film"
+  ],
+  "sources": [
+   "https://easycarvan.com/knowledge/article/378",
+   "https://attaqa.net/?p=591759",
+   "https://attaqa.net/?p=351229"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "energie",
+  "probleme": "Mes panneaux souples collés sur le toit produisent de moins en moins",
+  "variantes": [
+   "panneau souple qui vieillit",
+   "panneau collé qui chauffe"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": "h_solaire",
+  "solutions_vues": [
+   "laisser passer l'air dessous",
+   "panneau rigide sur supports quand le toit le permet"
+  ],
+  "sources": [
+   "https://easycarvan.com/knowledge/article/374"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "energie",
+  "probleme": "Ma batterie lithium s'est coupée à midi alors qu'elle n'était pas vide",
+  "variantes": [
+   "lithium coupée par la chaleur",
+   "tout s'éteint d'un coup"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "h_lith",
+  "solutions_vues": [
+   "la protection coupe quand il fait trop chaud : aérer, éloigner le convertisseur et le chargeur",
+   "la garder dans la cellule plutôt que dans un coffre au soleil"
+  ],
+  "sources": [
+   "https://easycarvan.com/knowledge/article/416",
+   "https://easycarvan.com/forum/topic/%D9%81%D8%B5%D9%84-%D8%A8%D8%B7%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%84%D9%8A%D8%AB%D9%8A%D9%88%D9%85-%D9%81%D8%AC%D8%A3%D8%A9-%D9%88%D8%B4-%D9%8A%D8%B3%D9%88%D9%8A-%D8%A7%D9%84%D9%80BMS%D8%9F-1796217139540"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "energie",
+  "probleme": "La batterie a tenu tout l'été et lâche au premier matin froid",
+  "variantes": [
+   "batterie morte à l'automne"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_batmoteur",
+  "solutions_vues": [
+   "la faire tester à la fin de l'été : c'est la chaleur qui l'a usée"
+  ],
+  "sources": [
+   "https://www.almuraba.net/?p=868664"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "energie",
+  "probleme": "Mon alternateur ne recharge pas la batterie de la cellule en roulant",
+  "variantes": [
+   "alternateur intelligent",
+   "pas de charge en roulant"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "nocharge",
+  "solutions_vues": [
+   "booster de charge posé par l'atelier"
+  ],
+  "sources": [
+   "https://easycarvan.com/forum/topic/%D8%B4%D8%AD%D9%86-%D8%A7%D9%84%D8%A8%D8%B7%D8%A7%D8%B1%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D9%8A%D9%86%D8%A7%D9%85%D9%88-%D8%A7%D9%84%D8%B0%D9%83%D9%8A-%D9%84%D9%8A%D8%B4-%D9%85%D8%A7-%D9%8A%D8%B4%D8%AD%D9%86%D8%9F-1796217139541"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "energie",
+  "probleme": "La borne ou le disjoncteur saute chaque fois que la clim démarre",
+  "variantes": [
+   "disjoncteur clim",
+   "démarrage progressif"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "h_clim",
+  "solutions_vues": [
+   "seule sur la prise, câble déroulé",
+   "démarrage progressif posé par un électricien"
+  ],
+  "sources": [
+   "https://easycarvan.com/knowledge/article/365",
+   "https://easycarvan.com/knowledge/article/356"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Je suis pris dans un vent de sable et je ne vois plus la route",
+  "variantes": [
+   "tempête de sable",
+   "visibilité nulle"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "ralentir, grande distance, quitter la route si on ne voit plus"
+  ],
+  "sources": [
+   "https://www.almuraba.net/?p=497418",
+   "https://easycarvan.com/forum/topic/%D8%B3%D8%B1%D8%B9%D8%A9-%D8%A7%D9%84%D9%83%D8%B1%D9%81%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9-%D9%88%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%AD-%D8%A7%D9%84%D8%AC%D8%A7%D9%86%D8%A8%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B7%D8%B1%D9%82-%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9%D8%A9-1796217139538"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Mon camping-car est couvert de sable fin : comment le laver sans le rayer ?",
+  "variantes": [
+   "laver après une tempête de sable"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_lavage",
+  "solutions_vues": [
+   "souffler, puis beaucoup d'eau",
+   "jamais un chiffon sec"
+  ],
+  "sources": [
+   "https://www.almuraba.net/?p=497418"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Après la piste, faut-il avancer la vidange et les filtres ?",
+  "variantes": [
+   "entretien après désert",
+   "conditions sévères"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "suivre la ligne « conditions sévères » du carnet du constructeur",
+   "filtre à air regardé après chaque sortie dans le sable"
+  ],
+  "sources": [
+   "https://easycarvan.com/forum/topic/%D8%B5%D9%8A%D8%A7%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%AA%D8%B1%D9%87%D9%88%D9%85-%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%8A%D8%AA-%D9%88%D8%A7%D9%84%D9%81%D9%84%D8%A7%D8%AA%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D8%B1-%D9%88%D8%A7%D9%84%D8%BA%D8%A8%D8%A7%D8%B1-1796217139547"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "porteur",
+  "probleme": "La boîte automatique chauffe dans les longues montées en été",
+  "variantes": [
+   "voyant température de boîte",
+   "boîte qui chauffe"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "dash",
+  "solutions_vues": [
+   "pauses, rapport bas, clim coupée dans la montée",
+   "ne jamais ignorer le voyant"
+  ],
+  "sources": [
+   "https://easycarvan.com/forum/topic/%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D9%8A%D8%B1-%D9%85%D8%B9-%D8%A7%D9%84%D9%83%D8%B1%D9%81%D8%A7%D9%86-%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D8%AD%D9%84%D9%88%D9%84-%D9%84%D8%AA%D8%A8%D8%B1%D9%8A%D8%AF-%D8%A7%D9%84%D9%82%D9%8A%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AD%D8%B1%D9%83-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B1--1786541157026"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "porteur",
+  "probleme": "J'ai peur qu'un pneu éclate sur l'autoroute à 45 °C",
+  "variantes": [
+   "pneu qui éclate chaleur",
+   "pression pneus canicule"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "tyres",
+  "solutions_vues": [
+   "pression à froid tôt le matin",
+   "jamais dégonfler un pneu chaud",
+   "âge des pneus"
+  ],
+  "sources": [
+   "https://al-ain.com/article/protecting-car-tires-from-summer-heat",
+   "https://www.emaratalyoum.com/life/life-style/2026-05-11-1.2044801",
+   "https://easycarvan.com/knowledge/article/338"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Mon petit compresseur s'est arrêté pendant que je regonflais les pneus",
+  "variantes": [
+   "compresseur 12 V qui coupe",
+   "compresseur brûlant"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "f_pneus_gonfle",
+  "solutions_vues": [
+   "le laisser reposer entre deux pneus",
+   "moteur en marche"
+  ],
+  "sources": [
+   "https://easycarvan.com/forum/topic/%D9%83%D9%85%D8%A8%D8%B1%D9%8A%D8%B3%D8%B1-%D8%A7%D9%84%D9%87%D9%88%D8%A7%D8%A1-%D8%AA%D8%AD%D8%AA-%D8%A7%D9%84%D9%85%D9%82%D8%B9%D8%AF-%D8%A3%D9%88-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D9%88%D8%B6-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D9%87%D9%88%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A8-%D8%A7%D9%84%D8%A2%D9%85%D9%86-1797729493025"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Après des kilomètres de tôle ondulée, le véhicule claque et penche d'un côté",
+  "variantes": [
+   "suspension fatiguée par les pistes"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "h_air",
+  "solutions_vues": [
+   "s'arrêter et faire contrôler : un ressort cassé se voit au véhicule qui penche"
+  ],
+  "sources": [
+   "https://easycarvan.com/forum/topic/%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D9%8F%D8%B9%D8%AF-%D8%AA%D8%B9%D9%84%D9%8A%D9%82-%D8%A7%D9%84%D9%83%D8%B1%D9%81%D8%A7%D9%86-%D8%A3%D9%88%D9%84-%D9%85%D8%A7-%D9%8A%D8%AA%D8%B9%D8%A8-%D9%81%D9%8A-%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%B1%D8%9F-1787126956208"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Je me suis planté dans le sable avec mon camping-car",
+  "variantes": [
+   "ensablé",
+   "enlisé sur une plage"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "rester sur le dur : le camping-car sert de base, pas de tout-terrain",
+   "ne pas insister, plaques sous les roues"
+  ],
+  "sources": [
+   "https://www.arabwheels.ae/blog/ar/%D8%A7%D9%84%D8%AA%D8%AE%D9%8A%D9%8A%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1-%D8%A8%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-4x4-%D9%86%D8%B5%D8%A7%D8%A6%D8%AD/",
+   "https://www.arabwheels.ae/blog/ar/%D8%A7%D9%84%D8%AA%D8%AE%D9%8A%D9%8A%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1-%D8%A8%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-4x4-%D9%86%D8%B5%D8%A7%D8%A6%D8%AD/"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Un chameau a surgi devant moi la nuit",
+  "variantes": [
+   "animaux sur les routes du désert",
+   "dromadaire sur la route"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "ne pas rouler la nuit",
+   "80 à 90 km/h au plus dans les zones signalées"
+  ],
+  "sources": [
+   "https://easycarvan.com/forum/topic/%D8%A7%D9%84%D8%A5%D8%A8%D9%84-%D8%A7%D9%84%D8%B3%D8%A7%D8%A6%D8%A8%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B7%D8%B1%D9%82-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%A9-%D9%83%D9%8A%D9%81-%D8%AA%D8%AA%D8%AC%D9%86%D8%A8-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D8%AF%D8%A7%D9%85%D8%9F-1796482494980"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "securite",
+  "probleme": "J'ai dormi dans une vallée à sec et l'eau est arrivée d'un coup",
+  "variantes": [
+   "oued en crue",
+   "dormir dans un lit de rivière"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "dormir en hauteur sur un sol dur, avec une sortie qui ne traverse pas le lit"
+  ],
+  "sources": [
+   "https://easycarvan.com/forum/topic/%D8%A7%D9%84%D8%AA%D8%AE%D9%8A%D9%8A%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B7%D8%B1-%D9%88%D8%A7%D9%84%D8%B3%D9%8A%D9%88%D9%84-%D9%88%D9%8A%D9%86-%D8%AA%D9%86%D8%B5%D8%A8-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%AD%D9%85%D9%8A-%D8%A7%D9%84%D9%83%D8%B1%D9%81%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%D8%9F-1796337185565",
+   "https://www.albayan.ae/uae/accidents/2021-11-07-1.4290918",
+   "https://ajel.sa/local/1mu6penira"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "securite",
+  "probleme": "Peut-on dormir moteur allumé pour garder la clim ?",
+  "variantes": [
+   "dormir avec la clim de la voiture",
+   "gaz d'échappement la nuit"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "x_co_alarme",
+  "solutions_vues": [
+   "non : rafraîchir avant de se coucher, puis couper",
+   "encore plus dangereux si le sable bouche l'échappement"
+  ],
+  "sources": [
+   "https://easycarvan.com/forum/topic/%D8%A7%D9%84%D9%86%D9%88%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B1-%D9%87%D9%84-%D9%87%D9%88-%D8%AE%D8%B7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D9%83%D9%8A%D9%81-%D8%B4%D8%BA%D8%A7%D9%84%D8%9F-1796482494974"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "sante",
+  "probleme": "Quelqu'un tient des propos confus et a la peau brûlante après une journée dehors",
+  "variantes": [
+   "coup de chaleur signes",
+   "insolation grave"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "urgence vitale : secours, ombre, rafraîchir, ne rien faire boire si la personne n'est pas bien consciente"
+  ],
+  "sources": [
+   "https://easycarvan.com/forum/topic/%D8%B6%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D8%B4%D9%85%D8%B3-%D9%88%D8%A7%D9%84%D8%AC%D9%81%D8%A7%D9%81-%D9%81%D9%8A-%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%B1-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%85%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A5%D8%B3%D8%B9%D8%A7%D9%81-1796482494979"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "sante",
+  "probleme": "Un scorpion m'a piqué au campement",
+  "variantes": [
+   "piqûre de scorpion",
+   "morsure de serpent"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "appeler les secours, rester calme, retirer les bagues",
+   "ni couper, ni aspirer, ni garrot"
+  ],
+  "sources": [
+   "https://easycarvan.com/forum/topic/%D9%84%D8%AF%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%AB%D8%B9%D8%A8%D8%A7%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B1-%D8%A7%D9%84%D8%A5%D8%B3%D8%B9%D8%A7%D9%81-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%AD-%D9%88%D8%A7%D9%84%D8%A3%D8%AE%D8%B7%D8%A7%D8%A1-1796482494978"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "famille",
+  "probleme": "Un enfant dort dans la cellule, je peux le laisser cinq minutes ?",
+  "variantes": [
+   "enfant seul dans le camping-car",
+   "bébé et chaleur"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "deja": "p_chaleur",
+  "solutions_vues": [
+   "jamais, même clim allumée : elle peut s'arrêter"
+  ],
+  "sources": [
+   "https://easycarvan.com/knowledge/article/371",
+   "https://www.sayidaty.net/node/1159391"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Mon store s'est arraché sur une rafale pendant que je dormais",
+  "variantes": [
+   "store cassé par le vent",
+   "store sorti la nuit"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "le rentrer avant de dormir et dès qu'on s'éloigne",
+   "la rafale vient d'en dessous : sangles et pente"
+  ],
+  "sources": [
+   "https://easycarvan.com/forum/topic/%D9%85%D8%B8%D9%84%D8%A9-%D8%A7%D9%84%D9%83%D8%B1%D9%81%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%AD-%D9%85%D8%AA%D9%89-%D8%AA%D8%B3%D9%83%D9%91%D8%B1%D9%87%D8%A7%D8%9F-1796217139549"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "On m'a fait partir de la plage au Maroc alors que tout le monde y dormait avant",
+  "variantes": [
+   "camping sauvage interdit Maroc",
+   "dormir sur la plage"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "campings et parkings gardés, de quelques dizaines à une centaine de dirhams la nuit"
+  ],
+  "sources": [
+   "https://www.hespress.com/1399428-1399428.html"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "vie",
+  "probleme": "Les habitants voient d'un mauvais œil nos longs séjours",
+  "variantes": [
+   "touristes qui ne dépensent rien",
+   "respect des habitants"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "acheter sur place, utiliser les campings, ne rien laisser derrière soi"
+  ],
+  "sources": [
+   "https://www.hespress.com/515002-515002.html"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "admin",
+  "probleme": "À Dubaï, il faut un permis pour dormir en caravane sur la plage",
+  "variantes": [
+   "permis de camper Émirats"
+  ],
+  "type": "admin",
+  "frequence": 1,
+  "deja": null,
+  "solutions_vues": [
+   "demande en ligne avant d'arriver, règles à revérifier"
+  ],
+  "sources": [
+   "https://www.albayan.ae/across-the-uae/news-and-reports/2020-01-14-1.3751960"
+  ],
+  "langue": "ar"
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "Je veux aménager mon fourgon au Maroc : combien ça coûte et combien de temps ?",
+  "variantes": [
+   "aménagement fourgon Maroc prix"
+  ],
+  "type": "projet",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "45 000 à 200 000 dirhams, 45 à 60 jours selon un atelier (article de presse)",
+   "beaucoup de matériel importé"
+  ],
+  "sources": [
+   "https://snrtnews.com/article/154766"
+  ],
+  "langue": "ar"
+ }
+]

@@ -8922,9 +8922,9 @@
   "reponse": "Au-dessus de 3,5 t, les vignettes ordinaires ne valent souvent plus rien : il faut un boîtier ou une taxe à part. Vos limites de vitesse baissent aussi, et certaines routes, ponts et villes vous sont fermés.",
   "verifier": [
    {
-    "quoi": "Votre chiffre",
-    "comment": "Case F.2 de la carte grise, pas le poids du jour.",
-    "si": "3 500 kg pile : vous êtes dans les règles des voitures."
+    "quoi": "Vos deux chiffres",
+    "comment": "Cases F.2 (poids autorisé) et F.1 (poids technique du constructeur) de la carte grise, pas le poids du jour.",
+    "si": "3 500 kg pile dans les deux : règles des voitures. F.2 à 3 500 mais F.1 plus haut : voyez la fiche Autriche, qui regarde la case F.1."
    },
    {
     "quoi": "Les panneaux",
@@ -8964,12 +8964,13 @@
     "nom": "Baisser le poids autorisé à 3,5 t",
     "pour": "Véhicule léger pour sa catégorie",
     "plus": "Permis B, règles simples",
-    "moins": "Peu de charge utile",
+    "moins": "Peu de charge utile ; l’Autriche regarde quand même le poids technique (case F.1)",
     "budget": "Sur devis",
     "qui": "atelier"
    }
   ],
   "chiffres": [
+   "Autriche : c'est la case F.1 qui compte ; exception jusqu'au 31 janvier 2029 pour les véhicules immatriculés et déjà mis à 3,5 t avant le 1er décembre 2023",
    "Suisse : taxe forfaitaire de 3,25 francs par jour",
    "Pologne : péage électronique obligatoire, camping-cars compris",
    "Slovaquie, Hongrie et Bulgarie : vignette aussi au-dessus de 3,5 t"
@@ -8977,6 +8978,7 @@
   "attention": "",
   "astuce": "",
   "voir": [
+   "autriche-go-box-f1",
    "pl-35t",
    "suisse",
    "autriche",
@@ -9002,6 +9004,11 @@
     "url": "https://www.digischool.fr/cours/panneaux-d-interdiction-d-acces-bte3",
     "titre": "digiSchool — Panneaux d’interdiction d’accès (B13 : poids autorisé)",
     "langue": "fr"
+   },
+   {
+    "url": "https://www.go-maut.at/unser-go-mautsystem/in-3-schritten-zur-go-maut/go-maut-fuer-schwere-wohnmobile/",
+    "titre": "Péage des camping-cars lourds, site officiel autrichien (ASFINAG)",
+    "langue": "de"
    }
   ],
   "confiance": "moyenne"

@@ -1,0 +1,1654 @@
+[
+ {
+  "theme": "energie",
+  "probleme": "Je n'ai plus aucun courant dans la cellule alors que ma batterie lithium est récente",
+  "variantes": [
+   "plus rien ne s'allume, batterie lithium",
+   "ma batterie lithium affiche 0 volt",
+   "batterie lithium endormie",
+   "le chargeur ne voit plus la batterie"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "no12v",
+  "solutions_vues": [
+   "Vérifier d'abord l'interrupteur général et le gros fusible près de la batterie",
+   "Se brancher au 230 V : la charge réveille souvent la batterie",
+   "Rallumer la batterie dans son application",
+   "Chargeur pour lithium avec fonction de réveil",
+   "Ne jamais ouvrir la batterie ni contourner sa protection"
+  ],
+  "sources": [
+   "https://linderscampers.nl/faq-elektra/",
+   "https://www.acculaders.nl/blogs/blog-acculaders/lifepo4-accu-laadt-niet-error-bms/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Le tableau de commande de la cellule est figé, il ne répond plus",
+  "variantes": [
+   "écran bloqué",
+   "mon panneau affiche une erreur après l'hiver",
+   "comment redémarrer le tableau de la cellule"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "x_touches",
+  "solutions_vues": [
+   "Couper toutes les alimentations quelques minutes : 230 V, interrupteur général et panneau solaire",
+   "Rallumer dans l'ordre et regarder les fusibles",
+   "Si l'erreur revient : atelier"
+  ],
+  "sources": [
+   "https://linderscampers.nl/faq-elektra/",
+   "https://www.dicar.be/faq/controlepaneel-motorhome/controlepaneel-mclouis-hoe-moet-je-dit-resetten/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Je suis branché à la borne mais je n'ai pas de 230 V",
+  "variantes": [
+   "la borne marche chez le voisin",
+   "mon câble est neuf mais rien n'arrive",
+   "la prise extérieure ne donne rien"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "no230",
+  "solutions_vues": [
+   "Essayer un autre câble : un fil coupé à l'intérieur ne se voit pas",
+   "Essayer une autre borne",
+   "Regarder le disjoncteur de la borne puis celui du camping-car"
+  ],
+  "sources": [
+   "https://linderscampers.nl/faq-elektra/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Mon moteur ne démarre plus après avoir écouté la radio à l'arrêt",
+  "variantes": [
+   "la radio a vidé la batterie du moteur",
+   "interrupteur média oublié",
+   "batterie de démarrage vide le matin"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "start",
+  "solutions_vues": [
+   "Chercher l'interrupteur qui garde la radio allumée contact coupé",
+   "Écouter sur une enceinte ou une radio branchée sur la cellule",
+   "Démarrer avec des câbles ou un booster"
+  ],
+  "sources": [
+   "https://linderscampers.nl/faq-elektra/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Ma batterie moteur est à plat mais ma batterie cellule est pleine : puis-je m'en servir ?",
+  "variantes": [
+   "démarrer avec la batterie de la cellule",
+   "bouton de secours pour démarrer",
+   "recharger la batterie moteur avec les panneaux solaires"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Certains véhicules récents ont un bouton de secours sur le chargeur : la batterie cellule recharge la batterie moteur",
+   "Un petit appareil peut entretenir la batterie moteur depuis la batterie cellule",
+   "Booster de démarrage à bord"
+  ],
+  "sources": [
+   "https://linderscampers.nl/faq-elektra/",
+   "https://www.vanlifeplatform.nl/een-lege-startaccu-in-je-camper-voorkomen/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Mon Sprinter vide sa batterie de démarrage quand il ne roule pas : y a-t-il un mode repos ?",
+  "variantes": [
+   "batterie Sprinter vide après l'hiver",
+   "mode veille Mercedes camping-car",
+   "le garage parle d'un mode repos"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Activer le mode repos dans le menu du véhicule, contact mis",
+   "Couper aussi l'interrupteur général de la cellule",
+   "À la remise en route, vérifier que l'alarme et les services connectés sont revenus"
+  ],
+  "sources": [
+   "https://www.campingtrend.nl/nieuws/lege-startaccu-mercedes-sprinter-voorkomen-mbux-ruststand/",
+   "https://www.dicar.be/faq/startaccu-startbatterij/de-stand-by-stand-in-uw-motorhome-op-mercedes-sprinter-basis/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Ma batterie cellule ne se recharge plus : comment savoir ce qui est en panne ?",
+  "variantes": [
+   "elle ne charge ni en roulant ni à la borne",
+   "est-ce la batterie ou le chargeur ?",
+   "j'ai changé la batterie pour rien"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "deja": "nocharge",
+  "solutions_vues": [
+   "Tester une seule source à la fois : borne, puis moteur, puis soleil",
+   "Mesurer la tension aux bornes pendant la charge",
+   "Souvent la batterie est bonne : relais, booster ou masse",
+   "Si cela coupe après 10 à 20 minutes : ça chauffe"
+  ],
+  "sources": [
+   "https://www.compactliving.be/blog/elektriciteit-off-grid-systemen-23/camperaccu-laadt-niet-storing-zoeken-132",
+   "https://www.fluitmanautos.nl/kennisbank/camper-accu-en-laadsysteem/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Mes panneaux souples chargent un peu puis s'arrêtent",
+  "variantes": [
+   "le régulateur affiche une charge qui retombe à zéro",
+   "20 volts débranché, rien branché",
+   "panneaux bon marché"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "h_solaire",
+  "solutions_vues": [
+   "Mesurer la tension du panneau seul puis branché",
+   "Soupçonner un régulateur bas de gamme ou mal réglé",
+   "Vérifier les connexions"
+  ],
+  "sources": [
+   "https://www.circuitsonline.net/forum/view/145142"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Mon panneau solaire neuf ne recharge plus la batterie",
+  "variantes": [
+   "le voyant du régulateur est faible",
+   "mon testeur à voyants dit que tout va bien",
+   "panneau posé moi-même qui ne charge pas"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "h_solaire",
+  "solutions_vues": [
+   "Utiliser un vrai multimètre : les testeurs à voyants trompent",
+   "Mesurer aux bornes du régulateur, côté panneau puis côté batterie"
+  ],
+  "sources": [
+   "https://www.circuitsonline.net/forum/view/141038"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Faut-il laisser mes batteries dans le camping-car pendant le gardiennage d'hiver ?",
+  "variantes": [
+   "batteries en hiver sans prise",
+   "batterie morte au printemps",
+   "à quel niveau laisser une lithium l'hiver"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "winter",
+  "solutions_vues": [
+   "Plomb, gel ou AGM : laisser pleine et recharger de temps en temps",
+   "Lithium : laisser à moitié pleine, jamais recharger sous 0 °C",
+   "Une consommation cachée vide la batterie : couper l'interrupteur général",
+   "Un tout petit panneau ne suffit pas à compenser"
+  ],
+  "sources": [
+   "https://campertjekopen.nl/camperaccu-winterstalling/",
+   "https://www.camperscaravans.nl/kampeernieuws/camper-de-winter-door-dit-gaat-het-vaakst-mis__12684"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Branché tout l'hiver à la prise, ma batterie moteur était vide au printemps",
+  "variantes": [
+   "le chargeur ne recharge que la cellule",
+   "batterie de démarrage vide malgré le branchement"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "x_batmot230",
+  "solutions_vues": [
+   "Contrôler la tension de la batterie moteur une heure après le branchement",
+   "Ajouter un chargeur d'entretien pour la batterie moteur",
+   "Faire vérifier la sortie du chargeur"
+  ],
+  "sources": [
+   "https://www.acsifreelife.nl/kampeerartikelen/stroom-energie/va-accu-stroom-stalling/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Mon moniteur de batterie dit 100 % mais tout s'éteint",
+  "variantes": [
+   "pourcentage faux",
+   "le niveau de batterie ne bouge pas",
+   "moniteur mal branché"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "x_moniteur",
+  "solutions_vues": [
+   "Vérifier qu'aucun fil de masse n'est branché directement sur la batterie, hors du boîtier de mesure",
+   "Refaire une charge complète pour remettre le compteur d'accord"
+  ],
+  "sources": [
+   "https://www.compactliving.be/blog/elektriciteit-off-grid-systemen-23/camperaccu-laadt-niet-storing-zoeken-132"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "J'ai coupé l'interrupteur général et ma batterie ne se recharge plus, même branché",
+  "variantes": [
+   "branché mais interrupteur coupé",
+   "clé rouge coupée pendant l'hiver",
+   "batterie vide malgré la prise"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "nocharge",
+  "solutions_vues": [
+   "Sur certains modèles, interrupteur coupé, la batterie cellule ne reçoit plus rien, ni de la borne ni du moteur",
+   "Remettre l'interrupteur avant de brancher",
+   "Tester : la tension doit monter une fois branché"
+  ],
+  "sources": [
+   "https://www.dicar.be/wp-content/uploads/2024/05/Dicar_Handleiding_gebruikvanjouwmotorhome2024.pdf"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Mon chargeur de bord a grillé juste après une réparation de la pompe à eau",
+  "variantes": [
+   "le bloc électrique a lâché après un branchement",
+   "chargeur neuf hors de prix",
+   "court-circuit en changeant la pompe"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Couper le 230 V, le solaire et l'interrupteur général avant de toucher à un appareil 12 V",
+   "Contrôler les fusibles avant de conclure",
+   "Demander un devis de réparation du bloc avant un neuf"
+  ],
+  "sources": [
+   "https://www.acsifreelife.nl/tips-trends/va-kapotte-omvormer/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Dès que je branche la friteuse à air, la borne du camping saute",
+  "variantes": [
+   "le disjoncteur du camping tombe",
+   "airfryer dans le camping-car",
+   "combien d'ampères pour ma cafetière"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "x_combine_borne",
+  "solutions_vues": [
+   "Un appareil de 2 000 W prend environ 9 ampères à lui seul",
+   "Ne pas l'allumer avec le chauffe-eau ou la clim",
+   "Choisir un modèle moins puissant"
+  ],
+  "sources": [
+   "https://vlaamsemobilhomereizigers.weebly.com/uploads/1/3/4/8/134845087/handleiding_camperen_feb2022.pdf"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "La prise allume-cigare de la cabine ne marche plus moteur arrêté",
+  "variantes": [
+   "la glacière s'arrête dès que je coupe le contact",
+   "prise 12 V de cabine morte à l'arrêt"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "p_prise",
+  "solutions_vues": [
+   "Normal sur beaucoup de porteurs : elle suit le contact",
+   "Utiliser une prise 12 V reliée à la batterie cellule"
+  ],
+  "sources": [
+   "https://vlaamsemobilhomereizigers.weebly.com/uploads/1/3/4/8/134845087/handleiding_camperen_feb2022.pdf"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "J'ai démarré le moteur alors que le camping-car était encore branché au 230 V : est-ce grave ?",
+  "variantes": [
+   "moteur allumé branché à la borne",
+   "démarrer avec le câble encore branché"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": "x_prise_borne",
+  "solutions_vues": [
+   "À éviter : cela peut abîmer l'électronique du chargeur ou du frigo sur certains véhicules",
+   "Débrancher d'abord, démarrer ensuite"
+  ],
+  "sources": [
+   "https://www.dicar.be/wp-content/uploads/2024/05/Dicar_Handleiding_gebruikvanjouwmotorhome2024.pdf",
+   "https://vlaamsemobilhomereizigers.weebly.com/uploads/1/3/4/8/134845087/handleiding_camperen_feb2022.pdf"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Mon frigo bipe sans arrêt alors qu'il fait du froid",
+  "variantes": [
+   "le frigo sonne la nuit",
+   "bip du frigo porte fermée",
+   "alarme de porte du frigo"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_frigoporte",
+  "solutions_vues": [
+   "La porte est mal fermée ou son contact ne la voit pas : rouvrir et refermer franchement",
+   "Retirer ce qui dépasse dans la porte"
+  ],
+  "sources": [
+   "https://linderscampers.nl/faq-koelkast/"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Mon frigo se met en panne au gaz juste après un changement de bouteille",
+  "variantes": [
+   "frigo en défaut gaz",
+   "le frigo ne s'allume plus au gaz",
+   "plusieurs essais pour allumer le frigo"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "h_frigo",
+  "solutions_vues": [
+   "Allumer d'abord un feu de la plaque pour chasser l'air du tuyau",
+   "Relancer le frigo plusieurs fois",
+   "Pas de petit « tic-tic » : l'allumage est en cause, atelier"
+  ],
+  "sources": [
+   "https://linderscampers.nl/faq-koelkast/"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Mon frigo affiche une panne qui ne part pas, même en l'éteignant",
+  "variantes": [
+   "voyant rouge du frigo qui revient",
+   "comment réinitialiser le frigo",
+   "panne mémorisée frigo"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "h_frigo",
+  "solutions_vues": [
+   "Éteindre et rallumer ne suffit pas toujours : faire la remise à zéro décrite dans la notice",
+   "Essayer une autre énergie : si cela marche au 230 V, c'est le gaz"
+  ],
+  "sources": [
+   "https://linderscampers.nl/faq-koelkast/"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "À l'arrêt pour faire le plein, mon frigo ne repasse pas au gaz tout de suite",
+  "variantes": [
+   "frigo automatique qui attend",
+   "le frigo ne fait plus de froid à la pause",
+   "frigo automatique 15 minutes"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "h_frigo",
+  "solutions_vues": [
+   "C'est voulu : le frigo automatique attend une vingtaine de minutes après l'arrêt du moteur, par sécurité dans les stations"
+  ],
+  "sources": [
+   "https://linderscampers.nl/faq-koelkast/"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Mon frigo ne marche pas en roulant et mon marchepied ne rentre plus tout seul",
+  "variantes": [
+   "frigo en 12 V ne marche pas",
+   "plusieurs choses ne marchent plus moteur tournant"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "h_frigo",
+  "solutions_vues": [
+   "Les deux attendent le même signal du moteur : s'ils sont muets ensemble, c'est ce fil ou son fusible",
+   "Le dire à l'atelier fait gagner du temps"
+  ],
+  "sources": [
+   "https://linderscampers.nl/faq-koelkast/"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Il fait 33 °C et mon frigo monte à 12 °C : dois-je le mettre au maximum ?",
+  "variantes": [
+   "frigo tiède en canicule",
+   "régler le frigo quand il fait chaud",
+   "frigo à fond qui givre"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "p_frigochaud",
+  "solutions_vues": [
+   "Par très forte chaleur, un cran plus bas refroidit parfois mieux que le maximum",
+   "Garer les grilles du frigo à l'ombre",
+   "Mettre des aliments déjà froids",
+   "Compter au mieux une vingtaine de degrés de moins que dehors"
+  ],
+  "sources": [
+   "https://linderscampers.nl/faq-koelkast/",
+   "https://www.noorderzon-campers.nl/veelgestelde-vragen/meest-voorkomende-vragen-over-storingen-onderweg/",
+   "https://www.dicar.be/wp-content/uploads/2024/05/Dicar_Handleiding_gebruikvanjouwmotorhome2024.pdf"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Mon frigo à compresseur fait trop de bruit la nuit",
+  "variantes": [
+   "frigo bruyant qui réveille",
+   "mode nuit du frigo"
+  ],
+  "type": "vie",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Activer le mode nuit ou silencieux s'il existe",
+   "Refroidir à fond le soir avant de le passer en mode nuit"
+  ],
+  "sources": [
+   "https://linderscampers.nl/faq-koelkast/"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Mon frigo s'éteint dès que je coupe l'interrupteur général de la cellule",
+  "variantes": [
+   "frigo au gaz qui s'arrête",
+   "le frigo a besoin de 12 V ?"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "h_frigo",
+  "solutions_vues": [
+   "Normal : même au gaz ou au 230 V, sa commande a besoin du 12 V",
+   "Laisser l'interrupteur allumé pendant tout le voyage"
+  ],
+  "sources": [
+   "https://www.noorderzon-campers.nl/veelgestelde-vragen/meest-voorkomende-vragen-over-storingen-onderweg/"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Je viens de changer la bouteille et plus rien ne marche au gaz",
+  "variantes": [
+   "bouteille pleine mais pas de gaz",
+   "le bouton vert du tuyau est ressorti",
+   "chauffage en panne après changement de bouteille"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "deja": "nogas",
+  "solutions_vues": [
+   "Appuyer quelques secondes sur le bouton de sécurité du tuyau",
+   "Vérifier que l'inverseur vise la bonne bouteille",
+   "Réarmer le capteur de choc du détendeur",
+   "Ouvrir la bouteille tout doucement",
+   "Allumer un feu pour chasser l'air"
+  ],
+  "sources": [
+   "https://carthagocampers.com/faq-veel-voorkomende-storingen-problemen-oplossingen/",
+   "https://www.noorderzon-campers.nl/veelgestelde-vragen/meest-voorkomende-vragen-over-storingen-onderweg/",
+   "https://vlaamsemobilhomereizigers.weebly.com/uploads/1/3/4/8/134845087/handleiding_camperen_feb2022.pdf"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Les flammes de ma plaque sont jaunes au lieu d'être bleues",
+  "variantes": [
+   "flamme orange",
+   "la casserole noircit",
+   "gaz sale"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "burn",
+  "solutions_vues": [
+   "Aérer et ne plus s'en servir pour chauffer longtemps",
+   "Faire contrôler brûleur et détendeur à l'atelier"
+  ],
+  "sources": [
+   "https://carthagocampers.com/faq-veel-voorkomende-storingen-problemen-oplossingen/"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Avec ma bouteille légère, le chauffage s'arrête quand il gèle",
+  "variantes": [
+   "bouteille composite et chauffage",
+   "la bouteille givre et le chauffage se coupe",
+   "débit de gaz trop faible au froid"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Une bouteille légère donne moins de gaz par grand froid, surtout quand elle est presque vide",
+   "Le chauffage peut demander jusqu'à 1,5 kg de gaz par heure",
+   "Mettre la bouteille la plus pleine en service, ou une bouteille en acier l'hiver"
+  ],
+  "sources": [
+   "https://www.dicar.be/wp-content/uploads/2024/05/Dicar_Handleiding_gebruikvanjouwmotorhome2024.pdf"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Peut-on échanger sa bouteille de gaz en Espagne ou au Portugal ?",
+  "variantes": [
+   "bouteille de mon pays refusée",
+   "raccord de gaz différent à l'étranger",
+   "échanger bouteille Belgique France"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_gazetranger",
+  "solutions_vues": [
+   "Non : raccords et marques changent d'un pays à l'autre",
+   "Partir avec assez de gaz",
+   "Prévoir les adaptateurs ou une bouteille du pays"
+  ],
+  "sources": [
+   "https://www.dicar.be/faq/gasflessen/gas-en-lpg-algemene-werking-en-tips/"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Mon chauffage ne part pas alors qu'il marchait hier",
+  "variantes": [
+   "chauffage en défaut en vacances",
+   "le chauffage essaie puis s'arrête",
+   "neuf fois sur dix c'est le gaz"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "deja": "heater",
+  "solutions_vues": [
+   "Vérifier d'abord le gaz : bouteille, bouton de sécurité du tuyau, robinet intérieur",
+   "Allumer la plaque : si elle ne marche pas non plus, c'est le gaz",
+   "Batterie faible : se brancher"
+  ],
+  "sources": [
+   "https://www.noorderzon-campers.nl/veelgestelde-vragen/meest-voorkomende-vragen-over-storingen-onderweg/"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Mon chauffage fuit pour un petit joint, et on veut me changer tout l'ensemble",
+  "variantes": [
+   "1 740 euros pour un joint",
+   "pièce non vendue seule",
+   "brûleur entier à changer"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "p_alde",
+  "solutions_vues": [
+   "Demander un geste commercial à la marque, facture d'entretien à l'appui",
+   "Faire faire un second devis chez un spécialiste du chauffage"
+  ],
+  "sources": [
+   "https://www.acsifreelife.nl/campers/techniek-en-praktijk/verwarming-lekt/"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Mon chauffe-eau au gaz s'éteint quand il y a du vent",
+  "variantes": [
+   "la flamme du chauffe-eau s'éteint",
+   "chauffe-eau en panne au bord de la mer",
+   "vent dans la grille du chauffe-eau"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "nohotwater",
+  "solutions_vues": [
+   "Tourner le véhicule pour que la grille soit à l'abri du vent",
+   "Attendre puis relancer",
+   "Si cela arrive sans vent : atelier"
+  ],
+  "sources": [
+   "https://www.dicar.be/wp-content/uploads/2024/05/Dicar_Handleiding_gebruikvanjouwmotorhome2024.pdf"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Faut-il faire tourner le chauffage au gazole l'été ?",
+  "variantes": [
+   "chauffage diesel qui s'encrasse",
+   "chauffage gazole en panne à l'automne"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Le faire tourner une demi-heure par mois, toute l'année"
+  ],
+  "sources": [
+   "https://www.dicar.be/wp-content/uploads/2024/05/Dicar_Handleiding_gebruikvanjouwmotorhome2024.pdf"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Dès que j'allume la pompe, l'eau coule sous le camping-car",
+  "variantes": [
+   "l'eau ressort par dessous",
+   "réservoir qui se vide tout seul",
+   "fuite après l'hiver"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_flaque",
+  "solutions_vues": [
+   "Refermer la vanne antigel du chauffe-eau et les vidanges",
+   "Couper la pompe pendant qu'on cherche"
+  ],
+  "sources": [
+   "https://carthagocampers.com/faq-veel-voorkomende-storingen-problemen-oplossingen/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "La vanne antigel ne veut pas rester fermée",
+  "variantes": [
+   "le bouton bleu ressort",
+   "la vanne se rouvre au remplissage",
+   "il fait 5 degrés et l'eau repart"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_flaque",
+  "solutions_vues": [
+   "Chauffer la cellule : elle ne se referme qu'au-dessus de 7 °C",
+   "Recharger la batterie si la vanne est électrique",
+   "Elle se rouvre au chaud : à remplacer"
+  ],
+  "sources": [
+   "https://carthagocampers.com/faq-veel-voorkomende-storingen-problemen-oplossingen/",
+   "https://www.dicar.be/faq/waterleidingen/frost-control-waterlek-tijdens-de-winter/",
+   "https://camper-style.nl/vriesgevaar-zo-tap-je-het-watersysteem-in-je-camper-correct-af-en-voorkom-je-dure-schade-424070/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "J'ai vidangé avant l'hiver et mon chauffe-eau a quand même éclaté",
+  "variantes": [
+   "oublié une vanne de vidange",
+   "le robinet a gelé",
+   "dégât de gel découvert au printemps"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "winter",
+  "solutions_vues": [
+   "Repérer toutes les vannes : de 2 à 6 selon le modèle, parfois sous un lit ou un meuble",
+   "Laisser tous les robinets ouverts, poignée au milieu, douchettes comprises",
+   "La vanne antigel ne protège que le chauffe-eau, pas la pompe ni les robinets",
+   "Photographier les vannes le jour de la livraison"
+  ],
+  "sources": [
+   "https://camper-style.nl/vriesgevaar-zo-tap-je-het-watersysteem-in-je-camper-correct-af-en-voorkom-je-dure-schade-424070/",
+   "https://www.camperscaravans.nl/kampeernieuws/camper-de-winter-door-dit-gaat-het-vaakst-mis__12684"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Un seul robinet ne met plus la pompe en route",
+  "variantes": [
+   "la pompe marche à la cuisine mais pas à la douche",
+   "robinet mort"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_robinet",
+  "solutions_vues": [
+   "Le petit contact électrique de ce robinet est usé : le robinet ou son contact se change"
+  ],
+  "sources": [
+   "https://carthagocampers.com/faq-veel-voorkomende-storingen-problemen-oplossingen/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Un boîtier cliquette dans le placard quand j'ouvre l'eau",
+  "variantes": [
+   "tic-tic dans la boîte à fusibles",
+   "la pompe force",
+   "bruit électrique quand l'eau coule"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "h_pompe",
+  "solutions_vues": [
+   "La pompe tire trop de courant parce qu'elle force : la détartrer avec un produit prévu pour camping-car ou la changer",
+   "Nettoyer son filtre"
+  ],
+  "sources": [
+   "https://www.acsifreelife.nl/caravans/techniek-praktijk/va-een-tikkende-zekeringkast/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Ma pompe immergée tourne mais l'eau ne vient pas",
+  "variantes": [
+   "pompe désamorcée",
+   "bulle d'air dans la pompe",
+   "pas d'eau après un plein"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "h_pompe",
+  "solutions_vues": [
+   "Une bulle d'air est coincée : pompe coupée, la secouer doucement dans l'eau",
+   "Vérifier qu'il y a assez d'eau"
+  ],
+  "sources": [
+   "https://www.noorderzon-campers.nl/veelgestelde-vragen/meest-voorkomende-vragen-over-storingen-onderweg/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Mon réservoir s'est vidé en roulant : faut-il couper la pompe ?",
+  "variantes": [
+   "pompe allumée en roulant",
+   "plus d'eau à l'arrivée"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Toujours couper la pompe avant de partir : si la vanne antigel s'ouvre ou qu'un robinet fuit, elle vide tout le réservoir"
+  ],
+  "sources": [
+   "https://www.dicar.be/wp-content/uploads/2024/05/Dicar_Handleiding_gebruikvanjouwmotorhome2024.pdf"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Comment rouler avec seulement 20 litres d'eau pour gagner du poids ?",
+  "variantes": [
+   "vider une partie du réservoir",
+   "bouton du réservoir à moitié ouvert",
+   "trop-plein 20 litres"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Sur certains réservoirs, le bouton de vidange a une position au milieu qui garde environ 20 litres",
+   "Refermer à fond avant de refaire le plein"
+  ],
+  "sources": [
+   "https://vlaamsemobilhomereizigers.weebly.com/uploads/1/3/4/8/134845087/handleiding_camperen_feb2022.pdf"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "L'évacuation de l'évier fuit depuis que j'y verse l'eau bouillante des pâtes",
+  "variantes": [
+   "tuyau d'eaux grises qui fuit",
+   "eau bouillante dans l'évier"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "p_doucheevac",
+  "solutions_vues": [
+   "Les tuyaux minces se déforment : laisser refroidir l'eau ou la couper d'eau froide",
+   "Faire resserrer ou changer le raccord"
+  ],
+  "sources": [
+   "https://camperpunt.nl/handige-weetjes/"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "Le voyant de ma cassette dit qu'elle est pleine alors que je viens de la vider",
+  "variantes": [
+   "voyant rouge des toilettes après vidange",
+   "flotteur de cassette coincé"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "c_tank_niveau",
+  "solutions_vues": [
+   "Le flotteur est coincé : le secouer fort l'abîme",
+   "Rincer à l'eau claire et vérifier qu'il bouge librement"
+  ],
+  "sources": [
+   "https://www.dicar.be/wp-content/uploads/2024/05/Dicar_Handleiding_gebruikvanjouwmotorhome2024.pdf"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Mon sol s'enfonce et craque devant la cuisine, pourtant il n'est pas mouillé",
+  "variantes": [
+   "plancher mou devant l'évier",
+   "sol souple à l'entrée",
+   "le sol fait clic quand je marche"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_plancher",
+  "solutions_vues": [
+   "Les couches du plancher se sont décollées : faire d'abord mesurer l'humidité",
+   "Atelier : injection de résine par dessous, ou plaques de renfort",
+   "Agir tôt, la zone s'agrandit"
+  ],
+  "sources": [
+   "https://www.acsifreelife.nl/caravans/techniek-praktijk/va-waarom-kraakt-de-vloer-van-onze-caravan/",
+   "https://www.camperbouwenonderhoud.nl/vloerproblemen-camper-herkennen-oplossen/",
+   "https://wisselinkcaravans.nl/werkplaats/schadereparatie/bodemreparatie"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Le store du lanterneau s'est déformé en plein soleil",
+  "variantes": [
+   "store de toit gondolé",
+   "lanterneau fermé en été",
+   "occultant fondu"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_storeplisse",
+  "solutions_vues": [
+   "Ne jamais fermer l'occultant à fond en plein soleil : la chaleur reste coincée contre le plastique",
+   "Laisser toujours une partie ouverte, avec la moustiquaire sur le reste",
+   "Rouvrir les stores de toit avant de rouler"
+  ],
+  "sources": [
+   "https://www.dicar.be/wp-content/uploads/2024/05/Dicar_Handleiding_gebruikvanjouwmotorhome2024.pdf"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "De l'eau est entrée par le lanterneau après un lavage au jet haute pression",
+  "variantes": [
+   "infiltration après le lavage",
+   "karcher sur le toit"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_lavage",
+  "solutions_vues": [
+   "Un lanterneau supporte la pluie, pas un jet puissant : rester loin et ne jamais viser les joints"
+  ],
+  "sources": [
+   "https://www.dicar.be/wp-content/uploads/2024/05/Dicar_Handleiding_gebruikvanjouwmotorhome2024.pdf"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Mes fenêtres se sont couvertes de petites fissures après un nettoyage",
+  "variantes": [
+   "vitres en plastique étoilées",
+   "fissures près des charnières",
+   "produit à vitres sur baie de camping-car"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Pas de produit à vitres ordinaire ni d'alcool : ils font craquer le plastique",
+   "Rincer à grande eau d'abord, puis un produit pour vitres acryliques",
+   "Demander quel produit utilise la station de lavage"
+  ],
+  "sources": [
+   "https://campertraveling.nl/onderhoud-je-ramen-deel-1-reinigen/"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Mon lit électrique ne s'arrête plus à la bonne hauteur",
+  "variantes": [
+   "lit de pavillon déréglé",
+   "le lit descend trop bas",
+   "lit bloqué batterie faible"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "bedlift",
+  "solutions_vues": [
+   "Une batterie faible peut effacer ses réglages : recharger, puis refaire le réglage de la notice",
+   "Ne rien laisser dessus et ne pas le pousser à la main",
+   "Repérer la manivelle de secours avant d'en avoir besoin"
+  ],
+  "sources": [
+   "https://www.dicar.be/wp-content/uploads/2024/05/Dicar_Handleiding_gebruikvanjouwmotorhome2024.pdf"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Ça bipe au démarrage et je ne trouve pas pourquoi",
+  "variantes": [
+   "alarme au démarrage du camping-car",
+   "marchepied pas rentré",
+   "bip en tournant la clé"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "step",
+  "solutions_vues": [
+   "C'est le plus souvent le marchepied resté sorti : le rentrer avec son interrupteur"
+  ],
+  "sources": [
+   "https://www.noorderzon-campers.nl/veelgestelde-vragen/meest-voorkomende-vragen-over-storingen-onderweg/"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Mon antenne satellite ne se replie plus et je dois partir",
+  "variantes": [
+   "parabole bloquée levée",
+   "antenne qui reste dressée"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "h_sat",
+  "solutions_vues": [
+   "Vérifier son fusible, couper et remettre le courant",
+   "Mettre le contact : beaucoup se replient au démarrage",
+   "Repli à la main avec l'outil de la notice, avant de rouler"
+  ],
+  "sources": [
+   "https://www.dicar.be/wp-content/uploads/2024/05/Dicar_Handleiding_gebruikvanjouwmotorhome2024.pdf"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Dans le sud de l'Espagne, je n'ai plus la télévision par satellite",
+  "variantes": [
+   "plus de chaînes au Portugal",
+   "parabole trop petite dans le Sud"
+  ],
+  "type": "manque",
+  "frequence": 2,
+  "deja": "h_sat",
+  "solutions_vues": [
+   "Dans l'extrême Sud, il faut une parabole plus grande : 85 cm conseillés",
+   "Régler l'inclinaison de la tête",
+   "Ou regarder par internet"
+  ],
+  "sources": [
+   "https://vlaamsemobilhomereizigers.weebly.com/uploads/1/3/4/8/134845087/handleiding_camperen_feb2022.pdf"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "L'autoradio est muet dans le camping-car que j'ai loué",
+  "variantes": [
+   "la radio ne s'allume pas",
+   "interrupteur radio caché"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "p_autoradio",
+  "solutions_vues": [
+   "Chercher un petit interrupteur près du tableau de bord ou de l'entrée : il coupe la radio"
+  ],
+  "sources": [
+   "https://www.noorderzon-campers.nl/veelgestelde-vragen/meest-voorkomende-vragen-over-storingen-onderweg/"
+  ]
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "Où poser le panneau solaire quand il y a déjà une antenne sur le toit ?",
+  "variantes": [
+   "ombre de l'antenne sur le panneau",
+   "panneau qui charge dix fois moins"
+  ],
+  "type": "projet",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Pas sous l'antenne : l'ombre fait tomber la charge presque à rien",
+   "Dessiner le toit et les ombres avant de percer"
+  ],
+  "sources": [
+   "https://vlaamsemobilhomereizigers.weebly.com/uploads/1/3/4/8/134845087/handleiding_camperen_feb2022.pdf"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Le pare-brise de mon intégral est fissuré : combien cela coûte ?",
+  "variantes": [
+   "pare-brise d'intégral 4 400 euros",
+   "changer un grand pare-brise au camping"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Compter une demi-journée, parfois sur place par un spécialiste",
+   "Vérifier le plafond bris de glace du contrat",
+   "Faire réparer un éclat avant qu'il ne devienne fissure"
+  ],
+  "sources": [
+   "https://www.acsifreelife.nl/campers/techniek-en-praktijk/voorruit-camper-vervangen/"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "J'ai remis 5 litres d'huile parce que la jauge était à zéro, et le moteur a cassé",
+  "variantes": [
+   "trop d'huile dans le moteur",
+   "jauge d'huile mal lue",
+   "garantie refusée pour erreur d'huile"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Mesurer à plat, moteur arrêté depuis un moment, et refaire la mesure",
+   "Ajouter un demi-litre à la fois",
+   "Un doute : appeler l'assistance avant d'ajouter"
+  ],
+  "sources": [
+   "https://www.degeschillencommissie.nl/uitspraken/geen-garantie-door-verkeerd-gebruik-camper/"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Une fouine a rongé les câbles sous le capot",
+  "variantes": [
+   "câbles mordus sous le capot",
+   "durite percée par une bête",
+   "odeur d'animal dans le moteur",
+   "voyant moteur après une nuit dehors"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_souris",
+  "solutions_vues": [
+   "Ne pas repartir sans regarder les câbles et les durites",
+   "Faire nettoyer le moteur : c'est l'odeur d'une autre fouine qui rend agressif",
+   "Garage fermé, gaines rigides ou plaques électriques posées par un atelier",
+   "Ultrasons : pas prouvés"
+  ],
+  "sources": [
+   "https://www.campingtrend.nl/nieuws/toerisme-steenmarters-marterschade/",
+   "https://www.allianzdirect.nl/blog/wilde-knaagdieren-onder-motorkap/"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Le voyant AdBlue s'allume : combien de kilomètres me reste-t-il ?",
+  "variantes": [
+   "plein d'AdBlue en vacances",
+   "le message AdBlue reste après le plein"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_adblue",
+  "solutions_vues": [
+   "Environ 1 200 km entre le premier message et le blocage sur les véhicules de ce loueur",
+   "Après le plein, laisser le contact deux minutes avant de démarrer"
+  ],
+  "sources": [
+   "https://www.noorderzon-campers.nl/veelgestelde-vragen/meest-voorkomende-vragen-over-storingen-onderweg/"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Du gazole dans le réservoir d'eau, ou de l'eau dans le gazole : que faire ?",
+  "variantes": [
+   "trompé de bouchon",
+   "eau dans le gazole",
+   "gazole dans l'eau propre"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "x_erreurcarburant",
+  "solutions_vues": [
+   "Gazole dans l'eau : ne pas allumer la pompe, pour ne pas salir les tuyaux",
+   "Eau dans le gazole : ne pas démarrer, ne pas mettre le contact, appeler l'assistance"
+  ],
+  "sources": [
+   "https://www.dicar.be/wp-content/uploads/2024/05/Dicar_Handleiding_gebruikvanjouwmotorhome2024.pdf"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Mon frein à main est resté collé après une nuit de gel",
+  "variantes": [
+   "frein à main gelé",
+   "roue bloquée le matin"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_freinmain",
+  "solutions_vues": [
+   "Par grand froid, laisser une vitesse et des cales plutôt que le frein à main"
+  ],
+  "sources": [
+   "https://vlaamsemobilhomereizigers.weebly.com/uploads/1/3/4/8/134845087/handleiding_camperen_feb2022.pdf"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Mes pneus ont six ans et sont comme neufs : dois-je les changer ?",
+  "variantes": [
+   "âge des pneus camping-car",
+   "date sur le pneu",
+   "pneus qui vieillissent à l'arrêt"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "x_pneuage",
+  "solutions_vues": [
+   "Lire la date sur le flanc",
+   "Beaucoup conseillent de les changer dans la sixième année",
+   "Bien gonfler avant l'hiver"
+  ],
+  "sources": [
+   "https://www.camperscaravans.nl/kampeernieuws/camper-de-winter-door-dit-gaat-het-vaakst-mis__12684"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Puis-je tirer ma petite voiture avec un triangle derrière le camping-car ?",
+  "variantes": [
+   "voiture tractée roues au sol",
+   "triangle de remorquage"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": "p_attelage",
+  "solutions_vues": [
+   "Interdit en Belgique comme en France : il faut une vraie remorque homologuée"
+  ],
+  "sources": [
+   "https://vlaamsemobilhomereizigers.weebly.com/uploads/1/3/4/8/134845087/handleiding_camperen_feb2022.pdf"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Je n'ai jamais pesé mon camping-car : est-ce que je risque quelque chose ?",
+  "variantes": [
+   "surcharge camping-car",
+   "amende poids à l'étranger",
+   "pesée avant les vacances"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": "p_poids",
+  "solutions_vues": [
+   "Dans une enquête néerlandaise, un sur quatre était trop lourd et deux sur cinq n'avaient jamais pesé",
+   "Se peser prêt à partir, avec tout le monde et les vélos"
+  ],
+  "sources": [
+   "https://www.maxmeldpunt.nl/vervoer/video-boetes-en-verzekeringproblemen-kwart-campers-te-zwaar-beladen/"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Le poids de la remorque sur la boule compte-t-il dans mon poids ?",
+  "variantes": [
+   "poids sur la flèche",
+   "remorque et charge utile"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": "p_attelage",
+  "solutions_vues": [
+   "Oui : ce qui appuie sur la boule s'ajoute au poids du camping-car et surtout à l'essieu arrière"
+  ],
+  "sources": [
+   "https://vlaamsemobilhomereizigers.weebly.com/uploads/1/3/4/8/134845087/handleiding_camperen_feb2022.pdf"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Mon GPS m'a envoyé sous un pont trop bas, même en mode camping-car",
+  "variantes": [
+   "GPS camping-car qui se trompe",
+   "tunnel de 2,50 m",
+   "chemin trop étroit"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "deja": "p_gps",
+  "solutions_vues": [
+   "Le panneau passe toujours avant le GPS",
+   "Noter hauteur et largeur rétroviseurs compris sur le tableau de bord",
+   "Régler les vraies dimensions dans le GPS"
+  ],
+  "sources": [
+   "https://vlaamsemobilhomereizigers.weebly.com/uploads/1/3/4/8/134845087/handleiding_camperen_feb2022.pdf"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Je n'arrive pas à attraper le ticket de péage depuis mon siège",
+  "variantes": [
+   "ticket trop bas ou trop haut",
+   "péage avec volant à droite"
+  ],
+  "type": "vie",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Une longue pince de cuisine ou de ramassage à portée de main"
+  ],
+  "sources": [
+   "https://camperpunt.nl/handige-weetjes/"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "J'ai percé mon radiateur sur une souche en quittant ma place à 5 km/h",
+  "variantes": [
+   "souche cachée dans l'herbe",
+   "choc à l'avant en repartant",
+   "caillou caché"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Toujours descendre regarder devant et derrière avant de bouger",
+   "Marquer l'obstacle dès l'arrivée"
+  ],
+  "sources": [
+   "https://www.onderweg.info/pech-met-de-camper-in-het-buitenland-onze-ervaringen/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Mon camping-car est à 3,5 t sur la carte grise, mais on me réclame un boîtier en Autriche",
+  "variantes": [
+   "ligne F.1 carte grise Autriche",
+   "vignette ou GO-Box",
+   "camping-car déclassé à 3,5 t en Autriche"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Depuis décembre 2023, l'Autriche regarde la case F.1 (poids technique), plus la case F.2",
+   "Immatriculé avant le 1er décembre 2023 et déjà à 3,5 t : la vignette suffit jusqu'au 31 janvier 2029",
+   "Sinon : boîtier GO-Box avant la première autoroute"
+  ],
+  "sources": [
+   "https://www.nkc.nl/artikel/met-de-camper-naar-oostenrijk/",
+   "https://www.malibu-carthago.com/nl/magazin/aktuelles/anderungen-der-maut-in-osterreich/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Mon camping-car a été refusé au contrôle technique parce qu'il était trop chargé",
+  "variantes": [
+   "contrôle technique avec les bagages",
+   "plaque du constructeur cachée par les bouteilles"
+  ],
+  "type": "admin",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Aller au contrôle vide : pas d'eau, pas de bagages (contrôle belge, on y pèse le véhicule)",
+   "Dégager la plaque du constructeur"
+  ],
+  "sources": [
+   "https://vlaamsemobilhomereizigers.weebly.com/uploads/1/3/4/8/134845087/handleiding_camperen_feb2022.pdf"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "J'ai acheté un camping-car quatre places et il n'y a pas de ceintures derrière",
+  "variantes": [
+   "ceintures cachées sous les housses",
+   "places carte grise sans ceinture",
+   "annuler la vente"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Avant de payer, soulever les coussins et compter les ceintures",
+   "La vente a été annulée et 28 000 € rendus dans une affaire néerlandaise",
+   "Faire écrire le nombre de places pour rouler sur le bon de commande"
+  ],
+  "sources": [
+   "https://www.degeschillencommissie.nl/uitspraken/koop-camper-ontbonden-wegens-ernstige-gebreken-ondernemer-moet-e-28-000-terugbetalen/",
+   "https://www.dicar.be/faq/rijveiligheid/zitplaatsen-mag-ik-overal-zitten-tijdens-het-rijden/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Aucun atelier ne veut prendre mon camping-car parce que je l'ai acheté ailleurs",
+  "variantes": [
+   "concession qui refuse l'entretien",
+   "pas de rendez-vous avant l'automne",
+   "vendeur sans atelier"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Demander avant l'achat si le vendeur a son propre atelier",
+   "Prendre rendez-vous de novembre à février : c'est là qu'on accepte les nouveaux clients",
+   "Faire l'entretien annuel au même endroit pour devenir client"
+  ],
+  "sources": [
+   "https://linderscampers.nl/werkplaats/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Le camping-car que je loue fuit, et le loueur ne répond pas",
+  "variantes": [
+   "location camping-car en panne",
+   "vacances gâchées loueur injoignable",
+   "rembourser les jours perdus"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Prévenir par écrit tout de suite, avec photos et date",
+   "Demander réparation, remplacement ou remboursement des jours perdus",
+   "Garder toutes les factures",
+   "Une commission néerlandaise a fait rendre 1 500 € pour 22 jours perdus"
+  ],
+  "sources": [
+   "https://www.degeschillencommissie.nl/uitspraken/compensatie-voor-verkorte-vakantie-wegens-lekkage/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Le loueur me retient 500 € pour un antivol cassé que je n'ai pas forcé",
+  "variantes": [
+   "caution retenue panne location",
+   "mode d'emploi mal expliqué"
+  ],
+  "type": "admin",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Filmer la démonstration à la remise des clés",
+   "Ne rien accepter au retour si l'on n'est pas d'accord : un accord donné sur place est difficile à reprendre"
+  ],
+  "sources": [
+   "https://mijn.bovag.nl/actueel/nieuws/defect-huurcamper-gebrek-aan-voertuig-of-verkeerd-gebruik"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "En panne à l'étranger, je découvre que ma carte d'assurance n'est plus valable",
+  "variantes": [
+   "carte verte périmée",
+   "papiers d'assurance dépassés en voyage"
+  ],
+  "type": "admin",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Contrôler les dates de tous les papiers une semaine avant de partir",
+   "Garder une copie dans le téléphone"
+  ],
+  "sources": [
+   "https://www.onderweg.info/pech-met-de-camper-in-het-buitenland-onze-ervaringen/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Mon camping-car est immobilisé huit semaines et j'habite dedans",
+  "variantes": [
+   "réparation trop longue",
+   "sans toit pendant la réparation"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Regarder si l'assurance voyage rembourse un camping ou un logement",
+   "Demander un délai écrit",
+   "Faire contrôler l'achat par un garage indépendant"
+  ],
+  "sources": [
+   "https://camperreistips.nl/wat-zijn-de-nadelen-van-het-reizen-in-een-camper-en-kun-je-die-verkomen/"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "L'assistance met plus de quatre heures à venir me chercher à l'étranger",
+  "variantes": [
+   "attente dépannage en Norvège",
+   "dépanneuse trop petite pour un camping-car"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Donner tout de suite longueur, hauteur et poids",
+   "Envoyer sa position par le téléphone",
+   "Rappeler toutes les heures avec le numéro de dossier"
+  ],
+  "sources": [
+   "https://www.onderweg.info/pech-met-de-camper-in-het-buitenland-onze-ervaringen/"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Une tempête est annoncée : comment garer le camping-car ?",
+  "variantes": [
+   "vent fort la nuit en camping-car",
+   "le camping-car bouge avec le vent"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "deja": "p_ventstore",
+  "solutions_vues": [
+   "Mettre l'avant face au vent, rentrer le store et l'antenne",
+   "S'éloigner des arbres et du bord de mer"
+  ],
+  "sources": [
+   "https://vlaamsemobilhomereizigers.weebly.com/uploads/1/3/4/8/134845087/handleiding_camperen_feb2022.pdf"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Le parking est vide et un camping-car se colle à moi",
+  "variantes": [
+   "voisin trop près",
+   "espace entre deux camping-cars"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "En parler gentiment à l'arrivée, avant qu'il soit installé",
+   "Laisser au moins un store et une porte d'écart"
+  ],
+  "sources": [
+   "https://camperroutes.wordpress.com/2018/02/14/camper-etiquette/comment-page-1/"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "On nous dit que sortir la table et le store sur un parking, c'est du camping",
+  "variantes": [
+   "table dehors sur un parking",
+   "store ouvert interdit",
+   "déballer sur une aire"
+  ],
+  "type": "vie",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Sur un parking ordinaire, rester dans le gabarit : ni table, ni store, ni cales",
+   "Pour s'installer : aire qui l'autorise ou camping"
+  ],
+  "sources": [
+   "https://camperroutes.wordpress.com/2018/02/14/camper-etiquette/comment-page-1/"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "La porte coulissante du fourgon d'à côté me réveille toutes les nuits",
+  "variantes": [
+   "bruit de porte de fourgon",
+   "moteur qui tourne pendant qu'il cale",
+   "voisin bruyant sur l'aire"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "deja": "x_bruitnuit",
+  "solutions_vues": [
+   "Fermer doucement jusqu'au premier cran la nuit",
+   "Les portes à fermeture assistée font bien moins de bruit",
+   "Couper le moteur dès qu'on est garé"
+  ],
+  "sources": [
+   "https://camperroutes.wordpress.com/2018/02/14/camper-etiquette/comment-page-1/"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Mon voisin se plaint du bruit de ma climatisation",
+  "variantes": [
+   "clim de toit bruyante dehors",
+   "clim la nuit au camping",
+   "peut-on laisser la clim pour le chien"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": "p_bruits",
+  "solutions_vues": [
+   "Dehors, une clim fait bien plus de bruit que dedans : 55 à 65 décibels à un mètre",
+   "Mode nuit, ou arrêt après 22 h",
+   "Demander un emplacement à l'écart en réservant",
+   "Ombre et ventilateur d'abord"
+  ],
+  "sources": [
+   "https://www.kampeermeneer.nl/airco-in-camper-caravan/",
+   "https://camperroutes.wordpress.com/2018/02/14/camper-etiquette/comment-page-1/"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Puis-je laisser mes verrous de sécurité fermés en roulant ?",
+  "variantes": [
+   "verrou de porte en roulant",
+   "barre de porte et accident"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Non : en cas d'accident, les secours ne pourraient pas entrer",
+   "Les fermer seulement à l'arrêt, clé à portée de main"
+  ],
+  "sources": [
+   "https://www.dicar.be/wp-content/uploads/2024/05/Dicar_Handleiding_gebruikvanjouwmotorhome2024.pdf"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Je partage mes photos de voyage : est-ce risqué ?",
+  "variantes": [
+   "photo avec la plaque visible",
+   "dire où je suis sur internet"
+  ],
+  "type": "vie",
+  "frequence": 2,
+  "deja": "p_vol",
+  "solutions_vues": [
+   "Cacher plaque, passeport et adresse",
+   "Publier après être reparti"
+  ],
+  "sources": [
+   "https://vlaamsemobilhomereizigers.weebly.com/uploads/1/3/4/8/134845087/handleiding_camperen_feb2022.pdf"
+  ]
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "Quelles erreurs éviter quand on aménage un fourgon soi-même ?",
+  "variantes": [
+   "isolant qui boit l'eau",
+   "câbles trop fins",
+   "budget dépassé fourgon"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Tester la disposition avec des cartons grandeur nature",
+   "Isolant qui ne garde pas l'eau",
+   "Câbles assez gros, prévus dès le début",
+   "Prévoir un lanterneau qui s'ouvre",
+   "Garder une réserve d'argent"
+  ],
+  "sources": [
+   "https://www.camperbouwenonderhoud.nl/fouten-bij-bouwen-van-een-camper/"
+  ]
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "Comment savoir si un petit van nous suffira avant de l'acheter ?",
+  "variantes": [
+   "lit trop court pour un adulte",
+   "louer avant d'acheter",
+   "van trop petit"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Louer un week-end le modèle exact, de préférence par mauvais temps",
+   "S'allonger à deux dans le lit, mesurer",
+   "Jouer une journée de pluie dedans"
+  ],
+  "sources": [
+   "https://cakesreisjes.be/een-camper-kopen-6-tips-om-de-juiste-keuze-te-maken/",
+   "https://camperreistips.nl/wat-zijn-de-nadelen-van-het-reizen-in-een-camper-en-kun-je-die-verkomen/"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Quels sont les dégâts les plus fréquents après l'hiver ?",
+  "variantes": [
+   "camping-car abîmé au printemps",
+   "que vérifier avant l'hiver"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "winter",
+  "solutions_vues": [
+   "Quatre causes : eau gelée, batterie vide, humidité, pneus à plat",
+   "Pas d'antigel de voiture dans l'eau : il est toxique",
+   "Demander au gardiennage ce qu'il autorise : gaz à bord, batterie en charge"
+  ],
+  "sources": [
+   "https://www.camperscaravans.nl/kampeernieuws/camper-de-winter-door-dit-gaat-het-vaakst-mis__12684"
+  ]
+ }
+]
