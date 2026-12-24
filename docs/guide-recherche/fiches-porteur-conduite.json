@@ -6157,5 +6157,967 @@
    }
   ],
   "confiance": "élevée"
+ },
+ {
+  "id": "centre-ville",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Je me retrouve coincé en centre-ville avec le camping-car",
+  "mots": [
+   "centre-ville",
+   "ville étroite",
+   "GPS m'a envoyé en ville",
+   "coincé dans une rue",
+   "zone à trafic limité",
+   "vieille ville",
+   "demi-tour impossible",
+   "rue piétonne",
+   "tramway",
+   "traverser une ville"
+  ],
+  "reponse": "Ne vous enfoncez pas plus loin. Arrêtez-vous dès qu'il y a de la place, feux de détresse, puis cherchez sur la carte la rue la plus large qui sort de la ville : boulevard, voie des bus, avenue de la gare.",
+  "verifier": [
+   {
+    "quoi": "Avant d'entrer",
+    "comment": "Vue satellite et photos des rues sur le téléphone.",
+    "si": "Rues serrées, porte de ville, marché : garez-vous à l'extérieur."
+   },
+   {
+    "quoi": "Les panneaux d'entrée",
+    "comment": "Hauteur, largeur, zone à faibles émissions, zone à trafic limité.",
+    "si": "Un seul doute : faites demi-tour avant l'entrée."
+   },
+   {
+    "quoi": "Le jour",
+    "comment": "Jour de marché, sortie d'école, travaux.",
+    "si": "Revenez tôt le matin ou garez-vous plus loin."
+   }
+  ],
+  "etapes": [
+   "Choisissez à l'avance un parking à l'extérieur, près d'un tram ou d'une piste cyclable.",
+   "Dans le GPS, demandez ce parking, pas le centre.",
+   "Coincé : un passager descend et guide, on recule jusqu'à la dernière rue large.",
+   "Aucune issue : appelez la police municipale, elle a l'habitude."
+  ],
+  "solutions": [
+   {
+    "nom": "Parking extérieur et bus, tram ou vélo",
+    "pour": "Toutes les villes",
+    "plus": "Aucun stress",
+    "moins": "Un peu de marche",
+    "budget": "quelques euros",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "GPS réglé sur le gabarit",
+    "pour": "Voyages réguliers",
+    "plus": "Évite les rues trop petites",
+    "moins": "Pas toutes les zones interdites",
+    "budget": "390 à 850 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Italie : les zones à trafic limité sont filmées et l'amende arrive des mois plus tard. Ne suivez pas la voiture de devant.",
+  "astuce": "",
+  "voir": [
+   "ville-stationner",
+   "critair-zfe",
+   "zfe-europe",
+   "barre-hauteur",
+   "routes-etroites"
+  ],
+  "sources": [
+   {
+    "url": "https://www.pincamp.de/magazin/ratgeber/fuer-einsteiger/wohnmobil-fahren-11-tipps",
+    "titre": "Pincamp (ADAC) : 11 conseils pour conduire un camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/les-10-principales-erreurs-de-d-butants-chez-les-conducteurs-de-camping-car.php",
+    "titre": "TCS : 10 erreurs de débutants",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/conseils/securite/camping-cars-securite/",
+    "titre": "VINCI Autoroutes : conduire un camping-car en sécurité",
+    "langue": "fr"
+   },
+   {
+    "url": "https://ulys.com/blog/classes-vehicules-peage-tout-comprendre-2026/",
+    "titre": "Ulys : classes de véhicules au péage 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "monter-col",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Monter un col sans faire chauffer le moteur",
+  "mots": [
+   "monter un col",
+   "ça peine en montée",
+   "moteur qui chauffe en côte",
+   "température moteur",
+   "route de montagne",
+   "quelle vitesse en montée",
+   "boîte robotisée en côte",
+   "lacets",
+   "18 %",
+   "caravane de voitures derrière moi"
+  ],
+  "reponse": "Rapport court et moteur qui tourne vite, sans pied au plancher : le ventilateur et la pompe à eau travaillent mieux. Laissez doubler ceux qui suivent, et arrêtez-vous avant que l'aiguille n'arrive au rouge.",
+  "verifier": [
+   {
+    "quoi": "La route",
+    "comment": "Pente, longueur, largeur, interdictions au-dessus de 3,5 tonnes ou de 7 m.",
+    "si": "Doute : prenez la nationale ou le tunnel."
+   },
+   {
+    "quoi": "L'aiguille de température",
+    "comment": "Un regard à chaque lacet.",
+    "si": "Elle dépasse la zone habituelle : climatisation coupée, chauffage à fond, puis arrêt dès que possible."
+   },
+   {
+    "quoi": "Le poids",
+    "comment": "Eau, coffre, scooter.",
+    "si": "Eau propre au quart et eaux usées vides avant de monter."
+   }
+  ],
+  "etapes": [
+   "Changez de rapport avant la pente, pas au milieu.",
+   "Boîte robotisée : passez en manuel et gardez la deuxième ou la troisième.",
+   "Lacet : regardez vers le haut, klaxonnez si vous ne voyez rien, élargissez.",
+   "Une file derrière vous : rangez-vous sur le premier élargissement.",
+   "En haut : quelques minutes au ralenti avant de couper le moteur."
+  ],
+  "solutions": [
+   {
+    "nom": "Partir léger et tôt le matin",
+    "pour": "Tous",
+    "plus": "Moteur plus froid, route vide",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Contrôle du refroidissement avant l'été",
+    "pour": "Véhicule de plus de 5 ans, aiguille qui monte",
+    "plus": "Évite la panne au col",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Chaque tranche de 1 000 m d'altitude retire environ 10 % à ce que le moteur peut tirer avec une remorque."
+  ],
+  "attention": "Aiguille dans le rouge ou fumée blanche : arrêt immédiat. N'ouvrez jamais le bouchon du circuit à chaud.",
+  "astuce": "",
+  "voir": [
+   "descendre-col",
+   "x_surchauffe",
+   "liquide-refroidissement",
+   "alpes-ete",
+   "boite-automatique"
+  ],
+  "sources": [
+   {
+    "url": "https://www.campercontact.com/de/blog/mit-dem-wohnmobil-in-die-berge",
+    "titre": "Campercontact : le camping-car en montagne",
+    "langue": "de"
+   },
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
+    "langue": "fr"
+   },
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/ducato-comfort-matic-leser-berichten-von-teuren-pannen/",
+    "titre": "promobil : boîte Comfort-Matic du Ducato, pannes et bonne utilisation",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "descendre-col",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Descendre un col sans brûler les freins",
+  "mots": [
+   "descente de col",
+   "frein moteur",
+   "freins qui sentent le brûlé",
+   "freins qui fument",
+   "pédale molle",
+   "quelle vitesse en descente",
+   "descente longue",
+   "ça chauffe aux roues",
+   "rétrograder",
+   "boîte auto en descente",
+   "voie de détresse"
+  ],
+  "reponse": "Descendez dans le rapport avec lequel vous seriez monté. C'est le moteur qui retient, les freins ne font que des coups courts et fermes, puis on relâche pour qu'ils refroidissent.",
+  "verifier": [
+   {
+    "quoi": "Avant la descente",
+    "comment": "Pédale ferme ? Aucun voyant de frein ?",
+    "si": "Molle ou voyant : ne descendez pas, atelier."
+   },
+   {
+    "quoi": "Le régime",
+    "comment": "Le moteur tient-il la vitesse sans frein ?",
+    "si": "Non : une vitesse plus bas, tout de suite, avant que ça s'emballe."
+   },
+   {
+    "quoi": "L'odeur",
+    "comment": "Vitre ouverte, au premier arrêt.",
+    "si": "Brûlé ou fumée : arrêt de 20 à 30 minutes, moteur allumé un instant, sans tirer le frein à main sur du plat."
+   }
+  ],
+  "etapes": [
+   "Rétrogradez avant la pente.",
+   "Boîte robotisée ou automatique : passez en manuel, ou enclenchez l'aide à la descente s'il y en a une.",
+   "Freinez fort trois secondes, lâchez dix secondes, recommencez.",
+   "Celui qui monte passe le premier : arrêtez-vous plus haut, dans un endroit large.",
+   "Laissez passer ceux qui suivent."
+  ],
+  "solutions": [
+   {
+    "nom": "Rouler moins vite et plus léger",
+    "pour": "Tous",
+    "plus": "Gratuit et le plus efficace",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Plaquettes, disques et liquide de frein en bon état",
+    "pour": "Avant un voyage en montagne",
+    "plus": "Freins qui tiennent la chaleur",
+    "moins": "",
+    "budget": "liquide seul : 60 à 130 € (tarif allemand)",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Ralentisseur",
+    "pour": "Véhicule lourd, souvent en montagne",
+    "plus": "Retient sans user les freins",
+    "moins": "Prix et poids",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Le liquide de frein se change tous les deux ans au plus : trop vieux, il bout et la pédale s'enfonce."
+  ],
+  "attention": "Pédale qui s'enfonce : pompez vite, rétrogradez, frein à main progressif, puis montez dans une voie de détresse ou frottez le talus. Jamais au point mort en descente.",
+  "astuce": "",
+  "voir": [
+   "x_descente",
+   "p_ralentisseur",
+   "freins-entretien",
+   "monter-col",
+   "distances-freinage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.campercontact.com/de/blog/mit-dem-wohnmobil-in-die-berge",
+    "titre": "Campercontact : le camping-car en montagne",
+    "langue": "de"
+   },
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/wartung-inspektion/bremsfluessigkeit/",
+    "titre": "ADAC : liquide de frein, quand le changer et à quel prix",
+    "langue": "de"
+   },
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "vent",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Rouler par grand vent : quand s'arrêter ?",
+  "mots": [
+   "vent latéral",
+   "rafales",
+   "le camping-car se déporte",
+   "mistral",
+   "tramontane",
+   "pont et vent",
+   "prise au vent",
+   "vent dangereux",
+   "volant qui tire",
+   "tempête",
+   "bora",
+   "écart sur l'autoroute"
+  ],
+  "reponse": "Ralentissez, les deux mains sur le volant, et reprenez sans gestes brusques. Vigilance orange pour le vent, ou plus d'un écart de voie : quittez la route et attendez. Un camping-car vide et haut est plus sensible qu'un camping-car chargé bas.",
+  "verifier": [
+   {
+    "quoi": "La carte de vigilance de Météo-France",
+    "comment": "Le matin et avant chaque départ.",
+    "si": "Orange ou rouge : restez garé."
+   },
+   {
+    "quoi": "Les endroits à risque",
+    "comment": "Pont, sortie de tunnel, trouée entre deux collines, dépassement d'un camion.",
+    "si": "Ralentissez avant, pas quand ça pousse."
+   },
+   {
+    "quoi": "Le toit",
+    "comment": "Coffre, antenne, lanterneaux.",
+    "si": "Tout fermé, coffre vide ou enlevé."
+   }
+  ],
+  "etapes": [
+   "Descendez à 80 km/h, puis à 60 si vous devez corriger sans cesse.",
+   "Tenez le volant à deux mains et gardez de la place de chaque côté.",
+   "Ne doublez pas : l'abri du camion s'arrête d'un coup.",
+   "Garez-vous nez ou arrière au vent, loin des arbres et des lignes électriques."
+  ],
+  "solutions": [
+   {
+    "nom": "Attendre quelques heures",
+    "pour": "Tous",
+    "plus": "Le vent faiblit souvent la nuit ou le matin",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Changer de route",
+    "pour": "Mistral, tramontane, bora",
+    "plus": "Vallée abritée",
+    "moins": "Quelques kilomètres",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Suspension et amortisseurs contrôlés",
+    "pour": "Le véhicule flotte même sans vent",
+    "plus": "Traite la cause",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "La bora, en Croatie, peut dépasser 150 km/h en rafales, et le mistral ferme des ponts aux véhicules hauts.",
+   "Bien des ferries restent à quai à partir de force 7."
+  ],
+  "attention": "Un pont fermé aux véhicules hauts l'est aussi pour vous, même sous 3,5 tonnes.",
+  "astuce": "",
+  "voir": [
+   "camion-aspire",
+   "roulis",
+   "securite-tempete-vent",
+   "vent-nuit",
+   "meteo-route"
+  ],
+  "sources": [
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/conseils/securite/conduire-en-toute-securite-sur-autoroute-par-grand-vent/",
+    "titre": "VINCI Autoroutes : conduire par grand vent",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/die-gefaehrlichsten-winde-fuer-camper-in-europa-so-schuetzen-sie-sich/",
+    "titre": "promobil : les vents les plus dangereux d'Europe",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/sicher-fahren-winter-wind-wetter-wohnmobil/",
+    "titre": "promobil : conduire un camping-car l'hiver et par mauvais temps",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/conseils/securite/camping-cars-securite/",
+    "titre": "VINCI Autoroutes : conduire un camping-car en sécurité",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "camion-aspire",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Quand un camion me double, le camping-car est poussé puis aspiré",
+  "mots": [
+   "aspiré par les camions",
+   "déplacé par les poids lourds",
+   "appel d'air",
+   "ça tangue quand un camion double",
+   "dépassement camion",
+   "autoroute qui secoue",
+   "le fourgon bouge",
+   "caravane qui balance"
+  ],
+  "reponse": "C'est normal : le camion pousse l'air devant lui, puis l'aspire à l'arrière. Tenez le volant fermement, décalez-vous un peu vers la droite de votre voie avant qu'il arrive, et n'essayez pas de corriger d'un grand coup.",
+  "verifier": [
+   {
+    "quoi": "L'effet est-il plus fort qu'avant ?",
+    "comment": "Même route, même charge.",
+    "si": "Oui : pneus peu gonflés, amortisseurs usés ou arrière trop chargé."
+   },
+   {
+    "quoi": "Votre vitesse",
+    "comment": "Entre 90 et 100 km/h, vous roulez comme les camions.",
+    "si": "Un peu plus lentement ou plus vite : ils passent moins longtemps à côté de vous."
+   }
+  ],
+  "etapes": [
+   "Un camion arrive : regardez-le venir dans le miroir et serrez à droite sans quitter la voie.",
+   "Levez à peine le pied pendant qu'il passe.",
+   "Il a fini : clignotant de remerciement, et vous reprenez le milieu.",
+   "En doublant un camion : passez franchement, sans rester à sa hauteur."
+  ],
+  "solutions": [
+   {
+    "nom": "Pression, puis répartition du poids",
+    "pour": "Tous",
+    "plus": "Souvent suffisant",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Amortisseurs neufs",
+    "pour": "Plus de 80 000 km",
+    "plus": "Véhicule plus calme",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Barre antiroulis ou suspension d'air arrière",
+    "pour": "Grand porte-à-faux",
+    "plus": "Moins de flottement",
+    "moins": "Prix",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Avec une remorque qui se met à balancer : levez le pied, ne freinez pas fort et ne braquez pas pour corriger.",
+  "astuce": "",
+  "voir": [
+   "vent",
+   "amortisseurs",
+   "roulis",
+   "essieu-arriere-surcharge",
+   "remorque-tirer"
+  ],
+  "sources": [
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/conseils/securite/conduire-en-toute-securite-sur-autoroute-par-grand-vent/",
+    "titre": "VINCI Autoroutes : conduire par grand vent",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/reisemobile-optimieren-fahrwerk-fahrkomfort/",
+    "titre": "promobil : suspensions améliorées, essai et prix",
+    "langue": "de"
+   },
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
+    "langue": "fr"
+   },
+   {
+    "url": "https://campingandcaravanningclub.co.uk/advice/equipment/towing-with-a-motorhome",
+    "titre": "Camping and Caravanning Club : tracter avec un camping-car",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "pluie",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Rouler sous une grosse pluie",
+  "mots": [
+   "grosse pluie",
+   "aquaplaning",
+   "aquaplanage",
+   "orage",
+   "je ne vois plus la route",
+   "essuie-glace",
+   "pluie battante",
+   "vitesse sous la pluie",
+   "flaque",
+   "hydroplanage"
+  ],
+  "reponse": "Vingt km/h de moins et deux fois plus de distance, feux de croisement allumés. Si le volant devient léger, la voiture flotte : lâchez l'accélérateur, tenez le volant droit et ne freinez pas.",
+  "verifier": [
+   {
+    "quoi": "Les pneus",
+    "comment": "Profondeur du dessin, avant et arrière.",
+    "si": "3 mm ou moins : danger sous la pluie, bien avant la limite légale de 1,6 mm."
+   },
+   {
+    "quoi": "Les balais",
+    "comment": "Ils laissent des traces ?",
+    "si": "Changez-les avant l'automne."
+   },
+   {
+    "quoi": "L'intensité",
+    "comment": "Vous ne voyez plus les bandes blanches ?",
+    "si": "Sortez à la prochaine aire et attendez : un orage passe."
+   }
+  ],
+  "etapes": [
+   "Feux de croisement, pas l'antibrouillard arrière, qui éblouit sous la pluie.",
+   "Évitez les ornières pleines d'eau, roulez entre elles si la voie le permet.",
+   "Suivez les traces de celui qui précède, à bonne distance.",
+   "Ne traversez pas une route inondée."
+  ],
+  "solutions": [
+   {
+    "nom": "Pneus changés à 3 mm",
+    "pour": "Tous",
+    "plus": "Distance de freinage plus courte sous l'eau",
+    "moins": "",
+    "budget": "prix à demander",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Balais neufs et produit déperlant pour pare-brise",
+    "pour": "Grand pare-brise d'intégral",
+    "plus": "Vision nette",
+    "moins": "À renouveler",
+    "budget": "quelques euros",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Sous la pluie, 110 km/h au plus sur autoroute, 100 sur route à chaussées séparées, 80 ailleurs (90 là où 90 est permis).",
+   "De 80 km/h à l'arrêt sur mouillé : 26 m en pneus neufs, 31 m à 3 mm, 36 m à 1,6 mm."
+  ],
+  "attention": "Visibilité sous 50 m : 50 km/h au plus, partout, même sur autoroute.",
+  "astuce": "",
+  "voir": [
+   "distances-freinage",
+   "gue-inondation",
+   "p_essuieglace",
+   "pneus-age-dot"
+  ],
+  "sources": [
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/conseils-bien-voyager/pluie-meteo-autoroute",
+    "titre": "Vinci Autoroutes : rouler sous la pluie",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.continental-tires.com/fr/fr/tire-knowledge/aquaplaning/",
+    "titre": "Continental : l'aquaplanage",
+    "langue": "fr"
+   },
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "brouillard",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Rouler dans le brouillard",
+  "mots": [
+   "brouillard",
+   "antibrouillard",
+   "je ne vois plus rien",
+   "feux de brouillard",
+   "visibilité 50 mètres",
+   "purée de pois",
+   "bancs de brouillard",
+   "vitesse dans le brouillard"
+  ],
+  "reponse": "Feux de croisement et antibrouillards, jamais les pleins phares. Votre vitesse doit vous permettre de vous arrêter dans ce que vous voyez : moins de 50 mètres de vue, 50 km/h au plus.",
+  "verifier": [
+   {
+    "quoi": "Comptez les poteaux ou les bandes blanches",
+    "comment": "Sur autoroute, repérez la distance entre vous et le dernier que vous voyez.",
+    "si": "Une seule bande visible : ralentissez fort."
+   },
+   {
+    "quoi": "Vos feux",
+    "comment": "Antibrouillard arrière allumé ?",
+    "si": "Éteignez-le dès que la vue revient : il éblouit."
+   }
+  ],
+  "etapes": [
+   "Ralentissez avant le banc, pas dedans.",
+   "Suivez la ligne de droite, pas les feux de celui qui précède.",
+   "Vitre entrouverte et radio basse aux croisements : on entend ce qu'on ne voit pas.",
+   "Trop épais : parking ou aire. Jamais sur la bande d'arrêt."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Moment le plus risqué : entre 4 heures et 10 heures du matin.",
+   "Amende de 135 € pour des feux mal utilisés par mauvaise visibilité."
+  ],
+  "attention": "Pleins phares dans le brouillard : un mur blanc. Restez en croisement.",
+  "astuce": "",
+  "voir": [
+   "distances-freinage",
+   "nuit",
+   "meteo-route"
+  ],
+  "sources": [
+   {
+    "url": "https://www.bison-fute.gouv.fr/IMG/pdf/v2_Brouillard.pdf",
+    "titre": "Bison Futé : conduire dans le brouillard",
+    "langue": "fr"
+   },
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/conseils-bien-voyager/pluie-meteo-autoroute",
+    "titre": "Vinci Autoroutes : rouler sous la pluie",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "neige-conduite",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Conduire un camping-car sur la neige",
+  "mots": [
+   "rouler sur la neige",
+   "route enneigée",
+   "camping-car à la montagne l'hiver",
+   "ski",
+   "ça patine",
+   "déraper",
+   "glisser",
+   "la remorque glisse",
+   "conduite hiver",
+   "doser l'accélérateur",
+   "partir au ski"
+  ],
+  "reponse": "Tout doit être lent : pas d'à-coup de volant, de frein ni d'accélérateur. Pneus hiver ou quatre saisons marqués 3PMSF aux quatre roues, chaînes à bord, et un avant assez chargé.",
+  "verifier": [
+   {
+    "quoi": "La loi Montagne",
+    "comment": "Du 1er novembre au 31 mars, dans les communes signalées.",
+    "si": "Quatre pneus 3PMSF, ou chaînes ou chaussettes pour au moins deux roues motrices."
+   },
+   {
+    "quoi": "Le sol",
+    "comment": "Descendez et marchez.",
+    "si": "Vous glissez à pied : posez les chaînes ou attendez le sablage."
+   },
+   {
+    "quoi": "L'arrière",
+    "comment": "Garage arrière plein, avant léger ?",
+    "si": "Sur traction avant, mettez du poids vers l'avant."
+   }
+  ],
+  "etapes": [
+   "Démarrez en deuxième, sans patiner. Roue qui patine : antipatinage coupé un court instant pour repartir, puis remis.",
+   "Doublez ou triplez les distances.",
+   "Freinez tôt, en ligne droite, avant le virage.",
+   "Vous glissez : lâchez l'accélérateur, regardez où vous voulez aller et tournez le volant doucement dans ce sens.",
+   "Descente : petit rapport, vitesse de marche si besoin."
+  ],
+  "solutions": [
+   {
+    "nom": "Quatre pneus marqués 3PMSF",
+    "pour": "Hiver régulier",
+    "plus": "Freine et tourne mieux",
+    "moins": "Quatre pneus, pas deux",
+    "budget": "autour de 1 400 € le jeu avec jantes (exemple allemand)",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Chaînes ou chaussettes à bord",
+    "pour": "Quelques jours par an",
+    "plus": "Obligatoires en montagne sans pneus hiver",
+    "moins": "Montage dans le froid",
+    "budget": "31 à 170 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Pelle, plaques et balai télescopique",
+    "pour": "Dormir en station",
+    "plus": "On se dégage seul",
+    "moins": "",
+    "budget": "10 à 30 € pièce",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Neige ou glace sur la route : interdiction de doubler pour les plus de 3,5 tonnes et pour les ensembles de plus de 7 m.",
+  "astuce": "",
+  "voir": [
+   "monter-chaines",
+   "chaines-ou-chaussettes",
+   "verglas",
+   "essieu-avant-leger",
+   "p_chaines",
+   "x_neige",
+   "station-ski"
+  ],
+  "sources": [
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/sicher-fahren-winter-wind-wetter-wohnmobil/",
+    "titre": "promobil : conduire un camping-car l'hiver et par mauvais temps",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/cool-bleiben-so-reagieren-sie-richtig-wenn-das-wohnmobil-rutscht/",
+    "titre": "promobil : que faire si le camping-car glisse",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/wohnmobil-fahren-winter-schnee-eis-glatt-schneekette-abschleppseil-traktionshilfe/",
+    "titre": "promobil : rouler l'hiver, matériel à emporter",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "monter-chaines",
+  "theme": "conduite",
+  "type": "savoir-faire",
+  "titre": "Monter les chaînes à neige sur un camping-car",
+  "mots": [
+   "monter des chaînes",
+   "mettre les chaînes",
+   "chaîne trop petite",
+   "sur quelles roues",
+   "chaînes ducato",
+   "tendre la chaîne",
+   "la chaîne tape",
+   "vitesse avec chaînes",
+   "entraînement chaînes",
+   "roues jumelées"
+  ],
+  "reponse": "Sur les roues motrices : à l'avant pour un Ducato, un Jumper, un Boxer. On les pose avant d'être coincé, sur une aire plate, on roule 50 à 100 m, on resserre, puis 50 km/h au plus.",
+  "verifier": [
+   {
+    "quoi": "La taille",
+    "comment": "Chiffres du flanc du pneu, par exemple 225/75 R16.",
+    "si": "Vérifiez aussi l'épaisseur permise dans la notice : trop épaisse, elle touche la suspension."
+   },
+   {
+    "quoi": "Le pneu est-il « chaînable » ?",
+    "comment": "Notice du véhicule.",
+    "si": "La roue de secours d'une autre taille ne l'est souvent pas."
+   },
+   {
+    "quoi": "L'entraînement",
+    "comment": "Une fois, au sec, chez vous.",
+    "si": "La nuit sous la neige, on refait ce qu'on connaît déjà."
+   }
+  ],
+  "etapes": [
+   "Aire de chaînage, frein à main serré, gilet, triangle, gants, lampe frontale.",
+   "Démêlez la chaîne, côté lisse contre le pneu.",
+   "Passez l'arceau derrière la roue, puis accrochez devant et tendez.",
+   "Avancez de quelques tours de roue, arrêtez-vous et retendez.",
+   "Retirez-les dès que la route est dégagée : sur le goudron, elles cassent et abîment tout.",
+   "Rincez à l'eau et séchez avant de ranger."
+  ],
+  "solutions": [
+   {
+    "nom": "Chaînes manuelles",
+    "pour": "Quelques jours par an",
+    "plus": "Peu chères, solides",
+    "moins": "10 à 15 minutes et de la pratique",
+    "budget": "environ 48 à 50 € la paire",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Chaînes à tension automatique",
+    "pour": "Personnes peu sûres d'elles",
+    "plus": "Se tendent en roulant",
+    "moins": "Plus chères",
+    "budget": "sur devis",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Chaussettes à neige",
+    "pour": "Petit dépannage, faible passage de roue",
+    "plus": "Posées en quelques minutes",
+    "moins": "S'usent vite sur le goudron",
+    "budget": "31 à 169 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Maillon de 12 mm au plus sur un Jumper en 215/70 R15 ou 215/75 R16, et de 16 mm en 225/70 R15 ou 225/75 R16 : lisez la notice de votre véhicule.",
+   "Vitesse maximale : 50 km/h."
+  ],
+  "attention": "Ne vous glissez jamais sous le véhicule, et ne montez pas les chaînes au bord d'une voie où l'on roule.",
+  "astuce": "",
+  "voir": [
+   "p_chaines",
+   "chaines-ou-chaussettes",
+   "neige-conduite",
+   "changer-roue"
+  ],
+  "sources": [
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
+    "langue": "fr"
+   },
+   {
+    "url": "https://docs.campingcar-infos.com/docs/Hobby/Hobby%202022%20ModeEmploi%20Vans%20Vantana.pdf",
+    "titre": "Mode d'emploi fourgons Hobby Vantana 2022",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/26367-equipements-hiver-faisons-le-point/",
+    "titre": "Camping-car.com : équipements d'hiver, le point",
+    "langue": "fr"
+   },
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "chaines-ou-chaussettes",
+  "theme": "conduite",
+  "type": "projet",
+  "titre": "Chaînes, chaussettes ou pneus hiver : que me faut-il vraiment ?",
+  "mots": [
+   "chaînes ou chaussettes",
+   "chaussettes à neige camping-car",
+   "loi montagne",
+   "pneus hiver obligatoires",
+   "equipement hiver obligatoire",
+   "norvège chaînes obligatoires",
+   "autriche hiver",
+   "quels équipements neige",
+   "3PMSF",
+   "amende loi montagne"
+  ],
+  "reponse": "Pour quelques jours en France : quatre pneus marqués 3PMSF, ou une paire de chaînes ou de chaussettes à bord. Pour la haute montagne ou le Nord : les deux. Les chaussettes dépannent, les chaînes tiennent dans la pente et sur la glace tassée.",
+  "verifier": [
+   {
+    "quoi": "Le marquage du pneu",
+    "comment": "Montagne à trois pics avec un flocon sur le flanc.",
+    "si": "« M+S » seul ne suffit plus en France depuis novembre 2024."
+   },
+   {
+    "quoi": "Où allez-vous ?",
+    "comment": "Liste des communes en loi Montagne, et règle du pays voisin.",
+    "si": "Ailleurs, chaque pays a ses dates et ses poids."
+   },
+   {
+    "quoi": "Votre poids",
+    "comment": "Plus de 3,5 tonnes ?",
+    "si": "Norvège : chaînes obligatoires à bord pendant la période d'hiver, pneus hiver ou pas."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Chaussettes textile",
+    "pour": "Un ou deux départs par an, route dégagée souvent",
+    "plus": "Légères, posées en 5 minutes",
+    "moins": "S'usent sur le goudron, 30 à 50 km/h, faibles sur la glace",
+    "budget": "31 à 169 € la paire",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Chaînes métalliques",
+    "pour": "Neige tassée, pente",
+    "plus": "La meilleure prise",
+    "moins": "Montage plus long",
+    "budget": "48 à 50 € la paire",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Quatre pneus 3PMSF",
+    "pour": "Hiver régulier ou loi Montagne sans rien à monter",
+    "plus": "Freinage et direction améliorés",
+    "moins": "Prix",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Plaques de désenlisement",
+    "pour": "Parking enneigé",
+    "plus": "Se dégager seul",
+    "moins": "Ne sert pas en route",
+    "budget": "12 à 30 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Vérifiez que chaînes ou chaussettes portent bien votre taille de pneu : une paire non essayée ne sert à rien le jour venu.",
+  "astuce": "",
+  "voir": [
+   "monter-chaines",
+   "pneus-4-saisons",
+   "neige-conduite",
+   "laponie-hiver"
+  ],
+  "sources": [
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/26367-equipements-hiver-faisons-le-point/",
+    "titre": "Camping-car.com : équipements d'hiver, le point",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.naf.no/bilhold/dekk/bruk-av-piggdekk",
+    "titre": "Automobile-club norvégien : pneus cloutés et chaînes",
+    "langue": "no"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/isolation-hivernage/equipement-special-hiver/",
+    "titre": "Camping-car Plus : prix des équipements d'hiver et de sécurité (décembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
  }
 ]

@@ -1352,5 +1352,1361 @@
   "product": "Nettoyant pour panneaux solaires",
   "rdv": "energie",
   "source": "https://www.opuscamper.com.au/pdfs/manuals/renogy-dc-dc-charger.pdf#page=47"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Glacière à compresseur CFX3 (message à l’écran)",
+  "models": "CFX3 25, 35, 45, 55, 55IM, 75DZ, 95DZ, 100",
+  "kind": "frigo",
+  "code": "!ALERT Lid open",
+  "aliases": [
+   "Lid open > 3 min",
+   "couvercle ouvert CFX3"
+  ],
+  "meaning": "Le couvercle est resté ouvert plus de 3 minutes, ou il est mal verrouillé.",
+  "steps": [
+   "Fermez le couvercle et appuyez jusqu’au verrouillage.",
+   "Regardez si un aliment ou une poignée empêche la fermeture.",
+   "Si le message reste couvercle bien fermé, faites contrôler la glacière."
+  ],
+  "workshop": "Le SAV Dometic contrôle le contact du couvercle.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://documents.dometic.com/files/900001654-dometic-cfx3-25-coolerfreezer-operating-manual.pdf#page=65"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Glacière à compresseur CFX3 (message à l’écran)",
+  "models": "CFX3 25, 35, 45, 55, 55IM, 75DZ, 95DZ, 100",
+  "kind": "frigo",
+  "code": "!ALERT Voltage low",
+  "aliases": [
+   "Voltage low",
+   "tension basse CFX3"
+  ],
+  "meaning": "La glacière s’est arrêtée car le 12 V est trop faible (ou, très rarement, beaucoup trop fort).",
+  "steps": [
+   "Mesurez la batterie et rechargez-la si elle est basse.",
+   "Vérifiez que la fiche 12 V est bien enfoncée.",
+   "Dans les réglages, choisissez une protection de batterie plus basse, si la batterie est en bon état.",
+   "Moteur éteint, sur la prise de la cabine, préférez une prise de la cellule."
+  ],
+  "workshop": "L’atelier pose une prise 12 V directe avec des fils plus gros si la tension chute.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "source": "https://documents.dometic.com/files/900001654-dometic-cfx3-25-coolerfreezer-operating-manual.pdf#page=65"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Glacière à compresseur CFX3 (message à l’écran)",
+  "models": "CFX3 25, 35, 45, 55, 55IM, 75DZ, 95DZ, 100",
+  "kind": "frigo",
+  "code": "!WARNING 32",
+  "aliases": [
+   "AVERTISSEMENT 32",
+   "CFX3 32"
+  ],
+  "meaning": "Le ventilateur demande trop de courant.",
+  "steps": [
+   "Éteignez la glacière au moins 5 minutes, puis rallumez-la.",
+   "Si le code revient, sortez les aliments fragiles et contactez le SAV."
+  ],
+  "workshop": "Le SAV Dometic contrôle la glacière.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://documents.dometic.com/files/900001654-dometic-cfx3-25-coolerfreezer-operating-manual.pdf#page=66"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Glacière à compresseur CFX3 (message à l’écran)",
+  "models": "CFX3 25, 35, 45, 55, 55IM, 75DZ, 95DZ, 100",
+  "kind": "frigo",
+  "code": "!WARNING 33",
+  "aliases": [
+   "AVERTISSEMENT 33",
+   "CFX3 33"
+  ],
+  "meaning": "Le moteur du froid (compresseur) n’arrive pas à démarrer.",
+  "steps": [
+   "Éteignez la glacière au moins 5 minutes, puis rallumez-la.",
+   "Si le code revient, sortez les aliments fragiles et contactez le SAV."
+  ],
+  "workshop": "Le SAV Dometic contrôle la glacière.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://documents.dometic.com/files/900001654-dometic-cfx3-25-coolerfreezer-operating-manual.pdf#page=66"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Glacière à compresseur CFX3 (message à l’écran)",
+  "models": "CFX3 25, 35, 45, 55, 55IM, 75DZ, 95DZ, 100",
+  "kind": "frigo",
+  "code": "!WARNING 34",
+  "aliases": [
+   "AVERTISSEMENT 34",
+   "CFX3 34"
+  ],
+  "meaning": "Le compresseur tourne trop lentement : la glacière a trop chaud ou manque d’air.",
+  "steps": [
+   "Éteignez la glacière au moins 30 minutes, ou portez-la dans un endroit plus frais.",
+   "Dégagez les grilles d’air tout autour : rien ne doit les toucher.",
+   "Rallumez. Si le code revient, contactez le SAV."
+  ],
+  "workshop": "Le SAV Dometic contrôle la glacière.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://documents.dometic.com/files/900001654-dometic-cfx3-25-coolerfreezer-operating-manual.pdf#page=66"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Glacière à compresseur CFX3 (message à l’écran)",
+  "models": "CFX3 25, 35, 45, 55, 55IM, 75DZ, 95DZ, 100",
+  "kind": "frigo",
+  "code": "!WARNING 35",
+  "aliases": [
+   "AVERTISSEMENT 35",
+   "CFX3 35"
+  ],
+  "meaning": "La carte électronique est trop chaude : la glacière manque d’air.",
+  "steps": [
+   "Éteignez la glacière au moins 30 minutes, ou portez-la dans un endroit plus frais.",
+   "Dégagez les grilles d’air tout autour : rien ne doit les toucher.",
+   "Rallumez. Si le code revient, contactez le SAV."
+  ],
+  "workshop": "Le SAV Dometic contrôle la glacière.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://documents.dometic.com/files/900001654-dometic-cfx3-25-coolerfreezer-operating-manual.pdf#page=66"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Glacière à compresseur CFX3 (message à l’écran)",
+  "models": "CFX3 25, 35, 45, 55, 55IM, 75DZ, 95DZ, 100",
+  "kind": "frigo",
+  "code": "!WARNING 01",
+  "aliases": [
+   "AVERTISSEMENT 01",
+   "CFX3 01"
+  ],
+  "meaning": "La sonde de température du grand compartiment est coupée.",
+  "steps": [
+   "Vous ne pouvez pas réparer cette panne vous-même : la sonde est à l’intérieur.",
+   "Mettez les aliments fragiles dans un autre frigo et contactez le SAV."
+  ],
+  "workshop": "Le SAV Dometic remplace la sonde.",
+  "safety": "",
+  "product": "Thermomètre de réfrigérateur, pour surveiller vos aliments",
+  "source": "https://documents.dometic.com/files/900001654-dometic-cfx3-25-coolerfreezer-operating-manual.pdf#page=66"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Glacière à compresseur CFX3 (message à l’écran)",
+  "models": "CFX3 25, 35, 45, 55, 55IM, 75DZ, 95DZ, 100",
+  "kind": "frigo",
+  "code": "!WARNING 11",
+  "aliases": [
+   "AVERTISSEMENT 11",
+   "CFX3 11"
+  ],
+  "meaning": "La sonde de température du petit compartiment est coupée (modèles à deux zones).",
+  "steps": [
+   "Vous ne pouvez pas réparer cette panne vous-même : la sonde est à l’intérieur.",
+   "Mettez les aliments fragiles dans un autre frigo et contactez le SAV."
+  ],
+  "workshop": "Le SAV Dometic remplace la sonde.",
+  "safety": "",
+  "product": "Thermomètre de réfrigérateur, pour surveiller vos aliments",
+  "source": "https://documents.dometic.com/files/900001654-dometic-cfx3-25-coolerfreezer-operating-manual.pdf#page=66"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Glacière à compresseur CFX3 (message à l’écran)",
+  "models": "CFX3 25, 35, 45, 55, 55IM, 75DZ, 95DZ, 100",
+  "kind": "frigo",
+  "code": "!WARNING 02",
+  "aliases": [
+   "AVERTISSEMENT 02",
+   "CFX3 02"
+  ],
+  "meaning": "La sonde de température du grand compartiment est en court-circuit.",
+  "steps": [
+   "Vous ne pouvez pas réparer cette panne vous-même : la sonde est à l’intérieur.",
+   "Mettez les aliments fragiles dans un autre frigo et contactez le SAV."
+  ],
+  "workshop": "Le SAV Dometic remplace la sonde.",
+  "safety": "",
+  "product": "Thermomètre de réfrigérateur, pour surveiller vos aliments",
+  "source": "https://documents.dometic.com/files/900001654-dometic-cfx3-25-coolerfreezer-operating-manual.pdf#page=66"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Glacière à compresseur CFX3 (message à l’écran)",
+  "models": "CFX3 25, 35, 45, 55, 55IM, 75DZ, 95DZ, 100",
+  "kind": "frigo",
+  "code": "!WARNING 12",
+  "aliases": [
+   "AVERTISSEMENT 12",
+   "CFX3 12"
+  ],
+  "meaning": "La sonde de température du petit compartiment est en court-circuit (modèles à deux zones).",
+  "steps": [
+   "Vous ne pouvez pas réparer cette panne vous-même : la sonde est à l’intérieur.",
+   "Mettez les aliments fragiles dans un autre frigo et contactez le SAV."
+  ],
+  "workshop": "Le SAV Dometic remplace la sonde.",
+  "safety": "",
+  "product": "Thermomètre de réfrigérateur, pour surveiller vos aliments",
+  "source": "https://documents.dometic.com/files/900001654-dometic-cfx3-25-coolerfreezer-operating-manual.pdf#page=66"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Glacière à compresseur CFX3 (message à l’écran)",
+  "models": "CFX3 25, 35, 45, 55, 55IM, 75DZ, 95DZ, 100",
+  "kind": "frigo",
+  "code": "!WARNING 09",
+  "aliases": [
+   "AVERTISSEMENT 09",
+   "CFX3 09"
+  ],
+  "meaning": "La vanne qui envoie le froid vers la deuxième zone, ou vers la machine à glaçons, est en défaut.",
+  "steps": [
+   "Éteignez la glacière au moins 1 minute, puis rallumez-la.",
+   "Si le code revient, contactez le SAV."
+  ],
+  "workshop": "Le SAV Dometic contrôle la vanne.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://documents.dometic.com/files/900001654-dometic-cfx3-25-coolerfreezer-operating-manual.pdf#page=66"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Glacière à compresseur CFX3 (message à l’écran)",
+  "models": "CFX3 25, 35, 45, 55, 55IM, 75DZ, 95DZ, 100",
+  "kind": "frigo",
+  "code": "!WARNING 03",
+  "aliases": [
+   "AVERTISSEMENT 03",
+   "CFX3 03"
+  ],
+  "meaning": "Les cartes électroniques de la glacière ne se parlent plus.",
+  "steps": [
+   "Éteignez la glacière au moins 1 minute, débranchez-la, puis rallumez-la.",
+   "Si le code revient, contactez le SAV."
+  ],
+  "workshop": "Le SAV Dometic contrôle l’électronique.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://documents.dometic.com/files/900001654-dometic-cfx3-25-coolerfreezer-operating-manual.pdf#page=66"
+ },
+ {
+  "brand": "Dometic",
+  "appliance": "Glacière à compresseur CFX3 (message à l’écran)",
+  "models": "CFX3 25, 35, 45, 55, 55IM, 75DZ, 95DZ, 100",
+  "kind": "frigo",
+  "code": "!WARNING 43",
+  "aliases": [
+   "AVERTISSEMENT 43",
+   "CFX3 43"
+  ],
+  "meaning": "Les cartes électroniques de la glacière ne se parlent plus.",
+  "steps": [
+   "Éteignez la glacière au moins 1 minute, débranchez-la, puis rallumez-la.",
+   "Si le code revient, contactez le SAV."
+  ],
+  "workshop": "Le SAV Dometic contrôle l’électronique.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://documents.dometic.com/files/900001654-dometic-cfx3-25-coolerfreezer-operating-manual.pdf#page=66"
+ },
+ {
+  "brand": "Vitrifrigo",
+  "appliance": "Réfrigérateur à compresseur Vitrifrigo à thermostat numérique (voyant rouge)",
+  "models": "Séries C, DP, TL, BT à commande numérique",
+  "kind": "frigo",
+  "code": "1 clignotement",
+  "aliases": [
+   "1 clignotement rouge",
+   "Vitrifrigo 1 flash"
+  ],
+  "meaning": "La batterie est trop basse (ou la tension trop haute) : le frigo attend qu’elle revienne à la normale.",
+  "steps": [
+   "Mesurez la batterie de la cellule et rechargez-la : borne, route ou soleil.",
+   "Regardez le fusible du frigo et la fiche derrière l’appareil si elle est accessible.",
+   "Le frigo repart tout seul quand la tension est revenue."
+  ],
+  "workshop": "L’atelier contrôle les fils du frigo : trop fins, ils font chuter la tension.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "source": "https://www.vitrifrigo.com/en_en/amfile/file/download/file/318/category/10/#page=49"
+ },
+ {
+  "brand": "Vitrifrigo",
+  "appliance": "Réfrigérateur à compresseur Vitrifrigo à thermostat numérique (voyant rouge)",
+  "models": "Séries C, DP, TL, BT à commande numérique",
+  "kind": "frigo",
+  "code": "2 clignotements",
+  "aliases": [
+   "2 clignotements rouges",
+   "Vitrifrigo 2 flash"
+  ],
+  "meaning": "Le compresseur ou le ventilateur ne démarre pas : il a essayé trop de fois en peu de temps.",
+  "steps": [
+   "Éteignez le frigo quelques minutes, puis rallumez-le une fois.",
+   "Vérifiez la batterie : une tension faible empêche le démarrage.",
+   "Regardez si le ventilateur tourne derrière la grille et si rien ne le bloque."
+  ],
+  "workshop": "Le frigoriste ou le SAV Vitrifrigo contrôle le groupe froid.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "source": "https://www.vitrifrigo.com/en_en/amfile/file/download/file/318/category/10/#page=49"
+ },
+ {
+  "brand": "Vitrifrigo",
+  "appliance": "Réfrigérateur à compresseur Vitrifrigo à thermostat numérique (voyant rouge)",
+  "models": "Séries C, DP, TL, BT à commande numérique",
+  "kind": "frigo",
+  "code": "3 clignotements",
+  "aliases": [
+   "3 clignotements rouges",
+   "Vitrifrigo 3 flash"
+  ],
+  "meaning": "Le compresseur est bloqué, ou la pression du circuit est trop forte pour qu’il démarre.",
+  "steps": [
+   "Éteignez le frigo et laissez-le reposer, puis rallumez-le une fois.",
+   "Dégagez les grilles d’air : un frigo qui étouffe monte en pression."
+  ],
+  "workshop": "Le frigoriste ou le SAV Vitrifrigo contrôle le groupe froid.",
+  "safety": "",
+  "product": "Ventilateur d’aide pour réfrigérateur, si le frigo manque d’air",
+  "source": "https://www.vitrifrigo.com/en_en/amfile/file/download/file/318/category/10/#page=49"
+ },
+ {
+  "brand": "Vitrifrigo",
+  "appliance": "Réfrigérateur à compresseur Vitrifrigo à thermostat numérique (voyant rouge)",
+  "models": "Séries C, DP, TL, BT à commande numérique",
+  "kind": "frigo",
+  "code": "4 clignotements",
+  "aliases": [
+   "4 clignotements rouges",
+   "Vitrifrigo 4 flash"
+  ],
+  "meaning": "Le compresseur n’arrive pas à garder sa vitesse minimale.",
+  "steps": [
+   "Dégagez les grilles d’air et laissez refroidir l’appareil éteint.",
+   "Rallumez une fois. Si le code revient, prenez rendez-vous."
+  ],
+  "workshop": "Le frigoriste ou le SAV Vitrifrigo contrôle le groupe froid.",
+  "safety": "",
+  "product": "Ventilateur d’aide pour réfrigérateur, si le frigo manque d’air",
+  "source": "https://www.vitrifrigo.com/en_en/amfile/file/download/file/318/category/10/#page=49"
+ },
+ {
+  "brand": "Vitrifrigo",
+  "appliance": "Réfrigérateur à compresseur Vitrifrigo à thermostat numérique (voyant rouge)",
+  "models": "Séries C, DP, TL, BT à commande numérique",
+  "kind": "frigo",
+  "code": "5 clignotements",
+  "aliases": [
+   "5 clignotements rouges",
+   "Vitrifrigo 5 flash"
+  ],
+  "meaning": "La carte électronique du frigo est trop chaude.",
+  "steps": [
+   "Éteignez le frigo et laissez-le refroidir.",
+   "Dégagez les grilles d’air et rangez ce qui touche l’arrière du frigo.",
+   "Garez-vous à l’ombre, côté frigo si possible."
+  ],
+  "workshop": "Le frigoriste ou le SAV Vitrifrigo contrôle le groupe froid.",
+  "safety": "",
+  "product": "Ventilateur d’aide pour réfrigérateur, si le frigo manque d’air",
+  "source": "https://www.vitrifrigo.com/en_en/amfile/file/download/file/318/category/10/#page=49"
+ },
+ {
+  "brand": "Vitrifrigo",
+  "appliance": "Réfrigérateur à compresseur Vitrifrigo à thermostat numérique (voyant rouge)",
+  "models": "Séries C, DP, TL, BT à commande numérique",
+  "kind": "frigo",
+  "code": "6 clignotements",
+  "aliases": [
+   "6 clignotements rouges",
+   "Vitrifrigo 6 flash"
+  ],
+  "meaning": "Le thermostat ne parle plus à la carte électronique : fil débranché ou en court-circuit.",
+  "steps": [
+   "Éteignez puis rallumez le frigo une fois.",
+   "Si le code revient, le branchement se contrôle derrière le frigo : c’est un travail d’atelier."
+  ],
+  "workshop": "Le frigoriste ou le SAV Vitrifrigo contrôle le groupe froid.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.vitrifrigo.com/en_en/amfile/file/download/file/318/category/10/#page=49"
+ },
+ {
+  "brand": "Vitrifrigo",
+  "appliance": "Réfrigérateur à compresseur Vitrifrigo à thermostat numérique (voyant rouge)",
+  "models": "Séries C, DP, TL, BT à commande numérique",
+  "kind": "frigo",
+  "code": "Voyants bleus ensemble",
+  "aliases": [
+   "LED bleues clignotent",
+   "sonde Vitrifrigo"
+  ],
+  "meaning": "La sonde de température est en panne ou débranchée : le frigo ne refroidit plus.",
+  "steps": [
+   "Sortez les aliments fragiles et mettez-les au froid ailleurs.",
+   "Éteignez le frigo et contactez le SAV."
+  ],
+  "workshop": "Le SAV remplace la sonde.",
+  "safety": "",
+  "product": "Glacière 12 V de dépannage",
+  "source": "https://www.vitrifrigo.com/en_en/amfile/file/download/file/318/category/10/#page=49"
+ },
+ {
+  "brand": "Propex",
+  "appliance": "Chauffage à air pulsé au gaz Heatsource (voyant du thermostat)",
+  "models": "HS2800 fabriqués depuis avril 2018 ; mêmes codes 1 à 5 sur HS2000 récent (voyant jaune)",
+  "kind": "chauffage",
+  "code": "1 clignotement",
+  "aliases": [
+   "1 flash",
+   "Propex 1",
+   "flame failure"
+  ],
+  "meaning": "Le chauffage n’arrive pas à allumer la flamme : le gaz n’arrive pas.",
+  "steps": [
+   "Vérifiez que la bouteille n’est pas vide et que tous les robinets de gaz sont ouverts.",
+   "Sous 5 °C, il faut du propane : le butane ne sort plus de la bouteille.",
+   "Pour effacer le défaut : tournez le bouton de marche à arrêt puis de nouveau à marche, en moins de 2,5 secondes.",
+   "Après un changement de bouteille, il faut parfois plusieurs essais, le temps que l’air parte du tuyau."
+  ],
+  "workshop": "L’atelier agréé gaz contrôle la pression et l’allumage.",
+  "safety": "Gaz : ne démontez rien. En cas d’odeur de gaz, fermez la bouteille, aérez, ne touchez à aucun interrupteur et sortez.",
+  "product": "Bouteille de propane pour l’hiver",
+  "source": "https://propexheatsource.co.uk/wp-content/uploads/2013/06/HS2800-from-April-2018.pdf#page=4"
+ },
+ {
+  "brand": "Propex",
+  "appliance": "Chauffage à air pulsé au gaz Heatsource (voyant du thermostat)",
+  "models": "HS2800 fabriqués depuis avril 2018 ; mêmes codes 1 à 5 sur HS2000 récent (voyant jaune)",
+  "kind": "chauffage",
+  "code": "2 clignotements",
+  "aliases": [
+   "2 flash",
+   "Propex 2",
+   "overheat"
+  ],
+  "meaning": "Le chauffage a eu trop chaud : l’air ne circule pas bien.",
+  "steps": [
+   "Laissez refroidir 5 à 10 minutes.",
+   "Dégagez les bouches d’air chaud et la reprise d’air : rien devant, tuyaux non écrasés.",
+   "N’éteignez jamais le chauffage avec le coupe-batterie : il doit finir de se refroidir tout seul.",
+   "Pour effacer le défaut : tournez le bouton de marche à arrêt puis de nouveau à marche, en moins de 2,5 secondes."
+  ],
+  "workshop": "L’atelier contrôle les tuyaux d’air et la sécurité de surchauffe.",
+  "safety": "Gaz : ne démontez rien. En cas d’odeur de gaz, fermez la bouteille, aérez, ne touchez à aucun interrupteur et sortez.",
+  "product": "Gaine d’air chaud, si la vôtre est écrasée",
+  "source": "https://propexheatsource.co.uk/wp-content/uploads/2013/06/HS2800-from-April-2018.pdf#page=4"
+ },
+ {
+  "brand": "Propex",
+  "appliance": "Chauffage à air pulsé au gaz Heatsource (voyant du thermostat)",
+  "models": "HS2800 fabriqués depuis avril 2018 ; mêmes codes 1 à 5 sur HS2000 récent (voyant jaune)",
+  "kind": "chauffage",
+  "code": "3 clignotements",
+  "aliases": [
+   "3 flash",
+   "Propex 3",
+   "low voltage"
+  ],
+  "meaning": "Le 12 V est trop faible (moins de 10 V) ou trop fort (plus de 15 V).",
+  "steps": [
+   "Mesurez la batterie de la cellule et rechargez-la.",
+   "Si elle est bonne, regardez le fusible et les fils du chauffage.",
+   "Pour effacer le défaut : tournez le bouton de marche à arrêt puis de nouveau à marche, en moins de 2,5 secondes."
+  ],
+  "workshop": "L’atelier contrôle les fils et le chargeur.",
+  "safety": "Gaz : ne démontez rien. En cas d’odeur de gaz, fermez la bouteille, aérez, ne touchez à aucun interrupteur et sortez.",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "source": "https://propexheatsource.co.uk/wp-content/uploads/2013/06/HS2800-from-April-2018.pdf#page=4"
+ },
+ {
+  "brand": "Propex",
+  "appliance": "Chauffage à air pulsé au gaz Heatsource (voyant du thermostat)",
+  "models": "HS2800 fabriqués depuis avril 2018 ; mêmes codes 1 à 5 sur HS2000 récent (voyant jaune)",
+  "kind": "chauffage",
+  "code": "4 clignotements",
+  "aliases": [
+   "4 flash",
+   "Propex 4",
+   "combustion air"
+  ],
+  "meaning": "L’air ne passe pas bien dans le tuyau d’air ou d’échappement, sous le véhicule.",
+  "steps": [
+   "Gaz et chauffage éteints, regardez sous le véhicule : boue, neige, feuilles ou nid d’insecte dans les deux tuyaux.",
+   "Dégagez seulement ce qui bouche la sortie, sans rien démonter.",
+   "Pour effacer le défaut : tournez le bouton de marche à arrêt puis de nouveau à marche, en moins de 2,5 secondes."
+  ],
+  "workshop": "L’atelier contrôle les tuyaux de gaz brûlés et le ventilateur.",
+  "safety": "Gaz : ne démontez rien. En cas d’odeur de gaz, fermez la bouteille, aérez, ne touchez à aucun interrupteur et sortez.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://propexheatsource.co.uk/wp-content/uploads/2013/06/HS2800-from-April-2018.pdf#page=4"
+ },
+ {
+  "brand": "Propex",
+  "appliance": "Chauffage à air pulsé au gaz Heatsource (voyant du thermostat)",
+  "models": "HS2800 fabriqués depuis avril 2018 ; mêmes codes 1 à 5 sur HS2000 récent (voyant jaune)",
+  "kind": "chauffage",
+  "code": "5 clignotements",
+  "aliases": [
+   "5 flash",
+   "Propex 5",
+   "internal fault"
+  ],
+  "meaning": "Panne à l’intérieur du chauffage.",
+  "steps": [
+   "Pour effacer le défaut : tournez le bouton de marche à arrêt puis de nouveau à marche, en moins de 2,5 secondes.",
+   "Si le code revient, laissez le chauffage éteint et prenez rendez-vous."
+  ],
+  "workshop": "L’atelier agréé ou Propex contrôle le chauffage.",
+  "safety": "Gaz : ne démontez rien. En cas d’odeur de gaz, fermez la bouteille, aérez, ne touchez à aucun interrupteur et sortez.",
+  "product": "Chauffage électrique d’appoint 230 V, en attendant, sur la borne",
+  "source": "https://propexheatsource.co.uk/wp-content/uploads/2013/06/HS2800-from-April-2018.pdf#page=4"
+ },
+ {
+  "brand": "Propex",
+  "appliance": "Chauffage à air pulsé au gaz Heatsource (voyant du thermostat)",
+  "models": "HS2800 fabriqués depuis avril 2018 ; mêmes codes 1 à 5 sur HS2000 récent (voyant jaune)",
+  "kind": "chauffage",
+  "code": "Voyant fixe",
+  "aliases": [
+   "voyant rouge fixe",
+   "solid light",
+   "general lockout"
+  ],
+  "meaning": "Deux pannes en même temps, ou plus de 5 essais de remise en marche ratés.",
+  "steps": [
+   "Pour effacer le défaut : tournez le bouton de marche à arrêt puis de nouveau à marche, en moins de 2,5 secondes.",
+   "Avant, vérifiez les trois causes simples : gaz ouvert, batterie chargée, bouches d’air dégagées.",
+   "Si le voyant reste fixe, arrêtez les essais."
+  ],
+  "workshop": "L’atelier agréé gaz contrôle le chauffage.",
+  "safety": "Gaz : ne démontez rien. En cas d’odeur de gaz, fermez la bouteille, aérez, ne touchez à aucun interrupteur et sortez.",
+  "product": "Chauffage électrique d’appoint 230 V, en attendant, sur la borne",
+  "source": "https://propexheatsource.co.uk/wp-content/uploads/2013/06/HS2800-from-April-2018.pdf#page=4"
+ },
+ {
+  "brand": "Thetford",
+  "appliance": "WC à broyeur Tecma (voyant du panneau mural)",
+  "models": "Tecma Silence Plus 2G",
+  "kind": "wc",
+  "code": "Voyant rouge fixe",
+  "aliases": [
+   "Tecma rouge",
+   "réservoir plein Tecma"
+  ],
+  "meaning": "Le réservoir des toilettes est plein : la chasse est bloquée pour éviter le débordement.",
+  "steps": [
+   "Allez vider le réservoir dans un point de vidange prévu.",
+   "Rincez-le bien : du papier collé près de la sonde peut garder le voyant rouge.",
+   "Si le voyant reste rouge réservoir vide, c’est la sonde du réservoir qui est en cause."
+  ],
+  "workshop": "L’atelier contrôle la sonde du réservoir et ses fils.",
+  "safety": "",
+  "product": "Produit de nettoyage pour réservoir de toilettes",
+  "source": "https://www.thetford.com/app/uploads/2024/09/98269E-OMIM-SilencePlus2G-R6.pdf#page=26"
+ },
+ {
+  "brand": "Thetford",
+  "appliance": "WC à broyeur Tecma (voyant du panneau mural)",
+  "models": "Tecma Silence Plus 2G",
+  "kind": "wc",
+  "code": "Voyants éteints",
+  "aliases": [
+   "Tecma éteint",
+   "toilettes sans courant"
+  ],
+  "meaning": "Les toilettes sont éteintes ou ne reçoivent plus de courant.",
+  "steps": [
+   "Vérifiez que le 12 V de la cellule est allumé au tableau.",
+   "Regardez le fusible des toilettes dans le boîtier à fusibles : remplacez-le par la même valeur.",
+   "Mesurez la batterie : trop basse, elle a pu couper le 12 V."
+  ],
+  "workshop": "L’atelier contrôle les fils et le boîtier de commande.",
+  "safety": "",
+  "product": "Fusibles 12 V de rechange",
+  "source": "https://www.thetford.com/app/uploads/2024/09/98269E-OMIM-SilencePlus2G-R6.pdf#page=26"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E1",
+  "aliases": [
+   "E 1",
+   "C1 E1",
+   "E01"
+  ],
+  "meaning": "Les toilettes ne démarrent pas correctement.",
+  "steps": [
+   "Coupez le courant des toilettes, puis remettez-le.",
+   "Si le code revient, notez-le et contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E2",
+  "aliases": [
+   "E 2",
+   "C1 E2",
+   "E02"
+  ],
+  "meaning": "Le couvercle a été ouvert pendant le cycle.",
+  "steps": [
+   "Fermez le couvercle : le cycle reprend tout seul."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E3",
+  "aliases": [
+   "E 3",
+   "C1 E3",
+   "E03"
+  ],
+  "meaning": "Le tiroir a été ouvert pendant le cycle.",
+  "steps": [
+   "Fermez le tiroir : le cycle reprend tout seul."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E4",
+  "aliases": [
+   "E 4",
+   "C1 E4",
+   "E04"
+  ],
+  "meaning": "Le courant chute trop pendant le travail (moins de 8,4 V à l’intérieur de l’appareil).",
+  "steps": [
+   "Appuyez sur la touche flèche pour confirmer.",
+   "Rechargez la batterie de la cellule.",
+   "Si le code revient batterie pleine, le branchement des toilettes est à revoir."
+  ],
+  "workshop": "Le revendeur contrôle l’alimentation 12 V : fils trop fins, prise ou relais.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E5",
+  "aliases": [
+   "E 5",
+   "C1 E5",
+   "E05"
+  ],
+  "meaning": "La batterie est sous 11,8 V.",
+  "steps": [
+   "Appuyez sur la touche flèche pour confirmer.",
+   "Rechargez la batterie : borne, route ou soleil.",
+   "Si elle retombe vite, elle est à remplacer."
+  ],
+  "workshop": "L’atelier teste la batterie.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E6",
+  "aliases": [
+   "E 6",
+   "C1 E6",
+   "E06"
+  ],
+  "meaning": "Vous avez arrêté le cycle : l’appareil demande de confirmer.",
+  "steps": [
+   "Appuyez sur la touche flèche pour confirmer."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E8",
+  "aliases": [
+   "E 8",
+   "C1 E8",
+   "E08"
+  ],
+  "meaning": "Le détecteur à lumière (barrière lumineuse) ne marche pas bien.",
+  "steps": [
+   "Redémarrez les toilettes : éteignez, attendez quelques secondes, rallumez.",
+   "Si le code revient, notez-le et contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E9",
+  "aliases": [
+   "E 9",
+   "C1 E9",
+   "E09"
+  ],
+  "meaning": "Le détecteur à lumière (barrière lumineuse) ne marche pas bien.",
+  "steps": [
+   "Redémarrez les toilettes : éteignez, attendez quelques secondes, rallumez.",
+   "Si le code revient, notez-le et contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E10",
+  "aliases": [
+   "E 10",
+   "C1 E10"
+  ],
+  "meaning": "Un moteur de l’appareil a un défaut.",
+  "steps": [
+   "Redémarrez les toilettes : éteignez, attendez quelques secondes, rallumez.",
+   "Si le code revient, notez-le et contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E11",
+  "aliases": [
+   "E 11",
+   "C1 E11"
+  ],
+  "meaning": "Un moteur de l’appareil a un défaut.",
+  "steps": [
+   "Redémarrez les toilettes : éteignez, attendez quelques secondes, rallumez.",
+   "Si le code revient, notez-le et contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E12",
+  "aliases": [
+   "E 12",
+   "C1 E12"
+  ],
+  "meaning": "La mâchoire de soudure gauche force : un objet est sans doute coincé.",
+  "steps": [
+   "Appuyez sur la touche flèche pour confirmer.",
+   "Ouvrez le couvercle et regardez si un objet est coincé entre les mâchoires.",
+   "Retirez-le avec des gants, refermez, puis relancez."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Gants jetables",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E15",
+  "aliases": [
+   "E 15",
+   "C1 E15"
+  ],
+  "meaning": "La mâchoire de soudure droite force : un objet est sans doute coincé.",
+  "steps": [
+   "Appuyez sur la touche flèche pour confirmer.",
+   "Ouvrez le couvercle et regardez si un objet est coincé entre les mâchoires.",
+   "Retirez-le avec des gants, refermez, puis relancez."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Gants jetables",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E13",
+  "aliases": [
+   "E 13",
+   "C1 E13"
+  ],
+  "meaning": "Le moteur de la mâchoire de soudure gauche a un défaut.",
+  "steps": [
+   "Appuyez sur la touche flèche pour confirmer.",
+   "Si le code revient, notez-le et contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E14",
+  "aliases": [
+   "E 14",
+   "C1 E14"
+  ],
+  "meaning": "Le moteur de la mâchoire de soudure gauche a un défaut.",
+  "steps": [
+   "Appuyez sur la touche flèche pour confirmer.",
+   "Si le code revient, notez-le et contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E16",
+  "aliases": [
+   "E 16",
+   "C1 E16"
+  ],
+  "meaning": "Le moteur de la mâchoire de soudure droite a un défaut.",
+  "steps": [
+   "Appuyez sur la touche flèche pour confirmer.",
+   "Si le code revient, notez-le et contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E17",
+  "aliases": [
+   "E 17",
+   "C1 E17"
+  ],
+  "meaning": "Le moteur de la mâchoire de soudure droite a un défaut.",
+  "steps": [
+   "Appuyez sur la touche flèche pour confirmer.",
+   "Si le code revient, notez-le et contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E18",
+  "aliases": [
+   "E 18",
+   "C1 E18"
+  ],
+  "meaning": "Le rouleau du haut force : du film est sans doute enroulé autour.",
+  "steps": [
+   "Ouvrez le couvercle et regardez les rouleaux du haut.",
+   "Retirez doucement le film enroulé, avec des gants.",
+   "Refermez le couvercle."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Film à haute barrière prévu pour ces toilettes",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E21",
+  "aliases": [
+   "E 21",
+   "C1 E21"
+  ],
+  "meaning": "Le rouleau du bas force : du film est sans doute enroulé autour.",
+  "steps": [
+   "Ouvrez le couvercle et regardez les rouleaux du bas.",
+   "Retirez doucement le film enroulé, avec des gants.",
+   "Refermez le couvercle."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Film à haute barrière prévu pour ces toilettes",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E19",
+  "aliases": [
+   "E 19",
+   "C1 E19"
+  ],
+  "meaning": "Le moteur du rouleau du haut a un défaut.",
+  "steps": [
+   "Redémarrez les toilettes : éteignez, attendez quelques secondes, rallumez.",
+   "Si le code revient, notez-le et contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E20",
+  "aliases": [
+   "E 20",
+   "C1 E20"
+  ],
+  "meaning": "Le moteur du rouleau du haut a un défaut.",
+  "steps": [
+   "Redémarrez les toilettes : éteignez, attendez quelques secondes, rallumez.",
+   "Si le code revient, notez-le et contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E22",
+  "aliases": [
+   "E 22",
+   "C1 E22"
+  ],
+  "meaning": "Le moteur du rouleau du bas a un défaut.",
+  "steps": [
+   "Appuyez sur la touche flèche pour confirmer.",
+   "Si le code revient, notez-le et contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E23",
+  "aliases": [
+   "E 23",
+   "C1 E23"
+  ],
+  "meaning": "Le moteur du rouleau du bas a un défaut.",
+  "steps": [
+   "Appuyez sur la touche flèche pour confirmer.",
+   "Si le code revient, notez-le et contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E24",
+  "aliases": [
+   "E 24",
+   "C1 E24"
+  ],
+  "meaning": "La minuterie de sécurité s’est déclenchée.",
+  "steps": [
+   "Attendez : l’appareil corrige ce défaut tout seul.",
+   "Si le code revient, notez-le et contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E25",
+  "aliases": [
+   "E 25",
+   "C1 E25"
+  ],
+  "meaning": "La minuterie de sécurité s’est déclenchée.",
+  "steps": [
+   "Attendez : l’appareil corrige ce défaut tout seul.",
+   "Si le code revient, notez-le et contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E26",
+  "aliases": [
+   "E 26",
+   "C1 E26"
+  ],
+  "meaning": "La soudure demande trop de courant.",
+  "steps": [
+   "Ne forcez rien et n’essayez pas de souder un sachet de plus.",
+   "Notez le code et le numéro de série, puis contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E27",
+  "aliases": [
+   "E 27",
+   "C1 E27"
+  ],
+  "meaning": "Le courant de soudure est coupé.",
+  "steps": [
+   "Ne forcez rien et n’essayez pas de souder un sachet de plus.",
+   "Notez le code et le numéro de série, puis contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E28",
+  "aliases": [
+   "E 28",
+   "C1 E28"
+  ],
+  "meaning": "La soudure est trop chaude.",
+  "steps": [
+   "Ne forcez rien et n’essayez pas de souder un sachet de plus.",
+   "Notez le code et le numéro de série, puis contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E29",
+  "aliases": [
+   "E 29",
+   "C1 E29"
+  ],
+  "meaning": "La carte électronique a un défaut.",
+  "steps": [
+   "Ne forcez rien et n’essayez pas de souder un sachet de plus.",
+   "Notez le code et le numéro de série, puis contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E30",
+  "aliases": [
+   "E 30",
+   "C1 E30"
+  ],
+  "meaning": "Le ventilateur demande trop de courant.",
+  "steps": [
+   "Appuyez sur la touche flèche pour confirmer.",
+   "Contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E31",
+  "aliases": [
+   "E 31",
+   "C1 E31"
+  ],
+  "meaning": "Le ventilateur a un défaut.",
+  "steps": [
+   "Appuyez sur la touche flèche pour confirmer.",
+   "Si le code revient, notez-le et contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E33",
+  "aliases": [
+   "E 33",
+   "C1 E33"
+  ],
+  "meaning": "Erreur du programme pendant la soudure.",
+  "steps": [
+   "Ne forcez rien et n’essayez pas de souder un sachet de plus.",
+   "Notez le code et le numéro de série, puis contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E34",
+  "aliases": [
+   "E 34",
+   "C1 E34"
+  ],
+  "meaning": "Pas de courant pour souder.",
+  "steps": [
+   "Ne forcez rien et n’essayez pas de souder un sachet de plus.",
+   "Notez le code et le numéro de série, puis contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E35",
+  "aliases": [
+   "E 35",
+   "C1 E35"
+  ],
+  "meaning": "Court-circuit sur la soudure.",
+  "steps": [
+   "Ne forcez rien et n’essayez pas de souder un sachet de plus.",
+   "Notez le code et le numéro de série, puis contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E36",
+  "aliases": [
+   "E 36",
+   "C1 E36"
+  ],
+  "meaning": "La soudure est trop froide.",
+  "steps": [
+   "Ne forcez rien et n’essayez pas de souder un sachet de plus.",
+   "Notez le code et le numéro de série, puis contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E37",
+  "aliases": [
+   "E 37",
+   "C1 E37"
+  ],
+  "meaning": "La température de soudure n’est pas atteinte.",
+  "steps": [
+   "Rechargez la batterie : une tension faible empêche de chauffer.",
+   "Vérifiez que la prise d’alimentation des toilettes est bien enfoncée.",
+   "Si le code revient, notez-le et contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur contrôle l’alimentation 12 V : fils trop fins, prise ou relais.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E40",
+  "aliases": [
+   "E 40",
+   "C1 E40"
+  ],
+  "meaning": "La température de soudure n’est pas stable.",
+  "steps": [
+   "Rechargez la batterie : une tension faible empêche de chauffer.",
+   "Vérifiez que la prise d’alimentation des toilettes est bien enfoncée.",
+   "Si le code revient, notez-le et contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur contrôle l’alimentation 12 V : fils trop fins, prise ou relais.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E38",
+  "aliases": [
+   "E 38",
+   "C1 E38"
+  ],
+  "meaning": "Le contrôle de sécurité avant la soudure a échoué.",
+  "steps": [
+   "Vérifiez que les toilettes reçoivent bien du 12 V.",
+   "Si la batterie est bonne, contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
+ },
+ {
+  "brand": "Clesana",
+  "appliance": "Toilettes sèches à sachets soudés Clesana C1 (code à l’écran)",
+  "models": "Clesana C1",
+  "kind": "wc",
+  "code": "E39",
+  "aliases": [
+   "E 39",
+   "C1 E39"
+  ],
+  "meaning": "La mâchoire est déjà trop chaude avant de souder.",
+  "steps": [
+   "Ne forcez rien et n’essayez pas de souder un sachet de plus.",
+   "Notez le code et le numéro de série, puis contactez votre revendeur."
+  ],
+  "workshop": "Le revendeur ou le SAV Clesana contrôle les toilettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://clesana.com/en/error-codes/"
  }
 ]

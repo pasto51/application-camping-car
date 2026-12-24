@@ -1577,12 +1577,12 @@
    "contester une amende",
    "avis de contravention"
   ],
-  "reponse": "Ne payez pas si vous voulez contester : payer, c’est reconnaître l’infraction. Vous avez 45 jours pour payer ou contester. Si c’est un « forfait de post-stationnement » (horodateur), la démarche est différente et passe d’abord par la commune.",
+  "reponse": "Ne payez pas si vous voulez contester : payer, c’est reconnaître l’infraction. Pour une contravention, vous avez 45 jours pour payer ou contester. Pour un « forfait de post-stationnement » (horodateur), les délais sont différents : 3 mois pour payer, 1 mois pour contester.",
   "verifier": [
    {
     "quoi": "Le type de papier",
     "comment": "« Avis de contravention » ou « forfait de post-stationnement » ?",
-    "si": "Forfait : recours à la commune d’abord ; contravention : contestation sur le site officiel des amendes."
+    "si": "Forfait : recours auprès du service écrit sur l’avis ; contravention : contestation sur le site officiel des amendes."
    },
    {
     "quoi": "Le motif",
@@ -1598,8 +1598,7 @@
   "etapes": [
    "Prenez des photos tout de suite : place, panneaux, entrées du parking, véhicule sans rien dehors.",
    "Demandez à la mairie une copie de l’arrêté.",
-   "Contestez dans les 45 jours avec photos, arrêté et explication courte.",
-   "Après une amende majorée, il reste 30 jours.",
+   "Contestez dans le délai avec photos, arrêté et explication courte.",
    "En location, c’est vous, le locataire, qui payez."
   ],
   "solutions": [
@@ -1630,15 +1629,15 @@
   ],
   "chiffres": [
    "Gênant, abusif ou arrêté du maire : 35 €, puis 75 € si oublié",
-   "Très gênant : 135 € ; dangereux : 135 € et 3 points",
-   "45 jours pour payer ou contester"
+   "Très gênant : 135 € ; dangereux : 135 € et 3 points"
   ],
-  "attention": "Payer n’empêche pas la fourrière si le véhicule reste en place.",
-  "astuce": "Depuis 2020, vous n’avez plus à régler un forfait de post-stationnement avant de le contester.",
+  "attention": "Contester un forfait de post-stationnement n’arrête pas le délai de paiement de 3 mois.",
+  "astuce": "",
   "voir": [
+   "contester-amende",
+   "contester-fps",
+   "amende-majoree",
    "contester-arrete",
-   "sept-jours",
-   "deux-places-parking",
    "amende-etranger"
   ],
   "sources": [
@@ -1653,8 +1652,8 @@
     "langue": "fr"
    },
    {
-    "url": "https://www.camping-car.com/actualites/toute-l-actualite/25860-dois-je-regler-mon-amende-de-stationnement-avant-de-la-contester/",
-    "titre": "Camping-Car Magazine — Régler son amende avant de la contester ? (16/09/2020)",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34440",
+    "titre": "Service-Public.fr — Forfait post-stationnement",
     "langue": "fr"
    }
   ],
@@ -3709,7 +3708,7 @@
   ],
   "etapes": [
    "La veille, mettez le frigo au plus froid sur secteur ou au gaz.",
-   "Remplissez les vides avec des bouteilles d’eau gelées, sorties du congélateur.",
+   "Remplissez les vides avec des pains de glace sortis du congélateur.",
    "Au port, fermez la bouteille et le frigo, sans rouvrir la porte.",
    "À l’arrivée, rallumez une fois sorti du port et touchez les produits fragiles : tièdes, on jette."
   ],
