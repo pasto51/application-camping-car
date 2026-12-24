@@ -31,3 +31,6 @@
 - Les 3 exemples de Florian (télé et batterie, pôle Nord, pas assez de jus) + un lot de questions réelles.
 - `npm test` complet ; l'appli et le back-office inchangés (même `appVersion`).
 - Passage navigateur sur téléphone, clair et sombre.
+
+## Accueil : ce qui passe en premier
+Pannes les plus signalées à l'assistance ANWB, été 2026 (Campingtrend, août 2026) : voyant allumé, crevaison sans roue de secours, moteur qui ne démarre pas, perte de puissance, batterie morte. Fiches : `dash`, `crevaison-sans-roue`, `start`, `p_modedegrade`, `batterie-moteur-vide`. Puis les pannes de la cellule : eau, frigo, chauffage, 12 V, toilettes, gaz.

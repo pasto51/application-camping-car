@@ -1674,7 +1674,7 @@
    "remboursement adblue",
    "urée"
   ],
-  "reponse": "Parfois. Le groupe Fiat, Peugeot, Citroën, Opel s'est engagé à payer une partie des réservoirs d'AdBlue en panne, jusqu'à 8 ans après la fabrication. Demandez-le par écrit avant de faire réparer : tous les véhicules n'y ont pas droit.",
+  "reponse": "Parfois. Le groupe Stellantis (Peugeot, Citroën, Opel, Fiat…) s'est engagé à payer une partie des réservoirs d'AdBlue en panne sur des diesels fabriqués entre janvier 2014 et août 2020, jusqu'à 8 ans. Nous n'avons pas trouvé de confirmation officielle pour les fourgons et le Ducato : faites la demande par écrit avant de payer.",
   "verifier": [
    {
     "quoi": "L'âge et les kilomètres",
@@ -1696,6 +1696,7 @@
    "Ne laissez pas le compteur « démarrage impossible » arriver à zéro : allez au garage avant.",
    "Demandez un devis dans le réseau de la marque.",
    "Demandez en même temps une participation du constructeur, avec le carnet d'entretien.",
+   "Votre réparation est déjà payée ? Une page du constructeur calcule un remboursement : stellantis-support.com.",
    "Refus : écrivez au service client de la marque, puis au médiateur.",
    "Gardez le devis, les défauts lus et toutes les réponses."
   ],
@@ -1719,7 +1720,8 @@
   ],
   "chiffres": [
    "Réparation citée : 1 000 à 3 000 € (Camping-car.com)",
-   "Prise en charge annoncée fin 2024 : 100 % des pièces avant 5 ans et 150 000 km, 30 à 90 % entre 5 et 8 ans (Que Choisir)"
+   "Prise en charge annoncée fin 2024 : 100 % des pièces avant 5 ans et 150 000 km, 30 à 90 % entre 5 et 8 ans (Que Choisir)",
+   "Main-d'œuvre : un forfait de 30 € seulement (Revue technique automobile)"
   ],
   "attention": "Faire supprimer le système est interdit et bloque au contrôle technique.",
   "astuce": "Un camping-car roule peu et l'AdBlue vieillit : roulez une vraie heure de temps en temps et évitez les bidons ouverts.",
@@ -1738,9 +1740,14 @@
     "url": "https://www.camping-car.com/actualites/toute-l-actualite/30234-problemes-dadblue-stellantis-accepte-le-sav-hors-garantie/",
     "titre": "Problèmes d'AdBlue : Stellantis accepte le SAV hors garantie",
     "langue": "fr"
+   },
+   {
+    "url": "https://www.revue-technique-auto.fr/fr/parolesdexperts/problemes-adblue-demandez-votre-indemnisation-sur-la-plateforme-de-stellantis-n451",
+    "titre": "Revue technique automobile — Demander son indemnisation AdBlue",
+    "langue": "fr"
    }
   ],
-  "confiance": "faible"
+  "confiance": "moyenne"
  },
  {
   "id": "cout-annuel-camping-car",

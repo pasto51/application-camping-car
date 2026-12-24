@@ -2519,14 +2519,21 @@
    "parking sous terre",
    "garage souterrain gpl",
    "parking interdit gpl",
-   "fourgon parking couvert gaz"
+   "fourgon parking couvert gaz",
+   "parking couvert 3,5 t",
+   "parking silo camping-car"
   ],
-  "reponse": "Nous n’avons trouvé aucun texte national sur les bouteilles de la cellule : c’est le règlement du parking qui décide. Lisez le panneau à l’entrée. Et la hauteur bloque presque toujours un camping-car avant le gaz.",
+  "reponse": "Le plus souvent, non, et pas à cause du gaz : la hauteur bloque presque tous les camping-cars, et les parkings couverts ouverts au public sont prévus pour des véhicules de 3,5 t au plus. Pour les bouteilles, nous n’avons trouvé aucun texte national : le règlement du parking décide, lisez le panneau à l’entrée.",
   "verifier": [
    {
     "quoi": "La hauteur",
     "comment": "Comparez la barre d’entrée à votre hauteur réelle, avec antenne et lanterneau.",
     "si": "Trop juste : n’entrez pas."
+   },
+   {
+    "quoi": "Le poids autorisé",
+    "comment": "Case F.2 de la carte grise.",
+    "si": "Plus de 3,5 t : garez-vous dehors."
    },
    {
     "quoi": "Le panneau",
@@ -2553,7 +2560,9 @@
     "qui": "soi-même"
    }
   ],
-  "chiffres": [],
+  "chiffres": [
+   "Poids maximal autorisé dans un parking couvert public : 3,5 t par véhicule (règlement de sécurité incendie, article PS 1)"
+  ],
   "attention": "N’y dormez pas et ne cuisinez jamais dedans : l’air ne se renouvelle pas assez.",
   "astuce": "",
   "voir": [
@@ -2566,9 +2575,14 @@
     "url": "https://services.totalenergies.fr/faq/q/acces-parkings-souterrains-interdit-vehicules-gpl",
     "titre": "TotalEnergies : véhicules GPL et parkings souterrains",
     "langue": "fr"
+   },
+   {
+    "url": "https://batiss.fr/content/uploads/2014/04/ParcStationnementPS.pdf",
+    "titre": "Règlement de sécurité des parcs de stationnement couverts (type PS)",
+    "langue": "fr"
    }
   ],
-  "confiance": "faible"
+  "confiance": "moyenne"
  },
  {
   "id": "gaz-bouteille-legere",
