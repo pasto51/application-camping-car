@@ -62,3 +62,5 @@ Les lois changent : sources officielles d'abord (service public, ministère, pol
    - relie les sujets : chauffer un réservoir consomme du courant ; une batterie lithium ordinaire ne se recharge pas sous 0 °C ; le butane gèle, le propane non…
    - tient en une page de téléphone.
 6. Les données utiles à un petit calculateur ou un tableau (consommation des appareils, litres d'eau par usage, kilos de gaz par jour, autonomie…) vont dans `tables-<theme>.json` : tableau de {"id","titre","colonnes":[],"lignes":[[]],"notes","sources":[]}.
+
+Source écartée : bobilverden.no (refuse la fouille automatique) : ne pas la lire ni la citer.

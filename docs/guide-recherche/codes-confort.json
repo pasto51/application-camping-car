@@ -22185,7 +22185,7 @@
   "appliance": "Toilettes à incinération Cinderella Motion au gaz (voyants et bips)",
   "models": "Cinderella Motion fabriquées de 2014 à 2019",
   "kind": "wc",
-  "code": "Rouge + jaune + vert clignotants, 10 bips",
+  "code": "Rouge, jaune, vert clignotent, 10 bips",
   "aliases": [],
   "meaning": "Le ventilateur du brûleur à gaz est en défaut.",
   "steps": [
@@ -22257,7 +22257,7 @@
   "appliance": "Toilettes à incinération Cinderella Motion au gaz (voyants et bips)",
   "models": "Cinderella Motion fabriquées de 2014 à 2019",
   "kind": "wc",
-  "code": "Rouge + jaune qui alternent, bips continus",
+  "code": "Rouge et jaune alternent, bips continus",
   "aliases": [],
   "meaning": "Le bac à cendres a été vidé pendant que le courant était coupé.",
   "steps": [
@@ -23166,7 +23166,7 @@
   "meaning": "La cassette est remplie aux trois quarts.",
   "steps": [
    "Prévoyez de la vider : il ne reste que quelques utilisations.",
-   "En altitude, videz-la dès maintenant : ne dépassez pas les trois quarts."
+   "Si le véhicule est penché, videz-la dès maintenant : au-delà des trois quarts, elle peut déborder."
   ],
   "workshop": "",
   "safety": "",
@@ -23221,11 +23221,2173 @@
   ],
   "meaning": "La cassette n’est pas en place : la chasse est coupée.",
   "steps": [
-   "Poussez la cassette à fond jusqu’au déclic, et refermez la porte extérieure."
+   "Poussez la cassette bien à fond dans son logement."
   ],
   "workshop": "L’atelier contrôle le contact de la cassette.",
   "safety": "",
   "product": "Aucun produit nécessaire",
   "source": "https://media.dometic.com/externalassets/dometic-cts-4110_9107100618_71735.pdf"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "10",
+  "aliases": [
+   "E10",
+   "E-10",
+   "chauffage eau 5 kW 10"
+  ],
+  "meaning": "La tension est trop haute.",
+  "steps": [
+   "Coupez le moteur ou débranchez le 230 V extérieur, puis relancez sur la batterie seule.",
+   "Si le code disparaît, faites contrôler le chargeur, le régulateur solaire ou l’alternateur."
+  ],
+  "workshop": "L’atelier contrôle l’alternateur, le chargeur et le régulateur solaire.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "11",
+  "aliases": [
+   "E11",
+   "E-11",
+   "chauffage eau 5 kW 11"
+  ],
+  "meaning": "La batterie est trop faible.",
+  "steps": [
+   "Rechargez la batterie de la cellule : branchez le 230 V, ou faites tourner le moteur.",
+   "Coupez les gros appareils 12 V le temps que l’appareil démarre.",
+   "Relancez une fois la batterie rechargée."
+  ],
+  "workshop": "L’atelier contrôle la batterie, les fusibles et les fils de l’appareil.",
+  "safety": "",
+  "product": "Chargeur de batterie automatique",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "12",
+  "aliases": [
+   "E12",
+   "E-12",
+   "chauffage eau 5 kW 12"
+  ],
+  "meaning": "Le liquide du chauffage est trop chaud.",
+  "steps": [
+   "Moteur et chauffage froids, regardez le niveau du liquide dans son vase.",
+   "Complétez avec le liquide prévu par le constructeur si le niveau est bas.",
+   "Relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier purge l’air du circuit et contrôle la pompe.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Liquide de refroidissement ou de chauffage adapté au circuit",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "14",
+  "aliases": [
+   "E14",
+   "E-14",
+   "chauffage eau 5 kW 14"
+  ],
+  "meaning": "Le liquide chauffe trop, ou l’écart de température est trop grand : il circule mal.",
+  "steps": [
+   "Moteur et chauffage froids, regardez le niveau du liquide dans son vase.",
+   "Complétez avec le liquide prévu par le constructeur si le niveau est bas.",
+   "Relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier purge l’air du circuit et contrôle la pompe.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Liquide de refroidissement ou de chauffage adapté au circuit",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "15",
+  "aliases": [
+   "E15",
+   "E-15",
+   "chauffage eau 5 kW 15"
+  ],
+  "meaning": "Le chauffage s’est verrouillé après dix surchauffes.",
+  "steps": [
+   "Moteur froid, regardez le niveau du liquide.",
+   "N’insistez pas : un professionnel doit chercher la cause."
+  ],
+  "workshop": "L’atelier purge le circuit, contrôle la pompe et déverrouille le chauffage.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Liquide de refroidissement ou de chauffage adapté au circuit",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "17",
+  "aliases": [
+   "E17",
+   "E-17",
+   "chauffage eau 5 kW 17"
+  ],
+  "meaning": "Forte surchauffe : la sécurité a coupé le chauffage.",
+  "steps": [
+   "Moteur et chauffage froids, regardez le niveau du liquide dans son vase.",
+   "Complétez avec le liquide prévu par le constructeur si le niveau est bas.",
+   "Relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier purge l’air du circuit et contrôle la pompe.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Liquide de refroidissement ou de chauffage adapté au circuit",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "13",
+  "aliases": [
+   "E13",
+   "E-13",
+   "chauffage eau 5 kW 13"
+  ],
+  "meaning": "Le deuxième démarrage a raté.",
+  "steps": [
+   "Vérifiez le niveau de gazole (le chauffage ne tire plus dans la réserve).",
+   "Vérifiez que la sortie d’échappement et la prise d’air ne sont pas bouchées (neige, boue, feuilles).",
+   "Par grand froid, faites le plein avec du gazole d’hiver.",
+   "Relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle l’arrivée de gazole, le filtre, la pompe et la bougie.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "50",
+  "aliases": [
+   "E50",
+   "E-50",
+   "chauffage eau 5 kW 50"
+  ],
+  "meaning": "Le chauffage s’est verrouillé après dix démarrages ratés.",
+  "steps": [
+   "Vérifiez le niveau de gazole.",
+   "N’insistez pas : un professionnel doit chercher la cause."
+  ],
+  "workshop": "L’atelier contrôle l’arrivée de gazole, le filtre, la pompe et la bougie.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "52",
+  "aliases": [
+   "E52",
+   "E-52",
+   "chauffage eau 5 kW 52"
+  ],
+  "meaning": "La flamme s’est éteinte trois fois.",
+  "steps": [
+   "Vérifiez le niveau de gazole (le chauffage ne tire plus dans la réserve).",
+   "Vérifiez que la sortie d’échappement et la prise d’air ne sont pas bouchées (neige, boue, feuilles).",
+   "Par grand froid, faites le plein avec du gazole d’hiver.",
+   "Relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle l’arrivée de gazole, le filtre, la pompe et la bougie.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "20",
+  "aliases": [
+   "E20",
+   "E-20",
+   "chauffage eau 5 kW 20"
+  ],
+  "meaning": "La bougie de préchauffage est coupée.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle, nettoie ou remplace la bougie.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "21",
+  "aliases": [
+   "E21",
+   "E-21",
+   "chauffage eau 5 kW 21"
+  ],
+  "meaning": "La bougie de préchauffage est en court-circuit.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle et remplace la bougie.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "30",
+  "aliases": [
+   "E30",
+   "E-30",
+   "chauffage eau 5 kW 30"
+  ],
+  "meaning": "Le ventilateur du brûleur tourne trop vite.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle le ventilateur et l’électronique.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "31",
+  "aliases": [
+   "E31",
+   "E-31",
+   "chauffage eau 5 kW 31"
+  ],
+  "meaning": "Le ventilateur du brûleur ne répond plus ou est bloqué.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle le ventilateur du brûleur.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "33",
+  "aliases": [
+   "E33",
+   "E-33",
+   "chauffage eau 5 kW 33"
+  ],
+  "meaning": "Le ventilateur du brûleur tourne trop lentement : batterie faible ou hélice qui frotte.",
+  "steps": [
+   "Rechargez la batterie de la cellule : branchez le 230 V, ou faites tourner le moteur.",
+   "Coupez les gros appareils 12 V le temps que l’appareil démarre.",
+   "Relancez une fois la batterie rechargée.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle le ventilateur du brûleur.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Chargeur de batterie automatique",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "39",
+  "aliases": [
+   "E39",
+   "E-39",
+   "chauffage eau 5 kW 39"
+  ],
+  "meaning": "La ventilation d’air chaud de l’habitacle est en court-circuit.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle le moteur de ventilation.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "41",
+  "aliases": [
+   "E41",
+   "E-41",
+   "chauffage eau 5 kW 41"
+  ],
+  "meaning": "La pompe qui fait circuler le liquide ne répond plus.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle la pompe de circulation.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "42",
+  "aliases": [
+   "E42",
+   "E-42",
+   "chauffage eau 5 kW 42"
+  ],
+  "meaning": "La pompe qui fait circuler le liquide est en court-circuit.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle la pompe de circulation.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "47",
+  "aliases": [
+   "E47",
+   "E-47",
+   "chauffage eau 5 kW 47"
+  ],
+  "meaning": "La pompe à gazole est en court-circuit.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle la pompe à gazole.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "48",
+  "aliases": [
+   "E48",
+   "E-48",
+   "chauffage eau 5 kW 48"
+  ],
+  "meaning": "La pompe à gazole ne répond plus.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle la pompe à gazole.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "51",
+  "aliases": [
+   "E51",
+   "E-51",
+   "chauffage eau 5 kW 51"
+  ],
+  "meaning": "Le détecteur de flamme est trop chaud au démarrage.",
+  "steps": [
+   "Laissez refroidir le chauffage, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle le détecteur de flamme.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "60",
+  "aliases": [
+   "E60",
+   "E-60",
+   "chauffage eau 5 kW 60"
+  ],
+  "meaning": "La sonde de température est coupée.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier remplace la sonde.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "61",
+  "aliases": [
+   "E61",
+   "E-61",
+   "chauffage eau 5 kW 61"
+  ],
+  "meaning": "La sonde de température est en court-circuit.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier remplace la sonde.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "64",
+  "aliases": [
+   "E64",
+   "E-64",
+   "chauffage eau 5 kW 64"
+  ],
+  "meaning": "Le détecteur de flamme est coupé.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier remplace la sonde.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "65",
+  "aliases": [
+   "E65",
+   "E-65",
+   "chauffage eau 5 kW 65"
+  ],
+  "meaning": "Le détecteur de flamme est en court-circuit.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier remplace la sonde.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "71",
+  "aliases": [
+   "E71",
+   "E-71",
+   "chauffage eau 5 kW 71"
+  ],
+  "meaning": "La sonde de surchauffe est coupée.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier remplace la sonde.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "72",
+  "aliases": [
+   "E72",
+   "E-72",
+   "chauffage eau 5 kW 72"
+  ],
+  "meaning": "La sonde de surchauffe est en court-circuit.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier remplace la sonde.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "99",
+  "aliases": [
+   "E99",
+   "E-99",
+   "chauffage eau 5 kW 99"
+  ],
+  "meaning": "L’électronique du chauffage donne un code sans sens.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier remplace l’électronique.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "B0",
+  "aliases": [
+   "EB0",
+   "E-B0",
+   "chauffage eau 5 kW B0"
+  ],
+  "meaning": "Le chauffage et sa commande ne communiquent plus.",
+  "steps": [
+   "Vérifiez les fusibles du chauffage.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle le câble de la commande.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "E0",
+  "aliases": [
+   "EE0",
+   "E-E0",
+   "chauffage eau 5 kW E0",
+   "E 0",
+   "E00"
+  ],
+  "meaning": "L’électronique du chauffage est en défaut.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier remplace l’électronique.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage à eau au gazole 5 kW, type Webasto / Eberspächer d’import (code à 2 chiffres)",
+  "models": "Chauffages à eau 5 kW d’import 12 V / 24 V",
+  "kind": "chauffage",
+  "code": "E1",
+  "aliases": [
+   "EE1",
+   "E-E1",
+   "chauffage eau 5 kW E1",
+   "E 1",
+   "E01"
+  ],
+  "meaning": "L’électronique du chauffage est en défaut.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier remplace l’électronique.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/5kW_work_manual.pdf#page=14"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "10",
+  "aliases": [
+   "E10",
+   "E-10",
+   "combi chinois 10"
+  ],
+  "meaning": "La tension est trop haute.",
+  "steps": [
+   "Coupez le moteur ou débranchez le 230 V extérieur, puis relancez sur la batterie seule.",
+   "Si le code disparaît, faites contrôler le chargeur, le régulateur solaire ou l’alternateur."
+  ],
+  "workshop": "L’atelier contrôle l’alternateur, le chargeur et le régulateur solaire.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "11",
+  "aliases": [
+   "E11",
+   "E-11",
+   "combi chinois 11"
+  ],
+  "meaning": "La batterie est trop faible.",
+  "steps": [
+   "Rechargez la batterie de la cellule : branchez le 230 V, ou faites tourner le moteur.",
+   "Coupez les gros appareils 12 V le temps que l’appareil démarre.",
+   "Relancez une fois la batterie rechargée."
+  ],
+  "workshop": "L’atelier contrôle la batterie, les fusibles et les fils de l’appareil.",
+  "safety": "",
+  "product": "Chargeur de batterie automatique",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "21",
+  "aliases": [
+   "E21",
+   "E-21",
+   "combi chinois 21"
+  ],
+  "meaning": "La sonde de sortie d’air chaud est coupée.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle et remplace la sonde.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "22",
+  "aliases": [
+   "E22",
+   "E-22",
+   "combi chinois 22"
+  ],
+  "meaning": "La sonde de sortie d’air chaud est en court-circuit.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle et remplace la sonde.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "23",
+  "aliases": [
+   "E23",
+   "E-23",
+   "combi chinois 23"
+  ],
+  "meaning": "La sonde de température de l’eau est coupée.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle et remplace la sonde.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "24",
+  "aliases": [
+   "E24",
+   "E-24",
+   "combi chinois 24"
+  ],
+  "meaning": "La sonde de température de l’eau est en court-circuit.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle et remplace la sonde.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "25",
+  "aliases": [
+   "E25",
+   "E-25",
+   "combi chinois 25"
+  ],
+  "meaning": "La sonde de température de la pièce ou de l’extérieur est coupée.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle et remplace la sonde.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "26",
+  "aliases": [
+   "E26",
+   "E-26",
+   "combi chinois 26"
+  ],
+  "meaning": "La sonde de température de la pièce ou de l’extérieur est en court-circuit.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle et remplace la sonde.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "27",
+  "aliases": [
+   "E27",
+   "E-27",
+   "combi chinois 27"
+  ],
+  "meaning": "La sonde du brûleur est coupée.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle et remplace la sonde.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "28",
+  "aliases": [
+   "E28",
+   "E-28",
+   "combi chinois 28"
+  ],
+  "meaning": "La sonde du brûleur est en court-circuit.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle et remplace la sonde.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "31",
+  "aliases": [
+   "E31",
+   "E-31",
+   "combi chinois 31"
+  ],
+  "meaning": "Le chauffage n’a pas réussi à s’allumer.",
+  "steps": [
+   "Vérifiez le niveau de gazole (le chauffage ne tire plus dans la réserve).",
+   "Vérifiez que la sortie d’échappement et la prise d’air ne sont pas bouchées (neige, boue, feuilles).",
+   "Par grand froid, faites le plein avec du gazole d’hiver.",
+   "Relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle l’arrivée de gazole, le filtre, la pompe et la bougie.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "32",
+  "aliases": [
+   "E32",
+   "E-32",
+   "combi chinois 32"
+  ],
+  "meaning": "La combustion a échoué : la flamme ne tient pas.",
+  "steps": [
+   "Vérifiez le niveau de gazole (le chauffage ne tire plus dans la réserve).",
+   "Vérifiez que la sortie d’échappement et la prise d’air ne sont pas bouchées (neige, boue, feuilles).",
+   "Par grand froid, faites le plein avec du gazole d’hiver.",
+   "Relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle l’arrivée de gazole, le filtre, la pompe et la bougie.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "33",
+  "aliases": [
+   "E33",
+   "E-33",
+   "combi chinois 33"
+  ],
+  "meaning": "Le détecteur de flamme est en défaut.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle et remplace le détecteur de flamme.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "41",
+  "aliases": [
+   "E41",
+   "E-41",
+   "combi chinois 41"
+  ],
+  "meaning": "L’air chaud est trop chaud : il ne circule pas assez.",
+  "steps": [
+   "Ouvrez toutes les bouches d’air chaud et dégagez-les.",
+   "Dégagez la reprise d’air du chauffage : rien contre elle.",
+   "Laissez refroidir, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle les gaines et la sonde d’air.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "42",
+  "aliases": [
+   "E42",
+   "E-42",
+   "combi chinois 42"
+  ],
+  "meaning": "La sécurité de surchauffe de l’air s’est déclenchée.",
+  "steps": [
+   "Ouvrez toutes les bouches d’air chaud et dégagez-les.",
+   "Dégagez la reprise d’air du chauffage : rien contre elle.",
+   "Laissez refroidir, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle les gaines et la sécurité de surchauffe.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "43",
+  "aliases": [
+   "E43",
+   "E-43",
+   "combi chinois 43"
+  ],
+  "meaning": "L’eau du chauffe-eau est trop chaude : il manque peut-être de l’eau.",
+  "steps": [
+   "Vérifiez que le chauffe-eau est plein : pompe en marche, robinet d’eau chaude ouvert jusqu’à ce que l’eau coule sans à-coups.",
+   "Laissez refroidir, puis relancez.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle le chauffe-eau et sa sonde.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "44",
+  "aliases": [
+   "E44",
+   "E-44",
+   "combi chinois 44"
+  ],
+  "meaning": "La sécurité de surchauffe de l’eau s’est déclenchée.",
+  "steps": [
+   "Vérifiez que le chauffe-eau est plein : pompe en marche, robinet d’eau chaude ouvert jusqu’à ce que l’eau coule sans à-coups.",
+   "Laissez refroidir, puis relancez.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle le chauffe-eau et sa sécurité.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "45",
+  "aliases": [
+   "E45",
+   "E-45",
+   "combi chinois 45"
+  ],
+  "meaning": "Le chauffage surchauffe à répétition.",
+  "steps": [
+   "Vérifiez que le chauffe-eau est plein : pompe en marche, robinet d’eau chaude ouvert jusqu’à ce que l’eau coule sans à-coups.",
+   "Laissez refroidir, puis relancez.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle la sonde d’eau et la circulation d’air.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "51",
+  "aliases": [
+   "E51",
+   "E-51",
+   "combi chinois 51"
+  ],
+  "meaning": "Le chauffage et sa commande ne communiquent plus.",
+  "steps": [
+   "Vérifiez les fusibles du chauffage.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle le câble de la commande.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "61",
+  "aliases": [
+   "E61",
+   "E-61",
+   "combi chinois 61"
+  ],
+  "meaning": "La pompe à gazole ne répond plus.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle la pompe à gazole.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "62",
+  "aliases": [
+   "E62",
+   "E-62",
+   "combi chinois 62"
+  ],
+  "meaning": "La pompe à gazole est en court-circuit.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle la pompe à gazole.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "63",
+  "aliases": [
+   "E63",
+   "E-63",
+   "combi chinois 63"
+  ],
+  "meaning": "La bougie de préchauffage est coupée.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle et remplace la bougie.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "65",
+  "aliases": [
+   "E65",
+   "E-65",
+   "combi chinois 65"
+  ],
+  "meaning": "La bougie de préchauffage n’est plus commandée.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier remplace l’électronique.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "71",
+  "aliases": [
+   "E71",
+   "E-71",
+   "combi chinois 71"
+  ],
+  "meaning": "La vanne de gaz est en défaut (versions au gaz).",
+  "steps": [
+   "Fermez la bouteille de gaz.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle la vanne de gaz.",
+  "safety": "Gaz : ne démontez rien. En cas d’odeur de gaz, fermez la bouteille, aérez, ne touchez à aucun interrupteur et sortez.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "72",
+  "aliases": [
+   "E72",
+   "E-72",
+   "combi chinois 72"
+  ],
+  "meaning": "La commande de la vanne de gaz est en défaut (versions au gaz).",
+  "steps": [
+   "Fermez la bouteille de gaz.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier remplace l’électronique.",
+  "safety": "Gaz : ne démontez rien. En cas d’odeur de gaz, fermez la bouteille, aérez, ne touchez à aucun interrupteur et sortez.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "81",
+  "aliases": [
+   "E81",
+   "E-81",
+   "combi chinois 81"
+  ],
+  "meaning": "Le ventilateur du brûleur ne répond plus.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle le ventilateur du brûleur.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "82",
+  "aliases": [
+   "E82",
+   "E-82",
+   "combi chinois 82"
+  ],
+  "meaning": "Le ventilateur du brûleur n’arrive pas à démarrer.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle le ventilateur du brûleur.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "83",
+  "aliases": [
+   "E83",
+   "E-83",
+   "combi chinois 83"
+  ],
+  "meaning": "Le ventilateur du brûleur tourne trop lentement.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle le ventilateur du brûleur.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "84",
+  "aliases": [
+   "E84",
+   "E-84",
+   "combi chinois 84"
+  ],
+  "meaning": "Le ventilateur d’air chaud ne répond plus.",
+  "steps": [
+   "Dégagez les bouches d’air chaud et la reprise d’air.",
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle le ventilateur d’air chaud.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "85",
+  "aliases": [
+   "E85",
+   "E-85",
+   "combi chinois 85"
+  ],
+  "meaning": "Le ventilateur d’air chaud n’arrive pas à démarrer.",
+  "steps": [
+   "Dégagez les bouches d’air chaud et la reprise d’air.",
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle le ventilateur d’air chaud.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "86",
+  "aliases": [
+   "E86",
+   "E-86",
+   "combi chinois 86"
+  ],
+  "meaning": "Le ventilateur d’air chaud tourne trop lentement.",
+  "steps": [
+   "Dégagez les bouches d’air chaud et la reprise d’air.",
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle le ventilateur d’air chaud.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "91",
+  "aliases": [
+   "E91",
+   "E-91",
+   "combi chinois 91"
+  ],
+  "meaning": "L’allumeur haute tension est en défaut (versions au gaz).",
+  "steps": [
+   "Fermez la bouteille de gaz.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle l’allumage et l’électronique.",
+  "safety": "Gaz : ne démontez rien. En cas d’odeur de gaz, fermez la bouteille, aérez, ne touchez à aucun interrupteur et sortez.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "92",
+  "aliases": [
+   "E92",
+   "E-92",
+   "combi chinois 92"
+  ],
+  "meaning": "L’alimentation de l’allumeur est en défaut (versions au gaz).",
+  "steps": [
+   "Fermez la bouteille de gaz.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle l’allumage et l’électronique.",
+  "safety": "Gaz : ne démontez rien. En cas d’odeur de gaz, fermez la bouteille, aérez, ne touchez à aucun interrupteur et sortez.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "93",
+  "aliases": [
+   "E93",
+   "E-93",
+   "combi chinois 93"
+  ],
+  "meaning": "Le circuit haute tension est en défaut (versions au gaz).",
+  "steps": [
+   "Fermez la bouteille de gaz.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle l’allumage et l’électronique.",
+  "safety": "Gaz : ne démontez rien. En cas d’odeur de gaz, fermez la bouteille, aérez, ne touchez à aucun interrupteur et sortez.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "94",
+  "aliases": [
+   "E94",
+   "E-94",
+   "combi chinois 94"
+  ],
+  "meaning": "Le circuit de la vanne de gaz est en défaut (versions au gaz).",
+  "steps": [
+   "Fermez la bouteille de gaz.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle l’allumage et l’électronique.",
+  "safety": "Gaz : ne démontez rien. En cas d’odeur de gaz, fermez la bouteille, aérez, ne touchez à aucun interrupteur et sortez.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "110",
+  "aliases": [
+   "E110",
+   "E-110",
+   "combi chinois 110"
+  ],
+  "meaning": "Une fenêtre est ouverte au-dessus de la sortie des gaz : la sécurité coupe le chauffage.",
+  "steps": [
+   "Fermez la fenêtre près de la cheminée du chauffage."
+  ],
+  "workshop": "L’atelier contrôle le contact de fenêtre et son câble.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "120",
+  "aliases": [
+   "E120",
+   "E-120",
+   "combi chinois 120"
+  ],
+  "meaning": "Alerte : la batterie est faible.",
+  "steps": [
+   "Rechargez la batterie de la cellule : branchez le 230 V, ou faites tourner le moteur.",
+   "Coupez les gros appareils 12 V le temps que l’appareil démarre.",
+   "Relancez une fois la batterie rechargée."
+  ],
+  "workshop": "L’atelier contrôle la batterie, les fusibles et les fils de l’appareil.",
+  "safety": "",
+  "product": "Chargeur de batterie automatique",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Chauffages chinois",
+  "appliance": "Chauffage combiné air + eau 6 kW, type Combi d’import (code à 2 ou 3 chiffres)",
+  "models": "Combinés gazole, essence ou gaz 4 à 6 kW d’import (JP, Belief…)",
+  "kind": "chauffage",
+  "code": "220",
+  "aliases": [
+   "E220",
+   "E-220",
+   "combi chinois 220"
+  ],
+  "meaning": "Le chauffage ne reçoit pas de 230 V.",
+  "steps": [
+   "Vérifiez la prise extérieure et le disjoncteur de la cellule.",
+   "En attendant, chauffez au gazole."
+  ],
+  "workshop": "L’atelier contrôle l’arrivée 230 V du chauffage.",
+  "safety": "230 V : ne démontez rien, l’intervention est réservée à l’atelier.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://cdn.shopify.com/s/files/1/0116/2592/2622/files/DIESEL6KW.pdf#page=15"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "10A06",
+  "aliases": [
+   "Wallas 10A06"
+  ],
+  "meaning": "Le chauffage n’a pas réussi à s’allumer.",
+  "steps": [
+   "Vérifiez le niveau de gazole (le chauffage ne tire plus dans la réserve).",
+   "Vérifiez que la sortie d’échappement et la prise d’air ne sont pas bouchées (neige, boue, feuilles).",
+   "Par grand froid, faites le plein avec du gazole d’hiver.",
+   "Relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle l’arrivée de gazole, le filtre, la pompe et la bougie.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "203020A",
+  "aliases": [
+   "Wallas 203020A"
+  ],
+  "meaning": "Le chauffage n’a pas réussi à s’allumer : pas de gazole détecté.",
+  "steps": [
+   "Vérifiez le niveau de gazole (le chauffage ne tire plus dans la réserve).",
+   "Vérifiez que la sortie d’échappement et la prise d’air ne sont pas bouchées (neige, boue, feuilles).",
+   "Par grand froid, faites le plein avec du gazole d’hiver.",
+   "Relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle l’arrivée de gazole, le filtre, la pompe et la bougie.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "1020B",
+  "aliases": [
+   "Wallas 1020B"
+  ],
+  "meaning": "La batterie est trop faible.",
+  "steps": [
+   "Rechargez la batterie de la cellule : branchez le 230 V, ou faites tourner le moteur.",
+   "Coupez les gros appareils 12 V le temps que l’appareil démarre.",
+   "Relancez une fois la batterie rechargée."
+  ],
+  "workshop": "L’atelier contrôle la batterie, les fusibles et les fils de l’appareil.",
+  "safety": "",
+  "product": "Chargeur de batterie automatique",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "7020B",
+  "aliases": [
+   "Wallas 7020B"
+  ],
+  "meaning": "Le chauffage ne peut pas démarrer : la batterie est trop faible.",
+  "steps": [
+   "Rechargez la batterie de la cellule : branchez le 230 V, ou faites tourner le moteur.",
+   "Coupez les gros appareils 12 V le temps que l’appareil démarre.",
+   "Relancez une fois la batterie rechargée."
+  ],
+  "workshop": "L’atelier contrôle la batterie, les fusibles et les fils de l’appareil.",
+  "safety": "",
+  "product": "Chargeur de batterie automatique",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "10201",
+  "aliases": [
+   "Wallas 10201"
+  ],
+  "meaning": "La flamme s’est éteinte toute seule.",
+  "steps": [
+   "Vérifiez le niveau de gazole (le chauffage ne tire plus dans la réserve).",
+   "Vérifiez que la sortie d’échappement et la prise d’air ne sont pas bouchées (neige, boue, feuilles).",
+   "Par grand froid, faites le plein avec du gazole d’hiver.",
+   "Relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle l’arrivée de gazole, le filtre, la pompe et la bougie.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "10206",
+  "aliases": [
+   "Wallas 10206"
+  ],
+  "meaning": "Le préchauffage a échoué : un reste de gazole a brûlé trop longtemps.",
+  "steps": [
+   "Laissez refroidir, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "Le service Wallas contrôle le chauffage.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "10001",
+  "aliases": [
+   "Wallas 10001"
+  ],
+  "meaning": "Le chauffage a un défaut interne.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "Le service Wallas contrôle le chauffage.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "10003",
+  "aliases": [
+   "Wallas 10003"
+  ],
+  "meaning": "Le chauffage a un défaut interne.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "Le service Wallas contrôle le chauffage.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "20005",
+  "aliases": [
+   "Wallas 20005"
+  ],
+  "meaning": "Le chauffage a un défaut interne.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "Le service Wallas contrôle le chauffage.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "2070005",
+  "aliases": [
+   "Wallas 2070005"
+  ],
+  "meaning": "Le chauffage a un défaut interne.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "Le service Wallas contrôle le chauffage.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "2080001",
+  "aliases": [
+   "Wallas 2080001"
+  ],
+  "meaning": "Le chauffage a un défaut interne.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "Le service Wallas contrôle le chauffage.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "2080006",
+  "aliases": [
+   "Wallas 2080006"
+  ],
+  "meaning": "Le chauffage a un défaut interne.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "Le service Wallas contrôle le chauffage.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "2080008",
+  "aliases": [
+   "Wallas 2080008"
+  ],
+  "meaning": "Le chauffage a un défaut interne.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "Le service Wallas contrôle le chauffage.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "2080208",
+  "aliases": [
+   "Wallas 2080208"
+  ],
+  "meaning": "Le chauffage a un défaut interne.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "Le service Wallas contrôle le chauffage.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "50001",
+  "aliases": [
+   "Wallas 50001"
+  ],
+  "meaning": "Le chauffage a un défaut interne.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "Le service Wallas contrôle le chauffage.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "50006",
+  "aliases": [
+   "Wallas 50006"
+  ],
+  "meaning": "Le chauffage a un défaut interne.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "Le service Wallas contrôle le chauffage.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "50008",
+  "aliases": [
+   "Wallas 50008"
+  ],
+  "meaning": "Le chauffage a un défaut interne.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "Le service Wallas contrôle le chauffage.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "20A0207",
+  "aliases": [
+   "Wallas 20A0207"
+  ],
+  "meaning": "Le chauffage ne reçoit plus la température de l’eau.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "Le service Wallas contrôle le chauffage.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "20B0205",
+  "aliases": [
+   "Wallas 20B0205"
+  ],
+  "meaning": "Le bouton de réglage n’est pas reconnu.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle le câble du panneau de commande.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "2010204",
+  "aliases": [
+   "Wallas 2010204"
+  ],
+  "meaning": "Le ventilateur du brûleur ne tourne pas.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "Le service Wallas contrôle le chauffage.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "2020204",
+  "aliases": [
+   "Wallas 2020204"
+  ],
+  "meaning": "Le ventilateur d’air chaud ne tourne pas.",
+  "steps": [
+   "Dégagez les bouches d’air chaud et la reprise d’air.",
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "Le service Wallas contrôle le chauffage.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "2050204",
+  "aliases": [
+   "Wallas 2050204"
+  ],
+  "meaning": "L’alimentation d’un ventilateur est en court-circuit.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "Le service Wallas contrôle le chauffage.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "2030204",
+  "aliases": [
+   "Wallas 2030204"
+  ],
+  "meaning": "La pompe à gazole est en court-circuit.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle la pompe à gazole et son câblage.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "2030205",
+  "aliases": [
+   "Wallas 2030205"
+  ],
+  "meaning": "La pompe à gazole n’est pas reconnue.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle la pompe à gazole et sa fiche.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "2040205",
+  "aliases": [
+   "Wallas 2040205"
+  ],
+  "meaning": "La pompe de circulation n’est pas reconnue.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle la pompe de circulation et sa fiche.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "2060204",
+  "aliases": [
+   "Wallas 2060204"
+  ],
+  "meaning": "La bougie de préchauffage est en court-circuit.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier remplace la bougie.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "2060205",
+  "aliases": [
+   "Wallas 2060205"
+  ],
+  "meaning": "La bougie de préchauffage n’est pas reconnue.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle la fiche de la bougie et la remplace.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "3000007",
+  "aliases": [
+   "Wallas 3000007"
+  ],
+  "meaning": "La sonde de température du brûleur est en défaut.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "Le service Wallas contrôle le chauffage.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "3010007",
+  "aliases": [
+   "Wallas 3010007"
+  ],
+  "meaning": "La sonde de température d’air n’est pas reconnue.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle la sonde d’air et sa fiche.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "3010202",
+  "aliases": [
+   "Wallas 3010202"
+  ],
+  "meaning": "L’air chaud est trop chaud : il ne circule pas assez.",
+  "steps": [
+   "Ouvrez toutes les bouches d’air chaud et dégagez-les.",
+   "Dégagez la reprise d’air du chauffage : rien contre elle.",
+   "Laissez refroidir, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle les gaines et le ventilateur.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "3020004",
+  "aliases": [
+   "Wallas 3020004"
+  ],
+  "meaning": "La température d’eau chaude demandée est plus haute que celle du circuit de chauffage.",
+  "steps": [
+   "Dans les réglages, baissez la température d’eau chaude demandée."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "3020007",
+  "aliases": [
+   "Wallas 3020007"
+  ],
+  "meaning": "La sonde de température d’eau est en défaut.",
+  "steps": [
+   "Notez le code exact, éteignez l’appareil, attendez quelques minutes, puis relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "Le service Wallas contrôle le chauffage.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "3020202",
+  "aliases": [
+   "Wallas 3020202"
+  ],
+  "meaning": "Le liquide du circuit est trop chaud : il ne circule pas.",
+  "steps": [
+   "Moteur et chauffage froids, regardez le niveau du liquide dans son vase.",
+   "Complétez avec le liquide prévu par le constructeur si le niveau est bas.",
+   "Relancez une seule fois.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier purge l’air du circuit et contrôle la pompe.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Liquide de refroidissement ou de chauffage adapté au circuit",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "7020C",
+  "aliases": [
+   "Wallas 7020C"
+  ],
+  "meaning": "Le chauffage est verrouillé.",
+  "steps": [
+   "Déverrouillez-le depuis le panneau, comme l’explique sa notice."
+  ],
+  "workshop": "Le service Wallas contrôle le chauffage.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "7020D",
+  "aliases": [
+   "Wallas 7020D"
+  ],
+  "meaning": "Le chauffage n’est pas autorisé à démarrer : interrupteur principal coupé ou fil débranché.",
+  "steps": [
+   "Mettez l’interrupteur principal du chauffage sur marche.",
+   "Si le code revient, n’insistez pas : laissez l’appareil éteint et prenez rendez-vous à l’atelier."
+  ],
+  "workshop": "L’atelier contrôle le fil de commande du chauffage.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
+ },
+ {
+  "brand": "Wallas",
+  "appliance": "Chauffage combiné air + eau au gazole Wallas Spartan Air Twin (code sur le panneau)",
+  "models": "Spartan Air Twin",
+  "kind": "chauffage",
+  "code": "7020E",
+  "aliases": [
+   "Wallas 7020E"
+  ],
+  "meaning": "Le 12 V a été coupé pendant la marche : le chauffage est trop chaud pour repartir.",
+  "steps": [
+   "Attendez qu’il refroidisse, puis relancez.",
+   "Ne coupez jamais le 12 V tant que le chauffage tourne."
+  ],
+  "workshop": "Le service Wallas contrôle le chauffage.",
+  "safety": "Ne relancez pas plusieurs fois de suite : le gazole s’accumule et peut fumer ou s’enflammer.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://toplicht.imgbolt.de/media/2c/cd/8c/1776172123/4723-041%20-%20Spartan-Air-Twin-Manual_308544.pdf#page=48"
  }
 ]
