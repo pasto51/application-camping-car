@@ -4318,5 +4318,909 @@
    }
   ],
   "confiance": "élevée"
+ },
+ {
+  "id": "consommation",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Comment dépenser moins de gazole ?",
+  "mots": [
+   "consommation",
+   "consomme trop",
+   "économiser le gazole",
+   "litres aux 100",
+   "combien consomme un camping-car",
+   "rouler à 100",
+   "éco conduite",
+   "gazole trop cher",
+   "consommation intégral",
+   "mode éco",
+   "13 litres aux 100"
+  ],
+  "reponse": "La vitesse d'abord : à 85 km/h, un camping-car mesuré par promobil buvait 9,3 litres aux 100 ; à 105 km/h, 11,9 ; à 120 km/h, 16,5. Lever le pied fait gagner plus que n'importe quel accessoire.",
+  "verifier": [
+   {
+    "quoi": "Votre vraie consommation",
+    "comment": "Plein à ras, notez les kilomètres, nouveau plein : litres ÷ kilomètres × 100.",
+    "si": "Hausse d'un litre ou plus sans raison : pression, filtre à air, frein qui frotte."
+   },
+   {
+    "quoi": "La pression des pneus",
+    "comment": "À froid.",
+    "si": "Trop basse : plus de gazole et pneus en danger."
+   },
+   {
+    "quoi": "Ce qu'il y a sur le toit et derrière",
+    "comment": "Coffre, galerie, vélos.",
+    "si": "Une charge sur le toit coûte jusqu'à 10 % de plus sur autoroute."
+   }
+  ],
+  "etapes": [
+   "Autoroute : 95 à 100 km/h, au régulateur sur le plat.",
+   "Montez les vitesses tôt, utilisez le mode éco.",
+   "Roulez avec peu d'eau et sans affaires inutiles.",
+   "Repliez l'antenne, fermez les lanterneaux.",
+   "Climatisation : aérez d'abord, puis refermez. Pendant le refroidissement, elle peut coûter jusqu'à 4 litres aux 100.",
+   "Comparez les prix : grande surface plutôt qu'autoroute."
+  ],
+  "solutions": [
+   {
+    "nom": "Lever le pied",
+    "pour": "Tous",
+    "plus": "Le plus gros gain",
+    "moins": "Quelques minutes de plus par heure",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Application de prix des carburants",
+    "pour": "Longs trajets",
+    "plus": "Plusieurs euros par plein",
+    "moins": "",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Révision : filtre à air, freins, géométrie",
+    "pour": "Consommation en hausse",
+    "plus": "Répare la cause",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Même véhicule : 9,3 l à 85 km/h, 11,9 l à 105 km/h, 16,5 l à 120 km/h.",
+   "D'une forme de camping-car à l'autre (fourgon, profilé, capucine), environ 10 % de plus à chaque fois.",
+   "Mode éco contre mode puissance : 1,3 litre d'écart sur un Ducato."
+  ],
+  "attention": "Ne collez pas un camion pour l'aspiration : gardez au moins deux secondes d'écart.",
+  "astuce": "",
+  "voir": [
+   "pression-pneus",
+   "alleger-camping-car",
+   "vitesses-camping-car",
+   "reprogrammer-moteur"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/kraftstoffsparend-fahren-spritpreise/",
+    "titre": "promobil : rouler en dépensant moins, mesures",
+    "langue": "de"
+   },
+   {
+    "url": "https://docs.campingcar-infos.com/docs/Hobby/Hobby%202022%20ModeEmploi%20Vans%20Vantana.pdf",
+    "titre": "Mode d'emploi fourgons Hobby Vantana 2022",
+    "langue": "fr"
+   },
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "entretien-peu-roule",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Je roule peu : faut-il quand même faire la révision chaque année ?",
+  "mots": [
+   "révision camping-car",
+   "entretien annuel",
+   "je roule 3000 km par an",
+   "peu de kilomètres",
+   "carnet d'entretien",
+   "vidange tous les ans",
+   "camping-car qui dort",
+   "programme d'entretien",
+   "entretien au temps",
+   "mon camping-car roule peu"
+  ],
+  "reponse": "Oui. Sur un véhicule qui dort, c'est le temps qui use : huile, liquide de frein, courroie, batterie, pneus. Suivez les années du plan d'entretien, pas seulement les kilomètres.",
+  "verifier": [
+   {
+    "quoi": "Le plan d'entretien de votre moteur",
+    "comment": "Deux colonnes : kilomètres et années.",
+    "si": "La première limite atteinte compte."
+   },
+   {
+    "quoi": "Les factures",
+    "comment": "Rangez-les par date.",
+    "si": "Un trou dans la suite : faites faire l'élément qui manque."
+   },
+   {
+    "quoi": "L'âge des pièces cachées",
+    "comment": "Courroie, liquide de frein, liquide de refroidissement, pneus.",
+    "si": "Aucune date connue : considérez que c'est à faire."
+   }
+  ],
+  "etapes": [
+   "Tous les mois : pression des pneus, et si possible un tour de 30 km.",
+   "Tous les 3 mois ou 5 000 km : huile et liquide de refroidissement.",
+   "Chaque année : freins, éclairage, batterie, dessous, et la vidange si le plan le demande.",
+   "Tous les 2 ans au plus : liquide de frein.",
+   "Tous les 5 ans : courroie de distribution sur un Ducato qui en a une.",
+   "À partir de 6 ans : pneus, même s'il reste du dessin."
+  ],
+  "solutions": [
+   {
+    "nom": "Forfait révision annuelle dans le réseau",
+    "pour": "Véhicule récent ou sous garantie",
+    "plus": "Carnet à jour, rappels faits",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Garage indépendant avec les pièces et normes de la marque",
+    "pour": "Entretien simple",
+    "plus": "Souvent moins cher",
+    "moins": "Gardez les factures détaillées",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Beaucoup de poussière ou de ville : le guide Citroën demande de changer le filtre à air et le filtre de cabine deux fois plus souvent."
+  ],
+  "attention": "",
+  "astuce": "Prenez rendez-vous en plein hiver : au printemps, les ateliers de camping-cars sont pleins.",
+  "voir": [
+   "courroie-distribution",
+   "huile-moteur",
+   "freins-entretien",
+   "pneus-age-dot",
+   "controle-technique",
+   "choisir-garage"
+  ],
+  "sources": [
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/wartung-inspektion/bremsfluessigkeit/",
+    "titre": "ADAC : liquide de frein, quand le changer et à quel prix",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.ad.fr/guides/guide-conseil/distribution/courroie-de-distribution-fiat-ducato-quand-la-changer-et-a-quel-prix",
+    "titre": "AD : courroie de distribution du Fiat Ducato",
+    "langue": "fr"
+   },
+   {
+    "url": "https://docs.campingcar-infos.com/docs/Hobby/Hobby%202022%20ModeEmploi%20Vans%20Vantana.pdf",
+    "titre": "Mode d'emploi fourgons Hobby Vantana 2022",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.inc-conso.fr/content/les-garagistes-en-20-questions-reponses",
+    "titre": "Institut national de la consommation : les garagistes en 20 questions",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "choisir-garage",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Quel garage choisir pour mon camping-car : concession, garage auto ou poids lourds ?",
+  "mots": [
+   "quel garage",
+   "garage camping-car",
+   "le garage refuse mon camping-car",
+   "trop haut pour le garage",
+   "garage poids lourds",
+   "concession ou garagiste",
+   "devis",
+   "ordre de réparation",
+   "pont trop petit",
+   "réparateur agréé"
+  ],
+  "reponse": "Le moteur et les freins : réseau de la marque du porteur ou garage d'utilitaires. La cellule, le gaz, l'eau : concession de camping-cars. Au téléphone, donnez tout de suite hauteur, longueur et poids : c'est ce qui fait refuser un véhicule.",
+  "verifier": [
+   {
+    "quoi": "Le garage peut-il lever votre véhicule ?",
+    "comment": "Demandez la force du pont et la hauteur de la porte.",
+    "si": "Plus de 3,5 t ou plus de 3 m : visez un garage d'utilitaires ou de poids lourds."
+   },
+   {
+    "quoi": "La garantie",
+    "comment": "Panne couverte ?",
+    "si": "Réparation sous garantie : réseau de la marque. Entretien simple : un autre garage convient, avec factures."
+   },
+   {
+    "quoi": "Le prix",
+    "comment": "Appelez deux ou trois garages avec la même demande.",
+    "si": "Gros écart : demandez ce qui est compris."
+   }
+  ],
+  "etapes": [
+   "Décrivez le défaut par écrit : quand, à quelle vitesse, depuis combien de temps.",
+   "Demandez un devis écrit, et s'il est payant avant de le faire faire.",
+   "Signez un ordre de réparation avec les travaux, le kilométrage et le prix.",
+   "Écrivez dessus : « aucun travail en plus sans mon accord ».",
+   "À la fin : facture détaillée, pièces changées à récupérer si vous le demandez avant."
+  ],
+  "solutions": [
+   {
+    "nom": "Réseau de la marque du porteur",
+    "pour": "Panne électronique, garantie, rappel",
+    "plus": "Outils de diagnostic complets",
+    "moins": "Tous ne prennent pas les grands véhicules",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Garage d'utilitaires ou de poids lourds",
+    "pour": "Plus de 3 m ou de 3,5 t",
+    "plus": "Ponts et fosses adaptés",
+    "moins": "Moins habitué à la cellule",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Atelier de la concession de camping-cars",
+    "pour": "Cellule, gaz, étanchéité, accessoires",
+    "plus": "Connaît votre modèle",
+    "moins": "Délais longs au printemps",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Un devis signé vous engage. Ne signez pas sous pression, demandez le temps d'appeler un autre garage.",
+  "astuce": "",
+  "voir": [
+   "entretien-peu-roule",
+   "facture-atelier",
+   "reparation-qui-traine",
+   "ct-rappel-constructeur"
+  ],
+  "sources": [
+   {
+    "url": "https://www.inc-conso.fr/content/les-garagistes-en-20-questions-reponses",
+    "titre": "Institut national de la consommation : les garagistes en 20 questions",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31144?lang=fr",
+    "titre": "Service Public : devis obligatoire, activités concernées",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "controle-avant-vacances",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Que contrôler sur le véhicule avant un grand voyage ?",
+  "mots": [
+   "avant de partir en vacances",
+   "contrôle avant départ",
+   "checklist véhicule",
+   "préparer le camping-car",
+   "révision avant l'été",
+   "vérifications avant long trajet",
+   "outils à emporter",
+   "pièces à emporter",
+   "panne évitable"
+  ],
+  "reponse": "Deux semaines avant pour ce qui se répare, dix minutes la veille pour le reste. Pneus, huile, liquide de refroidissement, freins, feux, batterie : ce sont eux qui gâchent les vacances.",
+  "verifier": [],
+  "etapes": [
+   "Deux semaines avant : pneus (âge, usure, pression, roue de secours), freins, date de la courroie, contrôle technique, rappel du constructeur.",
+   "Une semaine avant : pesée chargé, contrat d'assistance relu, photo des papiers.",
+   "La veille, moteur froid : huile, liquide de refroidissement, lave-glace.",
+   "La veille : tous les feux avec quelqu'un derrière, essuie-glaces, klaxon.",
+   "Le matin : tour du véhicule, dessous compris, avant de démarrer.",
+   "Après 50 km : arrêt et tour du véhicule. Une odeur de chaud près d'une roue : frein qui frotte, faites voir."
+  ],
+  "solutions": [
+   {
+    "nom": "Caisse de secours",
+    "pour": "Tous",
+    "plus": "Évite une demi-journée perdue",
+    "moins": "Quelques kilos",
+    "budget": "gilet et triangle : environ 18 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Contrôle payant avant les vacances",
+    "pour": "Véhicule de plus de 5 ans ou qui a dormi",
+    "plus": "Un œil professionnel",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Dans la caisse : gilets, triangle, fusibles, ampoules, bidon d'huile à la bonne norme, câbles ou booster, gants, lampe frontale, kit anticrevaison, compresseur."
+  ],
+  "attention": "Un voyant rouge la veille du départ ne passe pas « tout seul » : faites voir avant.",
+  "astuce": "",
+  "voir": [
+   "checklist-depart",
+   "pression-pneus",
+   "huile-moteur",
+   "dash",
+   "winter"
+  ],
+  "sources": [
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
+    "langue": "fr"
+   },
+   {
+    "url": "https://docs.campingcar-infos.com/docs/Hobby/Hobby%202022%20ModeEmploi%20Vans%20Vantana.pdf",
+    "titre": "Mode d'emploi fourgons Hobby Vantana 2022",
+    "langue": "fr"
+   },
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/isolation-hivernage/equipement-special-hiver/",
+    "titre": "Camping-car Plus : prix des équipements d'hiver et de sécurité (décembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "bruit-nouveau",
+  "theme": "porteur",
+  "type": "panne",
+  "titre": "Un bruit nouveau en roulant : puis-je continuer ?",
+  "mots": [
+   "bruit bizarre",
+   "ça couine",
+   "ça claque",
+   "ça ronfle",
+   "roulement de roue",
+   "grondement",
+   "claquement en tournant",
+   "sifflement moteur",
+   "bruit de ferraille",
+   "bruit sous le véhicule",
+   "ça grince",
+   "lames de ressort qui grincent"
+  ],
+  "reponse": "Notez quand il apparaît : c'est ce qui permet de trouver. Un bruit qui suit la vitesse vient des roues ; s'il suit le régime du moteur, du moteur ; au freinage, des freins ; sur les bosses, de la suspension ou de la cellule.",
+  "verifier": [
+   {
+    "quoi": "Il suit la vitesse ?",
+    "comment": "À allure stable, passez une vitesse au-dessus : le régime baisse, la vitesse reste.",
+    "si": "Bruit identique : pneu ou roulement. S'il change dans les virages : roulement, atelier rapidement."
+   },
+   {
+    "quoi": "Il suit le moteur ?",
+    "comment": "À l'arrêt, accélérez doucement.",
+    "si": "Sifflement : courroie ou turbo. Claquement : arrêtez le moteur et regardez l'huile."
+   },
+   {
+    "quoi": "Claquement en braquant à fond",
+    "comment": "Tournez au pas sur un parking vide.",
+    "si": "Clac régulier : transmission. À faire voir avant de partir loin."
+   },
+   {
+    "quoi": "Au freinage",
+    "comment": "Freinez doucement, route vide.",
+    "si": "Bruit de métal qui reste : freins, ne partez pas en montagne."
+   },
+   {
+    "quoi": "Couinement à l'arrière sur les bosses",
+    "comment": "Disparaît-il sous la pluie ?",
+    "si": "Oui : lames de ressort ou caoutchoucs secs ou sales. Lavage du dessous, puis graissage à l'atelier."
+   },
+   {
+    "quoi": "Dans la cellule",
+    "comment": "Un passager attaché à l'arrière écoute.",
+    "si": "Cliquetis : grille de cuisson, vaisselle, stores."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Noter et filmer le bruit à l'arrêt",
+    "pour": "Tous",
+    "plus": "Le garage gagne du temps",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Passage sur le pont",
+    "pour": "Bruit en virage, au freinage ou sur les bosses",
+    "plus": "Diagnostic sûr",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Tapis antidérapant et cales de placard",
+    "pour": "Cliquetis de la cellule",
+    "plus": "Silence retrouvé",
+    "moins": "",
+    "budget": "quelques euros",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Bruit métallique avec une odeur, une vibration ou un véhicule qui tire : arrêtez-vous, ne finissez pas l'étape.",
+  "astuce": "",
+  "voir": [
+   "p_bruits",
+   "p_bruitavant",
+   "x_retro_vibre",
+   "bruit-cabine",
+   "freins-entretien",
+   "equilibrage-geometrie"
+  ],
+  "sources": [
+   {
+    "url": "https://www.fiches-auto.fr/articles-auto/savoir-trouver-une-panne/s-274-volant-qui-tremble-.php",
+    "titre": "Fiches-auto : volant qui tremble, les causes",
+    "langue": "fr"
+   },
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/leser-meinung-erfahrung-klappern-wohnmobil/",
+    "titre": "promobil : faire taire les bruits de la cellule",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/grincement-lames-de-ressorts-ou-chassis-camping-car/14208",
+    "titre": "Forum du Routard : lames de ressort qui grincent",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "traction-ou-propulsion",
+  "theme": "porteur",
+  "type": "projet",
+  "titre": "Traction avant, propulsion ou 4x4 : que choisir ?",
+  "mots": [
+   "traction ou propulsion",
+   "4x4 camping-car",
+   "quatre roues motrices",
+   "roues avant motrices",
+   "patine dans l'herbe",
+   "porteur pour la montagne",
+   "roues jumelées",
+   "heckantrieb",
+   "ducato ou sprinter",
+   "quel porteur"
+  ],
+  "reponse": "La traction avant va à la plupart des gens : plancher bas, plus de charge, moins chère. La propulsion est meilleure très chargé, en côte ou avec une remorque. Le 4x4 sert surtout à ceux qui quittent vraiment les routes.",
+  "verifier": [
+   {
+    "quoi": "Vos trajets de l'an dernier",
+    "comment": "Comptez les jours de neige, de pré mouillé et de remorque.",
+    "si": "Quelques jours : de bons pneus 3PMSF et des plaques suffisent."
+   },
+   {
+    "quoi": "Le poids à l'arrière",
+    "comment": "Grand garage, scooter, longue partie derrière l'essieu ?",
+    "si": "L'avant s'allège : une traction avant patinera plus."
+   },
+   {
+    "quoi": "La charge utile",
+    "comment": "Comparez les deux versions du même modèle.",
+    "si": "La propulsion et le 4x4 pèsent plus lourd, vous emportez moins."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Traction avant avec bons pneus",
+    "pour": "Usage courant, 3,5 t",
+    "plus": "Plancher bas, bonne tenue, pas de supplément",
+    "moins": "Patine chargée sur sol mouillé ou en côte ; tourne un peu moins court",
+    "budget": "compris",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Propulsion",
+    "pour": "Lourd, remorque, montagne",
+    "plus": "Meilleure motricité en charge",
+    "moins": "Plancher plus haut, plus lourd ; moins de choix",
+    "budget": "au moins 10 000 € de plus d'après promobil",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Quatre roues motrices",
+    "pour": "Pistes, neige fréquente",
+    "plus": "Passe presque partout",
+    "moins": "Prix, consommation, charge utile réduite",
+    "budget": "sur devis",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Pneus, plaques et chaînes sur le véhicule actuel",
+    "pour": "Ne pas changer de véhicule",
+    "plus": "Le plus rentable",
+    "moins": "Ne remplace pas un 4x4",
+    "budget": "12 à 225 € selon l'équipement",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Sur la neige, aucun mode de transmission ne freine mieux : ce sont les pneus et la vitesse qui comptent.",
+  "astuce": "",
+  "voir": [
+   "essieu-avant-leger",
+   "pneus-4-saisons",
+   "x_patine",
+   "neige-conduite",
+   "verifier-occasion"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/frontantrieb-heckantrieb-oder-4x4-der-richtige-antrieb-fuer-ihr-naechstes-wohnmobil/",
+    "titre": "promobil : traction, propulsion ou 4x4 pour un camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/frontantrieb-wohnmobil-technik-wissen-vorteile-nachteile",
+    "titre": "promobil : la traction avant, avantages et limites",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "reprogrammer-moteur",
+  "theme": "porteur",
+  "type": "projet",
+  "titre": "Reprogrammer le moteur de mon camping-car : bonne idée ?",
+  "mots": [
+   "reprogrammation moteur",
+   "puce moteur",
+   "chiptuning",
+   "boîtier additionnel",
+   "gagner des chevaux",
+   "moteur trop faible",
+   "manque de puissance en côte",
+   "130 ch trop juste",
+   "stage 1",
+   "reprog",
+   "agrandir le réservoir ducato"
+  ],
+  "reponse": "Cela donne plus de force en côte, mais avec un risque pour la garantie, l'assurance et la conformité du véhicule. Cherchez d'abord pourquoi il manque de force : surcharge, filtre à air, turbo ou mode dégradé.",
+  "verifier": [
+   {
+    "quoi": "La force a-t-elle baissé d'un coup ?",
+    "comment": "Voyant allumé, vitesse limitée ?",
+    "si": "C'est une panne, pas un manque de chevaux : atelier."
+   },
+   {
+    "quoi": "Le poids",
+    "comment": "Pesez plein.",
+    "si": "100 kg de moins et une vitesse plus basse en côte coûtent moins cher."
+   },
+   {
+    "quoi": "L'assurance et la garantie",
+    "comment": "Posez la question par écrit avant.",
+    "si": "Sans accord écrit, un sinistre ou une casse peut rester à votre charge."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Alléger et garder le moteur dans son régime",
+    "pour": "Montées de vacances",
+    "plus": "Gratuit",
+    "moins": "Moins rapide",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Révision complète",
+    "pour": "Puissance qui baisse avec les années",
+    "plus": "Rend souvent la force d'origine",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Reprogrammation par un professionnel, avec papiers de conformité",
+    "pour": "Véhicule sain, hors garantie, très chargé",
+    "plus": "Reprises plus souples",
+    "moins": "Garantie du constructeur, embrayage plus sollicité, revente",
+    "budget": "de quelques centaines d'euros à bien plus",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Les boîtiers à bas prix vendus en ligne arrivent sans aucun papier : ne les branchez pas. Modifier le réservoir pour gagner 30 litres sur un Ducato est aussi interdit par le constructeur.",
+  "astuce": "",
+  "voir": [
+   "p_modedegrade",
+   "alleger-camping-car",
+   "monter-col",
+   "consommation"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/leistungssteigerung-mit-chiptuning/",
+    "titre": "promobil : reprogrammer le moteur d'un camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/infotestrat/technik-und-zubehoer/tuning/",
+    "titre": "ADAC : reprogrammation, prix, risques et contrôle",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/tangeber-tuning-am-fiat-ducato-erweiterung-von-60-auf-90-liter-tank-ist-verboten/",
+    "titre": "promobil : agrandir le réservoir du Ducato est interdit",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "moteur-grand-froid",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Je pars en Laponie ou en haute montagne : comment préparer le moteur ?",
+  "mots": [
+   "démarrer par -30",
+   "chauffe-moteur",
+   "réchauffeur moteur",
+   "antigel laponie",
+   "moteur grand froid",
+   "préchauffage moteur",
+   "batterie grand froid",
+   "laisser tourner le moteur pour se chauffer",
+   "ça démarre pas par grand froid",
+   "motorvärmare"
+  ],
+  "reponse": "Quatre choses comptent : une batterie en forme, un antigel moteur mesuré, une huile à la bonne norme et du gazole acheté sur place. Beaucoup de moteurs récents démarrent à − 30 °C ; le réchauffeur est un confort pour qui y retourne souvent.",
+  "verifier": [
+   {
+    "quoi": "L'antigel du moteur",
+    "comment": "Faites-le mesurer, demandez le chiffre en degrés.",
+    "si": "Les campeurs finlandais visent − 40 °C pour le moteur."
+   },
+   {
+    "quoi": "La batterie moteur",
+    "comment": "Test au garage si elle a plus de 5 ans.",
+    "si": "Faible en octobre : elle lâchera au premier grand froid."
+   },
+   {
+    "quoi": "Le lave-glace",
+    "comment": "Regardez la température sur le bidon.",
+    "si": "Un liquide d'été gèle et peut casser la pompe."
+   },
+   {
+    "quoi": "Le gazole",
+    "comment": "Date et pays du dernier plein.",
+    "si": "Plein d'été ou du Sud : à finir avant d'arriver au froid."
+   }
+  ],
+  "etapes": [
+   "Un mois avant : batterie, antigel, pneus, balais d'essuie-glace.",
+   "En route : refaites le plein dans chaque région plus froide, réservoir toujours plus qu'à moitié plein.",
+   "Sur place : contrôlez l'huile, laissez le préchauffage finir avant le démarreur.",
+   "Parking : une vitesse engagée et des cales, frein à main desserré si le sol est plat, car il peut geler."
+  ],
+  "solutions": [
+   {
+    "nom": "Révision d'automne",
+    "pour": "Tous",
+    "plus": "Évite la plupart des pannes",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Réchauffeur électrique du moteur",
+    "pour": "Prise 230 V au camping",
+    "plus": "Démarrage facile",
+    "moins": "Ne recharge pas la batterie ; modèle propre au moteur",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Chauffage au gazole relié au moteur",
+    "pour": "Dormir sans prise",
+    "plus": "Réchauffe aussi la cabine",
+    "moins": "Plus cher, consomme du courant",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Booster à garder au chaud dans la cellule",
+    "pour": "Voyager loin de tout",
+    "plus": "Démarre sans aide",
+    "moins": "À recharger régulièrement",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne laissez pas tourner le moteur à l'arrêt pour vous chauffer : gaz d'échappement dangereux autour du véhicule, filtre à particules qui se bouche, et gêne punie en France. Batterie gelée : ne la chargez jamais.",
+  "astuce": "",
+  "voir": [
+   "gazole-hiver",
+   "p_froid",
+   "start",
+   "p_freinmain",
+   "froid-cabine-roulant",
+   "liquide-refroidissement"
+  ],
+  "sources": [
+   {
+    "url": "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/talvivinkkien-muistilista/",
+    "titre": "Association finlandaise des campeurs-caravaniers : aide-mémoire pour l'hiver",
+    "langue": "fi"
+   },
+   {
+    "url": "https://www.husbilhusvagn.se/nyheter/vinter-i-platis-sista-delen",
+    "titre": "Husbil & Husvagn : un hiver à − 30 °C en camping-car",
+    "langue": "sv"
+   },
+   {
+    "url": "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/ketju-100460316/",
+    "titre": "Forum finlandais : réchauffer le moteur d'un camping-car",
+    "langue": "fi"
+   },
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
+    "langue": "fr"
+   },
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "moteur-chaleur-pistes",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Désert, pistes et grosse chaleur : comment préparer le véhicule ?",
+  "mots": [
+   "partir au maroc",
+   "piste avec un camping-car",
+   "poussière moteur",
+   "sable dans le filtre à air",
+   "perte de puissance poussière",
+   "filtre à air bouché",
+   "pneus tout terrain",
+   "protection sous moteur",
+   "préparer le véhicule pour le désert",
+   "tôle ondulée"
+  ],
+  "reponse": "Sur route goudronnée, rien de spécial : une révision un mois avant et des pneus en bon état. Pour des kilomètres de piste, changez le filtre à air plus souvent, emportez-en un, et prenez des pneus solides dans une taille courante.",
+  "verifier": [
+   {
+    "quoi": "Le filtre à air",
+    "comment": "À l'atelier avant de partir, puis au retour.",
+    "si": "Gris ou plein de sable : à changer. Le moteur perd de la force quand il est bouché."
+   },
+   {
+    "quoi": "Les tuyaux du refroidissement",
+    "comment": "Regard sous le capot, moteur froid.",
+    "si": "Bosse, fente ou trace blanche : à remplacer avant de partir."
+   },
+   {
+    "quoi": "Le ventilateur",
+    "comment": "À l'arrêt, moteur chaud, climatisation allumée.",
+    "si": "Il doit se mettre en marche. Sinon : atelier."
+   },
+   {
+    "quoi": "Les vis de la cellule",
+    "comment": "Après une journée de piste.",
+    "si": "Meubles, placards et marchepied se desserrent : resserrez."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Révision un mois avant, avec filtre à air neuf",
+    "pour": "Tous",
+    "plus": "Le temps de réparer",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Filtre à air de rechange à bord",
+    "pour": "Plusieurs jours de piste",
+    "plus": "Se change dans n'importe quel garage",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Pneus à flancs solides en 16 pouces",
+    "pour": "Beaucoup de pistes",
+    "plus": "Taille trouvée presque partout",
+    "moins": "Plus de bruit, freinage moins bon sur le mouillé",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Ressorts et amortisseurs renforcés, avant et arrière",
+    "pour": "Longs voyages chargés sur pistes",
+    "plus": "Protège aussi les meubles",
+    "moins": "Papiers de conformité à demander",
+    "budget": "2 000 à 2 600 € (exemple allemand)",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Poussière et feu : ne garez pas un moteur chaud sur de l'herbe sèche. Tempête de sable : feux allumés, arrêt loin de la chaussée, grilles et lanterneaux fermés.",
+  "astuce": "",
+  "voir": [
+   "sable",
+   "canicule-route",
+   "carburants-hvo-b10",
+   "liquide-refroidissement",
+   "pneu-eclate-chaleur"
+  ],
+  "sources": [
+   {
+    "url": "https://blog.piecesetpneus.com/?p=163470",
+    "titre": "Pièces et Pneus : préparer un véhicule à la poussière et au désert",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camper.help/campingequipment-fuer-marokko/",
+    "titre": "Camper.help : 12 200 km au Maroc en fourgon, ce qui a tenu",
+    "langue": "de"
+   },
+   {
+    "url": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf",
+    "titre": "Citroën : guide officiel du Jumper (jumeau du Fiat Ducato et du Peugeot Boxer), 2021",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
  }
 ]

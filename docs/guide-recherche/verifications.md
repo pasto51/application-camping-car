@@ -10,3 +10,5 @@
 - ZFE : toujours en vigueur ; pas de dérogation nationale pour les camping-cars, chaque ville décide. Paris : période sans sanction annoncée jusqu'au 31/12/2026. Toujours renvoyer au site de la ville et à certificat-air.gouv.fr.
 - Grèce : règles changées deux fois en un an ; notre fiche pays est la bonne version (nuancée). Conseiller les campings agréés.
 - France : aucun texte national n'interdit de dormir dans un véhicule bien garé ; 7 jours au plus au même endroit (moins si un arrêté le dit) ; le maire peut interdire par endroits ou par horaires, pas partout.
+- Rappel CBE CSB2 et CSB2-LT (risque d'incendie) : confirmé, date de 2022, appareils posés après le 01/06/2021. Page du fabricant : https://www.cbe.it/recall/ ; avis britannique officiel cité dans la fiche.
+- Rappel Ducato, Boxer, Jumper, Movano 2.2 diesel (fuite de gazole, risque d'incendie) : confirmé, fin octobre 2026, véhicules fabriqués entre décembre 2025 et août 2026 selon le modèle. Dire de vérifier avec le numéro du véhicule auprès de la marque.
