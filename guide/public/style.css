@@ -13,8 +13,7 @@
 @media (prefers-color-scheme: dark) {
   :root { --fond: #0b1626; --papier: #13233a; --encre: #e9f0f8; --gris: #a9bad0; --trait: #2c415f; --bleu: #1b559f; --bleu-doux: #1a3458; --lien: #8db8f2; --jaune-doux: #3d3413; --rouge: #d9384a; --rouge-doux: #45202a; --vert: #14804a; --vert-doux: #163a2a; }
 }
-@view-transition { navigation: auto; }
-@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } * { transition: none !important; animation: none !important; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 
 * { box-sizing: border-box; }
 html { font-size: 106.25%; -webkit-text-size-adjust: 100%; scroll-padding-top: 1rem; }
@@ -133,6 +132,13 @@ h1 .plaque { font-size: clamp(1.5rem, 1.2rem + 1.6vw, 2.2rem); display: inline-b
 
 /* Tableaux */
 .defile { overflow-x: auto; background: var(--papier); border-radius: var(--rayon); margin: 1rem 0; } table { border-collapse: collapse; width: 100%; font-size: .97rem; font-variant-numeric: tabular-nums; } th, td { text-align: left; vertical-align: top; padding: .6rem .85rem; } thead th { background: var(--bleu); color: #fff; font-family: var(--titre); } tbody tr + tr > * { border-top: 1.5px solid var(--fond); } tbody th { font-weight: 700; min-width: 8rem; } td { min-width: 5.2rem; }
+.fiche.large { max-width: none; } .large > :not(.defile) { max-width: 46rem; }
+/* Sur un téléphone, un grand tableau devient une carte par ligne : rien à faire glisser */
+@media (max-width: 45.99rem) {
+  .en-cartes { background: none; overflow: visible; } .en-cartes thead { position: absolute; clip-path: inset(50%); } .en-cartes table, .en-cartes tbody, .en-cartes tr, .en-cartes th, .en-cartes td { display: block; }
+  .en-cartes tr { background: var(--papier); border-radius: var(--rayon); padding: .7rem 1rem .75rem; margin-bottom: .55rem; } .en-cartes tbody tr + tr > * { border: 0; } .en-cartes th { padding: 0 0 .3rem; font: 700 1.08rem/1.3 var(--titre); }
+  .en-cartes td { display: grid; grid-template-columns: 38% 1fr; gap: .7rem; padding: .22rem 0; } .en-cartes td::before { content: attr(data-col); color: var(--gris); } .en-cartes .rien { display: none; }
+}
 .sommaire { margin: .8rem 0 0; }
 
 /* Urgence */

@@ -32,6 +32,13 @@ Application pour camping-cars : appli client (PWA, `public/app`), back-office we
 - **Chat entre camping-caristes** : pas encore développé. L'onglet « Chat » du back-office (`public/admin/chat.js`, administrateur) montre seulement l'idée détaillée, à développer plus tard.
 - Demandes : sous garantie ou extension → SAV ; hors garantie ou accessoire → magasin ; atelier (étanchéité, gaz…) → SAV. Un e-mail par service, pas d'e-mail aux commerciaux ni au responsable.
 
+## Le Grand Guide (`/guide/`) — version annexe
+
+- Guide gratuit et sans compte de tous les problèmes des camping-caristes, demandé à part : **ne pas modifier l'application d'origine pour lui**. Mode d'emploi : `docs/GUIDE.md`.
+- Le contenu se corrige dans `docs/guide-recherche/`, puis `node --no-warnings guide/construire.js`, puis on enregistre aussi `guide/donnees/` (alwaysdata ne fabrique rien : il fait seulement `git pull`).
+- Mêmes règles de contenu que les diagnostics. Aucune donnée personnelle, aucun outil de mesure. Sites qui refusent les robots : ni lus ni cités.
+- Pas visible dans Google (`noindex`) tant qu'il ne l'a pas décidé.
+
 ## Démo commerciale — à garder à jour
 
 `server/demo.js` crée une démo réelle (3 concessions, équipes, clients, demandes) qui sert à **vendre l'application aux concessions**. Guide de présentation : `docs/DEMO-PRESENTATION.md`.

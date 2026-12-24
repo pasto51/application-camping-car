@@ -153,20 +153,26 @@
   if ('serviceWorker' in navigator && 'caches' in window) {
     navigator.serviceWorker.register('/guide/sw.js', { scope: '/guide/' }).catch(() => {});
     const bloc = $('#telecharger');
-    if (bloc) (async () => {
-      const cache = await caches.open(`guide-${V}`);
-      const l = await fetch('/guide/d/liste.json').then((r) => r.json()).catch(() => null);
-      const complet = await cache.match('/guide/complet');
+    const charger = async (avance) => {
+      const l = await fetch('/guide/d/liste.json').then((r) => { if (!r.ok) throw new Error('liste'); return r.json(); });
+      const cache = await caches.open(`guide-${l.version}`); const reste = [...l.fichiers]; let fait = 0;
+      const un = async () => { for (let f = reste.shift(); f; f = reste.shift()) { const url = `/guide/${f}`; const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) throw new Error(f); await cache.put(url, r); avance((100 * ++fait) / l.fichiers.length); } };
+      await Promise.all([un(), un(), un(), un()]);
+      await cache.put('/guide/complet', new Response(l.version));
+      memo.ecrire('complet', true);
+    };
+    (async () => {
+      const complet = await (await caches.open(`guide-${V}`)).match('/guide/complet');
+      // Gardé un jour, puis effacé par le téléphone ou par l'application voisine : on le remet sans rien demander.
+      if (!complet && memo.lire('complet', false) && navigator.onLine) { await charger(() => {}).catch(() => {}); }
+      if (!bloc) return;
       if (complet) { bloc.innerHTML = '<p><strong>Le guide est sur ce téléphone.</strong> Il se mettra à jour tout seul quand vous aurez du réseau.</p>'; return; }
-      if (!l) { bloc.innerHTML = '<p>Il faut du réseau pour télécharger le guide. Réessayez une fois connecté.</p>'; return; }
-      bloc.innerHTML = '<p><button type="button" class="bouton">Garder tout le guide sur ce téléphone</button></p><p class="note">Environ 3 Mo à télécharger.</p>';
+      bloc.innerHTML = '<p><button type="button" class="bouton">Garder tout le guide sur ce téléphone</button></p><p class="note">Environ 2 Mo à télécharger.</p>';
       $('button', bloc).addEventListener('click', async () => {
         bloc.innerHTML = '<p>Téléchargement…</p><progress max="100" value="0"></progress>';
-        const barre = $('progress', bloc); let fait = 0; const reste = [...l.fichiers];
-        const un = async () => { for (let f = reste.shift(); f; f = reste.shift()) { const url = `/guide/${f}`; const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) throw new Error(f); await cache.put(url, r); barre.value = (100 * ++fait) / l.fichiers.length; } };
+        const barre = $('progress', bloc);
         try {
-          await Promise.all([un(), un(), un(), un()]);
-          await cache.put('/guide/complet', new Response(l.version));
+          await charger((n) => { barre.value = n; });
           if (navigator.storage && navigator.storage.persist) navigator.storage.persist();
           bloc.innerHTML = '<p><strong>C’est fait.</strong> Tout le guide marche maintenant sans réseau sur ce téléphone.</p>';
         } catch { bloc.innerHTML = '<p>Le téléchargement s’est arrêté. Vérifiez le réseau et la place libre, puis rechargez cette page pour réessayer.</p>'; }

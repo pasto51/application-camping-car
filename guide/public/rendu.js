@@ -134,13 +134,15 @@ ${actions('p', p.id, p.titre)}<footer class="pied-fiche">${sources(p.sources)}</
   }
 
   // ---------- Tableau ----------
+  // Un nombre s'écrit avec une virgule, et avec une espace à partir de dix mille.
+  const cellule = (v) => { const t = String(v ?? '').trim(); return e(/^-?\d+(\.\d+)?$/.test(t) ? t.replace(/^(-?\d{2,3})(\d{3})(?=\.|$)/, '$1\u202f$2').replace('.', ',') : t); };
   function tableau(t, theme) {
     // Une colonne « Source » pleine d'adresses et les notes internes ne servent pas à la lecture.
     const cols = t.colonnes.map((c, i) => [c, i]).filter(([c, i]) => !/^(source|origine)/i.test(c) && !t.lignes.every((l) => /^https?:/.test(String(l[i] ?? ''))));
     return {
       titre: t.titre, description: `${t.titre} : ${cols.map(([c]) => c).join(', ')}.`,
-      html: `${filAriane(theme && [theme.nom, `/guide/theme/${theme.id}`], ['Tableaux', '/guide/tableaux'])}<article class="fiche"><p class="type">${signe('tableau')} Tableau</p><h1>${e(t.titre)}</h1>
-<div class="defile" tabindex="0" role="region" aria-label="${e(t.titre)}"><table><thead><tr>${cols.map(([c]) => `<th scope="col">${e(c)}</th>`).join('')}</tr></thead><tbody>${t.lignes.map((l) => `<tr>${cols.map(([, i], n) => (n ? `<td>${e(l[i])}</td>` : `<th scope="row">${e(l[i])}</th>`)).join('')}</tr>`).join('')}</tbody></table></div>
+      html: `${filAriane(theme && [theme.nom, `/guide/theme/${theme.id}`], ['Tableaux', '/guide/tableaux'])}<article class="fiche large"><p class="type">${signe('tableau')} Tableau</p><h1>${e(t.titre)}</h1>
+<div class="defile${cols.length > 3 ? ' en-cartes' : ''}" tabindex="0" role="region" aria-label="${e(t.titre)}"><table><thead><tr>${cols.map(([c]) => `<th scope="col">${e(c)}</th>`).join('')}</tr></thead><tbody>${t.lignes.map((l) => `<tr>${cols.map(([c, i], n) => (n ? `<td data-col="${e(c)}"${String(l[i] ?? '').trim() ? '' : ' class="rien"'}>${cellule(l[i])}</td>` : `<th scope="row">${cellule(l[i])}</th>`)).join('')}</tr>`).join('')}</tbody></table></div>
 ${t.notes ? `<p class="notes">${e(Array.isArray(t.notes) ? t.notes.join(' ') : t.notes)}</p>` : ''}${actions('t', t.id, t.titre)}<footer class="pied-fiche">${sources(t.sources)}</footer></article>`,
     };
   }
@@ -216,7 +218,7 @@ ${m.notices.length ? `<p><a class="bouton clair" href="/guide/notices/${e(m.id)}
     ['gaz', 'Combien de jours tient mon gaz ?', 'La bouteille, le froid dehors, le chauffage'],
     ['poids', 'Suis-je trop lourd ?', 'Ce que vous emportez face au poids autorisé'],
   ];
-  const num = (id, label, val, attrs = '', unite = '') => `<p class="num-champ"><label for="${id}">${e(label)}</label><span><input id="${id}" name="${id}" type="number" inputmode="decimal" value="${val}" ${attrs}>${unite ? `<span class="unite">${e(unite)}</span>` : ''}</span></p>`;
+  const num = (id, label, val, attrs = '', unite = '') => `<p class="num-champ"><label for="${id}">${e(label)}</label><span class="uni"><input id="${id}" name="${id}" type="number" inputmode="decimal" value="${val}" ${attrs}>${unite ? `<span class="unite">${e(unite)}</span>` : ''}</span></p>`;
   const choix = (id, label, l, val) => `<p class="num-champ"><label for="${id}">${e(label)}</label><select id="${id}" name="${id}">${l.map(([v, t]) => `<option value="${e(v)}"${v === val ? ' selected' : ''}>${e(t)}</option>`).join('')}</select></p>`;
   const coche = (id, label, on) => `<p class="coche"><input type="checkbox" id="${id}" name="${id}"${on ? ' checked' : ''}><label for="${id}">${e(label)}</label></p>`;
   const FORMULAIRES = {
@@ -227,7 +229,7 @@ ${m.notices.length ? `<p><a class="bouton clair" href="/guide/notices/${e(m.id)}
     gaz: () => `<fieldset><legend>Vos bouteilles</legend>${choix('kg', 'Bouteille', [['13', '13 kg'], ['11', '11 kg'], ['10', '10 kg'], ['6', '6 kg'], ['5', '5 kg'], ['2.75', '2,75 kg']], '13')}${num('bouteilles', 'Combien', 1, 'min="1" max="4" step="1"')}</fieldset><fieldset><legend>Le temps et le véhicule</legend>${num('dehors', 'Température moyenne dehors', 5, 'min="-35" max="40"', '°C')}${choix('isolation', 'Isolation du véhicule', [['bonne', 'Très bonne (prévu pour l’hiver)'], ['moyenne', 'Moyenne'], ['faible', 'Faible (fourgon, cabine non isolée)']], 'moyenne')}</fieldset><fieldset><legend>Ce qui marche au gaz</legend>${coche('chauffage', 'Le chauffage, 20 °C dedans', true)}${coche('frigo', 'Le frigo', true)}${coche('cuisine', 'La cuisine', true)}${coche('eauChaude', 'L’eau chaude', true)}</fieldset>`,
     poids: () => `<fieldset><legend>Votre carte grise</legend>${num('ptac', 'Poids maximum autorisé (case F.2)', 3500, 'min="1500" max="12000" step="5"', 'kg')}${num('vide', 'Poids en ordre de marche (case G)', 3000, 'min="1000" max="12000" step="5"', 'kg')}<p class="note">La case G compte déjà le conducteur (75 kg), le carburant, un peu d’eau et le gaz.</p></fieldset><fieldset><legend>Ce que vous emportez</legend>${Calculs.CHARGES.map((c) => num(`n-${c.id}`, c.nom, c.n, `min="0" max="${c.max}" step="1"`)).join('')}</fieldset>`,
   };
-  const chiffre = (g, t) => `<p class="gros"><strong>${e(g)}</strong><span>${e(t)}</span></p>`;
+  const chiffre = (g, t) => `<p class="gros"><strong>${e(majuscule(g))}</strong><span>${e(t)}</span></p>`;
   const suite = (l) => `<ul class="liens">${l.map(([g, i, t]) => ligneLien([g, i, t])).join('')}</ul>`;
   const RESULTATS = {
     electricite(v, s) {
@@ -239,7 +241,7 @@ ${m.notices.length ? `<p><a class="bouton clair" href="/guide/notices/${e(m.id)}
       if (r.grosAppel) conseils.push(['f', 'convertisseur-choisir', 'Quel convertisseur choisir ?']);
       conseils.push(['f', 'mesurer-batterie', 'Mesurer sa batterie'], ['t', 'consommation-appareils', 'Combien consomme chaque appareil']);
       return `${chiffre(Calculs.jours(r.jours), r.jours === Infinity ? 'Vos panneaux couvrent votre consommation.' : 'sans rouler ni se brancher')}
-<ul class="chiffres"><li>Vous consommez <strong>${nombre(r.besoin)} Wh</strong> par jour${r.gourmand ? `. Le plus gourmand : ${e(r.gourmand.nom.toLowerCase())} (${nombre(Math.round(r.gourmand.wh))} Wh)` : ''}.</li><li>Votre batterie donne <strong>${nombre(r.reserve)} Wh</strong> utilisables.</li><li>Vos panneaux rendent environ <strong>${nombre(r.apport)} Wh</strong> par jour en ${Calculs.MOIS[mois]} vers ${e(v.ville || 'Rochefort')}.</li>${r.wattsUtiles && r.jours !== Infinity ? `<li>Pour vivre du soleil seul, il faudrait environ <strong>${nombre(r.wattsUtiles)} W</strong> de panneaux${r.wattsUtiles > 900 ? ' : il n’y a pas la place sur un toit' : ''}.</li>` : ''}</ul>
+<ul class="chiffres"><li>Vous consommez <strong>${nombre(r.besoin)} Wh</strong> par jour${r.gourmand ? `. Le plus gourmand : ${e(r.gourmand.nom.charAt(0).toLowerCase() + r.gourmand.nom.slice(1))} (${nombre(Math.round(r.gourmand.wh))} Wh)` : ''}.</li><li>Votre batterie donne <strong>${nombre(r.reserve)} Wh</strong> utilisables.</li><li>Vos panneaux rendent environ <strong>${nombre(r.apport)} Wh</strong> par jour en ${Calculs.MOIS[mois]} vers ${e(v.ville || 'Rochefort')}.</li>${r.wattsUtiles && r.jours !== Infinity ? `<li>Pour vivre du soleil seul, il faudrait environ <strong>${nombre(r.wattsUtiles)} W</strong> de panneaux${r.wattsUtiles > 900 ? ' : il n’y a pas la place sur un toit' : ''}.</li>` : ''}</ul>
 ${r.grosAppel && v.type !== 'lithium' ? '<div class="attention"><p><strong>Attention.</strong> Café, bouilloire ou micro-ondes tirent plus de 90 ampères d’un coup. Une seule batterie AGM ou gel s’effondre : gardez-les pour la borne, ou passez au lithium avec un gros convertisseur.</p></div>' : ''}
 <p class="note">Moyenne d’un mois ordinaire, panneaux à plat et sans ombre. Un jour gris donne deux à cinq fois moins. Une vieille batterie tient bien moins longtemps.</p>${suite(conseils)}`;
     },

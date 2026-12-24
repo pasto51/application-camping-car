@@ -187,7 +187,7 @@
   const PARLE_DE_CODE = /\b(code|erreur|defaut|error|err|clignot\w*|affich\w*|message|voyant|bip\w*)\b/;
   const MARQUES_COURTES = { 'tous vehicules': '', 'toutes marques': '', 'chauffages chinois': 'chauffage chinois', 'anker solix': 'anker', 'sterling power': 'sterling', 'indel b': 'indel', 'buttner elektronik': 'buttner', 'e p hydraulics': 'hydraulics', 'fdv alarm detect': 'fdv', 'ten haaft': 'haaft', 'karmann mobil': 'karmann' };
   function creerCodes(liste) {
-    const table = new Map(); const marques = [];
+    const table = new Map(); const chiffres = new Map(); const marques = [];
     for (const m of liste) {
       const nom = plat(m.nom).replace(/[^a-z0-9]+/g, ' ').trim();
       marques.push({ id: m.id, nom: m.nom, codes: m.codes.length, notices: m.n, cle: MARQUES_COURTES[nom] || nom });
@@ -198,8 +198,11 @@
             const k = code(c);
             if (!k) return;
             if (!table.has(k)) table.set(k, []);
-            const t = table.get(k);
-            if (!t.some((x) => x.id === id && x.marque === m.id)) t.push({ marque: m.id, nom: m.nom, id, code: officiel, appareil, sens, exact: i === 0 });
+            const t = table.get(k); const x = { marque: m.id, nom: m.nom, id, code: officiel, appareil, sens, exact: i === 0 };
+            if (!t.some((y) => y.id === id && y.marque === m.id)) t.push(x);
+            // « erreur 38 victron » doit trouver « ERR 38 » : le nombre seul, rangé par marque.
+            const seul = /^(?:ERR|ERROR|E|F|W|P|A|AL|H)?0*(\d{1,4})[A-Z]?$/.exec(k);
+            if (seul) { const c2 = `${m.id}/${seul[1]}`; if (!chiffres.has(c2)) chiffres.set(c2, []); const l = chiffres.get(c2); if (!l.some((y) => y.id === id)) l.push(x); }
           });
         }
       }
@@ -225,12 +228,20 @@
             const cite = citees.some((c) => c.id === x.marque);
             const note = n * 2 + k.length + (x.exact ? 2 : 0) + (cite ? 20 : 0) + (chiffre ? 2 : 0);
             const cle = `${x.marque}/${x.id}`;
-            if (!trouves.has(cle) || trouves.get(cle).note < note) trouves.set(cle, { ...x, note, cite });
+            if (!trouves.has(cle) || trouves.get(cle).note < note) trouves.set(cle, { ...x, note, cite, ecrit: k });
           }
+        }
+      }
+      for (const m of citees) {
+        for (const j of jetons) {
+          if (!/^\d{1,4}$/.test(j) || (` ${m.cle} `).includes(` ${j} `)) continue;
+          for (const x of chiffres.get(`${m.id}/${+j}`) || []) { const cle = `${x.marque}/${x.id}`; if (!trouves.has(cle)) trouves.set(cle, { ...x, note: 20, cite: true }); }
         }
       }
       let res = [...trouves.values()].sort((a, b) => b.note - a.note);
       if (res.some((x) => x.cite)) res = res.filter((x) => x.cite);
+      // Une marque est citée mais le code n'est pas à elle : on ne garde que les codes qu'on ne peut pas confondre.
+      else if (citees.length) res = res.filter((x) => /\d/.test(x.ecrit) && /[A-Z]/.test(x.ecrit) && x.ecrit.length > 2);
       return { codes: res.slice(0, combien), total: res.length, marques: citees.map(({ id, nom, codes, notices }) => ({ id, nom, codes, notices })) };
     }
     return { chercher, marques };
