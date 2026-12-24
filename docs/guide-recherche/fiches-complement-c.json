@@ -920,5 +920,88 @@
    }
   ],
   "confiance": "moyenne"
+ },
+ {
+  "id": "route-asie",
+  "theme": "voyage",
+  "type": "projet",
+  "titre": "Rouler jusqu'en Asie : la route de la soie est-elle ouverte ?",
+  "mots": [
+   "route de la soie",
+   "iran",
+   "mongolie",
+   "asie centrale",
+   "kazakhstan",
+   "ouzbékistan",
+   "géorgie",
+   "aller en asie en camping-car",
+   "carnet de passage iran"
+  ],
+  "reponse": "Pas par l'Iran : fin 2026, la France déconseille formellement d'y aller, et la frontière terrestre depuis la Turquie est fermée. Un voyage plus loin que la Turquie se prépare des mois à l'avance, pays par pays, avec les pages officielles.",
+  "verifier": [
+   {
+    "quoi": "La carte des risques",
+    "comment": "Ouvrez « Conseils aux voyageurs » sur diplomatie.gouv.fr pour chaque pays traversé.",
+    "si": "Rouge : n'y allez pas, votre assurance et votre assistance ne vous suivront sans doute pas."
+   },
+   {
+    "quoi": "Les documents du véhicule",
+    "comment": "Demandez à l'ambassade si un carnet de passage en douane est exigé.",
+    "si": "Exigé : il faut déposer une caution, commencez deux mois avant."
+   },
+   {
+    "quoi": "L'assurance",
+    "comment": "Regardez les pays rayés sur votre carte d'assurance.",
+    "si": "Pays rayé : assurance à acheter à la frontière."
+   }
+  ],
+  "etapes": [
+   "Écrivez l'itinéraire et un plan B qui évite chaque pays incertain.",
+   "Demandez visas et autorisations pour chaque voyageur et pour l'animal.",
+   "Regardez les pages officielles la semaine du départ, puis avant chaque frontière.",
+   "Inscrivez votre voyage sur le service gratuit Ariane du ministère."
+  ],
+  "solutions": [
+   {
+    "nom": "S'arrêter à la Turquie",
+    "pour": "Premier grand voyage vers l'est",
+    "plus": "Pays immense, bien équipé",
+    "moins": "Évitez les abords de la Syrie et de l'Irak",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Expédier le véhicule",
+    "pour": "Continuer vers un autre continent",
+    "plus": "Évite les pays fermés",
+    "moins": "Cher, dates incertaines",
+    "budget": "Sur devis",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Frontière Turquie → Iran : fermée depuis le 2 mars 2026 (relevé en décembre 2026)"
+  ],
+  "attention": "Ces situations changent d'une semaine à l'autre : seule la page officielle du jour compte, pas ce guide ni un récit de voyage.",
+  "astuce": "",
+  "voir": [
+   "turquie",
+   "tour-du-monde",
+   "assurance-hors-europe",
+   "gaz-hors-europe"
+  ],
+  "sources": [
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/iran/",
+    "titre": "France Diplomatie — Conseils aux voyageurs : Iran",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mycampermarket.com/blog/la-turquie-en-camping-car-suivez-le-guide/",
+    "titre": "My Camper Market — La Turquie en camping-car (2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
  }
 ]
