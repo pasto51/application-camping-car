@@ -2928,53 +2928,52 @@
  {
   "brand": "Mercedes",
   "appliance": "Tableau de bord Mercedes Sprinter",
-  "models": "Sprinter 907 (depuis 2018), aussi Vito et Classe V diesel",
+  "models": "Sprinter diesel Euro 6 (retour d’un atelier spécialisé)",
   "kind": "porteur",
-  "code": "Remplir AdBlue : start impossible dans XXX km",
+  "code": "Start not possible in XXX (démarrage impossible dans XXX km, ou nombre de démarrages restants)",
   "aliases": [
    "start impossible",
-   "kein start in",
    "no start in",
-   "adblue nachfüllen",
-   "démarrage impossible"
+   "démarrage impossible",
+   "kein start in"
   ],
   "couleur": "orange",
-  "rouler": "oui",
-  "meaning": "Le réservoir d’AdBlue est passé sous sa réserve. Quand le compteur arrive à zéro, le moteur ne redémarre plus.",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Compte à rebours prévu par la loi antipollution : à zéro, le moteur tourne jusqu’à ce que vous le coupiez, puis ne redémarre plus.",
   "steps": [
-   "Faites le plein d’AdBlue avant la fin des kilomètres affichés : à la pompe ou en bidon.",
-   "Remettez le contact et attendez que le message disparaisse.",
-   "Si le message revient alors que le plein est fait, ce n’est plus un manque d’AdBlue mais une panne."
+   "Regardez d’abord si le réservoir d’AdBlue est bas, et complétez-le.",
+   "Si le compte à rebours continue alors que le plein est fait, c’est une panne du système : prenez rendez-vous le jour même, sans attendre les derniers kilomètres.",
+   "Notez les kilomètres ou les démarrages restants pour l’atelier."
   ],
-  "workshop": "Diagnostic du système AdBlue si le message reste après le plein.",
-  "safety": "Ne coupez pas le moteur loin d’une station quand il reste très peu de kilomètres.",
+  "workshop": "Lecture des mesures en direct avant de changer une pièce : le plus souvent un capteur NOx, puis l’injecteur, la pompe ou le capteur de qualité d’AdBlue.",
+  "safety": "Ne coupez pas le moteur loin de tout quand le compteur est presque à zéro. Faire supprimer l’antipollution est interdit sur route.",
   "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
-  "source": "https://carwiki.de/mercedes-adblue-nachfuellen-kein-start/"
+  "source": "https://sprinterpedia.pages.dev/faults/adblue-scr-problems"
  },
  {
   "brand": "Mercedes",
   "appliance": "Tableau de bord Mercedes Sprinter",
-  "models": "Sprinter, Vito, Classe V diesel",
+  "models": "Sprinter et autres Mercedes diesel à AdBlue",
   "kind": "porteur",
-  "code": "Contrôler AdBlue (AdBlue prüfen / Check AdBlue)",
+  "code": "Check AdBlue (contrôler l’AdBlue)",
   "aliases": [
-   "adblue prüfen",
    "check adblue",
+   "adblue prüfen",
    "défaut adblue"
   ],
   "couleur": "orange",
   "rouler": "avec prudence jusqu'au garage",
-  "meaning": "Le système AdBlue est en panne : ce n’est pas un réservoir vide. Le message peut ensuite se transformer en « start impossible dans … km ».",
+  "meaning": "Le même message veut dire deux choses : soit il manque vraiment de l’AdBlue, soit le système est en panne alors que le réservoir est plein.",
   "steps": [
-   "Lisez bien le mot affiché : « remplir » veut dire manque, « contrôler » veut dire panne.",
-   "Si le réservoir n’est pas vide, n’en rajoutez pas au hasard.",
-   "Allez directement à l’atelier et ne garez pas le véhicule là où vous ne pourriez pas être dépanné.",
-   "Demandez une prise en charge en garantie ou en geste commercial."
+   "Vous n’avez pas fait le plein d’AdBlue depuis des mois : complétez, roulez quelques kilomètres, le message part tout seul.",
+   "Vous l’avez rempli récemment : n’en rajoutez pas, c’est une panne.",
+   "Regardez s’il y a des traces blanches (cristaux) ou une fuite autour du bouchon.",
+   "Allez à l’atelier sans attendre : le compte à rebours des démarrages ne se remet pas à zéro avec un simple plein."
   ],
-  "workshop": "Lecture des défauts avec l’outil du constructeur : capteur NOx, chauffage, dosage ou niveau. Un capteur neuf doit être appris par l’outil.",
-  "safety": "Faire supprimer l’antipollution n’est pas une solution : le véhicule n’est plus conforme.",
-  "product": "Aucun produit nécessaire",
-  "source": "https://carwiki.de/mercedes-adblue-pruefen/"
+  "workshop": "Lecture des défauts : capteur de niveau encrassé par des cristaux, capteur NOx, chauffage du réservoir, injecteur bouché.",
+  "safety": "Ne mélangez jamais AdBlue et gazole.",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://www.mercedesmedic.com/mercedes-adblue-problems/"
  },
  {
   "brand": "Mercedes",
@@ -3319,160 +3318,530 @@
  },
  {
   "brand": "Volkswagen",
-  "appliance": "Panneau de commande California (toit, chauffage, glacière)",
-  "models": "California T5 / T6 / T6.1 (liste relevée par un club de propriétaires, non officielle)",
+  "appliance": "Panneau de commande California : toit relevable",
+  "models": "California T5, T6 et T6.1 à toit électrique (liste d’un atelier spécialisé)",
   "kind": "porteur",
-  "code": "1010",
-  "aliases": [],
-  "couleur": "",
-  "rouler": "non tant que le toit n’est pas fermé et verrouillé",
-  "meaning": "Court-circuit à la masse sur la commande du toit relevable.",
-  "steps": [
-   "Ne forcez pas sur le toit.",
-   "Effacez l’erreur par le menu caché du panneau, puis réessayez une fois."
+  "code": "1000",
+  "aliases": [
+   "toit california",
+   "aufstelldach"
   ],
-  "workshop": "Contrôle du câblage et de la pompe du toit.",
-  "safety": "Ne roulez jamais toit ouvert ou mal verrouillé.",
-  "product": "Aucun produit nécessaire",
-  "source": "https://vwcaliforniaclub.com/goto/post?id=444231"
- },
- {
-  "brand": "Volkswagen",
-  "appliance": "Panneau de commande California (toit, chauffage, glacière)",
-  "models": "California T5 / T6 / T6.1 (liste relevée par un club de propriétaires, non officielle)",
-  "kind": "porteur",
-  "code": "1001",
-  "aliases": [],
-  "couleur": "",
-  "rouler": "non tant que le toit n’est pas fermé et verrouillé",
-  "meaning": "Fusible ou court-circuit au plus sur la commande du toit relevable.",
-  "steps": [
-   "Contrôlez les fusibles du toit avec la notice.",
-   "Effacez l’erreur, puis réessayez une fois."
-  ],
-  "workshop": "Contrôle électrique du toit.",
-  "safety": "Ne roulez jamais toit ouvert ou mal verrouillé.",
-  "product": "Coffret de fusibles de rechange",
-  "source": "https://vwcaliforniaclub.com/goto/post?id=444231"
- },
- {
-  "brand": "Volkswagen",
-  "appliance": "Panneau de commande California (toit, chauffage, glacière)",
-  "models": "California T5 / T6 / T6.1 (liste relevée par un club de propriétaires, non officielle)",
-  "kind": "porteur",
-  "code": "1100",
-  "aliases": [],
-  "couleur": "",
-  "rouler": "non tant que le toit n’est pas fermé et verrouillé",
-  "meaning": "Court-circuit sur la sortie « ouvrir » du toit relevable.",
-  "steps": [
-   "N’insistez pas sur le bouton.",
-   "Fermez le toit à la main selon la notice avant de rouler."
-  ],
-  "workshop": "Contrôle électrique du toit.",
-  "safety": "Ne roulez jamais toit ouvert ou mal verrouillé.",
-  "product": "Aucun produit nécessaire",
-  "source": "https://vwcaliforniaclub.com/goto/post?id=444231"
- },
- {
-  "brand": "Volkswagen",
-  "appliance": "Panneau de commande California (toit, chauffage, glacière)",
-  "models": "California T5 / T6 / T6.1 (liste relevée par un club de propriétaires, non officielle)",
-  "kind": "porteur",
-  "code": "1101",
-  "aliases": [],
-  "couleur": "",
-  "rouler": "non tant que le toit n’est pas fermé et verrouillé",
-  "meaning": "Fusible de la fonction « fermer » du toit relevable.",
-  "steps": [
-   "Contrôlez les fusibles du toit avec la notice.",
-   "Fermez le toit à la main selon la notice avant de rouler."
-  ],
-  "workshop": "Contrôle électrique du toit.",
-  "safety": "Ne roulez jamais toit ouvert ou mal verrouillé.",
-  "product": "Coffret de fusibles de rechange",
-  "source": "https://vwcaliforniaclub.com/goto/post?id=444231"
- },
- {
-  "brand": "Volkswagen",
-  "appliance": "Panneau de commande California (toit, chauffage, glacière)",
-  "models": "California T5 / T6 / T6.1 (liste relevée par un club de propriétaires, non officielle)",
-  "kind": "porteur",
-  "code": "2101",
-  "aliases": [],
   "couleur": "",
   "rouler": "",
-  "meaning": "Fusible de la commande du chauffage stationnaire.",
+  "meaning": "Court-circuit à la masse sur le circuit du toit relevable (information 1).",
   "steps": [
-   "Contrôlez le fusible du chauffage avec la notice."
+   "N’insistez pas sur le bouton du toit.",
+   "Contrôlez les fusibles du toit avec la notice du véhicule.",
+   "Si le toit reste ouvert, fermez-le à la main comme l’explique la notice avant de rouler."
+  ],
+  "workshop": "Recherche électrique et hydraulique sur le toit ; sur T6.1, l’atelier peut aussi devoir adapter le logiciel.",
+  "safety": "Ne roulez jamais toit ouvert ou mal verrouillé.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.californiakaufen.ch/single-post/vw-california-fehler-an-hydraulischem-aufstelldach-beheben-dachhydraulik-vw-t5-t6-t6-1-reparieren"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California : toit relevable",
+  "models": "California T5, T6 et T6.1 à toit électrique (liste d’un atelier spécialisé)",
+  "kind": "porteur",
+  "code": "1010",
+  "aliases": [
+   "toit california",
+   "aufstelldach"
+  ],
+  "couleur": "",
+  "rouler": "",
+  "meaning": "Court-circuit à la masse sur le circuit du toit relevable (information 2).",
+  "steps": [
+   "N’insistez pas sur le bouton du toit.",
+   "Contrôlez les fusibles du toit avec la notice du véhicule.",
+   "Si le toit reste ouvert, fermez-le à la main comme l’explique la notice avant de rouler."
+  ],
+  "workshop": "Recherche électrique et hydraulique sur le toit ; sur T6.1, l’atelier peut aussi devoir adapter le logiciel.",
+  "safety": "Ne roulez jamais toit ouvert ou mal verrouillé.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.californiakaufen.ch/single-post/vw-california-fehler-an-hydraulischem-aufstelldach-beheben-dachhydraulik-vw-t5-t6-t6-1-reparieren"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California : toit relevable",
+  "models": "California T5, T6 et T6.1 à toit électrique (liste d’un atelier spécialisé)",
+  "kind": "porteur",
+  "code": "1001",
+  "aliases": [
+   "toit california",
+   "aufstelldach"
+  ],
+  "couleur": "",
+  "rouler": "",
+  "meaning": "Fil coupé ou court-circuit au plus sur le circuit du toit relevable (information 1).",
+  "steps": [
+   "N’insistez pas sur le bouton du toit.",
+   "Contrôlez les fusibles du toit avec la notice du véhicule.",
+   "Si le toit reste ouvert, fermez-le à la main comme l’explique la notice avant de rouler."
+  ],
+  "workshop": "Recherche électrique et hydraulique sur le toit ; sur T6.1, l’atelier peut aussi devoir adapter le logiciel.",
+  "safety": "Ne roulez jamais toit ouvert ou mal verrouillé.",
+  "product": "Coffret de fusibles de rechange",
+  "source": "https://www.californiakaufen.ch/single-post/vw-california-fehler-an-hydraulischem-aufstelldach-beheben-dachhydraulik-vw-t5-t6-t6-1-reparieren"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California : toit relevable",
+  "models": "California T5, T6 et T6.1 à toit électrique (liste d’un atelier spécialisé)",
+  "kind": "porteur",
+  "code": "1011",
+  "aliases": [
+   "toit california",
+   "aufstelldach"
+  ],
+  "couleur": "",
+  "rouler": "",
+  "meaning": "Fil coupé ou court-circuit au plus sur le circuit du toit relevable (information 2).",
+  "steps": [
+   "N’insistez pas sur le bouton du toit.",
+   "Contrôlez les fusibles du toit avec la notice du véhicule.",
+   "Si le toit reste ouvert, fermez-le à la main comme l’explique la notice avant de rouler."
+  ],
+  "workshop": "Recherche électrique et hydraulique sur le toit ; sur T6.1, l’atelier peut aussi devoir adapter le logiciel.",
+  "safety": "Ne roulez jamais toit ouvert ou mal verrouillé.",
+  "product": "Coffret de fusibles de rechange",
+  "source": "https://www.californiakaufen.ch/single-post/vw-california-fehler-an-hydraulischem-aufstelldach-beheben-dachhydraulik-vw-t5-t6-t6-1-reparieren"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California : toit relevable",
+  "models": "California T5, T6 et T6.1 à toit électrique (liste d’un atelier spécialisé)",
+  "kind": "porteur",
+  "code": "1100",
+  "aliases": [
+   "toit california",
+   "aufstelldach"
+  ],
+  "couleur": "",
+  "rouler": "",
+  "meaning": "Court-circuit sur la commande « ouvrir » du toit.",
+  "steps": [
+   "N’insistez pas sur le bouton du toit.",
+   "Contrôlez les fusibles du toit avec la notice du véhicule.",
+   "Si le toit reste ouvert, fermez-le à la main comme l’explique la notice avant de rouler."
+  ],
+  "workshop": "Recherche électrique et hydraulique sur le toit ; sur T6.1, l’atelier peut aussi devoir adapter le logiciel.",
+  "safety": "Ne roulez jamais toit ouvert ou mal verrouillé.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.californiakaufen.ch/single-post/vw-california-fehler-an-hydraulischem-aufstelldach-beheben-dachhydraulik-vw-t5-t6-t6-1-reparieren"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California : toit relevable",
+  "models": "California T5, T6 et T6.1 à toit électrique (liste d’un atelier spécialisé)",
+  "kind": "porteur",
+  "code": "1101",
+  "aliases": [
+   "toit california",
+   "aufstelldach"
+  ],
+  "couleur": "",
+  "rouler": "",
+  "meaning": "Commande « ouvrir » du toit coupée.",
+  "steps": [
+   "N’insistez pas sur le bouton du toit.",
+   "Contrôlez les fusibles du toit avec la notice du véhicule.",
+   "Si le toit reste ouvert, fermez-le à la main comme l’explique la notice avant de rouler."
+  ],
+  "workshop": "Recherche électrique et hydraulique sur le toit ; sur T6.1, l’atelier peut aussi devoir adapter le logiciel.",
+  "safety": "Ne roulez jamais toit ouvert ou mal verrouillé.",
+  "product": "Coffret de fusibles de rechange",
+  "source": "https://www.californiakaufen.ch/single-post/vw-california-fehler-an-hydraulischem-aufstelldach-beheben-dachhydraulik-vw-t5-t6-t6-1-reparieren"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California : toit relevable",
+  "models": "California T5, T6 et T6.1 à toit électrique (liste d’un atelier spécialisé)",
+  "kind": "porteur",
+  "code": "1110",
+  "aliases": [
+   "toit california",
+   "aufstelldach"
+  ],
+  "couleur": "",
+  "rouler": "",
+  "meaning": "Court-circuit sur la commande « fermer » du toit.",
+  "steps": [
+   "N’insistez pas sur le bouton du toit.",
+   "Contrôlez les fusibles du toit avec la notice du véhicule.",
+   "Si le toit reste ouvert, fermez-le à la main comme l’explique la notice avant de rouler."
+  ],
+  "workshop": "Recherche électrique et hydraulique sur le toit ; sur T6.1, l’atelier peut aussi devoir adapter le logiciel.",
+  "safety": "Ne roulez jamais toit ouvert ou mal verrouillé.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.californiakaufen.ch/single-post/vw-california-fehler-an-hydraulischem-aufstelldach-beheben-dachhydraulik-vw-t5-t6-t6-1-reparieren"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California : toit relevable",
+  "models": "California T5, T6 et T6.1 à toit électrique (liste d’un atelier spécialisé)",
+  "kind": "porteur",
+  "code": "1111",
+  "aliases": [
+   "toit california",
+   "aufstelldach"
+  ],
+  "couleur": "",
+  "rouler": "",
+  "meaning": "Commande « fermer » du toit coupée.",
+  "steps": [
+   "N’insistez pas sur le bouton du toit.",
+   "Contrôlez les fusibles du toit avec la notice du véhicule.",
+   "Si le toit reste ouvert, fermez-le à la main comme l’explique la notice avant de rouler."
+  ],
+  "workshop": "Recherche électrique et hydraulique sur le toit ; sur T6.1, l’atelier peut aussi devoir adapter le logiciel.",
+  "safety": "Ne roulez jamais toit ouvert ou mal verrouillé.",
+  "product": "Coffret de fusibles de rechange",
+  "source": "https://www.californiakaufen.ch/single-post/vw-california-fehler-an-hydraulischem-aufstelldach-beheben-dachhydraulik-vw-t5-t6-t6-1-reparieren"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California : chauffage, glacière, eau, batterie",
+  "models": "California T5 et T6 (liste publiée par un forum de propriétaires, non officielle)",
+  "kind": "porteur",
+  "code": "2100",
+  "aliases": [
+   "camper unit",
+   "panneau california"
+  ],
+  "couleur": "",
+  "rouler": "",
+  "meaning": "Court-circuit sur la commande marche/arrêt du chauffage.",
+  "steps": [
+   "Ouvrez le menu « Diagnose », puis « VW Diagnose », avec la molette du panneau pour relire le code.",
+   "Effacez le code en appuyant plus de 5 secondes sur la touche sous la molette, puis réessayez une seule fois."
+  ],
+  "workshop": "Contrôle électrique du chauffage.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.caliboard.de/topic/18513-fehlercode-und-fehlerartbeschreibung-in-der-camperunit/"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California : chauffage, glacière, eau, batterie",
+  "models": "California T5 et T6 (liste publiée par un forum de propriétaires, non officielle)",
+  "kind": "porteur",
+  "code": "2101",
+  "aliases": [
+   "camper unit",
+   "panneau california"
+  ],
+  "couleur": "",
+  "rouler": "",
+  "meaning": "Commande marche/arrêt du chauffage coupée.",
+  "steps": [
+   "Ouvrez le menu « Diagnose », puis « VW Diagnose », avec la molette du panneau pour relire le code.",
+   "Contrôlez le fusible du chauffage avec la notice.",
+   "Effacez le code en appuyant plus de 5 secondes sur la touche sous la molette, puis réessayez une seule fois."
   ],
   "workshop": "Contrôle du chauffage.",
   "safety": "",
   "product": "Coffret de fusibles de rechange",
-  "source": "https://vwcaliforniaclub.com/goto/post?id=444231"
+  "source": "https://www.caliboard.de/topic/18513-fehlercode-und-fehlerartbeschreibung-in-der-camperunit/"
  },
  {
   "brand": "Volkswagen",
-  "appliance": "Panneau de commande California (toit, chauffage, glacière)",
-  "models": "California T5 / T6 / T6.1 (liste relevée par un club de propriétaires, non officielle)",
+  "appliance": "Panneau de commande California : chauffage, glacière, eau, batterie",
+  "models": "California T5 et T6 (liste publiée par un forum de propriétaires, non officielle)",
   "kind": "porteur",
-  "code": "3101",
-  "aliases": [],
+  "code": "2001",
+  "aliases": [
+   "camper unit",
+   "panneau california"
+  ],
   "couleur": "",
   "rouler": "",
-  "meaning": "Coupure ou fusible sur la sortie de la glacière.",
+  "meaning": "Le panneau ne reçoit plus l’alimentation du chauffage (modèles avec chauffage).",
   "steps": [
-   "Contrôlez le fusible de la glacière.",
-   "Vérifiez la charge de la batterie de cellule."
+   "Ouvrez le menu « Diagnose », puis « VW Diagnose », avec la molette du panneau pour relire le code.",
+   "Contrôlez le fusible du chauffage avec la notice.",
+   "Effacez le code en appuyant plus de 5 secondes sur la touche sous la molette, puis réessayez une seule fois."
+  ],
+  "workshop": "Contrôle de l’alimentation du chauffage.",
+  "safety": "",
+  "product": "Coffret de fusibles de rechange",
+  "source": "https://www.caliboard.de/topic/18513-fehlercode-und-fehlerartbeschreibung-in-der-camperunit/"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California : chauffage, glacière, eau, batterie",
+  "models": "California T5 et T6 (liste publiée par un forum de propriétaires, non officielle)",
+  "kind": "porteur",
+  "code": "3100",
+  "aliases": [
+   "camper unit",
+   "panneau california"
+  ],
+  "couleur": "",
+  "rouler": "",
+  "meaning": "Court-circuit sur la commande de la glacière.",
+  "steps": [
+   "Ouvrez le menu « Diagnose », puis « VW Diagnose », avec la molette du panneau pour relire le code.",
+   "Effacez le code en appuyant plus de 5 secondes sur la touche sous la molette, puis réessayez une seule fois."
+  ],
+  "workshop": "Contrôle électrique de la glacière.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.caliboard.de/topic/18513-fehlercode-und-fehlerartbeschreibung-in-der-camperunit/"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California : chauffage, glacière, eau, batterie",
+  "models": "California T5 et T6 (liste publiée par un forum de propriétaires, non officielle)",
+  "kind": "porteur",
+  "code": "3101",
+  "aliases": [
+   "camper unit",
+   "panneau california"
+  ],
+  "couleur": "",
+  "rouler": "",
+  "meaning": "Commande de la glacière coupée.",
+  "steps": [
+   "Ouvrez le menu « Diagnose », puis « VW Diagnose », avec la molette du panneau pour relire le code.",
+   "Contrôlez le fusible de la glacière avec la notice.",
+   "Effacez le code en appuyant plus de 5 secondes sur la touche sous la molette, puis réessayez une seule fois."
   ],
   "workshop": "Contrôle de la glacière.",
   "safety": "",
   "product": "Coffret de fusibles de rechange",
-  "source": "https://vwcaliforniaclub.com/goto/post?id=444231"
+  "source": "https://www.caliboard.de/topic/18513-fehlercode-und-fehlerartbeschreibung-in-der-camperunit/"
  },
  {
   "brand": "Volkswagen",
-  "appliance": "Panneau de commande California (toit, chauffage, glacière)",
-  "models": "California T5 / T6 / T6.1 (liste relevée par un club de propriétaires, non officielle)",
+  "appliance": "Panneau de commande California : chauffage, glacière, eau, batterie",
+  "models": "California T5 et T6 (liste publiée par un forum de propriétaires, non officielle)",
   "kind": "porteur",
-  "code": "3011",
-  "aliases": [],
+  "code": "3001",
+  "aliases": [
+   "camper unit",
+   "panneau california"
+  ],
   "couleur": "",
   "rouler": "",
-  "meaning": "Sonde de température de la glacière coupée ou en défaut.",
+  "meaning": "La glacière signale un défaut sur son information « en marche ».",
   "steps": [
+   "Ouvrez le menu « Diagnose », puis « VW Diagnose », avec la molette du panneau pour relire le code.",
    "Coupez puis remettez la glacière.",
-   "Surveillez la température avec un thermomètre de frigo."
+   "Effacez le code en appuyant plus de 5 secondes sur la touche sous la molette, puis réessayez une seule fois."
+  ],
+  "workshop": "Contrôle de la glacière.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.caliboard.de/topic/18513-fehlercode-und-fehlerartbeschreibung-in-der-camperunit/"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California : chauffage, glacière, eau, batterie",
+  "models": "California T5 et T6 (liste publiée par un forum de propriétaires, non officielle)",
+  "kind": "porteur",
+  "code": "3010",
+  "aliases": [
+   "camper unit",
+   "panneau california"
+  ],
+  "couleur": "",
+  "rouler": "",
+  "meaning": "Court-circuit sur la sonde de température de la glacière.",
+  "steps": [
+   "Ouvrez le menu « Diagnose », puis « VW Diagnose », avec la molette du panneau pour relire le code.",
+   "Surveillez la température avec un thermomètre de frigo.",
+   "Effacez le code en appuyant plus de 5 secondes sur la touche sous la molette, puis réessayez une seule fois."
   ],
   "workshop": "Remplacement de la sonde.",
   "safety": "",
   "product": "Thermomètre de réfrigérateur",
-  "source": "https://vwcaliforniaclub.com/goto/post?id=444231"
+  "source": "https://www.caliboard.de/topic/18513-fehlercode-und-fehlerartbeschreibung-in-der-camperunit/"
  },
  {
   "brand": "Volkswagen",
-  "appliance": "Toit relevable électrique California",
-  "models": "California T6.1",
+  "appliance": "Panneau de commande California : chauffage, glacière, eau, batterie",
+  "models": "California T5 et T6 (liste publiée par un forum de propriétaires, non officielle)",
   "kind": "porteur",
-  "code": "Erreur toit relevable, veuillez consulter un atelier (Error pop-up roof)",
+  "code": "3011",
   "aliases": [
-   "pop-up roof",
-   "toit california bloqué",
-   "toit ne se ferme pas"
+   "camper unit",
+   "panneau california"
   ],
-  "couleur": "rouge",
-  "rouler": "non tant que le toit n’est pas fermé et verrouillé",
-  "meaning": "Le panneau ne sait plus dans quelle position est le toit : le bouton ne répond plus, ou une alarme sonne en roulant alors que le toit est fermé.",
+  "couleur": "",
+  "rouler": "",
+  "meaning": "Sonde de température de la glacière coupée.",
   "steps": [
-   "Arrêtez-vous et vérifiez de l’extérieur que le toit est bien fermé des deux côtés.",
-   "Remettez le contact et essayez de monter un peu le toit, puis de le refermer.",
-   "Des propriétaires ont débloqué le panneau en retirant puis en remettant les fusibles de l’unité camping (repérez-les avec la notice).",
-   "Si l’erreur revient, ne refaites pas l’essai en boucle : atelier."
+   "Ouvrez le menu « Diagnose », puis « VW Diagnose », avec la molette du panneau pour relire le code.",
+   "Surveillez la température avec un thermomètre de frigo.",
+   "Effacez le code en appuyant plus de 5 secondes sur la touche sous la molette, puis réessayez une seule fois."
   ],
-  "workshop": "Capteurs de position du toit, pompe hydraulique, mise à jour du logiciel.",
-  "safety": "Ne roulez jamais toit ouvert ou mal verrouillé.",
+  "workshop": "Remplacement de la sonde.",
+  "safety": "",
+  "product": "Thermomètre de réfrigérateur",
+  "source": "https://www.caliboard.de/topic/18513-fehlercode-und-fehlerartbeschreibung-in-der-camperunit/"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California : chauffage, glacière, eau, batterie",
+  "models": "California T5 et T6 (liste publiée par un forum de propriétaires, non officielle)",
+  "kind": "porteur",
+  "code": "4000",
+  "aliases": [
+   "camper unit",
+   "panneau california"
+  ],
+  "couleur": "",
+  "rouler": "",
+  "meaning": "Court-circuit à la masse sur la jauge des eaux usées.",
+  "steps": [
+   "Ouvrez le menu « Diagnose », puis « VW Diagnose », avec la molette du panneau pour relire le code.",
+   "Videz le réservoir : l’affichage du niveau n’est plus fiable.",
+   "Effacez le code en appuyant plus de 5 secondes sur la touche sous la molette, puis réessayez une seule fois."
+  ],
+  "workshop": "Contrôle de la jauge.",
+  "safety": "",
   "product": "Aucun produit nécessaire",
-  "source": "https://mail.vwcaliforniaclub.com/goto/post?id=466673"
+  "source": "https://www.caliboard.de/topic/18513-fehlercode-und-fehlerartbeschreibung-in-der-camperunit/"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California : chauffage, glacière, eau, batterie",
+  "models": "California T5 et T6 (liste publiée par un forum de propriétaires, non officielle)",
+  "kind": "porteur",
+  "code": "4001",
+  "aliases": [
+   "camper unit",
+   "panneau california"
+  ],
+  "couleur": "",
+  "rouler": "",
+  "meaning": "Jauge des eaux usées coupée ou en court-circuit au plus.",
+  "steps": [
+   "Ouvrez le menu « Diagnose », puis « VW Diagnose », avec la molette du panneau pour relire le code.",
+   "Videz le réservoir : l’affichage du niveau n’est plus fiable.",
+   "Effacez le code en appuyant plus de 5 secondes sur la touche sous la molette, puis réessayez une seule fois."
+  ],
+  "workshop": "Contrôle de la jauge.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.caliboard.de/topic/18513-fehlercode-und-fehlerartbeschreibung-in-der-camperunit/"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California : chauffage, glacière, eau, batterie",
+  "models": "California T5 et T6 (liste publiée par un forum de propriétaires, non officielle)",
+  "kind": "porteur",
+  "code": "5000",
+  "aliases": [
+   "camper unit",
+   "panneau california"
+  ],
+  "couleur": "",
+  "rouler": "",
+  "meaning": "Court-circuit à la masse sur la jauge d’eau propre.",
+  "steps": [
+   "Ouvrez le menu « Diagnose », puis « VW Diagnose », avec la molette du panneau pour relire le code.",
+   "Contrôlez le niveau directement dans le réservoir.",
+   "Effacez le code en appuyant plus de 5 secondes sur la touche sous la molette, puis réessayez une seule fois."
+  ],
+  "workshop": "Contrôle de la jauge.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.caliboard.de/topic/18513-fehlercode-und-fehlerartbeschreibung-in-der-camperunit/"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California : chauffage, glacière, eau, batterie",
+  "models": "California T5 et T6 (liste publiée par un forum de propriétaires, non officielle)",
+  "kind": "porteur",
+  "code": "5001",
+  "aliases": [
+   "camper unit",
+   "panneau california"
+  ],
+  "couleur": "",
+  "rouler": "",
+  "meaning": "Jauge d’eau propre coupée ou en court-circuit au plus.",
+  "steps": [
+   "Ouvrez le menu « Diagnose », puis « VW Diagnose », avec la molette du panneau pour relire le code.",
+   "Contrôlez le niveau directement dans le réservoir.",
+   "Effacez le code en appuyant plus de 5 secondes sur la touche sous la molette, puis réessayez une seule fois."
+  ],
+  "workshop": "Contrôle de la jauge.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.caliboard.de/topic/18513-fehlercode-und-fehlerartbeschreibung-in-der-camperunit/"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California : chauffage, glacière, eau, batterie",
+  "models": "California T5 et T6 (liste publiée par un forum de propriétaires, non officielle)",
+  "kind": "porteur",
+  "code": "6000",
+  "aliases": [
+   "camper unit",
+   "panneau california"
+  ],
+  "couleur": "",
+  "rouler": "",
+  "meaning": "Court-circuit à la masse sur la sonde de température extérieure.",
+  "steps": [
+   "Ouvrez le menu « Diagnose », puis « VW Diagnose », avec la molette du panneau pour relire le code.",
+   "Sans danger : seule la température affichée est fausse.",
+   "Effacez le code en appuyant plus de 5 secondes sur la touche sous la molette, puis réessayez une seule fois."
+  ],
+  "workshop": "Remplacement de la sonde.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.caliboard.de/topic/18513-fehlercode-und-fehlerartbeschreibung-in-der-camperunit/"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California : chauffage, glacière, eau, batterie",
+  "models": "California T5 et T6 (liste publiée par un forum de propriétaires, non officielle)",
+  "kind": "porteur",
+  "code": "7001",
+  "aliases": [
+   "camper unit",
+   "panneau california"
+  ],
+  "couleur": "",
+  "rouler": "",
+  "meaning": "Le panneau ne reçoit plus l’information « moteur en marche » (D+).",
+  "steps": [
+   "Ouvrez le menu « Diagnose », puis « VW Diagnose », avec la molette du panneau pour relire le code.",
+   "Regardez si la batterie de cellule se recharge bien en roulant.",
+   "Effacez le code en appuyant plus de 5 secondes sur la touche sous la molette, puis réessayez une seule fois."
+  ],
+  "workshop": "Contrôle du fil D+ et de la charge en roulant.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.caliboard.de/topic/18513-fehlercode-und-fehlerartbeschreibung-in-der-camperunit/"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California : chauffage, glacière, eau, batterie",
+  "models": "California T5 et T6 (liste publiée par un forum de propriétaires, non officielle)",
+  "kind": "porteur",
+  "code": "6001",
+  "aliases": [
+   "camper unit",
+   "panneau california"
+  ],
+  "couleur": "",
+  "rouler": "",
+  "meaning": "Sonde de température extérieure coupée ou en court-circuit au plus.",
+  "steps": [
+   "Ouvrez le menu « Diagnose », puis « VW Diagnose », avec la molette du panneau pour relire le code.",
+   "Sans danger : seule la température affichée est fausse.",
+   "Effacez le code en appuyant plus de 5 secondes sur la touche sous la molette, puis réessayez une seule fois."
+  ],
+  "workshop": "Remplacement de la sonde.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.caliboard.de/topic/18513-fehlercode-und-fehlerartbeschreibung-in-der-camperunit/"
  },
  {
   "brand": "Peugeot",

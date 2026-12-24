@@ -66,3 +66,5 @@ Les lois changent : sources officielles d'abord (service public, ministère, pol
 Source écartée : bobilverden.no (refuse la fouille automatique) : ne pas la lire ni la citer.
 
 Refus d'un site : ne changez ni d'adresse, ni d'outil, ni d'identité (ne vous faites pas passer pour un navigateur) pour lire quand même une page refusée. ManualsLib refuse : ne l'utilisez pas.
+
+Sources écartées : bobilverden.no, acpasion.net, manualslib.com, mylpg.eu (elles refusent la lecture automatique). Identifiez-vous simplement avec curl, jamais comme un navigateur (pas d'en-tête Chrome/Mozilla/Safari).

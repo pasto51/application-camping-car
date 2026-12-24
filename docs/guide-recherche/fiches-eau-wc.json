@@ -1,0 +1,1079 @@
+[
+ {
+  "id": "eau-trouver-france",
+  "theme": "eau",
+  "type": "vie",
+  "titre": "Où trouver de l'eau pour remplir mon réservoir en France ?",
+  "mots": [
+   "où faire le plein d'eau",
+   "point d'eau camping-car",
+   "eau gratuite van",
+   "remplir réservoir station-service",
+   "borne eau camping-car",
+   "aire de service eau",
+   "fontaine",
+   "cimetière eau",
+   "robinet public",
+   "eau en hiver borne coupée",
+   "abastecer agua",
+   "où remplir l'eau"
+  ],
+  "reponse": "Le plus simple est l'aire de services : une borne donne l'eau propre et une grille reçoit les eaux usées. Certaines sont gratuites, d'autres marchent avec des pièces, une carte ou un jeton. Sinon, demandez au camping, à une station-service ou à la mairie.",
+  "verifier": [
+   {
+    "quoi": "L'aire est-elle ouverte et comment paie-t-on ?",
+    "comment": "Regardez les derniers avis dans une application d'aires, et lisez le panneau de la borne.",
+    "si": "Jeton demandé : il s'achète souvent à l'office de tourisme ou chez un commerçant, donc aux heures d'ouverture."
+   },
+   {
+    "quoi": "L'eau est-elle potable ?",
+    "comment": "Cherchez l'écriteau sur le robinet.",
+    "si": "« Eau non potable » ou aucun écriteau : gardez cette eau pour la chasse d'eau et la vaisselle à rincer ensuite, pas pour boire."
+   },
+   {
+    "quoi": "Est-ce le bon robinet ?",
+    "comment": "Une borne a souvent deux robinets : un pour l'eau propre, un pour rincer la cassette.",
+    "si": "Le robinet près de la bouche des toilettes sert au rinçage : ne remplissez jamais avec."
+   },
+   {
+    "quoi": "Fait-il froid ?",
+    "comment": "De novembre à mars, appelez ou lisez les avis récents.",
+    "si": "Beaucoup de bornes sont coupées contre le gel, surtout en montagne : prévoyez un camping ouvert à l'année."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Aire de services",
+    "pour": "Le cas normal",
+    "plus": "Eau et vidange au même endroit",
+    "moins": "Parfois coupée l'hiver ou en panne",
+    "budget": "gratuit ou quelques euros",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Camping (passage pour les services)",
+    "pour": "Quand les bornes sont fermées",
+    "plus": "Eau contrôlée, vidange complète",
+    "moins": "À demander à l'accueil",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Station-service ou commerce, après avoir demandé",
+    "pour": "Dépannage de quelques dizaines de litres",
+    "plus": "Partout sur la route",
+    "moins": "L'accord du gérant est nécessaire",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Jerrican alimentaire de 10 l",
+    "pour": "Point d'eau où l'on ne peut pas approcher",
+    "plus": "Se porte d'une main, ne coûte presque rien",
+    "moins": "10 kg une fois plein",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Un couple tient en général 3 à 4 jours avec un réservoir de 100 à 130 l"
+  ],
+  "attention": "Ne vous servez pas au robinet d'un particulier, d'un chantier ou d'une borne à incendie.",
+  "astuce": "Faites le plein dès qu'il est facile, pas quand la jauge est au rouge.",
+  "voir": [
+   "eau-faire-le-plein",
+   "eau-robinet-borne-hygiene",
+   "eau-remplir-sans-tuyau",
+   "eau-tenir-longtemps",
+   "x_combine_borne",
+   "eau-remplir-hiver"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/tourisme/actus-des-aires/25622-comment-bien-utiliser-une-aire-de-services-pour-camping-car/",
+    "titre": "Comment bien utiliser une aire de services pour camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/camping/campingtoilette-funktionsweise/",
+    "titre": "Toilettes de camping : fonctionnement et vidange (ADAC)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/astuces-pour-economiser-eau-en-camping-car",
+    "titre": "Astuces pour économiser l'eau en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wandering-bird.com/?p=20473",
+    "titre": "L'hiver en camping-car : 30 points à connaître",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-trouver-etranger",
+  "theme": "eau",
+  "type": "vie",
+  "titre": "À l'étranger, où prendre de l'eau et puis-je la boire ?",
+  "mots": [
+   "eau potable Maroc camping-car",
+   "eau Tunisie",
+   "eau Espagne camping-car",
+   "eau du robinet à l'étranger",
+   "malade à cause de l'eau en voyage",
+   "tourista",
+   "eau de citerne camping",
+   "agua potable autocaravana",
+   "eau Turquie",
+   "eau Grèce"
+  ],
+  "reponse": "En Europe de l'Ouest et du Nord, l'eau du réseau se boit presque partout. Au Maroc et hors d'Europe, ne buvez que de l'eau en bouteille fermée, bouillie, ou filtrée puis désinfectée. Le contenu du réservoir sert alors à la douche et à la vaisselle.",
+  "verifier": [
+   {
+    "quoi": "D'où vient l'eau du camping ?",
+    "comment": "Demandez si elle vient du réseau, d'une citerne ou d'un puits.",
+    "si": "Citerne ou puits : traitez-la, et ne la buvez pas sans filtre et désinfection."
+   },
+   {
+    "quoi": "L'eau est-elle claire ?",
+    "comment": "Remplissez un verre et regardez à la lumière.",
+    "si": "Trouble : il faut d'abord la filtrer. Un désinfectant n'agit bien que dans une eau claire."
+   },
+   {
+    "quoi": "Que disent les autorités ?",
+    "comment": "Lisez la page Santé du pays sur le site France Diplomatie.",
+    "si": "Eau déconseillée : bouteilles fermées, y compris pour les dents et les glaçons."
+   }
+  ],
+  "etapes": [
+   "Avant le départ, partez réservoir propre et désinfecté.",
+   "Filtrez l'eau au remplissage avec un filtre à fixer sur le tuyau.",
+   "Ajoutez le désinfectant d'eau prévu pour réservoir, à la dose de l'étiquette.",
+   "Attendez : 30 minutes pour les bactéries et les virus, 2 heures pour les parasites ou si l'eau est froide.",
+   "Gardez des bouteilles fermées pour boire, cuisiner sans ébullition et se laver les dents."
+  ],
+  "solutions": [
+   {
+    "nom": "Eau en bouteille fermée",
+    "pour": "Boire hors d'Europe",
+    "plus": "Le plus sûr, trouvable partout",
+    "moins": "Poids et déchets",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Désinfectant d'eau pour réservoir",
+    "pour": "Eau claire mais douteuse",
+    "plus": "Traite tout le réservoir",
+    "moins": "N'enlève ni pesticides ni métaux, goût léger",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Filtre au remplissage",
+    "pour": "Eau avec sable ou dépôts",
+    "plus": "Protège aussi la pompe",
+    "moins": "Ne désinfecte pas à lui seul",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Filtre à fibres ou lampe UV sur le robinet",
+    "pour": "Longs voyages",
+    "plus": "Eau traitée au moment de la boire",
+    "moins": "Achat important",
+    "budget": "environ 300 à 600 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Ébullition : 5 minutes selon le Vidal",
+   "Désinfection chimique : 30 minutes (bactéries, virus) à 2 heures (parasites)"
+  ],
+  "attention": "Bébé, femme enceinte ou personne fragile : bouteille fermée uniquement. Les produits à l'iode sont déconseillés pendant la grossesse.",
+  "astuce": "",
+  "voir": [
+   "eau-boire-reservoir",
+   "eau-choisir-filtre",
+   "eau-uv",
+   "eau-remplir-sans-tuyau",
+   "p_eaupotable",
+   "eau-raccords-robinets"
+  ],
+  "sources": [
+   {
+    "url": "https://diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-sante",
+    "titre": "Maroc : santé, conseils aux voyageurs (France Diplomatie)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.vidal.fr/sante/voyage/pendant-voyage/desinfecter-eau.html",
+    "titre": "Désinfecter l'eau de boisson (Vidal)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.pharma-gdd.com/fr/micropur-forte-mf-1000f",
+    "titre": "Désinfectant d'eau de boisson : mode d'emploi",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camper.help/camping-in-marokko/",
+    "titre": "Camping au Maroc : eau et vidange",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-raccords-robinets",
+  "theme": "eau",
+  "type": "manque",
+  "titre": "Mon raccord de tuyau ne va pas sur le robinet de l'aire",
+  "mots": [
+   "raccord robinet étranger",
+   "embout tuyau d'eau camping-car",
+   "robinet sans filetage",
+   "adaptateur d'eau",
+   "le tuyau ne se visse pas",
+   "raccord 3/4",
+   "raccord 1/2 pouce",
+   "robinet lisse",
+   "raccord universel",
+   "tap adapter"
+  ],
+  "reponse": "Emportez une petite boîte avec trois embouts à visser (1/2, 3/4 et 1 pouce) et un embout en caoutchouc à serrer pour les robinets lisses. Avec cela, vous branchez presque tous les robinets d'Europe.",
+  "verifier": [
+   {
+    "quoi": "Le robinet a-t-il un filetage ?",
+    "comment": "Regardez le bout du robinet : des spirales ou un tube lisse.",
+    "si": "Spirales : embout à visser. Lisse : embout caoutchouc avec collier à serrer."
+   },
+   {
+    "quoi": "Quelle taille ?",
+    "comment": "Mesurez le filetage : environ 21 mm pour du 1/2 pouce, 26 mm pour du 3/4, 33 mm pour du 1 pouce.",
+    "si": "Le 3/4 est le plus courant sur les robinets de jardin."
+   },
+   {
+    "quoi": "Le joint est-il là ?",
+    "comment": "Regardez la rondelle de caoutchouc au fond de l'embout.",
+    "si": "Joint absent ou écrasé : ça fuit même bien vissé. Remplacez la rondelle."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Adaptateur à double filetage 3/4 et 1/2",
+    "pour": "La plupart des robinets filetés",
+    "plus": "Petit et pas cher",
+    "moins": "Ne va pas sur un robinet lisse",
+    "budget": "environ 2 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Embout universel à serrer",
+    "pour": "Robinet lisse",
+    "plus": "Va presque partout",
+    "moins": "Peut sauter si la pression est forte",
+    "budget": "environ 3 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Kit complet de raccords",
+    "pour": "Voyage à l'étranger",
+    "plus": "Tout est dans la même boîte",
+    "moins": "",
+    "budget": "environ 12 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Adaptateur double filetage : 2,20 €. Embout universel : 2,90 €. Kit complet : 12 € (prix relevés en décembre 2026)"
+  ],
+  "attention": "",
+  "astuce": "Gardez cette boîte avec le tuyau d'eau propre, jamais avec celui des toilettes.",
+  "voir": [
+   "eau-faire-le-plein",
+   "eau-tuyau-gout",
+   "eau-remplir-sans-tuyau",
+   "eau-robinet-borne-hygiene"
+  ],
+  "sources": [
+   {
+    "url": "https://www.mon-camping-car.com/adaptateur-de-robinet-panama-double-filetage-3-4-1-2-haba.html",
+    "titre": "Adaptateur de robinet double filetage",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/adaptateur-universel-pour-robinet-a-eau.html",
+    "titre": "Adaptateur universel pour robinet",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/kit-complet-de-raccords-d-eau-et-d-arrosage-haba.html",
+    "titre": "Kit complet de raccords d'eau",
+    "langue": "fr"
+   },
+   {
+    "url": "https://motorhomefun.co.uk/forum/threads/european-water-tap-fittings.275866",
+    "titre": "European water tap fittings (forum)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.scottishtourer.co.uk/blog/2013/07/23/motorhome-service-areas-in-europe",
+    "titre": "Les aires de services en Europe",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "eau-faire-le-plein",
+  "theme": "eau",
+  "type": "savoir-faire",
+  "titre": "Comment faire le plein d'eau proprement sur une aire ?",
+  "mots": [
+   "comment remplir le réservoir d'eau",
+   "plein d'eau camping-car",
+   "première fois borne",
+   "aire de service comment ça marche",
+   "ordre vidange plein",
+   "remplir eau propre",
+   "debutant camping-car eau",
+   "faire les services"
+  ],
+  "reponse": "Videz d'abord les eaux grises, puis la cassette, et finissez par l'eau propre avec les mains lavées. Utilisez votre propre tuyau, laissez couler avant de brancher, et arrêtez quand l'eau ressort par le trop-plein.",
+  "verifier": [
+   {
+    "quoi": "Quel robinet ?",
+    "comment": "Lisez les étiquettes de la borne.",
+    "si": "« Rinçage cassette » ou robinet au-dessus de la bouche des toilettes : jamais pour l'eau propre."
+   },
+   {
+    "quoi": "Quelle trappe ?",
+    "comment": "Lisez le bouchon : une goutte ou un robinet pour l'eau, une pompe pour le carburant.",
+    "si": "En cas de doute, ne versez rien : une erreur de carburant ou d'eau coûte cher."
+   },
+   {
+    "quoi": "Le réservoir est-il plein ?",
+    "comment": "Regardez sous le véhicule et la jauge du tableau.",
+    "si": "L'eau coule dessous à la fin du remplissage : c'est le trop-plein, fermez le robinet."
+   }
+  ],
+  "etapes": [
+   "Placez-vous, vidangez les eaux grises au-dessus de la grille.",
+   "Videz et rincez la cassette, puis lavez-vous les mains.",
+   "Nettoyez le bout du robinet avec une lingette désinfectante, puis laissez couler l'eau jusqu'à ce qu'elle soit fraîche.",
+   "Branchez votre tuyau alimentaire et rincez-le quelques secondes.",
+   "Remplissez sans enfoncer le bout du tuyau dans l'eau du réservoir.",
+   "Fermez le bouchon à clé, videz le tuyau et bouchez ses deux bouts."
+  ],
+  "solutions": [
+   {
+    "nom": "Tuyau alimentaire de 10 à 15 m",
+    "pour": "Tous",
+    "plus": "Eau sans goût, votre propre hygiène",
+    "moins": "À vider après usage",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Bouchon de remplissage avec raccord",
+    "pour": "Remplir sans tenir le tuyau",
+    "plus": "Mains libres, bout du tuyau hors du réservoir",
+    "moins": "À choisir selon la taille de votre trappe",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Lingettes désinfectantes",
+    "pour": "Nettoyer le robinet",
+    "plus": "Quelques secondes",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "100 litres d'eau pèsent 100 kg",
+   "Vider 100 l d'eaux grises prend environ 10 minutes"
+  ],
+  "attention": "Ne partez pas réservoir plein si vous êtes près de la limite de poids.",
+  "astuce": "Libérez la borne dès que vous avez fini : on remplit et on vide, on ne déjeune pas dessus.",
+  "voir": [
+   "eau-robinet-borne-hygiene",
+   "eau-vider-grises",
+   "wc-vider-cassette",
+   "eau-poids",
+   "p_remplissage",
+   "p_carburant",
+   "p_gasoileau"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/tourisme/actus-des-aires/25622-comment-bien-utiliser-une-aire-de-services-pour-camping-car/",
+    "titre": "Comment bien utiliser une aire de services pour camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.motorhomefun.co.uk/fresh-water-in-your-motorhome-the-basics/",
+    "titre": "L'eau propre en camping-car : les bases",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/preparatifs/eau-potable-dans-les-caravanes-et-les-camping-cars.php",
+    "titre": "L'eau potable dans les caravanes et camping-cars (TCS)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://blog.ypocamp.fr/vidange-eaux-usees",
+    "titre": "Vidange des eaux usées en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/economiser-du-poids-camping-car.php",
+    "titre": "Charger son camping-car et minimiser le poids (TCS)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-remplir-sans-tuyau",
+  "theme": "eau",
+  "type": "savoir-faire",
+  "titre": "Comment remplir mon réservoir sans tuyau, ou avec un robinet à bouton-poussoir ?",
+  "mots": [
+   "fontaine bouton poussoir",
+   "remplir avec jerrican",
+   "arrosoir camping-car",
+   "pas de pression au robinet",
+   "le réservoir met des heures à se remplir",
+   "pompe pour remplir l'eau",
+   "entonnoir réservoir",
+   "robinet trop loin",
+   "remplir avec des bouteilles",
+   "watering can motorhome"
+  ],
+  "reponse": "Un arrosoir propre ou un jerrican de 10 litres suffit : dix voyages font 100 litres. Pour ne pas porter ni verser en hauteur, une petite pompe immergée 12 V vide un jerrican de 20 litres en moins de deux minutes.",
+  "verifier": [
+   {
+    "quoi": "Le robinet a-t-il peu de débit ?",
+    "comment": "Remplissez une bouteille de 1,5 l et comptez les secondes.",
+    "si": "Plus de 20 secondes : un plein de 100 l prendra plus de 20 minutes. Remplissez un jerrican pendant que vous faites autre chose."
+   },
+   {
+    "quoi": "L'eau revient-elle par la trappe ?",
+    "comment": "Versez plus doucement.",
+    "si": "Si elle ressort toujours, la mise à l'air du réservoir est peut-être bouchée : voir la fiche liée."
+   }
+  ],
+  "etapes": [
+   "Prenez un jerrican neuf, réservé à l'eau propre.",
+   "Posez-le près de la trappe et plongez la pompe dedans.",
+   "Mettez le tuyau de la pompe dans la trappe, sans le laisser toucher l'eau du réservoir.",
+   "Branchez la pompe sur la prise 12 V et arrêtez-la dès que le jerrican est vide.",
+   "Rincez et faites sécher la pompe et le tuyau."
+  ],
+  "solutions": [
+   {
+    "nom": "Arrosoir ou jerrican à bec",
+    "pour": "Dépannage, van",
+    "plus": "Aucune installation",
+    "moins": "10 kg à lever à chaque fois",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Pompe immergée 12 V avec tuyau alimentaire",
+    "pour": "Pleins réguliers au jerrican, mal de dos",
+    "plus": "Ne porte plus rien en hauteur",
+    "moins": "Demande une prise 12 V près de la trappe",
+    "budget": "environ 11 à 25 € la pompe",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Jerrican de 10 l plutôt que 20 l",
+    "pour": "Tout le monde",
+    "plus": "Se porte d'une main",
+    "moins": "Deux fois plus de voyages",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Une pompe immergée courante donne 10 à 14 litres par minute"
+  ],
+  "attention": "N'utilisez jamais une pompe ou un bidon qui a servi au carburant, même rincé.",
+  "astuce": "",
+  "voir": [
+   "eau-trouver-france",
+   "eau-reservoir-appoint",
+   "p_remplissage",
+   "eau-poids",
+   "nowater"
+  ],
+  "sources": [
+   {
+    "url": "https://www.h2r-equipements.com/groupes-d-eau-et-pompe-camping-car/22341-reich-pompe-immergee-easy-14l.html",
+    "titre": "Pompe immergée 14 l/min pour jerrican ou réservoir",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/pompe-immergee-camping-car-et-van/547-comet-pompe-immergee-elegant.html",
+    "titre": "Pompe immergée 10 l/min",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/eau-van-reservoir-pompe-filtration/",
+    "titre": "Eau en van : réservoir, pompe, filtration",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.motorhomefun.co.uk/fresh-water-in-your-motorhome-the-basics/",
+    "titre": "L'eau propre en camping-car : les bases",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "eau-tuyau-gout",
+  "theme": "eau",
+  "type": "manque",
+  "titre": "L'eau a un goût de plastique ou de caoutchouc : quel tuyau acheter ?",
+  "mots": [
+   "goût de plastique dans l'eau",
+   "goût de caoutchouc",
+   "tuyau alimentaire",
+   "tuyau de jardin eau potable",
+   "tuyau bleu plat",
+   "quel tuyau pour l'eau potable",
+   "tuyau camping-car",
+   "food grade hose"
+  ],
+  "reponse": "Prenez un tuyau marqué « alimentaire » ou « eau potable ». Un tuyau d'arrosage ordinaire peut donner un goût de caoutchouc qui reste des mois dans le réservoir.",
+  "verifier": [
+   {
+    "quoi": "D'où vient le goût ?",
+    "comment": "Goûtez l'eau à la source, puis à la sortie de votre tuyau, puis au robinet de l'évier.",
+    "si": "Goût dès le tuyau : c'est lui. Goût seulement à l'évier : c'est le réservoir ou les conduites."
+   },
+   {
+    "quoi": "Le tuyau est-il alimentaire ?",
+    "comment": "Cherchez un symbole verre et fourchette ou la mention « eau potable ».",
+    "si": "Rien d'écrit : gardez-le pour laver le véhicule."
+   }
+  ],
+  "etapes": [
+   "Remplacez le tuyau.",
+   "Videz le réservoir.",
+   "Nettoyez-le avec un produit pour réservoir d'eau, à la dose de l'étiquette.",
+   "Rincez deux fois en ouvrant tous les robinets."
+  ],
+  "solutions": [
+   {
+    "nom": "Tuyau alimentaire plat",
+    "pour": "Peu de place",
+    "plus": "Se range dans une boîte",
+    "moins": "Remplit plus lentement et se vide mal",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Tuyau alimentaire rond",
+    "pour": "Pleins fréquents",
+    "plus": "Débit rapide",
+    "moins": "Plus encombrant",
+    "budget": "environ 10 € les 5 m",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Filtre à charbon",
+    "pour": "Goût qui vient de l'eau elle-même",
+    "plus": "Enlève le chlore et les goûts",
+    "moins": "Ne désinfecte pas",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "Achetez deux tuyaux de couleurs différentes : un pour l'eau propre, un pour rincer.",
+  "voir": [
+   "taste",
+   "eau-desinfecter-reservoir",
+   "eau-tuyau-soleil",
+   "eau-choisir-filtre"
+  ],
+  "sources": [
+   {
+    "url": "https://www.motorhomefun.co.uk/fresh-water-in-your-motorhome-the-basics/",
+    "titre": "L'eau propre en camping-car : les bases",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/circuit-d-eau/tuyaux-d-eau-et-colliers/tuyau-d-eau-potable-5m-souple-non-arme-10-14-mm-11283.html",
+    "titre": "Tuyau souple pour eau potable 5 m",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/eau-van-reservoir-pompe-filtration/",
+    "titre": "Eau en van : réservoir, pompe, filtration",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-tuyau-soleil",
+  "theme": "eau",
+  "type": "savoir-faire",
+  "titre": "Mon tuyau d'eau est resté au soleil : est-ce dangereux ?",
+  "mots": [
+   "tuyau au soleil",
+   "eau chaude dans le tuyau",
+   "légionelle tuyau",
+   "bactéries tuyau d'eau",
+   "ranger le tuyau d'eau",
+   "eau stagnante tuyau"
+  ],
+  "reponse": "Oui, si vous remplissez sans rincer : l'eau tiède qui dort dans un tuyau est un nid à microbes, dont la légionelle. Laissez couler jusqu'à ce que l'eau soit fraîche, sans respirer les gouttelettes, puis remplissez.",
+  "verifier": [
+   {
+    "quoi": "L'eau qui sort est-elle tiède ?",
+    "comment": "Laissez couler par terre, tuyau posé au sol.",
+    "si": "Quand elle devient fraîche, l'eau dormante est partie : vous pouvez brancher."
+   },
+   {
+    "quoi": "Le tuyau est-il visqueux ou verdâtre dedans ?",
+    "comment": "Regardez l'intérieur à la lampe.",
+    "si": "Dépôt : nettoyez-le avec le produit du réservoir, ou changez-le."
+   }
+  ],
+  "etapes": [
+   "Après chaque plein, videz le tuyau en le levant d'un bout à l'autre.",
+   "Fermez les deux bouts avec des bouchons propres.",
+   "Rangez-le à l'ombre, loin du matériel des toilettes.",
+   "Avant le plein suivant, rincez-le quelques secondes."
+  ],
+  "solutions": [
+   {
+    "nom": "Enrouleur ou sac fermé",
+    "pour": "Garder le tuyau propre et à l'ombre",
+    "plus": "Rangement net",
+    "moins": "À vider avant",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Votre propre tuyau plutôt que celui de la borne",
+    "pour": "Toujours",
+    "plus": "Vous savez à quoi il a servi",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Les légionelles se multiplient surtout entre 25 et 40 °C"
+  ],
+  "attention": "La légionelle se respire (douche, brouillard d'eau) : elle ne s'attrape pas en buvant.",
+  "astuce": "",
+  "voir": [
+   "eau-legionelle",
+   "eau-tuyau-gout",
+   "eau-faire-le-plein"
+  ],
+  "sources": [
+   {
+    "url": "https://www.motorhomefun.co.uk/fresh-water-in-your-motorhome-the-basics/",
+    "titre": "L'eau propre en camping-car : les bases",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/so-bleibt-wasser-laenger-frisch-im-tank-des-wohnmobils-erfrischung-ohne-risiko/",
+    "titre": "Garder l'eau fraîche plus longtemps dans le réservoir (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.hauts-de-france.ars.sante.fr/legionelles-prevenir-les-risques-lies-leau-chaude-votre-domicile-0",
+    "titre": "Légionelles : prévenir les risques liés à l'eau chaude (ARS Hauts-de-France)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/preparatifs/eau-potable-dans-les-caravanes-et-les-camping-cars.php",
+    "titre": "L'eau potable dans les caravanes et camping-cars (TCS)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-robinet-borne-hygiene",
+  "theme": "eau",
+  "type": "savoir-faire",
+  "titre": "Quelqu'un a rincé sa cassette au robinet d'eau potable : est-ce que je risque quelque chose ?",
+  "mots": [
+   "hygiène robinet aire de service",
+   "robinet sale",
+   "désinfecter le robinet avant de remplir",
+   "tuyau d'eau sale borne camping-car",
+   "contaminer son réservoir d'eau",
+   "eau potable à la borne",
+   "tuyau à côté des toilettes",
+   "rinçage cassette robinet"
+  ],
+  "reponse": "Oui, un robinet souillé peut transmettre une gastro. N'utilisez jamais le tuyau laissé sur la borne, désinfectez le bout du robinet et laissez couler avant de brancher votre propre tuyau.",
+  "verifier": [
+   {
+    "quoi": "Le tuyau est-il attaché à la borne ?",
+    "comment": "Regardez s'il pend près de la bouche des toilettes.",
+    "si": "Il sert au rinçage : ne le mettez pas dans votre réservoir."
+   },
+   {
+    "quoi": "Le bout du robinet touche-t-il quelque chose ?",
+    "comment": "Cherchez des traces, un embout sale ou bas.",
+    "si": "Nettoyez avec une lingette désinfectante, attendez une minute, puis laissez couler."
+   },
+   {
+    "quoi": "Avez-vous déjà rempli ?",
+    "comment": "Si vous avez utilisé le mauvais tuyau, ne buvez plus cette eau.",
+    "si": "Videz le réservoir et désinfectez-le avec un produit pour réservoir d'eau."
+   }
+  ],
+  "etapes": [
+   "Lingette désinfectante sur le robinet.",
+   "Laissez couler 20 à 30 secondes.",
+   "Branchez votre tuyau.",
+   "Lavez-vous les mains avant et après."
+  ],
+  "solutions": [
+   {
+    "nom": "Lingettes désinfectantes",
+    "pour": "Avant chaque plein",
+    "plus": "Rapide",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Désinfectant d'eau pour réservoir",
+    "pour": "Doute sur le plein",
+    "plus": "Agit en 30 minutes sur bactéries et virus",
+    "moins": "À la dose exacte de l'étiquette",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Tuyau de rinçage à part, d'une autre couleur",
+    "pour": "Rincer votre cassette",
+    "plus": "Aucun mélange possible",
+    "moins": "Un tuyau de plus",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Diarrhée ou fièvre après avoir bu : buvez beaucoup par petites quantités et appelez un médecin si cela dure ou touche un enfant ou une personne âgée.",
+  "astuce": "À votre tour, ne mettez jamais le bec d'un robinet d'eau potable dans la cassette.",
+  "voir": [
+   "eau-faire-le-plein",
+   "eau-desinfecter-reservoir",
+   "wc-hygiene-vidange",
+   "eau-boire-reservoir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.adac.de/reise-freizeit/camping/campingtoilette-funktionsweise/",
+    "titre": "Toilettes de camping : fonctionnement et vidange (ADAC)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.scottishtourer.co.uk/blog/2013/07/23/motorhome-service-areas-in-europe",
+    "titre": "Les aires de services en Europe",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.motorhomefun.co.uk/fresh-water-in-your-motorhome-the-basics/",
+    "titre": "L'eau propre en camping-car : les bases",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.pharma-gdd.com/fr/micropur-forte-mf-1000f",
+    "titre": "Désinfectant d'eau de boisson : mode d'emploi",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-combien-par-jour",
+  "theme": "eau",
+  "type": "vie",
+  "titre": "Combien d'eau faut-il par jour et par personne ?",
+  "mots": [
+   "consommation eau camping-car",
+   "combien de litres par jour",
+   "autonomie eau",
+   "mon eau ne tient que 2 jours",
+   "quelle taille de réservoir d'eau",
+   "Wasserverbrauch",
+   "quanti litri al giorno",
+   "combien de jours avec un plein",
+   "réservoir 100 litres combien de jours"
+  ],
+  "reponse": "Comptez 10 litres par personne et par jour sans douche à bord, et 20 à 25 litres avec une douche courte chaque jour. À deux, un réservoir de 100 litres dure donc 4 à 5 jours sans douche, et 2 jours avec.",
+  "verifier": [
+   {
+    "quoi": "Combien utilisez-vous vraiment ?",
+    "comment": "Partez réservoir plein et notez combien de jours il dure.",
+    "si": "Divisez les litres du réservoir par les jours et par les personnes : c'est votre vrai chiffre."
+   },
+   {
+    "quoi": "Quelle est la taille du réservoir ?",
+    "comment": "Regardez la notice ou la plaque du réservoir.",
+    "si": "Retirez 10 % : la pompe ne vide jamais le fond."
+   },
+   {
+    "quoi": "Quel usage prend le plus ?",
+    "comment": "Mettez un seau dans la douche et comptez les litres.",
+    "si": "La douche est presque toujours en tête : c'est elle qu'il faut réduire en premier."
+   }
+  ],
+  "etapes": [
+   "Calcul : personnes × litres par jour × jours, plus 10 % de réserve.",
+   "Exemple : 2 personnes × 10 l × 3 jours = 60 l, plus la réserve = 66 l."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Très économe : 6 à 8 l par personne et par jour. Normal sans douche : 10 à 15 l. Avec douche courte : 20 à 25 l",
+   "Une douche chaque jour ajoute 10 à 15 l par personne",
+   "À la maison, un Français utilise environ 150 l par jour"
+  ],
+  "attention": "Ces litres comptent l'eau de cuisine et de toilette. Gardez toujours quelques bouteilles d'eau à boire à part.",
+  "astuce": "",
+  "voir": [
+   "eau-tenir-longtemps",
+   "eau-douche-litres",
+   "eau-poids",
+   "eau-reservoir-appoint",
+   "p_eau"
+  ],
+  "sources": [
+   {
+    "url": "https://syskb.com/eau-van-reservoir-pompe-filtration/",
+    "titre": "Eau en van : réservoir, pompe, filtration",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/astuces-pour-economiser-eau-en-camping-car",
+    "titre": "Astuces pour économiser l'eau en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://roadsurfer.com/fr/blog/guide-pour-la-vidange-de-ton-camping-car/",
+    "titre": "Comment vidanger les réservoirs d'un camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-tenir-longtemps",
+  "theme": "eau",
+  "type": "manque",
+  "titre": "Comment tenir plus longtemps avec mon eau ?",
+  "mots": [
+   "économiser l'eau",
+   "je tombe à court d'eau trop vite",
+   "autonomie en eau bivouac",
+   "tenir une semaine sans remplir",
+   "plus d'eau au bout de 2 jours",
+   "pommeau économique",
+   "sauver de l'eau",
+   "rester sauvage longtemps"
+  ],
+  "reponse": "Commencez par la douche et la vaisselle : ce sont elles qui vident le réservoir. Avec un pommeau à bouton stop et une bassine, beaucoup de couples doublent leur autonomie sans rien installer.",
+  "verifier": [
+   {
+    "quoi": "Une fuite vide-t-elle le réservoir ?",
+    "comment": "Notez le niveau le soir, pompe coupée, et regardez le matin.",
+    "si": "Le niveau baisse sans usage : cherchez la fuite avant de faire des économies."
+   },
+   {
+    "quoi": "La pompe se relance-t-elle seule ?",
+    "comment": "Robinets fermés, écoutez dix minutes.",
+    "si": "Elle se relance : il y a une petite fuite."
+   },
+   {
+    "quoi": "Quel est le débit de la douche ?",
+    "comment": "Remplissez un seau pendant une minute et mesurez.",
+    "si": "Plus de 6 litres : un pommeau économique change tout."
+   }
+  ],
+  "etapes": [
+   "Coupez l'eau pendant que vous vous lavez.",
+   "Essuyez les assiettes avec du papier avant de les laver, puis lavez en bassine.",
+   "Utilisez les toilettes publiques, celles des cafés et des campings quand vous y passez.",
+   "Appuyez moins longtemps sur la chasse d'eau.",
+   "Récupérez l'eau froide qui coule avant la chaude pour la bouilloire ou la vaisselle."
+  ],
+  "solutions": [
+   {
+    "nom": "Pommeau de douche économique avec bouton stop",
+    "pour": "Tous",
+    "plus": "Jusqu'à 75 % d'eau en moins à la douche",
+    "moins": "Vérifiez qu'il va avec votre pression faible",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Jerrican de 10 l en réserve",
+    "pour": "Finir un séjour",
+    "plus": "Presque gratuit, eau à boire séparée",
+    "moins": "10 kg de plus",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Toilettes à séparation",
+    "pour": "Longs séjours sans service",
+    "plus": "Plus d'eau de chasse du tout",
+    "moins": "Vidage à organiser",
+    "budget": "dès 95 € en portable, 500 à 1 500 € en fixe",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Deuxième réservoir",
+    "pour": "Famille, longs bivouacs",
+    "plus": "Autonomie doublée",
+    "moins": "Poids et place, pose à faire vérifier",
+    "budget": "environ 57 à 125 € le réservoir",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Une douche peut tenir en 8 litres",
+   "Chasse d'eau d'une cassette : 1 à 2 l par passage"
+  ],
+  "attention": "",
+  "astuce": "Un petit panneau « 1 minute » dans la douche marche mieux que tous les discours avec des enfants.",
+  "voir": [
+   "eau-combien-par-jour",
+   "eau-douche-litres",
+   "eau-vaisselle",
+   "eau-froide-perdue",
+   "eau-reservoir-appoint",
+   "p_fuite",
+   "wc-seches-choisir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/astuces-pour-economiser-eau-en-camping-car",
+    "titre": "Astuces pour économiser l'eau en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/eau-van-reservoir-pompe-filtration/",
+    "titre": "Eau en van : réservoir, pompe, filtration",
+    "langue": "fr"
+   },
+   {
+    "url": "https://openvan.camp/fr/news/lifestyle/camper-toilet-guide-types-technologies-costs",
+    "titre": "Toilettes de camping-car : types, technologies, coûts",
+    "langue": "fr"
+   },
+   {
+    "url": "https://mon-camping-car.com/reservoir-d-eau-souple-utility-water-tank-55-l-nylon-pvc-osculati.html",
+    "titre": "Réservoir d'eau souple 55 l",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-vaisselle",
+  "theme": "eau",
+  "type": "vie",
+  "titre": "Comment faire la vaisselle avec très peu d'eau ?",
+  "mots": [
+   "vaisselle camping-car",
+   "laver la vaisselle sans eau",
+   "bassine vaisselle",
+   "éviter de vider le réservoir avec la vaisselle",
+   "vaisselle en bivouac",
+   "économiser l'eau vaisselle"
+  ],
+  "reponse": "Essuyez d'abord, lavez ensuite dans une bassine, rincez à la fin. Vous dépensez quelques litres au lieu d'un filet d'eau continu, et moins de graisse part dans les eaux grises.",
+  "verifier": [
+   {
+    "quoi": "Où part l'eau ?",
+    "comment": "Mettez une bassine dans l'évier et comptez ce que vous versez.",
+    "si": "Si la bassine déborde, c'est le rinçage au robinet qui coûte le plus."
+   }
+  ],
+  "etapes": [
+   "Essuyez assiettes et poêles avec du papier, jetez-le à la poubelle.",
+   "Mettez un fond d'eau chaude et une goutte de liquide vaisselle dans une bassine.",
+   "Lavez les verres d'abord, les plats gras en dernier.",
+   "Rincez dans une deuxième bassine, pas sous le robinet.",
+   "Versez le reste dans l'évier ou au point de vidange, jamais par terre."
+  ],
+  "solutions": [
+   {
+    "nom": "Bassine pliante",
+    "pour": "Tous",
+    "plus": "Très peu d'eau, sert aussi au linge",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Bac lavable du camping",
+    "pour": "En camping",
+    "plus": "Zéro eau du réservoir",
+    "moins": "Il faut s'y rendre",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Crépine fine dans l'évier",
+    "pour": "Garder les miettes hors du réservoir",
+    "plus": "Moins d'odeurs, moins de bouchons",
+    "moins": "À vider chaque jour",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "N'utilisez pas de rivière ni de lac : même un produit biodégradable pollue l'eau.",
+  "astuce": "L'eau froide qui coule avant l'eau chaude fait une très bonne première eau de rinçage.",
+  "voir": [
+   "eau-pates-graisse",
+   "eau-tenir-longtemps",
+   "eau-odeur-grises",
+   "eau-hiver-sans-eau"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/astuces-pour-economiser-eau-en-camping-car",
+    "titre": "Astuces pour économiser l'eau en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/nudelwasser-im-wohnmobil-abfluss-fatale-folgen-fuer-ihren-abwassertank/",
+    "titre": "L'eau des pâtes dans l'évier du camping-car (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://pfadi.swiss/fr/publications-telechargements/downloads/detail/780/aide-memoire-sur-le-savon-pendant-le-camp-camp-equitable",
+    "titre": "Aide-mémoire sur le savon pendant le camp (Scouts suisses)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ }
+]
