@@ -18,3 +18,11 @@
 - Extincteur : pas obligatoire en France pour un camping-car privé, quel que soit le poids (Camping-Car Magazine, FFCC) ; conseillé, et obligatoire dans plusieurs pays.
 - Voiture tractée roues au sol avec un cadre : interdit en France hors dépannage (réponses ministérielles de 2014, 2016 et 2018, FFCC). Remorque porte-voiture seulement.
 - Tableaux CBE PC180 : codes repris de la notice officielle de CBE. L'affirmation « la batterie ne charge que si le tableau est allumé » n'est PAS confirmée par CBE (régulateur solaire relié directement à la batterie) : ne pas la publier.
+
+## Dernier contrôle (24 décembre 2026, 20 h 39 à 20 h 45 UTC)
+
+- **Chiffres des fiches** : 767 fiches contiennent des chiffres et une source. Chaque nombre a été recherché automatiquement dans les pages citées : 693 fiches ont tous leurs nombres dans les sources. Les 74 autres ont été relues : calculs (Wh, Ah, poids), écritures différentes (« 0,5 tonne » pour 500 kg), prix du jour ou moyennes de température de la NASA. Aucune erreur trouvée.
+- **Codes d'erreur** : 6 codes tirés au hasard et comparés aux notices (Autoterm 08, Truma W303H, Dometic E02, Clesana E34, Renogy E6, Victron SL10) : tous conformes.
+- **Lois récentes** revérifiées : zones à faibles émissions, permis 4,25 t, décret espagnol 518/2026, vignettes Autriche et Suisse 2027, dates de la présidentielle, aides et longs séjours à l'étranger.
+- **Questions rares** : 200 questions de plus passées au crible, 13 fiches ajoutées (électrique, pénurie, chasse, auto-stop, vitres, naturisme, aides et longs voyages, phares, vidéoprojecteur, vomissures, moustiquaire…).
+- **Sites écartés** en plus : selectra.info, lepropane.com, fournisseurs-gaz.com, largus.fr, dunkerque.ufcquechoisir.fr, sitesecurite.com (ils refusent les robots).
