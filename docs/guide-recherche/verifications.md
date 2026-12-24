@@ -15,3 +15,5 @@
 - Homologation d'un fourgon : dépôt en ligne (Octave2) confirmé par le ministère depuis le 20/07/2026 : https://www.ecologie.gouv.fr/politiques-publiques/deroulement-dune-reception-unitaire-vehicule ; le nombre exact de pièces dépend de la région (fiche nuancée).
 - Moteur allumé en stationnement : 135 €, confirmé (arrêté du 12/11/1963, article R318-1, presse sur la décision de 2022).
 - Voiture au chaud : 24 °C dehors, 40 °C dedans en 30 minutes, confirmé (canton de Fribourg) ; l'ombre et la vitre entrouverte ne suffisent pas.
+- Extincteur : pas obligatoire en France pour un camping-car privé, quel que soit le poids (Camping-Car Magazine, FFCC) ; conseillé, et obligatoire dans plusieurs pays.
+- Voiture tractée roues au sol avec un cadre : interdit en France hors dépannage (réponses ministérielles de 2014, 2016 et 2018, FFCC). Remorque porte-voiture seulement.
