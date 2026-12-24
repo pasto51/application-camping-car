@@ -1,0 +1,5640 @@
+[
+ {
+  "id": "infiltration-reperer",
+  "theme": "cellule",
+  "type": "savoir-faire",
+  "titre": "Comment repérer une infiltration d'eau avant qu'elle fasse des dégâts ?",
+  "mots": [
+   "infiltration",
+   "fuite d'eau",
+   "entrée d'eau",
+   "humidité dans les murs",
+   "paroi molle",
+   "auréole au plafond",
+   "tache d'humidité",
+   "ça sent le moisi",
+   "odeur de renfermé",
+   "papier peint qui cloque",
+   "paroi qui gondole",
+   "camping-car qui prend l'eau",
+   "flotte",
+   "étanchéité",
+   "mur mou"
+  ],
+  "reponse": "Sentez, regardez, appuyez : une odeur de moisi, une auréole ou une paroi molle sont les premiers signes. Faites ce tour deux fois par an, au printemps et après un choc ou une grosse tempête.",
+  "verifier": [
+   {
+    "quoi": "L'odeur",
+    "comment": "Ouvrez le camping-car fermé depuis plusieurs jours, avant d'aérer, puis mettez le nez dans chaque placard.",
+    "si": "Odeur de moisi à un endroit précis : cherchez l'eau à cet endroit."
+   },
+   {
+    "quoi": "Les auréoles et les cloques",
+    "comment": "Avec une lampe rasante, regardez le tour des baies et des lanterneaux, les angles du plafond, le fond des placards hauts, sous les matelas et derrière les coussins.",
+    "si": "Tache jaune ou noire, revêtement qui cloque, vis rouillée : de l'eau est passée."
+   },
+   {
+    "quoi": "La fermeté",
+    "comment": "Appuyez avec le pouce tous les 20 cm autour des ouvertures, en bas des parois et sur le sol, près de l'entrée et de la douche.",
+    "si": "Ferme et sec : bon signe. Mou, ou qui fait un bruit de carton : faites mesurer l'humidité."
+   },
+   {
+    "quoi": "Le toit et les profilés",
+    "comment": "Depuis une échelle stable, regardez les joints des lanterneaux, antennes, panneaux, feux de gabarit et baguettes d'angle.",
+    "si": "Joint fendu, décollé ou qui a noirci : à refaire vite."
+   },
+   {
+    "quoi": "La condensation ou la fuite ?",
+    "comment": "Essuyez, puis notez la météo.",
+    "si": "L'eau revient les nuits froides, par beau temps : plutôt condensation. Elle revient après la pluie : infiltration."
+   }
+  ],
+  "etapes": [
+   "Prenez une photo datée de chaque tache et entourez-la au crayon.",
+   "Regardez de nouveau après la prochaine grosse pluie.",
+   "Si elle s'agrandit : faites contrôler sans attendre la saison."
+  ],
+  "solutions": [
+   {
+    "nom": "Tour de contrôle maison",
+    "pour": "Tout le monde",
+    "plus": "Gratuit, 30 minutes",
+    "moins": "Ne voit pas l'eau cachée dans la paroi",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Humidimètre",
+    "pour": "Véhicule hors garantie, plus de 5 ans",
+    "plus": "Permet de comparer d'une année à l'autre",
+    "moins": "À utiliser avec méthode",
+    "budget": "15 à 60 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Contrôle d'étanchéité professionnel",
+    "pour": "Doute, achat, garantie en cours",
+    "plus": "20 à 30 points mesurés, rapport écrit",
+    "moins": "Rendez-vous à prendre tôt",
+    "budget": "70 à 200 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Un camping-car a des centaines de points d'entrée possibles : vis, joints, fenêtres, accessoires posés",
+   "À refaire après un choc, une tempête, avant un achat et au printemps"
+  ],
+  "attention": "Une paroi en bois ou en polystyrène qui boit l'eau pourrit de l'intérieur : quand on voit la tache, les dégâts sont souvent plus grands derrière.",
+  "astuce": "Faites ce tour un jour de pluie : l'eau montre elle-même le chemin.",
+  "voir": [
+   "h_eau",
+   "humid",
+   "testeur-humidite",
+   "controle-etancheite-annuel",
+   "infiltration-que-faire"
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecoflow.com/fr/blog/test-etancheite-camping-car",
+    "titre": "EcoFlow — Test d'étanchéité d'un camping-car : prix, méthode, seuils",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/controle-dhumidite-camping-car",
+    "titre": "Wikicampers — Le contrôle d'humidité",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.practicalmotorhome.com/?p=346266",
+    "titre": "Practical Motorhome — Humidité : prévenir et contrôler",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "testeur-humidite",
+  "theme": "cellule",
+  "type": "savoir-faire",
+  "titre": "Comment utiliser un testeur d'humidité et lire les chiffres ?",
+  "mots": [
+   "humidimètre",
+   "testeur d'humidité",
+   "hygromètre de paroi",
+   "appareil pour mesurer l'humidité",
+   "taux d'humidité paroi",
+   "20 %",
+   "mesurer infiltration",
+   "testeur à pointes",
+   "détecteur d'humidité"
+  ],
+  "reponse": "Comparez les endroits entre eux : c'est l'écart qui compte, plus que le chiffre. Sous 15 % tout va bien, de 15 à 20 % on surveille, au-dessus de 20 % on cherche la cause.",
+  "verifier": [
+   {
+    "quoi": "Les bonnes conditions",
+    "comment": "Mesurez par temps sec, véhicule aéré et non chauffé depuis plusieurs heures.",
+    "si": "Juste après la pluie ou la cuisine, tout paraît humide : recommencez plus tard."
+   },
+   {
+    "quoi": "Le point de départ",
+    "comment": "Mesurez d'abord un endroit sûrement sec, au milieu d'une paroi, loin d'une fenêtre.",
+    "si": "Ce chiffre est votre référence."
+   },
+   {
+    "quoi": "Les zones à risque",
+    "comment": "Tour des baies et lanterneaux, quatre angles, bas des parois, passages de roues, tour de la porte, sous la douche.",
+    "si": "Un point qui dépasse nettement ses voisins désigne l'endroit à surveiller."
+   },
+   {
+    "quoi": "Les fausses alertes",
+    "comment": "Décalez l'appareil de 5 cm et recommencez.",
+    "si": "Le chiffre chute d'un coup : il y avait un fil, une vis ou un profilé métallique derrière."
+   }
+  ],
+  "etapes": [
+   "Dessinez un plan simple du camping-car et notez les chiffres dessus.",
+   "Refaites les mêmes points tous les 6 à 12 mois.",
+   "Un point qui monte d'une fois sur l'autre : faites contrôler, même sous 20 %."
+  ],
+  "solutions": [
+   {
+    "nom": "Testeur sans pointes",
+    "pour": "Contrôler sans abîmer",
+    "plus": "Aucune trace sur les parois",
+    "moins": "Ne lit que la surface, trompé par le métal caché derrière",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Testeur à pointes",
+    "pour": "Endroits cachés : fond de placard, sous un matelas",
+    "plus": "Mesure la surface piquée, peu cher",
+    "moins": "Laisse deux petits trous",
+    "budget": "15 à 60 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Mesure par un atelier",
+    "pour": "Avant achat ou en cas de doute",
+    "plus": "Appareil réglé, rapport écrit",
+    "moins": "À payer chaque fois",
+    "budget": "70 à 200 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Moins de 15 % : sain",
+   "15 à 20 % : à revoir dans quelques mois",
+   "Plus de 20 % : chercher la cause",
+   "Vers 30 % et plus : entrée d'eau probable",
+   "Les sources ne placent pas toutes la limite au même endroit (certaines acceptent jusqu'à 20 %) : suivez aussi la notice de votre appareil"
+  ],
+  "attention": "Un seul chiffre élevé ne prouve rien : recoupez avec l'odeur, la fermeté et une seconde mesure.",
+  "astuce": "Notez vos relevés dans le carnet : à la revente, ils rassurent autant qu'une facture.",
+  "voir": [
+   "infiltration-reperer",
+   "controle-etancheite-annuel",
+   "humidite-achat",
+   "h_eau"
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecoflow.com/fr/blog/test-etancheite-camping-car",
+    "titre": "EcoFlow — Test d'étanchéité d'un camping-car : prix, méthode, seuils",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/comment-verifier-l-etancheite-d-un-camping-car",
+    "titre": "Wikicampers — Vérifier l'étanchéité d'un camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.practicalmotorhome.com/?p=346266",
+    "titre": "Practical Motorhome — Humidité : prévenir et contrôler",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "controle-etancheite-annuel",
+  "theme": "cellule",
+  "type": "savoir-faire",
+  "titre": "Le contrôle d'étanchéité annuel est-il obligatoire, et combien ça coûte ?",
+  "mots": [
+   "test d'étanchéité",
+   "contrôle annuel cellule",
+   "contrôle humidité concession",
+   "prix contrôle étanchéité",
+   "visite annuelle",
+   "test humidité obligatoire",
+   "tampon étanchéité",
+   "arrosage"
+  ],
+  "reponse": "Aucune loi ne l'impose, mais la garantie d'étanchéité, si. Comptez en général 90 à 150 € et une à deux heures. Hors garantie, il reste utile : une fuite prise tôt coûte bien moins cher.",
+  "verifier": [
+   {
+    "quoi": "Êtes-vous encore sous garantie ?",
+    "comment": "Regardez la durée et la date anniversaire dans le carnet du constructeur.",
+    "si": "Encore couvert : faites-le à la date prévue, chez un agréé. Un seul oubli peut faire perdre la garantie."
+   },
+   {
+    "quoi": "Ce qui est fait",
+    "comment": "Demandez le détail avant le rendez-vous.",
+    "si": "Un bon contrôle : regard sur le toit et le dessous, mesure de 20 à 30 points, rapport écrit et tampon."
+   },
+   {
+    "quoi": "Votre préparation",
+    "comment": "Videz les placards hauts, les coffres et la soute.",
+    "si": "L'atelier peut alors mesurer dans tous les coins."
+   }
+  ],
+  "etapes": [
+   "Prenez rendez-vous dès janvier ou février.",
+   "Venez avec un véhicule sec et propre.",
+   "Demandez le relevé chiffré, pas seulement le tampon.",
+   "Classez-le avec la facture."
+  ],
+  "solutions": [
+   {
+    "nom": "Chez le concessionnaire de la marque",
+    "pour": "Garantie en cours",
+    "plus": "Garde la garantie",
+    "moins": "Souvent plus cher et complet au printemps",
+    "budget": "90 à 150 €, jusqu'à 200 € pour un très grand modèle",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Chez un atelier indépendant",
+    "pour": "Garantie terminée",
+    "plus": "Souvent plus disponible",
+    "moins": "Ne compte pas toujours pour la garantie",
+    "budget": "70 à 200 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Journée de contrôle d'un club",
+    "pour": "Adhérents",
+    "plus": "20 à 40 % moins cher",
+    "moins": "Dates fixes",
+    "budget": "variable",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Durées de garantie relevées : 5 à 12 ans selon les marques, parfois limitées en kilomètres",
+   "En Allemagne, les tarifs vont de 50 à 200 €",
+   "Sans historique de contrôles, la décote à la revente est estimée entre 10 et 20 %"
+  ],
+  "attention": "La garantie couvre rarement un trou percé après coup : dites à l'atelier ce que vous avez fait poser sur le toit.",
+  "astuce": "Faites la révision du gaz et du chauffage le même jour : un seul déplacement.",
+  "voir": [
+   "garantie-etancheite",
+   "testeur-humidite",
+   "carnet-factures",
+   "entretien-annuel-atelier"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/25355-a-quoi-sert-le-test-dhumidite-sur-un-camping-car/",
+    "titre": "Camping-car.com — À quoi sert le test d'humidité (2020)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/tendances/28371-bien-comprendre-la-garantie-etancheite-de-son-camping-car/",
+    "titre": "Camping-car.com — Bien comprendre la garantie étanchéité (2023)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/dichtigkeitspruefung-am-reisemobil-die-erfahrungen-unserer-leser/",
+    "titre": "Promobil — Contrôle d'étanchéité : l'expérience des lecteurs",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.ecoflow.com/fr/blog/test-etancheite-camping-car",
+    "titre": "EcoFlow — Test d'étanchéité d'un camping-car : prix, méthode, seuils",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "infiltration-que-faire",
+  "theme": "cellule",
+  "type": "panne",
+  "titre": "Il pleut dans mon camping-car et je suis en voyage : que faire tout de suite ?",
+  "mots": [
+   "il pleut dedans",
+   "goutte au plafond",
+   "fuite toit en voyage",
+   "urgence infiltration",
+   "ça goutte",
+   "plafond qui coule",
+   "lanterneau qui goutte",
+   "eau dans la capucine",
+   "mouillé après l'orage"
+  ],
+  "reponse": "Protégez, inclinez, séchez. Une protection posée au sec, puis un atelier dans les jours qui suivent : une fuite bouchée par-dessus continue de mouiller la paroi.",
+  "verifier": [
+   {
+    "quoi": "D'où vient l'eau ?",
+    "comment": "Regardez si la goutte change quand vous penchez le véhicule d'un autre côté.",
+    "si": "Ça change : l'entrée est plus loin que la goutte, souvent un lanterneau, une antenne, un feu de gabarit ou une fixation de store."
+   },
+   {
+    "quoi": "Pluie ou condensation ?",
+    "comment": "Fermez, essuyez et regardez par temps sec et froid.",
+    "si": "Des gouttes sans pluie : c'est de la condensation, aérez et chauffez."
+   },
+   {
+    "quoi": "L'électricité",
+    "comment": "Vérifiez si l'eau coule sur un spot, un tableau ou une prise.",
+    "si": "Oui : coupez le 12 V et débranchez le 230 V avant toute autre chose."
+   }
+  ],
+  "etapes": [
+   "Mettez une bassine, ôtez coussins et matelas mouillés.",
+   "Garez-vous nez en bas ou en haut pour que l'eau s'écoule loin du trou.",
+   "Le lendemain, au sec : posez une bande d'étanchéité spéciale véhicule de loisirs, vendue en magasin, sur un support propre et sec.",
+   "Prenez des photos dehors et dedans, avec la date.",
+   "Aérez et chauffez en même temps pour sécher.",
+   "Appelez l'atelier et, s'il y a eu choc, branche ou grêle, l'assurance."
+  ],
+  "solutions": [
+   {
+    "nom": "Bande d'étanchéité butyle",
+    "pour": "Dépanner quelques jours",
+    "plus": "Tient sur le toit, s'enlève",
+    "moins": "Provisoire",
+    "budget": "environ 18 € les 3 m",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Bâche légère respirante",
+    "pour": "Attendre un rendez-vous",
+    "plus": "Protège tout le toit à l'arrêt",
+    "moins": "À ôter pour rouler",
+    "budget": "150 € et plus",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Dépose et remise en étanchéité",
+    "pour": "La vraie réparation",
+    "plus": "Fait disparaître la cause",
+    "moins": "Délai d'atelier",
+    "budget": "voir la fiche des prix",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Une bombe d'étanchéité ne tient qu'à court terme"
+  ],
+  "attention": "Ne montez pas sur un toit mouillé et ne marchez jamais sur un lanterneau. Un fil ou un appareil 230 V mouillé se fait contrôler avant d'être rebranché.",
+  "astuce": "Notez dans quel sens penchait le véhicule quand ça gouttait : l'atelier trouvera deux fois plus vite.",
+  "voir": [
+   "h_eau",
+   "lant",
+   "infiltration-prix",
+   "infiltration-assurance",
+   "lanterneau-refuit"
+  ],
+  "sources": [
+   {
+    "url": "https://motorhomefun.co.uk/forum/threads/leaking-roof-light-rapido-9048df.273747",
+    "titre": "Motorhome Fun — Fuite au lanterneau, forum",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.practicalmotorhome.com/?p=346266",
+    "titre": "Practical Motorhome — Humidité : prévenir et contrôler",
+    "langue": "en"
+   },
+   {
+    "url": "https://fra.sika.com/dam/dms/fr01/j/fr-depliant-ind-camping-caristes.pdf",
+    "titre": "Sika — Quel mastic pour quel usage en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/quincaillerie/quincaillerie/mastics-et-colles/",
+    "titre": "Camping-car Plus — Mastics et colles : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "infiltration-prix",
+  "theme": "cellule",
+  "type": "savoir-faire",
+  "titre": "Combien coûte la réparation d'une infiltration ?",
+  "mots": [
+   "prix réparation infiltration",
+   "devis étanchéité",
+   "paroi pourrie",
+   "remplacer paroi",
+   "coût refaire joints",
+   "réparation plancher pourri",
+   "ça vaut le coup de réparer",
+   "devis salé",
+   "paroi arrière à changer"
+  ],
+  "reponse": "Quelques centaines d'euros si seul le joint est en cause, plusieurs milliers si le bois ou l'isolant est touché. Demandez toujours que la cause soit réparée avant l'habillage.",
+  "verifier": [
+   {
+    "quoi": "L'étendue",
+    "comment": "Demandez une mesure point par point et, si besoin, un petit démontage.",
+    "si": "Humidité limitée à quelques centimètres : réparation locale possible."
+   },
+   {
+    "quoi": "La matière de la paroi",
+    "comment": "Demandez au constructeur : bois, polystyrène ou mousse fermée.",
+    "si": "Bois ou polystyrène : l'eau s'étale, le devis grimpe. Mousse à cellules fermées : dégâts plus limités."
+   },
+   {
+    "quoi": "La valeur du véhicule",
+    "comment": "Comparez le devis à la cote.",
+    "si": "Au-delà d'une bonne moitié de la valeur : discutez vente en l'état ou réparation simplifiée."
+   }
+  ],
+  "etapes": [
+   "Demandez deux ou trois devis séparant : recherche de fuite, étanchéité, structure, habillage.",
+   "Faites écrire la garantie sur la réparation.",
+   "Demandez des photos du chantier ouvert."
+  ],
+  "solutions": [
+   {
+    "nom": "Refaire un joint isolé",
+    "pour": "Entrée d'eau trouvée tôt",
+    "plus": "Rapide",
+    "moins": "Inutile si le bois est déjà mou",
+    "budget": "une à quelques centaines d'euros",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Refaire les joints d'arêtes",
+    "pour": "Véhicule de plus de dix ans encore sain",
+    "plus": "Prévient la casse",
+    "moins": "45 à 60 minutes de travail par mètre",
+    "budget": "plusieurs centaines d'euros et plus",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Remplacer une partie de paroi ou de plancher",
+    "pour": "Bois pourri",
+    "plus": "Remet en état",
+    "moins": "Long, démontage des meubles",
+    "budget": "5 000 à 15 000 € dans les cas lourds",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Vendre en l'état, en le disant",
+    "pour": "Vieux véhicule très atteint",
+    "plus": "Évite un chantier à perte",
+    "moins": "Prix bas",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Exemple relevé en Allemagne : une caravane achetée 12 500 € avec dégâts cachés, 3 000 € de travaux",
+   "Main-d'œuvre d'un joint d'arête : 45 à 60 minutes par mètre"
+  ],
+  "attention": "Méfiez-vous d'un devis qui parle seulement de « recoller un habillage » : l'eau reste derrière.",
+  "astuce": "Un bac de douche fendu peut suffire à pourrir le plancher : faites-le regarder en même temps.",
+  "voir": [
+   "infiltration-reperer",
+   "infiltration-assurance",
+   "p_plancher",
+   "p_bacdouche"
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecoflow.com/fr/blog/test-etancheite-camping-car",
+    "titre": "EcoFlow — Test d'étanchéité d'un camping-car : prix, méthode, seuils",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/wohnmobil-reparatur-kosten-kalkulation-aufwand/",
+    "titre": "Promobil — Ce que coûtent les réparations de cellule",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/feuchtigkeit-wasserschaden-wohnmobil-wohnwagen-pruefen/",
+    "titre": "Promobil — Dégât des eaux : repérer et réparer",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/wohnwagen-fuer-12-500-euro-gekauft-hinter-der-verkleidung-lauern-massive-schaeden/",
+    "titre": "Promobil — Dégâts cachés derrière l'habillage",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "infiltration-assurance",
+  "theme": "cellule",
+  "type": "admin",
+  "titre": "L'assurance ou la garantie paie-t-elle une infiltration ?",
+  "mots": [
+   "assurance infiltration",
+   "défaut d'entretien",
+   "vice propre",
+   "garantie étanchéité refusée",
+   "dégât des eaux camping-car",
+   "qui paye",
+   "remboursement infiltration",
+   "assurance refuse"
+  ],
+  "reponse": "L'assurance paie si l'eau est entrée à cause d'un événement couvert : grêle, tempête, choc. Une usure de joint n'est presque jamais prise en charge ; là, c'est la garantie d'étanchéité qui compte.",
+  "verifier": [
+   {
+    "quoi": "La cause",
+    "comment": "Y a-t-il eu une branche, la grêle, un accident, une tempête ?",
+    "si": "Oui : déclarez à l'assurance avec photos. Non : regardez la garantie du constructeur."
+   },
+   {
+    "quoi": "Votre contrat",
+    "comment": "Cherchez les lignes « événements climatiques », « bris de glace » et « exclusions ».",
+    "si": "« Défaut d'entretien, usure, vice propre » figure le plus souvent dans les exclusions."
+   },
+   {
+    "quoi": "Votre carnet",
+    "comment": "Tous les contrôles annuels sont-ils tamponnés ?",
+    "si": "Oui : la garantie d'étanchéité peut jouer. Il en manque un : demandez un geste par écrit."
+   },
+   {
+    "quoi": "Un achat récent",
+    "comment": "L'humidité existait-elle avant la vente ?",
+    "si": "Oui : pensez au vice caché, avec un rapport d'expert."
+   }
+  ],
+  "etapes": [
+   "Protégez le véhicule sans réparer définitivement.",
+   "Prenez des photos et gardez les pièces ôtées.",
+   "Déclarez dans le délai de votre contrat.",
+   "Attendez l'expert avant les travaux."
+  ],
+  "solutions": [
+   {
+    "nom": "Garantie d'étanchéité du constructeur",
+    "pour": "Véhicule suivi chaque année",
+    "plus": "Répare la paroi",
+    "moins": "Tombe si un contrôle manque",
+    "budget": "0 € ou presque",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Assurance tous risques ou événements climatiques",
+    "pour": "Choc, grêle, tempête, poids de la neige",
+    "plus": "Rembourse hors franchise",
+    "moins": "Exclut l'usure",
+    "budget": "franchise",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Protection juridique",
+    "pour": "Refus que vous contestez",
+    "plus": "Un expert de votre côté",
+    "moins": "Vérifier les plafonds",
+    "budget": "selon contrat",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Certains contrats couvrent les toits ouvrants transparents dans le bris de glace : demandez si vos baies et lanterneaux sont compris"
+  ],
+  "attention": "Ne laissez pas la fuite couler en attendant : l'assuré doit limiter les dégâts, sinon l'indemnité peut baisser.",
+  "astuce": "",
+  "voir": [
+   "garantie-etancheite",
+   "vice-cache",
+   "accident-sinistre",
+   "grele-reparer"
+  ],
+  "sources": [
+   {
+    "url": "https://passion.axa.fr/contents/dipa-cg/2024-07-dipa-camping-car.pdf",
+    "titre": "AXA — Document d'information, assurance camping-car (2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.maif.fr/vehicule-mobilite/assurance-camping-car",
+    "titre": "MAIF — Assurance camping-car : ce qui est couvert",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/tendances/28371-bien-comprendre-la-garantie-etancheite-de-son-camping-car/",
+    "titre": "Camping-car.com — Bien comprendre la garantie étanchéité (2023)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "mastic-lequel",
+  "theme": "cellule",
+  "type": "savoir-faire",
+  "titre": "Quel mastic utiliser pour refaire un joint sur le toit ou les parois ?",
+  "mots": [
+   "mastic",
+   "joint de toit",
+   "sikaflex",
+   "silicone",
+   "butyle",
+   "colle étanche",
+   "refaire les joints",
+   "joint d'étanchéité camping-car",
+   "cordon de joint",
+   "quel joint",
+   "mastic polyuréthane",
+   "joint qui craquelle"
+  ],
+  "reponse": "Un mastic butyle quand la pièce devra se démonter, un mastic-colle souple quand elle est posée pour longtemps. Le silicone de salle de bains est à éviter : rien ne recolle dessus ensuite.",
+  "verifier": [
+   {
+    "quoi": "L'ancien joint",
+    "comment": "Grattez un petit bout avec une spatule en plastique.",
+    "si": "Brillant et caoutchouteux : peut-être du silicone, il faudra tout enlever."
+   },
+   {
+    "quoi": "Le support",
+    "comment": "Regardez la matière : aluminium, polyester, plastique ABS, tôle peinte.",
+    "si": "Chaque matière a son nettoyant et parfois sa sous-couche : lisez l'étiquette."
+   },
+   {
+    "quoi": "La météo",
+    "comment": "Travaillez au sec, entre 5 et 25 °C.",
+    "si": "Support froid ou humide : le mastic se décollera."
+   }
+  ],
+  "etapes": [
+   "Retirez tout l'ancien joint : un cordon neuf par-dessus ne tient pas.",
+   "Nettoyez avec le produit conseillé pour le mastic.",
+   "Déposez le cordon sans trou, serrez la pièce sans écraser tout le mastic.",
+   "Laissez sécher le temps indiqué avant de rouler."
+  ],
+  "solutions": [
+   {
+    "nom": "Mastic butyle ou plastique, en cartouche ou en ruban",
+    "pour": "Lanterneaux, trappes, baies : pièces à redémonter",
+    "plus": "Reste souple, se démonte",
+    "moins": "Ne colle pas fort : la pièce doit être vissée ou serrée",
+    "budget": "6 à 14 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Mastic-colle hybride",
+    "pour": "Toit bombé ou nervuré, baguettes, passe-câbles",
+    "plus": "Colle et étanche, tient au soleil",
+    "moins": "Dur à démonter",
+    "budget": "9 à 16 € la cartouche",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Colle de structure",
+    "pour": "Supports de panneau, antenne, rail",
+    "plus": "Très solide",
+    "moins": "Préparation exigeante",
+    "budget": "15 à 27 €, sous-couche en plus",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Reprise en atelier",
+    "pour": "Joints d'arêtes, garantie en cours, toit inaccessible",
+    "plus": "Travail garanti",
+    "moins": "Plus cher",
+    "budget": "45 à 60 minutes par mètre d'arête",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "La préparation du support compte plus que la marque du mastic"
+  ],
+  "attention": "Sous garantie d'étanchéité, ne touchez pas aux joints vous-même : demandez à la concession.",
+  "astuce": "Écrivez la date et le type de mastic sur le carnet : au prochain démontage, vous saurez quoi enlever.",
+  "voir": [
+   "lanterneau-refuit",
+   "percer-toit",
+   "controle-etancheite-annuel",
+   "x_gouttiere"
+  ],
+  "sources": [
+   {
+    "url": "https://fra.sika.com/dam/dms/fr01/j/fr-depliant-ind-camping-caristes.pdf",
+    "titre": "Sika — Quel mastic pour quel usage en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/content/24-installer-remplacer-un-lanterneau-de-camping-car",
+    "titre": "H2R Équipements — Installer ou remplacer un lanterneau",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/wohnmobil-reparatur-kosten-kalkulation-aufwand/",
+    "titre": "Promobil — Ce que coûtent les réparations de cellule",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/quincaillerie/quincaillerie/mastics-et-colles/",
+    "titre": "Camping-car Plus — Mastics et colles : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "joints-caoutchouc",
+  "theme": "cellule",
+  "type": "savoir-faire",
+  "titre": "Comment entretenir les joints en caoutchouc des portes, baies et trappes ?",
+  "mots": [
+   "joint caoutchouc",
+   "joint de porte",
+   "joint de baie sec",
+   "joint craquelé",
+   "joint qui colle",
+   "graisser les joints",
+   "silicone en spray",
+   "joint fenêtre camping-car",
+   "joint portillon"
+  ],
+  "reponse": "Lavez à l'eau, séchez, puis passez un soin pour caoutchouc compatible avec l'acrylique, deux fois par an. Un produit à l'alcool peut fendre vos baies en quelques minutes.",
+  "verifier": [
+   {
+    "quoi": "L'état du joint",
+    "comment": "Pincez-le et regardez les angles.",
+    "si": "Souple et entier : entretien. Craquelé, écrasé ou coupé : à remplacer."
+   },
+   {
+    "quoi": "L'étiquette du produit",
+    "comment": "Cherchez « compatible acrylique » ou « plexiglas ».",
+    "si": "Mention d'alcool, d'acétone ou de solvant : pas près d'une baie."
+   },
+   {
+    "quoi": "La fermeture",
+    "comment": "Coincez une feuille de papier dans la porte ou la baie fermée et tirez.",
+    "si": "Elle glisse sans résistance : joint fatigué ou réglage à revoir."
+   }
+  ],
+  "etapes": [
+   "Nettoyez le joint et la gorge avec un chiffon microfibre humide.",
+   "Déposez le soin sur la microfibre, pas directement sur le joint.",
+   "Essuyez l'excédent : le gras attire la poussière.",
+   "À faire avant l'hiver et au printemps."
+  ],
+  "solutions": [
+   {
+    "nom": "Soin caoutchouc sans alcool",
+    "pour": "Tous les joints",
+    "plus": "Évite qu'ils collent ou gèlent",
+    "moins": "À refaire deux fois par an",
+    "budget": "à partir de 5 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Joint neuf au mètre",
+    "pour": "Joint sec ou coupé",
+    "plus": "Redonne l'étanchéité",
+    "moins": "Bien choisir le profil : apporter un morceau",
+    "budget": "prix au mètre, selon le profil",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Remplacement en atelier",
+    "pour": "Joint de baie ou de porte de cellule",
+    "plus": "Réglage compris",
+    "moins": "",
+    "budget": "selon le temps passé",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Essai cité : une plaque acrylique plongée dans l'alcool se fissure en 2 minutes environ",
+   "Sur sept soins du commerce essayés, quatre seulement convenaient aux baies acryliques"
+  ],
+  "attention": "",
+  "astuce": "Faites-le avant les gelées : un joint gras ne se colle pas à la porte.",
+  "voir": [
+   "baie-nettoyer",
+   "porte-gelee",
+   "x_baie_collee",
+   "hivernage-complet"
+  ],
+  "sources": [
+   {
+    "url": "https://camper.help/gummidichtung-an-tueren-fenstern-und-luken-richtig-pflegen/",
+    "titre": "Camper.help — Entretenir les joints caoutchouc sans fendre les baies",
+    "langue": "de"
+   },
+   {
+    "url": "https://camper.help/acrylglas-pflegen/",
+    "titre": "Camper.help — Nettoyer et polir les baies acryliques",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/lavage-et-produits-d-entretien/",
+    "titre": "Camping-car Plus — Produits de lavage et d'entretien : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "lanterneau-refuit",
+  "theme": "cellule",
+  "type": "panne",
+  "titre": "Mon lanterneau a déjà été refait et il fuit encore",
+  "mots": [
+   "lanterneau fuit encore",
+   "heki fuite",
+   "skydome qui goutte",
+   "fenêtre de toit fuite",
+   "velux camping-car",
+   "joint lanterneau refait",
+   "goutte après pluie",
+   "fuite qui revient"
+  ],
+  "reponse": "Soit du mastic a été ajouté par-dessus l'ancien, soit l'eau entre ailleurs et ressort là. Il faut déposer, nettoyer, puis poser un joint neuf complet.",
+  "verifier": [
+   {
+    "quoi": "Le lieu de la goutte",
+    "comment": "Garez le véhicule penché d'un côté, puis de l'autre, un jour de pluie.",
+    "si": "La goutte se déplace : l'entrée est en amont, par exemple antenne, panneau, feu haut, store ou galerie."
+   },
+   {
+    "quoi": "L'ancien joint",
+    "comment": "Regardez le tour du cadre dehors.",
+    "si": "Plusieurs couches de mastic : réparation à reprendre entièrement."
+   },
+   {
+    "quoi": "Le dôme",
+    "comment": "Cherchez une fissure fine près des charnières et des vis.",
+    "si": "Fissure : le dôme est à changer, pas le joint."
+   },
+   {
+    "quoi": "L'évacuation",
+    "comment": "Regardez si l'eau stagne autour du cadre.",
+    "si": "Flaque : le cadre est vrillé ou le toit creusé, l'atelier doit caler."
+   }
+  ],
+  "etapes": [
+   "Protégez en attendant, sans mastic définitif : il compliquerait le démontage.",
+   "Demandez à l'atelier de tester à l'arrosage après réparation, avant de refermer l'habillage."
+  ],
+  "solutions": [
+   {
+    "nom": "Dépose et nouveau joint butyle",
+    "pour": "Cadre et dôme en bon état",
+    "plus": "Traite la cause",
+    "moins": "Travail sur le toit",
+    "budget": "surtout de la main-d'œuvre",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Dôme seul",
+    "pour": "Dôme fendu",
+    "plus": "Moins cher que l'ensemble",
+    "moins": "Il faut le modèle exact",
+    "budget": "selon taille",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Lanterneau neuf complet 40 × 40",
+    "pour": "Cadre cassé ou jauni",
+    "plus": "Moustiquaire et store neufs",
+    "moins": "Vérifier épaisseur du toit et découpe",
+    "budget": "70 à 170 € hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Lanterneaux 40 × 40 relevés en ligne : de 70 à 170 €",
+   "Un joint neuf posé sur l'ancien laisse passer l'eau dessous"
+  ],
+  "attention": "Ne marchez pas sur un lanterneau, même fermé : il casse sous le poids.",
+  "astuce": "",
+  "voir": [
+   "lant",
+   "mastic-lequel",
+   "infiltration-que-faire",
+   "percer-toit"
+  ],
+  "sources": [
+   {
+    "url": "https://motorhomefun.co.uk/forum/threads/leaking-roof-light-rapido-9048df.273747",
+    "titre": "Motorhome Fun — Fuite au lanterneau, forum",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/content/24-installer-remplacer-un-lanterneau-de-camping-car",
+    "titre": "H2R Équipements — Installer ou remplacer un lanterneau",
+    "langue": "fr"
+   },
+   {
+    "url": "https://fra.sika.com/dam/dms/fr01/j/fr-depliant-ind-camping-caristes.pdf",
+    "titre": "Sika — Quel mastic pour quel usage en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.dometic.com/externalassets/dometic-midi-heki-s_54808.pdf",
+    "titre": "Notice de fabricant — Lanterneau : montage et consignes de sécurité",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "lanterneau-rouler-ouvert",
+  "theme": "cellule",
+  "type": "savoir-faire",
+  "titre": "Puis-je rouler avec le lanterneau ou les baies entrouverts ?",
+  "mots": [
+   "rouler lanterneau ouvert",
+   "heki ouvert sur la route",
+   "lanterneau envolé",
+   "lanterneau arraché",
+   "fenêtre ouverte en roulant",
+   "aérer en roulant",
+   "trop chaud derrière en roulant",
+   "baie ouverte sur autoroute"
+  ],
+  "reponse": "Non, pas avec un lanterneau classique : les notices demandent de le verrouiller avant le départ et de ne pas l'ouvrir en route. Un dôme arraché devient un projectile.",
+  "verifier": [
+   {
+    "quoi": "La notice",
+    "comment": "Cherchez le modèle gravé sur le cadre.",
+    "si": "Beaucoup indiquent aussi une vitesse maximale à ne pas dépasser."
+   },
+   {
+    "quoi": "Le verrou",
+    "comment": "Avant chaque départ, poussez le dôme vers le haut.",
+    "si": "Il bouge : il n'est pas verrouillé."
+   },
+   {
+    "quoi": "Les fissures",
+    "comment": "Regardez les coins et les charnières.",
+    "si": "Une fissure s'ouvre avec le vent de la route : à changer avant de partir."
+   }
+  ],
+  "etapes": [
+   "Fermez d'abord tous les lanterneaux, puis les baies, puis les trappes.",
+   "Faites-le contrôler par une deuxième personne.",
+   "Aérez fort dix minutes à chaque pause."
+  ],
+  "solutions": [
+   {
+    "nom": "Aérateur de toit prévu pour rouler",
+    "pour": "Animaux ou passagers derrière",
+    "plus": "Renouvelle l'air en route",
+    "moins": "Petit débit",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Climatisation de cabine et porte de séparation ouverte",
+    "pour": "L'été",
+    "plus": "Rafraîchit l'arrière",
+    "moins": "Consomme un peu",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Déflecteur devant le lanterneau",
+    "pour": "Bruit de vent, lanterneau fermé",
+    "plus": "Moins de sifflement",
+    "moins": "Ne permet pas d'ouvrir",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Exemple lu dans une notice : 130 km/h maximum, lanterneau fermé",
+   "Même notice : fermer sous la pluie, la neige et le vent fort, ne jamais marcher dessus"
+  ],
+  "attention": "Si le dôme s'envole, arrêtez-vous en sécurité et prévenez les secours : il peut blesser quelqu'un derrière vous.",
+  "astuce": "Collez une petite étiquette « lanterneaux ? » près du contact.",
+  "voir": [
+   "checklist-depart",
+   "lant",
+   "p_sifflement",
+   "p_ventiltoit"
+  ],
+  "sources": [
+   {
+    "url": "https://www.dometic.com/externalassets/dometic-midi-heki-s_54808.pdf",
+    "titre": "Notice de fabricant — Lanterneau : montage et consignes de sécurité",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.campingcarportugal.com/forum/viewtopic.php?f=9&t=7594",
+    "titre": "Forum CampingCar Portugal — Rouler lanterneaux entrouverts",
+    "langue": "pt"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "baie-nettoyer",
+  "theme": "cellule",
+  "type": "savoir-faire",
+  "titre": "Comment nettoyer les baies en plastique sans les rayer ?",
+  "mots": [
+   "nettoyer fenêtre camping-car",
+   "laver baie plexiglas",
+   "produit vitre interdit",
+   "baie acrylique",
+   "hublot sale",
+   "vitre plastique terne",
+   "laver les carreaux"
+  ],
+  "reponse": "Rincez d'abord à grande eau tiède, puis passez un nettoyant pour acrylique avec une microfibre propre. Jamais à sec, jamais de produit à vitres ni d'alcool.",
+  "verifier": [
+   {
+    "quoi": "La matière",
+    "comment": "Tapotez : un son sourd et léger, c'est de l'acrylique.",
+    "si": "Les baies de la cellule sont presque toutes en acrylique ; le pare-brise et les vitres de cabine sont en verre."
+   },
+   {
+    "quoi": "Le sable",
+    "comment": "Passez l'eau avant tout contact.",
+    "si": "Un grain de sable coincé sous le chiffon fait une rayure à chaque passage."
+   }
+  ],
+  "etapes": [
+   "Rincez à l'eau claire tiède.",
+   "Vaporisez le nettoyant spécial acrylique.",
+   "Essuyez sans appuyer, avec une microfibre pour dehors et une autre pour dedans.",
+   "Séchez avec une microfibre propre.",
+   "Travaillez à l'ombre, vitre froide."
+  ],
+  "solutions": [
+   {
+    "nom": "Nettoyant pour baies acryliques",
+    "pour": "Entretien courant",
+    "plus": "Sans alcool, sans risque",
+    "moins": "À racheter",
+    "budget": "9,50 à 11,50 € le demi-litre",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Gant microfibre à poils longs",
+    "pour": "Grandes surfaces",
+    "plus": "Emprisonne la saleté",
+    "moins": "À laver souvent",
+    "budget": "environ 4 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Démoustiqueur compatible acrylique",
+    "pour": "Insectes collés",
+    "plus": "Ramollit sans frotter",
+    "moins": "Vérifier la mention plexiglas",
+    "budget": "environ 15 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Un produit à l'alcool a fissuré un morceau d'acrylique en une à deux minutes lors d'un essai"
+  ],
+  "attention": "Éloignez aussi les bombes anti-moustiques, dégivrants et dissolvants des baies.",
+  "astuce": "",
+  "voir": [
+   "baie-rayures",
+   "baie-fissures",
+   "joints-caoutchouc",
+   "laver-exterieur"
+  ],
+  "sources": [
+   {
+    "url": "https://camper.help/acrylglas-pflegen/",
+    "titre": "Camper.help — Nettoyer et polir les baies acryliques",
+    "langue": "de"
+   },
+   {
+    "url": "https://camper.help/gummidichtung-an-tueren-fenstern-und-luken-richtig-pflegen/",
+    "titre": "Camper.help — Entretenir les joints caoutchouc sans fendre les baies",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/lavage-et-produits-d-entretien/",
+    "titre": "Camping-car Plus — Produits de lavage et d'entretien : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "baie-rayures",
+  "theme": "cellule",
+  "type": "savoir-faire",
+  "titre": "Mes baies sont rayées ou ternes : peut-on les rattraper ?",
+  "mots": [
+   "baie rayée",
+   "vitre rayée",
+   "polir plexiglas",
+   "fenêtre camping-car rayures",
+   "branche rayure",
+   "baie opaque",
+   "vitre voilée",
+   "rénover baies",
+   "micro rayures"
+  ],
+  "reponse": "Oui pour les petites rayures : une pâte à polir pour acrylique, à la main et à l'ombre. Si l'ongle accroche, la rayure est trop profonde pour disparaître.",
+  "verifier": [
+   {
+    "quoi": "Le test de l'ongle",
+    "comment": "Passez l'ongle en travers de la rayure.",
+    "si": "Il glisse : le polissage suffit. Il accroche : la pâte atténuera seulement."
+   },
+   {
+    "quoi": "La face touchée",
+    "comment": "Regardez de côté si la rayure est dehors ou dedans.",
+    "si": "On ne peut rien faire entre les deux parois."
+   },
+   {
+    "quoi": "Les fissures",
+    "comment": "Cherchez de petites lignes en étoile.",
+    "si": "Ce ne sont pas des rayures : ne polissez pas, voyez la fiche des fissures."
+   }
+  ],
+  "etapes": [
+   "Lavez et rincez très soigneusement.",
+   "Essayez sur un petit coin.",
+   "Étalez la pâte avec une microfibre, en gestes réguliers sur une zone assez large.",
+   "Essuyez, regardez en lumière rasante, recommencez si besoin.",
+   "Terminez par le nettoyant acrylique."
+  ],
+  "solutions": [
+   {
+    "nom": "Pâte à polir pour acrylique",
+    "pour": "Une ou deux rayures",
+    "plus": "Peu cher",
+    "moins": "Long à la main",
+    "budget": "11 à 15 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Kit de rénovation complet",
+    "pour": "Toutes les baies ternes",
+    "plus": "Efface le voile",
+    "moins": "Patience",
+    "budget": "environ 30 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Ponçage et polissage professionnel",
+    "pour": "Rayures profondes sur grande baie",
+    "plus": "Évite de déformer la vue",
+    "moins": "Rare et cher",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Vitre neuve",
+    "pour": "Baie très abîmée",
+    "plus": "Comme neuf",
+    "moins": "La vitre seule coûte moins que la baie avec cadre",
+    "budget": "450 € relevés pour une 80 × 100 cm",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Pas plus d'une fois par an : chaque polissage enlève un peu de matière"
+  ],
+  "attention": "Une ponceuse ou une polisseuse rapide chauffe et marque l'acrylique : travaillez à la main.",
+  "astuce": "Beaucoup de rayures viennent des haies et des branches basses au camping : descendez regarder avant de reculer.",
+  "voir": [
+   "baie-nettoyer",
+   "baie-fissures",
+   "baie-remplacer"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/gamme-mattchem/kit-de-renovation-plexiglas-matt-chem-11331.html",
+    "titre": "Camping-car Plus — Kit de rénovation pour baies acryliques",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camper.help/acrylglas-pflegen/",
+    "titre": "Camper.help — Nettoyer et polir les baies acryliques",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/instandhaltung/fenster-von-wohnwagen-und-wohnmobil-reinigen-und-polieren/",
+    "titre": "Fritz Berger — Nettoyer et polir les fenêtres",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/vitre-de-rechange-pour-baie-s4-projetable-800-x-1000.html",
+    "titre": "Mon-camping-car.com — Vitre de rechange de baie",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "baie-fissures",
+  "theme": "cellule",
+  "type": "panne",
+  "titre": "De petites fissures en étoile apparaissent dans ma baie",
+  "mots": [
+   "baie fissurée",
+   "fissure plexiglas",
+   "vitre fendillée",
+   "faïençage",
+   "étoiles dans la vitre",
+   "baie qui craquelle",
+   "fente fenêtre",
+   "impact baie"
+  ],
+  "reponse": "Le plus souvent, un produit à l'alcool ou une vis trop serrée. Arrêtez le produit ; une petite fissure se stabilise, une fissure qui avance ou qui prend l'eau impose une vitre neuve.",
+  "verifier": [
+   {
+    "quoi": "Le produit utilisé",
+    "comment": "Lisez l'étiquette de votre dernier nettoyant, dégivrant ou soin pour joints.",
+    "si": "Alcool, acétone, solvant : c'est la cause probable."
+   },
+   {
+    "quoi": "L'endroit",
+    "comment": "Regardez si les fissures partent d'une charnière, d'un compas ou d'un loquet.",
+    "si": "Oui : pièce trop serrée ou baie fermée de travers."
+   },
+   {
+    "quoi": "L'évolution",
+    "comment": "Marquez le bout de la fissure au feutre lavable et revenez dans un mois.",
+    "si": "Elle a dépassé la marque : prévoyez le remplacement."
+   },
+   {
+    "quoi": "L'eau",
+    "comment": "Regardez s'il y a de l'eau entre les deux parois.",
+    "si": "Oui : la baie n'est plus étanche."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Résine de réparation pour acrylique",
+    "pour": "Petite fissure récente",
+    "plus": "Freine la fissure",
+    "moins": "Reste visible",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Vitre seule",
+    "pour": "Fissure longue, cadre bon",
+    "plus": "Moins cher qu'une baie complète",
+    "moins": "Il faut le code gravé dans l'angle",
+    "budget": "450 € relevés pour une 80 × 100 cm",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Pose en atelier",
+    "pour": "Baie à cadre, doute sur l'étanchéité",
+    "plus": "Garantie de pose",
+    "moins": "Délai de pièce",
+    "budget": "vitre plus main-d'œuvre",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Des fissures de tension apparaissent en deux minutes avec de l'alcool"
+  ],
+  "attention": "Ne roulez pas avec une baie largement fendue : elle peut s'arracher. Protégez-la et roulez doucement jusqu'à l'atelier.",
+  "astuce": "Photographiez le code gravé dans un coin de chaque baie : c'est lui qu'on vous demandera pour commander.",
+  "voir": [
+   "baie-nettoyer",
+   "baie-remplacer",
+   "p_baie",
+   "joints-caoutchouc"
+  ],
+  "sources": [
+   {
+    "url": "https://camper.help/gummidichtung-an-tueren-fenstern-und-luken-richtig-pflegen/",
+    "titre": "Camper.help — Entretenir les joints caoutchouc sans fendre les baies",
+    "langue": "de"
+   },
+   {
+    "url": "https://camper.help/acrylglas-pflegen/",
+    "titre": "Camper.help — Nettoyer et polir les baies acryliques",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/vitre-de-rechange-pour-baie-s4-projetable-800-x-1000.html",
+    "titre": "Mon-camping-car.com — Vitre de rechange de baie",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "baie-buee-interieure",
+  "theme": "cellule",
+  "type": "panne",
+  "titre": "Il y a de la buée ou de l'eau entre les deux parois de ma baie",
+  "mots": [
+   "buée dans le double vitrage",
+   "eau entre les vitres",
+   "condensation dans la baie",
+   "baie embuée",
+   "fenêtre pleine d'eau",
+   "buée entre deux vitres"
+  ],
+  "reponse": "Un peu de buée est normal : l'acrylique laisse passer un peu d'humidité, qui repart par temps sec et chaud. De l'eau qui reste au fond veut dire que la baie n'est plus étanche.",
+  "verifier": [
+   {
+    "quoi": "La durée",
+    "comment": "Notez la date et regardez après une semaine de beau temps, stores ouverts.",
+    "si": "La buée a disparu : rien à faire."
+   },
+   {
+    "quoi": "La quantité",
+    "comment": "Regardez le bas de la vitre.",
+    "si": "Un filet d'eau permanent : bord décollé ou fissure."
+   },
+   {
+    "quoi": "Les bouchons",
+    "comment": "Cherchez de petits bouchons ronds sur le bord de la vitre.",
+    "si": "S'il y en a : la notice explique comment laisser sécher, puis reboucher."
+   }
+  ],
+  "etapes": [
+   "Laissez la baie entrouverte au soleil, à l'arrêt.",
+   "Ne percez jamais la vitre."
+  ],
+  "solutions": [
+   {
+    "nom": "Attendre et aérer",
+    "pour": "Buée légère et passagère",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Bouchons d'aération neufs",
+    "pour": "Baie qui en est équipée",
+    "plus": "Petite dépense",
+    "moins": "Trouver le bon modèle",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Vitre neuve",
+    "pour": "Eau permanente, bord décollé",
+    "plus": "Règle le problème",
+    "moins": "Prix",
+    "budget": "450 € relevés pour une 80 × 100 cm",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "Sur un véhicule sous garantie, signalez-le par écrit avec photo : certaines marques changent la baie.",
+  "voir": [
+   "baie-fissures",
+   "baie-remplacer",
+   "p_buee"
+  ],
+  "sources": [
+   {
+    "url": "https://wissensdatenbank.dethleffs.de/hc/de/article_attachments/7861435108509",
+    "titre": "Constructeur — Buée entre les deux vitres d'une baie acrylique",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.pincamp.de/magazin/ratgeber/wohnmobil-camper-van/fenster-acryl-rahmen",
+    "titre": "PiNCAMP — Fenêtres acryliques et à cadre",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/vitre-de-rechange-pour-baie-s4-projetable-800-x-1000.html",
+    "titre": "Mon-camping-car.com — Vitre de rechange de baie",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "baie-remplacer",
+  "theme": "cellule",
+  "type": "projet",
+  "titre": "Remplacer une baie cassée : vitre seule ou baie complète, et à quel prix ?",
+  "mots": [
+   "changer baie",
+   "remplacer fenêtre camping-car",
+   "vitre seule",
+   "prix baie",
+   "référence baie",
+   "baie cassée branche",
+   "baie arrachée",
+   "commander fenêtre"
+  ],
+  "reponse": "Si le cadre est intact, la vitre seule suffit et coûte bien moins. Relevez le code gravé dans un angle avant toute commande.",
+  "verifier": [
+   {
+    "quoi": "Le cadre",
+    "comment": "Fermez l'ancienne baie et regardez si elle s'applique partout.",
+    "si": "Cadre droit : vitre seule. Cadre tordu ou joint arraché : baie complète."
+   },
+   {
+    "quoi": "Le code",
+    "comment": "Lisez les lettres et chiffres gravés dans un coin.",
+    "si": "Ils donnent la marque, l'année et la taille."
+   },
+   {
+    "quoi": "L'assurance",
+    "comment": "Demandez si vos baies de cellule entrent dans le bris de glace.",
+    "si": "Souvent oui, avec franchise : faites-le écrire."
+   }
+  ],
+  "etapes": [
+   "Prenez photos et mesures : largeur, hauteur, épaisseur, rayon des angles.",
+   "Demandez le délai : une taille rare peut prendre des semaines.",
+   "En attendant, faites poser une plaque de protection par un atelier ou un vitrier."
+  ],
+  "solutions": [
+   {
+    "nom": "Vitre seule",
+    "pour": "Cadre bon, charnière en rail",
+    "plus": "Se glisse dans le rail du haut",
+    "moins": "Compas et loquets parfois à racheter",
+    "budget": "450 € relevés pour une 80 × 100 cm",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Baie complète 90 × 45 ou autre taille courante",
+    "pour": "Cadre abîmé ou changement de modèle",
+    "plus": "Store et moustiquaire neufs",
+    "moins": "Découpe et étanchéité",
+    "budget": "jusqu'à 1 000 € pour une grande taille, pose en plus",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Baie de récupération",
+    "pour": "Modèle qui n'existe plus",
+    "plus": "Peu cher",
+    "moins": "État et compatibilité à vérifier",
+    "budget": "variable",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Une baie de grande taille approche 1 000 €",
+   "Changer le cadre double le travail : l'étanchéité est à refaire"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "baie-fissures",
+   "p_baie",
+   "assurance-contenu"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/werkstatt/wohnmobil-reparatur-kosten-kalkulation-aufwand/",
+    "titre": "Promobil — Ce que coûtent les réparations de cellule",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/vitre-de-rechange-pour-baie-s4-projetable-800-x-1000.html",
+    "titre": "Mon-camping-car.com — Vitre de rechange de baie",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.maif.fr/vehicule-mobilite/assurance-camping-car",
+    "titre": "MAIF — Assurance camping-car : ce qui est couvert",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "polyester-fendu",
+  "theme": "cellule",
+  "type": "panne",
+  "titre": "Mon polyester est fendu ou écaillé : je répare comment ?",
+  "mots": [
+   "polyester fissuré",
+   "fibre fendue",
+   "gelcoat écaillé",
+   "bas de caisse cassé",
+   "pare-chocs fendu",
+   "coque fendue",
+   "résine",
+   "fente carrosserie",
+   "éclat de gelcoat",
+   "bouclier cassé"
+  ],
+  "reponse": "Une fissure fine se comble avec un produit pour gelcoat. Si la fibre est visible, molle ou traversée, il faut reconstruire avec résine et tissu : atelier, sauf petite pièce facile d'accès.",
+  "verifier": [
+   {
+    "quoi": "La profondeur",
+    "comment": "Regardez si l'on voit des fils blancs ou bruns.",
+    "si": "Non : seul le gelcoat, la couche brillante, est touché. Oui : la coque est atteinte."
+   },
+   {
+    "quoi": "La souplesse",
+    "comment": "Appuyez autour.",
+    "si": "Ça s'enfonce : le support est cassé derrière."
+   },
+   {
+    "quoi": "L'eau",
+    "comment": "Regardez l'intérieur au même endroit.",
+    "si": "Humide ou taché : étanchéité d'abord, esthétique ensuite."
+   }
+  ],
+  "etapes": [
+   "Protégez vite de la pluie avec une bande d'étanchéité spécialisée.",
+   "Ne poncez pas sans masque ni lunettes : la poussière de fibre est irritante.",
+   "Travaillez au sec et à la température indiquée."
+  ],
+  "solutions": [
+   {
+    "nom": "Vernis ou stylo pour fissures de gelcoat",
+    "pour": "Craquelures fines",
+    "plus": "Très simple",
+    "moins": "Purement esthétique",
+    "budget": "environ 11 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Mini-kit gelcoat",
+    "pour": "Éclat de quelques centimètres",
+    "plus": "Protège du soleil et de l'eau",
+    "moins": "Teinte difficile à retrouver",
+    "budget": "à partir de 8 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Kit résine et tissu de verre",
+    "pour": "Bas de caisse, pièce démontable",
+    "plus": "Solide",
+    "moins": "Odeur forte, dosage précis",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Atelier polyester ou naval",
+    "pour": "Face avant, toit, grande fissure",
+    "plus": "Teinte et solidité",
+    "moins": "Attente",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Les gelcoats vendus aujourd'hui aux particuliers demandent une épaisseur d'au moins 1 mm pour durcir"
+  ],
+  "attention": "Résines : gants, masque, lunettes, dehors ou garage grand ouvert, loin de toute flamme et bouteille de gaz.",
+  "astuce": "Les ateliers qui réparent les coques de bateaux en polyester savent aussi faire ce travail : demandez un second devis.",
+  "voir": [
+   "p_carrosserie",
+   "choc-branche",
+   "infiltration-que-faire"
+  ],
+  "sources": [
+   {
+    "url": "https://www.yacht.de/fr/diy/reparation/atelier-reparer-le-gelcoat-quel-produit-utiliser-pour-quel-type-de-dommage/",
+    "titre": "Yacht — Réparer le gelcoat : quel produit pour quel dégât",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/wohnmobil-reparatur-kosten-kalkulation-aufwand/",
+    "titre": "Promobil — Ce que coûtent les réparations de cellule",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/lack-schaden-kratzer-wohnmobil-smart-repair/",
+    "titre": "Promobil — Réparer soi-même les petits dégâts de peinture",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "choc-branche",
+  "theme": "cellule",
+  "type": "panne",
+  "titre": "J'ai accroché une branche ou un mur : la paroi est enfoncée",
+  "mots": [
+   "tôle enfoncée",
+   "choc camping-car",
+   "accroché une branche",
+   "coup dans la paroi",
+   "bosse",
+   "rayure profonde",
+   "toit arraché",
+   "accrochage",
+   "enfoncé l'arrière",
+   "tapé un poteau"
+  ],
+  "reponse": "Vérifiez d'abord si l'eau peut entrer, protégez, photographiez. Une rayure superficielle se polit, une rayure où l'ongle accroche se retouche, une paroi percée part à l'atelier.",
+  "verifier": [
+   {
+    "quoi": "L'étanchéité",
+    "comment": "Regardez dedans et dehors, au doigt et à la lampe.",
+    "si": "Trou, joint décollé, baguette tordue : protection immédiate."
+   },
+   {
+    "quoi": "La profondeur",
+    "comment": "Passez l'ongle en travers.",
+    "si": "Il glisse : simple polissage. Il accroche : retouche de peinture pour éviter la corrosion."
+   },
+   {
+    "quoi": "Ce qui dépasse",
+    "comment": "Vérifiez feux, trappes, store, antenne, lanterneau.",
+    "si": "Une pièce qui pend se retire ou s'attache avant de rouler."
+   },
+   {
+    "quoi": "Le gaz et l'électricité",
+    "comment": "Le choc est-il près d'une trappe gaz ou d'un chauffage ?",
+    "si": "Oui : bouteilles fermées, et contrôle en atelier avant de rallumer."
+   }
+  ],
+  "etapes": [
+   "Photos de loin puis de près, avec le lieu.",
+   "Constat si un tiers est en cause.",
+   "Déclaration à l'assurance avant réparation.",
+   "Bande d'étanchéité spécialisée sur les ouvertures."
+  ],
+  "solutions": [
+   {
+    "nom": "Pâte à polir sans silicone",
+    "pour": "Rayure superficielle",
+    "plus": "Une heure de travail",
+    "moins": "Ne rebouche rien",
+    "budget": "à partir d'une dizaine d'euros",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Stylo de retouche à la bonne teinte",
+    "pour": "Rayure profonde courte",
+    "plus": "Arrête la corrosion",
+    "moins": "Se voit de près",
+    "budget": "à voir en magasin ou en carrosserie",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Réparation de paroi avec empreinte du relief",
+    "pour": "Tôle martelée",
+    "plus": "Reproduit le grain",
+    "moins": "Peu d'ateliers",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Remplacement d'un panneau",
+    "pour": "Paroi percée ou décollée",
+    "plus": "Durable",
+    "moins": "Long, pièces à attendre",
+    "budget": "plusieurs milliers d'euros",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "La tôle d'une cellule ne fait que 0,6 à 0,8 mm : une chaise qui tombe suffit à la marquer",
+   "La peinture de cellule est trois fois plus fine que celle d'une voiture"
+  ],
+  "attention": "Vous avez heurté un pont ou un balcon : faites contrôler aussi le collage du toit, même si rien ne se voit.",
+  "astuce": "Reculez toujours avec quelqu'un dehors qui regarde le HAUT du véhicule.",
+  "voir": [
+   "p_carrosserie",
+   "accident-sinistre",
+   "polyester-fendu",
+   "baie-remplacer"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/werkstatt/lack-schaden-kratzer-wohnmobil-smart-repair/",
+    "titre": "Promobil — Réparer soi-même les petits dégâts de peinture",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/wohnmobil-reparatur-kosten-kalkulation-aufwand/",
+    "titre": "Promobil — Ce que coûtent les réparations de cellule",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.maif.fr/vehicule-mobilite/assurance-camping-car",
+    "titre": "MAIF — Assurance camping-car : ce qui est couvert",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "grele-reparer",
+  "theme": "cellule",
+  "type": "panne",
+  "titre": "La grêle a criblé mon toit : réparer, remplacer ou laisser ?",
+  "mots": [
+   "grêle",
+   "impacts de grêle",
+   "toit grêlé",
+   "bosses toit",
+   "orage grêlons",
+   "expert grêle",
+   "sinistre climatique",
+   "toit cabossé",
+   "dégât grêle camping-car"
+  ],
+  "reponse": "Déclarez tout de suite et ne réparez rien avant l'expert. Des bosses peu profondes se reprennent sans changer le toit : c'est deux à trois fois moins cher.",
+  "verifier": [
+   {
+    "quoi": "Les ouvertures",
+    "comment": "Contrôlez lanterneaux, panneaux, aérateurs, capot de climatisation.",
+    "si": "Fendus : protégez-les le jour même, l'eau passera là en premier."
+   },
+   {
+    "quoi": "La profondeur",
+    "comment": "Posez une règle sur une bosse.",
+    "si": "Moins de 4 mm : le toit peut en général être repris. Plus profond ou percé : remplacement."
+   },
+   {
+    "quoi": "Votre contrat",
+    "comment": "Cherchez la garantie « événements climatiques ».",
+    "si": "Absente : l'assurance ne paiera pas la carrosserie."
+   }
+  ],
+  "etapes": [
+   "Photos datées avec une pièce de monnaie pour l'échelle.",
+   "Déclaration dans le délai du contrat.",
+   "Demandez à l'expert : réparation ou remplacement, et l'effet sur la garantie d'étanchéité.",
+   "Demandez si vous pouvez continuer à rouler, étanchéité protégée."
+  ],
+  "solutions": [
+   {
+    "nom": "Accepter une indemnité et garder le toit bosselé",
+    "pour": "Vieux véhicule étanche",
+    "plus": "Voyage continue",
+    "moins": "Décote à la revente",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Masticage, ponçage, peinture du toit",
+    "pour": "Bosses de moins de 4 mm",
+    "plus": "On ne démonte pas les meubles",
+    "moins": "4 à 6 semaines",
+    "budget": "environ 6 000 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Revêtement de toit en résine ou mousse",
+    "pour": "Bosses légères, protection future",
+    "plus": "Isole et protège",
+    "moins": "1 à 1,5 kg de plus par m²",
+    "budget": "2 000 à 3 000 € cités",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Toit neuf",
+    "pour": "Toit percé ou très marqué",
+    "plus": "État neuf",
+    "moins": "Long, risque d'étanchéité à surveiller",
+    "budget": "15 000 à 17 000 €, plus pour un grand modèle",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Prix relevés en Allemagne en 2025-2026",
+   "Perte à la revente même pour des bosses légères : environ 2 500 €"
+  ],
+  "attention": "",
+  "astuce": "Une alerte orange aux orages ? Un hangar agricole, une station couverte ou un parking de grande hauteur valent mieux qu'une bâche : une housse ne protège pas de la grêle.",
+  "voir": [
+   "p_grele",
+   "accident-sinistre",
+   "infiltration-assurance",
+   "housse-choisir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/werkstatt/hagelschaeden-wohnmobil-reparatur-schutz/",
+    "titre": "Promobil — Grêle : réparer, protéger, assurer",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.maif.fr/vehicule-mobilite/assurance-camping-car",
+    "titre": "MAIF — Assurance camping-car : ce qui est couvert",
+    "langue": "fr"
+   },
+   {
+    "url": "https://passion.axa.fr/contents/dipa-cg/2024-07-dipa-camping-car.pdf",
+    "titre": "AXA — Document d'information, assurance camping-car (2024)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "rouille-fourgon",
+  "theme": "cellule",
+  "type": "panne",
+  "titre": "De la rouille apparaît sur mon fourgon : que faire ?",
+  "mots": [
+   "rouille fourgon",
+   "points de rouille",
+   "corrosion",
+   "bas de caisse rouillé",
+   "rouille passage de roue",
+   "rouille store",
+   "rouille gouttière",
+   "antirouille",
+   "ducato rouillé",
+   "cloques de peinture"
+  ],
+  "reponse": "Traitez dès le premier point : on enlève la rouille jusqu'au métal sain, on protège, on repeint. Une peinture posée sur la rouille cache le mal sans l'arrêter.",
+  "verifier": [
+   {
+    "quoi": "Les endroits habituels",
+    "comment": "Regardez bas de portes, passages de roues, gouttières, fixations du store et de la galerie, tour des baies posées après coup.",
+    "si": "Une cloque de peinture : la rouille travaille dessous."
+   },
+   {
+    "quoi": "La gravité",
+    "comment": "Piquez doucement avec un tournevis plat.",
+    "si": "Le métal résiste : traitement. Il s'enfonce : soudure en carrosserie."
+   },
+   {
+    "quoi": "Dedans aussi",
+    "comment": "Sous le tapis de cabine et dans les coffres.",
+    "si": "Eau stagnante : cherchez d'abord l'entrée d'eau."
+   }
+  ],
+  "etapes": [
+   "Nettoyez et séchez.",
+   "Poncez jusqu'au métal brillant, avec lunettes et masque.",
+   "Dégraissez, passez l'apprêt antirouille, puis la peinture à la teinte.",
+   "Protégez l'intérieur des creux avec une cire pour corps creux."
+  ],
+  "solutions": [
+   {
+    "nom": "Kit antirouille et stylo de retouche",
+    "pour": "Points isolés",
+    "plus": "Arrête le mal",
+    "moins": "Se voit un peu",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Cire pour corps creux et protection du dessous",
+    "pour": "Fourgon sain, bord de mer, routes salées",
+    "plus": "Prévention",
+    "moins": "À refaire",
+    "budget": "sur devis en atelier",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Carrosserie",
+    "pour": "Tôle percée ou structure",
+    "plus": "Solide, garanti",
+    "moins": "Prix",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Les tranches de tôle découpées pour une baie ou un lanterneau doivent toujours recevoir un antirouille"
+  ],
+  "attention": "Longerons, points de ceintures ou de suspension rouillés : contrôle dans un garage avant de reprendre la route.",
+  "astuce": "Rincez le dessous après chaque séjour à la neige ou en bord de mer.",
+  "voir": [
+   "p_rouille",
+   "x_rouille_caisse",
+   "sel-neige-mer",
+   "percer-toit"
+  ],
+  "sources": [
+   {
+    "url": "https://vansite.eu/fr/blog/camper-ausbau-rost-richtig-entfernen",
+    "titre": "VanSite — Enlever et traiter la rouille d'un fourgon",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/content/24-installer-remplacer-un-lanterneau-de-camping-car",
+    "titre": "H2R Équipements — Installer ou remplacer un lanterneau",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.matmut.fr/assurance/camping-car/conseils/comment-entretenir-camping-car",
+    "titre": "Matmut — Comment entretenir son camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "dessous-bois",
+  "theme": "cellule",
+  "type": "savoir-faire",
+  "titre": "Le dessous de mon camping-car est en bois : comment le protéger ?",
+  "mots": [
+   "plancher dessous bois",
+   "sous-caisse",
+   "dessous qui pourrit",
+   "protection dessous",
+   "plancher extérieur",
+   "bois noir sous le camping-car",
+   "blackson",
+   "antigravillon"
+  ],
+  "reponse": "Regardez-le une fois par an, surtout les bords et le tour des roues. S'il est sec et dur, un produit prévu pour les planchers de camping-car suffit ; s'il est mou, passez d'abord à l'atelier.",
+  "verifier": [
+   {
+    "quoi": "L'aspect",
+    "comment": "Véhicule sur pont ou fosse, avec une lampe.",
+    "si": "Teinte uniforme : bon. Zones noires ou qui pèlent : à traiter."
+   },
+   {
+    "quoi": "La dureté",
+    "comment": "Piquez les bords avec un tournevis.",
+    "si": "Il s'enfonce : bois atteint, la peinture ne servirait à rien."
+   },
+   {
+    "quoi": "Les passages",
+    "comment": "Regardez autour des tuyaux, réservoirs, marchepied.",
+    "si": "Joint absent : l'eau de route entre là."
+   }
+  ],
+  "etapes": [
+   "Demandez à profiter de la révision annuelle : le véhicule est déjà levé.",
+   "Lavez et laissez sécher plusieurs jours à l'abri.",
+   "Appliquez le produit sans couvrir les aérations ni les évacuations de gaz."
+  ],
+  "solutions": [
+   {
+    "nom": "Produit de protection pour plancher de camping-car",
+    "pour": "Bois sain, peinture usée",
+    "plus": "Repousse l'eau",
+    "moins": "Travail allongé, séchage long",
+    "budget": "12 à 31 € le produit",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Traitement en atelier",
+    "pour": "Pas de pont chez vous",
+    "plus": "Contrôle des joints compris",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Reprise d'une partie du plancher",
+    "pour": "Bois mou",
+    "plus": "Arrête la pourriture",
+    "moins": "Coûteux",
+    "budget": "plusieurs centaines à milliers d'euros",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Une lasure de jardin n'est pas faite pour cet usage"
+  ],
+  "attention": "Ne bouchez jamais une grille ronde ou un trou d'évacuation sous le plancher : c'est par là que sort le gaz en cas de fuite.",
+  "astuce": "",
+  "voir": [
+   "infiltration-reperer",
+   "sel-neige-mer",
+   "p_plancher"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/werkstatt/der-richtige-unterbodenschutz-1/",
+    "titre": "Promobil — Protéger le dessous du véhicule",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/feuchtigkeit-wasserschaden-wohnmobil-wohnwagen-pruefen/",
+    "titre": "Promobil — Dégât des eaux : repérer et réparer",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/quincaillerie/quincaillerie/mastics-et-colles/",
+    "titre": "Camping-car Plus — Mastics et colles : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "cles-doubles",
+  "theme": "cellule",
+  "type": "projet",
+  "titre": "J'ai trop de clés, ou une seule : comment refaire et simplifier ?",
+  "mots": [
+   "clés perdues",
+   "double de clé",
+   "trop de clés",
+   "même clé partout",
+   "barillet",
+   "changer barillet",
+   "clé portillon",
+   "clé cassée",
+   "trousseau",
+   "clé de soute",
+   "clé réservoir",
+   "serrure cellule"
+  ],
+  "reponse": "Relevez le numéro gravé sur la clé ou le barillet : il permet souvent de refaire un double. Vous pouvez aussi remplacer tous les barillets par un lot qui s'ouvre avec une seule clé.",
+  "verifier": [
+   {
+    "quoi": "Le numéro",
+    "comment": "Lisez la tête de la clé et la face de la serrure.",
+    "si": "Un code : double possible chez un serrurier ou en magasin d'accessoires."
+   },
+   {
+    "quoi": "Le type de serrure",
+    "comment": "Comptez les serrures identiques : porte, soute, gaz, cassette, eau.",
+    "si": "Même marque : un lot de barillets règle tout."
+   },
+   {
+    "quoi": "Votre double",
+    "comment": "Où est-il ?",
+    "si": "Rangé dans le camping-car, il ne sert à rien : gardez-le sur vous ou chez un proche."
+   }
+  ],
+  "etapes": [
+   "Photographiez les numéros de clés et gardez-les hors du véhicule.",
+   "Faites deux doubles avant le premier voyage.",
+   "Changez les barillets un par un, portillon ouvert, pour ne pas vous enfermer dehors."
+  ],
+  "solutions": [
+   {
+    "nom": "Double de clé",
+    "pour": "Une seule clé restante",
+    "plus": "Rapide",
+    "moins": "Il faut le numéro ou l'original",
+    "budget": "selon le modèle",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Lot de barillets à clé unique",
+    "pour": "Trousseau trop gros",
+    "plus": "Une clé pour tous les portillons",
+    "moins": "Vérifier la marque des serrures",
+    "budget": "environ 9 € l'unité, 20 € les 5",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Verrou de sécurité avec clé commune",
+    "pour": "Porte de cellule, soute",
+    "plus": "Dissuade le vol",
+    "moins": "Pose avec perçage",
+    "budget": "44 € le barillet, environ 110 € le verrou",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Serrurier ou concession",
+    "pour": "Porte bloquée, clé de contact perdue",
+    "plus": "Sans casse",
+    "moins": "Clé de contact à puce : plus cher",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Certains verrous de sécurité ont une combinaison unique : impossible de recommander un barillet plus tard, gardez bien toutes les clés"
+  ],
+  "attention": "",
+  "astuce": "Un coffre à code fixé sous le véhicule évite de casser une baie le jour où la clé reste dedans.",
+  "voir": [
+   "p_serrure",
+   "p_centralisation",
+   "p_vol",
+   "x_coffrefort"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/quincaillerie/quincaillerie/serrures-exterieures/barillet-zadi-as-seul-ou-en-lot-+-2-cles-11657.html",
+    "titre": "Camping-car Plus — Barillets de portillon en lot, même clé",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/securite-caravane/protection-antivol/serrures-imc-creations/barillet-imc-universel-+-2-cles-11980.html",
+    "titre": "Camping-car Plus — Barillets avec clés identiques",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/securite-caravane/protection-antivol/serrures-imc-creations/verrou-imc-porte-cellule-8164.html",
+    "titre": "Camping-car Plus — Verrou de porte de cellule",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "porte-gelee",
+  "theme": "cellule",
+  "type": "panne",
+  "titre": "La porte, le portillon ou la serrure sont gelés",
+  "mots": [
+   "porte gelée",
+   "serrure gelée",
+   "porte collée par le gel",
+   "soute gelée",
+   "portillon coincé glace",
+   "dégivrer serrure",
+   "porte bloquée le matin"
+  ],
+  "reponse": "Ne tirez pas : le joint se déchire et la poignée casse. Appuyez fort tout autour pour casser la glace, puis utilisez un dégivrant de serrure.",
+  "verifier": [
+   {
+    "quoi": "Ce qui bloque",
+    "comment": "La clé tourne-t-elle ?",
+    "si": "Non : serrure gelée. Oui, mais la porte colle : joint gelé."
+   },
+   {
+    "quoi": "Une autre entrée",
+    "comment": "Essayez les portes de cabine.",
+    "si": "On peut souvent pousser la porte de cellule de l'intérieur, où il fait plus chaud."
+   }
+  ],
+  "etapes": [
+   "Poussez la porte avec la paume, sur tout le tour.",
+   "Dégivrant dans la serrure, attendez, tournez sans forcer.",
+   "Une fois ouverte, séchez le joint et passez un soin caoutchouc."
+  ],
+  "solutions": [
+   {
+    "nom": "Dégivrant de serrure",
+    "pour": "Serrure gelée",
+    "plus": "Agit vite",
+    "moins": "Ne pas en mettre sur les baies acryliques",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Soin pour joints",
+    "pour": "Prévention",
+    "plus": "Le joint ne colle plus",
+    "moins": "À refaire avant l'hiver",
+    "budget": "à partir de 5 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Lubrifiant sec pour serrure",
+    "pour": "Prévention",
+    "plus": "Chasse l'humidité",
+    "moins": "",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Jamais d'eau chaude : elle regèle plus fort et peut fendre une baie.",
+  "astuce": "Gardez le dégivrant dans votre poche, pas dans le camping-car.",
+  "voir": [
+   "joints-caoutchouc",
+   "x_gelcabine",
+   "x_neige",
+   "p_serrure"
+  ],
+  "sources": [
+   {
+    "url": "https://camper.help/gummidichtung-an-tueren-fenstern-und-luken-richtig-pflegen/",
+    "titre": "Camper.help — Entretenir les joints caoutchouc sans fendre les baies",
+    "langue": "de"
+   },
+   {
+    "url": "https://camper.help/winter-checkliste/",
+    "titre": "Camper.help — Liste d'hivernage et de camping d'hiver",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "neige-toit",
+  "theme": "cellule",
+  "type": "savoir-faire",
+  "titre": "Faut-il enlever la neige et la glace du toit ?",
+  "mots": [
+   "neige sur le toit",
+   "poids de la neige",
+   "déneiger camping-car",
+   "glace toit",
+   "plaque de glace",
+   "balai neige",
+   "toit enneigé",
+   "surcharge neige"
+  ],
+  "reponse": "Quelques centimètres de poudreuse ne risquent rien. Enlevez-la si elle est épaisse, mouillée ou si vous chauffez, et toujours avant de rouler.",
+  "verifier": [
+   {
+    "quoi": "L'épaisseur et le type",
+    "comment": "Prenez une poignée de neige.",
+    "si": "Légère : pas pressé. Lourde et collante : dégagez vite."
+   },
+   {
+    "quoi": "Le chauffage",
+    "comment": "Chauffez-vous à bord ?",
+    "si": "La neige fond dessous puis regèle en plaque lourde : dégagez souvent."
+   },
+   {
+    "quoi": "Les sorties",
+    "comment": "Regardez cheminée de chauffage, aérations de toit et grilles du frigo.",
+    "si": "Bouchées : dégagez immédiatement, c'est une question d'air et de gaz brûlés."
+   }
+  ],
+  "etapes": [
+   "Échelle stable, chaussures antidérapantes, quelqu'un au sol.",
+   "Poussez la neige avec un balai à poils doux et long manche, sans gratter.",
+   "Laissez une fine couche plutôt que de racler le toit ou un panneau.",
+   "Dégagez doucement les lanterneaux, sans les ouvrir s'ils sont gelés."
+  ],
+  "solutions": [
+   {
+    "nom": "Balai souple télescopique",
+    "pour": "Séjour à la neige",
+    "plus": "Depuis l'échelle, sans monter",
+    "moins": "Encombrant",
+    "budget": "20 à 35 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Rallonge de cheminée d'hiver",
+    "pour": "Chauffage à sortie de toit",
+    "plus": "L'évacuation reste au-dessus de la neige",
+    "moins": "À retirer pour rouler",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Hangar ou carport",
+    "pour": "Stationnement d'hiver en montagne",
+    "plus": "Plus rien à déneiger",
+    "moins": "Prix",
+    "budget": "voir stockage",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Charge de toit courante d'un camping-car : 75 à 150 kg au total",
+   "5 cm de glace pèsent environ 45 kg par m²"
+  ],
+  "attention": "Une plaque de glace qui s'envole peut tuer un motard : ne démarrez jamais avec un toit gelé. Neige sur les évacuations : risque d'intoxication, le détecteur de monoxyde doit être en marche.",
+  "astuce": "Garez l'avant un peu plus haut : l'eau de fonte s'écoule au lieu de geler autour des lanterneaux.",
+  "voir": [
+   "x_neige",
+   "toit-marcher",
+   "p_detecteur",
+   "vehicule-hiver"
+  ],
+  "sources": [
+   {
+    "url": "https://www.autobild.de/artikel/schnee-chaos-gefahr-fuer-camper-dachlast-bei-wohnmobilen-28491377.html",
+    "titre": "Auto Bild / ADAC — Neige et charge de toit d'un camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.dometic.com/externalassets/dometic-midi-heki-s_54808.pdf",
+    "titre": "Notice de fabricant — Lanterneau : montage et consignes de sécurité",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/lavage-et-produits-d-entretien/",
+    "titre": "Camping-car Plus — Produits de lavage et d'entretien : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "vehicule-hiver",
+  "theme": "cellule",
+  "type": "savoir-faire",
+  "titre": "Mon camping-car est-il vraiment fait pour l'hiver ?",
+  "mots": [
+   "hivernable",
+   "grade 3",
+   "classe 3",
+   "norme hiver",
+   "EN 1646",
+   "camping-car hiver",
+   "isolation cellule",
+   "niveau III",
+   "camping-car pour le ski",
+   "résistant à l'hiver",
+   "tient au froid"
+  ],
+  "reponse": "Cherchez le niveau d'isolation dans les papiers : au niveau III, l'habitacle atteint 20 °C en partant de −15 °C et l'eau coule encore. Au niveau II, le test part de 0 °C : bien pour l'automne, limite à la neige.",
+  "verifier": [
+   {
+    "quoi": "Le niveau",
+    "comment": "Lisez le certificat de conformité, la brochure ou demandez au constructeur.",
+    "si": "« Niveau III » : prêt pour le gel. « Niveau II » : prudence sous 0 °C."
+   },
+   {
+    "quoi": "Les réservoirs",
+    "comment": "Où sont l'eau propre et les eaux usées ?",
+    "si": "Dans la cellule ou un double plancher chauffé : bon. Sous le véhicule, à l'air : ils gèlent."
+   },
+   {
+    "quoi": "Les vannes et tuyaux",
+    "comment": "Passez la main près des vannes, chauffage allumé.",
+    "si": "Froides : c'est là que ça gèlera."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Volets isolants extérieurs de cabine",
+    "pour": "Tous, dès 5 °C",
+    "plus": "Gros gain, moins de buée",
+    "moins": "À poser chaque soir",
+    "budget": "85 à 600 € selon le modèle",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Résistance ou plaque chauffante de réservoir 12 V",
+    "pour": "Réservoir sous le véhicule",
+    "plus": "Évite le gel, 30 à 90 W",
+    "moins": "Vide une petite batterie si elle reste allumée la nuit",
+    "budget": "36 à 174 € selon la taille, pose en plus",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Tapis et isolation du sol",
+    "pour": "Pieds froids",
+    "plus": "Confort immédiat",
+    "moins": "Poids",
+    "budget": "27 à 65 € le tapis à découper",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Changer de camping-car",
+    "pour": "Ski tous les hivers",
+    "plus": "Vrai confort",
+    "moins": "Budget",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Niveau II : de 0 à 20 °C en moins de 2 heures",
+   "Niveau III : de −15 à 20 °C en moins de 4 heures, puis essai de l'eau",
+   "L'écart entre les points mesurés ne doit pas dépasser 7 °C"
+  ],
+  "attention": "",
+  "astuce": "Pas de papier ? Un essai dans un camping à 1 000 m, une nuit de janvier, avec prise électrique : vous saurez tout le lendemain matin.",
+  "voir": [
+   "p_froid",
+   "neige-toit",
+   "rideaux-isolants",
+   "c_tank_gel"
+  ],
+  "sources": [
+   {
+    "url": "https://www.hymer.com/gb/en/motorhomes/winterized-motorhomes",
+    "titre": "Constructeur — Niveaux II et III de la norme EN 1646-1 expliqués",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/tests-conseils/tests/camping-d-hiver.php",
+    "titre": "TCS — Test de camping-cars en hiver",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/isolation-hivernage/equipement-special-hiver/",
+    "titre": "Camping-car Plus — Équipement spécial hiver : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "meuble-vis-arrachee",
+  "theme": "cellule",
+  "type": "panne",
+  "titre": "Une charnière ou une vis s'est arrachée dans un meuble",
+  "mots": [
+   "charnière arrachée",
+   "vis qui ne tient plus",
+   "porte de placard tombée",
+   "trou agrandi",
+   "vis dans le vide",
+   "meuble en contreplaqué",
+   "loquet cassé",
+   "placard qui s'ouvre en roulant",
+   "porte qui pend"
+  ],
+  "reponse": "Le bois des meubles de camping-car est très léger : remplissez le trou avec une pâte époxy pour bois, laissez durcir, puis revissez. Une vis plus grosse dans un trou abîmé ne tient pas longtemps.",
+  "verifier": [
+   {
+    "quoi": "L'ouverture de la porte",
+    "comment": "Regardez si elle cogne avant la fin de sa course.",
+    "si": "Oui : une porte forcée au-delà de l'angle prévu arrache ses vis."
+   },
+   {
+    "quoi": "Le verrouillage",
+    "comment": "Tirez sur la porte fermée.",
+    "si": "Elle s'ouvre sans presser le bouton : gâche à régler ou loquet à changer."
+   },
+   {
+    "quoi": "L'âge du véhicule",
+    "comment": "Regardez la date de facture.",
+    "si": "Encore sous garantie : photo et courrier à la concession avant de réparer."
+   }
+  ],
+  "etapes": [
+   "Videz le placard et démontez la charnière.",
+   "Enlevez le bois abîmé et la poussière.",
+   "Remplissez de pâte époxy bi-composant pour bois.",
+   "Poncez à ras, percez petit, revissez avec des vis neuves de même longueur.",
+   "Remettez le lourd en bas."
+  ],
+  "solutions": [
+   {
+    "nom": "Pâte époxy pour bois",
+    "pour": "Trou de vis agrandi",
+    "plus": "Solide, sans remplacer le panneau",
+    "moins": "Temps de séchage",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Loquet ou serrure à bouton-poussoir",
+    "pour": "Porte qui s'ouvre en roulant",
+    "plus": "Verrouille vraiment",
+    "moins": "Parfois un trou à percer",
+    "budget": "5 à 10 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Gâche neuve",
+    "pour": "Loquet qui n'accroche plus",
+    "plus": "Petite dépense",
+    "moins": "Bien relever le modèle",
+    "budget": "environ 2 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Panneau ou porte neuve",
+    "pour": "Panneau fendu",
+    "plus": "Comme neuf",
+    "moins": "Le décor n'existe parfois plus",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Dans un sondage de lecteurs en 2025, 34 % des propriétaires d'un véhicule de quatre ans ou moins citaient un souci de meuble"
+  ],
+  "attention": "Une porte haute qui s'ouvre en roulant peut blesser : bloquez-la avant de repartir.",
+  "astuce": "Un simple aimant ne suffit pas pour une porte haute : il tient à l'arrêt, pas au freinage.",
+  "voir": [
+   "p_placard",
+   "p_meuble",
+   "silence-en-roulant",
+   "garantie-commerciale"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/werkstatt/wohnwagen-ausgerissene-scharniere-schraube-sperrholz-reparieren/",
+    "titre": "Promobil — Charnières arrachées : refaire tenir les vis",
+    "langue": "de"
+   },
+   {
+    "url": "https://camperstyle.de/schloesser-beschlaege-und-scharniere-im-campingfahrzeug-formen-reparatur-ersatzteile-190438/",
+    "titre": "CamperStyle — Serrures, charnières et ferrures de meubles",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/neu-gekauft-schon-defekt-die-haeufigsten-probleme-junger-wohnmobile/",
+    "titre": "Promobil — Défauts fréquents des camping-cars récents",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/quincaillerie/quincaillerie/serrures-interieures/",
+    "titre": "Camping-car Plus — Serrures et ferrures de meubles : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "sol-changer",
+  "theme": "cellule",
+  "type": "projet",
+  "titre": "Je veux changer le sol ou enlever la moquette",
+  "mots": [
+   "changer le sol",
+   "lino",
+   "moquette sale",
+   "parquet pvc",
+   "refaire le plancher",
+   "sol abîmé",
+   "vinyle camping-car",
+   "enlever moquette",
+   "dalles clipsables",
+   "sol décollé"
+  ],
+  "reponse": "Le plus simple et le plus léger est un vinyle en rouleau, posé sur un plancher sec et ferme. Les lames clipsables sont jolies mais lourdes : vérifiez votre charge utile.",
+  "verifier": [
+   {
+    "quoi": "Le plancher",
+    "comment": "Appuyez du talon partout.",
+    "si": "Mou : réparez d'abord, un sol neuf cacherait la pourriture."
+   },
+   {
+    "quoi": "La hauteur",
+    "comment": "Mesurez l'espace sous les portes, tiroirs et trappes.",
+    "si": "Moins de 5 mm : choisissez un vinyle fin."
+   },
+   {
+    "quoi": "Le poids",
+    "comment": "Multipliez la surface par le poids au m² écrit sur l'emballage.",
+    "si": "4 m² de lames à 8,6 kg font près de 35 kg."
+   }
+  ],
+  "etapes": [
+   "Faites un gabarit en carton avec tous les angles.",
+   "Laissez libres les trappes, la fixation de table et les aérations du plancher.",
+   "Grattez la colle, poncez, bouchez les trous, dépoussiérez.",
+   "Finissez les bords au joint souple."
+  ],
+  "solutions": [
+   {
+    "nom": "Tapis sur mesure amovibles",
+    "pour": "Protéger sans travaux",
+    "plus": "Se lave, se change",
+    "moins": "Peut glisser",
+    "budget": "environ 53 € pour la cabine",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Vinyle en rouleau",
+    "pour": "Refaire tout le sol",
+    "plus": "Léger, une seule pièce, étanche",
+    "moins": "Découpe délicate",
+    "budget": "à voir en magasin de bricolage",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Lames PVC",
+    "pour": "Effet parquet",
+    "plus": "Pose facile",
+    "moins": "Lourd, joints nombreux",
+    "budget": "environ 15 € le m²",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Pose en atelier",
+    "pour": "Plancher à reprendre",
+    "plus": "Sol et support faits ensemble",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Lames PVC de 3 à 5 mm : de 8 à 20 kg par m² selon l'épaisseur",
+   "Retirer une moquette fait gagner une dizaine de kilos"
+  ],
+  "attention": "Ne recouvrez jamais une grille d'aération ou une évacuation de gaz dans le plancher.",
+  "astuce": "",
+  "voir": [
+   "p_plancher",
+   "poids-accessoires",
+   "dessous-bois",
+   "p_tapis"
+  ],
+  "sources": [
+   {
+    "url": "https://francoischarron.com/decrocher/vr-camping/comment-changer-le-revetement-de-plancher-de-sa-roulotte-ou-son-vr/BpoxEpqzpB/",
+    "titre": "François Charron — Changer le revêtement de sol d'un véhicule de loisirs",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.bricodepot.fr/p/5059340221700/lame-pvc-clipsable-l-15-x-l-93-5-cm-ep-3-2-mm",
+    "titre": "Brico Dépôt — Lame PVC clipsable 3,2 mm (poids, prix)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://images.ace.de/dokumente/reise/infografik-womo-zuladung-mit-qa.pdf",
+    "titre": "ACE — Poids des accessoires et charge utile d'un camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/isolation-hivernage/equipement-special-hiver/",
+    "titre": "Camping-car Plus — Équipement spécial hiver : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "silence-en-roulant",
+  "theme": "cellule",
+  "type": "savoir-faire",
+  "titre": "Ça claque et ça couine de partout en roulant : comment retrouver le silence ?",
+  "mots": [
+   "bruits en roulant",
+   "cliquetis",
+   "vaisselle qui bouge",
+   "grille du four",
+   "ça grince",
+   "tiroirs qui vibrent",
+   "bruit infernal",
+   "claquements",
+   "couinement",
+   "boucan derrière"
+  ],
+  "reponse": "Cherchez un bruit à la fois, avec un passager assis et attaché qui écoute. Vaisselle, grille du four, cintres et loquets font l'essentiel du vacarme.",
+  "verifier": [
+   {
+    "quoi": "Les objets",
+    "comment": "Roulez une fois placards vides.",
+    "si": "Silence : c'est votre chargement. Bruit : c'est le véhicule."
+   },
+   {
+    "quoi": "La grille du four et la vaisselle",
+    "comment": "Sortez-les et calez-les dans un torchon, sur le lit.",
+    "si": "Le bruit s'arrête : une pochette ou un antidérapant suffit."
+   },
+   {
+    "quoi": "Les portes et trappes",
+    "comment": "À l'arrêt, appuyez dessus et secouez.",
+    "si": "Du jeu : gâche à régler ou patin à coller."
+   },
+   {
+    "quoi": "Les joints",
+    "comment": "Écoutez dans les virages.",
+    "si": "Un couinement : un soin caoutchouc sur les joints de porte."
+   }
+  ],
+  "etapes": [
+   "Traitez une source, refaites le même trajet.",
+   "Posez des patins feutre ou des pastilles souples aux points de contact.",
+   "Rangez le lourd en bas, entre les essieux.",
+   "Notez ce qui reste et montrez-le à l'atelier."
+  ],
+  "solutions": [
+   {
+    "nom": "Antidérapant et séparateurs de vaisselle",
+    "pour": "Placards",
+    "plus": "Immédiat",
+    "moins": "Quelques centimètres perdus",
+    "budget": "à partir de quelques euros",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Bandes autoagrippantes et patins",
+    "pour": "Trappes, tiroirs, tablettes",
+    "plus": "Discret",
+    "moins": "À remplacer avec le temps",
+    "budget": "4 à 6 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Soin silicone pour joints",
+    "pour": "Couinements",
+    "plus": "Protège aussi du gel",
+    "moins": "À refaire",
+    "budget": "environ 5 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Contrôle de suspension et de carrosserie",
+    "pour": "Bruit sourd sous le plancher",
+    "plus": "Trouve un vrai défaut",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Personne ne marche derrière en roulant : celui qui écoute reste assis, ceinture attachée. Ne calez jamais une bouteille de gaz en bouchant les grilles du coffre.",
+  "astuce": "Prenez une vidéo du bruit avec le téléphone : l'atelier gagnera du temps.",
+  "voir": [
+   "p_bruits",
+   "x_craque",
+   "p_sifflement",
+   "ranger-soute",
+   "meuble-vis-arrachee"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/werkstatt/ratgeber-klappergeraeusche-reduzieren/",
+    "titre": "Promobil — Réduire les bruits dans le camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-interieur/amenagements-rangements/accessoires-rangement-cellule/",
+    "titre": "Camping-car Plus — Accessoires de rangement : prix relevés en décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/lavage-et-produits-d-entretien/",
+    "titre": "Camping-car Plus — Produits de lavage et d'entretien : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "matelas-choisir",
+  "theme": "cellule",
+  "type": "projet",
+  "titre": "Quel matelas choisir pour mon camping-car ?",
+  "mots": [
+   "matelas camping-car",
+   "matelas trop dur",
+   "matelas trop mou",
+   "mal dormir",
+   "matelas fourgon",
+   "changer matelas",
+   "épaisseur matelas",
+   "matelas lit central",
+   "matelas coupé",
+   "mémoire de forme",
+   "densité mousse"
+  ],
+  "reponse": "Pour un lit dormi souvent, visez 12 à 15 cm de mousse adaptée à votre poids, avec de l'air dessous. Pour quelques week-ends, un surmatelas suffit souvent.",
+  "verifier": [
+   {
+    "quoi": "L'âge",
+    "comment": "Cherchez l'étiquette.",
+    "si": "Plus de dix ans, ou un creux visible : à remplacer."
+   },
+   {
+    "quoi": "Le sommier",
+    "comment": "Dormez une nuit avec le matelas posé sur un bon lit.",
+    "si": "Bien dormi : c'est le sommier qui pose problème, pas le matelas."
+   },
+   {
+    "quoi": "Les mesures",
+    "comment": "Notez longueur, largeur, angles coupés, hauteur sous plafond.",
+    "si": "Forme spéciale : prenez du sur-mesure."
+   }
+  ],
+  "etapes": [
+   "Allongez-vous dix minutes, à deux, dans votre position habituelle avant d'acheter.",
+   "Vérifiez que le lit relevable se ferme encore avec le nouveau matelas.",
+   "Pesez l'ancien et le nouveau : l'écart compte dans la charge."
+  ],
+  "solutions": [
+   {
+    "nom": "Surmatelas",
+    "pour": "Matelas correct mais un peu dur",
+    "plus": "Le moins cher, amovible",
+    "moins": "Prend de la place",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Matelas mousse 10 cm, taille courante",
+    "pour": "Usage occasionnel",
+    "plus": "Léger",
+    "moins": "Un peu fin pour un grand gabarit",
+    "budget": "240 € environ",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Matelas mousse 12 cm plus 3 cm à mémoire de forme",
+    "pour": "Usage régulier",
+    "plus": "Confortable aux épaules et aux hanches",
+    "moins": "Plus chaud l'été",
+    "budget": "330 € environ",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Matelas pour petit lit de fourgon",
+    "pour": "Lit étroit ou coupé",
+    "plus": "S'adapte au véhicule",
+    "moins": "Peu de formes",
+    "budget": "380 à 450 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Densités relevées en magasin spécialisé : 25 à 28 kg/m³ ; plus c'est dense, plus la mousse garde sa forme",
+   "Épaisseurs relevées : 10 à 15 cm ; épaisseur courante selon un club : 14 cm"
+  ],
+  "attention": "",
+  "astuce": "Demandez la densité de la mousse, pas seulement son épaisseur : 12 cm denses valent mieux que 15 cm qui s'écrasent.",
+  "voir": [
+   "surmatelas-dos",
+   "matelas-sur-mesure",
+   "matelas-mouille",
+   "p_latte"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/remplacer-les-matelas-de-camping.php",
+    "titre": "TCS — Remplacer les matelas de camping",
+    "langue": "fr"
+   },
+   {
+    "url": "https://mon-camping-car.com/categorie-matelas-et-sur-matelas-1.html",
+    "titre": "Mon-camping-car.com — Matelas pour camping-car : prix relevés en décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/guter-schlaf-im-wohnmobil-erfahrungen-und-tipps/",
+    "titre": "Promobil — Bien dormir : expériences et conseils",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "surmatelas-dos",
+  "theme": "cellule",
+  "type": "manque",
+  "titre": "J'ai mal au dos après une nuit dans le camping-car",
+  "mots": [
+   "mal au dos",
+   "lit trop dur",
+   "mal dormir",
+   "lombaires",
+   "dos bloqué le matin",
+   "hanches douloureuses",
+   "sommier dur",
+   "lit inconfortable",
+   "insomnie camping-car",
+   "réveil cassé"
+  ],
+  "reponse": "Mettez le véhicule à niveau, puis essayez un surmatelas de 4 cm au moins. Si le lit creuse ou si les lattes touchent le fond, changez l'appui dessous avant le matelas.",
+  "verifier": [
+   {
+    "quoi": "Le niveau",
+    "comment": "Posez un niveau sur le lit.",
+    "si": "Penché : calez. Une petite pente suffit à gâcher la nuit."
+   },
+   {
+    "quoi": "Le creux",
+    "comment": "Tendez une ficelle d'un bord à l'autre.",
+    "si": "Creux bien visible : matelas usé."
+   },
+   {
+    "quoi": "L'appui",
+    "comment": "Soulevez le matelas.",
+    "si": "Planche pleine : dur et humide. Lattes cassées ou sans courbe : à remplacer."
+   },
+   {
+    "quoi": "L'oreiller",
+    "comment": "Dormez une nuit avec celui de la maison.",
+    "si": "Bien mieux : gardez-le à bord."
+   }
+  ],
+  "etapes": [
+   "Changez une seule chose à la fois et gardez-la trois nuits.",
+   "Couple de poids différents : préférez deux matelas ou un surmatelas en deux parties."
+  ],
+  "solutions": [
+   {
+    "nom": "Cales de mise à niveau",
+    "pour": "Lit penché",
+    "plus": "Règle aussi la douche et le frigo",
+    "moins": "À poser à chaque étape",
+    "budget": "18 à 60 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Surmatelas",
+    "pour": "Lit trop dur",
+    "plus": "Rapide",
+    "moins": "S'écrase s'il est trop mou",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Plots ou ressorts sous matelas",
+    "pour": "Planche pleine ou lattes dures",
+    "plus": "Confort et air dessous",
+    "moins": "Quelques centimètres de hauteur en plus",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Matelas neuf plus dense",
+    "pour": "Creux visible",
+    "plus": "Durable",
+    "moins": "Prix",
+    "budget": "240 à 450 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Un surmatelas utile fait 4 cm d'épaisseur ou plus",
+   "Certains lecteurs d'un magazine changent le matelas dès qu'il se creuse, vers 5 ou 6 ans"
+  ],
+  "attention": "Une douleur qui dure plus de quelques jours, ou qui descend dans la jambe, se montre à un médecin.",
+  "astuce": "",
+  "voir": [
+   "matelas-choisir",
+   "p_niveau",
+   "p_latte",
+   "banquette-confort"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/guter-schlaf-im-wohnmobil-erfahrungen-und-tipps/",
+    "titre": "Promobil — Bien dormir : expériences et conseils",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/wohnmobil-ergonomie-sitz-und-schlafkomfort-verbessern/",
+    "titre": "Promobil — Améliorer l'assise et le couchage",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/exterieur-cabine-cellule/cales-et-stabilisation/",
+    "titre": "Camping-car Plus — Cales et stabilisation : prix relevés en décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://mon-camping-car.com/categorie-matelas-et-sur-matelas-1.html",
+    "titre": "Mon-camping-car.com — Matelas pour camping-car : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "matelas-sur-mesure",
+  "theme": "cellule",
+  "type": "savoir-faire",
+  "titre": "Commander un matelas sur mesure sans se tromper",
+  "mots": [
+   "matelas coupé",
+   "angle coupé",
+   "pan coupé",
+   "gabarit matelas",
+   "matelas rond",
+   "matelas pour lit de pavillon",
+   "forme spéciale",
+   "matelas fourgon",
+   "découpe mousse"
+  ],
+  "reponse": "Envoyez un gabarit en papier ou carton à taille réelle, avec le mot « dessus » écrit dessus. Un matelas sur mesure n'est en général ni repris ni échangé.",
+  "verifier": [
+   {
+    "quoi": "Le côté",
+    "comment": "Écrivez « dessus », « tête » et « pieds » sur le gabarit.",
+    "si": "Sans cela, l'angle coupé peut arriver du mauvais côté."
+   },
+   {
+    "quoi": "La hauteur",
+    "comment": "Fermez le lit relevable avec une planche de l'épaisseur voulue.",
+    "si": "Ça force : choisissez plus fin."
+   },
+   {
+    "quoi": "Le passage",
+    "comment": "Mesurez la porte.",
+    "si": "Un matelas d'une seule pièce doit pouvoir entrer et se plier."
+   }
+  ],
+  "etapes": [
+   "Mesurez l'emplacement, pas l'ancien matelas : il s'est tassé.",
+   "Gardez un petit jeu pour glisser les draps.",
+   "Choisissez une housse lavable à glissière.",
+   "Pour un lit en plusieurs morceaux, numérotez chaque partie."
+  ],
+  "solutions": [
+   {
+    "nom": "Plaque de mousse à découper",
+    "pour": "Petit budget",
+    "plus": "Rapide",
+    "moins": "Housse à prévoir",
+    "budget": "220 € relevés pour une mousse dense de 198 × 160 × 10 cm",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Matelas pour van ou fourgon en taille courante",
+    "pour": "Modèles répandus",
+    "plus": "Prêt à poser",
+    "moins": "Peu de formes",
+    "budget": "380 à 450 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Fabrication sur gabarit",
+    "pour": "Lit central, angle coupé",
+    "plus": "Ajusté au centimètre",
+    "moins": "Attente, pas de reprise",
+    "budget": "sur devis",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Délai habituel : 2 à 5 semaines"
+  ],
+  "attention": "",
+  "astuce": "Photographiez le gabarit posé sur le lit et joignez l'image à la commande.",
+  "voir": [
+   "matelas-choisir",
+   "p_lit"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/remplacer-les-matelas-de-camping.php",
+    "titre": "TCS — Remplacer les matelas de camping",
+    "langue": "fr"
+   },
+   {
+    "url": "https://mon-camping-car.com/categorie-matelas-et-sur-matelas-1.html",
+    "titre": "Mon-camping-car.com — Matelas pour camping-car : prix relevés en décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-interieur/amenagements-rangements/housses-de-sieges/",
+    "titre": "Camping-car Plus — Housses de sièges, mousse, coussins : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "matelas-mouille",
+  "theme": "cellule",
+  "type": "panne",
+  "titre": "Le dessous de mon matelas est mouillé ou moisi",
+  "mots": [
+   "matelas humide",
+   "moisissure sous le matelas",
+   "condensation lit",
+   "taches noires matelas",
+   "dessous mouillé",
+   "lit humide le matin",
+   "alcôve humide",
+   "capucine mouillée"
+  ],
+  "reponse": "C'est la vapeur de votre corps qui se dépose sur une planche froide. Il faut faire passer de l'air dessous et relever le matelas chaque matin.",
+  "verifier": [
+   {
+    "quoi": "La cause",
+    "comment": "Séchez tout, puis regardez après une nuit froide sans pluie.",
+    "si": "De nouveau mouillé : condensation. Seulement après la pluie : infiltration, voyez la fiche."
+   },
+   {
+    "quoi": "Le support",
+    "comment": "Regardez sous le matelas.",
+    "si": "Planche pleine : la vapeur reste bloquée."
+   },
+   {
+    "quoi": "Les bords",
+    "comment": "Passez la main contre la paroi et la capucine.",
+    "si": "Matelas collé à la paroi froide : laissez un petit espace."
+   }
+  ],
+  "etapes": [
+   "Chaque matin, relevez le matelas dix minutes, une baie ouverte.",
+   "Séchez complètement avant de replier un lit de pavillon.",
+   "Moisissure : nettoyez avec un produit adapté, en aérant ; si l'intérieur sent, changez le matelas."
+  ],
+  "solutions": [
+   {
+    "nom": "Relever et aérer",
+    "pour": "Tout le monde",
+    "plus": "Gratuit",
+    "moins": "Tous les jours",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Sous-matelas en maille aérée",
+    "pour": "Planche pleine, fourgon, capucine",
+    "plus": "L'air circule, se découpe",
+    "moins": "Un peu de hauteur en plus",
+    "budget": "46 à 77 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Lattes, plots ou ressorts",
+    "pour": "Lit utilisé toute l'année",
+    "plus": "Plus de confort aussi",
+    "moins": "Plus haut, plus cher",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Isolation de la paroi du lit",
+    "pour": "Fourgon ou alcôve glacés",
+    "plus": "Supprime la surface froide",
+    "moins": "Travaux",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Un dormeur rejette environ 30 g de vapeur d'eau par heure",
+   "Air intérieur conseillé : entre 40 et 60 % d'humidité"
+  ],
+  "attention": "Des moisissures étendues irritent les poumons : ne dormez pas dedans, surtout enfants et personnes asthmatiques.",
+  "astuce": "Un hygromètre à quelques euros vous dit quand ouvrir la baie.",
+  "voir": [
+   "humid",
+   "p_buee",
+   "infiltration-reperer",
+   "literie-hiver"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/equipement-interieur/equipement-cabine-cellule/couchages-lits-tout-fait/sous-matelas-anti-humidite-aerocamp-12751.html",
+    "titre": "Camping-car Plus — Sous-matelas anti-humidité",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/comment-verifier-l-etancheite-d-un-camping-car",
+    "titre": "Wikicampers — Vérifier l'étanchéité d'un camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/de/camping-reisen/camping-insider/ratgeber/ausruestung/schimmelpilz-im-campingfahrzeug-unerwuenscht.php",
+    "titre": "TCS — Éviter la moisissure dans un véhicule de camping",
+    "langue": "de"
+   },
+   {
+    "url": "https://syskb.com/isoler-fourgon-vapeur-epaisseur/",
+    "titre": "SysKB — Isoler un fourgon : vapeur d'eau, condensation, épaisseurs",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "literie-hiver",
+  "theme": "cellule",
+  "type": "projet",
+  "titre": "Quelle literie pour ne pas avoir froid la nuit, sans trop chauffer ?",
+  "mots": [
+   "froid la nuit",
+   "couette hiver",
+   "duvet",
+   "sac de couchage",
+   "drap chauffant",
+   "couverture chauffante",
+   "lit tout fait",
+   "literie hiver",
+   "plaid",
+   "avoir froid au lit"
+  ],
+  "reponse": "Le froid vient surtout d'en dessous et des parois : isolez le dessous du matelas avant d'ajouter des couvertures. Une couette en deux épaisseurs sert toute l'année.",
+  "verifier": [
+   {
+    "quoi": "D'où vient le froid",
+    "comment": "Posez la main sous le matelas, puis sur la paroi, au réveil.",
+    "si": "Glacé dessous : isolez là. Glacé sur le côté : matelas à décoller de la paroi, ou paroi à isoler."
+   },
+   {
+    "quoi": "L'humidité",
+    "comment": "Touchez la couette le matin.",
+    "si": "Moite : trop de vapeur, il faut aérer, pas couvrir."
+   },
+   {
+    "quoi": "La prise de courant",
+    "comment": "Avez-vous le 230 V la nuit ?",
+    "si": "Oui : un surmatelas chauffant devient possible."
+   }
+  ],
+  "etapes": [
+   "Isolez la soute si elle est sous le lit.",
+   "Posez les volets isolants de cabine.",
+   "Gardez un chauffage doux et régulier plutôt que de couper toute la nuit."
+  ],
+  "solutions": [
+   {
+    "nom": "Couette quatre saisons en deux parties",
+    "pour": "Toute l'année",
+    "plus": "Légère, on sépare l'été",
+    "moins": "Séchage long",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Lit tout fait quatre saisons",
+    "pour": "Couchage étroit, lits jumeaux",
+    "plus": "Se fait en un geste",
+    "moins": "Taille à bien choisir",
+    "budget": "100 à 120 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Sous-matelas aéré",
+    "pour": "Lit sur planche ou au-dessus de la soute",
+    "plus": "Moins de froid et d'humidité",
+    "moins": "",
+    "budget": "46 à 77 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Surmatelas chauffant",
+    "pour": "Séjour branché",
+    "plus": "Chauffe le lit, pas tout le véhicule",
+    "moins": "Inutile sans prise ou grosse batterie",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Un modèle quatre saisons combine une couche de 150 g/m² et une de 200 g/m², à réunir l'hiver"
+  ],
+  "attention": "Jamais de réchaud, de barbecue ou de chauffage à flamme non prévu pour l'intérieur : danger de mort par monoxyde de carbone.",
+  "astuce": "",
+  "voir": [
+   "p_froid",
+   "matelas-mouille",
+   "rideaux-isolants",
+   "p_detecteur"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/equipement-interieur/equipement-cabine-cellule/couchages-lits-tout-fait/lit-tout-fait-4-saisons-capri-12350.html",
+    "titre": "Camping-car Plus — Lit tout fait quatre saisons",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-interieur/equipement-cabine-cellule/couchages-lits-tout-fait/sous-matelas-anti-humidite-aerocamp-12751.html",
+    "titre": "Camping-car Plus — Sous-matelas anti-humidité",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/remplacer-les-matelas-de-camping.php",
+    "titre": "TCS — Remplacer les matelas de camping",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "banquette-confort",
+  "theme": "cellule",
+  "type": "projet",
+  "titre": "La banquette est inconfortable ou usée : refaire la mousse et le tissu",
+  "mots": [
+   "banquette dure",
+   "dossier trop droit",
+   "refaire sellerie",
+   "tapissier",
+   "housse de banquette",
+   "coussins usés",
+   "mousse affaissée",
+   "tissu taché",
+   "mal assis",
+   "dînette",
+   "changer les housses",
+   "sellier"
+  ],
+  "reponse": "Commencez par la mousse : une mousse neuve plus dense redonne de l'assise sans changer le tissu. Une bonne assise est à 44-50 cm du sol.",
+  "verifier": [
+   {
+    "quoi": "La hauteur",
+    "comment": "Mesurez du sol au dessus du coussin tassé.",
+    "si": "Moins de 44 cm : on se relève mal, une mousse plus épaisse aide."
+   },
+   {
+    "quoi": "La profondeur",
+    "comment": "Assis au fond, passez deux doigts derrière le genou.",
+    "si": "Pas la place : assise trop profonde, ajoutez un coussin de dos."
+   },
+   {
+    "quoi": "La mousse",
+    "comment": "Appuyez avec le genou.",
+    "si": "Vous sentez la planche : mousse à changer."
+   },
+   {
+    "quoi": "Les ceintures",
+    "comment": "Regardez si la banquette porte des ceintures.",
+    "si": "Oui : gardez l'épaisseur et la fixation d'origine, demandez à l'atelier."
+   }
+  ],
+  "etapes": [
+   "Découpez un seul coussin pour essayer avant de tout commander.",
+   "Gardez les anciennes housses comme patron."
+  ],
+  "solutions": [
+   {
+    "nom": "Coussin de dos ou rehausseur",
+    "pour": "Gêne légère",
+    "plus": "Sans travaux",
+    "moins": "",
+    "budget": "13 à 60 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Mousse neuve plus dense",
+    "pour": "Coussins affaissés",
+    "plus": "Change tout pour peu",
+    "moins": "Housse parfois trop juste",
+    "budget": "220 € relevés pour une plaque de 198 × 160 × 10 cm",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Housses toutes faites",
+    "pour": "Sièges de cabine tachés",
+    "plus": "Lavables",
+    "moins": "Finition selon le modèle",
+    "budget": "36 à 320 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Réfection chez un sellier",
+    "pour": "Sellerie complète",
+    "plus": "Tissu, forme et mousse au choix",
+    "moins": "Budget et délai",
+    "budget": "sur devis, comparez-en deux",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Assise conseillée : 44 à 50 cm de haut, 43 à 48 cm de profondeur"
+  ],
+  "attention": "Une banquette qui sert de siège en roulant fait partie de la sécurité : ne modifiez ni ses fixations ni ses ceintures.",
+  "astuce": "",
+  "voir": [
+   "p_banquette",
+   "tissus-taches",
+   "moderniser-interieur",
+   "places-carte-grise"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/wohnmobil-ergonomie-sitz-und-schlafkomfort-verbessern/",
+    "titre": "Promobil — Améliorer l'assise et le couchage",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-interieur/amenagements-rangements/housses-de-sieges/",
+    "titre": "Camping-car Plus — Housses de sièges, mousse, coussins : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "rideaux-isolants",
+  "theme": "cellule",
+  "type": "projet",
+  "titre": "Rideaux, stores ou volets isolants : que mettre sur la cabine ?",
+  "mots": [
+   "rideau isolant",
+   "volet extérieur",
+   "isoplair",
+   "thermoval",
+   "rideau de cabine",
+   "occultant",
+   "buée pare-brise",
+   "froid par la cabine",
+   "chaleur pare-brise",
+   "isolant pare-brise",
+   "occulter",
+   "trop de lumière"
+  ],
+  "reponse": "L'extérieur est plus efficace : il arrête le froid et le soleil avant la vitre et réduit la buée. L'intérieur est moins cher, plus rapide et reste discret en ville.",
+  "verifier": [
+   {
+    "quoi": "Votre saison",
+    "comment": "Regardez quand vous dormez dehors.",
+    "si": "Gel ou forte chaleur : extérieur. Mi-saison : intérieur."
+   },
+   {
+    "quoi": "Où passe l'air froid",
+    "comment": "Passez la main près des portes de cabine, un soir de vent.",
+    "si": "Air froid en bas : ajoutez un rideau de séparation ou un tapis isolant."
+   },
+   {
+    "quoi": "Le départ d'urgence",
+    "comment": "Pouvez-vous rouler tout de suite ?",
+    "si": "Un volet extérieur demande de sortir : gardez-le pour les lieux sûrs."
+   }
+  ],
+  "etapes": [
+   "Relevez le modèle et l'année exacte du porteur.",
+   "Rangez-le sec, sinon il moisit dans son sac."
+  ],
+  "solutions": [
+   {
+    "nom": "Volets isolants intérieurs à ventouses",
+    "pour": "Petit budget, étape courte",
+    "plus": "Se posent vite, sans sortir",
+    "moins": "Buée derrière",
+    "budget": "55 à 70 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Isolant de cabine rembourré",
+    "pour": "Séjours d'hiver",
+    "plus": "Couvre toute la cabine",
+    "moins": "Encombrant",
+    "budget": "120 à 290 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Volet isolant extérieur",
+    "pour": "Hiver, canicule",
+    "plus": "Le plus efficace, moins de buée",
+    "moins": "À poser dehors, à sécher",
+    "budget": "environ 90 à 340 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Volet extérieur sur mesure d'intégral",
+    "pour": "Grand pare-brise",
+    "plus": "Couvre toute la face avant",
+    "moins": "Encombrant",
+    "budget": "environ 600 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Prix relevés en décembre 2026"
+  ],
+  "attention": "Retirez toujours le volet extérieur avant de démarrer, même pour déplacer le véhicule de dix mètres.",
+  "astuce": "",
+  "voir": [
+   "p_froid",
+   "p_buee",
+   "p_rideaux",
+   "p_chaleur"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/isolation-hivernage/rideaux-volets-isolants-exterieurs/",
+    "titre": "Camping-car Plus — Volets isolants extérieurs",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/isolation-hivernage/rideaux-volets-isolants-interieurs/",
+    "titre": "Camping-car Plus — Volets isolants intérieurs : prix relevés en décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/isolation-hivernage/equipement-special-hiver/",
+    "titre": "Camping-car Plus — Équipement spécial hiver : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "moustiquaire-porte",
+  "theme": "cellule",
+  "type": "manque",
+  "titre": "Les moustiques et les mouches entrent par la porte",
+  "mots": [
+   "moustiquaire de porte",
+   "rideau chenille",
+   "mouches",
+   "moustiques la nuit",
+   "porte coulissante moustiquaire",
+   "insectes à l'intérieur",
+   "moustiquaire hayon",
+   "moucherons"
+  ],
+  "reponse": "Un rideau à lanières ou une moustiquaire souple à moins de 40 € règle le cas de la plupart des portes. Une grande porte coulissante demande un modèle fait pour le véhicule.",
+  "verifier": [
+   {
+    "quoi": "L'ouverture",
+    "comment": "Mesurez largeur et hauteur du passage, poignées comprises.",
+    "si": "C'est la première chose demandée en magasin."
+   },
+   {
+    "quoi": "Les trous cachés",
+    "comment": "De jour, regardez de l'intérieur le tour de la porte et les passages de câbles.",
+    "si": "Un rai de lumière : un moustique y passe."
+   },
+   {
+    "quoi": "Les baies",
+    "comment": "Vérifiez chaque moustiquaire de baie et de lanterneau.",
+    "si": "Toile sortie du rail : une autre fiche traite la réparation."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Rideau à lanières ou chenille",
+    "pour": "Passage fréquent, chien",
+    "plus": "Pose simple",
+    "moins": "Laisse passer les tout petits",
+    "budget": "20 à 30 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Moustiquaire souple à couper ou adaptable",
+    "pour": "Porte de cellule",
+    "plus": "Très peu cher",
+    "moins": "Moins solide",
+    "budget": "15 à 39 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Moustiquaire de porte latérale ou de coffre de van",
+    "pour": "Van, fourgon",
+    "plus": "Faite pour le modèle",
+    "moins": "S'ôte pour rouler",
+    "budget": "170 à 220 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Moustiquaire plissée sur rail",
+    "pour": "Grande porte coulissante",
+    "plus": "Se ferme d'une main",
+    "moins": "Prix, pose précise",
+    "budget": "environ 400 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Prix relevés en décembre 2026"
+  ],
+  "attention": "Ne bouchez pas les aérations hautes et basses avec une toile fine : elle s'encrasse et l'air ne passe plus.",
+  "astuce": "Éteignez dedans avant d'ouvrir le soir : la lumière attire les insectes.",
+  "voir": [
+   "p_moustiques",
+   "p_insectes",
+   "aeration-obligatoire"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/equipement-interieur/amenagements-rangements/rideaux-de-porte-et-moustiquaires/",
+    "titre": "Camping-car Plus — Rideaux de porte et moustiquaires : prix relevés en décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/moustiquaire-remicare-fiat-long-porte-basse-avec-rail-de-table-1435x1250.html",
+    "titre": "Mon-camping-car.com — Moustiquaire plissée de porte coulissante",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/securite-caravane/protection-antivol/repulsifs-animaux-et-insectes/",
+    "titre": "Camping-car Plus — Répulsifs animaux et insectes : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "sable-poussiere",
+  "theme": "cellule",
+  "type": "manque",
+  "titre": "Le sable et la poussière entrent partout",
+  "mots": [
+   "sable dans le camping-car",
+   "poussière en piste",
+   "plage",
+   "sable dans la douche",
+   "nettoyer le sable",
+   "piste poussière",
+   "grains de sable",
+   "aspirateur",
+   "désert"
+  ],
+  "reponse": "Arrêtez le sable dehors : tapis, brosse et douchette avant de monter. Dedans, aspirez avant de laver, jamais l'inverse.",
+  "verifier": [
+   {
+    "quoi": "L'entrée",
+    "comment": "Regardez le sol devant la porte.",
+    "si": "Du sable directement : posez un grand tapis à mailles ouvertes."
+   },
+   {
+    "quoi": "La douche",
+    "comment": "Regardez combien de sable reste dans le bac.",
+    "si": "Beaucoup : le siphon et le réservoir d'eaux usées se rempliront."
+   },
+   {
+    "quoi": "Les rails",
+    "comment": "Regardez les rails de porte coulissante et de baies.",
+    "si": "Du sable : aspirez, ne poussez pas."
+   }
+  ],
+  "etapes": [
+   "Rincez les pieds dehors, à la douchette ou au jerrican.",
+   "Aspirez sols et rails.",
+   "Passez ensuite une microfibre humide."
+  ],
+  "solutions": [
+   {
+    "nom": "Tapis d'entrée et brosse",
+    "pour": "Plage",
+    "plus": "Le plus efficace pour le prix",
+    "moins": "Mouillé, il pèse",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Douchette extérieure",
+    "pour": "Plage, chien, vélo",
+    "plus": "Rince avant de monter",
+    "moins": "Consomme l'eau du bord",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Petit aspirateur 12 V ou sur batterie",
+    "pour": "Toute l'année",
+    "plus": "Rails et recoins",
+    "moins": "Encore un appareil à charger",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Sur les forums, on débat encore : le sable lourd peut rester au fond du réservoir d'eaux usées et user le joint de la vanne"
+  ],
+  "attention": "Ne poussez pas le sable dans les rails d'une porte coulissante : il use les galets.",
+  "astuce": "",
+  "voir": [
+   "retour-plage-desert",
+   "p_douchette",
+   "p_coulissante",
+   "nettoyer-interieur"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camperonline.it/forum/informarsi/comportamenti/ma-la-sabbia/113317",
+    "titre": "CamperOnLine — Le sable dans le camping-car",
+    "langue": "it"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "toit-marcher",
+  "theme": "cellule",
+  "type": "savoir-faire",
+  "titre": "Puis-je monter et marcher sur le toit de mon camping-car ?",
+  "mots": [
+   "monter sur le toit",
+   "toit praticable",
+   "marcher sur le toit",
+   "échelle",
+   "galerie",
+   "nettoyer le toit",
+   "toit qui plie",
+   "chute du toit",
+   "accès toit"
+  ],
+  "reponse": "Seulement si le constructeur l'indique. Dans le doute, travaillez depuis une échelle stable ou depuis le sol, avec un balai à long manche : c'est plus sûr pour vous et pour les joints.",
+  "verifier": [
+   {
+    "quoi": "La notice",
+    "comment": "Cherchez « toit praticable » dans le manuel.",
+    "si": "Rien d'écrit : considérez qu'il ne l'est pas."
+   },
+   {
+    "quoi": "Ce qui est posé dessus",
+    "comment": "Repérez lanterneaux, panneaux, câbles.",
+    "si": "Ne posez jamais le pied dessus, même un instant."
+   },
+   {
+    "quoi": "Le temps",
+    "comment": "Regardez si le toit est mouillé, gelé ou venteux.",
+    "si": "Oui : on ne monte pas."
+   }
+  ],
+  "etapes": [
+   "Échelle stable, sur sol dur, avec quelqu'un en bas.",
+   "Déplacez l'échelle au lieu de vous pencher.",
+   "Jamais de haute pression depuis une échelle : le recul du jet fait tomber."
+  ],
+  "solutions": [
+   {
+    "nom": "Balai télescopique",
+    "pour": "Lavage",
+    "plus": "Rien à monter",
+    "moins": "Le milieu du toit reste peu visible",
+    "budget": "20 à 35 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Échelle pliante ou télescopique",
+    "pour": "Contrôler les joints",
+    "plus": "Se range en soute",
+    "moins": "Un peu de poids en plus",
+    "budget": "90 à 152 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Contrôle du toit en atelier",
+    "pour": "Vertige, grande hauteur",
+    "plus": "Matériel adapté",
+    "moins": "",
+    "budget": "compris en général dans le contrôle d'étanchéité",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Une chute de trois mètres peut tuer : ne montez jamais seul ni fatigué.",
+  "astuce": "Un téléphone au bout d'une perche filme le toit en une minute.",
+  "voir": [
+   "nettoyer-toit",
+   "p_galerie",
+   "x_echelle",
+   "controle-etancheite-annuel"
+  ],
+  "sources": [
+   {
+    "url": "https://hg.eu/be-fr/conseils/lavage-camping-car",
+    "titre": "HG — Laver un camping-car : marche à suivre",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.kaercher.com/fr/services/services-home-garden/informations-generales/astuces-pour-garder-sa-maison-propre/nettoyer-son-camping-car.html",
+    "titre": "Kärcher — Comment nettoyer son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.dometic.com/externalassets/dometic-midi-heki-s_54808.pdf",
+    "titre": "Notice de fabricant — Lanterneau : montage et consignes de sécurité",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/portage/echelles/",
+    "titre": "Camping-car Plus — Échelles : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "toit-ancien",
+  "theme": "cellule",
+  "type": "projet",
+  "titre": "Mon toit a plus de quinze ans et les joints fatiguent : faut-il tout refaire ?",
+  "mots": [
+   "refaire le toit",
+   "toit vieux",
+   "résine de toit",
+   "peinture de toit",
+   "revêtement étanche",
+   "joints secs",
+   "toit qui craquelle",
+   "étanchéité complète",
+   "toit polyester poreux"
+  ],
+  "reponse": "Si la cellule est encore sèche, faites refaire les joints avant de penser à la résine. Un revêtement complet n'a de sens que sur un toit sain et sec.",
+  "verifier": [
+   {
+    "quoi": "L'humidité",
+    "comment": "Faites mesurer avant tout devis.",
+    "si": "Des zones humides : réparez dessous d'abord, une résine enfermerait l'eau."
+   },
+   {
+    "quoi": "Les joints",
+    "comment": "Regardez arêtes, lanterneaux, antennes.",
+    "si": "Tous secs et fendillés : reprise complète plutôt que des retouches."
+   },
+   {
+    "quoi": "Les vieux accessoires",
+    "comment": "Comptez antennes et panneaux inutiles.",
+    "si": "À retirer en même temps : autant de trous en moins."
+   }
+  ],
+  "etapes": [
+   "Demandez un devis séparé : joints d'arêtes, tour des lanterneaux, revêtement.",
+   "Demandez la durée de garantie écrite.",
+   "Demandez le poids ajouté."
+  ],
+  "solutions": [
+   {
+    "nom": "Reprise des seuls joints",
+    "pour": "Toit sain",
+    "plus": "Suffit souvent",
+    "moins": "À recontrôler chaque année",
+    "budget": "45 à 60 minutes de travail par mètre d'arête",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Revêtement en résine",
+    "pour": "Toit sain mais usé partout",
+    "plus": "Une peau continue",
+    "moins": "Température et temps sec exigés, dur à défaire",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Spray d'étanchéité",
+    "pour": "Dépannage",
+    "plus": "Immédiat",
+    "moins": "Court terme",
+    "budget": "environ 17 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Toit neuf",
+    "pour": "Toit pourri sur véhicule de valeur",
+    "plus": "Repart pour longtemps",
+    "moins": "Très cher",
+    "budget": "15 000 à 17 000 € relevés en Allemagne",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Une résine de toit se pose par temps sec, entre 5 et 25 °C"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "mastic-lequel",
+   "infiltration-prix",
+   "renover-vieux",
+   "toit-marcher"
+  ],
+  "sources": [
+   {
+    "url": "https://www.netzwelt.de/news/258608",
+    "titre": "Netzwelt — Toit qui fuit : résine et réparation",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/wohnmobil-reparatur-kosten-kalkulation-aufwand/",
+    "titre": "Promobil — Ce que coûtent les réparations de cellule",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/hagelschaeden-wohnmobil-reparatur-schutz/",
+    "titre": "Promobil — Grêle : réparer, protéger, assurer",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/quincaillerie/quincaillerie/mastics-et-colles/",
+    "titre": "Camping-car Plus — Mastics et colles : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "soute-isoler",
+  "theme": "cellule",
+  "type": "projet",
+  "titre": "Ma soute est froide et humide : comment l'isoler ?",
+  "mots": [
+   "soute froide",
+   "garage gelé",
+   "isoler la soute",
+   "plancher froid",
+   "condensation soute",
+   "porte de soute",
+   "humidité garage",
+   "lit froid au-dessus de la soute",
+   "coffre humide"
+  ],
+  "reponse": "Isolez d'abord les portillons et le plancher, puis chauffez un peu la soute. Ne bouchez jamais les grilles d'aération : elles servent à évacuer le gaz.",
+  "verifier": [
+   {
+    "quoi": "Le point froid",
+    "comment": "Un matin de gel, touchez portillon, plancher, côtés.",
+    "si": "Le plus froid se traite en premier."
+   },
+   {
+    "quoi": "L'eau",
+    "comment": "Regardez si l'eau vient du sol ou du joint de porte après la pluie.",
+    "si": "Oui : joint à changer avant d'isoler."
+   },
+   {
+    "quoi": "Les grilles",
+    "comment": "Repérez toutes les grilles basses et rondes.",
+    "si": "À laisser libres, toujours."
+   },
+   {
+    "quoi": "Le chauffage",
+    "comment": "Cherchez une bouche d'air chaud.",
+    "si": "Bouche fermée ou écrasée : ouvrez-la."
+   }
+  ],
+  "etapes": [
+   "Séchez la soute, posez un joint neuf si besoin.",
+   "Collez un isolant en mousse à cellules fermées sur le portillon.",
+   "Au sol, préférez un panneau rigide qui supporte les charges.",
+   "Gardez un vide d'air devant les grilles."
+  ],
+  "solutions": [
+   {
+    "nom": "Tapis isolant épais",
+    "pour": "Sol froid",
+    "plus": "S'enlève pour laver",
+    "moins": "Boit l'eau si mal choisi",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Mousse à cellules fermées sur portillon",
+    "pour": "Porte glacée",
+    "plus": "Pose rapide, légère",
+    "moins": "Surface à dégraisser",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Plancher isolant",
+    "pour": "Lit au-dessus, vélos lourds",
+    "plus": "Gain net",
+    "moins": "Perd un peu de hauteur, ajoute du poids",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Sortie d'air chaud en soute",
+    "pour": "Réservoirs ou batteries dans la soute",
+    "plus": "Protège aussi du gel",
+    "moins": "Travail sur le chauffage",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Coffre à gaz et grilles de plancher : on n'isole pas, on ne bouche pas, on ne perce pas.",
+  "astuce": "",
+  "voir": [
+   "p_soute",
+   "ranger-soute",
+   "literie-hiver",
+   "p_froid"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipp/leserfrage-isolation-waermeisolationswert-garagenboden-daemmung/",
+    "titre": "Promobil — Isoler le plancher de la soute",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/img/cms/CHECKLIST%20-%20normes%20AFNOR%20VASP%20H2R%20Equipements.pdf",
+    "titre": "H2R Équipements — Liste de contrôle des normes pour fourgon aménagé",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/comment-verifier-l-etancheite-d-un-camping-car",
+    "titre": "Wikicampers — Vérifier l'étanchéité d'un camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "secher-linge",
+  "theme": "cellule",
+  "type": "manque",
+  "titre": "Comment faire sécher le linge et les vêtements mouillés à bord ?",
+  "mots": [
+   "sécher le linge",
+   "vêtements mouillés",
+   "chaussures trempées",
+   "serviettes humides",
+   "étendoir",
+   "combinaison de ski",
+   "manteau mouillé",
+   "linge qui sent",
+   "anorak trempé"
+  ],
+  "reponse": "Dehors ou dans la salle d'eau, porte fermée et lanterneau ouvert. Jamais dans le salon la nuit : toute l'eau du linge finit dans les parois.",
+  "verifier": [
+   {
+    "quoi": "La place",
+    "comment": "Regardez si la douche a une barre et un lanterneau.",
+    "si": "Oui : c'est votre séchoir."
+   },
+   {
+    "quoi": "L'air",
+    "comment": "Suivez l'hygromètre.",
+    "si": "Plus de 70 % : ouvrez, le linge ne sèche plus et la moisissure s'installe."
+   },
+   {
+    "quoi": "La chaleur",
+    "comment": "Dirigez une bouche d'air chaud vers la douche.",
+    "si": "Chaud plus air qui sort : ça sèche. Chaud sans air : buée."
+   }
+  ],
+  "etapes": [
+   "Essorez fort, secouez dehors.",
+   "Espacez les vêtements d'une main.",
+   "Chaussures : ôtez les semelles, posez-les près d'une bouche d'air tiède, pas dessus.",
+   "Pour une grosse lessive, faites un arrêt en laverie avec sèche-linge."
+  ],
+  "solutions": [
+   {
+    "nom": "Porte-manteau ou barre extensible dans la douche",
+    "pour": "Quelques vêtements",
+    "plus": "Presque rien",
+    "moins": "Occupe la douche",
+    "budget": "9 à 12 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Étendoir de fenêtre ou de store",
+    "pour": "Beau temps",
+    "plus": "Grande surface",
+    "moins": "Pas partout permis en stationnement",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Déshumidificateur électrique",
+    "pour": "Hiver, branché",
+    "plus": "Sèche l'air et le linge",
+    "moins": "230 V, bruit",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Air intérieur conseillé : 40 à 60 % d'humidité ; au-delà de 70 %, risque de moisissure"
+  ],
+  "attention": "Ne posez jamais un tissu sur une sortie de chauffage, un convecteur ou au-dessus d'une plaque de cuisson.",
+  "astuce": "",
+  "voir": [
+   "humid",
+   "matelas-mouille",
+   "p_buee"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/comment-verifier-l-etancheite-d-un-camping-car",
+    "titre": "Wikicampers — Vérifier l'étanchéité d'un camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/de/camping-reisen/camping-insider/ratgeber/ausruestung/schimmelpilz-im-campingfahrzeug-unerwuenscht.php",
+    "titre": "TCS — Éviter la moisissure dans un véhicule de camping",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-interieur/amenagements-rangements/accessoires-rangement-cellule/",
+    "titre": "Camping-car Plus — Accessoires de rangement : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "laver-exterieur",
+  "theme": "entretien",
+  "type": "savoir-faire",
+  "titre": "Comment bien laver mon camping-car sans l'abîmer ?",
+  "mots": [
+   "laver le camping-car",
+   "nettoyage extérieur",
+   "shampoing",
+   "carrosserie sale",
+   "produit de lavage",
+   "mousses vertes",
+   "algues",
+   "éponge",
+   "laver la cellule",
+   "nettoyer carrosserie"
+  ],
+  "reponse": "Mouillez d'abord, savonnez un côté à la fois à l'ombre avec un shampoing pour carrosserie, rincez avant que ça sèche. Une ou deux fois par an suffisent, plus un rinçage après le sel ou la boue.",
+  "verifier": [
+   {
+    "quoi": "Le lieu",
+    "comment": "Trouvez une station avec portique haut ou box pour utilitaires.",
+    "si": "Dans la rue, c'est interdit : voyez la fiche dédiée."
+   },
+   {
+    "quoi": "Le soleil",
+    "comment": "Touchez la paroi.",
+    "si": "Chaude : attendez, le produit sécherait en traces."
+   },
+   {
+    "quoi": "Ce qui craint l'eau",
+    "comment": "Repérez grilles du frigo, cheminée, prises, joints.",
+    "si": "N'y dirigez jamais un jet fort."
+   }
+  ],
+  "etapes": [
+   "Toit, puis côtés, puis jantes.",
+   "Mouillez largement pour ramollir la poussière.",
+   "Appliquez le produit de bas en haut, rincez de haut en bas.",
+   "Baies : nettoyant acrylique et microfibre à part.",
+   "Séchez à la raclette souple ou à la microfibre."
+  ],
+  "solutions": [
+   {
+    "nom": "Shampoing carrosserie, avec ou sans cire",
+    "pour": "Lavage courant",
+    "plus": "Simple",
+    "moins": "",
+    "budget": "10 à 18 € le litre",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Balai de lavage télescopique à poils doux",
+    "pour": "Hautes parois et toit",
+    "plus": "Évite l'échelle",
+    "moins": "À rincer pour ne pas rayer",
+    "budget": "20 à 35 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Produit spécial mousses et insectes",
+    "pour": "Verdissures, résine",
+    "plus": "Agit sans gratter",
+    "moins": "Pas de produit pour terrasse : trop agressif",
+    "budget": "environ 15 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Nettoyage sans eau",
+    "pour": "Petites salissures, pénurie d'eau",
+    "plus": "Quelques litres économisés",
+    "moins": "Pas sur une paroi sableuse : ça raye",
+    "budget": "environ 16 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Pas de haute pression depuis une échelle : le recul du jet peut vous faire tomber.",
+  "astuce": "Deux seaux, un pour laver et un pour rincer l'éponge : moins de micro-rayures.",
+  "voir": [
+   "ou-laver",
+   "haute-pression",
+   "traces-noires",
+   "nettoyer-toit",
+   "p_lavage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.kaercher.com/fr/services/services-home-garden/informations-generales/astuces-pour-garder-sa-maison-propre/nettoyer-son-camping-car.html",
+    "titre": "Kärcher — Comment nettoyer son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://hg.eu/be-fr/conseils/lavage-camping-car",
+    "titre": "HG — Laver un camping-car : marche à suivre",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/wohnmobil-wohnwage-aussen-waschen/",
+    "titre": "Promobil — Laver l'extérieur du camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/lavage-et-produits-d-entretien/",
+    "titre": "Camping-car Plus — Produits de lavage et d'entretien : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "ou-laver",
+  "theme": "entretien",
+  "type": "admin",
+  "titre": "Où puis-je laver mon camping-car ? Ai-je le droit de le faire dans la rue ?",
+  "mots": [
+   "laver dans la rue",
+   "interdit de laver",
+   "station de lavage camping-car",
+   "portique hauteur",
+   "lavage poids lourd",
+   "laver chez moi",
+   "amende lavage",
+   "aire de lavage"
+  ],
+  "reponse": "Pas sur la voie publique : les eaux sales ne doivent pas couler dans la rue, l'amende est de 68 €. Allez dans une station avec box haut, ou une station pour poids lourds.",
+  "verifier": [
+   {
+    "quoi": "La hauteur",
+    "comment": "Lisez la hauteur du portique et comparez avec la vôtre, antenne comprise.",
+    "si": "Doute de quelques centimètres : n'entrez pas."
+   },
+   {
+    "quoi": "Chez vous",
+    "comment": "Demandez à la mairie si l'eau de lavage peut aller dans votre cour.",
+    "si": "Certaines communes l'interdisent aussi, surtout en période de sécheresse."
+   },
+   {
+    "quoi": "Les restrictions d'eau",
+    "comment": "Consultez les arrêtés en cours de votre département.",
+    "si": "Lavage interdit : seules certaines stations restent ouvertes."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Station avec box haut ou piste utilitaires",
+    "pour": "Lavage courant",
+    "plus": "Eau récupérée, légal",
+    "moins": "Hauteur à vérifier",
+    "budget": "au jeton ou à la carte",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Station poids lourds",
+    "pour": "Grand modèle",
+    "plus": "Passerelle parfois disponible",
+    "moins": "Demander si les camping-cars sont acceptés",
+    "budget": "selon la station",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Lavage par un professionnel",
+    "pour": "Pas le temps, toit difficile",
+    "plus": "Toit compris",
+    "moins": "Prix",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Produit sans eau",
+    "pour": "Petites salissures",
+    "plus": "Pas d'eau versée",
+    "moins": "Pas sur du sable ou de la boue",
+    "budget": "environ 16 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Amende forfaitaire : 68 €, jusqu'à 450 € au maximum"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "laver-exterieur",
+   "haute-pression",
+   "p_lavage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.largus.fr/actualite-automobile/peut-on-laver-sa-voiture-devant-chez-soi-ou-dans-la-rue-10637411.html",
+    "titre": "L'argus — Peut-on laver son véhicule dans la rue ?",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.kaercher.com/fr/services/services-home-garden/informations-generales/astuces-pour-garder-sa-maison-propre/nettoyer-son-camping-car.html",
+    "titre": "Kärcher — Comment nettoyer son camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "haute-pression",
+  "theme": "entretien",
+  "type": "savoir-faire",
+  "titre": "Haute pression ou rouleaux de lavage : est-ce risqué pour un camping-car ?",
+  "mots": [
+   "karcher",
+   "kärcher",
+   "nettoyeur haute pression",
+   "rouleaux de lavage",
+   "portique",
+   "tunnel de lavage",
+   "lavage automatique",
+   "distance jet",
+   "joints et haute pression"
+  ],
+  "reponse": "La haute pression, oui, à plus de 30 cm et jamais sur les joints, baies, grilles ou autocollants. Les rouleaux pour voitures, non.",
+  "verifier": [
+   {
+    "quoi": "La distance",
+    "comment": "Gardez la buse à plus de 30 cm, jet en éventail.",
+    "si": "Le jet fin d'une buse rotative décolle joints et décors."
+   },
+   {
+    "quoi": "Les zones interdites",
+    "comment": "Repérez grilles de frigo, cheminée, aérations, joints, prises, caméra.",
+    "si": "Un jet direct y pousse l'eau dedans."
+   },
+   {
+    "quoi": "Ce que dit le constructeur",
+    "comment": "Cherchez « lavage » dans la notice.",
+    "si": "Rien d'écrit : lavez à la main, d'autres disent non aux joints sous pression."
+   }
+  ],
+  "etapes": [
+   "Utilisez-la surtout sur les bas de caisse, passages de roues et dessous.",
+   "Pour le toit, une rallonge télescopique depuis le sol."
+  ],
+  "solutions": [
+   {
+    "nom": "Balai et basse pression",
+    "pour": "Cellule, baies, décors",
+    "plus": "Aucun risque",
+    "moins": "Plus long",
+    "budget": "20 à 35 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Haute pression à bonne distance",
+    "pour": "Dessous, roues, boue",
+    "plus": "Rapide",
+    "moins": "Attention aux joints",
+    "budget": "au jeton",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Portique pour camions, rouleau du toit arrêté",
+    "pour": "Grands modèles acceptés par la station",
+    "plus": "Rapide",
+    "moins": "Demander avant : store, antenne, panneaux",
+    "budget": "selon la station",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Distance minimale conseillée : 30 cm"
+  ],
+  "attention": "Les avis divergent : certains fabricants de produits déconseillent toute haute pression sur la cellule. Dans le doute, abstenez-vous.",
+  "astuce": "",
+  "voir": [
+   "laver-exterieur",
+   "sel-neige-mer",
+   "x_stickers"
+  ],
+  "sources": [
+   {
+    "url": "https://www.kaercher.com/fr/services/services-home-garden/informations-generales/astuces-pour-garder-sa-maison-propre/nettoyer-son-camping-car.html",
+    "titre": "Kärcher — Comment nettoyer son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://hg.eu/be-fr/conseils/lavage-camping-car",
+    "titre": "HG — Laver un camping-car : marche à suivre",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/wohnmobil-wohnwage-aussen-waschen/",
+    "titre": "Promobil — Laver l'extérieur du camping-car",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "nettoyer-toit",
+  "theme": "entretien",
+  "type": "savoir-faire",
+  "titre": "Comment nettoyer le toit, et faut-il vraiment le faire ?",
+  "mots": [
+   "laver le toit",
+   "toit vert",
+   "mousse sur le toit",
+   "toit sale",
+   "panneau solaire sale",
+   "coulures du toit",
+   "algues toit",
+   "balai toit"
+  ],
+  "reponse": "Oui, une à deux fois par an : c'est la saleté du toit qui coule en traces noires et cache les joints abîmés. Faites-le depuis le sol ou une échelle, au balai doux.",
+  "verifier": [
+   {
+    "quoi": "L'état",
+    "comment": "Filmez le toit avec un téléphone au bout d'une perche.",
+    "si": "Vert le long des arêtes : l'eau stagne, à nettoyer vite."
+   },
+   {
+    "quoi": "Les panneaux solaires",
+    "comment": "Regardez s'ils sont poussiéreux.",
+    "si": "Un nettoyage à l'eau rend une partie du courant perdu."
+   },
+   {
+    "quoi": "Les joints",
+    "comment": "Profitez-en pour regarder chaque tour de lanterneau.",
+    "si": "Fissuré : voyez la fiche mastic."
+   }
+  ],
+  "etapes": [
+   "Mouillez, laissez agir un shampoing doux, frottez au balai télescopique.",
+   "Rincez vers l'arrière, jamais sous les lanterneaux.",
+   "Enlevez feuilles et aiguilles, surtout près des évacuations."
+  ],
+  "solutions": [
+   {
+    "nom": "Balai télescopique",
+    "pour": "Tout le monde",
+    "plus": "Reste au sol ou à l'échelle",
+    "moins": "",
+    "budget": "20 à 35 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Nettoyant pour mousses et résine",
+    "pour": "Traces vertes, sève",
+    "plus": "Agit sans gratter",
+    "moins": "Vérifier qu'il convient au polyester et à l'acrylique",
+    "budget": "environ 15 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Nettoyage lors du contrôle d'étanchéité",
+    "pour": "Vertige, grande hauteur",
+    "plus": "Toit vu par un professionnel",
+    "moins": "",
+    "budget": "à demander avec la révision",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Les produits anti-mousse pour terrasse sont trop agressifs pour une cellule. Toit mouillé = toit glissant : n'y montez pas.",
+  "astuce": "",
+  "voir": [
+   "toit-marcher",
+   "traces-noires",
+   "h_solaire",
+   "laver-exterieur"
+  ],
+  "sources": [
+   {
+    "url": "https://www.kaercher.com/fr/services/services-home-garden/informations-generales/astuces-pour-garder-sa-maison-propre/nettoyer-son-camping-car.html",
+    "titre": "Kärcher — Comment nettoyer son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://hg.eu/be-fr/conseils/lavage-camping-car",
+    "titre": "HG — Laver un camping-car : marche à suivre",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/wohnmobil-wohnwage-aussen-waschen/",
+    "titre": "Promobil — Laver l'extérieur du camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/lavage-et-produits-d-entretien/",
+    "titre": "Camping-car Plus — Produits de lavage et d'entretien : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "traces-noires",
+  "theme": "entretien",
+  "type": "panne",
+  "titre": "De longues traces noires coulent sur les côtés",
+  "mots": [
+   "traces noires",
+   "coulures noires",
+   "stries noires",
+   "trainées sous les fenêtres",
+   "black streaks",
+   "traces de pluie",
+   "dégoulinures",
+   "lignes noires"
+  ],
+  "reponse": "La pluie entraîne la saleté du toit et des joints. Utilisez un nettoyant spécial traces noires, puis lavez le toit et cirez : elles reviendront bien moins vite.",
+  "verifier": [
+   {
+    "quoi": "D'où ça part",
+    "comment": "Remontez la trace jusqu'en haut.",
+    "si": "D'un joint noirci : nettoyez-le et contrôlez-le. D'une gouttière : elle est bouchée ou absente."
+   },
+   {
+    "quoi": "Trace ou rayure ?",
+    "comment": "Passez le doigt mouillé.",
+    "si": "Elle s'éclaircit : simple saleté."
+   },
+   {
+    "quoi": "Rouille ?",
+    "comment": "Regardez la couleur.",
+    "si": "Brune sous une vis ou un store : à traiter, ce n'est pas de la saleté."
+   }
+  ],
+  "etapes": [
+   "Lavez d'abord le toit.",
+   "Pulvérisez, laissez agir le temps indiqué sans laisser sécher.",
+   "Essuyez à la microfibre, rincez.",
+   "Terminez par une cire."
+  ],
+  "solutions": [
+   {
+    "nom": "Nettoyant traces noires",
+    "pour": "Toutes les cellules",
+    "plus": "Efface sans gratter",
+    "moins": "À refaire",
+    "budget": "10 à 19 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Cire ou shampoing à la cire",
+    "pour": "Après nettoyage",
+    "plus": "La saleté accroche moins",
+    "moins": "À renouveler",
+    "budget": "environ 10 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Petites gouttières au-dessus des baies",
+    "pour": "Traces toujours au même endroit",
+    "plus": "Écarte l'eau de la paroi",
+    "moins": "Pose propre nécessaire",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Pas de poudre à récurer ni d'éponge abrasive : la trace partirait avec le brillant.",
+  "astuce": "",
+  "voir": [
+   "nettoyer-toit",
+   "polir-lustrer",
+   "x_gouttiere"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/wohnmobil-wohnwage-aussen-waschen/",
+    "titre": "Promobil — Laver l'extérieur du camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://blog.campingworld.com/learn-to-rv/how-to-remove-black-streaks-on-rv/",
+    "titre": "Camping World — Enlever et éviter les traces noires",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/lavage-et-produits-d-entretien/",
+    "titre": "Camping-car Plus — Produits de lavage et d'entretien : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "polir-lustrer",
+  "theme": "entretien",
+  "type": "projet",
+  "titre": "Ma carrosserie est terne et farineuse : polir ou lustrer ?",
+  "mots": [
+   "camping-car terne",
+   "peinture passée",
+   "polyester farineux",
+   "polish",
+   "lustrage",
+   "cire",
+   "rénover gelcoat",
+   "blanc jauni",
+   "faire briller",
+   "oxydé",
+   "microfibre"
+  ],
+  "reponse": "Polir enlève la fine couche abîmée et rend le brillant ; la cire le protège ensuite. Testez toujours sur un petit carré caché.",
+  "verifier": [
+   {
+    "quoi": "Le doigt",
+    "comment": "Passez un chiffon sombre sur la paroi propre.",
+    "si": "Il blanchit : surface oxydée, le polissage aide."
+   },
+   {
+    "quoi": "La matière",
+    "comment": "Demandez à la concession : tôle peinte ou polyester.",
+    "si": "Le produit n'est pas le même."
+   },
+   {
+    "quoi": "L'épaisseur",
+    "comment": "Regardez angles et arêtes.",
+    "si": "C'est là que la peinture est la plus fine : ne pas insister."
+   }
+  ],
+  "etapes": [
+   "Lavez, séchez, travaillez à l'ombre par petites zones.",
+   "Commencez par le produit le moins abrasif.",
+   "Protégez baies, joints et autocollants.",
+   "Finissez par une cire ou une protection."
+  ],
+  "solutions": [
+   {
+    "nom": "Shampoing à la cire",
+    "pour": "Encore brillant",
+    "plus": "Quelques minutes",
+    "moins": "Effet court",
+    "budget": "environ 10 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Crème de rénovation puis polish de finition",
+    "pour": "Polyester terne",
+    "plus": "Vrai changement",
+    "moins": "Une journée de bras",
+    "budget": "22 à 28 € par produit",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Polissage par un professionnel",
+    "pour": "Grand véhicule, forte oxydation",
+    "plus": "Résultat régulier",
+    "moins": "",
+    "budget": "à partir de 300 € environ relevés en Allemagne",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Nouvelle peinture partielle",
+    "pour": "Vernis parti",
+    "plus": "Remet à neuf",
+    "moins": "Cher",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Le vernis d'une cellule est bien plus fin que celui d'une voiture : 35 à 40 millièmes de millimètre contre 120 à 140"
+  ],
+  "attention": "Pas de polisseuse sur les baies en acrylique ni sur les bandes décoratives.",
+  "astuce": "",
+  "voir": [
+   "ceramique",
+   "traces-noires",
+   "choc-branche"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/werkstatt/keramikversiegelung-schutzschicht-wohnmobil/",
+    "titre": "Promobil — Traitement céramique d'un camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/lack-schaden-kratzer-wohnmobil-smart-repair/",
+    "titre": "Promobil — Réparer soi-même les petits dégâts de peinture",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/lavage-et-produits-d-entretien/",
+    "titre": "Camping-car Plus — Produits de lavage et d'entretien : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "ceramique",
+  "theme": "entretien",
+  "type": "projet",
+  "titre": "Le traitement céramique vaut-il son prix ?",
+  "mots": [
+   "céramique",
+   "traitement céramique",
+   "nano",
+   "protection carrosserie",
+   "hydrophobe",
+   "vitrification",
+   "coating",
+   "lotus"
+  ],
+  "reponse": "Il protège plusieurs années et facilite le lavage, mais coûte 1 500 € et plus. Sur un véhicule ancien ou si vous lavez volontiers, un bon polissage plus une cire suffit.",
+  "verifier": [
+   {
+    "quoi": "L'état",
+    "comment": "Votre carrosserie est-elle propre et brillante ?",
+    "si": "Non : il faut polir avant, sinon la saleté reste enfermée dessous."
+   },
+   {
+    "quoi": "L'usage",
+    "comment": "Dort-il dehors toute l'année ?",
+    "si": "Oui : le traitement est plus utile."
+   },
+   {
+    "quoi": "Le devis",
+    "comment": "Vérifiez : lavage, polissage, nombre de couches, toit, garantie.",
+    "si": "Polissage absent : méfiance."
+   }
+  ],
+  "etapes": [
+   "Ne lavez pas pendant la première semaine.",
+   "Demandez que baies et joints soient protégés du produit."
+  ],
+  "solutions": [
+   {
+    "nom": "Cire ou shampoing à la cire",
+    "pour": "Petit budget",
+    "plus": "Facile",
+    "moins": "À refaire plusieurs fois par an",
+    "budget": "environ 10 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Protection « nano »",
+    "pour": "Entre-deux",
+    "plus": "Pose simple",
+    "moins": "Environ 6 mois",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Céramique posée par un spécialiste",
+    "pour": "Véhicule récent, dehors",
+    "plus": "3 ans ou plus selon le produit",
+    "moins": "2 à 3 jours d'immobilisation",
+    "budget": "environ 1 500 €, plus si l'on ajoute la cabine",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Exemple d'un magazine : 1 500 € pour une cellule de 7 m, 2 à 3 jours de travail",
+   "Attendre une semaine avant le premier lavage"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "polir-lustrer",
+   "laver-exterieur"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/werkstatt/keramikversiegelung-schutzschicht-wohnmobil/",
+    "titre": "Promobil — Traitement céramique d'un camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/lavage-et-produits-d-entretien/",
+    "titre": "Camping-car Plus — Produits de lavage et d'entretien : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "jantes-nettoyer",
+  "theme": "entretien",
+  "type": "savoir-faire",
+  "titre": "Comment nettoyer mes jantes et enjoliveurs ?",
+  "mots": [
+   "jantes sales",
+   "poussière de frein",
+   "jante alu",
+   "enjoliveur",
+   "jante noire",
+   "nettoyer roues",
+   "jante piquée",
+   "rouille jante acier"
+  ],
+  "reponse": "À froid, avec un nettoyant sans acide pour jantes, un pinceau souple et beaucoup d'eau. Profitez-en pour regarder les pneus et les écrous.",
+  "verifier": [
+   {
+    "quoi": "La température",
+    "comment": "Touchez la jante.",
+    "si": "Chaude : attendez, le produit la tacherait."
+   },
+   {
+    "quoi": "Le métal",
+    "comment": "Alu, acier peint ou plastique ?",
+    "si": "Choisissez un produit marqué pour cette matière."
+   },
+   {
+    "quoi": "Le pneu",
+    "comment": "Regardez flancs, usure et valves.",
+    "si": "Craquelures ou bosses : voyez la fiche pneus."
+   }
+  ],
+  "etapes": [
+   "Rincez, pulvérisez, laissez agir sans sécher, brossez, rincez.",
+   "Essuyez pour éviter les gouttes blanches."
+  ],
+  "solutions": [
+   {
+    "nom": "Nettoyant jantes sans acide",
+    "pour": "Toutes jantes",
+    "plus": "Doux",
+    "moins": "Pas miracle sur une jante attaquée",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Brosse ou pinceau à jantes",
+    "pour": "Recoins",
+    "plus": "Réutilisable",
+    "moins": "",
+    "budget": "quelques euros",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Rénovation de jante",
+    "pour": "Jante alu piquée",
+    "plus": "Aspect neuf",
+    "moins": "Faire contrôler la jante",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Pas de produit gras ni de brillant pneu sur les disques de frein ou la bande de roulement. Une fuite sur la jante côté intérieur : garage, sans rouler.",
+  "astuce": "",
+  "voir": [
+   "tyres",
+   "laver-exterieur"
+  ],
+  "sources": [
+   {
+    "url": "https://www.kaercher.com/fr/services/services-home-garden/informations-generales/astuces-pour-garder-sa-maison-propre/nettoyer-les-jantes.html",
+    "titre": "Kärcher — Nettoyer les jantes",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/nettoyant-jante-alu-moove-500-ml.html",
+    "titre": "Mon-camping-car.com — Nettoyant pour jantes alu",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "insectes-avant",
+  "theme": "entretien",
+  "type": "savoir-faire",
+  "titre": "Des centaines d'insectes sont collés à l'avant",
+  "mots": [
+   "moustiques écrasés",
+   "insectes collés",
+   "capucine sale",
+   "pare-brise insectes",
+   "démoustiquer",
+   "bouillie d'insectes",
+   "face avant sale",
+   "moucherons collés"
+  ],
+  "reponse": "Le jour même, une microfibre mouillée suffit. Séchés, posez un démoustiqueur, attendez et essuyez : gratter raye.",
+  "verifier": [
+   {
+    "quoi": "Le temps écoulé",
+    "comment": "Regardez si c'est sec.",
+    "si": "Sec depuis plusieurs jours : laissez le produit travailler deux fois."
+   },
+   {
+    "quoi": "La surface",
+    "comment": "Verre, acrylique ou peinture ?",
+    "si": "Sur l'acrylique, un produit marqué compatible seulement."
+   }
+  ],
+  "etapes": [
+   "Mouillez avec une microfibre bien trempée, attendez cinq minutes.",
+   "Essuyez sans frotter.",
+   "Cirez la face avant avant l'été : ils accrochent moins."
+  ],
+  "solutions": [
+   {
+    "nom": "Microfibre et eau",
+    "pour": "Le soir même",
+    "plus": "Gratuit",
+    "moins": "À faire vite",
+    "budget": "2 à 4 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Nettoyant insectes et résine",
+    "pour": "Insectes secs",
+    "plus": "Ramollit",
+    "moins": "Temps d'attente",
+    "budget": "environ 15 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Cire ou shampoing à la cire",
+    "pour": "Avant l'été",
+    "plus": "Prévention",
+    "moins": "",
+    "budget": "environ 10 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne lavez pas les optiques et les baies à l'éponge à récurer.",
+  "astuce": "Remplissez votre lave-glace avec un produit d'été : pare-brise propre, conduite plus sûre.",
+  "voir": [
+   "laver-exterieur",
+   "baie-nettoyer",
+   "p_essuieglace"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/wohnmobil-wohnwage-aussen-waschen/",
+    "titre": "Promobil — Laver l'extérieur du camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/lavage-et-produits-d-entretien/",
+    "titre": "Camping-car Plus — Produits de lavage et d'entretien : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "sel-neige-mer",
+  "theme": "entretien",
+  "type": "savoir-faire",
+  "titre": "Retour du ski ou du bord de mer : comment enlever le sel ?",
+  "mots": [
+   "sel de déneigement",
+   "sel de mer",
+   "corrosion",
+   "laver le dessous",
+   "retour du ski",
+   "bord de mer rouille",
+   "routes salées",
+   "châssis",
+   "embruns"
+  ],
+  "reponse": "Rincez le dessous et les passages de roues dès que possible, idéalement dans les deux jours, par température au-dessus de 5 °C. La pluie ne suffit pas.",
+  "verifier": [
+   {
+    "quoi": "Les zones",
+    "comment": "Regardez sous le véhicule avec une lampe.",
+    "si": "Croûte blanche dans les recoins : sel."
+   },
+   {
+    "quoi": "La température",
+    "comment": "Vérifiez la météo.",
+    "si": "Sous 3 °C, l'eau gèle dans les serrures et joints : attendez."
+   },
+   {
+    "quoi": "Les points de rouille",
+    "comment": "Regardez marchepied, attelage, fixations du store.",
+    "si": "À traiter dès le premier point."
+   }
+  ],
+  "etapes": [
+   "Station avec lavage du dessous, ou lance basse tournée vers le haut.",
+   "Insistez sur roues, freins, marchepied, attelage.",
+   "Rincez aussi vélos et porte-vélos.",
+   "Roulez quelques kilomètres pour sécher les freins."
+  ],
+  "solutions": [
+   {
+    "nom": "Rinçage sous pression du dessous",
+    "pour": "Après chaque séjour",
+    "plus": "Le plus efficace",
+    "moins": "",
+    "budget": "au jeton",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Protection du dessous en bombe ou au pinceau",
+    "pour": "Avant l'hiver, métal sain",
+    "plus": "Ralentit la rouille",
+    "moins": "À refaire",
+    "budget": "12 à 31 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Contrôle du châssis sur pont",
+    "pour": "Une fois par an",
+    "plus": "On voit tout",
+    "moins": "",
+    "budget": "avec la révision",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Sur routes salées tous les jours : un rinçage toutes les deux semaines"
+  ],
+  "attention": "Pas de graisse ni de produit protecteur sur les freins, l'échappement ou les tuyaux de gaz.",
+  "astuce": "",
+  "voir": [
+   "rouille-fourgon",
+   "dessous-bois",
+   "haute-pression",
+   "p_chaines"
+  ],
+  "sources": [
+   {
+    "url": "https://blog.piecesetpneus.com/lavage-hivernal-rincer-le-sel-sous-le-chassis-pour-eviter-la-corrosion/",
+    "titre": "Pièces et Pneus — Rincer le sel sous le châssis",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.kaercher.com/fr/services/services-home-garden/informations-generales/astuces-pour-garder-sa-maison-propre/nettoyer-son-camping-car.html",
+    "titre": "Kärcher — Comment nettoyer son camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "retour-plage-desert",
+  "theme": "entretien",
+  "type": "savoir-faire",
+  "titre": "Retour de plage ou de piste : comment tout dépoussiérer ?",
+  "mots": [
+   "sable partout",
+   "retour du maroc",
+   "piste",
+   "poussière",
+   "désert",
+   "sable dans les rails",
+   "nettoyage après voyage",
+   "filtre à air",
+   "boue séchée"
+  ],
+  "reponse": "Souffler et aspirer d'abord, laver ensuite. Dehors, rincez sans frotter : le sable raye.",
+  "verifier": [
+   {
+    "quoi": "Les rails",
+    "comment": "Porte coulissante, baies, stores.",
+    "si": "Ça grince : aspirez avant de rouvrir en grand."
+   },
+   {
+    "quoi": "Les grilles",
+    "comment": "Regardez grilles du frigo et du chauffage.",
+    "si": "Couvertes de poussière : aspirez de l'extérieur sans démonter."
+   },
+   {
+    "quoi": "Le moteur",
+    "comment": "Le filtre à air est-il dans le carnet ?",
+    "si": "Après de la piste : à contrôler tout de suite, sans attendre l'échéance."
+   }
+  ],
+  "etapes": [
+   "Sortez tapis, coussins et housses, secouez dehors.",
+   "Aspirez de haut en bas, tiroirs compris.",
+   "Rincez l'extérieur à grande eau avant tout balai.",
+   "Videz et rincez les eaux usées : le sable s'y dépose."
+  ],
+  "solutions": [
+   {
+    "nom": "Aspirateur et brosse souple",
+    "pour": "Tout le monde",
+    "plus": "Gratuit si vous l'avez",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Filtre à air et filtre d'habitacle",
+    "pour": "Longues pistes",
+    "plus": "Protège le moteur et l'air de la cabine",
+    "moins": "",
+    "budget": "selon le véhicule",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Nettoyage complet en centre",
+    "pour": "Après un grand voyage",
+    "plus": "Tissus et recoins",
+    "moins": "Prix",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "sable-poussiere",
+   "p_coulissante",
+   "nettoyer-interieur"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camperonline.it/forum/informarsi/comportamenti/ma-la-sabbia/113317",
+    "titre": "CamperOnLine — Le sable dans le camping-car",
+    "langue": "it"
+   },
+   {
+    "url": "https://blog.piecesetpneus.com/?p=163347",
+    "titre": "Pièces et Pneus — Entretien du porteur d'un camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "nettoyer-interieur",
+  "theme": "entretien",
+  "type": "savoir-faire",
+  "titre": "Le grand nettoyage intérieur, dans quel ordre ?",
+  "mots": [
+   "nettoyer l'intérieur",
+   "ménage camping-car",
+   "poussière",
+   "meubles gras",
+   "nettoyage de printemps",
+   "cuisine grasse",
+   "désinfecter",
+   "plan de travail",
+   "salle de bain sale"
+  ],
+  "reponse": "De haut en bas et du propre vers le sale : placards, meubles, tissus, cuisine, salle d'eau, sol en dernier. Peu d'eau, et on aère jusqu'au séchage.",
+  "verifier": [
+   {
+    "quoi": "La matière des meubles",
+    "comment": "Regardez si c'est un décor plastifié.",
+    "si": "Presque toujours : produit neutre, pas d'abrasif ni de solvant."
+   },
+   {
+    "quoi": "Les recoins",
+    "comment": "Tiroirs sortis, regardez derrière.",
+    "si": "Miettes et traces : c'est ce qui attire souris et fourmis."
+   },
+   {
+    "quoi": "L'eau",
+    "comment": "Regardez l'éponge.",
+    "si": "Trempée : elle gonfle le bois aux joints."
+   }
+  ],
+  "etapes": [
+   "Videz et aspirez les placards.",
+   "Essuyez à la microfibre presque sèche.",
+   "Hotte, four et plaque : dégraissant, bouteille de gaz fermée.",
+   "Salle d'eau : produit pour plastiques, sans acétone.",
+   "Sol, puis portes ouvertes une heure."
+  ],
+  "solutions": [
+   {
+    "nom": "Nettoyant dégraissant toutes surfaces",
+    "pour": "Cuisine, meubles",
+    "plus": "Un seul produit",
+    "moins": "Essayer sur un coin",
+    "budget": "environ 11 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Nettoyant salle d'eau pour plastique",
+    "pour": "Douche, lavabo",
+    "plus": "Ne fendille pas le bac",
+    "moins": "",
+    "budget": "5 à 9 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Nettoyage par un professionnel",
+    "pour": "Avant une vente, après location",
+    "plus": "Gain de temps",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Pas d'eau versée sur les prises, spots et tableaux. Ne mélangez jamais deux produits de nettoyage.",
+  "astuce": "",
+  "voir": [
+   "tissus-taches",
+   "odeur-tabac",
+   "joint-douche-moisi",
+   "souris-prevenir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipp/ratgeber-gerueche-entfernen-im-wohnmobil-jetzt-bei-promobil",
+    "titre": "Promobil — Enlever les odeurs dans le camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/tests/30138-pratique-15-etapes-cles-pour-bien-hiverner-son-camping-car/",
+    "titre": "Camping-car.com — 15 étapes pour bien hiverner",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/lavage-et-produits-d-entretien/",
+    "titre": "Camping-car Plus — Produits de lavage et d'entretien : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "tissus-taches",
+  "theme": "entretien",
+  "type": "savoir-faire",
+  "titre": "Des taches sur les banquettes, rideaux ou moquette",
+  "mots": [
+   "tache banquette",
+   "tissu taché",
+   "nettoyer sellerie",
+   "moquette sale",
+   "vin rouge",
+   "café renversé",
+   "injecteur extracteur",
+   "alcantara",
+   "housses lavables",
+   "tache de gras"
+  ],
+  "reponse": "Absorbez sans frotter, puis une mousse pour tissus testée d'abord sous le coussin. Pour toute la sellerie, louez un injecteur-extracteur et laissez sécher un jour complet.",
+  "verifier": [
+   {
+    "quoi": "L'étiquette",
+    "comment": "Cherchez une fermeture à glissière et un symbole de lavage.",
+    "si": "Lavable : déhoussez, lavez à froid, remettez légèrement humide."
+   },
+   {
+    "quoi": "Le test",
+    "comment": "Essayez au dos ou dessous.",
+    "si": "La couleur part : arrêtez, demandez à un professionnel."
+   },
+   {
+    "quoi": "L'humidité",
+    "comment": "Appuyez une main sèche deux heures après.",
+    "si": "Mouillé dedans : aérez et chauffez, sinon moisissure."
+   }
+  ],
+  "etapes": [
+   "Travaillez du bord de la tache vers le centre.",
+   "Tamponnez à l'eau claire, puis à sec.",
+   "Relevez les coussins pour sécher."
+  ],
+  "solutions": [
+   {
+    "nom": "Mousse pour tissus et moquettes",
+    "pour": "Taches isolées",
+    "plus": "Peu d'eau, sèche vite",
+    "moins": "Pas sur tous les tissus",
+    "budget": "11 à 21 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Injecteur-extracteur en location",
+    "pour": "Toute la sellerie",
+    "plus": "Aspire la saleté",
+    "moins": "Une journée de séchage",
+    "budget": "tarif du loueur",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Housses neuves",
+    "pour": "Tissu usé",
+    "plus": "Change aussi le style",
+    "moins": "Bien choisir la forme",
+    "budget": "à partir de 36 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Nettoyage professionnel",
+    "pour": "Cuir, alcantara, grosse tache",
+    "plus": "Moins de risque",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Séchez complètement avant de refermer le véhicule.",
+  "astuce": "",
+  "voir": [
+   "banquette-confort",
+   "odeur-animaux",
+   "matelas-mouille"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/lavage-et-produits-d-entretien/",
+    "titre": "Camping-car Plus — Produits de lavage et d'entretien : prix relevés en décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-interieur/amenagements-rangements/housses-de-sieges/",
+    "titre": "Camping-car Plus — Housses de sièges, mousse, coussins : prix relevés en décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/schimmelgefahr-im-wohnmobil-warum-sie-die-polster-im-winter-aufstellen-sollten/",
+    "titre": "Promobil — Coussins et matelas l'hiver : éviter la moisissure",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "odeur-tabac",
+  "theme": "entretien",
+  "type": "panne",
+  "titre": "Mon camping-car d'occasion sent le tabac froid",
+  "mots": [
+   "odeur de cigarette",
+   "tabac froid",
+   "fumeur",
+   "odeur incrustée",
+   "ça sent la clope",
+   "désodoriser",
+   "ozone",
+   "enlever odeur",
+   "ancien propriétaire fumeur"
+  ],
+  "reponse": "L'odeur est dans les tissus, le plafond et les filtres, pas dans l'air. Lavez tout ce qui est textile et les surfaces ; l'ozone, fait par un professionnel, vient en dernier.",
+  "verifier": [
+   {
+    "quoi": "Les tissus",
+    "comment": "Mettez un coussin et un rideau dehors deux jours, puis sentez-les.",
+    "si": "L'odeur reste : à laver ou à remplacer."
+   },
+   {
+    "quoi": "Les surfaces",
+    "comment": "Passez une microfibre blanche humide au plafond.",
+    "si": "Elle jaunit : le goudron est là, nettoyez tout."
+   },
+   {
+    "quoi": "Les filtres",
+    "comment": "Quand le filtre d'habitacle a-t-il été changé ?",
+    "si": "Inconnu : changez-le."
+   }
+  ],
+  "etapes": [
+   "Aérez en grand plusieurs jours, par temps sec.",
+   "Lavez rideaux et housses, nettoyez plafond, meubles, intérieur des placards.",
+   "Changez le filtre d'habitacle et ceux de la climatisation.",
+   "Recommencez les textiles s'il reste une odeur."
+  ],
+  "solutions": [
+   {
+    "nom": "Nettoyants textiles et surfaces",
+    "pour": "Odeur moyenne",
+    "plus": "Traite la cause",
+    "moins": "Une à deux journées",
+    "budget": "11 à 21 € par produit",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Matelas, rideaux et moquette neufs",
+    "pour": "Odeur forte",
+    "plus": "Radical",
+    "moins": "Budget",
+    "budget": "voir les fiches literie et sol",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Traitement à l'ozone par un professionnel",
+    "pour": "Odeur qui résiste",
+    "plus": "Détruit l'odeur au lieu de la masquer",
+    "moins": "Personne à bord, longue aération, peut abîmer caoutchoucs",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "L'ozone est un gaz irritant et dangereux : jamais de présence humaine ni animale pendant le traitement, et on aère longuement après.",
+  "astuce": "À l'achat, sentez le véhicule avant tout le monde : le nez s'habitue en quelques minutes.",
+  "voir": [
+   "x_odeur_origine",
+   "p_odeurs",
+   "nettoyer-interieur",
+   "verifier-occasion"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipp/ratgeber-gerueche-entfernen-im-wohnmobil-jetzt-bei-promobil",
+    "titre": "Promobil — Enlever les odeurs dans le camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.electroguide.com/generateur-ozone-odeur-cigarette/",
+    "titre": "Electroguide — Ozone contre l'odeur de tabac : effet et dangers",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/lavage-et-produits-d-entretien/",
+    "titre": "Camping-car Plus — Produits de lavage et d'entretien : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "odeur-animaux",
+  "theme": "entretien",
+  "type": "panne",
+  "titre": "Ça sent le chien, ou un animal a fait pipi",
+  "mots": [
+   "odeur de chien",
+   "poils",
+   "pipi de chat",
+   "urine",
+   "odeur d'animal",
+   "accident du chien",
+   "poils partout",
+   "allergie chien",
+   "puces"
+  ],
+  "reponse": "Urine : absorbez, puis un nettoyant enzymatique, qui mange l'odeur. Un parfum la cache deux jours et l'animal revient au même endroit.",
+  "verifier": [
+   {
+    "quoi": "L'endroit exact",
+    "comment": "Sentez à ras du sol, coussin par coussin.",
+    "si": "Coussin touché : traitez la mousse, pas seulement la housse."
+   },
+   {
+    "quoi": "Les poils",
+    "comment": "Regardez aérations, filtre de climatisation, rails.",
+    "si": "Ils gardent l'odeur : aspirez et changez les filtres."
+   },
+   {
+    "quoi": "Les puces",
+    "comment": "Regardez vos chevilles et le pelage.",
+    "si": "Oui : traiter l'animal et le véhicule en même temps, avec le vétérinaire."
+   }
+  ],
+  "etapes": [
+   "Épongez sans frotter, à froid.",
+   "Appliquez le nettoyant enzymatique, laissez agir le temps indiqué.",
+   "Laissez sécher à l'air, sans chauffer.",
+   "Lavez la literie de l'animal toutes les semaines en voyage."
+  ],
+  "solutions": [
+   {
+    "nom": "Nettoyant enzymatique",
+    "pour": "Urine, vomi, odeur organique",
+    "plus": "Agit à la source",
+    "moins": "Temps de pose long",
+    "budget": "16 à 18 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Housse lavable sur la banquette",
+    "pour": "Chien à bord",
+    "plus": "Se retire en une minute",
+    "moins": "À laver souvent",
+    "budget": "à partir de 36 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Mousse de coussin neuve",
+    "pour": "Urine passée à travers",
+    "plus": "Règle définitivement",
+    "moins": "Housse à laver aussi",
+    "budget": "220 € relevés pour une grande plaque",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Pas d'eau de Javel sur l'urine : le mélange dégage un gaz irritant.",
+  "astuce": "",
+  "voir": [
+   "p_chien",
+   "p_odeurs",
+   "tissus-taches"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipp/ratgeber-gerueche-entfernen-im-wohnmobil-jetzt-bei-promobil",
+    "titre": "Promobil — Enlever les odeurs dans le camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/lavage-et-produits-d-entretien/",
+    "titre": "Camping-car Plus — Produits de lavage et d'entretien : prix relevés en décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-interieur/amenagements-rangements/housses-de-sieges/",
+    "titre": "Camping-car Plus — Housses de sièges, mousse, coussins : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "joint-douche-moisi",
+  "theme": "entretien",
+  "type": "panne",
+  "titre": "Les joints de la douche ou de l'évier sont noirs",
+  "mots": [
+   "joint noir",
+   "moisissure douche",
+   "silicone moisi",
+   "joint évier",
+   "joint salle de bain",
+   "noirci",
+   "champignon",
+   "refaire joint douche"
+  ],
+  "reponse": "Un joint noirci en profondeur se change, il ne se nettoie pas. Nettoyez d'abord, et s'il reste noir, retirez-le entièrement et refaites-le.",
+  "verifier": [
+   {
+    "quoi": "La profondeur",
+    "comment": "Passez un produit anti-moisissure pour sanitaire, attendez, rincez.",
+    "si": "Encore noir : la moisissure est dedans."
+   },
+   {
+    "quoi": "Le collage",
+    "comment": "Tirez doucement un bord.",
+    "si": "Il se décolle : l'eau passe derrière, à refaire vite."
+   },
+   {
+    "quoi": "Le bac",
+    "comment": "Appuyez du pied, regardez les angles.",
+    "si": "Fissure ou souplesse : c'est le bac qu'il faut réparer d'abord."
+   }
+  ],
+  "etapes": [
+   "Coupez et retirez tout l'ancien joint avec une spatule en plastique.",
+   "Nettoyez, laissez sécher un à deux jours, lanterneau ouvert.",
+   "Posez un joint sanitaire anti-moisissure, lissez, laissez sécher 24 heures.",
+   "Aérez après chaque douche."
+  ],
+  "solutions": [
+   {
+    "nom": "Joint silicone sanitaire",
+    "pour": "Tour de bac, lavabo, évier",
+    "plus": "Souple, traité anti-moisissure",
+    "moins": "À l'intérieur seulement, jamais sur le toit",
+    "budget": "environ 12 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Reprise par l'atelier",
+    "pour": "Bac fissuré, plancher mou",
+    "plus": "Évite l'infiltration",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Produit anti-moisissure : aérez, gants, et jamais mélangé à un autre produit.",
+  "astuce": "",
+  "voir": [
+   "p_bacdouche",
+   "p_portedouche",
+   "humid",
+   "nettoyer-interieur"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/quincaillerie/quincaillerie/mastics-et-colles/",
+    "titre": "Camping-car Plus — Mastics et colles : prix relevés en décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/de/camping-reisen/camping-insider/ratgeber/ausruestung/schimmelpilz-im-campingfahrzeug-unerwuenscht.php",
+    "titre": "TCS — Éviter la moisissure dans un véhicule de camping",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/comment-verifier-l-etancheite-d-un-camping-car",
+    "titre": "Wikicampers — Vérifier l'étanchéité d'un camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "store-nettoyer",
+  "theme": "entretien",
+  "type": "savoir-faire",
+  "titre": "Nettoyer la toile du store et la garder sans moisissure",
+  "mots": [
+   "store sale",
+   "toile verte",
+   "store moisi",
+   "laver store",
+   "feuilles dans le store",
+   "toile de store",
+   "imperméabiliser",
+   "auvent sale",
+   "taches noires store"
+  ],
+  "reponse": "Rentré mouillé, il moisit : redéployez-le dès le premier soleil. Un nettoyant spécial toile, un balai doux, rinçage, séchage complet, puis un imperméabilisant.",
+  "verifier": [
+   {
+    "quoi": "La matière",
+    "comment": "Toile plastifiée ou tissu ?",
+    "si": "Le produit n'est pas le même : regardez l'étiquette ou la notice."
+   },
+   {
+    "quoi": "Les feuilles",
+    "comment": "Regardez dans le carter et derrière la barre.",
+    "si": "Paquets de feuilles : ils retiennent l'eau et pourrissent."
+   },
+   {
+    "quoi": "Les trous",
+    "comment": "Regardez la toile à contre-jour.",
+    "si": "Petits trous : pièce de réparation ; couture ouverte : atelier."
+   }
+  ],
+  "etapes": [
+   "Ouvrez à moitié, brossez à sec.",
+   "Lavez dessus et dessous, rincez.",
+   "Laissez sécher ouvert, sans vent fort.",
+   "Imperméabilisez une toile en tissu qui boit l'eau."
+  ],
+  "solutions": [
+   {
+    "nom": "Nettoyant pour store et auvent",
+    "pour": "Taches, verdissures",
+    "plus": "Respecte la toile",
+    "moins": "",
+    "budget": "15 à 28 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Imperméabilisant",
+    "pour": "Toile en tissu",
+    "plus": "L'eau perle de nouveau",
+    "moins": "Temps sec",
+    "budget": "11 à 24 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Toile neuve",
+    "pour": "Toile cuite ou déchirée",
+    "plus": "Garde le mécanisme",
+    "moins": "Main-d'œuvre",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Jamais de store ouvert sans surveillance pour sécher : une rafale l'arrache.",
+  "astuce": "",
+  "voir": [
+   "h_store",
+   "p_ventstore",
+   "laver-exterieur"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/lavage-et-produits-d-entretien/",
+    "titre": "Camping-car Plus — Produits de lavage et d'entretien : prix relevés en décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camper.help/winter-checkliste/",
+    "titre": "Camper.help — Liste d'hivernage et de camping d'hiver",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ }
+]

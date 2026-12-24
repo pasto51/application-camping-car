@@ -201,9 +201,9 @@
    "Brancher un chauffage électrique d’appoint quand le camping a le courant au forfait"
   ],
   "sources": [
-   "https://www.test.de/Wohnmobil-und-Wohnwagen-Fit-fuers-Wintercamping-10006065/",
    "https://www.promobil.de/tipps/7-winterpannen-im-wohnmobil-vermeiden-sie-diese-kleinen-fehler/"
-  ]
+  ],
+  "confiance": "faible"
  },
  {
   "theme": "gaz",
@@ -270,9 +270,9 @@
    "Si l’eau coule encore alors qu’il fait bon : couper la pompe et chercher une fuite"
   ],
   "sources": [
-   "https://www.test.de/Wohnmobil-und-Wohnwagen-Fit-fuers-Wintercamping-10006065/",
    "https://www.promobil.de/tipps/7-winterpannen-im-wohnmobil-vermeiden-sie-diese-kleinen-fehler/"
-  ]
+  ],
+  "confiance": "faible"
  },
  {
   "theme": "climat",
@@ -582,31 +582,9 @@
    "Aérer souvent : le linge mouillé met beaucoup d’eau dans l’air"
   ],
   "sources": [
-   "https://www.anwbcamping.nl/inspiratie/advies/voor-beginners/winterkamperen-dit-zijn-de-beste-tips-en-aanbevelingen-voor-kampeerplaatsen",
-   "https://www.test.de/Feuchtigkeit-in-Wohnmobil-und-Wohnwagen-11-Tipps-fuer-weniger-Naesse-im-Camper-6190933-0/"
-  ]
- },
- {
-  "theme": "climat",
-  "probleme": "Quel taux d’humidité faut-il dans un camping-car ?",
-  "variantes": [
-   "hygromètre camping-car",
-   "taux d’humidité idéal",
-   "Luftfeuchtigkeit Wohnmobil"
+   "https://www.anwbcamping.nl/inspiratie/advies/voor-beginners/winterkamperen-dit-zijn-de-beste-tips-en-aanbevelingen-voor-kampeerplaatsen"
   ],
-  "type": "savoir-faire",
-  "frequence": 4,
-  "deja": "humid",
-  "solutions_vues": [
-   "Viser 40 à 60 %",
-   "Installer un petit hygromètre",
-   "Aérer en grand matin et soir et après cuisine ou douche, même l’hiver",
-   "Ne jamais boucher les aérations d’origine",
-   "Continuer à chauffer et aérer en rentrant de voyage jusqu’à revenir dans la bonne zone"
-  ],
-  "sources": [
-   "https://www.test.de/Feuchtigkeit-in-Wohnmobil-und-Wohnwagen-11-Tipps-fuer-weniger-Naesse-im-Camper-6190933-0/"
-  ]
+  "confiance": "faible"
  },
  {
   "theme": "climat",
@@ -921,9 +899,9 @@
    "Porter plainte sur place, garder le récépissé"
   ],
   "sources": [
-   "https://www.test.de/Einbruch-und-Diebstahlschutz-beim-Campingmobil-Im-Optimalfall-ist-nichts-zu-holen-5760448-0/",
    "https://www.nkc.nl/veelgestelde-vragen-camperverzekering/"
-  ]
+  ],
+  "confiance": "faible"
  },
  {
   "theme": "admin",
@@ -1539,8 +1517,7 @@
    "Si un voyant s’allume : contrôle au garage, pas de produit maison"
   ],
   "sources": [
-   "https://kfz-dietrich.com/blog/fiat-ducato-2-3-multijet-adblue-scr-notlauf-diagnose/",
-   "https://www.camperforum.nl/viewtopic.php?p=2386719"
+   "https://kfz-dietrich.com/blog/fiat-ducato-2-3-multijet-adblue-scr-notlauf-diagnose/"
   ],
   "confiance": "faible"
  },
@@ -1809,28 +1786,6 @@
   ]
  },
  {
-  "theme": "frigo",
-  "probleme": "Quand le compresseur du frigo démarre, la lumière baisse ou le chauffage se coupe",
-  "variantes": [
-   "chute de tension frigo compresseur",
-   "frigo compresseur coupe tout",
-   "spanningsval koelkast"
-  ],
-  "type": "panne",
-  "frequence": 3,
-  "deja": "x_compstop",
-  "solutions_vues": [
-   "Mesurer la tension de la batterie au repos puis frigo en marche (multimètre, 12 V)",
-   "Regarder si les cosses de batterie sont propres et serrées",
-   "Un porte-fusible chaud ou jauni montre un mauvais contact : à remplacer",
-   "Si la batterie est bonne : faire contrôler les câbles trop fins par l’atelier"
-  ],
-  "sources": [
-   "https://www.camperforum.nl/viewtopic.php?t=8492846"
-  ],
-  "confiance": "faible"
- },
- {
   "theme": "climat",
   "probleme": "La clim de toit goutte à l’intérieur quand je suis garé en pente",
   "variantes": [
@@ -1916,72 +1871,6 @@
   "confiance": "faible"
  },
  {
-  "theme": "chauffage",
-  "probleme": "La pompe de mon chauffage gazole claque et il ne démarre plus après une panne sèche",
-  "variantes": [
-   "pompe à gazole chauffage qui claque",
-   "prise d’air chauffage diesel",
-   "Dieselheizung Luft in der Leitung"
-  ],
-  "type": "panne",
-  "frequence": 3,
-  "deja": "g_web",
-  "solutions_vues": [
-   "Refaire le plein puis relancer plusieurs fois : la pompe doit se réamorcer",
-   "Une pompe qui claque fort tourne à vide",
-   "Batterie faible ou câble trop fin : le chauffage se coupe au démarrage",
-   "S’il fume ou refuse encore : atelier"
-  ],
-  "sources": [
-   "https://www.camperforum.nl/viewtopic.php?t=8474388",
-   "https://www.camperforum.nl/viewtopic.php?t=8453105"
-  ],
-  "confiance": "faible"
- },
- {
-  "theme": "energie",
-  "probleme": "Mon booster ne charge pas quand il fait soleil et que je roule",
-  "variantes": [
-   "booster et solaire en conflit",
-   "booster coupe",
-   "Ladebooster Solar gleichzeitig"
-  ],
-  "type": "panne",
-  "frequence": 3,
-  "deja": "p_booster",
-  "solutions_vues": [
-   "Le panneau solaire fait monter la tension : le booster peut croire la batterie pleine",
-   "Regarder les deux appareils : est-ce que la batterie est vraiment pleine ?",
-   "Faire vérifier les réglages (type de batterie identique partout) à l’atelier"
-  ],
-  "sources": [
-   "https://camperforum.nl/viewtopic.php?p=2377346"
-  ],
-  "confiance": "faible"
- },
- {
-  "theme": "energie",
-  "probleme": "Un porte-fusible de ma batterie a fondu",
-  "variantes": [
-   "fusible fondu batterie cellule",
-   "porte-fusible chaud",
-   "zekeringhouder gesmolten"
-  ],
-  "type": "panne",
-  "frequence": 3,
-  "deja": "burn",
-  "solutions_vues": [
-   "Couper tout et débrancher la charge",
-   "Ne pas remettre un fusible plus fort",
-   "Faire remplacer porte-fusible et cosses, et vérifier la section des câbles à l’atelier",
-   "Souvent vu après une pose de lithium ou d’un convertisseur sans revoir les câbles ni poser de booster"
-  ],
-  "sources": [
-   "https://camperforum.nl/viewtopic.php?p=2377346"
-  ],
-  "confiance": "faible"
- },
- {
   "theme": "gaz",
   "probleme": "À quel âge faut-il changer le détendeur et les tuyaux de gaz ?",
   "variantes": [
@@ -2022,9 +1911,9 @@
    "En France, faire quand même vérifier l’étanchéité du gaz régulièrement"
   ],
   "sources": [
-   "https://www.adac.de/news/gaspruefung-camper-wohnwagen/",
-   "https://www.test.de/Neue-Pruefordnung-Gaspruefung-wieder-Pflicht-fuer-Camper-6228243-0/"
-  ]
+   "https://www.adac.de/news/gaspruefung-camper-wohnwagen/"
+  ],
+  "confiance": "faible"
  },
  {
   "theme": "gaz",
@@ -2068,9 +1957,9 @@
    "À l’étranger, certaines stations remplissent pour vous avec un raccord adapté"
   ],
   "sources": [
-   "https://camperstyle.de/gas-adapter-camping-europa/",
-   "https://www.test.de/Camping-Gasflaschen-Anschluss-verpasst-6024548-0/"
-  ]
+   "https://camperstyle.de/gas-adapter-camping-europa/"
+  ],
+  "confiance": "faible"
  },
  {
   "theme": "gaz",
@@ -2116,68 +2005,6 @@
    "https://www.promobil.de/touren/winter-wohnwagen-reise-nordkap/"
   ],
   "confiance": "faible"
- },
- {
-  "theme": "securite",
-  "probleme": "Comment éviter que les voleurs entrent par la cabine la nuit ?",
-  "variantes": [
-   "porte de cabine ouverte la nuit",
-   "vol pendant le sommeil",
-   "sangle portières camping-car"
-  ],
-  "type": "manque",
-  "frequence": 4,
-  "deja": "p_vol",
-  "solutions_vues": [
-   "Passer la ceinture dans la poignée de porte et la boucler, ou poser une sangle entre les deux portières",
-   "Verrous supplémentaires sur portes de cabine et de cellule (magasin d’accessoires)",
-   "Renforts de baies",
-   "Quitter les aires d’autoroute pour dormir"
-  ],
-  "sources": [
-   "https://www.test.de/Einbruch-und-Diebstahlschutz-beim-Campingmobil-Im-Optimalfall-ist-nichts-zu-holen-5760448-0/"
-  ]
- },
- {
-  "theme": "securite",
-  "probleme": "On peut voler mon fourgon sans clé (copie du signal) : comment l’éviter ?",
-  "variantes": [
-   "vol par relais clé",
-   "keyless Ducato",
-   "Funkschlüssel Relay Angriff"
-  ],
-  "type": "savoir-faire",
-  "frequence": 3,
-  "deja": "p_vol",
-  "solutions_vues": [
-   "Ranger la clé dans une pochette qui bloque les ondes",
-   "Antivol visible : canne de volant, bloque-pédales",
-   "Traceur caché avec sa propre batterie, en plus de l’alarme : les brouilleurs de GPS existent"
-  ],
-  "sources": [
-   "https://www.test.de/Einbruch-und-Diebstahlschutz-beim-Campingmobil-Im-Optimalfall-ist-nichts-zu-holen-5760448-0/"
-  ]
- },
- {
-  "theme": "securite",
-  "probleme": "On m’a volé mes papiers en voyage : que faire ?",
-  "variantes": [
-   "papiers volés étranger",
-   "copie passeport cloud",
-   "Ausweis gestohlen Urlaub"
-  ],
-  "type": "savoir-faire",
-  "frequence": 3,
-  "deja": null,
-  "solutions_vues": [
-   "Avant de partir : photographier papiers, carte grise, permis et assurance, et les garder en ligne et sur le téléphone",
-   "Porter plainte sur place : le papier de la police sert de justificatif",
-   "Appeler le consulat pour un papier provisoire",
-   "Bloquer les cartes bancaires tout de suite"
-  ],
-  "sources": [
-   "https://www.test.de/Einbruch-und-Diebstahlschutz-beim-Campingmobil-Im-Optimalfall-ist-nichts-zu-holen-5760448-0/"
-  ]
  },
  {
   "theme": "voyage",
@@ -3892,7 +3719,6 @@
    "Vérifier que l’assurance couvre le Maroc avant de partir"
   ],
   "sources": [
-   "https://camperforum.nl/viewtopic.php?p=1664980",
    "https://www.anwb.nl/vakantie/marokko/reisvoorbereiding/kampeerinformatie"
   ],
   "confiance": "faible"
@@ -4905,75 +4731,6 @@
   "confiance": "faible"
  },
  {
-  "theme": "cellule",
-  "probleme": "Mon lanterneau fuit encore alors qu’on l’a déjà rejointé",
-  "variantes": [
-   "fuite lanterneau mastic",
-   "joint qui ne tient pas",
-   "dakluik lekt nog",
-   "Dachluke undicht"
-  ],
-  "type": "panne",
-  "frequence": 4,
-  "deja": "lant",
-  "solutions_vues": [
-   "Ajouter du mastic par-dessus ne tient pas : l’eau passe dessous",
-   "La bonne réparation : démonter le lanterneau, tout nettoyer, remettre un mastic butyle neuf (atelier si on n’est pas à l’aise sur le toit)",
-   "Trouver le vrai point d’entrée : l’eau peut venir d’une vis de store ou de galerie plus loin",
-   "Protéger en attendant avec une bâche, sécher l’intérieur"
-  ],
-  "sources": [
-   "https://camperforum.nl/viewtopic.php?t=8473265",
-   "https://camperforum.nl/viewtopic.php?t=8414113"
-  ],
-  "confiance": "faible"
- },
- {
-  "theme": "cellule",
-  "probleme": "L’eau entre par les fixations de mon store sur le toit du fourgon",
-  "variantes": [
-   "store fourgon infiltration",
-   "gouttière fourgon rouille",
-   "luifel montageplaten lek"
-  ],
-  "type": "panne",
-  "frequence": 3,
-  "deja": "x_gouttiere",
-  "solutions_vues": [
-   "Regarder si les pattes du store ont plié ou décollé du toit",
-   "Rouille autour : à traiter vite",
-   "Faire démonter, refaire l’étanchéité et renforcer à l’atelier",
-   "Ne pas accrocher de poids au store"
-  ],
-  "sources": [
-   "https://camperforum.nl/viewtopic.php?t=8474444"
-  ],
-  "confiance": "faible"
- },
- {
-  "theme": "porteur",
-  "probleme": "Mon niveau de liquide de refroidissement baisse et le garage ne trouve rien",
-  "variantes": [
-   "perte liquide refroidissement Ducato",
-   "fuite pompe à eau moteur",
-   "lekkage koelvloeistof"
-  ],
-  "type": "panne",
-  "frequence": 3,
-  "deja": "x_surchauffe",
-  "solutions_vues": [
-   "Noter le niveau à froid chaque semaine",
-   "Chercher des traces sèches colorées : colliers, pompe à eau, tuyau métallique rouillé",
-   "Demander un essai de pression du circuit et du bouchon",
-   "Ne jamais ouvrir le bouchon moteur chaud"
-  ],
-  "sources": [
-   "https://camperforum.nl/viewtopic.php?t=8480362",
-   "https://camperforum.nl/viewtopic.php?t=8438581"
-  ],
-  "confiance": "faible"
- },
- {
   "theme": "famille",
   "probleme": "Je vais en Norvège ou en Finlande avec mon chien : que faut-il à la frontière ?",
   "variantes": [
@@ -5394,31 +5151,6 @@
    "https://www.promobil.de/ratgeber/kochen-im-wohnmobil-fuenf-geniale-campingkuechen-hacks-fuer-unterwegs/",
    "https://stellplatz.info/blog/wohnmobil-kueche-tipps"
   ]
- },
- {
-  "theme": "eau",
-  "probleme": "Ça sent l’égout dans la cellule pendant que je roule",
-  "variantes": [
-   "odeur évacuation en roulant",
-   "siphon vide",
-   "rioollucht rijden camper",
-   "Abwassergeruch Fahrt"
-  ],
-  "type": "panne",
-  "frequence": 4,
-  "deja": "evier",
-  "solutions_vues": [
-   "Verser de l’eau dans l’évier, le lavabo et la douche : le siphon vide laisse remonter l’odeur",
-   "Mettre les bouchons pendant la route",
-   "Nettoyer la cuve d’eaux grises avec un produit de magasin",
-   "Vérifier qu’aucun tuyau ne fuit dans un placard",
-   "Faire ajouter une aération de la cuve ou de meilleurs siphons (atelier)"
-  ],
-  "sources": [
-   "https://camperforum.nl/viewtopic.php?p=2216771",
-   "https://camperforum.nl/viewtopic.php?p=1443805"
-  ],
-  "confiance": "faible"
  },
  {
   "theme": "exterieur",
