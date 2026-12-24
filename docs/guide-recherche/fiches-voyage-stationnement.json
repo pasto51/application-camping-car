@@ -512,7 +512,7 @@
    }
   ],
   "chiffres": [
-   "Compter 15 à 20 minutes pour l’ensemble"
+   "Vidange de 100 litres d’eaux grises : une petite dizaine de minutes"
   ],
   "attention": "Ne confondez pas la trappe d’eau et celle du carburant : cela arrive, même aux habitués.",
   "astuce": "Branchez la rallonge d’abord côté camping-car, puis côté borne.",
@@ -593,8 +593,8 @@
     "nom": "Camping avec carte de réduction",
     "pour": "Hors juillet-août",
     "plus": "Prix fixe bas",
-    "moins": "Carte annuelle à acheter",
-    "budget": "Carte autour de 20 €",
+    "moins": "Carte annuelle à acheter, prix fixe à la nuit",
+    "budget": "Carte 2027 : 23 à 26 €",
     "qui": "soi-même"
    },
    {
@@ -630,8 +630,8 @@
     "langue": "fr"
    },
    {
-    "url": "https://www.banquedesterritoires.fr/le-camping-car-un-tourisme-decale-en-croissance-et-qui-penche-louest",
-    "titre": "Banque des Territoires — Le camping-car, un tourisme décalé (10/06/2026)",
+    "url": "https://mon-camping-car.com/guide-acsi-camping-2027.html",
+    "titre": "Mon-camping-car.com — Guide et carte de réduction campings 2027 (prix)",
     "langue": "fr"
    }
   ],
@@ -1280,7 +1280,7 @@
   "chiffres": [
    "Paris et Nice interdisent par arrêté de passer la nuit dans un véhicule sur la voie publique (L’argus, 2025)"
   ],
-  "attention": "Les vols se font surtout sur les parkings de visite, en plein jour, en moins de dix minutes.",
+  "attention": "Les parkings de visite, en plein jour, sont des lieux de vol connus : ne laissez aucun sac à bord.",
   "astuce": "",
   "voir": [
    "parking-nuit",
@@ -1468,5 +1468,2113 @@
    }
   ],
   "confiance": "moyenne"
+ },
+ {
+  "id": "barre-hauteur",
+  "theme": "stationnement",
+  "type": "admin",
+  "titre": "Une barre de hauteur m’empêche d’entrer : est-ce légal ?",
+  "mots": [
+   "barre de hauteur",
+   "portique",
+   "limiteur de hauteur",
+   "gabarit parking",
+   "2 mètres parking",
+   "1,90 m",
+   "interdiction déguisée",
+   "barre parking plage",
+   "parking interdit camping-car"
+  ],
+  "reponse": "Seulement si elle applique un arrêté du maire motivé et affiché. Une barre posée sans arrêté est contestable : des portiques ont déjà été annulés par la justice. Mais sur place, ne forcez jamais : cherchez l’autre parking.",
+  "verifier": [
+   {
+    "quoi": "Le panneau à côté",
+    "comment": "Cherchez un panneau de hauteur et la mention d’un arrêté avec sa date.",
+    "si": "Arrêté cité : l’interdiction est sans doute régulière."
+   },
+   {
+    "quoi": "Le type de lieu",
+    "comment": "Voie publique, ou terrain privé (magasin, camping) ?",
+    "si": "Privé : le propriétaire fait ce qu’il veut."
+   },
+   {
+    "quoi": "Votre hauteur",
+    "comment": "Mesurez-la avec antenne, climatisation et coffre, et écrivez-la sur le pare-soleil.",
+    "si": "À moins de 10 cm de la barre, n’y allez pas : une bosse au sol suffit."
+   }
+  ],
+  "etapes": [
+   "Faites demi-tour, photographiez la barre et les panneaux.",
+   "Demandez à la mairie copie de l’arrêté et la liste des parkings ouverts aux camping-cars.",
+   "Sans réponse ou sans arrêté : écrivez poliment, puis voyez une association de camping-caristes."
+  ],
+  "solutions": [
+   {
+    "nom": "Autre parking ou aire",
+    "pour": "Ce soir",
+    "plus": "Immédiat",
+    "moins": "Un détour",
+    "budget": "0 à 15 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Lettre à la mairie",
+    "pour": "Habitants et habitués",
+    "plus": "Fait parfois retirer la barre",
+    "moins": "Des semaines",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Association ou avocat",
+    "pour": "Interdiction qui dure",
+    "plus": "Aide au recours",
+    "moins": "Délai de 2 mois après la publication de l’arrêté",
+    "budget": "Adhésion ou honoraires",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "La Baule : 7 portiques annulés par le tribunal de Nantes en 2009",
+   "Damgan : la barre doit seulement appliquer un arrêté motivé (cour de Nantes, 2017)"
+  ],
+  "attention": "Si vous arrachez la barre, les dégâts sont pour vous.",
+  "astuce": "",
+  "voir": [
+   "contester-arrete",
+   "grande-hauteur",
+   "amende-stationnement"
+  ],
+  "sources": [
+   {
+    "url": "https://questions.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE56015.pdf",
+    "titre": "Assemblée nationale — Question sur les barres de hauteur et réponse du ministre",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE50503.pdf",
+    "titre": "Assemblée nationale — Barres de hauteur et camping-cars, jugement de La Baule",
+    "langue": "fr"
+   },
+   {
+    "url": "https://kohenavocats.fr/2026/11/29/interdiction-stationnement-camping-car-loi-arrete-maire-contester-amende/",
+    "titre": "Cabinet d’avocats — Interdiction de stationner, arrêté du maire, contester l’amende (29/11/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "amende-stationnement",
+  "theme": "stationnement",
+  "type": "admin",
+  "titre": "J’ai une amende de stationnement en camping-car : que faire ?",
+  "mots": [
+   "amende",
+   "pv",
+   "procès-verbal",
+   "contravention",
+   "forfait post-stationnement",
+   "fps",
+   "35 euros",
+   "135 euros",
+   "fourrière",
+   "contester une amende",
+   "avis de contravention"
+  ],
+  "reponse": "Ne payez pas si vous voulez contester : payer, c’est reconnaître l’infraction. Vous avez 45 jours pour payer ou contester. Si c’est un « forfait de post-stationnement » (horodateur), la démarche est différente et passe d’abord par la commune.",
+  "verifier": [
+   {
+    "quoi": "Le type de papier",
+    "comment": "« Avis de contravention » ou « forfait de post-stationnement » ?",
+    "si": "Forfait : recours à la commune d’abord ; contravention : contestation sur le site officiel des amendes."
+   },
+   {
+    "quoi": "Le motif",
+    "comment": "Gênant, très gênant, dangereux, abusif, ou arrêté du maire ?",
+    "si": "Trottoir ou piste cyclable : 135 € et peu de chance de gagner."
+   },
+   {
+    "quoi": "Le panneau",
+    "comment": "Retournez voir ou regardez vos photos : visible à l’entrée ?",
+    "si": "Pas de panneau : c’est votre meilleur argument."
+   }
+  ],
+  "etapes": [
+   "Prenez des photos tout de suite : place, panneaux, entrées du parking, véhicule sans rien dehors.",
+   "Demandez à la mairie une copie de l’arrêté.",
+   "Contestez dans les 45 jours avec photos, arrêté et explication courte.",
+   "Après une amende majorée, il reste 30 jours.",
+   "En location, c’est vous, le locataire, qui payez."
+  ],
+  "solutions": [
+   {
+    "nom": "Payer tout de suite",
+    "pour": "Infraction réelle",
+    "plus": "Fini vite, somme la plus basse",
+    "moins": "Plus de recours",
+    "budget": "35 à 135 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Contester en ligne",
+    "pour": "Panneau absent, arrêté douteux",
+    "plus": "Gratuit",
+    "moins": "Réponse longue, issue incertaine",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Protection juridique",
+    "pour": "Montant élevé, fourrière",
+    "plus": "Un juriste vous aide",
+    "moins": "À vérifier dans vos contrats",
+    "budget": "Souvent déjà payée",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Gênant, abusif ou arrêté du maire : 35 €, puis 75 € si oublié",
+   "Très gênant : 135 € ; dangereux : 135 € et 3 points",
+   "45 jours pour payer ou contester"
+  ],
+  "attention": "Payer n’empêche pas la fourrière si le véhicule reste en place.",
+  "astuce": "Depuis 2020, vous n’avez plus à régler un forfait de post-stationnement avant de le contester.",
+  "voir": [
+   "contester-arrete",
+   "sept-jours",
+   "deux-places-parking",
+   "amende-etranger"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34212",
+    "titre": "Service-Public.fr — Stationnement gênant, dangereux ou abusif (vérifié le 20/05/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://kohenavocats.fr/2026/11/29/interdiction-stationnement-camping-car-loi-arrete-maire-contester-amende/",
+    "titre": "Cabinet d’avocats — Interdiction de stationner, arrêté du maire, contester l’amende (29/11/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/25860-dois-je-regler-mon-amende-de-stationnement-avant-de-la-contester/",
+    "titre": "Camping-Car Magazine — Régler son amende avant de la contester ? (16/09/2020)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "contester-arrete",
+  "theme": "stationnement",
+  "type": "admin",
+  "titre": "Ma commune interdit les camping-cars : est-ce légal ?",
+  "mots": [
+   "arrêté municipal",
+   "mairie interdit",
+   "interdiction camping-car",
+   "commune anti camping-car",
+   "panneau camping-car barré",
+   "recours tribunal administratif",
+   "interdiction illégale",
+   "discrimination camping-car",
+   "ffcc",
+   "association camping-car"
+  ],
+  "reponse": "Une interdiction totale, dans toute la commune et toute l’année, n’est pas légale. Une interdiction ciblée (un lieu, une saison, des heures) est souvent jugée valable si elle est motivée et si une autre solution existe. Lisez l’arrêté avant de vous fâcher.",
+  "verifier": [
+   {
+    "quoi": "L’étendue",
+    "comment": "Toute la commune ou un quartier ? Toute l’année ou l’été ?",
+    "si": "Tout, tout le temps : très contestable."
+   },
+   {
+    "quoi": "Les raisons",
+    "comment": "L’arrêté cite-t-il des faits locaux (circulation, déchets, incendie) ?",
+    "si": "Aucune raison écrite : contestable."
+   },
+   {
+    "quoi": "La solution de rechange",
+    "comment": "La commune cite-t-elle une aire ou un parking ?",
+    "si": "Même payante et privée, elle suffit souvent au juge."
+   },
+   {
+    "quoi": "La définition",
+    "comment": "Le texte dit-il quels véhicules, par longueur, hauteur ou poids ?",
+    "si": "Une définition vague est un point faible."
+   }
+  ],
+  "etapes": [
+   "Demandez la copie de l’arrêté à la mairie.",
+   "Écrivez au maire avec des faits, sans colère.",
+   "Recours en annulation : 2 mois après la publication.",
+   "Plus tard, vous pouvez encore contester l’arrêté à l’occasion d’une amende."
+  ],
+  "solutions": [
+   {
+    "nom": "Dialogue avec la mairie",
+    "pour": "Petite commune",
+    "plus": "Rapide, sans frais",
+    "moins": "Pas toujours suivi",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Association de camping-caristes",
+    "pour": "Interdiction répétée",
+    "plus": "Connaît les dossiers",
+    "moins": "Adhésion",
+    "budget": "Cotisation annuelle",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Recours au tribunal administratif",
+    "pour": "Interdiction générale",
+    "plus": "Peut faire annuler",
+    "moins": "Long, et des frais si vous perdez",
+    "budget": "Variable",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Arrêtés validés : Royan (04/2026), Crest (11/2026, avec 1 000 € de frais pour le demandeur), Biscarrosse (2023)",
+   "Arrêté annulé : Chamrousse (08/2026)"
+  ],
+  "attention": "« Toute interdiction est illégale » se lit partout, et c’est faux.",
+  "astuce": "",
+  "voir": [
+   "barre-hauteur",
+   "amende-stationnement",
+   "gendarme-partir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.senat.fr/questions/base/2024/qSEQ241001232.html",
+    "titre": "Sénat — Réponse du ministre sur le stationnement des camping-cars (07/08/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://kohenavocats.fr/2026/11/29/interdiction-stationnement-camping-car-loi-arrete-maire-contester-amende/",
+    "titre": "Cabinet d’avocats — Interdiction de stationner, arrêté du maire, contester l’amende (29/11/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://questions.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE56015.pdf",
+    "titre": "Assemblée nationale — Question sur les barres de hauteur et réponse du ministre",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gendarme-partir",
+  "theme": "stationnement",
+  "type": "savoir-faire",
+  "titre": "La police ou un gendarme me demande de partir : que faire ?",
+  "mots": [
+   "gendarme",
+   "police municipale",
+   "on me demande de partir",
+   "chassé la nuit",
+   "contrôle police camping-car",
+   "réveillé par la police",
+   "expulsé",
+   "garde champêtre",
+   "asvp"
+  ],
+  "reponse": "Restez poli, demandez la raison, et partez si l’on vous le demande. Discuter la nuit ne sert à rien : notez les faits et contestez ensuite si besoin.",
+  "verifier": [
+   {
+    "quoi": "Qui vous parle",
+    "comment": "Demandez la qualité de la personne.",
+    "si": "Sur un terrain privé, le propriétaire peut vous faire partir."
+   },
+   {
+    "quoi": "La raison",
+    "comment": "Panneau, arrêté, danger, plainte ?",
+    "si": "Danger (crue, feu, vent) : partez tout de suite."
+   },
+   {
+    "quoi": "Votre état",
+    "comment": "Avez-vous bu ?",
+    "si": "Dites-le : conduire après l’apéritif est plus grave que rester. Demandez où vous mettre jusqu’au matin."
+   }
+  ],
+  "etapes": [
+   "Baissez la vitre, papiers à portée de main.",
+   "Proposez de partir et demandez où une place est permise.",
+   "Photographiez les panneaux avant de quitter les lieux.",
+   "Gardez une seconde adresse à moins de 20 km, toujours."
+  ],
+  "solutions": [
+   {
+    "nom": "Seconde étape prévue d’avance",
+    "pour": "Chaque soir",
+    "plus": "Vous repartez sans stress",
+    "moins": "Cinq minutes de préparation",
+    "budget": "0 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Stationnement interdit par arrêté : 35 € en général ; un refus de bouger peut mener à la fourrière"
+  ],
+  "attention": "À l’étranger, une amende peut se payer sur place : demandez toujours un reçu officiel.",
+  "astuce": "Ne buvez pas d’alcool tant que vous n’êtes pas sûr de pouvoir rester.",
+  "voir": [
+   "parking-nuit",
+   "amende-stationnement",
+   "faux-guides"
+  ],
+  "sources": [
+   {
+    "url": "https://kohenavocats.fr/2026/11/29/interdiction-stationnement-camping-car-loi-arrete-maire-contester-amende/",
+    "titre": "Cabinet d’avocats — Interdiction de stationner, arrêté du maire, contester l’amende (29/11/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.largus.fr/actualite-automobile/info-ou-intox-on-peut-dormir-dans-sa-voiture-n-importe-ou-et-sans-risquer-l-amende-30043009.html",
+    "titre": "L’argus — Peut-on dormir dans sa voiture n’importe où ? (19/08/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34212",
+    "titre": "Service-Public.fr — Stationnement gênant, dangereux ou abusif (vérifié le 20/05/2025)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "sept-jours",
+  "theme": "stationnement",
+  "type": "admin",
+  "titre": "Combien de temps puis-je rester à la même place ?",
+  "mots": [
+   "7 jours",
+   "sept jours",
+   "stationnement abusif",
+   "durée maximale",
+   "combien de jours même place",
+   "ventouse",
+   "laisser le camping-car dans la rue",
+   "48 h",
+   "24 h aire"
+  ],
+  "reponse": "Sept jours au plus au même endroit sur la voie publique, partout en France, et moins si un panneau le dit. Sur une aire, c’est le règlement affiché, souvent 24 ou 48 heures.",
+  "verifier": [
+   {
+    "quoi": "Le panneau",
+    "comment": "Cherchez une durée ou des jours.",
+    "si": "Durée affichée : elle remplace les 7 jours."
+   },
+   {
+    "quoi": "La date d’arrivée",
+    "comment": "Notez-la, photo à l’appui.",
+    "si": "Utile en cas de contestation."
+   },
+   {
+    "quoi": "Zone très fréquentée",
+    "comment": "Zone touristique et grand véhicule qui gêne ?",
+    "si": "Le temps permis peut être bien plus court."
+   }
+  ],
+  "etapes": [
+   "Au bout de 7 jours, changez vraiment de place, pas de 2 mètres.",
+   "Pour plusieurs semaines, prenez un gardiennage ou un terrain privé.",
+   "Absent ? Laissez les clés à quelqu’un qui pourra déplacer le véhicule."
+  ],
+  "solutions": [
+   {
+    "nom": "Terrain privé",
+    "pour": "Hivernage",
+    "plus": "Tranquille",
+    "moins": "Moins de 3 mois par an sans démarche hors de chez vous",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Gardiennage",
+    "pour": "Pas de place chez soi",
+    "plus": "Surveillé",
+    "moins": "Coût",
+    "budget": "150 à 550 € par an",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Stationnement abusif : 35 €, 75 € si oublié, et fourrière possible"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "devant-chez-soi",
+   "gardiennage",
+   "amende-stationnement"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34212",
+    "titre": "Service-Public.fr — Stationnement gênant, dangereux ou abusif (vérifié le 20/05/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.matmut.fr/assurance/camping-car/conseils/reglementation-stationner-camping-car",
+    "titre": "Matmut — Stationner en camping-car : la réglementation (08/2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.inc-conso.fr/content/camping-cars-que-dit-la-loi",
+    "titre": "Institut national de la consommation — Camping-cars : que dit la loi ? (07/08/2025)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "devant-chez-soi",
+  "theme": "stationnement",
+  "type": "admin",
+  "titre": "Puis-je garer mon camping-car devant chez moi ?",
+  "mots": [
+   "devant chez moi",
+   "dans ma rue",
+   "voisin se plaint",
+   "jardin",
+   "cour",
+   "lotissement",
+   "copropriété",
+   "garer à la maison",
+   "allée",
+   "stationner chez soi toute l’année"
+  ],
+  "reponse": "Dans la rue, oui, comme une voiture, 7 jours au plus à la même place. Dans votre jardin ou votre cour, oui aussi, tant que personne n’y habite, sauf si le règlement du lotissement, de la copropriété ou de la commune l’interdit.",
+  "verifier": [
+   {
+    "quoi": "Le règlement",
+    "comment": "Relisez celui du lotissement ou de la copropriété au mot « caravane » ou « camping-car ».",
+    "si": "Interdit par écrit : le voisin peut le faire respecter."
+   },
+   {
+    "quoi": "Le plan d’urbanisme",
+    "comment": "Demandez à la mairie si le stationnement des caravanes est réglementé.",
+    "si": "Secteur protégé ou bord de mer : règles plus dures."
+   },
+   {
+    "quoi": "La gêne",
+    "comment": "Sortie de garage, vue sur le carrefour, panneau caché ?",
+    "si": "Un véhicule haut qui cache un feu ou un panneau : 135 €."
+   }
+  ],
+  "etapes": [
+   "Parlez-en aux voisins avant de vous garer sous leurs fenêtres.",
+   "Dans la rue, déplacez-le chaque semaine.",
+   "Chez vous, posez-le sur un sol dur, pas sur l’herbe."
+  ],
+  "solutions": [
+   {
+    "nom": "Dans son jardin",
+    "pour": "Maison individuelle",
+    "plus": "Sous les yeux, branché",
+    "moins": "Prend de la place",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Gardiennage",
+    "pour": "Rue étroite, copropriété",
+    "plus": "Pas de conflit",
+    "moins": "Coût, trajet",
+    "budget": "45 à 110 € par mois",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "7 jours au plus au même endroit sur la voie publique"
+  ],
+  "attention": "Prévenez l’assureur du lieu où dort le véhicule : il compte dans le contrat.",
+  "astuce": "",
+  "voir": [
+   "sept-jours",
+   "terrain-prive",
+   "gardiennage",
+   "p_stockage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34212",
+    "titre": "Service-Public.fr — Stationnement gênant, dangereux ou abusif (vérifié le 20/05/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.matmut.fr/assurance/camping-car/conseils/reglementation-stationner-camping-car",
+    "titre": "Matmut — Stationner en camping-car : la réglementation (08/2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31477",
+    "titre": "Service-Public.fr — Installer une caravane ou un camping-car sur un terrain (vérifié le 08/04/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "terrain-prive",
+  "theme": "stationnement",
+  "type": "admin",
+  "titre": "Puis-je laisser ou habiter mon camping-car sur un terrain qui m’appartient ?",
+  "mots": [
+   "mon terrain",
+   "terrain non constructible",
+   "terrain de loisirs",
+   "habiter sur son terrain",
+   "3 mois par an",
+   "déclaration préalable",
+   "plu",
+   "louer mon terrain aux camping-cars",
+   "poser son camping-car sur un terrain"
+  ],
+  "reponse": "Moins de 3 mois par an au total, sans démarche, si le plan d’urbanisme ne l’interdit pas et si le véhicule ne sert pas d’habitation. Au-delà de 3 mois, il faut une déclaration préalable en mairie.",
+  "verifier": [
+   {
+    "quoi": "La durée",
+    "comment": "Comptez tous les jours de l’année, même séparés.",
+    "si": "Plus de 3 mois : déclaration."
+   },
+   {
+    "quoi": "Le plan d’urbanisme",
+    "comment": "Demandez à la mairie la zone de la parcelle.",
+    "si": "Zone naturelle, agricole, bord de mer ou site classé : souvent interdit."
+   },
+   {
+    "quoi": "L’usage",
+    "comment": "Y vit-on ? Y a-t-il terrasse, raccordement, boîte aux lettres ?",
+    "si": "Il devient une habitation aux yeux de la loi."
+   }
+  ],
+  "etapes": [
+   "Demandez par écrit à la mairie ce qui est permis sur la parcelle.",
+   "Gardez les roues et la possibilité de rouler à tout moment.",
+   "Pour accueillir des voyageurs plus d’une fois de temps en temps, demandez à la mairie la démarche : elle change au-delà de 6 emplacements."
+  ],
+  "solutions": [
+   {
+    "nom": "Usage de quelques semaines",
+    "pour": "Vacances en famille",
+    "plus": "Sans démarche",
+    "moins": "3 mois au plus",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Déclaration préalable",
+    "pour": "Tout l’hiver sur le terrain",
+    "plus": "En règle",
+    "moins": "Refus possible",
+    "budget": "0 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Exemple jugé en 12/2026 : accueil massif sans autorisation, 200 € par jour de retard"
+  ],
+  "attention": "Un camping-car compte comme une caravane pour l’urbanisme.",
+  "astuce": "",
+  "voir": [
+   "devant-chez-soi",
+   "chez-habitant",
+   "voyage-un-an"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31477",
+    "titre": "Service-Public.fr — Installer une caravane ou un camping-car sur un terrain (vérifié le 08/04/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://kohenavocats.fr/2026/12/11/accueillir-camping-cars-terrain-mise-en-demeure-maire-astreinte/",
+    "titre": "Cabinet d’avocats — Accueillir des camping-cars sur son terrain (11/12/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "plat-et-calme",
+  "theme": "stationnement",
+  "type": "savoir-faire",
+  "titre": "Comment trouver un endroit plat, calme et sûr pour la nuit ?",
+  "mots": [
+   "endroit plat",
+   "emplacement en pente",
+   "dormir tranquille",
+   "endroit calme",
+   "bien choisir son spot",
+   "spot sûr",
+   "bruit la nuit",
+   "vue aérienne",
+   "repérer un parking"
+  ],
+  "reponse": "Regardez la vue du ciel avant d’arriver, arrivez de jour, et faites le tour à pied. Un bon endroit est plat, dur, un peu éclairé, loin de la route et facile à quitter.",
+  "verifier": [
+   {
+    "quoi": "Vue du ciel et photos récentes",
+    "comment": "Cherchez voie ferrée, usine, église, bar, école, terrain de sport.",
+    "si": "Un seul de ces voisins peut gâcher la nuit ou le réveil."
+   },
+   {
+    "quoi": "Le niveau",
+    "comment": "Posez le téléphone à plat dans l’évier, appli niveau.",
+    "si": "Bien penché : le frigo à gaz marche mal et l’on dort mal, changez de place."
+   },
+   {
+    "quoi": "Le sol",
+    "comment": "Appuyez le talon.",
+    "si": "Il s’enfonce : partez."
+   },
+   {
+    "quoi": "La sortie",
+    "comment": "Pouvez-vous partir sans marche arrière ?",
+    "si": "Sinon retournez-vous tout de suite, de jour."
+   }
+  ],
+  "etapes": [
+   "Arrivez avant 16 h en saison.",
+   "Placez la tête du lit côté haut.",
+   "Fermez les stores avant d’allumer.",
+   "Mauvaise impression : partez, même tard. C’est la règle la plus utile."
+  ],
+  "solutions": [
+   {
+    "nom": "Cales de mise à niveau",
+    "pour": "Lieux où l’on peut les sortir",
+    "plus": "Nuit à plat, frigo content",
+    "moins": "Compte comme camper sur un parking",
+    "budget": "15 à 40 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Rideaux isolants de cabine",
+    "pour": "Lampadaire, chaleur, froid",
+    "plus": "Noir et discrétion",
+    "moins": "À ranger",
+    "budget": "50 à 150 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Pas sous un arbre mort, pas dans un creux qui se remplit, pas au bord d’une rivière si l’orage menace.",
+  "astuce": "",
+  "voir": [
+   "p_niveau",
+   "parking-nuit",
+   "vent-nuit",
+   "enlise",
+   "autoroute-dormir"
+  ],
+  "sources": [
+   {
+    "url": "https://roadsurfer.com/fr/blog/camping-conseils/camping-orage/",
+    "titre": "Roadsurfer — Orage et tempête en véhicule aménagé",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/charte-respect-du-camping-car",
+    "titre": "Wikicampers — Charte RESPECT du camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "enlise",
+  "theme": "stationnement",
+  "type": "panne",
+  "titre": "Je suis enlisé dans l’herbe, le sable ou la boue",
+  "mots": [
+   "enlisé",
+   "embourbé",
+   "ensablé",
+   "roue qui patine",
+   "coincé dans l’herbe",
+   "planté dans la boue",
+   "coincé dans la neige",
+   "je n’arrive plus à repartir",
+   "désenliser",
+   "désembourber",
+   "tracteur"
+  ],
+  "reponse": "Arrêtez d’accélérer tout de suite : chaque tour de roue creuse. Dégagez devant les roues qui entraînent, glissez des plaques, et repartez très doucement. Si le ventre touche le sol, appelez l’assistance.",
+  "verifier": [
+   {
+    "quoi": "Le ventre du véhicule",
+    "comment": "Regardez dessous : le châssis touche-t-il ?",
+    "si": "Oui : ne forcez plus, il faut être tiré."
+   },
+   {
+    "quoi": "Les roues qui entraînent",
+    "comment": "Avant pour beaucoup de camping-cars, arrière pour d’autres : lesquelles patinent ?",
+    "si": "Les plaques se posent devant celles-là, pas devant les autres."
+   },
+   {
+    "quoi": "Le sens",
+    "comment": "D’où êtes-vous venu ?",
+    "si": "Repartir dans ses propres traces est souvent plus facile."
+   }
+  ],
+  "etapes": [
+   "Tout le monde descend.",
+   "Dégagez la terre devant et derrière les roues avec la pelle.",
+   "Enfoncez les plaques sous la roue, dans le sens de la sortie.",
+   "Partez en première ou en marche arrière, un filet de gaz, roues droites, sans vous arrêter avant le sol dur.",
+   "Personne derrière ni devant : une plaque peut être projetée."
+  ],
+  "solutions": [
+   {
+    "nom": "Plaques anti-patinage",
+    "pour": "Herbe, boue légère",
+    "plus": "Petites, pas chères",
+    "moins": "Peu utiles si le châssis touche",
+    "budget": "12 à 25 € la paire",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Longues plaques rigides",
+    "pour": "Sable, neige, grands voyages",
+    "plus": "Bien plus efficaces",
+    "moins": "Encombrantes",
+    "budget": "Plus cher, selon la longueur",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Pelle pliante",
+    "pour": "Toujours à bord",
+    "plus": "Sert partout",
+    "moins": "Petite",
+    "budget": "Autour de 10 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Assistance ou agriculteur",
+    "pour": "Châssis posé, pente",
+    "plus": "Sort le véhicule sans casse",
+    "moins": "Peut être à votre charge hors route",
+    "budget": "Selon contrat",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Tirer par l’anneau prévu, jamais par le pare-chocs"
+  ],
+  "attention": "Vérifiez votre contrat : l’enlisement n’est pas toujours pris en charge.",
+  "astuce": "Avant de vous garer sur l’herbe : talon qui s’enfonce ou pluie annoncée, restez sur le dur, ou gardez au moins les roues qui entraînent sur le dur.",
+  "voir": [
+   "plat-et-calme",
+   "assistance",
+   "bord-de-mer-stationner"
+  ],
+  "sources": [
+   {
+    "url": "https://www.credit-agricole.fr/particulier/conseils/magazine/tout-un-mag/voiture-grelee-embourbee-astuces-depannage-assurance.html",
+    "titre": "Crédit Agricole — Voiture embourbée : quoi faire (17/08/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://leocare.eu/fr/assurance-auto-en-ligne/sinistre/intemperies/voiture-embourbee/",
+    "titre": "Leocare — Voiture embourbée : l’assurance peut-elle aider ? (07/04/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/exterieur-cabine-cellule/cales-et-stabilisation/plaques-de-desenlisement-1422.html",
+    "titre": "Camping-Car Plus — Plaques de désenlisement (prix)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/gripper-brunner.html",
+    "titre": "Mon-camping-car.com — Plaques anti-patinage (prix)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "applis-stationnement",
+  "theme": "stationnement",
+  "type": "savoir-faire",
+  "titre": "Quelle appli pour trouver où dormir ?",
+  "mots": [
+   "appli camping-car",
+   "park4night",
+   "campercontact",
+   "caramaps",
+   "camping car park appli",
+   "meilleure application",
+   "application gratuite",
+   "trouver une aire",
+   "carte hors ligne",
+   "park4night avis"
+  ],
+  "reponse": "Prenez-en deux : une grande appli de lieux partagés pour les idées, et une appli d’aires équipées pour les soirs où il faut de l’eau ou une place sûre. Lisez les avis récents, et croyez toujours le panneau avant l’appli.",
+  "verifier": [
+   {
+    "quoi": "La date des avis",
+    "comment": "Triez par les plus récents.",
+    "si": "Rien depuis un an : gardez un plan B."
+   },
+   {
+    "quoi": "Le mode hors ligne",
+    "comment": "Coupez les données et ouvrez la carte.",
+    "si": "Vide : la fonction est payante ou les cartes ne sont pas chargées."
+   },
+   {
+    "quoi": "Le type de lieu",
+    "comment": "« Toléré » n’est pas « autorisé ».",
+    "si": "Regardez s’il y a un panneau sur les photos."
+   }
+  ],
+  "etapes": [
+   "Installez-les avant de partir, avec le wifi, et chargez les pays.",
+   "Notez trois lieux par étape, pas un seul.",
+   "N’envoyez pas tout le monde au même petit coin : préférez les aires officielles.",
+   "Laissez un avis utile : date, sol, bruit, services qui marchent."
+  ],
+  "solutions": [
+   {
+    "nom": "Grande appli de lieux partagés",
+    "pour": "Idées partout en Europe",
+    "plus": "Près de 400 000 lieux",
+    "moins": "Lieux saturés, avis inégaux",
+    "budget": "Gratuite, version payante vers 10 € par an",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Appli spécialisée aires et campings",
+    "pour": "Aires officielles, Europe du Nord",
+    "plus": "Plus de 90 000 lieux",
+    "moins": "Abonnement plus cher",
+    "budget": "Vers 18 € par an",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Appli d’un réseau d’aires à barrière",
+    "pour": "Place garantie",
+    "plus": "Places libres en direct",
+    "moins": "Son seul réseau",
+    "budget": "Gratuite",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Guide papier",
+    "pour": "Zones sans réseau",
+    "plus": "Marche toujours",
+    "moins": "Vieillit",
+    "budget": "10 à 35 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Prix relevés à l’automne 2026 : de 9,45 à 17,99 € par an selon l’appli"
+  ],
+  "attention": "",
+  "astuce": "Le tableau « applis comparées » donne les prix et les points forts.",
+  "voir": [
+   "dormir-gratuit-france",
+   "aires-types",
+   "itineraire",
+   "p_internet"
+  ],
+  "sources": [
+   {
+    "url": "https://camper.help/?p=16832",
+    "titre": "Camper.help — Comparatif des applis de stationnement (14/12/2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.campercontact.com/en/blog/campercontact-vs-park4night",
+    "titre": "Campercontact — Comparaison avec park4night",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/31254-les-applications-preferees-des-camping-caristes-pour-voyager-et-stationner/",
+    "titre": "Camping-Car Magazine — Les applis préférées des lecteurs (24/02/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "aires-fermees-hiver",
+  "theme": "stationnement",
+  "type": "savoir-faire",
+  "titre": "Où trouver une aire ouverte et de l’eau en hiver ?",
+  "mots": [
+   "aire fermée l’hiver",
+   "eau coupée",
+   "borne gelée",
+   "hiver camping-car",
+   "où vidanger en hiver",
+   "aire ouverte à l’année",
+   "hors gel",
+   "plein d’eau hiver",
+   "borne fermée novembre"
+  ],
+  "reponse": "Beaucoup de communes coupent l’eau l’hiver pour éviter le gel, et des campings ferment. Les aires à barrière ouvertes à l’année, les aires de stations de ski et quelques campings d’hiver restent les plus sûrs.",
+  "verifier": [
+   {
+    "quoi": "L’appli",
+    "comment": "Cherchez « ouvert toute l’année » et un avis de cet hiver.",
+    "si": "Pas d’avis récent : appelez la mairie."
+   },
+   {
+    "quoi": "Le robinet",
+    "comment": "Robinet « hors gel » ou robinet sans eau ?",
+    "si": "Vidange possible mais pas de plein : gardez des bidons."
+   }
+  ],
+  "etapes": [
+   "Faites le plein dès que vous trouvez de l’eau, pas quand le réservoir est vide.",
+   "Gardez 10 à 20 litres en bidon à l’intérieur, au chaud.",
+   "S’il gèle, videz les eaux grises souvent, à une borne ou au camping.",
+   "Repérez un camping ouvert à l’année tous les 3 ou 4 jours."
+  ],
+  "solutions": [
+   {
+    "nom": "Aire à barrière ouverte à l’année",
+    "pour": "Bord de mer, plaine",
+    "plus": "Eau, courant et vidange garantis",
+    "moins": "Payante",
+    "budget": "10 à 15 € les 24 h",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Bidons alimentaires et entonnoir",
+    "pour": "Tous",
+    "plus": "Eau prise à n’importe quel robinet",
+    "moins": "À porter",
+    "budget": "10 à 25 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Camping d’hiver",
+    "pour": "Grand froid",
+    "plus": "Sanitaires chauffés",
+    "moins": "À réserver",
+    "budget": "Selon la station",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Exemple : Étel (Morbihan), 130 places, 12,60 € les 24 h avec eau, vidange et courant, accès par carte tout l’hiver"
+  ],
+  "attention": "Ne videz jamais dans un fossé ou un égout de rue parce que la borne est fermée.",
+  "astuce": "",
+  "voir": [
+   "borne-services",
+   "station-ski",
+   "c_tank_gel",
+   "p_froid",
+   "winter"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/tourisme/actus-des-aires/laire-camping-car-d-etel-56-desormais-accessible-tout-lhiver/",
+    "titre": "Camping-Car Magazine — L’aire d’Étel ouverte tout l’hiver (12/11/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/tourisme/actus-des-aires/28661-a-lucon-85-une-aire-ferme-pour-economie-denergie/",
+    "titre": "Camping-Car Magazine — Une aire fermée l’hiver pour économiser l’énergie (21/05/2023)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/tourisme/actus-des-aires/25622-comment-bien-utiliser-une-aire-de-services-pour-camping-car/",
+    "titre": "Camping-Car Magazine — Bien utiliser une aire de services (10/06/2020)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "savoir-vivre",
+  "theme": "stationnement",
+  "type": "vie",
+  "titre": "Quelles sont les règles de bon voisinage ?",
+  "mots": [
+   "savoir-vivre",
+   "politesse",
+   "règles d’or",
+   "charte",
+   "mal vus",
+   "camping-cariste mal vu",
+   "groupe de camping-cars",
+   "se coller",
+   "bruit moteur",
+   "respect"
+  ],
+  "reponse": "Restez discret, ne laissez rien, achetez sur place et ne vous regroupez pas. C’est ce comportement qui garde les parkings ouverts.",
+  "verifier": [
+   {
+    "quoi": "La distance",
+    "comment": "Laissez 4 à 5 mètres avec le voisin quand la place le permet.",
+    "si": "Moins : gêne, bruit de portière et risque en cas de feu."
+   },
+   {
+    "quoi": "Le bruit",
+    "comment": "Moteur, télévision, porte coulissante, groupe de copains ?",
+    "si": "Le soir, tout s’entend dans un village."
+   },
+   {
+    "quoi": "La place en partant",
+    "comment": "Faites le tour.",
+    "si": "Un papier de trop et c’est « la faute des camping-cars »."
+   }
+  ],
+  "etapes": [
+   "Saluez, demandez si la place gêne.",
+   "Ne vous mettez pas devant une vue ou une terrasse.",
+   "Le matin, démarrez au dernier moment et partez.",
+   "Nettoyez la borne après votre passage.",
+   "Dépensez un peu dans le village : pain, café, marché."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Un camping-cariste dépense en moyenne 39 € par jour et par personne sur place, hors stationnement (06/2026) : dites-le à la mairie"
+  ],
+  "attention": "À plusieurs véhicules, prenez un camping ou prévenez la mairie.",
+  "astuce": "",
+  "voir": [
+   "voisins-bruyants",
+   "contester-arrete",
+   "borne-services"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/charte-respect-du-camping-car",
+    "titre": "Wikicampers — Charte RESPECT du camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/25701-les-regles-dor-du-civisme-en-camping-car/",
+    "titre": "Camping-Car Magazine — Les règles d’or du civisme (06/07/2020)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.banquedesterritoires.fr/le-camping-car-un-tourisme-decale-en-croissance-et-qui-penche-louest",
+    "titre": "Banque des Territoires — Le camping-car, un tourisme décalé (10/06/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "voisins-bruyants",
+  "theme": "stationnement",
+  "type": "vie",
+  "titre": "Mes voisins de stationnement font du bruit ou se collent à moi",
+  "mots": [
+   "voisin bruyant",
+   "groupe électrogène voisin",
+   "musique",
+   "chien qui aboie",
+   "collé à mon camping-car",
+   "moteur qui tourne",
+   "jeunes sur le parking",
+   "fumée",
+   "voisin chauffage"
+  ],
+  "reponse": "Parlez-en tout de suite, avec le sourire. Si cela ne suffit pas, le plus simple est de changer de place : vous avez des roues.",
+  "verifier": [
+   {
+    "quoi": "Le lieu",
+    "comment": "Camping, aire gérée ou parking ?",
+    "si": "Camping et aire à barrière : appelez la réception ou le numéro affiché."
+   },
+   {
+    "quoi": "Le type de bruit",
+    "comment": "Passager (départ, dîner) ou toute la nuit ?",
+    "si": "Passager : attendez une heure."
+   },
+   {
+    "quoi": "La sécurité",
+    "comment": "Alcool, menaces, voitures qui tournent ?",
+    "si": "Ne descendez pas, partez, et appelez le 17 ou le 112."
+   }
+  ],
+  "etapes": [
+   "Garez-vous porte à l’opposé de l’entrée, nez vers la sortie.",
+   "Rangez l’extérieur le soir pour pouvoir partir en deux minutes.",
+   "Notez l’autre lieu possible avant de vous coucher."
+  ],
+  "solutions": [
+   {
+    "nom": "Bouchons d’oreille",
+    "pour": "Tous",
+    "plus": "Petit et efficace",
+    "moins": "Vous entendez moins les alertes",
+    "budget": "Quelques euros",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Changer de place",
+    "pour": "Bruit qui dure",
+    "plus": "Gratuit et sûr",
+    "moins": "Fatigue",
+    "budget": "0 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "plat-et-calme",
+   "savoir-vivre",
+   "parking-nuit"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/25701-les-regles-dor-du-civisme-en-camping-car/",
+    "titre": "Camping-Car Magazine — Les règles d’or du civisme (06/07/2020)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/charte-respect-du-camping-car",
+    "titre": "Wikicampers — Charte RESPECT du camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "complet-ete",
+  "theme": "stationnement",
+  "type": "savoir-faire",
+  "titre": "Tout est complet en août : où dormir ?",
+  "mots": [
+   "tout est complet",
+   "aire pleine",
+   "août",
+   "haute saison",
+   "15 août",
+   "camping complet",
+   "plus de place",
+   "arriver trop tard",
+   "saison haute"
+  ],
+  "reponse": "Éloignez-vous de 10 à 20 km de la côte ou du site connu, et arrivez en milieu de journée, quand les places se libèrent. Les fermes, les villages de l’intérieur et les petits campings municipaux ont encore de la place.",
+  "verifier": [
+   {
+    "quoi": "L’heure",
+    "comment": "Il est plus de 17 h ?",
+    "si": "Arrêtez de chercher au bord de l’eau : allez directement dans les terres."
+   },
+   {
+    "quoi": "Les places en ligne",
+    "comment": "Regardez les aires à barrière qui affichent les places libres.",
+    "si": "Complet : l’option de réservation existe chez certains."
+   },
+   {
+    "quoi": "Le jour",
+    "comment": "Vendredi, samedi, jour de marché ou de fête ?",
+    "si": "Déplacez-vous plutôt du lundi au jeudi."
+   }
+  ],
+  "etapes": [
+   "Prévoyez trois lieux par étape, le troisième loin du premier.",
+   "Restez deux nuits quand vous êtes bien : moins de recherche.",
+   "Appelez les petits campings : « une nuit, un camping-car » trouve souvent un coin.",
+   "Décalez en juin ou en septembre si vous le pouvez."
+  ],
+  "solutions": [
+   {
+    "nom": "Ferme d’un réseau d’accueil",
+    "pour": "Août dans les terres",
+    "plus": "Gratuit et calme",
+    "moins": "Arriver à l’heure",
+    "budget": "33 € par an",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Aire réservable",
+    "pour": "Soir d’arrivée tardive",
+    "plus": "Place garantie",
+    "moins": "Abonnement et nuit payante",
+    "budget": "29 € par an, plus la nuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Camping municipal de l’intérieur",
+    "pour": "Familles",
+    "plus": "Douche, calme",
+    "moins": "Pas de mer",
+    "budget": "Selon la commune",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Septembre est le mois préféré de 73 % des camping-caristes, juin de 58 %, août de 45 % (06/2026)"
+  ],
+  "attention": "Double file, sortie de secours, accès pompiers : jamais, même pour une nuit.",
+  "astuce": "",
+  "voir": [
+   "reserver-ou-non",
+   "france-passion-europe",
+   "applis-stationnement",
+   "bord-de-mer-stationner"
+  ],
+  "sources": [
+   {
+    "url": "https://www.banquedesterritoires.fr/le-camping-car-un-tourisme-decale-en-croissance-et-qui-penche-louest",
+    "titre": "Banque des Territoires — Le camping-car, un tourisme décalé (10/06/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/le-reseau-des-aires-de-camping-car-park",
+    "titre": "Wikicampers — Le réseau Camping-Car Park (26/10/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.france-passion.com/camping-caristes/faq-camping-cariste/",
+    "titre": "France Passion — Questions des camping-caristes",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "grande-hauteur",
+  "theme": "stationnement",
+  "type": "savoir-faire",
+  "titre": "Je mesure plus de 3 mètres de haut : à quoi faire attention ?",
+  "mots": [
+   "hauteur camping-car",
+   "3 mètres",
+   "3,20 m",
+   "pont bas",
+   "tunnel hauteur",
+   "capucine",
+   "intégral haut",
+   "clim sur le toit",
+   "antenne",
+   "toucher un pont",
+   "branche",
+   "péage classe 3",
+   "toit arraché"
+  ],
+  "reponse": "Mesurez la vraie hauteur, point le plus haut compris, et écrivez-la sur le pare-soleil. À partir de 3 m, vous passez en classe 3 au péage, et beaucoup de parkings, stations-service et ponts vous sont fermés.",
+  "verifier": [
+   {
+    "quoi": "La hauteur réelle",
+    "comment": "Sur sol plat, posez une règle droite sur la climatisation ou l’antenne et mesurez jusqu’au sol.",
+    "si": "Ajoutez 5 à 10 cm de marge."
+   },
+   {
+    "quoi": "Le GPS",
+    "comment": "A-t-il un profil avec hauteur, largeur, longueur et poids ?",
+    "si": "Non : il vous enverra sous un pont trop bas."
+   },
+   {
+    "quoi": "Le péage",
+    "comment": "Moins de 3 m et 3,5 t au plus ?",
+    "si": "Classe 2. Sinon classe 3, plus chère."
+   }
+  ],
+  "etapes": [
+   "Regardez l’auvent des stations avant d’y entrer.",
+   "En ville, surveillez les branches et les balcons côté trottoir.",
+   "Repliez l’antenne avant chaque départ.",
+   "Bloqué devant un pont : feux de détresse, faites guider la marche arrière."
+  ],
+  "solutions": [
+   {
+    "nom": "GPS avec gabarit",
+    "pour": "Tous les profils hauts",
+    "plus": "Évite les pièges",
+    "moins": "Prix, cartes à mettre à jour",
+    "budget": "150 à 500 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Appli de navigation pour gros véhicules",
+    "pour": "Usage ponctuel",
+    "plus": "Moins cher",
+    "moins": "Téléphone à refroidir",
+    "budget": "Souvent un abonnement",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Badge camping-car au péage",
+    "pour": "Antenne ou climatisation qui trompe la mesure",
+    "plus": "Garde la classe 2 sur un réseau d’autoroutes",
+    "moins": "Ce réseau seulement",
+    "budget": "Selon l’offre",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Classe 2 : de 2 à 3 m et 3,5 t au plus ; classe 3 : 3 m et plus, ou plus de 3,5 t"
+  ],
+  "attention": "Au Royaume-Uni, les hauteurs sont en pieds : 3 m font 9 pieds 10 pouces.",
+  "astuce": "",
+  "voir": [
+   "p_gps",
+   "barre-hauteur",
+   "plus-7m",
+   "peages-france"
+  ],
+  "sources": [
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/classes-vehicules",
+    "titre": "Vinci Autoroutes — Classes de véhicules au péage",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.groupama.fr/assurance-camping-car/conseils/legislation/",
+    "titre": "Groupama — Réglementation des camping-cars (16/06/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "plus-7m",
+  "theme": "stationnement",
+  "type": "savoir-faire",
+  "titre": "Mon camping-car fait plus de 7 mètres : où puis-je me garer ?",
+  "mots": [
+   "plus de 7 mètres",
+   "7,50 m",
+   "8 mètres",
+   "grand camping-car",
+   "double essieu",
+   "grand gabarit",
+   "place trop petite",
+   "porte-à-faux",
+   "bus",
+   "stationner long véhicule",
+   "remorque voiture"
+  ],
+  "reponse": "Cherchez les aires récentes, les grands parkings en périphérie et les campings avec « grands emplacements ». Appelez avant : beaucoup de places d’aires font 8 m de long.",
+  "verifier": [
+   {
+    "quoi": "La longueur vraie",
+    "comment": "Mesurez avec porte-vélos, coffre ou attelage.",
+    "si": "C’est ce chiffre qu’on vous demandera au ferry et au camping."
+   },
+   {
+    "quoi": "Le porte-à-faux",
+    "comment": "Combien dépasse derrière la roue arrière ?",
+    "si": "En tournant, l’arrière balaie le trottoir : regardez le rétroviseur opposé."
+   },
+   {
+    "quoi": "Les places",
+    "comment": "Longueur, largeur, et place pour tourner ?",
+    "si": "Certaines aires passent de 8 m sur 5 à 10 m sur 6."
+   }
+  ],
+  "etapes": [
+   "Entrez à pied avant d’entrer en véhicule.",
+   "Laissez dépasser l’arrière au-dessus de l’herbe, jamais du trottoir.",
+   "Pour les villages perchés, laissez-le en bas et montez à vélo ou à pied."
+  ],
+  "solutions": [
+   {
+    "nom": "Aire récente à grands emplacements",
+    "pour": "Une nuit ou deux",
+    "plus": "Assez longue",
+    "moins": "À vérifier par téléphone",
+    "budget": "10 à 15 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Vélo, scooter ou petite voiture tractée",
+    "pour": "Longs séjours",
+    "plus": "On ne bouge plus le gros",
+    "moins": "Poids et longueur en plus",
+    "budget": "Selon l’équipement",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Règle générale en France : 7 jours, comme une voiture, tant que vous ne gênez pas"
+  ],
+  "attention": "Sur certaines petites routes de montagne ou de presqu’île, la longueur est limitée : lisez le panneau au départ, pas au milieu.",
+  "astuce": "",
+  "voir": [
+   "deux-places-parking",
+   "p_manoeuvre",
+   "pl-35t",
+   "montagne-stationner"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/tourisme/actus-des-aires/31343-camping-car-park-fait-evoluer-la-qualite-de-ses-aires-en-2026/",
+    "titre": "Camping-Car Magazine — Camping-Car Park fait évoluer ses aires (24/03/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.inc-conso.fr/content/camping-cars-que-dit-la-loi",
+    "titre": "Institut national de la consommation — Camping-cars : que dit la loi ? (07/08/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.groupama.fr/assurance-camping-car/conseils/legislation/",
+    "titre": "Groupama — Réglementation des camping-cars (16/06/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "pl-35t",
+  "theme": "stationnement",
+  "type": "admin",
+  "titre": "Mon camping-car dépasse 3,5 tonnes : qu’est-ce qui change en route ?",
+  "mots": [
+   "plus de 3,5 t",
+   "3,5 tonnes",
+   "poids lourd",
+   "pl",
+   "camping-car lourd",
+   "panneau 3,5 t",
+   "interdit aux camions",
+   "vitesse 90",
+   "permis c1",
+   "4,25 t",
+   "péage poids lourd"
+  ],
+  "reponse": "Vos vitesses baissent, le péage passe en classe 3, et les panneaux qui indiquent un poids vous concernent. À l’étranger, plusieurs pays demandent un boîtier ou un péage spécial.",
+  "verifier": [
+   {
+    "quoi": "Le poids autorisé",
+    "comment": "Lisez la case F.2 de la carte grise.",
+    "si": "Plus de 3 500 kg : règles « lourd », même à vide."
+   },
+   {
+    "quoi": "Le panneau",
+    "comment": "Un nombre de tonnes, ou un dessin de camion ?",
+    "si": "Un nombre de tonnes vise tout véhicule dont le poids autorisé dépasse ce chiffre. Le camion dessiné vise le transport de marchandises."
+   },
+   {
+    "quoi": "Le pays suivant",
+    "comment": "Autriche, Suisse, Tchéquie, Hongrie, Pologne ?",
+    "si": "Boîtier, déclaration ou taxe à prendre avant la frontière : voyez la fiche du pays."
+   }
+  ],
+  "etapes": [
+   "Réglez le GPS sur le bon poids.",
+   "Au péage, prenez une voie sans limite de hauteur et vérifiez la classe affichée.",
+   "Gardez à bord le permis adapté."
+  ],
+  "solutions": [
+   {
+    "nom": "Profil « plus de 3,5 t » dans le GPS",
+    "pour": "Tous",
+    "plus": "Évite les ponts limités",
+    "moins": "GPS adapté",
+    "budget": "150 à 500 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Peser et alléger",
+    "pour": "Poids réel trop haut",
+    "plus": "Peut éviter une surcharge",
+    "moins": "Ne change pas la carte grise",
+    "budget": "0 à 20 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Au-dessus de 3,5 t : 90 km/h sur autoroute et routes à chaussées séparées, 80 ailleurs (06/2026)"
+  ],
+  "attention": "Le poids réel compte pour l’amende de surcharge, le poids autorisé compte pour les panneaux et le péage.",
+  "astuce": "",
+  "voir": [
+   "permis-c1",
+   "permis-425",
+   "vitesse-plus-35t",
+   "p_poids",
+   "grande-hauteur",
+   "plus-35t-europe"
+  ],
+  "sources": [
+   {
+    "url": "https://www.groupama.fr/assurance-camping-car/conseils/legislation/",
+    "titre": "Groupama — Réglementation des camping-cars (16/06/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.digischool.fr/cours/panneaux-d-interdiction-d-acces-bte3",
+    "titre": "digiSchool — Panneaux d’interdiction d’accès (B13 : poids autorisé)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/classes-vehicules",
+    "titre": "Vinci Autoroutes — Classes de véhicules au péage",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "vent-nuit",
+  "theme": "stationnement",
+  "type": "savoir-faire",
+  "titre": "Vent fort ou orage annoncé cette nuit : que faire ?",
+  "mots": [
+   "vent la nuit",
+   "tempête",
+   "orage",
+   "camping-car qui bouge",
+   "rafales",
+   "peur du vent",
+   "store arraché",
+   "lanterneau arraché",
+   "foudre",
+   "mistral",
+   "tramontane",
+   "grêle",
+   "vigilance orange"
+  ],
+  "reponse": "Rentrez le store avant de dormir, mettez-vous face au vent, loin des arbres et de l’eau. En vigilance orange ou rouge, changez de lieu avant la nuit. Pendant l’orage, restez dedans, toit relevable baissé.",
+  "verifier": [
+   {
+    "quoi": "La vigilance",
+    "comment": "Regardez la carte officielle le soir et les rafales, pas le vent moyen.",
+    "si": "Orange ou rouge : village, bâtiment comme écran, pas de route."
+   },
+   {
+    "quoi": "Le lieu",
+    "comment": "Arbre, poteau, sommet, rivière, plage ?",
+    "si": "Un seul de ces risques : déplacez-vous."
+   },
+   {
+    "quoi": "Le toit",
+    "comment": "Lanterneaux et antenne fermés, toit relevable baissé ?",
+    "si": "Un lanterneau entrouvert peut s’arracher."
+   }
+  ],
+  "etapes": [
+   "Nez ou arrière face au vent, jamais le côté.",
+   "Store, chaises et tapis rentrés.",
+   "Débranchez la prise 230 V pendant l’orage, éloignez le câble, ne prenez pas de douche.",
+   "Grêle : un abri assez haut, si vous y passez."
+  ],
+  "solutions": [
+   {
+    "nom": "Sangles de store",
+    "pour": "Petite brise",
+    "plus": "Retient le store",
+    "moins": "Ne résiste pas à une tempête",
+    "budget": "15 à 40 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Capteur de vent sur store électrique",
+    "pour": "Store motorisé",
+    "plus": "Rentre seul",
+    "moins": "Pas infaillible",
+    "budget": "Sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Vérins stabilisateurs",
+    "pour": "Camping, tangage",
+    "plus": "Moins de mouvement",
+    "moins": "À ne pas sortir sur un parking",
+    "budget": "Sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Sur la route, vent de côté : ralentissez, deux mains au volant, et attendez sur un parking si le véhicule se déporte.",
+  "astuce": "",
+  "voir": [
+   "h_store",
+   "p_ventstore",
+   "plat-et-calme",
+   "meteo-route"
+  ],
+  "sources": [
+   {
+    "url": "https://roadsurfer.com/fr/blog/camping-conseils/camping-orage/",
+    "titre": "Roadsurfer — Orage et tempête en véhicule aménagé",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/conseils/securite/camping-cars-reussir-votre-pause-sur-autoroute/",
+    "titre": "Vinci Autoroutes — Camping-cars : réussir sa pause",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "oubli-depart",
+  "theme": "stationnement",
+  "type": "savoir-faire",
+  "titre": "Que vérifier avant de démarrer ?",
+  "mots": [
+   "check-list départ",
+   "oublié le câble",
+   "parti avec la prise",
+   "marchepied sorti",
+   "lanterneau ouvert",
+   "antenne levée",
+   "placard ouvert",
+   "oubli départ",
+   "tour du véhicule",
+   "cales oubliées",
+   "bouchon d’eau perdu",
+   "liste avant de rouler"
+  ],
+  "reponse": "Faites toujours le même tour, dans le même ordre, à deux si possible : dehors, dessous, toit, dedans. Une minute évite un câble arraché, un marchepied tordu ou un lanterneau perdu.",
+  "verifier": [
+   {
+    "quoi": "Dehors",
+    "comment": "Câble débranché et rangé, bouchons d’eau et de cassette fermés, soutes à clé.",
+    "si": "Un bouchon manque : cherchez-le avant de rouler."
+   },
+   {
+    "quoi": "Dessous",
+    "comment": "Vanne des eaux grises fermée, cales et marchepied rentrés.",
+    "si": "Bip au démarrage : souvent le marchepied."
+   },
+   {
+    "quoi": "Le toit",
+    "comment": "Lanterneaux, antenne, parabole.",
+    "si": "Reculez de quelques pas pour voir le toit."
+   },
+   {
+    "quoi": "Dedans",
+    "comment": "Placards, frigo, four, télévision, fenêtres, gaz.",
+    "si": "Un bruit à la première courbe : arrêtez-vous et rangez."
+   }
+  ],
+  "etapes": [
+   "Collez la liste à côté du volant ou sur la porte.",
+   "Celui qui conduit fait le tour en dernier.",
+   "Roulez 200 mètres, arrêtez-vous, écoutez et regardez.",
+   "Regardez derrière vous l’emplacement vide : c’est là qu’on voit les cales."
+  ],
+  "solutions": [
+   {
+    "nom": "Fiche plastifiée à bord",
+    "pour": "Tous",
+    "plus": "Gratuite et sûre",
+    "moins": "À suivre vraiment",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Alarme de marchepied et de porte",
+    "pour": "Étourdis",
+    "plus": "Prévient au contact",
+    "moins": "À poser",
+    "budget": "Sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Gaz : fermez la bouteille, sauf si votre installation est prévue pour rouler ouverte.",
+  "astuce": "Accrochez la clé de contact au câble 230 V : impossible de partir branché.",
+  "voir": [
+   "premiere-sortie",
+   "borne-services",
+   "p_vol",
+   "p_rangement"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/checklist-avant-de-prendre-la-route-en-camping-car",
+    "titre": "Wikicampers — Vérifications avant de prendre la route",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/tourisme/actus-des-aires/25622-comment-bien-utiliser-une-aire-de-services-pour-camping-car/",
+    "titre": "Camping-Car Magazine — Bien utiliser une aire de services (10/06/2020)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "gardiennage",
+  "theme": "stationnement",
+  "type": "projet",
+  "titre": "Où garer mon camping-car quand je ne m’en sers pas ?",
+  "mots": [
+   "gardiennage",
+   "hivernage",
+   "garage camping-car",
+   "parking sécurisé",
+   "pas de place chez moi",
+   "louer un hangar",
+   "box",
+   "abri camping-car",
+   "prix gardiennage",
+   "agriculteur hangar"
+  ],
+  "reponse": "Chez vous si le règlement le permet, sinon en gardiennage : comptez 150 à 450 € par an dehors, 350 à 550 € par an sous un bâtiment fermé. Un agriculteur loue souvent un hangar autour de 350 € par an.",
+  "verifier": [
+   {
+    "quoi": "L’abri",
+    "comment": "Fermé, couvert ou dehors ?",
+    "si": "Dehors : housse respirante et contrôle d’humidité tous les mois."
+   },
+   {
+    "quoi": "Le courant",
+    "comment": "Y a-t-il une prise ou du soleil sur le toit ?",
+    "si": "Ni l’un ni l’autre : coupez les batteries, sinon elles se vident pendant l’hiver."
+   },
+   {
+    "quoi": "L’accès",
+    "comment": "Pouvez-vous venir quand vous voulez ?",
+    "si": "Demandez les horaires et le délai de prévenance."
+   },
+   {
+    "quoi": "L’assurance",
+    "comment": "Qui paie si le hangar brûle ou si l’on vole ?",
+    "si": "Demandez l’attestation du gardien et prévenez votre assureur."
+   }
+  ],
+  "etapes": [
+   "Visitez avec vos dimensions en main : porte, virage, hauteur.",
+   "Demandez un contrat écrit, même chez un particulier.",
+   "Videz l’eau, coupez le gaz, laissez le frigo entrouvert.",
+   "Passez une fois par mois."
+  ],
+  "solutions": [
+   {
+    "nom": "Chez soi",
+    "pour": "Terrain ou cour",
+    "plus": "Gratuit",
+    "moins": "Vue, règlement",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Hangar d’agriculteur",
+    "pour": "Hiver complet",
+    "plus": "Abrité, bon prix",
+    "moins": "Accès limité",
+    "budget": "Environ 350 € par an",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Centre dehors et clos",
+    "pour": "Sorties fréquentes",
+    "plus": "Accès facile",
+    "moins": "Pas d’abri",
+    "budget": "45 € par mois, 150 à 450 € par an",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Centre en bâtiment",
+    "pour": "Véhicule neuf ou fragile",
+    "plus": "Meilleure protection",
+    "moins": "Le plus cher",
+    "budget": "70 à 110 € par mois, 350 à 550 € par an",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Prix relevés par un site spécialisé (fin 2025)"
+  ],
+  "attention": "La rue n’est pas une solution : 7 jours au plus à la même place.",
+  "astuce": "",
+  "voir": [
+   "devant-chez-soi",
+   "sept-jours",
+   "p_stockage",
+   "winter"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/combien-coute-le-gardiennage-dun-camping-car/",
+    "titre": "Wikicampers — Prix du gardiennage d’un camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34212",
+    "titre": "Service-Public.fr — Stationnement gênant, dangereux ou abusif (vérifié le 20/05/2025)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "camping-reservation",
+  "theme": "stationnement",
+  "type": "admin",
+  "titre": "Réserver un camping : arrhes, acompte, annulation, pièce d’identité",
+  "mots": [
+   "réserver un camping",
+   "arrhes",
+   "acompte",
+   "annuler camping",
+   "remboursement camping",
+   "camping garde ma carte d’identité",
+   "photocopie carte d’identité",
+   "assurance annulation",
+   "caution barrière"
+  ],
+  "reponse": "Avant de payer, lisez si la somme est « arrhes » (vous pouvez annuler en la perdant) ou « acompte » (vous êtes engagé). Un camping peut demander à voir votre pièce d’identité, mais la garder semble abusif selon la fédération des campeurs.",
+  "verifier": [
+   {
+    "quoi": "Le mot écrit",
+    "comment": "Arrhes ou acompte ?",
+    "si": "Rien d’écrit : demandez que ce soit précisé avant de payer."
+   },
+   {
+    "quoi": "Les conditions",
+    "comment": "Jusqu’à quelle date annuler sans frais ?",
+    "si": "Demandez-les par écrit."
+   },
+   {
+    "quoi": "Le prix complet",
+    "comment": "Emplacement, électricité, personnes, chien, taxe de séjour, frais de dossier ?",
+    "si": "Le prix d’appel ne compte souvent que deux personnes."
+   }
+  ],
+  "etapes": [
+   "Donnez longueur, hauteur, poids et nombre de personnes exacts.",
+   "Demandez un emplacement stable s’il a plu.",
+   "À l’accueil, montrez la pièce d’identité et reprenez-la ; proposez une autre garantie si on insiste.",
+   "Gardez tous les messages : ils servent en cas de désaccord."
+  ],
+  "solutions": [
+   {
+    "nom": "Payer sur place, sans réserver",
+    "pour": "Hors saison",
+    "plus": "Libre",
+    "moins": "Risque de complet en août",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Réserver avec annulation gratuite",
+    "pour": "Été, ski",
+    "plus": "Place garantie",
+    "moins": "Date limite",
+    "budget": "Selon le camping",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Assurance annulation",
+    "pour": "Séjour cher",
+    "plus": "Rembourse en cas de maladie",
+    "moins": "Lire les exclusions",
+    "budget": "Quelques pour cent du prix",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Arrhes : souvent 20 à 30 % du séjour"
+  ],
+  "attention": "Dans certains pays, l’hébergeur doit noter votre identité pour la police : c’est normal, mais la carte doit vous être rendue.",
+  "astuce": "",
+  "voir": [
+   "camping-ou-aire",
+   "reserver-ou-non",
+   "camping-electricite"
+  ],
+  "sources": [
+   {
+    "url": "https://www.campingfrance.com/vos-vacances-en-camping/au-moment-de-la-reservation/20237-caution-acomptes-arrhes-ce-qu-il-faut-savoir-quand-on-reserve-dans-un-camping",
+    "titre": "CampingFrance — Arrhes, acompte et caution",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/25361-droit-les-campings-ont-ils-le-droit-de-reclamer-et-de-conserver-vos-justificatifs-didentite/",
+    "titre": "Camping-Car Magazine et FFCC — Le camping peut-il garder votre pièce d’identité ? (12/03/2020)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "camping-electricite",
+  "theme": "stationnement",
+  "type": "savoir-faire",
+  "titre": "La borne du camping saute : que puis-je brancher ?",
+  "mots": [
+   "borne disjoncte",
+   "6 ampères",
+   "10 a",
+   "16 a",
+   "camping électricité",
+   "plus de courant au camping",
+   "disjoncteur camping",
+   "chauffage électrique camping",
+   "bouilloire disjoncte",
+   "compteur électrique camping",
+   "combien de watts"
+  ],
+  "reponse": "Multipliez les ampères par 230 : 6 A donnent environ 1 380 watts, 10 A 2 300 watts, 16 A 3 680 watts. Une bouilloire ou un sèche-cheveux prend souvent plus qu’une borne de 6 A : un seul gros appareil à la fois.",
+  "verifier": [
+   {
+    "quoi": "L’ampérage",
+    "comment": "Lisez-le sur la borne ou demandez à l’accueil.",
+    "si": "6 A : pas de chauffage électrique avec autre chose."
+   },
+   {
+    "quoi": "Ce qui tourne",
+    "comment": "Chauffe-eau, frigo, chargeur, bouilloire, climatisation en même temps ?",
+    "si": "Additionnez les watts écrits sous chaque appareil."
+   },
+   {
+    "quoi": "Votre rallonge",
+    "comment": "Est-elle entièrement déroulée ? En câble de 2,5 mm² ?",
+    "si": "Enroulée, elle chauffe et peut fondre."
+   }
+  ],
+  "etapes": [
+   "Éteignez les gros appareils, puis demandez à l’accueil de réarmer.",
+   "Rebranchez-les un par un.",
+   "Passez le frigo et le chauffe-eau au gaz le temps de cuisiner.",
+   "Si la borne saute alors que tout est éteint, débranchez et faites contrôler l’installation."
+  ],
+  "solutions": [
+   {
+    "nom": "Bouilloire de voyage de faible puissance",
+    "pour": "Bornes de 4 à 6 A",
+    "plus": "Ne fait plus sauter",
+    "moins": "Plus lente",
+    "budget": "15 à 30 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Rallonge de 25 m en 2,5 mm² avec prise bleue",
+    "pour": "Tous",
+    "plus": "Sûre, acceptée partout",
+    "moins": "Lourde",
+    "budget": "50 à 90 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Jeu d’adaptateurs",
+    "pour": "Étranger, vieux campings",
+    "plus": "Se branche partout",
+    "moins": "À protéger de la pluie",
+    "budget": "10 à 25 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Testeur de prise",
+    "pour": "Vieux campings",
+    "plus": "Montre une prise mal câblée",
+    "moins": "Suivre sa notice",
+    "budget": "10 à 20 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Bornes de 4 à 16 A selon les campings (TCS)",
+   "Longueur de câble limitée à 25 m dans certains pays"
+  ],
+  "attention": "Ne touchez jamais à l’intérieur de la borne. Prise brûlée ou eau dedans : changez d’emplacement.",
+  "astuce": "",
+  "voir": [
+   "p_rallonge",
+   "camping-ou-aire",
+   "canicule-voyage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/alimentation-electrique-sur-le-terrain-de-camping.php",
+    "titre": "TCS — Alimentation électrique sur le terrain de camping",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.webvilles.net/wp-content/uploads/2026/07/comment-choisir-la-puissance-electrique-dun-emplacement-de-camping-car-sans-faire-disjoncter-la-borne.pdf",
+    "titre": "Webvilles — Choisir 6, 10 ou 16 A sans faire disjoncter (07/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "deux-places-parking",
+  "theme": "stationnement",
+  "type": "admin",
+  "titre": "Je dépasse d’une place de parking : dois-je payer deux tickets ?",
+  "mots": [
+   "deux places",
+   "dépasser de la place",
+   "horodateur camping-car",
+   "ticket parking",
+   "place trop courte",
+   "payer deux fois",
+   "à cheval sur deux places",
+   "parking payant camping-car",
+   "stationnement payant"
+  ],
+  "reponse": "Le plus prudent est de payer pour chaque place que vous occupez, et de ne jamais déborder sur la chaussée ou le trottoir. Nous n’avons pas trouvé de règle nationale : c’est l’arrêté de la ville qui compte.",
+  "verifier": [
+   {
+    "quoi": "Le marquage",
+    "comment": "Votre véhicule tient-il dans les lignes ?",
+    "si": "Roue sur la ligne voisine : une deuxième place est prise."
+   },
+   {
+    "quoi": "Le règlement de l’horodateur",
+    "comment": "Catégorie « camping-car » ou longueur maximale ?",
+    "si": "Certaines villes interdisent ou facturent autrement."
+   },
+   {
+    "quoi": "L’arrière",
+    "comment": "Dépasse-t-il sur le trottoir ?",
+    "si": "Trottoir : très gênant, 135 €."
+   }
+  ],
+  "etapes": [
+   "Cherchez d’abord un parking gratuit à 10 minutes à pied.",
+   "Payez les deux places et photographiez les tickets et le véhicule.",
+   "Demandez à la mairie en cas de long séjour."
+  ],
+  "solutions": [
+   {
+    "nom": "Parking en périphérie et marche",
+    "pour": "Demi-journée",
+    "plus": "Gratuit et facile",
+    "moins": "Marcher",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Deux tickets",
+    "pour": "Une heure en centre-ville",
+    "plus": "Prudent",
+    "moins": "Deux fois le prix",
+    "budget": "Tarif de la ville",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Ne pas payer : forfait de post-stationnement fixé par la commune, envoyé chez vous"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "ville-stationner",
+   "plus-7m",
+   "amende-stationnement"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34212",
+    "titre": "Service-Public.fr — Stationnement gênant, dangereux ou abusif (vérifié le 20/05/2025)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.matmut.fr/assurance/camping-car/conseils/reglementation-stationner-camping-car",
+    "titre": "Matmut — Stationner en camping-car : la réglementation (08/2024)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
  }
 ]

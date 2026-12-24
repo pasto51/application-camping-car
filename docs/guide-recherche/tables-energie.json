@@ -1,0 +1,3241 @@
+[
+ {
+  "id": "consommation-appareils",
+  "titre": "Combien consomme chaque appareil",
+  "colonnes": [
+   "Appareil",
+   "Famille",
+   "Courant",
+   "Watts pour le calcul",
+   "Fourchette relevée",
+   "Ampères en 12 V",
+   "Heures par jour (habituel)",
+   "Wh par jour",
+   "Ah par jour (12 V)",
+   "À savoir",
+   "Origine des heures",
+   "Source"
+  ],
+  "lignes": [
+   [
+    "Un spot LED",
+    "Éclairage",
+    "12 V",
+    1.5,
+    "1,5 W",
+    0.12,
+    3,
+    4.5,
+    0.4,
+    "8 h par jour en hiver pour la même famille d'usage",
+    "donnée par la source (été)",
+    "https://camperstyle.de/stromverbrauch-und-stromsparen-im-wohnmobil/"
+   ],
+   [
+    "Tout l'éclairage intérieur en LED",
+    "Éclairage",
+    "12 V",
+    6,
+    "6 W en moyenne",
+    0.5,
+    4,
+    24,
+    2,
+    "Une autre source compte 5 Ah par jour (60 Wh) pour l'ensemble",
+    "donnée par la source",
+    "https://camperstyle.de/stromverbrauch-und-stromsparen-im-wohnmobil/"
+   ],
+   [
+    "Télé 12 V de 22 pouces, modèle économe",
+    "Télé et son",
+    "12 V",
+    15,
+    "15 W",
+    1.25,
+    3,
+    45,
+    3.8,
+    "La plus simple à faire tourner sur batterie",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://mon-camping-car.com/tv-22-smart-qled-google-tv-12v-24v-220v-antarion.html"
+   ],
+   [
+    "Télé 12 V de 22 pouces, modèle courant",
+    "Télé et son",
+    "12 V",
+    36,
+    "36 W au maximum",
+    3,
+    3,
+    108,
+    9,
+    "Valeur maximale du fabricant : la moyenne est souvent plus basse",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.camping-car-plus.com/high-tech-electricite/produits-multimedia/tv-et-combine-dvd/smart-tv-led-fhd-55cm-22-pouces-12v-equinoxe-13146.html"
+   ],
+   [
+    "Télé de maison en 230 V",
+    "Télé et son",
+    "230 V",
+    90,
+    "80 à 100 W",
+    8.3,
+    3,
+    300,
+    25,
+    "Passe par un convertisseur : trois à six fois plus gourmande qu'une télé 12 V",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://ekwateur.fr/blog/autoconsommation/panneaux-solaires-camping-car"
+   ],
+   [
+    "Antenne satellite automatique",
+    "Télé et son",
+    "12 V",
+    30,
+    "30 W en fonctionnement",
+    2.5,
+    0.1,
+    3,
+    0.2,
+    "Recherche en moins d'une minute, puis coupez-la",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.mon-camping-car.com/antenne-auto-compact-60cm-antarion.html"
+   ],
+   [
+    "Démodulateur TNT satellite allumé",
+    "Télé et son",
+    "12 V",
+    10,
+    "moins de 10 W",
+    0.83,
+    3,
+    30,
+    2.5,
+    "",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.camping-car-plus.com/high-tech-electricite/produits-multimedia/demodulateurs-tnt/demodulateur-auxiliaire-universel-alden-satmatic-uhd-tntsat-pour-antenne-avec-pointeur-et-twin-13539.html"
+   ],
+   [
+    "Démodulateur en veille",
+    "Télé et son",
+    "12 V",
+    1,
+    "moins de 1 W",
+    0.08,
+    21,
+    21,
+    1.8,
+    "Coupez la prise : la veille compte tous les jours",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.camping-car-plus.com/high-tech-electricite/produits-multimedia/demodulateurs-tnt/demodulateur-auxiliaire-universel-alden-satmatic-uhd-tntsat-pour-antenne-avec-pointeur-et-twin-13539.html"
+   ],
+   [
+    "Autoradio",
+    "Télé et son",
+    "12 V",
+    12,
+    "12 W",
+    1,
+    2,
+    24,
+    2,
+    "",
+    "donnée par la source",
+    "https://camperstyle.de/stromverbrauch-und-stromsparen-im-wohnmobil/"
+   ],
+   [
+    "Téléphone en charge",
+    "Téléphone et internet",
+    "12 V",
+    20,
+    "20 W (chargeur)",
+    1.67,
+    1,
+    20,
+    1.7,
+    "La source compte 4 h (80 Wh) pour deux personnes très connectées",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://camperstyle.de/stromverbrauch-und-stromsparen-im-wohnmobil/"
+   ],
+   [
+    "Ordinateur portable en charge",
+    "Téléphone et internet",
+    "12 V",
+    60,
+    "30 à 65 W en USB-C",
+    5,
+    6,
+    360,
+    30,
+    "À charger sur une prise USB-C 12 V, sans convertisseur",
+    "donnée par la source",
+    "https://camperstyle.de/stromverbrauch-und-stromsparen-im-wohnmobil/"
+   ],
+   [
+    "Ordinateur portable avec son bloc 230 V",
+    "Téléphone et internet",
+    "230 V",
+    90,
+    "65 à 120 W",
+    8.3,
+    6,
+    600,
+    50,
+    "Le convertisseur ajoute ses pertes",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://elektronik-zeit.de/wohnmobil/wechselrichter/"
+   ],
+   [
+    "Prise USB vide, laissée sous tension",
+    "Téléphone et internet",
+    "12 V",
+    0.4,
+    "0,4 W",
+    0.03,
+    24,
+    9.6,
+    0.8,
+    "Choisir une prise avec interrupteur",
+    "donnée par la source",
+    "https://camperstyle.de/stromverbrauch-und-stromsparen-im-wohnmobil/"
+   ],
+   [
+    "Routeur 4G simple",
+    "Téléphone et internet",
+    "12 V",
+    1.9,
+    "1,6 à 1,9 W, moins de 7 W au maximum",
+    0.16,
+    24,
+    46,
+    3.8,
+    "À couper la nuit si l'alarme n'en dépend pas",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://wiki.teltonika-networks.com/view/RUT950_Power_Consumption"
+   ],
+   [
+    "Routeur 4G double carte SIM",
+    "Téléphone et internet",
+    "12 V",
+    3.9,
+    "3,9 W, jusqu'à 9,8 W",
+    0.33,
+    24,
+    94,
+    7.8,
+    "",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://wiki.teltonika-networks.com/view/RUTX11_Power_Consumption"
+   ],
+   [
+    "Internet par satellite, petite antenne",
+    "Téléphone et internet",
+    "12 V",
+    30,
+    "20 à 40 W, 15 W au repos",
+    2.5,
+    8,
+    240,
+    20,
+    "24 h sur 24 : 480 à 960 Wh par jour",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.ecoflow.com/au/blog/how-much-power-does-starlink-use"
+   ],
+   [
+    "Internet par satellite, antenne standard",
+    "Téléphone et internet",
+    "230 V",
+    87,
+    "75 à 100 W",
+    8.1,
+    8,
+    773,
+    64.4,
+    "24 h sur 24 : 1 800 à 2 400 Wh par jour",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.ecoflow.com/au/blog/how-much-power-does-starlink-use"
+   ],
+   [
+    "Traceur GPS en veille",
+    "Divers",
+    "12 V",
+    0.25,
+    "16 à 25 mA",
+    0.02,
+    24,
+    6,
+    0.5,
+    "Environ un demi-ampère-heure par jour, toute l'année",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.camping-car-plus.com/securite-caravane/protection-antivol/alarmes-thitronik/tracker-gps-pro-finder-thitronik-10042.html"
+   ],
+   [
+    "Frigo à compresseur de 50 litres, temps doux",
+    "Froid",
+    "12 V",
+    11.3,
+    "270 Wh par 24 h",
+    0.94,
+    24,
+    270,
+    22.5,
+    "Presque le double par forte chaleur",
+    "donnée par la source",
+    "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/"
+   ],
+   [
+    "Frigo à compresseur de 90 litres",
+    "Froid",
+    "12 V",
+    15,
+    "360 Wh par 24 h",
+    1.25,
+    24,
+    360,
+    30,
+    "Mesure du fabricant en laboratoire : comptez plus en plein été",
+    "donnée par la source",
+    "https://www.h2r-equipements.com/refrigerateur-pour-bateau/32706-thetford-t2095.html"
+   ],
+   [
+    "Frigo à compresseur de 150 litres",
+    "Froid",
+    "12 V",
+    21.3,
+    "510 Wh par 24 h",
+    1.78,
+    24,
+    510,
+    42.5,
+    "Mesure du fabricant en laboratoire",
+    "donnée par la source",
+    "https://www.mon-camping-car.com/refrigerateur-a-compression-t2152-new-150l-thetford.html"
+   ],
+   [
+    "Grand frigo à compresseur de 174 litres",
+    "Froid",
+    "12 V",
+    23.3,
+    "560 Wh par 24 h",
+    1.94,
+    24,
+    560,
+    46.7,
+    "Le vendeur conseille deux batteries de 95 Ah",
+    "donnée par la source",
+    "https://www.camping-car-plus.com/chaud-froid-gaz/refrigerateurs-clim/refrigerateurs-thetford/refrigerateur-thetford-t2175-174l-10001.html"
+   ],
+   [
+    "Frigo à gaz (absorption) sur 12 V, en roulant",
+    "Froid",
+    "12 V",
+    125,
+    "120 à 130 W",
+    10.4,
+    3,
+    375,
+    31.2,
+    "Seulement moteur tournant : à l'arrêt il vide la batterie en quelques heures",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.dometic.com/externalassets/dometic-rm-8400_9500001551_64895.pdf"
+   ],
+   [
+    "Grand frigo à gaz (absorption) sur 12 V, en roulant",
+    "Froid",
+    "12 V",
+    170,
+    "170 W",
+    14.2,
+    3,
+    510,
+    42.5,
+    "Seulement moteur tournant",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf"
+   ],
+   [
+    "Frigo à gaz : petit chauffage du cadre de porte",
+    "Froid",
+    "12 V",
+    3.5,
+    "3,5 W",
+    0.29,
+    24,
+    84,
+    7,
+    "Selon modèle ; il se coupe souvent d'un bouton",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf"
+   ],
+   [
+    "Glacière à compresseur de 35 litres, plein été",
+    "Froid",
+    "12 V",
+    11.8,
+    "50 W au maximum, 0,98 Ah par heure en moyenne à 32 °C",
+    0.98,
+    24,
+    282,
+    23.5,
+    "Étiquette énergie : environ 120 Wh par jour en laboratoire",
+    "donnée par la source",
+    "https://camperstyle.de/kompressor-kuehlbox-im-camper-so-viel-strom-und-volumen-brauchst-du-wirklich-424115/"
+   ],
+   [
+    "Glacière thermoélectrique (bon marché) à fond",
+    "Froid",
+    "12 V",
+    67,
+    "1 617 Wh mesurés en 24 h, 272 Wh en mode éco",
+    5.6,
+    24,
+    1617,
+    134.8,
+    "Pour la route ou la borne, pas pour la batterie",
+    "donnée par la source",
+    "https://techtest.org/?p=137733"
+   ],
+   [
+    "Ventilateur derrière le frigo",
+    "Froid",
+    "12 V",
+    5.8,
+    "5,76 W",
+    0.48,
+    8,
+    46,
+    3.9,
+    "Aide un frigo à gaz qui peine en été",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.camping-car-plus.com/chaud-froid-gaz/refrigerateurs-clim/ventilateurs-de-refrigerateurs/ventilateur-de-frigo-12v-9-cm-titan-7754.html"
+   ],
+   [
+    "Chauffage à gaz à air pulsé, moyenne",
+    "Chauffage et eau",
+    "12 V",
+    14.4,
+    "1,2 A en moyenne, jusqu'à 6,5 A",
+    1.2,
+    12,
+    173,
+    14.4,
+    "Environ 170 Wh par jour en plus l'hiver",
+    "donnée par la source",
+    "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/"
+   ],
+   [
+    "Chauffage au gazole de 2 kW",
+    "Chauffage et eau",
+    "12 V",
+    22,
+    "10 à 29 W",
+    1.83,
+    12,
+    264,
+    22,
+    "Pointe plus forte à l'allumage",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://cdn.shopify.com/s/files/1/0510/2800/0922/files/Air-heaters-flyer-rev.5.pdf"
+   ],
+   [
+    "Chauffage au gazole de 4 kW",
+    "Chauffage et eau",
+    "12 V",
+    33,
+    "10 à 57 W",
+    2.8,
+    12,
+    396,
+    33,
+    "",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://cdn.shopify.com/s/files/1/0510/2800/0922/files/Air-heaters-flyer-rev.5.pdf"
+   ],
+   [
+    "Chauffage central à eau : circulateur",
+    "Chauffage et eau",
+    "12 V",
+    12,
+    "0,25 à 1,9 A",
+    1,
+    12,
+    144,
+    12,
+    "",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://en.alde.se/our-products/circulation-pump-kit/"
+   ],
+   [
+    "Chauffe-eau à gaz seul",
+    "Chauffage et eau",
+    "12 V",
+    6,
+    "0,5 A",
+    0.5,
+    1,
+    6,
+    0.5,
+    "",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://vancore.fr/wp-content/uploads/Notice-TRUMA-Gamme-Combi-.pdf"
+   ],
+   [
+    "Pompe à eau, fort débit",
+    "Chauffage et eau",
+    "12 V",
+    60,
+    "60 W (5 A)",
+    5,
+    0.25,
+    15,
+    1.2,
+    "",
+    "donnée par la source",
+    "https://camperstyle.de/stromverbrauch-und-stromsparen-im-wohnmobil/"
+   ],
+   [
+    "Pompe à eau, 7 litres par minute",
+    "Chauffage et eau",
+    "12 V",
+    17,
+    "1,4 A",
+    1.42,
+    0.25,
+    4.2,
+    0.4,
+    "",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://vancore.fr/wp-content/uploads/Fiche-technique-Pompe-Eau-Fiamma-Aqua-8F-7L-min.pdf"
+   ],
+   [
+    "Résistance de réservoir avec thermostat",
+    "Chauffage et eau",
+    "12 V",
+    30,
+    "30 W, marche entre 5 et 10 °C",
+    2.5,
+    12,
+    360,
+    30,
+    "Oubliée 24 h : 720 Wh, plus que la réserve d'une batterie AGM de 100 Ah",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.camping-car-plus.com/wc-eau-entretien/accessoires-eau/accessoires-de-reservoirs-et-vannes-de-vidanges/resistance-antigel-pour-reservoir-12v-30-w-lilie-640.html"
+   ],
+   [
+    "Plaque chauffante de réservoir de 110 litres",
+    "Chauffage et eau",
+    "12 V",
+    55,
+    "55 W",
+    4.6,
+    12,
+    660,
+    55,
+    "À réserver à la borne ou à une grosse batterie",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.camping-car-plus.com/wc-eau-entretien/accessoires-eau/accessoires-de-reservoirs-et-vannes-de-vidanges/plaque-chauffante-pour-reservoir-110l-55w-lilie-11339.html"
+   ],
+   [
+    "Radiateur électrique soufflant",
+    "Chauffage et eau",
+    "230 V",
+    1000,
+    "600 à 2 000 W",
+    92.6,
+    8,
+    8889,
+    740.7,
+    "Seulement branché à la borne. Impossible sur batterie",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.h2r-equipements.com/1046-chauffage-radiateur-electrique-camping-car-et-fourgon"
+   ],
+   [
+    "Lanterneau motorisé",
+    "Ventilation et clim",
+    "12 V",
+    12,
+    "0,3 à 3 A (36 W à fond)",
+    1,
+    8,
+    96,
+    8,
+    "",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.h2r-equipements.com/lanterneau-camping-car-et-fourgon/637-fiamma-turbo-vent.html"
+   ],
+   [
+    "Petit ventilateur 12 V silencieux",
+    "Ventilation et clim",
+    "12 V",
+    6.5,
+    "6,5 W",
+    0.54,
+    8,
+    52,
+    4.3,
+    "",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.h2r-equipements.com/ventilateur-12v-pour-bateau/4834-5158-hella-ventilateur-turbo-12.html"
+   ],
+   [
+    "Ventilateur 12 V oscillant",
+    "Ventilation et clim",
+    "12 V",
+    18,
+    "18 W",
+    1.5,
+    8,
+    144,
+    12,
+    "",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.camping-car-plus.com/equipement-interieur/equipement-cabine-cellule/equipement-pour-la-cabine/ventilateur-12v-oscillant-noir-5462.html"
+   ],
+   [
+    "Climatiseur de toit sur convertisseur",
+    "Ventilation et clim",
+    "230 V",
+    650,
+    "500 à 800 W",
+    60.2,
+    3,
+    2167,
+    180.6,
+    "42 à 67 Ah par heure sur la batterie. Gros courant au démarrage",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.promobil.de/zubehoer/klimaanlage-im-wohnmobil-autark-betreiben-so-geht-s/"
+   ],
+   [
+    "Climatiseur 12 V à compresseur",
+    "Ventilation et clim",
+    "12 V",
+    240,
+    "10 à 30 A",
+    20,
+    6,
+    1440,
+    120,
+    "Prévu pour refroidir la nuit, pas une cellule en plein soleil",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.dometic.com/fr-ch/produit/dometic-coolair-rtx-2000-12v-9620001310"
+   ],
+   [
+    "Cafetière 12 V, 6 tasses",
+    "Cuisine",
+    "12 V",
+    170,
+    "170 W",
+    14.2,
+    0.4,
+    68,
+    5.7,
+    "Lente, à brancher seule sur une bonne prise",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.mon-camping-car.com/cafetiere-12-v-6-tasses-mestic.html"
+   ],
+   [
+    "Machine à expresso 12 V de voyage",
+    "Cuisine",
+    "12 V",
+    80,
+    "80 W au maximum",
+    6.7,
+    0.1,
+    8,
+    0.7,
+    "Une tasse à la fois",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.camping-car.com/accessoires/equipements-et-accessoires/27158-machine-incasa-expresso-pour-se-preparer-un-bon-cafe-a-bord-de-son-camping-car/"
+   ],
+   [
+    "Cafetière ou machine à capsules de maison",
+    "Cuisine",
+    "230 V",
+    1200,
+    "1 000 à 1 400 W",
+    111.1,
+    0.1,
+    133,
+    11.1,
+    "Peu d'énergie, mais plus de 100 A d'un coup : gros convertisseur et batterie solide",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://elektronik-zeit.de/wohnmobil/wechselrichter/"
+   ],
+   [
+    "Bouilloire basse puissance, 1 litre",
+    "Cuisine",
+    "230 V",
+    1000,
+    "800 à 1 000 W",
+    92.6,
+    0.1,
+    111,
+    9.3,
+    "Une casserole sur le gaz ne coûte pas un watt",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.camping-car-plus.com/equipement-interieur/art-de-la-table/the-ou-cafe/bouilloire-electrique-230v-1000w-1l-mestic-11190.html"
+   ],
+   [
+    "Bouilloire 12 V",
+    "Cuisine",
+    "12 V",
+    120,
+    "120 à 170 W",
+    10,
+    0.8,
+    96,
+    8,
+    "Chauffer un litre d'eau froide demande environ 100 Wh quel que soit l'appareil : à 120 W, comptez bien plus que les 15 à 20 minutes annoncées",
+    "calculée",
+    "https://www.promobil.de/zubehoer/12-volt-zubehoer-fuers-camping/"
+   ],
+   [
+    "Micro-ondes 230 V",
+    "Cuisine",
+    "230 V",
+    1300,
+    "1 200 à 1 500 W absorbés pour 800 W au plat",
+    120.4,
+    0.1,
+    144,
+    12,
+    "",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://elektronik-zeit.de/wohnmobil/wechselrichter/"
+   ],
+   [
+    "Petit micro-ondes 12 V",
+    "Cuisine",
+    "12 V",
+    425,
+    "425 W, soit 55 A au maximum",
+    35.4,
+    0.2,
+    85,
+    7.1,
+    "Branché directement sur la batterie, jamais sur l'allume-cigare à pleine puissance",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.h2r-equipements.com/micro-ondes-camping-car-caravane-et-van/399-camp4-micro-ondes-portatif-12230-v.html"
+   ],
+   [
+    "Plaque à induction, un feu",
+    "Cuisine",
+    "230 V",
+    2300,
+    "jusqu'à 2 300 W (10 A à la borne)",
+    213,
+    0.4,
+    1022,
+    85.2,
+    "Sur batterie : lithium de forte capacité et convertisseur de 3 000 W",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.dometic.com/en/product/dometic-cvi1350-9600050570"
+   ],
+   [
+    "Sèche-cheveux de voyage",
+    "Cuisine",
+    "230 V",
+    1000,
+    "1 000 W",
+    92.6,
+    0.1,
+    111,
+    9.3,
+    "",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.pincamp.de/magazin/ratgeber/tipps-tricks/foen-im-wohnmobil"
+   ],
+   [
+    "Sèche-cheveux de maison",
+    "Cuisine",
+    "230 V",
+    2200,
+    "1 500 à 2 200 W",
+    203.7,
+    0.1,
+    244,
+    20.4,
+    "À réserver au camping",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.pincamp.de/magazin/ratgeber/tipps-tricks/foen-im-wohnmobil"
+   ],
+   [
+    "Appareil contre l'apnée du sommeil, sans humidificateur",
+    "Santé",
+    "12 V",
+    25,
+    "20 à 30 W",
+    2.1,
+    8,
+    200,
+    16.7,
+    "Avec l'adaptateur 12 V du fabricant",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.sleepbackuplab.com/blog/cpap-power-consumption-watts"
+   ],
+   [
+    "Appareil contre l'apnée, humidificateur et tuyau chauffants",
+    "Santé",
+    "12 V",
+    58,
+    "50 à 65 W",
+    4.8,
+    8,
+    464,
+    38.7,
+    "Le chauffage fait plus que doubler la consommation",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.sleepbackuplab.com/blog/cpap-power-consumption-watts"
+   ],
+   [
+    "Vélo électrique : une charge complète de 500 Wh",
+    "Vélo",
+    "230 V",
+    150,
+    "80 à 250 W selon le chargeur",
+    13.9,
+    3.6,
+    600,
+    50,
+    "Environ 50 Ah pris sur la batterie du véhicule",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://explorer-monde.fr/technique/quel-convertisseur-12v-220v-pour-recharger-un-velo-electrique/"
+   ],
+   [
+    "Marchepied électrique",
+    "Divers",
+    "12 V",
+    36,
+    "3 A pendant 2 à 3 secondes",
+    3,
+    0.02,
+    0.7,
+    0.1,
+    "Négligeable",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.mon-camping-car.com/marchepied-electrique-coulissant-550-mm-12v.html"
+   ],
+   [
+    "Convertisseur allumé sans rien dessus",
+    "Divers",
+    "12 V",
+    10,
+    "5 à 18 W ; 1 à 3 W en mode éco",
+    0.83,
+    24,
+    240,
+    20,
+    "À éteindre dès que l'appareil est débranché",
+    "hypothèse courante, à remplacer par la vôtre",
+    "https://www.victronenergy.com/upload/documents/Datasheet-Inverter-VE.Direct-250W-1600W-230V-FR.pdf"
+   ]
+  ],
+  "notes": "Calcul : Wh = watts × heures ; ampères = watts ÷ 12. Pour un appareil 230 V, l'ampérage et les Wh sont ceux pris sur la batterie, avec 10 % de pertes dans le convertisseur (branché à la borne, comptez les watts d'origine). Pour les frigos, les watts sont une moyenne sur 24 h, le compresseur s'arrêtant souvent. Les heures sont des habitudes courantes : l'appli doit laisser chacun les changer. Les Wh/jour d'un chauffage ou d'un frigo varient beaucoup avec la température.",
+  "sources": [
+   {
+    "url": "https://camperstyle.de/stromverbrauch-und-stromsparen-im-wohnmobil/",
+    "titre": "Consommation électrique et économies",
+    "langue": "de"
+   },
+   {
+    "url": "https://mon-camping-car.com/tv-22-smart-qled-google-tv-12v-24v-220v-antarion.html",
+    "titre": "Fiche produit : télé 22 pouces 12 V",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/high-tech-electricite/produits-multimedia/tv-et-combine-dvd/smart-tv-led-fhd-55cm-22-pouces-12v-equinoxe-13146.html",
+    "titre": "Fiche produit : télé 22 pouces 12 V",
+    "langue": "fr"
+   },
+   {
+    "url": "https://ekwateur.fr/blog/autoconsommation/panneaux-solaires-camping-car",
+    "titre": "Panneaux solaires pour camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/antenne-auto-compact-60cm-antarion.html",
+    "titre": "Fiche produit : antenne satellite automatique",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/high-tech-electricite/produits-multimedia/demodulateurs-tnt/demodulateur-auxiliaire-universel-alden-satmatic-uhd-tntsat-pour-antenne-avec-pointeur-et-twin-13539.html",
+    "titre": "Fiche produit : démodulateur",
+    "langue": "fr"
+   },
+   {
+    "url": "https://elektronik-zeit.de/wohnmobil/wechselrichter/",
+    "titre": "Convertisseur en camping-car : puissances des appareils",
+    "langue": "de"
+   },
+   {
+    "url": "https://wiki.teltonika-networks.com/view/RUT950_Power_Consumption",
+    "titre": "Fabricant : consommation d'un routeur 4G",
+    "langue": "en"
+   },
+   {
+    "url": "https://wiki.teltonika-networks.com/view/RUTX11_Power_Consumption",
+    "titre": "Fabricant : consommation d'un routeur 4G double SIM",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.ecoflow.com/au/blog/how-much-power-does-starlink-use",
+    "titre": "Consommation de l'internet par satellite",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/securite-caravane/protection-antivol/alarmes-thitronik/tracker-gps-pro-finder-thitronik-10042.html",
+    "titre": "Fiche produit : traceur GPS",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/",
+    "titre": "Vivre sans branchement : électricité, gaz, eau",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/refrigerateur-pour-bateau/32706-thetford-t2095.html",
+    "titre": "Fiche produit : frigo à compresseur 90 litres",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/refrigerateur-a-compression-t2152-new-150l-thetford.html",
+    "titre": "Fiche produit : frigo à compresseur 150 litres",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/refrigerateurs-clim/refrigerateurs-thetford/refrigerateur-thetford-t2175-174l-10001.html",
+    "titre": "Fiche produit : frigo à compresseur 174 litres",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.dometic.com/externalassets/dometic-rm-8400_9500001551_64895.pdf",
+    "titre": "Fabricant : notice de frigo à absorption",
+    "langue": "fr"
+   },
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Fabricant : notice de grand frigo à absorption",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/kompressor-kuehlbox-im-camper-so-viel-strom-und-volumen-brauchst-du-wirklich-424115/",
+    "titre": "Glacière à compresseur : consommation réelle",
+    "langue": "de"
+   },
+   {
+    "url": "https://techtest.org/?p=137733",
+    "titre": "Mesures sur 24 h : glacière thermoélectrique et à compresseur",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/refrigerateurs-clim/ventilateurs-de-refrigerateurs/ventilateur-de-frigo-12v-9-cm-titan-7754.html",
+    "titre": "Fiche produit : ventilateur de frigo",
+    "langue": "fr"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0510/2800/0922/files/Air-heaters-flyer-rev.5.pdf",
+    "titre": "Fabricant : chauffages au gazole 2 et 4 kW",
+    "langue": "en"
+   },
+   {
+    "url": "https://en.alde.se/our-products/circulation-pump-kit/",
+    "titre": "Fabricant : circulateurs de chauffage à eau",
+    "langue": "en"
+   },
+   {
+    "url": "https://vancore.fr/wp-content/uploads/Notice-TRUMA-Gamme-Combi-.pdf",
+    "titre": "Fabricant : notice chauffage et chauffe-eau à gaz",
+    "langue": "fr"
+   },
+   {
+    "url": "https://vancore.fr/wp-content/uploads/Fiche-technique-Pompe-Eau-Fiamma-Aqua-8F-7L-min.pdf",
+    "titre": "Fabricant : fiche technique pompe à eau",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/accessoires-eau/accessoires-de-reservoirs-et-vannes-de-vidanges/resistance-antigel-pour-reservoir-12v-30-w-lilie-640.html",
+    "titre": "Fiche produit : résistance antigel de réservoir",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/accessoires-eau/accessoires-de-reservoirs-et-vannes-de-vidanges/plaque-chauffante-pour-reservoir-110l-55w-lilie-11339.html",
+    "titre": "Fiche produit : plaque chauffante de réservoir",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/1046-chauffage-radiateur-electrique-camping-car-et-fourgon",
+    "titre": "Chauffages électriques d'appoint",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/lanterneau-camping-car-et-fourgon/637-fiamma-turbo-vent.html",
+    "titre": "Fiche produit : lanterneau motorisé",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/ventilateur-12v-pour-bateau/4834-5158-hella-ventilateur-turbo-12.html",
+    "titre": "Fiche produit : petit ventilateur 12 V",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-interieur/equipement-cabine-cellule/equipement-pour-la-cabine/ventilateur-12v-oscillant-noir-5462.html",
+    "titre": "Fiche produit : ventilateur 12 V oscillant",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/klimaanlage-im-wohnmobil-autark-betreiben-so-geht-s/",
+    "titre": "Faire tourner la clim sans branchement",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.dometic.com/fr-ch/produit/dometic-coolair-rtx-2000-12v-9620001310",
+    "titre": "Fabricant : climatiseur 12 V",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/cafetiere-12-v-6-tasses-mestic.html",
+    "titre": "Fiche produit : cafetière 12 V",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/27158-machine-incasa-expresso-pour-se-preparer-un-bon-cafe-a-bord-de-son-camping-car/",
+    "titre": "Machine à expresso 12 V portable",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-interieur/art-de-la-table/the-ou-cafe/bouilloire-electrique-230v-1000w-1l-mestic-11190.html",
+    "titre": "Fiche produit : bouilloire 1 000 W",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/12-volt-zubehoer-fuers-camping/",
+    "titre": "Appareils 12 V pour le camping",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/micro-ondes-camping-car-caravane-et-van/399-camp4-micro-ondes-portatif-12230-v.html",
+    "titre": "Fiche produit : micro-ondes 12 V et 230 V",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.dometic.com/en/product/dometic-cvi1350-9600050570",
+    "titre": "Fabricant : plaque à induction 2 300 W",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.pincamp.de/magazin/ratgeber/tipps-tricks/foen-im-wohnmobil",
+    "titre": "Sèche-cheveux en camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.sleepbackuplab.com/blog/cpap-power-consumption-watts",
+    "titre": "Consommation des appareils contre l'apnée du sommeil",
+    "langue": "en"
+   },
+   {
+    "url": "https://explorer-monde.fr/technique/quel-convertisseur-12v-220v-pour-recharger-un-velo-electrique/",
+    "titre": "Convertisseur pour recharger un vélo électrique",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/marchepied-electrique-coulissant-550-mm-12v.html",
+    "titre": "Fiche produit : marchepied électrique",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.victronenergy.com/upload/documents/Datasheet-Inverter-VE.Direct-250W-1600W-230V-FR.pdf",
+    "titre": "Fiche technique fabricant : convertisseurs 250 à 1 600 VA",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "tension-charge",
+  "titre": "Tension de la batterie au repos et charge restante",
+  "colonnes": [
+   "Charge restante",
+   "Plomb ouvert",
+   "Gel",
+   "AGM",
+   "Lithium LiFePO4",
+   "Que faire"
+  ],
+  "lignes": [
+   [
+    "100 %",
+    "12,7 V et plus",
+    "12,7 V et plus",
+    "12,8 à 12,9 V",
+    "13,4 à 13,6 V",
+    "Pleine"
+   ],
+   [
+    "75 %",
+    "12,4 à 12,5 V",
+    "12,5 V",
+    "12,5 à 12,6 V",
+    "environ 13,2 V",
+    "Tout va bien"
+   ],
+   [
+    "50 %",
+    "12,2 V",
+    "12,2 V",
+    "12,2 à 12,3 V",
+    "13,1 à 13,2 V",
+    "Plomb, gel, AGM : rechargez maintenant. Lithium : rien à faire"
+   ],
+   [
+    "25 %",
+    "12,0 V",
+    "12,0 V",
+    "12,0 V",
+    "environ 12,9 à 13,0 V",
+    "Plomb, gel, AGM : trop bas, rechargez tout de suite. Lithium : pensez à recharger"
+   ],
+   [
+    "Presque vide",
+    "11,8 V et moins",
+    "11,8 V et moins",
+    "11,8 V et moins",
+    "12,0 à 12,5 V",
+    "Rechargez complètement sans attendre. Une batterie au plomb laissée ainsi s'abîme pour de bon"
+   ],
+   [
+    "Vide, protection",
+    "10,5 V",
+    "10,5 V",
+    "10,5 V",
+    "10,0 V",
+    "Le tableau de bord coupe le 12 V. La batterie est en danger"
+   ]
+  ],
+  "notes": "À mesurer aux bornes de la batterie, sans charge ni consommation depuis au moins 2 heures (6 heures ou plus pour être précis). Repères arrondis : chaque marque a les siens, à 0,1 V près. Aucun fabricant lu ne donne une courbe propre au gel : ces valeurs sont celles données pour AGM et gel ensemble. Pour le lithium, 0,1 V d'écart change tout : seul un contrôleur de batterie (shunt) donne un vrai pourcentage.",
+  "sources": [
+   {
+    "url": "https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/wartung-inspektion/autobatterie-testen/",
+    "titre": "ADAC : tester sa batterie, tableau tension et charge",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.hunyvers.com/blog/controler-entretenir-batterie-camping-car",
+    "titre": "Contrôler et entretenir ses batteries de camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/tests-conseils/conseils/tous-les-themes/batterie-questions-reponses.php",
+    "titre": "TCS : batterie, questions et réponses",
+    "langue": "fr"
+   },
+   {
+    "url": "https://faq.carado.com/hc/da/article_attachments/27606915685149",
+    "titre": "Manuel d'utilisation constructeur (camping-cars, édition française)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://footprinthero.com/lifepo4-battery-voltage-charts",
+    "titre": "Tables de tension des batteries LiFePO4",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.ecoflow.com/de/blog/lifepo4-spannung-ladezustand-tabelle",
+    "titre": "Tension et charge d'une batterie LiFePO4",
+    "langue": "de"
+   }
+  ]
+ },
+ {
+  "id": "tension-lithium-detail",
+  "titre": "Lithium LiFePO4 12 V : tension au repos en détail",
+  "colonnes": [
+   "Tension au repos",
+   "Charge restante"
+  ],
+  "lignes": [
+   [
+    "13,6 V",
+    "100 %"
+   ],
+   [
+    "13,4 V",
+    "90 à 99 %"
+   ],
+   [
+    "13,3 V",
+    "90 %"
+   ],
+   [
+    "13,2 V",
+    "50 à 70 %"
+   ],
+   [
+    "13,1 V",
+    "40 %"
+   ],
+   [
+    "13,0 V",
+    "20 à 30 %"
+   ],
+   [
+    "12,9 V",
+    "20 %"
+   ],
+   [
+    "12,8 V",
+    "17 %"
+   ],
+   [
+    "12,5 V",
+    "14 %"
+   ],
+   [
+    "12,0 V",
+    "9 %"
+   ],
+   [
+    "10,0 V",
+    "0 %"
+   ]
+  ],
+  "notes": "Deux sources, qui ne tombent pas toujours d'accord : c'est bien la preuve que la tension ne suffit pas. Pendant la charge, on lit 14,2 à 14,6 V.",
+  "sources": [
+   {
+    "url": "https://footprinthero.com/lifepo4-battery-voltage-charts",
+    "titre": "Tables de tension des batteries LiFePO4",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.ecoflow.com/de/blog/lifepo4-spannung-ladezustand-tabelle",
+    "titre": "Tension et charge d'une batterie LiFePO4",
+    "langue": "de"
+   }
+  ]
+ },
+ {
+  "id": "tension-en-service",
+  "titre": "Ce que disent les volts selon le moment",
+  "colonnes": [
+   "Quand vous mesurez",
+   "Tension lue",
+   "Ce que cela veut dire"
+  ],
+  "lignes": [
+   [
+    "Au repos depuis 2 h",
+    "moins de 12,2 V (plomb, gel, AGM)",
+    "À moitié vide ou pire : rechargez"
+   ],
+   [
+    "Branché à la borne",
+    "13,5 à 14,8 V",
+    "Le chargeur travaille"
+   ],
+   [
+    "Branché à la borne depuis plusieurs heures",
+    "12,7 V ou moins",
+    "Pas de charge : borne coupée, prise mal enfoncée, fusible ou chargeur"
+   ],
+   [
+    "Moteur tournant, sur la batterie du moteur",
+    "13,2 à 14,8 V",
+    "L'alternateur charge"
+   ],
+   [
+    "Moteur tournant, sur la batterie du moteur",
+    "reste près de 12 V",
+    "Pas de charge : garage"
+   ],
+   [
+    "Moteur tournant, sur la batterie du moteur",
+    "plus de 14,8 V sur un véhicule ancien",
+    "Trop de tension : garage"
+   ],
+   [
+    "Moteur tournant, véhicule Euro 6",
+    "12,6 à 15,5 V, ça bouge",
+    "Alternateur intelligent : normal"
+   ],
+   [
+    "Moteur tournant, sur la batterie cellule",
+    "la même qu'à l'arrêt",
+    "La cellule ne se recharge pas en roulant"
+   ],
+   [
+    "En plein soleil, sur la batterie cellule",
+    "monte au-dessus de 13,5 V",
+    "Le panneau charge"
+   ],
+   [
+    "Avec un gros appareil en marche",
+    "tombe sous 11,5 V en quelques minutes",
+    "Batterie usée ou trop petite"
+   ]
+  ],
+  "notes": "Multimètre sur 20 V continu (V avec un trait droit), fil rouge sur le plus, fil noir sur le moins.",
+  "sources": [
+   {
+    "url": "https://faq.carado.com/hc/da/article_attachments/27606915685149",
+    "titre": "Manuel d'utilisation constructeur (camping-cars, édition française)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://careco.fr/actu/comment-tester-alternateur/",
+    "titre": "Comment tester un alternateur",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.garage-magazine.fr/comment-tester-un-alternateur-de-voiture/",
+    "titre": "Comment tester un alternateur de voiture",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/lexikon/ladebooster/",
+    "titre": "Le booster de charge",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.depannloisirs.fr/batterie-cellule-choisir/",
+    "titre": "Batterie cellule : choisir, charger et remplacer",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "gel-batterie-plomb",
+  "titre": "À quel froid une batterie au plomb gèle",
+  "colonnes": [
+   "Charge restante",
+   "Elle gèle vers"
+  ],
+  "lignes": [
+   [
+    "100 %",
+    "-69 °C"
+   ],
+   [
+    "92 %",
+    "-57 °C"
+   ],
+   [
+    "85 %",
+    "-52 °C"
+   ],
+   [
+    "62 %",
+    "-27 °C"
+   ],
+   [
+    "40 %",
+    "-15 °C"
+   ],
+   [
+    "20 %",
+    "-7 °C"
+   ],
+   [
+    "Vide",
+    "0 à -3 °C"
+   ]
+  ],
+  "notes": "Une batterie pleine ne gèle pas dans nos hivers, une batterie vide gèle à la première nuit froide. Une batterie gelée ne se recharge jamais : dégelée à l'abri, sans fissure, elle peut être contrôlée ; fendue ou gonflée, elle est à remplacer.",
+  "sources": [
+   {
+    "url": "https://cdn.shopify.com/s/files/1/1579/5179/files/TROJAN_DeepCycleBatteryStorage_0512.pdf",
+    "titre": "Fabricant de batteries : stockage et température de gel",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.rollsbattery.com/wp-content/uploads/2026/05/Manuel-DUtilisation-de-la-Batterie-Rolls.pdf",
+    "titre": "Fabricant de batteries : manuel d'utilisation",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/muss-die-wohnmobil-batterie-im-winter-wirklich-raus-batterie-ratgeber-fuer-die-winterpause/",
+    "titre": "Faut-il sortir la batterie en hiver ?",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.groupama.fr/assurance-auto/conseils/batterie-gelee/",
+    "titre": "Batterie gelée : que faire",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "lithium-et-froid",
+  "titre": "Lithium LiFePO4 et température",
+  "colonnes": [
+   "Température de la batterie",
+   "Charger",
+   "S'en servir",
+   "Capacité disponible"
+  ],
+  "lignes": [
+   [
+    "plus de 5 °C",
+    "oui",
+    "oui",
+    "normale"
+   ],
+   [
+    "0 à 5 °C",
+    "selon le modèle, souvent réduit",
+    "oui",
+    "environ 80 % à 0 °C"
+   ],
+   [
+    "sous 0 °C",
+    "non, sauf modèle chauffant",
+    "oui, jusqu'à -20 °C",
+    "de moins en moins"
+   ],
+   [
+    "-20 °C",
+    "non",
+    "limite basse",
+    "environ 50 %"
+   ]
+  ],
+  "notes": "C'est la température de la batterie qui compte, pas celle de dehors. Dans une cellule chauffée, elle reste utilisable. Valeurs d'un grand fabricant : la fiche de votre batterie passe avant.",
+  "sources": [
+   {
+    "url": "https://www.victronenergy.com/media/pg/Lithium_NG_battery_25,6_V/fr/operation.html",
+    "titre": "Notice fabricant : batterie lithium, fonctionnement",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/muss-die-wohnmobil-batterie-im-winter-wirklich-raus-batterie-ratgeber-fuer-die-winterpause/",
+    "titre": "Faut-il sortir la batterie en hiver ?",
+    "langue": "de"
+   }
+  ]
+ },
+ {
+  "id": "soleil-100w",
+  "titre": "Ce que produit un panneau de 100 W posé à plat, en Wh par jour",
+  "colonnes": [
+   "Ville",
+   "janv.",
+   "févr.",
+   "mars",
+   "avril",
+   "mai",
+   "juin",
+   "juil.",
+   "août",
+   "sept.",
+   "oct.",
+   "nov.",
+   "déc."
+  ],
+  "lignes": [
+   [
+    "Lille",
+    64,
+    116,
+    210,
+    330,
+    383,
+    416,
+    401,
+    337,
+    257,
+    151,
+    76,
+    51
+   ],
+   [
+    "Brest",
+    72,
+    131,
+    222,
+    351,
+    422,
+    449,
+    430,
+    364,
+    287,
+    169,
+    90,
+    60
+   ],
+   [
+    "Paris",
+    72,
+    133,
+    226,
+    341,
+    393,
+    436,
+    422,
+    360,
+    280,
+    166,
+    88,
+    60
+   ],
+   [
+    "Strasbourg",
+    73,
+    130,
+    225,
+    331,
+    387,
+    438,
+    422,
+    359,
+    274,
+    163,
+    85,
+    59
+   ],
+   [
+    "Rochefort",
+    96,
+    168,
+    256,
+    357,
+    420,
+    466,
+    461,
+    402,
+    319,
+    197,
+    117,
+    85
+   ],
+   [
+    "Lyon",
+    100,
+    164,
+    263,
+    354,
+    408,
+    480,
+    481,
+    411,
+    311,
+    194,
+    113,
+    83
+   ],
+   [
+    "Biarritz",
+    107,
+    174,
+    267,
+    345,
+    409,
+    447,
+    446,
+    396,
+    323,
+    208,
+    127,
+    98
+   ],
+   [
+    "Marseille",
+    136,
+    209,
+    309,
+    403,
+    482,
+    555,
+    556,
+    479,
+    362,
+    234,
+    150,
+    118
+   ],
+   [
+    "Chamonix",
+    118,
+    174,
+    253,
+    327,
+    386,
+    460,
+    474,
+    408,
+    313,
+    204,
+    122,
+    97
+   ],
+   [
+    "Font-Romeu",
+    142,
+    210,
+    290,
+    358,
+    419,
+    480,
+    484,
+    426,
+    333,
+    234,
+    159,
+    127
+   ],
+   [
+    "Ajaccio",
+    135,
+    206,
+    311,
+    409,
+    491,
+    564,
+    569,
+    491,
+    367,
+    252,
+    153,
+    119
+   ],
+   [
+    "Santander",
+    104,
+    166,
+    258,
+    342,
+    407,
+    430,
+    431,
+    384,
+    313,
+    205,
+    121,
+    96
+   ],
+   [
+    "Madrid",
+    159,
+    229,
+    318,
+    408,
+    492,
+    560,
+    584,
+    507,
+    388,
+    262,
+    174,
+    144
+   ],
+   [
+    "Séville",
+    194,
+    258,
+    344,
+    426,
+    514,
+    581,
+    594,
+    526,
+    404,
+    290,
+    210,
+    174
+   ],
+   [
+    "Almería",
+    206,
+    275,
+    362,
+    445,
+    522,
+    571,
+    550,
+    494,
+    395,
+    299,
+    217,
+    184
+   ],
+   [
+    "Porto",
+    136,
+    214,
+    296,
+    396,
+    481,
+    520,
+    536,
+    478,
+    373,
+    238,
+    156,
+    124
+   ],
+   [
+    "Faro",
+    189,
+    260,
+    343,
+    427,
+    514,
+    577,
+    596,
+    528,
+    406,
+    288,
+    207,
+    170
+   ],
+   [
+    "Tanger",
+    201,
+    261,
+    340,
+    425,
+    504,
+    570,
+    571,
+    510,
+    401,
+    296,
+    215,
+    181
+   ],
+   [
+    "Marrakech",
+    276,
+    341,
+    426,
+    495,
+    542,
+    591,
+    568,
+    511,
+    444,
+    355,
+    282,
+    252
+   ],
+   [
+    "Agadir",
+    291,
+    357,
+    447,
+    519,
+    564,
+    580,
+    558,
+    512,
+    450,
+    364,
+    294,
+    259
+   ],
+   [
+    "Merzouga",
+    295,
+    366,
+    455,
+    530,
+    571,
+    603,
+    568,
+    519,
+    444,
+    367,
+    300,
+    266
+   ],
+   [
+    "Dakhla",
+    352,
+    415,
+    495,
+    548,
+    578,
+    569,
+    538,
+    515,
+    468,
+    419,
+    361,
+    321
+   ],
+   [
+    "Tunis",
+    182,
+    241,
+    323,
+    401,
+    484,
+    540,
+    543,
+    478,
+    364,
+    283,
+    198,
+    162
+   ],
+   [
+    "Milan",
+    111,
+    171,
+    266,
+    342,
+    418,
+    482,
+    493,
+    417,
+    311,
+    187,
+    110,
+    91
+   ],
+   [
+    "Rome",
+    137,
+    208,
+    304,
+    409,
+    498,
+    562,
+    569,
+    495,
+    363,
+    250,
+    154,
+    123
+   ],
+   [
+    "Palerme",
+    161,
+    227,
+    324,
+    418,
+    508,
+    559,
+    561,
+    492,
+    370,
+    271,
+    185,
+    141
+   ],
+   [
+    "Cagliari",
+    156,
+    222,
+    309,
+    398,
+    482,
+    557,
+    564,
+    494,
+    367,
+    266,
+    169,
+    139
+   ],
+   [
+    "Athènes",
+    166,
+    225,
+    327,
+    428,
+    508,
+    575,
+    582,
+    522,
+    402,
+    279,
+    187,
+    143
+   ],
+   [
+    "Istanbul",
+    109,
+    158,
+    253,
+    362,
+    456,
+    512,
+    524,
+    454,
+    329,
+    212,
+    133,
+    96
+   ],
+   [
+    "Dubrovnik",
+    126,
+    181,
+    275,
+    372,
+    454,
+    523,
+    540,
+    476,
+    347,
+    238,
+    145,
+    112
+   ],
+   [
+    "Munich",
+    75,
+    139,
+    230,
+    332,
+    383,
+    427,
+    417,
+    356,
+    260,
+    160,
+    83,
+    60
+   ],
+   [
+    "Berlin",
+    48,
+    101,
+    183,
+    303,
+    366,
+    396,
+    371,
+    318,
+    233,
+    129,
+    59,
+    36
+   ],
+   [
+    "Amsterdam",
+    52,
+    104,
+    200,
+    322,
+    390,
+    408,
+    394,
+    327,
+    236,
+    134,
+    62,
+    39
+   ],
+   [
+    "Bruxelles",
+    61,
+    113,
+    205,
+    319,
+    377,
+    407,
+    392,
+    330,
+    253,
+    148,
+    73,
+    49
+   ],
+   [
+    "Copenhague",
+    35,
+    82,
+    187,
+    318,
+    407,
+    439,
+    407,
+    328,
+    227,
+    115,
+    45,
+    24
+   ],
+   [
+    "Édimbourg",
+    41,
+    90,
+    169,
+    275,
+    352,
+    343,
+    330,
+    273,
+    198,
+    109,
+    53,
+    30
+   ],
+   [
+    "Inverness",
+    28,
+    74,
+    151,
+    257,
+    334,
+    326,
+    307,
+    250,
+    177,
+    94,
+    40,
+    20
+   ],
+   [
+    "Dublin",
+    53,
+    106,
+    190,
+    291,
+    365,
+    373,
+    341,
+    286,
+    219,
+    130,
+    68,
+    41
+   ],
+   [
+    "Reykjavik",
+    9,
+    40,
+    133,
+    263,
+    356,
+    383,
+    341,
+    265,
+    151,
+    67,
+    15,
+    3
+   ],
+   [
+    "Stockholm",
+    21,
+    63,
+    166,
+    302,
+    409,
+    453,
+    423,
+    331,
+    205,
+    90,
+    30,
+    13
+   ],
+   [
+    "Oslo",
+    22,
+    66,
+    172,
+    283,
+    378,
+    433,
+    390,
+    304,
+    200,
+    93,
+    32,
+    15
+   ],
+   [
+    "Bergen",
+    18,
+    59,
+    140,
+    260,
+    364,
+    388,
+    348,
+    268,
+    162,
+    81,
+    27,
+    10
+   ],
+   [
+    "Tromsø",
+    1,
+    20,
+    97,
+    228,
+    329,
+    360,
+    324,
+    232,
+    122,
+    40,
+    3,
+    0
+   ],
+   [
+    "Cap Nord",
+    0,
+    12,
+    75,
+    189,
+    295,
+    337,
+    303,
+    205,
+    109,
+    27,
+    1,
+    0
+   ],
+   [
+    "Rovaniemi",
+    5,
+    40,
+    140,
+    260,
+    346,
+    394,
+    364,
+    265,
+    141,
+    52,
+    10,
+    0
+   ],
+   [
+    "Kiruna",
+    3,
+    39,
+    143,
+    281,
+    357,
+    382,
+    350,
+    253,
+    141,
+    50,
+    8,
+    0
+   ],
+   [
+    "Helsinki",
+    19,
+    62,
+    166,
+    282,
+    387,
+    403,
+    389,
+    301,
+    180,
+    81,
+    25,
+    11
+   ],
+   [
+    "Cracovie",
+    62,
+    116,
+    206,
+    311,
+    374,
+    400,
+    391,
+    343,
+    246,
+    147,
+    72,
+    49
+   ]
+  ],
+  "notes": "Calcul : 100 W × soleil reçu à plat × 0,75. Multipliez selon votre panneau : 200 W = le double. Moyennes de longue durée : un jour gris donne deux à cinq fois moins, l'ombre d'un arbre presque rien. Divisez par 12 pour avoir des ampères-heures.",
+  "sources": [
+   {
+    "url": "https://power.larc.nasa.gov/",
+    "titre": "NASA POWER : ensoleillement moyen par lieu et par mois",
+    "langue": "en"
+   }
+  ]
+ },
+ {
+  "id": "jours-solaires",
+  "titre": "Watts de panneau pour couvrir sa consommation avec le seul soleil",
+  "colonnes": [
+   "Consommation par jour",
+   "Lille, juin",
+   "Lille, décembre",
+   "Lyon, avril",
+   "Marseille, juin",
+   "Marseille, décembre",
+   "Séville, janvier"
+  ],
+  "lignes": [
+   [
+    "250 Wh",
+    "70 W",
+    "500 W",
+    "80 W",
+    "50 W",
+    "220 W",
+    "130 W"
+   ],
+   [
+    "500 Wh",
+    "130 W",
+    "hors de portée",
+    "150 W",
+    "100 W",
+    "430 W",
+    "260 W"
+   ],
+   [
+    "750 Wh",
+    "190 W",
+    "hors de portée",
+    "220 W",
+    "140 W",
+    "640 W",
+    "390 W"
+   ],
+   [
+    "1000 Wh",
+    "250 W",
+    "hors de portée",
+    "290 W",
+    "190 W",
+    "850 W",
+    "520 W"
+   ],
+   [
+    "1500 Wh",
+    "370 W",
+    "hors de portée",
+    "430 W",
+    "280 W",
+    "hors de portée",
+    "780 W"
+   ]
+  ],
+  "notes": "Panneaux à plat, sans ombre. Au-delà de 900 W, il n'y a pas la place sur un toit : il faut rouler, se brancher ou réduire.",
+  "sources": [
+   {
+    "url": "https://power.larc.nasa.gov/",
+    "titre": "NASA POWER : ensoleillement moyen par lieu et par mois",
+    "langue": "en"
+   }
+  ]
+ },
+ {
+  "id": "borne-watts",
+  "titre": "Ce que donne la borne selon son ampérage",
+  "colonnes": [
+   "Borne",
+   "Puissance totale",
+   "Ce qui passe en même temps",
+   "Ce qui fait sauter"
+  ],
+  "lignes": [
+   [
+    "3 A",
+    "690 W",
+    "Frigo, chargeur de batterie, télé",
+    "Toute bouilloire, tout chauffage"
+   ],
+   [
+    "4 A",
+    "920 W",
+    "Frigo, chargeur, télé, petit appareil de 300 W",
+    "Bouilloire, micro-ondes, radiateur"
+   ],
+   [
+    "6 A",
+    "1 380 W",
+    "Frigo + chargeur + un appareil de 800 W",
+    "Bouilloire de 1 000 W avec le chauffe-eau"
+   ],
+   [
+    "10 A",
+    "2 300 W",
+    "Frigo + chargeur + un appareil de 1 500 W",
+    "Deux appareils qui chauffent"
+   ],
+   [
+    "16 A",
+    "3 680 W",
+    "Presque tout, un ou deux gros appareils à la fois",
+    "Clim + bouilloire + chauffe-eau"
+   ]
+  ],
+  "notes": "Watts = ampères × 230. Comptez d'abord ce qui tourne sans que vous y pensiez : frigo 125 à 250 W, chargeur de batterie 250 W, chauffe-eau électrique 900 à 2 000 W.",
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/sind-6-ampere-strom-auf-dem-campingplatz-genug/",
+    "titre": "6 ampères au camping, est-ce assez ?",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/tipp/strom-elektronik-sicherung-wohnmobil-elektrische-verbraucher-tipps-ratgeber/",
+    "titre": "Quand le disjoncteur du camping saute",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/alimentation-electrique-sur-le-terrain-de-camping.php",
+    "titre": "TCS : l'électricité au camping",
+    "langue": "fr"
+   },
+   {
+    "url": "https://caravanclub.co.uk/overseas-holidays/useful-information/electricity-and-gas",
+    "titre": "Club de caravaning : électricité à l'étranger",
+    "langue": "en"
+   }
+  ]
+ },
+ {
+  "id": "prises-europe",
+  "titre": "Prises de camping et adaptateurs par pays",
+  "colonnes": [
+   "Pays",
+   "Ce qu'on trouve",
+   "Adaptateur à emporter"
+  ],
+  "lignes": [
+   [
+    "Presque partout en Europe",
+    "Prise bleue de camping à 3 broches (environ 80 % des campings)",
+    "Aucun"
+   ],
+   [
+    "France, Belgique, Pologne, Tchéquie, Slovaquie, une partie du Danemark",
+    "Prise domestique de type E sur de vieilles bornes",
+    "Fiche domestique vers prise bleue"
+   ],
+   [
+    "Allemagne, Autriche, Pays-Bas, Espagne, Portugal, Croatie, Grèce, Slovénie, Hongrie, Norvège, Suède, Finlande, Roumanie, Turquie",
+    "Prise domestique de type F",
+    "La même fiche hybride convient (compatible E et F)"
+   ],
+   [
+    "Suisse, Liechtenstein",
+    "Prise de type J",
+    "Adaptateur suisse, parfois prêté à la réception"
+   ],
+   [
+    "Italie",
+    "Prise de type L, parfois F",
+    "Adaptateur italien"
+   ],
+   [
+    "Royaume-Uni, Irlande",
+    "Prise de type G hors camping",
+    "Adaptateur britannique, rarement utile en camping"
+   ]
+  ],
+  "notes": "La prise bleue empêche l'inversion des fils, la prise domestique non. Un adaptateur est un dépannage : au sec, sans gros appareil, et certains constructeurs l'interdisent dans leur notice.",
+  "sources": [
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/wenn-der-cee-stecker-nicht-passt-diese-landstrom-adapter-bringen-camperinnen-durch-europa/",
+    "titre": "Adaptateurs de prise à travers l'Europe",
+    "langue": "de"
+   },
+   {
+    "url": "https://caravanclub.co.uk/overseas-holidays/useful-information/electricity-and-gas",
+    "titre": "Club de caravaning : électricité à l'étranger",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/alimentation-electrique-sur-le-terrain-de-camping.php",
+    "titre": "TCS : l'électricité au camping",
+    "langue": "fr"
+   },
+   {
+    "url": "https://faq.carado.com/hc/da/article_attachments/27606915685149",
+    "titre": "Manuel d'utilisation constructeur (camping-cars, édition française)",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "comparer-batteries",
+  "titre": "Plomb ouvert, gel, AGM, lithium : comparer",
+  "colonnes": [
+   "Critère",
+   "Plomb ouvert",
+   "Gel",
+   "AGM",
+   "Lithium LiFePO4"
+  ],
+  "lignes": [
+   [
+    "Part utilisable sans l'abîmer",
+    "50 %",
+    "50 à 60 %",
+    "50 %",
+    "80 % et plus"
+   ],
+   [
+    "Énergie utile pour 100 Ah",
+    "600 Wh",
+    "600 Wh",
+    "600 Wh",
+    "960 Wh et plus"
+   ],
+   [
+    "Nombre de recharges",
+    "le plus faible",
+    "500 à 80 % vidée, 1 800 à 30 %",
+    "400 à 80 % vidée, 1 500 à 30 %",
+    "3 000 environ"
+   ],
+   [
+    "Poids pour 100 Ah",
+    "25 à 30 kg",
+    "environ 30 kg",
+    "27 à 30 kg",
+    "environ deux fois moins"
+   ],
+   [
+    "Vitesse de charge",
+    "lente",
+    "lente",
+    "moyenne",
+    "rapide"
+   ],
+   [
+    "Gros appareils (café, micro-ondes)",
+    "non",
+    "peu à l'aise",
+    "oui, un moment",
+    "oui"
+   ],
+   [
+    "Froid",
+    "craint le gel si vide",
+    "moins à l'aise",
+    "bien",
+    "ne se charge pas sous 0 °C sauf modèle chauffant"
+   ],
+   [
+    "Chaleur",
+    "moyen",
+    "bien",
+    "sensible aux fortes chaleurs",
+    "selon modèle, à l'ombre"
+   ],
+   [
+    "Gaz à la charge",
+    "oui, local ventilé",
+    "seulement en surcharge",
+    "seulement en surcharge",
+    "non"
+   ],
+   [
+    "Prix pour 100 Ah (déc. 2026)",
+    "le moins cher",
+    "175 à 300 €",
+    "165 à 270 €",
+    "320 à 800 €"
+   ],
+   [
+    "Ce qu'il faut changer",
+    "rien si même type",
+    "réglage du chargeur",
+    "réglage du chargeur",
+    "chargeur, régulateur solaire et booster compatibles, posés par l'atelier"
+   ]
+  ],
+  "notes": "Prix relevés en boutique d'accessoires en décembre 2026. Une batterie de démarrage ne convient pas à la cellule.",
+  "sources": [
+   {
+    "url": "https://www.promobil.de/zubehoer/basiswissen-bordbatterie-wohnmobil/",
+    "titre": "Les types de batteries de bord",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/test-wohnmobil-batterien-unterschied/",
+    "titre": "Batteries de camping-car : le test",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.victronenergy.com/upload/documents/Datasheet-GEL-and-AGM-Batteries-FR.pdf",
+    "titre": "Fiche technique fabricant : batteries gel et AGM",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.hunyvers.com/blog/controler-entretenir-batterie-camping-car",
+    "titre": "Contrôler et entretenir ses batteries de camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/",
+    "titre": "Vivre sans branchement : électricité, gaz, eau",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-batterie-lithium-1.html",
+    "titre": "Prix relevés : batteries lithium",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-batterie-agm-1.html",
+    "titre": "Prix relevés : batteries AGM",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-batterie-gel-1.html",
+    "titre": "Prix relevés : batteries gel",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/camping-autonome.php",
+    "titre": "TCS : rendre son camping-car autonome",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "prix-energie",
+  "titre": "Budgets de l'énergie à bord (magasins d'accessoires, France, décembre 2026)",
+  "colonnes": [
+   "Équipement",
+   "Taille",
+   "Prix relevés",
+   "Qui pose"
+  ],
+  "lignes": [
+   [
+    "Prise 12 V avec USB-C",
+    "100 W",
+    "19 €",
+    "magasin ou soi-même"
+   ],
+   [
+    "Voltmètre d'affichage",
+    "",
+    "18 à 33 €",
+    "magasin ou soi-même"
+   ],
+   [
+    "Contrôleur de batterie avec shunt",
+    "",
+    "74 à 159 €",
+    "magasin ou atelier"
+   ],
+   [
+    "Coupe-batterie",
+    "",
+    "5 à 30 €",
+    "magasin ou atelier"
+   ],
+   [
+    "Batterie AGM",
+    "80 à 100 Ah",
+    "165 à 270 €",
+    "soi-même à l'identique, ou magasin"
+   ],
+   [
+    "Batterie AGM",
+    "150 Ah",
+    "250 à 386 €",
+    "magasin"
+   ],
+   [
+    "Batterie gel",
+    "100 Ah",
+    "175 à 300 €",
+    "soi-même à l'identique, ou magasin"
+   ],
+   [
+    "Batterie gel",
+    "150 Ah",
+    "250 à 400 €",
+    "magasin"
+   ],
+   [
+    "Batterie lithium",
+    "100 Ah",
+    "320 à 800 €",
+    "atelier"
+   ],
+   [
+    "Batterie lithium chauffante",
+    "100 Ah",
+    "530 à 640 €",
+    "atelier"
+   ],
+   [
+    "Batterie lithium",
+    "200 Ah",
+    "790 à 1 070 €",
+    "atelier"
+   ],
+   [
+    "Batterie lithium",
+    "300 Ah",
+    "1 200 à 1 310 €",
+    "atelier"
+   ],
+   [
+    "Booster de charge",
+    "20 à 25 A",
+    "109 à 220 €",
+    "atelier"
+   ],
+   [
+    "Booster de charge",
+    "40 à 50 A",
+    "159 à 360 €",
+    "atelier"
+   ],
+   [
+    "Chargeur 230 V",
+    "15 à 40 A",
+    "100 à 200 €",
+    "atelier"
+   ],
+   [
+    "Coupleur-séparateur classique",
+    "",
+    "38 à 135 €",
+    "atelier"
+   ],
+   [
+    "Panneau rigide",
+    "100 à 130 W",
+    "80 à 125 €",
+    "magasin"
+   ],
+   [
+    "Panneau rigide",
+    "170 à 190 W",
+    "81 à 217 €",
+    "magasin"
+   ],
+   [
+    "Panneau souple",
+    "100 à 135 W",
+    "90 à 240 €",
+    "magasin"
+   ],
+   [
+    "Panneau pliable",
+    "110 à 160 W",
+    "140 à 249 €",
+    "soi-même"
+   ],
+   [
+    "Panneau pliable",
+    "200 à 220 W",
+    "240 à 399 €",
+    "soi-même"
+   ],
+   [
+    "Régulateur solaire MPPT",
+    "15 à 30 A",
+    "46 à 115 €",
+    "magasin"
+   ],
+   [
+    "Kit solaire complet",
+    "120 à 200 W",
+    "163 à 220 €",
+    "magasin"
+   ],
+   [
+    "Kit solaire complet",
+    "300 W",
+    "320 à 450 €",
+    "magasin"
+   ],
+   [
+    "Convertisseur pur sinus",
+    "300 à 500 W",
+    "99 à 100 €",
+    "magasin"
+   ],
+   [
+    "Convertisseur pur sinus",
+    "1 000 à 1 500 W",
+    "135 à 310 €",
+    "atelier"
+   ],
+   [
+    "Convertisseur pur sinus",
+    "2 000 à 3 000 W",
+    "249 à 520 €",
+    "atelier"
+   ],
+   [
+    "Station d'énergie",
+    "environ 300 Wh",
+    "230 à 349 €",
+    "soi-même"
+   ],
+   [
+    "Station d'énergie",
+    "environ 1 000 Wh",
+    "899 à 1 199 €",
+    "soi-même"
+   ],
+   [
+    "Station d'énergie",
+    "environ 2 000 Wh",
+    "1 279 à 1 599 €",
+    "soi-même"
+   ],
+   [
+    "Pile à combustible",
+    "80 à 150 Ah par jour",
+    "3 100 à 5 100 €",
+    "atelier"
+   ],
+   [
+    "Bidon pour pile à combustible",
+    "10 litres",
+    "65 à 69 €",
+    "soi-même"
+   ],
+   [
+    "Rallonge de camping 25 m",
+    "3 × 2,5 mm²",
+    "34 à 51 €",
+    "soi-même"
+   ],
+   [
+    "Adaptateur de prise",
+    "",
+    "5 à 11 €",
+    "soi-même"
+   ]
+  ],
+  "notes": "Prix de vente affichés, hors pose et hors promotion durable. Ils bougent vite : à revoir une fois par an.",
+  "sources": [
+   {
+    "url": "https://www.mon-camping-car.com/categorie-batterie-lithium-1.html",
+    "titre": "Prix relevés : batteries lithium",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-batterie-agm-1.html",
+    "titre": "Prix relevés : batteries AGM",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-batterie-gel-1.html",
+    "titre": "Prix relevés : batteries gel",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-chargeur-booster-1.html",
+    "titre": "Prix relevés : boosters de charge",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-convertisseurs-pur-sinus-1.html",
+    "titre": "Prix relevés : convertisseurs pur sinus",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-panneaux-rigides.html",
+    "titre": "Prix relevés : panneaux rigides",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-panneaux-souples.html",
+    "titre": "Prix relevés : panneaux souples",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-panneaux-portables-pliables.html",
+    "titre": "Prix relevés : panneaux pliables",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-pack-complet-solaires-1.html",
+    "titre": "Prix relevés : kits solaires",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-coupe-batterie.html",
+    "titre": "Prix relevés : coupe-batteries",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-voltmetre-controleur-1.html",
+    "titre": "Prix relevés : voltmètres et contrôleurs",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-coupleur-separateur-1.html",
+    "titre": "Prix relevés : coupleurs-séparateurs",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-rallonge-1.html",
+    "titre": "Prix relevés : rallonges de camping",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-prises-males-1.html",
+    "titre": "Prix relevés : prises et adaptateurs",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/high-tech-electricite/source-d-energie/chargeurs-de-batteries/",
+    "titre": "Prix relevés : chargeurs de batteries",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/high-tech-electricite/source-d-energie/stations-electriques-portables/",
+    "titre": "Prix relevés : stations d'énergie",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29573-20-ans-de-solutions-energetiques-autonomes-pour-les-camping-cars-avec-efoy/",
+    "titre": "Pile à combustible : modèles, prix et consommation",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/high-tech-electricite/source-d-energie/accessoires-batteries/smart-shunt-victron-500a-50mv-9731.html",
+    "titre": "Fiche produit : contrôleur de batterie avec shunt",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "profils-consommation",
+  "titre": "Trois façons de vivre à bord : consommation par jour",
+  "colonnes": [
+   "Profil",
+   "Ce qui tourne",
+   "Wh par jour",
+   "Ah par jour",
+   "Batterie conseillée pour 2 jours sans soleil"
+  ],
+  "lignes": [
+   [
+    "Simple, l'été",
+    "Éclairage 24, pompe 15, deux téléphones 40, télé économe 45, frigo au gaz",
+    "environ 130",
+    "environ 11",
+    "50 Ah en AGM"
+   ],
+   [
+    "Couple confort",
+    "Éclairage 24, pompe 15, téléphones 40, télé 108, routeur 46, ventilateur 52, chauffage l'hiver ou frigo au gaz",
+    "environ 300 à 480",
+    "25 à 40",
+    "100 à 160 Ah en AGM, 70 à 100 Ah en lithium"
+   ],
+   [
+    "Frigo à compresseur",
+    "Le même, plus un frigo de 90 à 150 litres (360 à 510)",
+    "environ 650 à 970",
+    "55 à 80",
+    "150 à 200 Ah en lithium"
+   ],
+   [
+    "Télétravail",
+    "Le précédent, plus un ordinateur 6 h (360) et internet par satellite 8 h (240)",
+    "environ 1 250 à 1 570",
+    "105 à 130",
+    "300 Ah ou plus en lithium"
+   ],
+   [
+    "Comme à la maison",
+    "Avec café, micro-ondes, plaque ou clim",
+    "2 000 à 4 850",
+    "165 à 400",
+    "la borne, ou une installation sur mesure"
+   ]
+  ],
+  "notes": "Repères de l'automobile club allemand repris par la source : 480 Wh par jour pour un couple, 4 850 Wh pour une famille qui vit comme à la maison. Une autre source compte 40 Ah par jour en moyenne pour un couple. Additions faites avec la table « Combien consomme chaque appareil ».",
+  "sources": [
+   {
+    "url": "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/",
+    "titre": "Vivre sans branchement : électricité, gaz, eau",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/30418-autonomie-comment-choisir-une-batterie-auxiliaire/",
+    "titre": "Comment choisir une batterie auxiliaire",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/stromverbrauch-und-stromsparen-im-wohnmobil/",
+    "titre": "Consommation électrique et économies",
+    "langue": "de"
+   }
+  ]
+ },
+ {
+  "id": "jours-autonomie",
+  "titre": "Combien de jours tient la batterie, sans soleil ni route",
+  "colonnes": [
+   "Batterie",
+   "Énergie utilisable",
+   "150 Wh/j",
+   "300 Wh/j",
+   "500 Wh/j",
+   "1 000 Wh/j",
+   "1 500 Wh/j"
+  ],
+  "lignes": [
+   [
+    "AGM ou gel 80 Ah",
+    "480 Wh",
+    "3,2 j",
+    "1,6 j",
+    "1 j",
+    "0,5 j",
+    "0,3 j"
+   ],
+   [
+    "AGM ou gel 100 Ah",
+    "600 Wh",
+    "4 j",
+    "2 j",
+    "1,2 j",
+    "0,6 j",
+    "0,4 j"
+   ],
+   [
+    "Deux AGM de 100 Ah",
+    "1200 Wh",
+    "8 j",
+    "4 j",
+    "2,4 j",
+    "1,2 j",
+    "0,8 j"
+   ],
+   [
+    "Lithium 100 Ah",
+    "960 Wh",
+    "6,4 j",
+    "3,2 j",
+    "1,9 j",
+    "1 j",
+    "0,6 j"
+   ],
+   [
+    "Lithium 200 Ah",
+    "1920 Wh",
+    "12,8 j",
+    "6,4 j",
+    "3,8 j",
+    "1,9 j",
+    "1,3 j"
+   ],
+   [
+    "Lithium 300 Ah",
+    "2880 Wh",
+    "19,2 j",
+    "9,6 j",
+    "5,8 j",
+    "2,9 j",
+    "1,9 j"
+   ]
+  ],
+  "notes": "Calcul : ampères-heures × 12 V × part utilisable (50 % pour AGM et gel, 80 % pour lithium), divisé par la consommation. Une batterie de plus de 5 ou 6 ans tient souvent bien moins. Par grand froid, enlevez encore 20 % ou plus.",
+  "sources": [
+   {
+    "url": "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/",
+    "titre": "Vivre sans branchement : électricité, gaz, eau",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.hunyvers.com/blog/controler-entretenir-batterie-camping-car",
+    "titre": "Contrôler et entretenir ses batteries de camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/30418-autonomie-comment-choisir-une-batterie-auxiliaire/",
+    "titre": "Comment choisir une batterie auxiliaire",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "choisir-convertisseur",
+  "titre": "Quel convertisseur 12 V vers 230 V pour quel appareil",
+  "colonnes": [
+   "Appareil",
+   "Puissance demandée",
+   "Convertisseur pur sinus",
+   "Courant pris sur la batterie",
+   "Batterie qui suit"
+  ],
+  "lignes": [
+   [
+    "Chargeur d'ordinateur",
+    "65 à 120 W",
+    "300 W",
+    "environ 6 à 11 A",
+    "AGM ou lithium"
+   ],
+   [
+    "Appareil contre l'apnée",
+    "30 à 60 W",
+    "300 W, ou mieux l'adaptateur 12 V",
+    "3 à 6 A",
+    "AGM ou lithium"
+   ],
+   [
+    "Chargeur de vélo électrique",
+    "80 à 250 W",
+    "300 à 500 W",
+    "8 à 23 A",
+    "lithium de préférence"
+   ],
+   [
+    "Bouilloire ou sèche-cheveux de voyage",
+    "1 000 W",
+    "1 500 W",
+    "environ 93 A",
+    "lithium 100 Ah au moins"
+   ],
+   [
+    "Machine à café à capsules",
+    "1 000 à 1 400 W",
+    "1 500 à 2 000 W",
+    "93 à 130 A",
+    "lithium 100 Ah ou plus, qui accepte ce courant"
+   ],
+   [
+    "Micro-ondes de 800 W",
+    "1 200 à 1 500 W",
+    "1 800 à 2 000 W",
+    "110 à 140 A",
+    "lithium 150 à 200 Ah"
+   ],
+   [
+    "Sèche-cheveux de maison",
+    "1 500 à 2 200 W",
+    "2 500 W",
+    "140 à 200 A",
+    "lithium 200 Ah ou plus"
+   ],
+   [
+    "Plaque à induction",
+    "jusqu'à 2 300 W",
+    "3 000 W",
+    "jusqu'à 213 A",
+    "lithium 200 à 300 Ah"
+   ],
+   [
+    "Climatiseur de toit",
+    "500 à 1 000 W, pointe bien plus forte",
+    "2 000 à 3 000 W",
+    "45 à 93 A",
+    "lithium 300 Ah"
+   ]
+  ],
+  "notes": "Courant = watts ÷ 12 ÷ 0,9. Prenez toujours une marge : appareil de 1 500 W = convertisseur d'au moins 1 700 W. Au-delà de 300 W, le convertisseur se raccorde à la batterie avec de gros câbles et un fusible : travail d'atelier. Vérifiez aussi le courant maximal accepté par la batterie lithium.",
+  "sources": [
+   {
+    "url": "https://elektronik-zeit.de/wohnmobil/wechselrichter/",
+    "titre": "Convertisseur en camping-car : puissances des appareils",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/technikratgeber/wechselrichter,-laderegler-und-ladebooster-im-wohnmobil-einfach-erklaert/",
+    "titre": "Convertisseur, régulateur et booster expliqués",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.pincamp.de/magazin/ratgeber/tipps-tricks/foen-im-wohnmobil",
+    "titre": "Sèche-cheveux en camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/klimaanlage-im-wohnmobil-autark-betreiben-so-geht-s/",
+    "titre": "Faire tourner la clim sans branchement",
+    "langue": "de"
+   },
+   {
+    "url": "https://explorer-monde.fr/technique/quel-convertisseur-12v-220v-pour-recharger-un-velo-electrique/",
+    "titre": "Convertisseur pour recharger un vélo électrique",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.victronenergy.com/upload/documents/Datasheet-Inverter-VE.Direct-250W-1600W-230V-FR.pdf",
+    "titre": "Fiche technique fabricant : convertisseurs 250 à 1 600 VA",
+    "langue": "fr"
+   }
+  ]
+ },
+ {
+  "id": "chute-tension",
+  "titre": "Volts perdus dans un câble 12 V de 5 mètres",
+  "colonnes": [
+   "Courant",
+   "1,5 mm²",
+   "2,5 mm²",
+   "6 mm²",
+   "10 mm²",
+   "16 mm²",
+   "25 mm²",
+   "50 mm²"
+  ],
+  "lignes": [
+   [
+    "5 A (60 W)",
+    "0,58 V",
+    "0,35 V",
+    "0,15 V",
+    "0,09 V",
+    "0,05 V",
+    "0,04 V",
+    "0,02 V"
+   ],
+   [
+    "10 A (120 W)",
+    "1,17 V",
+    "0,70 V",
+    "0,29 V",
+    "0,18 V",
+    "0,11 V",
+    "0,07 V",
+    "0,04 V"
+   ],
+   [
+    "20 A (240 W)",
+    "trop fin",
+    "trop fin",
+    "0,58 V",
+    "0,35 V",
+    "0,22 V",
+    "0,14 V",
+    "0,07 V"
+   ],
+   [
+    "30 A (360 W)",
+    "trop fin",
+    "trop fin",
+    "0,88 V",
+    "0,53 V",
+    "0,33 V",
+    "0,21 V",
+    "0,11 V"
+   ],
+   [
+    "50 A (600 W)",
+    "trop fin",
+    "trop fin",
+    "trop fin",
+    "0,88 V",
+    "0,55 V",
+    "0,35 V",
+    "0,17 V"
+   ],
+   [
+    "100 A (1200 W)",
+    "trop fin",
+    "trop fin",
+    "trop fin",
+    "trop fin",
+    "1,09 V",
+    "0,70 V",
+    "0,35 V"
+   ]
+  ],
+  "notes": "Calcul pour 5 m aller et 5 m retour, cuivre. Visez moins de 0,3 V de perte. « Trop fin » : plus de 10 % de perte, le câble chauffe. C'est pour cela qu'une glacière coupe au bout d'une rallonge 12 V et qu'une batterie reste mal chargée avec des fils trop minces.",
+  "sources": [
+   {
+    "url": "https://www.victronenergy.com/media/pg/The_Wiring_Unlimited_book/fr/dc-wiring.html",
+    "titre": "Câblage en courant continu",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.victronenergy.com/media/pg/The_Wiring_Unlimited_book/fr/theory.html",
+    "titre": "Théorie du câblage : résistance et chute de tension",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/",
+    "titre": "Vivre sans branchement : électricité, gaz, eau",
+    "langue": "de"
+   }
+  ]
+ },
+ {
+  "id": "recharger-plus-vite",
+  "titre": "Ce que rend chaque façon de recharger",
+  "colonnes": [
+   "Moyen",
+   "Ce qu'il donne",
+   "En pratique"
+  ],
+  "lignes": [
+   [
+    "Borne, chargeur d'origine de 15 à 20 A",
+    "180 à 240 Wh par heure",
+    "Une batterie AGM vidée à moitié : une bonne nuit, 24 h pour un vrai plein"
+   ],
+   [
+    "En roulant, sans booster, véhicule récent",
+    "très variable, parfois presque rien",
+    "L'alternateur baisse dès que la batterie du moteur est pleine : la cellule arrive rarement à 100 %"
+   ],
+   [
+    "En roulant, booster de 25 A",
+    "environ 300 Wh par heure",
+    "2 h de route = 600 Wh, soit une journée de couple"
+   ],
+   [
+    "En roulant, booster de 50 A",
+    "environ 600 Wh par heure",
+    "À réserver aux batteries de 200 Ah et plus"
+   ],
+   [
+    "Panneau de 100 W, juin en France",
+    "380 à 560 Wh par jour",
+    "Couvre un couple sans frigo à compresseur"
+   ],
+   [
+    "Panneau de 100 W, décembre en France",
+    "50 à 120 Wh par jour",
+    "Un appoint seulement"
+   ],
+   [
+    "Pile à combustible",
+    "80 à 150 Ah par jour (960 à 1 800 Wh)",
+    "Jour et nuit, hiver compris, contre du méthanol"
+   ]
+  ],
+  "notes": "Booster : comptez 25 A pour 100 Ah de batterie, davantage pour une grosse capacité si l'alternateur le permet.",
+  "sources": [
+   {
+    "url": "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/",
+    "titre": "Vivre sans branchement : électricité, gaz, eau",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/lade-booster-bordbatterie-wohnmobil/",
+    "titre": "Boosters de charge pour batterie de bord",
+    "langue": "de"
+   },
+   {
+    "url": "https://camperstyle.de/lexikon/ladebooster/",
+    "titre": "Le booster de charge",
+    "langue": "de"
+   },
+   {
+    "url": "https://power.larc.nasa.gov/",
+    "titre": "NASA POWER : ensoleillement moyen par lieu et par mois",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29573-20-ans-de-solutions-energetiques-autonomes-pour-les-camping-cars-avec-efoy/",
+    "titre": "Pile à combustible : modèles, prix et consommation",
+    "langue": "fr"
+   },
+   {
+    "url": "https://faq.carado.com/hc/da/article_attachments/27606915685149",
+    "titre": "Manuel d'utilisation constructeur (camping-cars, édition française)",
+    "langue": "fr"
+   }
+  ]
+ }
+]

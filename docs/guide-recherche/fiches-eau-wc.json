@@ -1075,5 +1075,2668 @@
    }
   ],
   "confiance": "moyenne"
+ },
+ {
+  "id": "eau-boire-reservoir",
+  "theme": "eau",
+  "type": "manque",
+  "titre": "Puis-je boire l'eau de mon réservoir sans risque ?",
+  "mots": [
+   "eau du réservoir potable",
+   "je n'ose pas boire l'eau",
+   "filtre à eau camping-car",
+   "eau potable en voyage",
+   "boire l'eau du camping-car",
+   "eau du robinet cellule",
+   "bouteilles d'eau plastique",
+   "comprimés eau"
+  ],
+  "reponse": "Oui, si le réservoir est propre, rempli d'eau potable et vidé tous les quelques jours. Sans entretien, ou après plusieurs semaines d'arrêt, ne la buvez pas : l'eau d'origine était bonne, c'est le réservoir et les tuyaux qui la salissent.",
+  "verifier": [
+   {
+    "quoi": "Quand le réservoir a-t-il été nettoyé ?",
+    "comment": "Cherchez la date dans votre carnet.",
+    "si": "Plus d'un an ou jamais : nettoyez et désinfectez avant de boire."
+   },
+   {
+    "quoi": "Depuis combien de temps l'eau est-elle là ?",
+    "comment": "Notez la date du plein.",
+    "si": "Plus de 3 à 5 jours par forte chaleur : gardez-la pour laver, et refaites le plein."
+   },
+   {
+    "quoi": "Est-elle claire et sans odeur ?",
+    "comment": "Remplissez un verre transparent.",
+    "si": "Trouble, verte ou odorante : ne la buvez pas, videz."
+   },
+   {
+    "quoi": "L'eau de départ était-elle potable ?",
+    "comment": "Rappelez-vous le robinet utilisé.",
+    "si": "Aucun filtre courant ne transforme une eau polluée en eau sûre."
+   }
+  ],
+  "etapes": [
+   "Gratuit : eau fraîche, petit plein, vidange si le véhicule reste arrêté.",
+   "Peu cher : conservateur ou désinfectant d'eau au moment du plein.",
+   "Plus cher : filtre à fibres ou lampe UV juste avant le robinet de cuisine."
+  ],
+  "solutions": [
+   {
+    "nom": "Deux bidons d'eau à boire à part",
+    "pour": "Petits séjours",
+    "plus": "Aucun entretien du circuit pour boire",
+    "moins": "À porter",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Produit de traitement de l'eau",
+    "pour": "Eau claire, réservoir propre",
+    "plus": "Pas cher, garde l'eau jusqu'à 6 mois selon le fabricant",
+    "moins": "À doser à chaque plein",
+    "budget": "environ 12 € les 100 ml, pour 1 000 l",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Filtre à charbon",
+    "pour": "Goût de chlore ou de plastique",
+    "plus": "Goût nettement meilleur",
+    "moins": "Ne tue pas les microbes, cartouche à changer",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Filtre à fibres creuses",
+    "pour": "Boire tous les jours l'eau du réservoir",
+    "plus": "Arrête les bactéries",
+    "moins": "À changer tous les 6 mois",
+    "budget": "environ 300 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Lampe UV",
+    "pour": "Longs voyages",
+    "plus": "Détruit bactéries et virus sans produit",
+    "moins": "Courant et achat, eau claire obligatoire",
+    "budget": "environ 335 à 600 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Pour les biberons et les personnes fragiles, prenez de l'eau en bouteille.",
+  "astuce": "Un achat ne sert à rien si le réservoir est sale : le nettoyage passe toujours en premier.",
+  "voir": [
+   "eau-choisir-filtre",
+   "eau-uv",
+   "eau-traiter-conserver",
+   "eau-desinfecter-reservoir",
+   "p_eaupotable",
+   "taste"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/preparatifs/eau-potable-dans-les-caravanes-et-les-camping-cars.php",
+    "titre": "L'eau potable dans les caravanes et camping-cars (TCS)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/28627-lhygiene-de-leau-a-bord-des-vehicules-de-loisirs-les-faits/",
+    "titre": "L'hygiène de l'eau à bord des véhicules de loisirs",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29275-quelques-accessoires-pour-purifier-leau-de-son-camping-car/",
+    "titre": "Quelques accessoires pour purifier l'eau de son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/produits-traitement-d-eau-et-entretien-reservoir-/micropur-liquide-mc-1000f-flacon-de-100-ml-747.html",
+    "titre": "Conservateur d'eau aux ions argent, mode d'emploi",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/eau-van-reservoir-pompe-filtration/",
+    "titre": "Eau en van : réservoir, pompe, filtration",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-choisir-filtre",
+  "theme": "eau",
+  "type": "projet",
+  "titre": "Quel filtre à eau choisir : sable, calcaire, goût ou microbes ?",
+  "mots": [
+   "filtre à eau camping-car",
+   "filtre charbon actif",
+   "filtre anti-calcaire",
+   "filtre contre les saletés",
+   "préfiltre pompe",
+   "quel filtre poser",
+   "filtre à eau van",
+   "filtro antical",
+   "filtre sédiments",
+   "cartouche filtre"
+  ],
+  "reponse": "Chaque filtre fait une seule chose : le tamis arrête le sable, le charbon enlève le goût, la membrane à fibres arrête les bactéries. Les traces blanches de calcaire se traitent avec un détartrant, pas avec un filtre à goût.",
+  "verifier": [
+   {
+    "quoi": "Que voulez-vous enlever ?",
+    "comment": "Regardez l'eau dans un verre, sentez-la, goûtez-la.",
+    "si": "Grains : tamis ou préfiltre. Goût de chlore : charbon. Peur des microbes : fibres ou UV. Traces blanches : calcaire, il faut détartrer."
+   },
+   {
+    "quoi": "Avez-vous déjà un filtre ?",
+    "comment": "Suivez le tuyau de la pompe : beaucoup de pompes ont un petit bol transparent avec une grille.",
+    "si": "Grille sale : la nettoyer suffit souvent à retrouver du débit."
+   },
+   {
+    "quoi": "Quand l'avez-vous changé ?",
+    "comment": "Lisez la date écrite sur la cartouche.",
+    "si": "Date dépassée ou inconnue : changez-la avant de boire, une vieille cartouche garde les saletés et les microbes."
+   }
+  ],
+  "etapes": [
+   "Commencez par nettoyer le tamis de la pompe.",
+   "Filtrez au remplissage si l'eau contient du sable.",
+   "Ajoutez le filtre du robinet de cuisine en dernier, seulement pour boire."
+  ],
+  "solutions": [
+   {
+    "nom": "Tamis avant la pompe",
+    "pour": "Tous les véhicules avec pompe à membrane",
+    "plus": "Protège la pompe, se nettoie",
+    "moins": "N'agit pas sur le goût",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Filtre au remplissage, sur le tuyau",
+    "pour": "Bornes douteuses, puits, voyages",
+    "plus": "Rien à poser dans le véhicule",
+    "moins": "Ralentit le plein",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Charbon en ligne",
+    "pour": "Goût et odeur",
+    "plus": "Eau agréable à boire",
+    "moins": "À changer tous les 3 à 12 mois selon l'usage, ne désinfecte pas",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Fibres creuses",
+    "pour": "Boire l'eau du réservoir",
+    "plus": "Arrête les bactéries",
+    "moins": "Environ 5 000 litres ou 6 mois",
+    "budget": "environ 300 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Cartouche ordinaire : 3 à 12 mois selon l'usage",
+   "Filtre à fibres : 5 000 litres ou 6 mois"
+  ],
+  "attention": "Retirez la cartouche avant l'hiver, comme l'eau du circuit : l'eau qu'elle garde gèle.",
+  "astuce": "",
+  "voir": [
+   "eau-boire-reservoir",
+   "eau-uv",
+   "eau-detartrer",
+   "eau-desinfecter-reservoir",
+   "eau-choisir-pompe"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29275-quelques-accessoires-pour-purifier-leau-de-son-camping-car/",
+    "titre": "Quelques accessoires pour purifier l'eau de son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-filtre-purificateur-1.html",
+    "titre": "Filtres et purificateurs d'eau : guide et prix",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/eau-van-reservoir-pompe-filtration/",
+    "titre": "Eau en van : réservoir, pompe, filtration",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-pompes-a-eau-1.html",
+    "titre": "Pompes à eau : guide et prix",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "eau-uv",
+  "theme": "eau",
+  "type": "projet",
+  "titre": "Une lampe UV pour l'eau, est-ce utile ?",
+  "mots": [
+   "lampe uv eau",
+   "purificateur uv camping-car",
+   "led uv-c eau",
+   "désinfecter l'eau sans produit",
+   "traitement uv réservoir",
+   "consommation lampe uv eau"
+  ],
+  "reponse": "Oui pour les longs voyages : elle détruit bactéries et virus au passage de l'eau, sans produit. Mais elle ne nettoie pas le réservoir et ne marche que si l'eau est claire, donc avec un filtre devant.",
+  "verifier": [
+   {
+    "quoi": "Avez-vous du courant ?",
+    "comment": "Regardez la consommation de l'appareil : environ 2 ampères, seulement pendant que l'eau coule.",
+    "si": "C'est très peu : moins d'un ampère-heure par jour pour un usage normal."
+   },
+   {
+    "quoi": "L'eau est-elle claire ?",
+    "comment": "Remplissez un verre.",
+    "si": "Trouble : posez d'abord un préfiltre, sinon les microbes se cachent derrière les particules."
+   },
+   {
+    "quoi": "Quel débit a votre pompe ?",
+    "comment": "Lisez l'étiquette de la pompe.",
+    "si": "Au-delà de 8 litres par minute, certaines lampes n'ont plus le temps d'agir : posez-la sur le seul robinet de cuisine."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Lampe UV en ligne avant le robinet de cuisine",
+    "pour": "Boire tous les jours l'eau du bord",
+    "plus": "Agit tout de suite, aucun goût",
+    "moins": "Prix, pose, préfiltre à changer",
+    "budget": "environ 335 à 500 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Appareil UV portable",
+    "pour": "Vans, voyageurs qui changent de véhicule",
+    "plus": "Aucune pose",
+    "moins": "Le plus cher",
+    "budget": "environ 600 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Désinfectant d'eau",
+    "pour": "Voyages rares",
+    "plus": "Beaucoup moins cher",
+    "moins": "À doser à chaque plein",
+    "budget": "environ 12 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Environ 25 W en marche, 0,03 A en veille",
+   "Débit maximal courant : 8 litres par minute"
+  ],
+  "attention": "Ne regardez jamais une lampe UV allumée : elle abîme les yeux.",
+  "astuce": "",
+  "voir": [
+   "eau-boire-reservoir",
+   "eau-choisir-filtre",
+   "eau-traiter-conserver",
+   "eau-trouver-etranger"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29977-pratique-comment-fonctionne-le-purificateur-deau-wm-aquatec-dans-un-camping-car/",
+    "titre": "Comment fonctionne un purificateur d'eau à UV",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29275-quelques-accessoires-pour-purifier-leau-de-son-camping-car/",
+    "titre": "Quelques accessoires pour purifier l'eau de son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.vidal.fr/sante/voyage/pendant-voyage/desinfecter-eau.html",
+    "titre": "Désinfecter l'eau de boisson (Vidal)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-traiter-conserver",
+  "theme": "eau",
+  "type": "savoir-faire",
+  "titre": "Quel produit mettre dans le réservoir pour garder l'eau, et à quelle dose ?",
+  "mots": [
+   "chlore réservoir camping-car",
+   "ions argent",
+   "comprimés pour l'eau",
+   "conserver l'eau du réservoir",
+   "produit eau propre",
+   "dosage désinfectant eau",
+   "filet d'argent réservoir",
+   "eau de javel dans le réservoir",
+   "traitement eau camping-car"
+  ],
+  "reponse": "Il y a deux familles : le conservateur (ions argent), qui garde propre une eau déjà potable, et le désinfectant (chlore et argent), qui tue les microbes. Une dose courante est de 10 ml pour 100 litres, mais seule l'étiquette de votre produit compte.",
+  "verifier": [
+   {
+    "quoi": "L'eau est-elle déjà potable ?",
+    "comment": "Souvenez-vous du robinet utilisé.",
+    "si": "Oui : un conservateur suffit. Doute : il faut un désinfectant."
+   },
+   {
+    "quoi": "Le réservoir est-il propre ?",
+    "comment": "Regardez par la trappe avec une lampe.",
+    "si": "Dépôt ou parois glissantes : nettoyez d'abord. Aucun produit de garde ne marche dans un réservoir sale."
+   },
+   {
+    "quoi": "Combien de litres versez-vous ?",
+    "comment": "Dosez sur l'eau ajoutée, pas sur la taille du réservoir.",
+    "si": "Trop de produit donne un goût fort, trop peu ne sert à rien."
+   }
+  ],
+  "etapes": [
+   "Remplissez à moitié.",
+   "Versez la dose lue sur le flacon.",
+   "Finissez de remplir pour mélanger.",
+   "Attendez : 30 minutes pour bactéries et virus, 2 heures pour les parasites ou si l'eau est à moins de 10 °C. Pour un conservateur, attendez 2 heures."
+  ],
+  "solutions": [
+   {
+    "nom": "Conservateur aux ions argent",
+    "pour": "Eau potable gardée plusieurs jours",
+    "plus": "Aucun goût",
+    "moins": "Ne rattrape pas une eau sale",
+    "budget": "environ 12 € les 100 ml",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Désinfectant chlore et argent",
+    "pour": "Eau douteuse, étranger",
+    "plus": "Tue bactéries et virus",
+    "moins": "Léger goût, à doser avec soin",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Filet ou billes d'argent posés dans le réservoir",
+    "pour": "Véhicule utilisé toute l'année",
+    "plus": "Rien à doser",
+    "moins": "À remplacer chaque année, ne rattrape pas une eau sale",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "100 ml de produit traitent environ 1 000 litres",
+   "Les fabricants annoncent jusqu'à 6 mois de conservation"
+  ],
+  "attention": "N'utilisez pas l'eau de Javel ménagère, et ne mélangez jamais deux produits. L'Allemagne a interdit les ions argent pour traiter l'eau à boire : lisez l'étiquette.",
+  "astuce": "Notez la date et la dose dans votre carnet à chaque plein.",
+  "voir": [
+   "eau-boire-reservoir",
+   "eau-desinfecter-reservoir",
+   "eau-duree-ete",
+   "taste"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/produits-traitement-d-eau-et-entretien-reservoir-/micropur-liquide-mc-1000f-flacon-de-100-ml-747.html",
+    "titre": "Conservateur d'eau aux ions argent, mode d'emploi",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.pharma-gdd.com/fr/micropur-forte-mf-1000f",
+    "titre": "Désinfectant d'eau de boisson : mode d'emploi",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/28627-lhygiene-de-leau-a-bord-des-vehicules-de-loisirs-les-faits/",
+    "titre": "L'hygiène de l'eau à bord des véhicules de loisirs",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/s-approvisionner-en-eau-pour-le-camping-en-autarcie.php",
+    "titre": "S'approvisionner en eau pour le camping en autarcie (TCS)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://blog.ypocamp.fr/comment-nettoyer-reservoir-eau-camping-car",
+    "titre": "Nettoyer les réserves d'eau du camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-desinfecter-reservoir",
+  "theme": "eau",
+  "type": "savoir-faire",
+  "titre": "Comment nettoyer et désinfecter le réservoir et les tuyaux d'eau propre ?",
+  "mots": [
+   "nettoyer cuve eau",
+   "désinfecter circuit d'eau",
+   "réservoir qui sent mauvais",
+   "nettoyer réservoir eau propre",
+   "nettoyage de printemps eau",
+   "biofilm",
+   "dépôt gluant réservoir",
+   "dois-je désinfecter le chauffe-eau",
+   "sanificazione impianto acqua",
+   "fréquence nettoyage réservoir"
+  ],
+  "reponse": "Une fois par an au moins, et après tout arrêt de plusieurs semaines : videz, brossez, remplissez avec un nettoyant pour réservoir d'eau, faites passer le produit à tous les robinets chauds et froids, laissez agir, puis rincez deux fois.",
+  "verifier": [
+   {
+    "quoi": "Les parois glissent-elles ?",
+    "comment": "Passez un doigt ganté dans le réservoir par la trappe.",
+    "si": "Glissant : c'est un film de microbes. Il faut brosser, un produit versé seul ne suffit pas."
+   },
+   {
+    "quoi": "Y a-t-il du tartre ou des grains ?",
+    "comment": "Éclairez le fond avec une lampe.",
+    "si": "Dépôt blanc : ajoutez un détartrage. Copeaux : retirez-les, ils bouchent la pompe."
+   },
+   {
+    "quoi": "L'eau chaude sent-elle plus que l'eau froide ?",
+    "comment": "Sentez l'une puis l'autre.",
+    "si": "Chaude seulement : le chauffe-eau est aussi à traiter."
+   }
+  ],
+  "etapes": [
+   "Coupez le chauffe-eau et laissez-le refroidir. Videz le réservoir et le chauffe-eau.",
+   "Mettez des gants. Brossez les parois et le fond avec une brosse souple réservée à l'eau.",
+   "Remplissez et versez le nettoyant à la dose de l'étiquette.",
+   "Ouvrez chaque robinet, chaud puis froid, douche comprise, jusqu'à ce que le produit sorte.",
+   "Laissez agir le temps indiqué, de une à plusieurs heures.",
+   "Videz par les robinets, pour rincer aussi les tuyaux.",
+   "Remplissez d'eau claire et videz, deux fois. Nettoyez ou changez les mousseurs et le filtre."
+  ],
+  "solutions": [
+   {
+    "nom": "Nettoyant pour réservoir d'eau potable",
+    "pour": "Entretien annuel",
+    "plus": "Fait pour les plastiques et les joints",
+    "moins": "Respecter le temps de pose",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Coffret nettoyant, détartrant et conservateur",
+    "pour": "Remise en route de printemps",
+    "plus": "Tout en trois flacons, jusqu'à 250 l",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Nettoyage en atelier",
+    "pour": "Réservoir sans trappe, dépôt épais",
+    "plus": "Démontage possible",
+    "moins": "Main-d'œuvre",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Au moins une fois par an, et au début comme à la fin de l'hivernage pour un entretien suivi"
+  ],
+  "attention": "Personne ne doit boire ni se doucher pendant que le produit est dans le circuit : mettez un mot sur chaque robinet.",
+  "astuce": "Certains produits sont interdits dans le chauffe-eau : des fabricants déconseillent ceux au chlore. Vérifiez sa notice.",
+  "voir": [
+   "taste",
+   "c_tank_odeur",
+   "eau-detartrer",
+   "eau-legionelle",
+   "eau-algues",
+   "eau-remise-en-route"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/wasserversorgung-anlage-entleerung-wohnmobil-einwintern/",
+    "titre": "Vider et nettoyer le circuit d'eau avant l'hiver (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/28627-lhygiene-de-leau-a-bord-des-vehicules-de-loisirs-les-faits/",
+    "titre": "L'hygiène de l'eau à bord des véhicules de loisirs",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/27937-nettoyer-la-reserve-deau-claire-de-son-camping-car/",
+    "titre": "Nettoyer la réserve d'eau claire de son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/boiler-im-wohnmobil-sicher-reinigen-und-richtig-pflegen/",
+    "titre": "Nettoyer et entretenir le chauffe-eau sans risque (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://blog.ypocamp.fr/comment-nettoyer-reservoir-eau-camping-car",
+    "titre": "Nettoyer les réserves d'eau du camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-legionelle",
+  "theme": "eau",
+  "type": "savoir-faire",
+  "titre": "La légionelle peut-elle se développer dans mon camping-car ?",
+  "mots": [
+   "légionelle camping-car",
+   "légionellose",
+   "eau chaude 60 degrés",
+   "maladie de la douche",
+   "chauffe-eau bactéries",
+   "eau tiède dangereuse",
+   "legionellen wohnmobil"
+  ],
+  "reponse": "Le risque est faible mais réel après une longue pause au chaud. Laissez couler l'eau froide et chaude avant la première douche, chauffez l'eau à 60 °C de temps en temps, et videz le circuit quand le véhicule dort.",
+  "verifier": [
+   {
+    "quoi": "Depuis quand l'eau dort-elle ?",
+    "comment": "Souvenez-vous de la dernière utilisation.",
+    "si": "Plusieurs jours par temps chaud : videz tout, ne vous douchez pas avec."
+   },
+   {
+    "quoi": "À quelle température chauffez-vous ?",
+    "comment": "Regardez le réglage du chauffe-eau.",
+    "si": "40 °C en permanence : c'est la zone préférée des légionelles. Montez à 60 °C ou plus régulièrement."
+   },
+   {
+    "quoi": "Le pommeau est-il entartré ?",
+    "comment": "Dévissez-le et regardez les trous.",
+    "si": "Tartre : détartrez avec un produit pour pommeau, ou changez-le."
+   }
+  ],
+  "etapes": [
+   "Après une absence, ouvrez les fenêtres.",
+   "Posez le pommeau au fond du bac et faites couler chaud puis froid, sans respirer les gouttelettes.",
+   "Chauffez une fois à 60 °C ou plus, puis faites couler à chaque robinet.",
+   "Si vous ne repartez pas, videz tout."
+  ],
+  "solutions": [
+   {
+    "nom": "Pommeau de douche neuf",
+    "pour": "Pommeau entartré ou ancien",
+    "plus": "Pas cher, règle aussi le jet",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Désinfection complète du circuit",
+    "pour": "Longue pause, doute",
+    "plus": "Traite tout",
+    "moins": "Une demi-journée",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Les légionelles se multiplient entre 25 et 40 °C et meurent au-dessus de 60 °C"
+  ],
+  "attention": "La maladie s'attrape en respirant des gouttelettes, pas en buvant ni d'une personne à l'autre. Forte fièvre et toux après une douche douteuse : appelez un médecin et parlez-lui de cette douche. À 60 °C, l'eau brûle : prévenez les enfants.",
+  "astuce": "",
+  "voir": [
+   "eau-desinfecter-reservoir",
+   "eau-tuyau-soleil",
+   "eau-duree-ete",
+   "eau-remise-en-route"
+  ],
+  "sources": [
+   {
+    "url": "https://www.hauts-de-france.ars.sante.fr/legionelles-prevenir-les-risques-lies-leau-chaude-votre-domicile-0",
+    "titre": "Légionelles : prévenir les risques liés à l'eau chaude (ARS Hauts-de-France)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/so-bleibt-wasser-laenger-frisch-im-tank-des-wohnmobils-erfrischung-ohne-risiko/",
+    "titre": "Garder l'eau fraîche plus longtemps dans le réservoir (promobil)",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-algues",
+  "theme": "eau",
+  "type": "panne",
+  "titre": "Des algues vertes ou un dépôt gluant dans mon réservoir d'eau",
+  "mots": [
+   "algues réservoir",
+   "eau verte camping-car",
+   "réservoir vert",
+   "dépôt vert dans l'eau",
+   "algas depósito",
+   "taches noires réservoir",
+   "réservoir transparent lumière",
+   "biofilm réservoir"
+  ],
+  "reponse": "Les algues ont besoin de lumière et d'eau tiède. Videz, brossez, nettoyez avec un produit pour réservoir d'eau, puis mettez le réservoir à l'ombre : sans lumière, elles ont du mal à revenir.",
+  "verifier": [
+   {
+    "quoi": "La lumière entre-t-elle ?",
+    "comment": "Placez une lampe derrière le réservoir.",
+    "si": "Vous voyez la lumière au travers : il faut le couvrir, ou le remplacer par un modèle opaque."
+   },
+   {
+    "quoi": "Le tuyau est-il vert aussi ?",
+    "comment": "Regardez les tuyaux transparents.",
+    "si": "Vert dedans : remplacez-les par des tuyaux alimentaires opaques."
+   },
+   {
+    "quoi": "L'eau est-elle seulement trouble ou blanche ?",
+    "comment": "Laissez reposer un verre une minute.",
+    "si": "Elle s'éclaircit : c'étaient des bulles d'air, pas des algues."
+   }
+  ],
+  "etapes": [
+   "Videz et brossez toutes les parois.",
+   "Faites passer le nettoyant partout, robinets compris, et respectez le temps de pose.",
+   "Rincez deux fois.",
+   "Couvrez le réservoir ou le tuyau qui prend la lumière.",
+   "Traitez l'eau au plein suivant."
+  ],
+  "solutions": [
+   {
+    "nom": "Nettoyant pour réservoir d'eau",
+    "pour": "Tous les cas",
+    "plus": "Décolle le film",
+    "moins": "Il faut brosser aussi",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Housse ou plaque opaque",
+    "pour": "Réservoir clair dans un coffre ou un van",
+    "plus": "Règle la cause",
+    "moins": "À ajuster",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Réservoir opaque alimentaire",
+    "pour": "Réservoir ancien et taché",
+    "plus": "Définitif",
+    "moins": "Achat et pose",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne buvez pas cette eau, même filtrée.",
+  "astuce": "",
+  "voir": [
+   "eau-desinfecter-reservoir",
+   "x_eau_trouble",
+   "eau-duree-ete",
+   "eau-traiter-conserver"
+  ],
+  "sources": [
+   {
+    "url": "https://syskb.com/eau-van-reservoir-pompe-filtration/",
+    "titre": "Eau en van : réservoir, pompe, filtration",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/6-tipps-wie-ihr-wasser-im-wohnmobil-trotz-sommerhitze-nicht-kippt/",
+    "titre": "6 conseils pour garder l'eau saine malgré la chaleur (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/27937-nettoyer-la-reserve-deau-claire-de-son-camping-car/",
+    "titre": "Nettoyer la réserve d'eau claire de son camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "eau-duree-ete",
+  "theme": "eau",
+  "type": "vie",
+  "titre": "En été, combien de temps puis-je garder l'eau dans mon réservoir ?",
+  "mots": [
+   "eau croupie réservoir",
+   "eau du réservoir chaleur",
+   "combien de jours garder l'eau",
+   "eau qui tourne",
+   "canicule eau camping-car",
+   "Wasser kippt Tank",
+   "eau laissée une semaine",
+   "faut-il vider le réservoir après chaque voyage"
+  ],
+  "reponse": "Par forte chaleur, changez l'eau après 3 à 5 jours. Il n'existe pas de durée magique : au-dessus de 20 °C, tout va plus vite. Entre deux voyages, videz.",
+  "verifier": [
+   {
+    "quoi": "À quelle température est l'eau ?",
+    "comment": "Faites couler l'eau froide et sentez-la, ou mesurez-la.",
+    "si": "Plus de 20 °C : buvez de l'eau en bouteille ou renouvelez plus souvent."
+   },
+   {
+    "quoi": "Où est le réservoir ?",
+    "comment": "Regardez s'il est près du moteur, d'une paroi au soleil ou d'un chauffage.",
+    "si": "Au chaud : faites des petits pleins fréquents."
+   },
+   {
+    "quoi": "Combien de jours restera le véhicule à l'arrêt ?",
+    "comment": "Regardez votre agenda.",
+    "si": "Plus de quelques jours : ouvrez les robinets et la vidange avant de partir."
+   }
+  ],
+  "etapes": [
+   "Remplissez seulement pour deux ou trois jours.",
+   "Garez le côté du réservoir à l'ombre.",
+   "Ajoutez un conservateur au moment du plein, pas après.",
+   "Au retour, videz, laissez le bouchon et les robinets ouverts pour sécher."
+  ],
+  "solutions": [
+   {
+    "nom": "Petits pleins",
+    "pour": "Tous",
+    "plus": "Gratuit, véhicule plus léger",
+    "moins": "Plus d'arrêts aux bornes",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Conservateur d'eau",
+    "pour": "Longs séjours au même endroit",
+    "plus": "Le fabricant annonce jusqu'à 6 mois",
+    "moins": "Réservoir propre obligatoire",
+    "budget": "environ 12 € pour 1 000 l",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Par forte chaleur : changer l'eau après 3 à 5 jours. En toute saison : jamais plus de 2 à 3 semaines dans le réservoir"
+  ],
+  "attention": "Une eau trouble, tiède ou qui sent ne se boit pas et ne sert pas à la douche.",
+  "astuce": "",
+  "voir": [
+   "c_tank_odeur",
+   "eau-traiter-conserver",
+   "eau-legionelle",
+   "eau-desinfecter-reservoir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/zubehoer/6-tipps-wie-ihr-wasser-im-wohnmobil-trotz-sommerhitze-nicht-kippt/",
+    "titre": "6 conseils pour garder l'eau saine malgré la chaleur (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/so-bleibt-wasser-laenger-frisch-im-tank-des-wohnmobils-erfrischung-ohne-risiko/",
+    "titre": "Garder l'eau fraîche plus longtemps dans le réservoir (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/produits-traitement-d-eau-et-entretien-reservoir-/micropur-liquide-mc-1000f-flacon-de-100-ml-747.html",
+    "titre": "Conservateur d'eau aux ions argent, mode d'emploi",
+    "langue": "fr"
+   },
+   {
+    "url": "https://blog.ypocamp.fr/eau-potable-bonnes-pratiques",
+    "titre": "Traitement de l'eau en camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "eau-froide-perdue",
+  "theme": "eau",
+  "type": "manque",
+  "titre": "Je perds des litres d'eau froide avant que l'eau chaude arrive à la douche",
+  "mots": [
+   "eau froide avant la chaude",
+   "gaspillage d'eau à la douche",
+   "attendre l'eau chaude",
+   "agua fría que se pierde",
+   "boucle eau chaude camping-car",
+   "eau chaude longue à venir"
+  ],
+  "reponse": "C'est normal : il faut vider l'eau froide du tuyau entre le chauffe-eau et la douche. Le plus simple est de la récupérer dans un pichet pour la bouilloire, la vaisselle ou la chasse d'eau.",
+  "verifier": [
+   {
+    "quoi": "Combien perdez-vous ?",
+    "comment": "Remplissez un pichet gradué jusqu'à ce que l'eau soit chaude.",
+    "si": "Moins d'un litre : rien à changer. Plusieurs litres : le tuyau est long ou le chauffe-eau n'est pas encore chaud."
+   },
+   {
+    "quoi": "Le chauffe-eau a-t-il fini de chauffer ?",
+    "comment": "Attendez que le voyant de chauffe s'éteigne.",
+    "si": "Il chauffait encore : l'attente ne vient pas du tuyau."
+   },
+   {
+    "quoi": "L'eau n'est-elle que tiède ?",
+    "comment": "Comparez l'évier et la douche.",
+    "si": "Tiède partout : voir la fiche « Pas d'eau chaude »."
+   }
+  ],
+  "etapes": [
+   "Mettez un pichet propre sous la douche.",
+   "Prenez les douches à la suite : le tuyau reste chaud.",
+   "Ouvrez d'abord le robinet chaud à fond, réglez ensuite."
+  ],
+  "solutions": [
+   {
+    "nom": "Pichet ou jerrican pliable",
+    "pour": "Tous",
+    "plus": "Rien n'est perdu",
+    "moins": "Un geste de plus",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Isolant de tuyau",
+    "pour": "Long trajet de tuyau, hiver",
+    "plus": "L'eau reste chaude plus longtemps, protège du gel",
+    "moins": "Tuyau à atteindre",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Petit chauffe-eau près de la douche",
+    "pour": "Rénovation ou aménagement neuf",
+    "plus": "Eau chaude presque tout de suite",
+    "moins": "Place et courant",
+    "budget": "environ 280 € pour 10 l",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Un tuyau de 10 mm intérieur contient environ 0,08 litre par mètre (calcul)"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "eau-tenir-longtemps",
+   "nohotwater",
+   "p_douchetiede",
+   "eau-choisir-chauffe-eau"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/astuces-pour-economiser-eau-en-camping-car",
+    "titre": "Astuces pour économiser l'eau en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/chauffages-chauffe-eau/chauffe-eau-chauffage/chauffe-eau-electrique-carbest-cozywater-10l-12-230v-12938.html",
+    "titre": "Chauffe-eau électrique 10 l 12 V / 230 V",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/content/27-choisir-son-chauffe-eau-de-camping-car",
+    "titre": "Choisir son chauffe-eau de camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "eau-detartrer",
+  "theme": "eau",
+  "type": "savoir-faire",
+  "titre": "Comment détartrer le chauffe-eau et tout le circuit d'eau ?",
+  "mots": [
+   "détartrer camping-car",
+   "calcaire circuit d'eau",
+   "débit d'eau faible",
+   "chauffe-eau entartré",
+   "calcaire dans les robinets",
+   "mon débit baisse d'année en année",
+   "détartrant chauffe-eau",
+   "entkalken boiler",
+   "eau blanche dépôt",
+   "débito de água"
+  ],
+  "reponse": "Utilisez un détartrant prévu pour chauffe-eau de camping-car, une à deux fois par an. On remplit le chauffe-eau avec le mélange, on laisse agir, puis on rince deux fois.",
+  "verifier": [
+   {
+    "quoi": "Est-ce bien du calcaire ?",
+    "comment": "Dévissez le bout d'un robinet (le mousseur).",
+    "si": "Grains blancs durs : oui. Nettoyez d'abord ce petit filtre avec un détartrant : le débit revient souvent tout de suite."
+   },
+   {
+    "quoi": "Le débit est-il faible partout ?",
+    "comment": "Comparez chaud et froid à chaque robinet.",
+    "si": "Faible seulement au chaud : le chauffe-eau est entartré. Faible partout : regardez d'abord le filtre de la pompe."
+   },
+   {
+    "quoi": "Le chauffe-eau met-il plus longtemps qu'avant ?",
+    "comment": "Chronométrez une chauffe complète.",
+    "si": "Plus long que dans la notice : le tartre isole la cuve."
+   },
+   {
+    "quoi": "Qu'autorise la notice ?",
+    "comment": "Cherchez « détartrage » dans la notice du chauffe-eau.",
+    "si": "Suivez-la : chauffer pendant le détartrage est conseillé par certains produits et déconseillé par certains appareils."
+   }
+  ],
+  "etapes": [
+   "Videz et nettoyez d'abord le réservoir.",
+   "Diluez le détartrant selon l'étiquette, par exemple 1 à 2 litres pour 20 litres d'eau.",
+   "Ouvrez les robinets chauds jusqu'à ce que le mélange arrive.",
+   "Laissez agir le temps indiqué.",
+   "Videz tout, chauffe-eau compris.",
+   "Rincez deux fois à l'eau claire avant de vous en servir."
+  ],
+  "solutions": [
+   {
+    "nom": "Détartrant pour chauffe-eau de camping-car",
+    "pour": "Tartre visible, chauffe lente",
+    "plus": "Fait pour ces métaux et ces joints",
+    "moins": "Plusieurs litres de mélange",
+    "budget": "environ 23 € le litre",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Détartrant pour réservoir d'eau",
+    "pour": "Entretien annuel de tout le circuit",
+    "plus": "Un flacon pour un réservoir jusqu'à 160 l",
+    "moins": "Moins fort sur un gros dépôt",
+    "budget": "environ 12 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Mousseurs et pommeau neufs",
+    "pour": "Débit faible à un seul robinet",
+    "plus": "Immédiat",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Atelier",
+    "pour": "Débit toujours faible, fuite au chauffe-eau",
+    "plus": "Démontage et contrôle",
+    "moins": "Main-d'œuvre",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Conseil d'un grand fabricant : un détartrage par an, deux si l'eau est dure"
+  ],
+  "attention": "Coupez le gaz et le 230 V du chauffe-eau, laissez refroidir. Ne mélangez jamais un détartrant avec un produit au chlore : le gaz dégagé est toxique.",
+  "astuce": "",
+  "voir": [
+   "nohotwater",
+   "x_therme",
+   "eau-desinfecter-reservoir",
+   "eau-choisir-filtre",
+   "p_robinet"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/zubehoer/boiler-im-wohnmobil-sicher-reinigen-und-richtig-pflegen/",
+    "titre": "Nettoyer et entretenir le chauffe-eau sans risque (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/campingsaison-starten-wasseranlage-reinigen-truma-check/",
+    "titre": "Nettoyer le circuit d'eau en début de saison (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/gamme-mattchem/detartrant-thermique-1l-matt-chem-9511.html",
+    "titre": "Détartrant pour chauffe-eau de camping-car, mode d'emploi",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/kxpress-detartrant-250-ml-pour-des-reservoirs-jusqu-a-160-litres-aquatec.html",
+    "titre": "Détartrant pour réservoir d'eau, mode d'emploi",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-choisir-chauffe-eau",
+  "theme": "eau",
+  "type": "projet",
+  "titre": "Quel chauffe-eau choisir : gaz, 12 V, 230 V ou chaleur du moteur ?",
+  "mots": [
+   "chauffe-eau électrique camping-car",
+   "chauffe-eau 12v",
+   "chauffe-eau 230v van",
+   "boiler van",
+   "eau chaude fourgon",
+   "chauffe-eau gaz",
+   "quel chauffe-eau pour van",
+   "boiler 10 litres",
+   "eau chaude sans gaz"
+  ],
+  "reponse": "En camping branché, un 230 V de 6 à 10 litres suffit à deux. En pleine nature, le gaz ou la chaleur du moteur sont bien meilleurs : un chauffe-eau en 12 V demande une grosse batterie et des heures de chauffe.",
+  "verifier": [
+   {
+    "quoi": "Où dormez-vous le plus ?",
+    "comment": "Comptez vos nuits branchées et non branchées sur un an.",
+    "si": "Surtout branché : 230 V. Surtout dehors : gaz ou moteur."
+   },
+   {
+    "quoi": "Combien roulez-vous ?",
+    "comment": "Regardez vos étapes.",
+    "si": "Un bon trajet presque chaque jour : l'échangeur sur le moteur donne de l'eau chaude gratuite."
+   },
+   {
+    "quoi": "Quelle batterie avez-vous ?",
+    "comment": "Lisez les ampères-heures (Ah) sur l'étiquette.",
+    "si": "Chauffer 10 l en 12 V avec 200 W prend environ 3 heures, soit près de 50 Ah : la moitié d'une batterie de 100 Ah."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Chauffe-eau gaz de 10 à 14 l",
+    "pour": "Autonomie, hiver, douche quotidienne",
+    "plus": "Chauffe vite, peu de courant",
+    "moins": "Pose et contrôle par un professionnel",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Électrique 230 V de 6 à 10 l",
+    "pour": "Campings, borne électrique",
+    "plus": "6 litres en 15 à 20 minutes",
+    "moins": "Inutile sans branchement, peut faire sauter une borne faible",
+    "budget": "environ 280 € en 10 l 12 V et 230 V",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Échangeur sur le moteur, avec résistance 230 V",
+    "pour": "Ceux qui roulent souvent",
+    "plus": "Très efficace et fiable en roulant",
+    "moins": "Touche au circuit du moteur : atelier",
+    "budget": "environ 630 € en 15 l",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Résistance mobile pour jerrican",
+    "pour": "Van minimaliste, camping",
+    "plus": "Rien à poser",
+    "moins": "10 à 15 l à la fois, à surveiller",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Douche solaire",
+    "pour": "Été",
+    "plus": "Presque gratuit, sans énergie",
+    "moins": "Dépend du soleil",
+    "budget": "environ 7 à 10 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "200 W en 12 V = 16,6 ampères",
+   "Quelques litres à 75 °C, mélangés à l'eau froide, donnent environ 20 litres à 38 °C"
+  ],
+  "attention": "Tout appareil au gaz et tout branchement 230 V ou sur le circuit du moteur va à l'atelier.",
+  "astuce": "",
+  "voir": [
+   "eau-chaude-soleil-moteur",
+   "eau-douche-litres",
+   "nohotwater",
+   "eau-vanne-antigel-chauffe-eau",
+   "h_lith"
+  ],
+  "sources": [
+   {
+    "url": "https://www.h2r-equipements.com/content/27-choisir-son-chauffe-eau-de-camping-car",
+    "titre": "Choisir son chauffe-eau de camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-chauffe-eau-12v-230v-1.html",
+    "titre": "Chauffe-eau 12 V et 230 V : guide et prix",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/chauffages-chauffe-eau/chauffe-eau-chauffage/chauffe-eau-electrique-carbest-cozywater-10l-12-230v-12938.html",
+    "titre": "Chauffe-eau électrique 10 l 12 V / 230 V",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/20397-elgena-nautic-therm-type-me-15-l-230v-660-w.html",
+    "titre": "Chauffe-eau 15 l avec échangeur moteur et résistance 230 V",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-chaude-soleil-moteur",
+  "theme": "eau",
+  "type": "projet",
+  "titre": "Peut-on chauffer l'eau avec le soleil ou avec le moteur ?",
+  "mots": [
+   "chauffer l'eau avec le soleil",
+   "échangeur sur le circuit moteur",
+   "eau chaude gratuite",
+   "panneau solaire pour l'eau",
+   "boiler moteur",
+   "eau chaude en roulant",
+   "painel solar para aquecer água",
+   "surplus solaire eau chaude"
+  ],
+  "reponse": "Oui. En roulant, un chauffe-eau à échangeur prend la chaleur du moteur sans rien consommer. À l'arrêt l'été, une poche noire de 20 litres au soleil suffit pour une douche.",
+  "verifier": [
+   {
+    "quoi": "Roulez-vous assez ?",
+    "comment": "Comptez le temps de route par jour.",
+    "si": "Peu de route : le moteur ne chauffera pas l'eau, gardez un autre moyen."
+   },
+   {
+    "quoi": "Avez-vous du surplus solaire ?",
+    "comment": "Regardez l'heure à laquelle vos batteries sont pleines.",
+    "si": "Pleines à midi : un chauffe-eau 12 V peut utiliser le reste de la journée."
+   }
+  ],
+  "etapes": [
+   "Douche solaire : remplissez-la le matin, posez-la à plat au soleil, face noire vers le haut.",
+   "Testez la température avec la main avant de vous mouiller.",
+   "Videz-la et séchez-la après usage."
+  ],
+  "solutions": [
+   {
+    "nom": "Douche solaire souple de 20 l",
+    "pour": "Été, van, plage",
+    "plus": "Aucune énergie",
+    "moins": "À accrocher en hauteur, 20 kg",
+    "budget": "environ 7 à 10 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Chauffe-eau à échangeur moteur",
+    "pour": "Itinérance toute l'année",
+    "plus": "Eau très chaude à l'arrivée",
+    "moins": "Pose sur le circuit du moteur",
+    "budget": "environ 630 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Chauffe-eau 12 V sur surplus solaire",
+    "pour": "Grande batterie et grand panneau",
+    "plus": "Pas de gaz",
+    "moins": "Des heures de chauffe, à couper la nuit",
+    "budget": "environ 280 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "10 l en 12 V : environ 3 heures de chauffe"
+  ],
+  "attention": "L'eau chauffée par le moteur peut être brûlante : mélangez toujours avec de l'eau froide et demandez à l'atelier un robinet qui limite la température.",
+  "astuce": "",
+  "voir": [
+   "eau-choisir-chauffe-eau",
+   "eau-douche-dehors",
+   "nohotwater"
+  ],
+  "sources": [
+   {
+    "url": "https://www.h2r-equipements.com/content/27-choisir-son-chauffe-eau-de-camping-car",
+    "titre": "Choisir son chauffe-eau de camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/20397-elgena-nautic-therm-type-me-15-l-230v-660-w.html",
+    "titre": "Chauffe-eau 15 l avec échangeur moteur et résistance 230 V",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/douche-solaire-camping-20-litres-trigano.html",
+    "titre": "Douche solaire 20 litres",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/chauffages-chauffe-eau/chauffe-eau-chauffage/chauffe-eau-electrique-carbest-cozywater-10l-12-230v-12938.html",
+    "titre": "Chauffe-eau électrique 10 l 12 V / 230 V",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "eau-douche-litres",
+  "theme": "eau",
+  "type": "vie",
+  "titre": "Combien de litres pour une douche, et comment en dépenser moins ?",
+  "mots": [
+   "douche combien de litres",
+   "consommation douche camping-car",
+   "douche qui vide le réservoir",
+   "douche courte",
+   "pommeau stop douche",
+   "se doucher avec peu d'eau",
+   "douche 10 litres",
+   "navy shower"
+  ],
+  "reponse": "Une douche de bord peut tenir en 8 litres si l'eau est coupée pendant le savonnage. La même douche, robinet ouvert pendant 10 minutes, prend 60 litres même avec un pommeau économique.",
+  "verifier": [
+   {
+    "quoi": "Combien prenez-vous ?",
+    "comment": "Laissez la vidange de la douche fermée ou mettez un seau, puis mesurez une fois.",
+    "si": "Plus de 15 litres : c'est le robinet ouvert trop longtemps, pas le pommeau."
+   },
+   {
+    "quoi": "Quel est votre débit ?",
+    "comment": "Remplissez un seau pendant une minute.",
+    "si": "6 litres par minute : pommeau déjà économique. 10 ou plus : changez-le."
+   }
+  ],
+  "etapes": [
+   "Mouillez-vous 30 secondes.",
+   "Coupez l'eau avec le bouton stop.",
+   "Savonnez-vous, shampoing compris.",
+   "Rincez une minute.",
+   "Raclez le bac et ouvrez la fenêtre."
+  ],
+  "solutions": [
+   {
+    "nom": "Couper l'eau pendant le savonnage",
+    "pour": "Tous",
+    "plus": "Gratuit, divise la dépense",
+    "moins": "Habitude à prendre",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Pommeau économique à bouton stop",
+    "pour": "Toutes les douches de bord",
+    "plus": "Bonne sensation avec peu d'eau",
+    "moins": "Peut faire redémarrer la pompe par à-coups",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Douche du camping ou de la piscine",
+    "pour": "Un jour sur deux",
+    "plus": "Rien dans vos réservoirs",
+    "moins": "Il faut être à côté",
+    "budget": "quelques euros",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Eau coupée pendant le savonnage : environ 8 l",
+   "Pommeau économique : environ 6 l par minute",
+   "Chauffe-eau de 10 l : assez pour une douche courte par personne à deux"
+  ],
+  "attention": "",
+  "astuce": "Le mitigeur réglé une fois pour toutes évite de chercher la température à chaque reprise.",
+  "voir": [
+   "eau-combien-par-jour",
+   "eau-tenir-longtemps",
+   "eau-froide-perdue",
+   "eau-douche-dehors",
+   "p_portedouche",
+   "p_douchetiede"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/astuces-pour-economiser-eau-en-camping-car",
+    "titre": "Astuces pour économiser l'eau en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/eau-van-reservoir-pompe-filtration/",
+    "titre": "Eau en van : réservoir, pompe, filtration",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-chauffe-eau-12v-230v-1.html",
+    "titre": "Chauffe-eau 12 V et 230 V : guide et prix",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-douche-dehors",
+  "theme": "eau",
+  "type": "projet",
+  "titre": "Comment prendre une douche dehors ?",
+  "mots": [
+   "douche extérieure",
+   "douche solaire",
+   "douchette arrière",
+   "se laver dehors",
+   "rincer le chien",
+   "rincer planche de surf",
+   "douche van sans salle de bain",
+   "rideau de douche extérieur",
+   "prise d'eau extérieure"
+  ],
+  "reponse": "Pour quelques euros, une douche solaire de 20 litres accrochée en hauteur suffit. Si votre véhicule a une prise d'eau extérieure, une douchette à raccord rapide donne de l'eau chaude tout de suite.",
+  "verifier": [
+   {
+    "quoi": "Avez-vous une prise extérieure ?",
+    "comment": "Cherchez une petite trappe à clé avec un raccord ou un robinet.",
+    "si": "Présente : il suffit d'acheter la douchette qui va avec ce raccord."
+   },
+   {
+    "quoi": "Avez-vous le droit ici ?",
+    "comment": "Lisez le panneau de l'aire ou demandez.",
+    "si": "L'eau savonneuse ne doit pas couler sur un parking ni dans la nature : utilisez un bac et videz-le à la borne."
+   },
+   {
+    "quoi": "La prise a-t-elle été vidée l'hiver dernier ?",
+    "comment": "Ouvrez-la doucement et regardez dans le coffre.",
+    "si": "De l'eau dans le coffre : elle a gelé, faites-la remplacer."
+   }
+  ],
+  "etapes": [
+   "Installez un bac pliable au sol.",
+   "Accrochez la douche ou le pommeau à la porte arrière.",
+   "Tirez un rideau ou une petite tente de douche.",
+   "Récupérez l'eau du bac et videz-la dans les eaux grises."
+  ],
+  "solutions": [
+   {
+    "nom": "Douche solaire de 20 l",
+    "pour": "Été",
+    "plus": "Pas de pompe, pas de pose",
+    "moins": "Tiède seulement s'il fait beau",
+    "budget": "environ 7 à 10 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Douchette sur prise extérieure",
+    "pour": "Véhicule déjà équipé",
+    "plus": "Eau chaude",
+    "moins": "À purger avant l'hiver",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Pompe 12 V avec pommeau et jerrican",
+    "pour": "Van sans douche",
+    "plus": "Marche partout",
+    "moins": "Jerrican à chauffer ou à remplir d'eau tiède",
+    "budget": "environ 11 à 25 € la pompe",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Tente ou rideau de douche",
+    "pour": "Intimité",
+    "plus": "Se plie",
+    "moins": "Prise au vent",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Pose d'une prise extérieure",
+    "pour": "Ceux qui s'en servent souvent",
+    "plus": "Définitif",
+    "moins": "Perçage de la carrosserie",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "20 litres pèsent 20 kg : accrochez la douche à un point solide.",
+  "astuce": "",
+  "voir": [
+   "x_douche_ext",
+   "eau-sans-douche",
+   "eau-chaude-soleil-moteur",
+   "eau-sable",
+   "eau-savon-nature"
+  ],
+  "sources": [
+   {
+    "url": "https://www.mon-camping-car.com/douche-solaire-camping-20-litres-trigano.html",
+    "titre": "Douche solaire 20 litres",
+    "langue": "fr"
+   },
+   {
+    "url": "https://roadsurfer.com/fr/blog/pratique-vanlife/se-doucher-vanlife/",
+    "titre": "Se doucher en van",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/groupes-d-eau-et-pompe-camping-car/22341-reich-pompe-immergee-easy-14l.html",
+    "titre": "Pompe immergée 14 l/min pour jerrican ou réservoir",
+    "langue": "fr"
+   },
+   {
+    "url": "https://pfadi.swiss/fr/publications-telechargements/downloads/detail/780/aide-memoire-sur-le-savon-pendant-le-camp-camp-equitable",
+    "titre": "Aide-mémoire sur le savon pendant le camp (Scouts suisses)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "eau-sans-douche",
+  "theme": "eau",
+  "type": "vie",
+  "titre": "Où et comment se laver quand on n'a pas de douche à bord ?",
+  "mots": [
+   "van sans douche",
+   "où se doucher en voyage",
+   "douche station-service",
+   "douche autoroute",
+   "douche piscine",
+   "se laver sans douche",
+   "toilette au gant",
+   "shampoing sec",
+   "douche publique",
+   "duchas gratis"
+  ],
+  "reponse": "Alternez : une vraie douche tous les deux ou trois jours dehors (piscine, camping, station d'autoroute, salle de sport, plage) et une toilette au gant avec deux litres d'eau chaude entre les deux.",
+  "verifier": [
+   {
+    "quoi": "Où êtes-vous ce soir ?",
+    "comment": "Ouvrez une application d'aires et cochez « douche ».",
+    "si": "Une douche est à portée : planifiez-la dans l'étape."
+   },
+   {
+    "quoi": "Combien êtes-vous prêt à payer ?",
+    "comment": "Comparez un camping pour une nuit et une entrée de piscine.",
+    "si": "Le camping comprend aussi l'eau, la vidange et la lessive."
+   }
+  ],
+  "etapes": [
+   "Chauffez deux litres d'eau.",
+   "Versez-la dans une bassine pliante.",
+   "Lavez le visage en premier, les pieds en dernier, avec un gant propre.",
+   "Rincez avec un deuxième gant.",
+   "Videz la bassine dans l'évier, pas dehors."
+  ],
+  "solutions": [
+   {
+    "nom": "Toilette au gant et bassine",
+    "pour": "Tous les jours",
+    "plus": "2 à 3 litres seulement",
+    "moins": "Moins agréable l'hiver",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Piscine, salle de sport, camping, relais routier",
+    "pour": "Tous les 2 ou 3 jours",
+    "plus": "Vraie douche chaude",
+    "moins": "Horaires et prix",
+    "budget": "quelques euros",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Lingettes de toilette et shampoing sans rinçage",
+    "pour": "Dépannage",
+    "plus": "Sans eau",
+    "moins": "Déchets à la poubelle, jamais dans les toilettes",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Douche solaire ou pompe avec pommeau",
+    "pour": "Été, coin tranquille",
+    "plus": "Autonome",
+    "moins": "Eau savonneuse à récupérer",
+    "budget": "environ 7 à 25 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne vous lavez pas au savon dans un lac ou une rivière.",
+  "astuce": "Une serviette fine en microfibre sèche en quelques heures et évite l'humidité à bord.",
+  "voir": [
+   "eau-douche-dehors",
+   "eau-savon-nature",
+   "wc-petit-van",
+   "eau-machine-a-laver"
+  ],
+  "sources": [
+   {
+    "url": "https://roadsurfer.com/fr/blog/pratique-vanlife/se-doucher-vanlife/",
+    "titre": "Se doucher en van",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/se-doucher-en-roadtrip",
+    "titre": "Se doucher en road trip",
+    "langue": "fr"
+   },
+   {
+    "url": "https://pfadi.swiss/fr/publications-telechargements/downloads/detail/780/aide-memoire-sur-le-savon-pendant-le-camp-camp-equitable",
+    "titre": "Aide-mémoire sur le savon pendant le camp (Scouts suisses)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/douche-solaire-camping-20-litres-trigano.html",
+    "titre": "Douche solaire 20 litres",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "eau-savon-nature",
+  "theme": "eau",
+  "type": "admin",
+  "titre": "Ai-je le droit d'utiliser du savon dans la nature, près d'un lac ou d'une rivière ?",
+  "mots": [
+   "savon biodégradable rivière",
+   "se laver dans un lac",
+   "vaisselle dans la rivière",
+   "savon nature",
+   "shampoing lac",
+   "douche à la plage savon",
+   "produit biodégradable"
+  ],
+  "reponse": "Évitez toujours : même un savon « biodégradable » abîme la vie dans l'eau. Éloignez-vous d'une centaine de mètres du bord, utilisez très peu de produit, et reprenez l'eau sale avec vous.",
+  "verifier": [
+   {
+    "quoi": "Le produit est-il vraiment sans danger ?",
+    "comment": "« Biodégradable » veut dire qu'il se défait dans la terre avec du temps.",
+    "si": "Dans une rivière, il n'a pas ce temps : ne le mettez pas dans l'eau."
+   },
+   {
+    "quoi": "Êtes-vous dans un espace protégé ?",
+    "comment": "Cherchez un panneau de réserve ou de parc.",
+    "si": "Baignade, savon et arrêt peuvent y être interdits : demandez à la maison du parc."
+   }
+  ],
+  "etapes": [
+   "Lavez-vous dans une bassine, loin de l'eau.",
+   "Rincez avec une bouteille ou une douchette.",
+   "Rapportez l'eau savonneuse au réservoir d'eaux grises."
+  ],
+  "solutions": [
+   {
+    "nom": "Bassine et eau reprise à bord",
+    "pour": "Tous",
+    "plus": "Ne pollue rien",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Toilette à l'eau claire seule",
+    "pour": "Baignade",
+    "plus": "Aucun produit",
+    "moins": "Ne remplace pas une douche",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Distance conseillée : environ 100 mètres de l'eau"
+  ],
+  "attention": "Jeter des eaux usées par terre est puni d'une amende : voir la fiche sur les eaux grises.",
+  "astuce": "",
+  "voir": [
+   "eau-grises-loi",
+   "eau-sans-douche",
+   "eau-vaisselle"
+  ],
+  "sources": [
+   {
+    "url": "https://pfadi.swiss/fr/publications-telechargements/downloads/detail/780/aide-memoire-sur-le-savon-pendant-le-camp-camp-equitable",
+    "titre": "Aide-mémoire sur le savon pendant le camp (Scouts suisses)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/26437-les-mauvais-comportements-peuvent-couter-cher/",
+    "titre": "Les mauvais comportements peuvent coûter cher",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "eau-sable",
+  "theme": "eau",
+  "type": "vie",
+  "titre": "Du sable de plage bouche la douche et le réservoir d'eaux grises",
+  "mots": [
+   "sable dans la douche",
+   "sable siphon",
+   "rincer les pieds",
+   "sable réservoir eaux grises",
+   "plage camping-car sable",
+   "sable partout"
+  ],
+  "reponse": "Rincez pieds, chiens et jouets dehors, avant d'entrer. Le sable ne se dissout pas : il s'entasse au fond du réservoir, bloque la sonde de niveau et la vanne.",
+  "verifier": [
+   {
+    "quoi": "Le siphon est-il plein de sable ?",
+    "comment": "Soulevez la grille de la douche et passez un doigt.",
+    "si": "Grains : retirez-les à la main ou avec une pompe à siphon avant de faire couler l'eau."
+   },
+   {
+    "quoi": "L'eau s'écoule-t-elle encore bien au bout ?",
+    "comment": "Ouvrez la vidange à la borne et regardez le jet.",
+    "si": "Jet faible et sableux : rincez plusieurs fois à grande eau, vanne grande ouverte."
+   }
+  ],
+  "etapes": [
+   "Brossez les pieds secs avant de les mouiller.",
+   "Rincez-les dans une petite bassine à la porte.",
+   "Secouez serviettes et tapis dehors.",
+   "À la vidange suivante, versez deux seaux d'eau claire et videz aussitôt."
+  ],
+  "solutions": [
+   {
+    "nom": "Bassine et brosse à la porte",
+    "pour": "Tous",
+    "plus": "Rien à installer",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Tapis de marche ajouré",
+    "pour": "Bord de mer",
+    "plus": "Le sable tombe au travers",
+    "moins": "À ranger la nuit",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Grille fine sur le siphon de douche",
+    "pour": "Familles",
+    "plus": "Arrête sable et cheveux",
+    "moins": "À vider après chaque douche",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Nettoyage du réservoir par la trappe",
+    "pour": "Vanne ou sonde bloquée",
+    "plus": "Règle le problème",
+    "moins": "Travail sale",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "Une petite pompe 12 V et un jerrican font un rince-pieds parfait.",
+  "voir": [
+   "p_vannegrises",
+   "p_jaugegrises",
+   "p_bacdouche",
+   "eau-douche-dehors",
+   "greydrain"
+  ],
+  "sources": [
+   {
+    "url": "https://www.h2r-equipements.com/groupes-d-eau-et-pompe-camping-car/22341-reich-pompe-immergee-easy-14l.html",
+    "titre": "Pompe immergée 14 l/min pour jerrican ou réservoir",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/27514-entretien-de-votre-camping-car-les-incontournables-produits-thetford/",
+    "titre": "Produits pour réservoirs d'eaux usées",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "eau-vider-grises",
+  "theme": "eau",
+  "type": "savoir-faire",
+  "titre": "Où et comment vider les eaux grises (évier et douche) ?",
+  "mots": [
+   "où vider les eaux usées",
+   "vidanger eaux grises",
+   "borne vidange",
+   "eaux usées camping-car",
+   "vider le réservoir d'eaux sales",
+   "grille de vidange",
+   "service aire camping-car",
+   "vidange lave-linge évier"
+  ],
+  "reponse": "Videz au-dessus de la grille d'une aire de services ou d'un camping, une à trois fois par semaine. Placez la sortie juste au-dessus de la grille, ouvrez la vanne à fond, puis rincez la grille.",
+  "verifier": [
+   {
+    "quoi": "Où est votre sortie ?",
+    "comment": "Cherchez le tuyau ou la vanne sous le véhicule, souvent entre les roues.",
+    "si": "Repérez-la une fois pour toutes et collez une marque sur le bas de caisse."
+   },
+   {
+    "quoi": "L'eau tombe-t-elle bien dans la grille ?",
+    "comment": "Faites-vous guider ou descendez vérifier.",
+    "si": "À côté : avancez de quelques centimètres ou ajoutez un tuyau souple."
+   },
+   {
+    "quoi": "Est-ce la bonne bouche ?",
+    "comment": "Lisez l'étiquette.",
+    "si": "La bouche à plaque métallique sert aux cassettes : les deux ne se mélangent pas."
+   }
+  ],
+  "etapes": [
+   "Garez-vous, frein à main serré, moteur coupé.",
+   "Ouvrez la vanne à fond pour créer un bon courant.",
+   "Attendez la fin : 100 litres prennent environ 10 minutes.",
+   "Ajoutez un seau d'eau claire dans l'évier pour rincer.",
+   "Refermez la vanne et rincez la grille pour le suivant."
+  ],
+  "solutions": [
+   {
+    "nom": "Aire de services",
+    "pour": "Tous",
+    "plus": "Prévue pour cela, souvent gratuite",
+    "moins": "",
+    "budget": "gratuit ou quelques euros",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Tuyau souple de vidange",
+    "pour": "Grille difficile à viser",
+    "plus": "Pas de manœuvre",
+    "moins": "À rincer et ranger à part",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Bac roulant à eaux usées",
+    "pour": "Long séjour en camping",
+    "plus": "Pas besoin de déplacer le véhicule",
+    "moins": "Encombrant",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Seau sous la sortie",
+    "pour": "Dépannage sur un emplacement",
+    "plus": "Presque gratuit",
+    "moins": "Il faut surveiller",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "1 à 3 vidanges par semaine pour un couple"
+  ],
+  "attention": "Jamais par terre, dans un fossé ni dans une bouche d'eau de pluie : elle part souvent droit à la rivière. Amende de 135 € et plus.",
+  "astuce": "Vider juste avant de rouler évite de transporter 50 à 100 kg d'eau sale.",
+  "voir": [
+   "eau-grises-loi",
+   "eau-grises-etranger",
+   "greydrain",
+   "p_vannegrises",
+   "eau-odeur-grises",
+   "eau-faire-le-plein"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/tourisme/actus-des-aires/25622-comment-bien-utiliser-une-aire-de-services-pour-camping-car/",
+    "titre": "Comment bien utiliser une aire de services pour camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://blog.ypocamp.fr/vidange-eaux-usees",
+    "titre": "Vidange des eaux usées en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/camping/campingtoilette-funktionsweise/",
+    "titre": "Toilettes de camping : fonctionnement et vidange (ADAC)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36492/0?idFicheParent=F31963",
+    "titre": "Abandon de déchets : les amendes (Service-Public)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-grises-loi",
+  "theme": "eau",
+  "type": "admin",
+  "titre": "Est-ce interdit de vider les eaux grises dans la nature ou dans un caniveau ?",
+  "mots": [
+   "loi eaux grises",
+   "amende eaux usées",
+   "vider l'eau de vaisselle dehors",
+   "grille d'égout rue",
+   "vidange sauvage",
+   "pluvial ou égout",
+   "jeter eau de douche dehors",
+   "interdiction vidange camping-car",
+   "vider en roulant"
+  ],
+  "reponse": "Oui, c'est interdit partout en France, même pour de l'eau de vaisselle et même en roulant. L'amende courante est de 135 €, et le juge peut aller jusqu'à 1 500 € avec confiscation quand un véhicule a servi à déposer des déchets.",
+  "verifier": [
+   {
+    "quoi": "Cette grille va-t-elle à la station d'épuration ?",
+    "comment": "Les grilles de rue ramassent souvent la pluie et vont à la rivière.",
+    "si": "Vous ne pouvez pas le savoir de l'extérieur : n'y versez rien sans l'accord de la commune."
+   },
+   {
+    "quoi": "Votre vanne est-elle bien fermée ?",
+    "comment": "Regardez dessous après dix minutes d'arrêt.",
+    "si": "Elle goutte : fermez-la, puis faites changer le joint. Une fuite laisse aussi des traces sur la route."
+   }
+  ],
+  "etapes": [
+   "Gardez les eaux grises jusqu'à une borne.",
+   "Réservoir plein et aucune borne : demandez dans un camping ou à la mairie.",
+   "Dites non aux conseils du type « ce n'est que de l'eau »."
+  ],
+  "solutions": [
+   {
+    "nom": "Aire de services ou camping",
+    "pour": "Toujours",
+    "plus": "Légal",
+    "moins": "Un détour parfois",
+    "budget": "gratuit ou quelques euros",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Bassine à vaisselle",
+    "pour": "Réservoir presque plein",
+    "plus": "On jette moins d'eau",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "135 € si l'amende est payée dans les 45 jours, 375 € ensuite, jusqu'à 750 € devant le juge",
+   "Avec un véhicule : jusqu'à 1 500 € et confiscation possible"
+  ],
+  "attention": "Le Code de la voirie routière et le Code pénal punissent les écoulements sales sur la voie publique. Le maire peut faire verbaliser.",
+  "astuce": "",
+  "voir": [
+   "eau-vider-grises",
+   "eau-grises-etranger",
+   "p_vannegrises",
+   "wc-vider-cassette",
+   "eau-savon-nature"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36492/0?idFicheParent=F31963",
+    "titre": "Abandon de déchets : les amendes (Service-Public)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://questions.assemblee-nationale.fr/q12/12-24382QE.htm",
+    "titre": "Réponse du ministre sur les vidanges sauvages (Assemblée nationale)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/26437-les-mauvais-comportements-peuvent-couter-cher/",
+    "titre": "Les mauvais comportements peuvent coûter cher",
+    "langue": "fr"
+   },
+   {
+    "url": "https://lareole.fr/shared-files/7358",
+    "titre": "Article R634-2 du Code pénal, document d'une mairie",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-grises-etranger",
+  "theme": "eau",
+  "type": "admin",
+  "titre": "Vider ses eaux grises à l'étranger : est-ce permis ?",
+  "mots": [
+   "eaux grises Espagne",
+   "eaux grises Portugal",
+   "eaux grises Maroc",
+   "Grauwasser ablassen",
+   "amende vidange Espagne",
+   "vidange Allemagne",
+   "vidange Pays-Bas",
+   "S-128",
+   "aguas grises multa",
+   "afvalwater lozen"
+  ],
+  "reponse": "Nulle part en Europe vous ne pouvez vider dans la nature ou dans la rue. Cherchez les stations de vidange : en Espagne, le panneau S-128 montre un point de vidange, mais ne donne pas le droit d'y dormir.",
+  "verifier": [
+   {
+    "quoi": "Que dit le panneau ?",
+    "comment": "Cherchez un camping-car au-dessus d'une grille.",
+    "si": "Vidange permise. Un panneau de stationnement seul ne suffit pas."
+   },
+   {
+    "quoi": "Une borne est-elle proche ?",
+    "comment": "Consultez une application avant de quitter une ville.",
+    "si": "Au Maroc, il y en a très peu, surtout au sud : videz avant d'y partir et dans les campings équipés."
+   }
+  ],
+  "etapes": [
+   "Notez les bornes de votre route avant de partir.",
+   "Videz chaque fois que c'est possible, même à moitié plein.",
+   "Prenez l'accord du camping avant de vider."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Espagne : l'amende peut dépasser 1 000 €"
+  ],
+  "attention": "Les règles locales changent : lisez le panneau et les pages du pays avant de partir.",
+  "astuce": "",
+  "voir": [
+   "eau-grises-loi",
+   "eau-vider-grises",
+   "wc-vider-etranger",
+   "eau-trouver-etranger"
+  ],
+  "sources": [
+   {
+    "url": "https://www.motorpasion.com/furgonetas-y-caravanas/oficial-dgt-estrena-senal-s-128-para-campers-ignorarla-puede-suponer-multas-1-000-euros",
+    "titre": "Le panneau S-128 et les amendes en Espagne",
+    "langue": "es"
+   },
+   {
+    "url": "https://www.promobil.de/camping-regeln-wohnmobil-wohnwagen-verkehr-uebernachten-gesetze/",
+    "titre": "Règles du camping en Europe (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://hausjournal.net/grauwasser-entsorgen",
+    "titre": "Éliminer les eaux grises en Allemagne",
+    "langue": "de"
+   },
+   {
+    "url": "https://camper.help/camping-in-marokko/",
+    "titre": "Camping au Maroc : eau et vidange",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "eau-odeur-grises",
+  "theme": "eau",
+  "type": "panne",
+  "titre": "Ça sent l'égout par l'évier ou la douche, surtout en roulant",
+  "mots": [
+   "odeur égout camping-car",
+   "mauvaise odeur évier",
+   "odeur eaux grises",
+   "siphon vide",
+   "ça sent mauvais en roulant",
+   "odeur douche",
+   "remontée d'odeurs",
+   "Grauwasser stinkt",
+   "pepsi smell"
+  ],
+  "reponse": "Mettez les bouchons sur l'évier et la douche avant de rouler : les petits siphons se vident dans les virages. Ensuite, videz et nettoyez le réservoir d'eaux grises avec un produit prévu pour cela.",
+  "verifier": [
+   {
+    "quoi": "L'odeur vient-elle d'un trou précis ?",
+    "comment": "Bouchez l'évier, le lavabo et la douche. Ouvrez-les un par un.",
+    "si": "Une seule sortie sent : son siphon est vide, sale ou mal serré."
+   },
+   {
+    "quoi": "Le siphon est-il vide ?",
+    "comment": "Versez un verre d'eau dans chaque sortie.",
+    "si": "L'odeur part en quelques minutes : c'était le siphon sec."
+   },
+   {
+    "quoi": "Le réservoir est-il sale ?",
+    "comment": "Sentez à la vanne pendant la vidange.",
+    "si": "Odeur forte même après : il y a un dépôt gras à décoller."
+   },
+   {
+    "quoi": "Y a-t-il des restes de cuisine ?",
+    "comment": "Rappelez-vous l'eau des pâtes, le lait, la graisse.",
+    "si": "C'est ce qui nourrit l'odeur : voir la fiche liée."
+   }
+  ],
+  "etapes": [
+   "Un verre d'eau dans chaque siphon à l'arrivée.",
+   "Des bouchons avant chaque départ.",
+   "Une dose de produit pour eaux grises après chaque vidange en été.",
+   "Un nettoyage du réservoir deux à trois fois par an."
+  ],
+  "solutions": [
+   {
+    "nom": "Bouchons d'évier et de douche",
+    "pour": "Odeur en roulant",
+    "plus": "Quelques euros, immédiat",
+    "moins": "À ne pas oublier",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Produit pour réservoir d'eaux grises",
+    "pour": "Odeur à l'arrêt",
+    "plus": "Une dose agit jusqu'à 7 jours",
+    "moins": "À remettre après chaque vidange",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Nettoyant pour réservoir d'eaux usées",
+    "pour": "Dépôt gras",
+    "plus": "Décolle le fond",
+    "moins": "Une demi-journée de pose en roulant",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Clapet anti-odeur sur le tuyau",
+    "pour": "Siphon qui se vide toujours",
+    "plus": "Ne sèche pas",
+    "moins": "À mettre au bon diamètre (19 ou 25 mm)",
+    "budget": "environ 11 à 14 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Fermez la vanne entre deux vidanges : ouverte, elle laisse remonter l'odeur et couler sur la route.",
+  "astuce": "",
+  "voir": [
+   "c_tank_odeur",
+   "p_odeurdouche",
+   "p_refluxdouche",
+   "eau-pates-graisse",
+   "p_bouchon"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/28965-comment-lutter-contre-les-mauvaises-odeurs-dans-le-camping-car/",
+    "titre": "Lutter contre les mauvaises odeurs",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/bonde-d-evacuation-camping-car-fourgon-amenage/6448-7137-chantal-raccord-anti-odeur-eaux-usees.html",
+    "titre": "Raccord anti-odeur pour eaux usées",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/27514-entretien-de-votre-camping-car-les-incontournables-produits-thetford/",
+    "titre": "Produits pour réservoirs d'eaux usées",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/25852-thetford-duo-tank-cleaner-concentrated-pour-nettoyer-les-reserves-deaux-sales-de-camping-cars/",
+    "titre": "Nettoyant pour réservoirs d'eaux sales et cassette",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/nudelwasser-im-wohnmobil-abfluss-fatale-folgen-fuer-ihren-abwassertank/",
+    "titre": "L'eau des pâtes dans l'évier du camping-car (promobil)",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-pates-graisse",
+  "theme": "eau",
+  "type": "vie",
+  "titre": "Eau des pâtes, graisse, lait, marc de café : que puis-je jeter dans l'évier ?",
+  "mots": [
+   "eau des pâtes évier",
+   "graisse évier camping-car",
+   "jeter huile de cuisson",
+   "marc de café évier",
+   "réservoir eaux grises gras",
+   "Nudelwasser",
+   "évier bouché graisse",
+   "restes de soupe"
+  ],
+  "reponse": "Rien de tout cela ne doit aller dans l'évier. L'eau des pâtes contient de l'amidon qui colle aux parois et sent mauvais ; la graisse durcit dans les tuyaux et bloque la jauge.",
+  "verifier": [
+   {
+    "quoi": "L'évier s'écoule-t-il lentement ?",
+    "comment": "Versez un litre d'eau et comptez.",
+    "si": "Lent : la graisse a déjà commencé à boucher le tuyau. Utilisez un produit pour canalisations de camping-car, puis rincez."
+   }
+  ],
+  "etapes": [
+   "Laissez refroidir l'eau des pâtes et gardez-la dans un bidon à large goulot.",
+   "Videz ce bidon dans la bouche des eaux usées de la borne ou dans des toilettes.",
+   "Essuyez les plats gras avec du papier, puis poubelle.",
+   "Versez l'huile froide dans une bouteille et déposez-la en déchetterie.",
+   "Marc de café et thé : poubelle, jamais l'évier."
+  ],
+  "solutions": [
+   {
+    "nom": "Cuisson des pâtes avec peu d'eau, toute absorbée",
+    "pour": "Tous",
+    "plus": "Plus rien à jeter, moins d'eau dépensée",
+    "moins": "Il faut remuer",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Crépine fine dans l'évier",
+    "pour": "Tous",
+    "plus": "Arrête les restes",
+    "moins": "À vider chaque jour",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Nettoyant pour réservoir d'eaux usées",
+    "pour": "Deux à trois fois par an",
+    "plus": "Décolle le gras",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne versez jamais d'eau bouillante dans l'évier : les tuyaux et siphons sont en plastique et peuvent se déformer.",
+  "astuce": "",
+  "voir": [
+   "eau-odeur-grises",
+   "p_bouchon",
+   "evier",
+   "p_jaugegrises",
+   "eau-vaisselle"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/nudelwasser-im-wohnmobil-abfluss-fatale-folgen-fuer-ihren-abwassertank/",
+    "titre": "L'eau des pâtes dans l'évier du camping-car (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/27514-entretien-de-votre-camping-car-les-incontournables-produits-thetford/",
+    "titre": "Produits pour réservoirs d'eaux usées",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/25852-thetford-duo-tank-cleaner-concentrated-pour-nettoyer-les-reserves-deaux-sales-de-camping-cars/",
+    "titre": "Nettoyant pour réservoirs d'eaux sales et cassette",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "eau-pompe-bruyante",
+  "theme": "eau",
+  "type": "panne",
+  "titre": "Ma pompe à eau fait un bruit de marteau et réveille tout le monde",
+  "mots": [
+   "pompe bruyante",
+   "pompe à eau vibre",
+   "bruit pompe la nuit",
+   "la pompe claque",
+   "pompe se met en marche toute seule",
+   "pompa rumorosa",
+   "noisy water pump",
+   "pompe qui saccade",
+   "pompe hoquette"
+  ],
+  "reponse": "Fermez bien tous les robinets et coupez la pompe la nuit : c'est gratuit. Si elle claque quand l'eau coule, un petit réservoir tampon (vase d'expansion) et des pieds souples règlent presque toujours le bruit.",
+  "verifier": [
+   {
+    "quoi": "Tourne-t-elle robinets fermés ?",
+    "comment": "Écoutez dix minutes sans toucher à l'eau.",
+    "si": "Elle se relance : une petite fuite fait baisser la pression. Cherchez-la d'abord."
+   },
+   {
+    "quoi": "Claque-t-elle seulement à petit débit ?",
+    "comment": "Ouvrez le robinet à fond.",
+    "si": "Le bruit devient régulier : c'est le contact de pression qui s'ouvre et se ferme. Le vase d'expansion est la bonne solution."
+   },
+   {
+    "quoi": "Le bruit vient-il des tuyaux ?",
+    "comment": "Posez la main sur la pompe puis sur les tuyaux pendant qu'elle marche.",
+    "si": "Un tuyau tape contre une cloison : calez-le avec un collier et une mousse."
+   },
+   {
+    "quoi": "Y a-t-il de l'air ?",
+    "comment": "Regardez le jet.",
+    "si": "Jet haché : réservoir trop bas, filtre mal serré ou raccord qui prend l'air."
+   }
+  ],
+  "etapes": [
+   "Remplissez le réservoir et chassez l'air à chaque robinet.",
+   "Nettoyez le filtre de la pompe et resserrez son bol.",
+   "Écartez les tuyaux des parois.",
+   "Vérifiez les pieds en caoutchouc de la pompe.",
+   "Ajoutez un vase d'expansion si elle claque toujours."
+  ],
+  "solutions": [
+   {
+    "nom": "Interrupteur de pompe coupé la nuit",
+    "pour": "Tous",
+    "plus": "Gratuit, protège aussi des fuites",
+    "moins": "Pas de chasse d'eau la nuit",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Colliers et supports souples",
+    "pour": "Tuyaux qui tapent",
+    "plus": "Pas cher",
+    "moins": "Accès parfois difficile",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Vase d'expansion",
+    "pour": "Pompe à membrane qui claque",
+    "plus": "Moins de démarrages, jet régulier",
+    "moins": "Inutile avec une pompe immergée",
+    "budget": "environ 20 à 32 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Pompe plus silencieuse",
+    "pour": "Pompe âgée",
+    "plus": "Nettement moins de bruit",
+    "moins": "Achat plus élevé",
+    "budget": "environ 90 à 130 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Une pompe saine s'arrête en moins de 15 secondes après la fermeture du robinet"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "h_pompe",
+   "p_fuite",
+   "eau-vase-expansion",
+   "eau-choisir-pompe"
+  ],
+  "sources": [
+   {
+    "url": "https://www.mon-camping-car.com/categorie-vase-d-expansion-1.html",
+    "titre": "Vase d'expansion : guide et prix",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-pompes-a-eau-1.html",
+    "titre": "Pompes à eau : guide et prix",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/articles/Entretenir-la-pompe-a-eau-18.html",
+    "titre": "Entretenir la pompe à eau",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/tauch-oder-druckpumpe-in-wohnmobil-und-wohnwagen/",
+    "titre": "Pompe immergée ou pompe sous pression ? (promobil)",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-vase-expansion",
+  "theme": "eau",
+  "type": "projet",
+  "titre": "À quoi sert un vase d'expansion et comment le régler ?",
+  "mots": [
+   "vase d'expansion camping-car",
+   "accumulateur d'eau",
+   "petite boule pompe",
+   "ballon tampon pompe",
+   "pression vase expansion",
+   "pompe marche par à-coups",
+   "accumulator tank"
+  ],
+  "reponse": "C'est une petite boule remplie d'air qui garde un peu d'eau sous pression. La pompe démarre moins souvent, fait moins de bruit et le jet devient régulier. Il ne sert à rien avec une pompe immergée.",
+  "verifier": [
+   {
+    "quoi": "Quelle pompe avez-vous ?",
+    "comment": "Pompe visible hors du réservoir avec quatre pieds : membrane. Pompe plongée dans l'eau au bout d'un fil : immergée.",
+    "si": "Immergée : n'achetez pas de vase."
+   },
+   {
+    "quoi": "Quelle est sa pression d'air ?",
+    "comment": "Regardez la valve sous le capuchon et mesurez avec un manomètre de vélo, circuit d'eau vide.",
+    "si": "Livré vers 0,9 bar : à régler environ 0,2 bar sous la pression à laquelle votre pompe démarre."
+   },
+   {
+    "quoi": "Est-il percé ?",
+    "comment": "Appuyez une seconde sur la valve.",
+    "si": "De l'eau sort : la membrane est morte, remplacez le vase."
+   }
+  ],
+  "etapes": [
+   "Coupez la pompe et ouvrez un robinet pour vider la pression.",
+   "Montez le vase juste après la pompe, côté robinets.",
+   "Réglez l'air avec une pompe à vélo.",
+   "Remettez la pompe et contrôlez chaque raccord avec un papier sec."
+  ],
+  "solutions": [
+   {
+    "nom": "Vase d'expansion de camping-car",
+    "pour": "Pompe à membrane bruyante",
+    "plus": "Petit, pas cher",
+    "moins": "Un raccord de plus à surveiller",
+    "budget": "environ 20 à 32 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Pompe à vitesse variable",
+    "pour": "Remplacement complet",
+    "plus": "Se passe de vase",
+    "moins": "Plus chère",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Réglage : environ 0,2 bar sous la pression de démarrage"
+  ],
+  "attention": "Videz-le aussi pour l'hiver : il garde de l'eau.",
+  "astuce": "",
+  "voir": [
+   "eau-pompe-bruyante",
+   "eau-choisir-pompe",
+   "eau-remplacer-pompe",
+   "eau-hivernage-circuit"
+  ],
+  "sources": [
+   {
+    "url": "https://www.mon-camping-car.com/categorie-vase-d-expansion-1.html",
+    "titre": "Vase d'expansion : guide et prix",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-pompes-a-eau-1.html",
+    "titre": "Pompes à eau : guide et prix",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-choisir-pompe",
+  "theme": "eau",
+  "type": "projet",
+  "titre": "Quelle pompe à eau choisir : immergée ou à membrane, et quel débit ?",
+  "mots": [
+   "choisir pompe à eau",
+   "pompe immergée ou pompe à membrane",
+   "pompe shurflo équivalent",
+   "pompe pression camping-car",
+   "quel débit pompe",
+   "pompe 12v eau",
+   "pompe pour van",
+   "pompe automatique"
+  ],
+  "reponse": "Reprenez le même type que l'ancienne : les robinets sont faits pour l'une ou pour l'autre. L'immergée est simple, silencieuse et bon marché ; la pompe à membrane donne plus de pression, pour une vraie douche ou plusieurs robinets.",
+  "verifier": [
+   {
+    "quoi": "Avez-vous un petit fil électrique qui va au robinet ?",
+    "comment": "Regardez sous l'évier.",
+    "si": "Oui : pompe immergée commandée par le robinet. Non : pompe à membrane qui s'arrête toute seule."
+   },
+   {
+    "quoi": "Quelle pression supporte votre circuit ?",
+    "comment": "Lisez la notice du chauffe-eau et des robinets.",
+    "si": "Ne dépassez pas cette valeur : au-delà d'environ 2,8 bars, les raccords souffrent."
+   },
+   {
+    "quoi": "Combien de robinets à la fois ?",
+    "comment": "Pensez à la douche pendant la vaisselle.",
+    "si": "Un seul : 7 à 10 litres par minute suffisent. Deux : 13 litres."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Pompe immergée",
+    "pour": "Van, évier seul, petit budget",
+    "plus": "Silencieuse, facile à changer",
+    "moins": "S'abîme si elle tourne à sec, moins de pression",
+    "budget": "environ 11 à 60 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Pompe à membrane de 7 à 10 l par minute",
+    "pour": "Un ou deux robinets et une douche",
+    "plus": "Automatique, aspire toute seule l'eau",
+    "moins": "Plus bruyante, filtre obligatoire devant",
+    "budget": "environ 90 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Pompe à membrane de 13 l par minute",
+    "pour": "Grand véhicule, plusieurs points d'eau",
+    "plus": "Bonne douche",
+    "moins": "Consomme plus d'eau et de courant",
+    "budget": "environ 130 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Immergée : 0,5 à 1,5 bar. Membrane : 1,5 à 3 bars, 3 à 6 A"
+  ],
+  "attention": "Une pompe plus puissante ne corrige pas un filtre bouché ni un tuyau pincé : contrôlez-les avant d'acheter.",
+  "astuce": "",
+  "voir": [
+   "h_pompe",
+   "nowater",
+   "eau-remplacer-pompe",
+   "eau-pompe-bruyante",
+   "eau-vase-expansion"
+  ],
+  "sources": [
+   {
+    "url": "https://www.mon-camping-car.com/categorie-pompes-a-eau-1.html",
+    "titre": "Pompes à eau : guide et prix",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/tauch-oder-druckpumpe-in-wohnmobil-und-wohnwagen/",
+    "titre": "Pompe immergée ou pompe sous pression ? (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/pompe-immergee-camping-car-et-van/547-comet-pompe-immergee-elegant.html",
+    "titre": "Pompe immergée 10 l/min",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/eau-van-reservoir-pompe-filtration/",
+    "titre": "Eau en van : réservoir, pompe, filtration",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-remplacer-pompe",
+  "theme": "eau",
+  "type": "savoir-faire",
+  "titre": "Puis-je changer ma pompe à eau moi-même ?",
+  "mots": [
+   "changer pompe à eau",
+   "remplacer pompe",
+   "pompe morte",
+   "monter une pompe à eau",
+   "brancher pompe 12v",
+   "pompe de rechange",
+   "dépanner pompe eau en voyage"
+  ],
+  "reponse": "Oui, si la pompe est accessible : deux fils, deux tuyaux et quatre vis. Coupez le 12 V, videz l'eau, prenez une photo du branchement et remontez la nouvelle dans le même sens.",
+  "verifier": [
+   {
+    "quoi": "Est-elle vraiment morte ?",
+    "comment": "Écoutez-la en ouvrant un robinet, puis contrôlez le fusible.",
+    "si": "Elle tourne sans donner d'eau : réservoir vide, filtre bouché ou air. Elle ne fait aucun bruit : fusible, interrupteur ou courant."
+   },
+   {
+    "quoi": "Reçoit-elle du courant ?",
+    "comment": "Multimètre sur 20 V continu, une pointe sur chaque fil de la pompe, robinet ouvert.",
+    "si": "Environ 12 V et elle ne tourne pas : la pompe est morte. 0 V : cherchez avant elle, n'achetez rien."
+   },
+   {
+    "quoi": "Quel modèle ?",
+    "comment": "Lisez l'étiquette : volts, litres par minute, pression en bars.",
+    "si": "Reprenez les mêmes valeurs."
+   }
+  ],
+  "etapes": [
+   "Coupez l'interrupteur de la pompe et retirez son fusible.",
+   "Videz le réservoir et ouvrez les robinets pour faire tomber la pression.",
+   "Photographiez les fils et les tuyaux, notez le sens de la flèche.",
+   "Mettez des éponges, débranchez les tuyaux, puis les fils.",
+   "Retirez les vis et montez la neuve.",
+   "Nettoyez ou changez le filtre placé devant.",
+   "Rebranchez, remplissez, chassez l'air et contrôlez les raccords au papier sec."
+  ],
+  "solutions": [
+   {
+    "nom": "Remplacement par vous-même",
+    "pour": "Pompe accessible",
+    "plus": "Une heure environ",
+    "moins": "Il faut un peu de place pour les mains",
+    "budget": "prix de la pompe : 11 à 130 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Remplacement en atelier",
+    "pour": "Pompe coincée ou circuit modifié",
+    "plus": "Contrôle des fuites compris",
+    "moins": "Main-d'œuvre",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Nettoyage du filtre : au moins une fois par an"
+  ],
+  "attention": "N'appuyez pas la nouvelle pompe à sec pour l'essayer : c'est une des premières causes de panne.",
+  "astuce": "Voyage lointain : une petite pompe immergée dans le coffre dépanne n'importe qui avec un jerrican.",
+  "voir": [
+   "h_pompe",
+   "nowater",
+   "eau-choisir-pompe",
+   "p_fuite"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/articles/Entretenir-la-pompe-a-eau-18.html",
+    "titre": "Entretenir la pompe à eau",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/so-bleibt-die-tauchpumpe-im-wohnmobil-fit/",
+    "titre": "Protéger la pompe immergée (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-pompes-a-eau-1.html",
+    "titre": "Pompes à eau : guide et prix",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eau-jauges",
+  "theme": "eau",
+  "type": "panne",
+  "titre": "Mes jauges d'eau disent n'importe quoi : que faire ?",
+  "mots": [
+   "jauge eau fausse",
+   "jauge toujours pleine",
+   "jauge bloquée",
+   "sonde réservoir",
+   "niveau eau grises faux",
+   "jauge bluetooth",
+   "savoir combien il reste d'eau",
+   "capteur réservoir",
+   "Füllstand falsch"
+  ],
+  "reponse": "Le plus souvent, les petites tiges de la sonde sont sales. Videz et nettoyez le réservoir avant d'acheter quoi que ce soit ; si la jauge ment toujours, un capteur sans fil se pose sans refaire le câblage.",
+  "verifier": [
+   {
+    "quoi": "Ment-elle vide ou pleine ?",
+    "comment": "Regardez-la juste après une vidange complète, puis juste après un plein.",
+    "si": "Reste pleine après vidange : tiges sales ou graisse. Reste vide après plein : fil débranché ou sonde cassée."
+   },
+   {
+    "quoi": "Toutes les jauges sont-elles fausses ?",
+    "comment": "Comparez eau propre, eaux grises et batterie.",
+    "si": "Toutes fausses : c'est le panneau de commande, pas les sondes."
+   },
+   {
+    "quoi": "Quel est le vrai niveau ?",
+    "comment": "Ouvrez la trappe et regardez avec une lampe.",
+    "si": "Vous saurez de combien elle se trompe."
+   }
+  ],
+  "etapes": [
+   "Videz le réservoir concerné.",
+   "Faites agir le nettoyant prévu pour ce réservoir, eau propre ou eaux usées.",
+   "Rincez deux fois.",
+   "Regardez de nouveau la jauge à vide puis à plein."
+  ],
+  "solutions": [
+   {
+    "nom": "Nettoyant pour réservoir",
+    "pour": "Tiges sales",
+    "plus": "Règle la plupart des cas",
+    "moins": "À refaire deux à trois fois par an côté eaux grises",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Sonde de rechange",
+    "pour": "Tiges rongées ou cassées",
+    "plus": "Garde l'affichage d'origine",
+    "moins": "Demande une trappe",
+    "budget": "environ 33 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Capteur sans fil posé sur le réservoir",
+    "pour": "Jauge d'origine trop imprécise",
+    "plus": "Niveau au pourcentage sur le téléphone",
+    "moins": "Pile à changer, certains demandent un trou de 32 mm",
+    "budget": "environ 91 à 119 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Beaucoup de jauges d'origine ne donnent que quatre niveaux"
+  ],
+  "attention": "Si l'on perce un réservoir, il faut retirer tous les copeaux : ils bouchent la pompe.",
+  "astuce": "",
+  "voir": [
+   "c_tank_niveau",
+   "p_jaugegrises",
+   "x_noires_jauge",
+   "eau-pates-graisse"
+  ],
+  "sources": [
+   {
+    "url": "https://www.fritz-berger.de/artikel/mopeka-pro-200-sonar-bluetooth-wasser-fuellstandanzeige-493805?varid=493088",
+    "titre": "Capteur de niveau d'eau par ultrasons",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.fritz-berger.de/artikel/e-trailer-e-waterlevel-wassertanksensor-xl-mit-bluetooth-387830",
+    "titre": "Capteur de niveau d'eau à suspendre",
+    "langue": "de"
+   },
+   {
+    "url": "https://mon-camping-car.com/jauge-de-niveau-verticale-inox-316-240-33-ohms-45-cm-bride-s5-osculati.html",
+    "titre": "Sonde de niveau verticale inox",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/27514-entretien-de-votre-camping-car-les-incontournables-produits-thetford/",
+    "titre": "Produits pour réservoirs d'eaux usées",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
  }
 ]

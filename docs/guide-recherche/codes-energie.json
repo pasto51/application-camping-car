@@ -4816,7 +4816,7 @@
  {
   "brand": "Renogy",
   "appliance": "Régulateur solaire MPPT Rover (code sur l’écran, voyant de panne allumé)",
-  "models": "Rover Li 20 A, 30 A, 40 A",
+  "models": "Rover 20 A, 30 A, 40 A",
   "kind": "energie",
   "eq": [
    "mppt"
@@ -4828,22 +4828,22 @@
    "Error 1",
    "Erreur 1"
   ],
-  "meaning": "La batterie est trop déchargée : la sortie est coupée pour la protéger.",
+  "meaning": "La batterie est trop déchargée.",
   "steps": [
    "Éteignez ou débranchez les appareils 12 V.",
-   "Rechargez tout de suite : borne, route ou soleil.",
-   "Mesurez la batterie : sous 11 V, elle a souffert."
+   "Rechargez tout de suite : soleil, borne ou route.",
+   "Mesurez la batterie pour confirmer. Si elle est bonne, un câble ou un fusible est sans doute coupé entre elle et le régulateur."
   ],
   "workshop": "L’atelier teste la batterie si elle ne remonte pas.",
   "safety": "",
   "product": "Chargeur de batterie adapté à votre type de batterie",
   "rdv": "energie",
-  "source": "https://au.renogy.com/cdn/shop/files/RNG-CTRL-RVR20_30_40_Rover_Li_Series__UM_B3.pdf#page=65"
+  "source": "https://images.thdstatic.com/catalog/pdfImages/e0/e0084246-7efb-4f31-8f91-25a8ad4867d3.pdf#page=22"
  },
  {
   "brand": "Renogy",
-  "appliance": "Régulateur solaire MPPT Rover 2 (code sur l’écran ou dans l’application)",
-  "models": "Rover 2 20 A, 30 A, 40 A, 50 A",
+  "appliance": "Régulateur solaire MPPT Rover Elite (code sur l’écran)",
+  "models": "Rover Elite 20 A, 40 A",
   "kind": "energie",
   "eq": [
    "mppt"
@@ -4855,22 +4855,49 @@
    "Error 1",
    "Erreur 1"
   ],
-  "meaning": "La batterie est trop déchargée : la sortie est coupée pour la protéger.",
+  "meaning": "La batterie est trop déchargée.",
   "steps": [
    "Éteignez ou débranchez les appareils 12 V.",
-   "Rechargez tout de suite : borne, route ou soleil.",
-   "Mesurez la batterie : sous 11 V, elle a souffert."
+   "Rechargez tout de suite : soleil, borne ou route.",
+   "Mesurez la batterie pour confirmer. Si elle est bonne, un câble ou un fusible est sans doute coupé entre elle et le régulateur."
   ],
   "workshop": "L’atelier teste la batterie si elle ne remonte pas.",
   "safety": "",
   "product": "Chargeur de batterie adapté à votre type de batterie",
   "rdv": "energie",
-  "source": "https://www.renogy.com/cdn/shop/files/RCC-M10020-C2_30_40_50_Rover_2_EN__UM_A1.pdf#page=41"
+  "source": "https://pdf.lowes.com/productdocuments/3fc79a77-886e-40b5-94fe-4a781d08057a/49811196.pdf#page=23"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Régulateur solaire PWM Wanderer (code sur l’écran)",
+  "models": "Wanderer 10 A avec écran",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "E01",
+  "aliases": [
+   "E1",
+   "E 1",
+   "Error 1",
+   "Erreur 1"
+  ],
+  "meaning": "La batterie est trop déchargée.",
+  "steps": [
+   "Éteignez ou débranchez les appareils 12 V.",
+   "Rechargez tout de suite : soleil, borne ou route.",
+   "Mesurez la batterie pour confirmer. Si elle est bonne, un câble ou un fusible est sans doute coupé entre elle et le régulateur."
+  ],
+  "workshop": "L’atelier teste la batterie si elle ne remonte pas.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://images.thdstatic.com/catalog/pdfImages/aa/aa6d7c55-9292-44d5-8d0d-2673812016d2.pdf#page=23"
  },
  {
   "brand": "Renogy",
   "appliance": "Régulateur solaire MPPT Rover (code sur l’écran, voyant de panne allumé)",
-  "models": "Rover Li 20 A, 30 A, 40 A",
+  "models": "Rover 20 A, 30 A, 40 A",
   "kind": "energie",
   "eq": [
    "mppt"
@@ -4882,22 +4909,22 @@
    "Error 2",
    "Erreur 2"
   ],
-  "meaning": "La tension de la batterie est trop haute (plus de 16 V en 12 V).",
+  "meaning": "La tension de la batterie est trop haute (proche de 16 V).",
   "steps": [
    "Arrêtez les autres chargeurs (borne, moteur).",
-   "Vérifiez que le type de batterie et la tension (12 V) sont bien réglés sur le régulateur.",
-   "Laissez la tension redescendre, puis mesurez la batterie."
+   "Mesurez la batterie pour confirmer.",
+   "Vérifiez que le type de batterie réglé est le bon."
   ],
-  "workshop": "Si la tension reste haute, l’atelier contrôle la batterie et le régulateur.",
+  "workshop": "L’atelier cherche le chargeur qui monte trop haut.",
   "safety": "",
   "product": "Contrôleur de batterie (testeur de tension 12 V)",
   "rdv": "energie",
-  "source": "https://au.renogy.com/cdn/shop/files/RNG-CTRL-RVR20_30_40_Rover_Li_Series__UM_B3.pdf#page=65"
+  "source": "https://images.thdstatic.com/catalog/pdfImages/e0/e0084246-7efb-4f31-8f91-25a8ad4867d3.pdf#page=22"
  },
  {
   "brand": "Renogy",
-  "appliance": "Régulateur solaire MPPT Rover 2 (code sur l’écran ou dans l’application)",
-  "models": "Rover 2 20 A, 30 A, 40 A, 50 A",
+  "appliance": "Régulateur solaire MPPT Rover Elite (code sur l’écran)",
+  "models": "Rover Elite 20 A, 40 A",
   "kind": "energie",
   "eq": [
    "mppt"
@@ -4909,22 +4936,74 @@
    "Error 2",
    "Erreur 2"
   ],
-  "meaning": "La tension de la batterie est trop haute (plus de 16 V en 12 V).",
+  "meaning": "La tension de la batterie est trop haute (proche de 16 V).",
   "steps": [
    "Arrêtez les autres chargeurs (borne, moteur).",
-   "Vérifiez que le type de batterie et la tension (12 V) sont bien réglés sur le régulateur.",
-   "Laissez la tension redescendre, puis mesurez la batterie."
+   "Mesurez la batterie pour confirmer.",
+   "Vérifiez que le type de batterie réglé est le bon."
   ],
-  "workshop": "Si la tension reste haute, l’atelier contrôle la batterie et le régulateur.",
+  "workshop": "L’atelier cherche le chargeur qui monte trop haut.",
   "safety": "",
   "product": "Contrôleur de batterie (testeur de tension 12 V)",
   "rdv": "energie",
-  "source": "https://www.renogy.com/cdn/shop/files/RCC-M10020-C2_30_40_50_Rover_2_EN__UM_A1.pdf#page=41"
+  "source": "https://pdf.lowes.com/productdocuments/3fc79a77-886e-40b5-94fe-4a781d08057a/49811196.pdf#page=23"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Régulateur solaire PWM Wanderer (code sur l’écran)",
+  "models": "Wanderer 10 A avec écran",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "E02",
+  "aliases": [
+   "E2",
+   "E 2",
+   "Error 2",
+   "Erreur 2"
+  ],
+  "meaning": "La tension de la batterie est trop haute (proche de 16 V).",
+  "steps": [
+   "Arrêtez les autres chargeurs (borne, moteur).",
+   "Mesurez la batterie pour confirmer.",
+   "Vérifiez que le type de batterie réglé est le bon."
+  ],
+  "workshop": "L’atelier cherche le chargeur qui monte trop haut.",
+  "safety": "",
+  "product": "Contrôleur de batterie (testeur de tension 12 V)",
+  "rdv": "energie",
+  "source": "https://images.thdstatic.com/catalog/pdfImages/aa/aa6d7c55-9292-44d5-8d0d-2673812016d2.pdf#page=23"
  },
  {
   "brand": "Renogy",
   "appliance": "Régulateur solaire MPPT Rover (code sur l’écran, voyant de panne allumé)",
-  "models": "Rover Li 20 A, 30 A, 40 A",
+  "models": "Rover 20 A, 30 A, 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "E3",
+  "aliases": [
+   "E03",
+   "E 3",
+   "Error 3",
+   "Erreur 3"
+  ],
+  "meaning": "La batterie est basse.",
+  "steps": [
+   "Éteignez les appareils et rechargez."
+  ],
+  "workshop": "L’atelier teste la batterie si elle ne remonte pas.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://images.thdstatic.com/catalog/pdfImages/e0/e0084246-7efb-4f31-8f91-25a8ad4867d3.pdf#page=22"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Régulateur solaire MPPT Rover (code sur l’écran, voyant de panne allumé)",
+  "models": "Rover 20 A, 30 A, 40 A",
   "kind": "energie",
   "eq": [
    "mppt"
@@ -4938,20 +5017,20 @@
   ],
   "meaning": "Court-circuit sur la sortie « appareils » du régulateur.",
   "steps": [
-   "Éteignez l’appareil branché sur cette sortie.",
-   "Regardez si son câble ou l’appareil est abîmé.",
-   "Coupez le coupe-batterie une minute, panneau couvert, pour redémarrer le régulateur."
+   "Débranchez les appareils de cette sortie.",
+   "Regardez si un câble ou un appareil est abîmé.",
+   "Redémarrez le régulateur, puis rebranchez les appareils un par un."
   ],
-  "workshop": "Si le code revient, l’atelier contrôle le câble et l’appareil.",
+  "workshop": "Si le code revient sans rien de branché, le régulateur est à contrôler à l’atelier.",
   "safety": "",
   "product": "Assortiment de fusibles de rechange pour camping-car",
   "rdv": "energie",
-  "source": "https://au.renogy.com/cdn/shop/files/RNG-CTRL-RVR20_30_40_Rover_Li_Series__UM_B3.pdf#page=65"
+  "source": "https://images.thdstatic.com/catalog/pdfImages/e0/e0084246-7efb-4f31-8f91-25a8ad4867d3.pdf#page=22"
  },
  {
   "brand": "Renogy",
-  "appliance": "Régulateur solaire MPPT Rover 2 (code sur l’écran ou dans l’application)",
-  "models": "Rover 2 20 A, 30 A, 40 A, 50 A",
+  "appliance": "Régulateur solaire PWM Wanderer (code sur l’écran)",
+  "models": "Wanderer 10 A avec écran",
   "kind": "energie",
   "eq": [
    "mppt"
@@ -4965,20 +5044,20 @@
   ],
   "meaning": "Court-circuit sur la sortie « appareils » du régulateur.",
   "steps": [
-   "Éteignez l’appareil branché sur cette sortie.",
-   "Regardez si son câble ou l’appareil est abîmé.",
-   "Coupez le coupe-batterie une minute, panneau couvert, pour redémarrer le régulateur."
+   "Débranchez les appareils de cette sortie.",
+   "Regardez si un câble ou un appareil est abîmé.",
+   "Redémarrez le régulateur, puis rebranchez les appareils un par un."
   ],
-  "workshop": "Si le code revient, l’atelier contrôle le câble et l’appareil.",
+  "workshop": "Si le code revient sans rien de branché, le régulateur est à contrôler à l’atelier.",
   "safety": "",
   "product": "Assortiment de fusibles de rechange pour camping-car",
   "rdv": "energie",
-  "source": "https://www.renogy.com/cdn/shop/files/RCC-M10020-C2_30_40_50_Rover_2_EN__UM_A1.pdf#page=41"
+  "source": "https://images.thdstatic.com/catalog/pdfImages/aa/aa6d7c55-9292-44d5-8d0d-2673812016d2.pdf#page=23"
  },
  {
   "brand": "Renogy",
   "appliance": "Régulateur solaire MPPT Rover (code sur l’écran, voyant de panne allumé)",
-  "models": "Rover Li 20 A, 30 A, 40 A",
+  "models": "Rover 20 A, 30 A, 40 A",
   "kind": "energie",
   "eq": [
    "mppt"
@@ -4990,21 +5069,22 @@
    "Error 5",
    "Erreur 5"
   ],
-  "meaning": "Trop d’appareils sur la sortie du régulateur (20 A au maximum).",
+  "meaning": "Trop d’appareils sur la sortie du régulateur.",
   "steps": [
    "Débranchez les appareils les plus gourmands.",
-   "Ne branchez jamais un convertisseur sur cette sortie."
+   "N’y branchez jamais un convertisseur ou un chargeur.",
+   "Redémarrez le régulateur."
   ],
   "workshop": "L’atelier branche les gros appareils directement sur la batterie, avec un fusible.",
   "safety": "",
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
-  "source": "https://au.renogy.com/cdn/shop/files/RNG-CTRL-RVR20_30_40_Rover_Li_Series__UM_B3.pdf#page=65"
+  "source": "https://images.thdstatic.com/catalog/pdfImages/e0/e0084246-7efb-4f31-8f91-25a8ad4867d3.pdf#page=22"
  },
  {
   "brand": "Renogy",
-  "appliance": "Régulateur solaire MPPT Rover 2 (code sur l’écran ou dans l’application)",
-  "models": "Rover 2 20 A, 30 A, 40 A, 50 A",
+  "appliance": "Régulateur solaire PWM Wanderer (code sur l’écran)",
+  "models": "Wanderer 10 A avec écran",
   "kind": "energie",
   "eq": [
    "mppt"
@@ -5016,21 +5096,22 @@
    "Error 5",
    "Erreur 5"
   ],
-  "meaning": "Trop d’appareils sur la sortie du régulateur (20 A au maximum).",
+  "meaning": "Trop d’appareils sur la sortie du régulateur.",
   "steps": [
    "Débranchez les appareils les plus gourmands.",
-   "Ne branchez jamais un convertisseur sur cette sortie."
+   "N’y branchez jamais un convertisseur ou un chargeur.",
+   "Redémarrez le régulateur."
   ],
   "workshop": "L’atelier branche les gros appareils directement sur la batterie, avec un fusible.",
   "safety": "",
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
-  "source": "https://www.renogy.com/cdn/shop/files/RCC-M10020-C2_30_40_50_Rover_2_EN__UM_A1.pdf#page=41"
+  "source": "https://images.thdstatic.com/catalog/pdfImages/aa/aa6d7c55-9292-44d5-8d0d-2673812016d2.pdf#page=24"
  },
  {
   "brand": "Renogy",
   "appliance": "Régulateur solaire MPPT Rover (code sur l’écran, voyant de panne allumé)",
-  "models": "Rover Li 20 A, 30 A, 40 A",
+  "models": "Rover 20 A, 30 A, 40 A",
   "kind": "energie",
   "eq": [
    "mppt"
@@ -5051,12 +5132,12 @@
   "safety": "",
   "product": "Grille d’aération pour coffre",
   "rdv": "energie",
-  "source": "https://au.renogy.com/cdn/shop/files/RNG-CTRL-RVR20_30_40_Rover_Li_Series__UM_B3.pdf#page=65"
+  "source": "https://images.thdstatic.com/catalog/pdfImages/e0/e0084246-7efb-4f31-8f91-25a8ad4867d3.pdf#page=22"
  },
  {
   "brand": "Renogy",
-  "appliance": "Régulateur solaire MPPT Rover 2 (code sur l’écran ou dans l’application)",
-  "models": "Rover 2 20 A, 30 A, 40 A, 50 A",
+  "appliance": "Régulateur solaire MPPT Rover Elite (code sur l’écran)",
+  "models": "Rover Elite 20 A, 40 A",
   "kind": "energie",
   "eq": [
    "mppt"
@@ -5077,62 +5158,64 @@
   "safety": "",
   "product": "Grille d’aération pour coffre",
   "rdv": "energie",
-  "source": "https://www.renogy.com/cdn/shop/files/RCC-M10020-C2_30_40_50_Rover_2_EN__UM_A1.pdf#page=41"
+  "source": "https://pdf.lowes.com/productdocuments/3fc79a77-886e-40b5-94fe-4a781d08057a/49811196.pdf#page=23"
  },
  {
   "brand": "Renogy",
-  "appliance": "Régulateur solaire MPPT Rover (code sur l’écran, voyant de panne allumé)",
-  "models": "Rover Li 20 A, 30 A, 40 A",
+  "appliance": "Régulateur solaire PWM Wanderer (code sur l’écran)",
+  "models": "Wanderer 10 A avec écran",
   "kind": "energie",
   "eq": [
    "mppt"
   ],
-  "code": "E10",
+  "code": "E06",
   "aliases": [
-   "E 10",
-   "Error 10",
-   "Erreur 10"
+   "E6",
+   "E 6",
+   "Error 6",
+   "Erreur 6"
   ],
-  "meaning": "La tension des panneaux est trop haute (plus de 100 V).",
+  "meaning": "Le régulateur est trop chaud : il arrête la charge.",
   "steps": [
-   "Si vous avez ajouté un panneau, débranchez-le.",
-   "Couvrez les panneaux en attendant."
+   "Dégagez l’espace autour et aérez le coffre.",
+   "Attendez : la charge reprend seule une fois refroidi."
   ],
-  "workshop": "L’atelier change le branchement des panneaux ou pose un régulateur adapté.",
+  "workshop": "L’atelier contrôle l’emplacement et la section des câbles.",
   "safety": "",
-  "product": "Régulateur solaire MPPT adapté à vos panneaux",
+  "product": "Grille d’aération pour coffre",
   "rdv": "energie",
-  "source": "https://au.renogy.com/cdn/shop/files/RNG-CTRL-RVR20_30_40_Rover_Li_Series__UM_B3.pdf#page=65"
+  "source": "https://images.thdstatic.com/catalog/pdfImages/aa/aa6d7c55-9292-44d5-8d0d-2673812016d2.pdf#page=24"
  },
  {
   "brand": "Renogy",
-  "appliance": "Régulateur solaire MPPT Rover 2 (code sur l’écran ou dans l’application)",
-  "models": "Rover 2 20 A, 30 A, 40 A, 50 A",
+  "appliance": "Régulateur solaire MPPT Rover Elite (code sur l’écran)",
+  "models": "Rover Elite 20 A, 40 A",
   "kind": "energie",
   "eq": [
    "mppt"
   ],
-  "code": "E10",
+  "code": "E07",
   "aliases": [
-   "E 10",
-   "Error 10",
-   "Erreur 10"
+   "E7",
+   "E 7",
+   "Error 7",
+   "Erreur 7"
   ],
-  "meaning": "La tension des panneaux est trop haute (plus de 100 V).",
+  "meaning": "Il fait trop chaud autour du régulateur.",
   "steps": [
-   "Si vous avez ajouté un panneau, débranchez-le.",
-   "Couvrez les panneaux en attendant."
+   "Éloignez les sources de chaleur et le soleil direct.",
+   "Aérez : la charge reprend seule une fois refroidi."
   ],
-  "workshop": "L’atelier change le branchement des panneaux ou pose un régulateur adapté.",
+  "workshop": "L’atelier déplace le régulateur si cela revient.",
   "safety": "",
-  "product": "Régulateur solaire MPPT adapté à vos panneaux",
+  "product": "Grille d’aération pour coffre",
   "rdv": "energie",
-  "source": "https://www.renogy.com/cdn/shop/files/RCC-M10020-C2_30_40_50_Rover_2_EN__UM_A1.pdf#page=41"
+  "source": "https://pdf.lowes.com/productdocuments/3fc79a77-886e-40b5-94fe-4a781d08057a/49811196.pdf#page=23"
  },
  {
   "brand": "Renogy",
   "appliance": "Régulateur solaire MPPT Rover (code sur l’écran, voyant de panne allumé)",
-  "models": "Rover Li 20 A, 30 A, 40 A",
+  "models": "Rover 20 A, 30 A, 40 A",
   "kind": "energie",
   "eq": [
    "mppt"
@@ -5146,44 +5229,118 @@
   ],
   "meaning": "Trop de courant venant des panneaux solaires.",
   "steps": [
-   "Si vous avez ajouté un panneau, comparez sa puissance avec celle acceptée par le régulateur."
+   "Si vous avez ajouté un panneau, débranchez-le et comparez sa puissance avec celle acceptée par le régulateur."
   ],
-  "workshop": "L’atelier contrôle les panneaux et leurs câbles (court-circuit).",
+  "workshop": "L’atelier contrôle les panneaux et leurs câbles.",
   "safety": "",
   "product": "Régulateur solaire MPPT adapté à vos panneaux",
   "rdv": "energie",
-  "source": "https://au.renogy.com/cdn/shop/files/RNG-CTRL-RVR20_30_40_Rover_Li_Series__UM_B3.pdf#page=66"
+  "source": "https://images.thdstatic.com/catalog/pdfImages/e0/e0084246-7efb-4f31-8f91-25a8ad4867d3.pdf#page=22"
  },
  {
   "brand": "Renogy",
-  "appliance": "Régulateur solaire MPPT Rover 2 (code sur l’écran ou dans l’application)",
-  "models": "Rover 2 20 A, 30 A, 40 A, 50 A",
+  "appliance": "Régulateur solaire PWM Wanderer (code sur l’écran)",
+  "models": "Wanderer 10 A avec écran",
   "kind": "energie",
   "eq": [
    "mppt"
   ],
-  "code": "E07",
+  "code": "E08",
   "aliases": [
-   "E7",
-   "E 7",
-   "Error 7",
-   "Erreur 7"
+   "E8",
+   "E 8",
+   "Error 8",
+   "Erreur 8"
   ],
-  "meaning": "La sonde de la batterie mesure une température trop haute (plus de 65 °C) : la charge est coupée.",
+  "meaning": "Trop de courant venant des panneaux solaires.",
   "steps": [
-   "Vérifiez que la sonde n’est pas posée contre une source de chaleur.",
-   "Aérez le coffre : la charge reprend seule quand il refroidit."
+   "Si vous avez ajouté un panneau, débranchez-le et comparez sa puissance avec celle acceptée par le régulateur."
   ],
-  "workshop": "Si la batterie est vraiment chaude, l’atelier la teste.",
+  "workshop": "L’atelier contrôle les panneaux et leurs câbles.",
   "safety": "",
-  "product": "Grille d’aération pour coffre",
+  "product": "Régulateur solaire MPPT adapté à vos panneaux",
   "rdv": "energie",
-  "source": "https://www.renogy.com/cdn/shop/files/RCC-M10020-C2_30_40_50_Rover_2_EN__UM_A1.pdf#page=41"
+  "source": "https://images.thdstatic.com/catalog/pdfImages/aa/aa6d7c55-9292-44d5-8d0d-2673812016d2.pdf#page=24"
  },
  {
   "brand": "Renogy",
-  "appliance": "Régulateur solaire MPPT Rover 2 (code sur l’écran ou dans l’application)",
-  "models": "Rover 2 20 A, 30 A, 40 A, 50 A",
+  "appliance": "Régulateur solaire MPPT Rover (code sur l’écran, voyant de panne allumé)",
+  "models": "Rover 20 A, 30 A, 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "E10",
+  "aliases": [
+   "E 10",
+   "Error 10",
+   "Erreur 10"
+  ],
+  "meaning": "La tension des panneaux est trop haute (plus de 100 V).",
+  "steps": [
+   "Si vous avez ajouté un panneau, débranchez-le.",
+   "Couvrez les panneaux en attendant."
+  ],
+  "workshop": "L’atelier change le branchement des panneaux ou pose un régulateur adapté.",
+  "safety": "",
+  "product": "Régulateur solaire MPPT adapté à vos panneaux",
+  "rdv": "energie",
+  "source": "https://images.thdstatic.com/catalog/pdfImages/e0/e0084246-7efb-4f31-8f91-25a8ad4867d3.pdf#page=22"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Régulateur solaire MPPT Rover Elite (code sur l’écran)",
+  "models": "Rover Elite 20 A, 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "E10",
+  "aliases": [
+   "E 10",
+   "Error 10",
+   "Erreur 10"
+  ],
+  "meaning": "La tension des panneaux est trop haute (plus de 100 V).",
+  "steps": [
+   "Si vous avez ajouté un panneau, débranchez-le.",
+   "Couvrez les panneaux en attendant."
+  ],
+  "workshop": "L’atelier change le branchement des panneaux ou pose un régulateur adapté.",
+  "safety": "",
+  "product": "Régulateur solaire MPPT adapté à vos panneaux",
+  "rdv": "energie",
+  "source": "https://pdf.lowes.com/productdocuments/3fc79a77-886e-40b5-94fe-4a781d08057a/49811196.pdf#page=23"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Régulateur solaire PWM Wanderer (code sur l’écran)",
+  "models": "Wanderer 10 A avec écran",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "E10",
+  "aliases": [
+   "E 10",
+   "Error 10",
+   "Erreur 10"
+  ],
+  "meaning": "La tension des panneaux est trop haute (plus de 50 V).",
+  "steps": [
+   "Si vous avez ajouté un panneau, débranchez-le.",
+   "Couvrez les panneaux en attendant."
+  ],
+  "workshop": "L’atelier change le branchement des panneaux ou pose un régulateur adapté.",
+  "safety": "",
+  "product": "Régulateur solaire MPPT adapté à vos panneaux",
+  "rdv": "energie",
+  "source": "https://images.thdstatic.com/catalog/pdfImages/aa/aa6d7c55-9292-44d5-8d0d-2673812016d2.pdf#page=24"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Régulateur solaire MPPT Rover (code sur l’écran, voyant de panne allumé)",
+  "models": "Rover 20 A, 30 A, 40 A",
   "kind": "energie",
   "eq": [
    "mppt"
@@ -5202,12 +5359,60 @@
   "safety": "",
   "product": "Connecteurs étanches pour panneau solaire",
   "rdv": "energie",
-  "source": "https://www.renogy.com/cdn/shop/files/RCC-M10020-C2_30_40_50_Rover_2_EN__UM_A1.pdf#page=41"
+  "source": "https://images.thdstatic.com/catalog/pdfImages/e0/e0084246-7efb-4f31-8f91-25a8ad4867d3.pdf#page=22"
  },
  {
   "brand": "Renogy",
-  "appliance": "Régulateur solaire MPPT Rover 2 (code sur l’écran ou dans l’application)",
-  "models": "Rover 2 20 A, 30 A, 40 A, 50 A",
+  "appliance": "Régulateur solaire MPPT Rover Elite (code sur l’écran)",
+  "models": "Rover Elite 20 A, 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "E13",
+  "aliases": [
+   "E 13",
+   "Error 13",
+   "Erreur 13"
+  ],
+  "meaning": "Les fils du panneau solaire sont inversés (plus et moins).",
+  "steps": [
+   "Couvrez le panneau et n’y touchez plus."
+  ],
+  "workshop": "L’atelier remet les fils dans le bon sens.",
+  "safety": "",
+  "product": "Connecteurs étanches pour panneau solaire",
+  "rdv": "energie",
+  "source": "https://pdf.lowes.com/productdocuments/3fc79a77-886e-40b5-94fe-4a781d08057a/49811196.pdf#page=23"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Régulateur solaire PWM Wanderer (code sur l’écran)",
+  "models": "Wanderer 10 A avec écran",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "E13",
+  "aliases": [
+   "E 13",
+   "Error 13",
+   "Erreur 13"
+  ],
+  "meaning": "Les fils du panneau solaire sont inversés (plus et moins).",
+  "steps": [
+   "Couvrez le panneau et n’y touchez plus."
+  ],
+  "workshop": "L’atelier remet les fils dans le bon sens.",
+  "safety": "",
+  "product": "Connecteurs étanches pour panneau solaire",
+  "rdv": "energie",
+  "source": "https://images.thdstatic.com/catalog/pdfImages/aa/aa6d7c55-9292-44d5-8d0d-2673812016d2.pdf#page=24"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Régulateur solaire MPPT Rover Elite (code sur l’écran)",
+  "models": "Rover Elite 20 A, 40 A",
   "kind": "energie",
   "eq": [
    "mppt"
@@ -5220,18 +5425,42 @@
   ],
   "meaning": "Les fils de la batterie sont inversés (plus et moins).",
   "steps": [
-   "Coupez le coupe-batterie de la cellule."
+   "Coupez le coupe-batterie de la cellule et ne rebranchez rien."
   ],
   "workshop": "L’atelier corrige le branchement et contrôle les fusibles.",
   "safety": "",
   "product": "Assortiment de fusibles de rechange pour camping-car",
   "rdv": "energie",
-  "source": "https://www.renogy.com/cdn/shop/files/RCC-M10020-C2_30_40_50_Rover_2_EN__UM_A1.pdf#page=41"
+  "source": "https://pdf.lowes.com/productdocuments/3fc79a77-886e-40b5-94fe-4a781d08057a/49811196.pdf#page=23"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Régulateur solaire PWM Wanderer (code sur l’écran)",
+  "models": "Wanderer 10 A avec écran",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "E14",
+  "aliases": [
+   "E 14",
+   "Error 14",
+   "Erreur 14"
+  ],
+  "meaning": "Les fils de la batterie sont inversés (plus et moins).",
+  "steps": [
+   "Coupez le coupe-batterie de la cellule et ne rebranchez rien."
+  ],
+  "workshop": "L’atelier corrige le branchement et contrôle les fusibles.",
+  "safety": "",
+  "product": "Assortiment de fusibles de rechange pour camping-car",
+  "rdv": "energie",
+  "source": "https://images.thdstatic.com/catalog/pdfImages/aa/aa6d7c55-9292-44d5-8d0d-2673812016d2.pdf#page=25"
  },
  {
   "brand": "Renogy",
   "appliance": "Régulateur solaire MPPT Rover (code sur l’écran, voyant de panne allumé)",
-  "models": "Rover Li 20 A, 30 A, 40 A",
+  "models": "Rover 20 A, 30 A, 40 A",
   "kind": "energie",
   "eq": [
    "mppt"
@@ -5248,17 +5477,17 @@
   "safety": "",
   "product": "Chargeur de batterie adapté à votre type de batterie",
   "rdv": "energie",
-  "source": "https://au.renogy.com/cdn/shop/files/RNG-CTRL-RVR20_30_40_Rover_Li_Series__UM_B3.pdf#page=61"
+  "source": "https://images.thdstatic.com/catalog/pdfImages/e0/e0084246-7efb-4f31-8f91-25a8ad4867d3.pdf#page=20"
  },
  {
   "brand": "Renogy",
   "appliance": "Régulateur solaire MPPT Rover (code sur l’écran, voyant de panne allumé)",
-  "models": "Rover Li 20 A, 30 A, 40 A",
+  "models": "Rover 20 A, 30 A, 40 A",
   "kind": "energie",
   "eq": [
    "mppt"
   ],
-  "code": "Voyant batterie clignote très vite",
+  "code": "Voyant batterie clignote vite",
   "aliases": [
    "batterie clignote vite Rover"
   ],
@@ -5271,12 +5500,34 @@
   "safety": "",
   "product": "Contrôleur de batterie (testeur de tension 12 V)",
   "rdv": "energie",
-  "source": "https://au.renogy.com/cdn/shop/files/RNG-CTRL-RVR20_30_40_Rover_Li_Series__UM_B3.pdf#page=61"
+  "source": "https://images.thdstatic.com/catalog/pdfImages/e0/e0084246-7efb-4f31-8f91-25a8ad4867d3.pdf#page=20"
  },
  {
   "brand": "Renogy",
   "appliance": "Régulateur solaire MPPT Rover (code sur l’écran, voyant de panne allumé)",
-  "models": "Rover Li 20 A, 30 A, 40 A",
+  "models": "Rover 20 A, 30 A, 40 A",
+  "kind": "energie",
+  "eq": [
+   "mppt"
+  ],
+  "code": "Voyant appareils clignote vite",
+  "aliases": [
+   "load clignote vite Rover"
+  ],
+  "meaning": "Trop d’appareils ou court-circuit sur la sortie du régulateur.",
+  "steps": [
+   "Débranchez les appareils de cette sortie et redémarrez le régulateur."
+  ],
+  "workshop": "L’atelier contrôle le câble si cela revient à vide.",
+  "safety": "",
+  "product": "Assortiment de fusibles de rechange pour camping-car",
+  "rdv": "energie",
+  "source": "https://images.thdstatic.com/catalog/pdfImages/e0/e0084246-7efb-4f31-8f91-25a8ad4867d3.pdf#page=20"
+ },
+ {
+  "brand": "Renogy",
+  "appliance": "Régulateur solaire MPPT Rover (code sur l’écran, voyant de panne allumé)",
+  "models": "Rover 20 A, 30 A, 40 A",
   "kind": "energie",
   "eq": [
    "mppt"
@@ -5294,7 +5545,7 @@
   "safety": "",
   "product": "Produit de nettoyage pour panneaux solaires",
   "rdv": "energie",
-  "source": "https://au.renogy.com/cdn/shop/files/RNG-CTRL-RVR20_30_40_Rover_Li_Series__UM_B3.pdf#page=60"
+  "source": "https://images.thdstatic.com/catalog/pdfImages/e0/e0084246-7efb-4f31-8f91-25a8ad4867d3.pdf#page=20"
  },
  {
   "brand": "Renogy",
@@ -5443,7 +5694,7 @@
  {
   "brand": "Renogy",
   "appliance": "Écran de contrôle du booster avec solaire (code sur l’écran)",
-  "models": "Écran MSDCDC des boosters DCC30S et DCC50S",
+  "models": "Écran RMS-DCDC des boosters DCC30S et DCC50S",
   "kind": "energie",
   "eq": [
    "b2b",
@@ -5465,12 +5716,12 @@
   "safety": "",
   "product": "Chargeur de batterie adapté à votre type de batterie",
   "rdv": "energie",
-  "source": "https://uk.renogy.com/cdn/shop/files/MSDCDC-Manual.pdf#page=30"
+  "source": "https://www.mygenerator.com.au/assets/files/RMS-DCDC-Manual.pdf#page=16"
  },
  {
   "brand": "Renogy",
   "appliance": "Écran de contrôle du booster avec solaire (code sur l’écran)",
-  "models": "Écran MSDCDC des boosters DCC30S et DCC50S",
+  "models": "Écran RMS-DCDC des boosters DCC30S et DCC50S",
   "kind": "energie",
   "eq": [
    "b2b",
@@ -5492,12 +5743,12 @@
   "safety": "",
   "product": "Contrôleur de batterie (testeur de tension 12 V)",
   "rdv": "energie",
-  "source": "https://uk.renogy.com/cdn/shop/files/MSDCDC-Manual.pdf#page=30"
+  "source": "https://www.mygenerator.com.au/assets/files/RMS-DCDC-Manual.pdf#page=16"
  },
  {
   "brand": "Renogy",
   "appliance": "Écran de contrôle du booster avec solaire (code sur l’écran)",
-  "models": "Écran MSDCDC des boosters DCC30S et DCC50S",
+  "models": "Écran RMS-DCDC des boosters DCC30S et DCC50S",
   "kind": "energie",
   "eq": [
    "b2b",
@@ -5518,12 +5769,12 @@
   "safety": "",
   "product": "Chargeur de batterie adapté à votre type de batterie",
   "rdv": "energie",
-  "source": "https://uk.renogy.com/cdn/shop/files/MSDCDC-Manual.pdf#page=30"
+  "source": "https://www.mygenerator.com.au/assets/files/RMS-DCDC-Manual.pdf#page=16"
  },
  {
   "brand": "Renogy",
   "appliance": "Écran de contrôle du booster avec solaire (code sur l’écran)",
-  "models": "Écran MSDCDC des boosters DCC30S et DCC50S",
+  "models": "Écran RMS-DCDC des boosters DCC30S et DCC50S",
   "kind": "energie",
   "eq": [
    "b2b",
@@ -5545,12 +5796,12 @@
   "safety": "",
   "product": "Batterie lithium avec chauffage intégré (à poser par l’atelier)",
   "rdv": "energie",
-  "source": "https://uk.renogy.com/cdn/shop/files/MSDCDC-Manual.pdf#page=30"
+  "source": "https://www.mygenerator.com.au/assets/files/RMS-DCDC-Manual.pdf#page=16"
  },
  {
   "brand": "Renogy",
   "appliance": "Écran de contrôle du booster avec solaire (code sur l’écran)",
-  "models": "Écran MSDCDC des boosters DCC30S et DCC50S",
+  "models": "Écran RMS-DCDC des boosters DCC30S et DCC50S",
   "kind": "energie",
   "eq": [
    "b2b",
@@ -5572,12 +5823,12 @@
   "safety": "",
   "product": "Grille d’aération pour coffre",
   "rdv": "energie",
-  "source": "https://uk.renogy.com/cdn/shop/files/MSDCDC-Manual.pdf#page=30"
+  "source": "https://www.mygenerator.com.au/assets/files/RMS-DCDC-Manual.pdf#page=16"
  },
  {
   "brand": "Renogy",
   "appliance": "Écran de contrôle du booster avec solaire (code sur l’écran)",
-  "models": "Écran MSDCDC des boosters DCC30S et DCC50S",
+  "models": "Écran RMS-DCDC des boosters DCC30S et DCC50S",
   "kind": "energie",
   "eq": [
    "b2b",
@@ -5598,12 +5849,12 @@
   "safety": "",
   "product": "Grille d’aération pour coffre",
   "rdv": "energie",
-  "source": "https://uk.renogy.com/cdn/shop/files/MSDCDC-Manual.pdf#page=30"
+  "source": "https://www.mygenerator.com.au/assets/files/RMS-DCDC-Manual.pdf#page=16"
  },
  {
   "brand": "Renogy",
   "appliance": "Écran de contrôle du booster avec solaire (code sur l’écran)",
-  "models": "Écran MSDCDC des boosters DCC30S et DCC50S",
+  "models": "Écran RMS-DCDC des boosters DCC30S et DCC50S",
   "kind": "energie",
   "eq": [
    "b2b",
@@ -5624,12 +5875,12 @@
   "safety": "",
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
-  "source": "https://uk.renogy.com/cdn/shop/files/MSDCDC-Manual.pdf#page=30"
+  "source": "https://www.mygenerator.com.au/assets/files/RMS-DCDC-Manual.pdf#page=16"
  },
  {
   "brand": "Renogy",
   "appliance": "Écran de contrôle du booster avec solaire (code sur l’écran)",
-  "models": "Écran MSDCDC des boosters DCC30S et DCC50S",
+  "models": "Écran RMS-DCDC des boosters DCC30S et DCC50S",
   "kind": "energie",
   "eq": [
    "b2b",
@@ -5650,12 +5901,12 @@
   "safety": "",
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
-  "source": "https://uk.renogy.com/cdn/shop/files/MSDCDC-Manual.pdf#page=30"
+  "source": "https://www.mygenerator.com.au/assets/files/RMS-DCDC-Manual.pdf#page=16"
  },
  {
   "brand": "Renogy",
   "appliance": "Écran de contrôle du booster avec solaire (code sur l’écran)",
-  "models": "Écran MSDCDC des boosters DCC30S et DCC50S",
+  "models": "Écran RMS-DCDC des boosters DCC30S et DCC50S",
   "kind": "energie",
   "eq": [
    "b2b",
@@ -5675,12 +5926,12 @@
   "safety": "",
   "product": "Régulateur solaire MPPT adapté à vos panneaux",
   "rdv": "energie",
-  "source": "https://uk.renogy.com/cdn/shop/files/MSDCDC-Manual.pdf#page=30"
+  "source": "https://www.mygenerator.com.au/assets/files/RMS-DCDC-Manual.pdf#page=16"
  },
  {
   "brand": "Renogy",
   "appliance": "Écran de contrôle du booster avec solaire (code sur l’écran)",
-  "models": "Écran MSDCDC des boosters DCC30S et DCC50S",
+  "models": "Écran RMS-DCDC des boosters DCC30S et DCC50S",
   "kind": "energie",
   "eq": [
    "b2b",
@@ -5700,12 +5951,12 @@
   "safety": "",
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
-  "source": "https://uk.renogy.com/cdn/shop/files/MSDCDC-Manual.pdf#page=30"
+  "source": "https://www.mygenerator.com.au/assets/files/RMS-DCDC-Manual.pdf#page=16"
  },
  {
   "brand": "Renogy",
   "appliance": "Écran de contrôle du booster avec solaire (code sur l’écran)",
-  "models": "Écran MSDCDC des boosters DCC30S et DCC50S",
+  "models": "Écran RMS-DCDC des boosters DCC30S et DCC50S",
   "kind": "energie",
   "eq": [
    "b2b",
@@ -5725,7 +5976,7 @@
   "safety": "",
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
-  "source": "https://uk.renogy.com/cdn/shop/files/MSDCDC-Manual.pdf#page=30"
+  "source": "https://www.mygenerator.com.au/assets/files/RMS-DCDC-Manual.pdf#page=16"
  },
  {
   "brand": "Votronic",
@@ -7215,7 +7466,7 @@
   "safety": "Ne démontez jamais une station d’énergie : elle contient du 230 V et une batterie lithium.",
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
-  "source": "https://solartown.com/content/EcoFlow%20RIVER%202%20Troubleshooting%20Guide%20V1.0%20(multilingual)_1702885917863.pdf#page=4"
+  "source": "https://www.ecoflow.no/media/content/pdf/Ecoflow/EcoFlow-RIVER-2-Troubleshooting.pdf"
  },
  {
   "brand": "EcoFlow",
@@ -7236,7 +7487,7 @@
   "safety": "Ne démontez jamais une station d’énergie : elle contient du 230 V et une batterie lithium.",
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
-  "source": "https://solartown.com/content/EcoFlow%20RIVER%202%20Troubleshooting%20Guide%20V1.0%20(multilingual)_1702885917863.pdf#page=4"
+  "source": "https://www.ecoflow.no/media/content/pdf/Ecoflow/EcoFlow-RIVER-2-Troubleshooting.pdf"
  },
  {
   "brand": "EcoFlow",
@@ -7257,7 +7508,7 @@
   "safety": "Ne démontez jamais une station d’énergie : elle contient du 230 V et une batterie lithium.",
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
-  "source": "https://solartown.com/content/EcoFlow%20RIVER%202%20Troubleshooting%20Guide%20V1.0%20(multilingual)_1702885917863.pdf#page=4"
+  "source": "https://www.ecoflow.no/media/content/pdf/Ecoflow/EcoFlow-RIVER-2-Troubleshooting.pdf"
  },
  {
   "brand": "EcoFlow",
@@ -7278,7 +7529,7 @@
   "safety": "Ne démontez jamais une station d’énergie : elle contient du 230 V et une batterie lithium.",
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
-  "source": "https://solartown.com/content/EcoFlow%20RIVER%202%20Troubleshooting%20Guide%20V1.0%20(multilingual)_1702885917863.pdf#page=4"
+  "source": "https://www.ecoflow.no/media/content/pdf/Ecoflow/EcoFlow-RIVER-2-Troubleshooting.pdf"
  },
  {
   "brand": "EcoFlow",
@@ -10727,7 +10978,7 @@
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -10750,12 +11001,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Chargeur de batterie adapté à votre type de batterie",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=52"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -10777,12 +11028,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Assortiment de fusibles de rechange pour camping-car",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=52"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -10805,12 +11056,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Contrôleur de batterie (testeur de tension 12 V)",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=52"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -10832,12 +11083,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=52"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -10858,12 +11109,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=52"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -10884,12 +11135,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=53"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -10910,12 +11161,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=53"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -10936,12 +11187,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=52"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -10962,12 +11213,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=52"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -10989,12 +11240,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=52"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -11015,12 +11266,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=52"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -11042,12 +11293,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Grille d’aération pour coffre",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=52"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -11068,12 +11319,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=52"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -11094,12 +11345,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Grille d’aération pour coffre",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=52"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -11120,12 +11371,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Contrôleur de batterie (testeur de tension 12 V)",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=52"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -11145,12 +11396,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Chargeur de batterie adapté à votre type de batterie",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=52"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -11171,12 +11422,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Contrôleur de batterie (testeur de tension 12 V)",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=52"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -11197,12 +11448,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Testeur de prise de camping (polarité et tension)",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=52"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -11222,12 +11473,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=52"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -11247,12 +11498,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=52"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -11272,12 +11523,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=53"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -11299,12 +11550,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Chargeur de batterie adapté à votre type de batterie",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=53"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -11325,12 +11576,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Assortiment de fusibles de rechange pour camping-car",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=53"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -11351,12 +11602,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Protection de surtension pour prise de camping",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=53"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -11377,12 +11628,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Grille d’aération pour coffre",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=53"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -11403,12 +11654,12 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Grille d’aération pour coffre",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=53"
  },
  {
   "brand": "Renogy",
   "appliance": "Combiné onduleur-chargeur 230 V (code sur l’écran, voyant de défaut qui clignote)",
-  "models": "RIV1220ECH-G1, RIV1230ECH-G1",
+  "models": "Renogy Pro 2000 W et 3000 W : RIV1220PCH-23S, RIV1230PCH-23S",
   "kind": "energie",
   "eq": [
    "onduleur",
@@ -11430,34 +11681,7 @@
   "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
   "product": "Câble de branchement camping de section suffisante",
   "rdv": "energie",
-  "source": "https://fr.renogy.com/cdn/shop/files/RIV1230ECH-G1_RIV1220ECH-G1.pdf#page=179"
- },
- {
-  "brand": "Renogy",
-  "appliance": "Onduleur 12 V / 230 V (voyant de défaut et alarme sonore)",
-  "models": "Onduleurs Renogy pur sinus",
-  "kind": "energie",
-  "eq": [
-   "onduleur"
-  ],
-  "code": "Voyant de défaut allumé et bip",
-  "aliases": [
-   "fault Renogy inverter",
-   "onduleur Renogy bip",
-   "fault light inverter"
-  ],
-  "meaning": "L’onduleur s’est mis en protection et a coupé le 230 V.",
-  "steps": [
-   "Éteignez l’onduleur et débranchez tous les appareils 230 V.",
-   "Rallumez-le sans rien brancher.",
-   "S’il repart, rebranchez les appareils un par un : celui qui le fait couper est trop puissant ou en panne.",
-   "Contrôlez aussi que la batterie est bien chargée."
-  ],
-  "workshop": "S’il reste en défaut sans rien de branché, l’atelier contrôle l’onduleur et ses câbles.",
-  "safety": "Présence de 230 V : n’ouvrez jamais l’appareil.",
-  "product": "Chargeur de batterie adapté à votre type de batterie",
-  "rdv": "energie",
-  "source": "https://www.renogy.com/troubleshooting/Troubleshooting-Guide-Power-Inverters"
+  "source": "https://www.caravanrvcamping.com.au/assets/files/RIV1220PCH-24S-RIV1230PCH-24S-RIV1220PCH-23S-RIV1230PCH_Product-Manual.pdf#page=53"
  },
  {
   "brand": "Renogy",
@@ -13476,240 +13700,6 @@
   "source": "https://www.litime.com/pages/faqs"
  },
  {
-  "brand": "Nordelettronica",
-  "appliance": "Tableau de commande de la cellule (code sur l’afficheur)",
-  "models": "NE274, CNR274",
-  "kind": "energie",
-  "eq": [
-   "panneau"
-  ],
-  "code": "E 1",
-  "aliases": [
-   "E1 Nordelettronica",
-   "NE274 E1"
-  ],
-  "meaning": "Le tableau ne communique plus avec le boîtier électrique (fusibles).",
-  "steps": [
-   "Coupez le 12 V de la cellule, attendez une minute, rallumez.",
-   "Regardez si un connecteur est mal enfoncé, sans rien démonter."
-  ],
-  "workshop": "L’atelier contrôle le câble entre le tableau et le boîtier électrique.",
-  "safety": "",
-  "product": "Aucun produit nécessaire",
-  "rdv": "energie",
-  "source": "https://www.gesinternational.it/brochures/Manuale_uso_CNR274.pdf#page=5"
- },
- {
-  "brand": "Nordelettronica",
-  "appliance": "Tableau de commande de la cellule (code sur l’afficheur)",
-  "models": "NE274, CNR274",
-  "kind": "energie",
-  "eq": [
-   "panneau"
-  ],
-  "code": "OPt",
-  "aliases": [
-   "Opt NE274",
-   "OPT température"
-  ],
-  "meaning": "Aucune sonde de température extérieure n’est montée : c’est une option.",
-  "steps": [
-   "Rien à réparer."
-  ],
-  "workshop": "L’atelier peut poser la sonde extérieure.",
-  "safety": "",
-  "product": "Thermomètre intérieur / extérieur pour camping-car",
-  "rdv": "energie",
-  "source": "https://www.gesinternational.it/brochures/Manuale_uso_CNR274.pdf#page=5"
- },
- {
-  "brand": "Nordelettronica",
-  "appliance": "Tableau de commande de la cellule (code sur l’afficheur)",
-  "models": "NE274, CNR274",
-  "kind": "energie",
-  "eq": [
-   "panneau"
-  ],
-  "code": "Tiret à la place de la température",
-  "aliases": [
-   "NE274 tiret température",
-   "sonde température Nordelettronica"
-  ],
-  "meaning": "La sonde de température est défaillante.",
-  "steps": [
-   "Notez si c’est la température intérieure ou extérieure."
-  ],
-  "workshop": "L’atelier remplace la sonde.",
-  "safety": "",
-  "product": "Thermomètre intérieur / extérieur pour camping-car",
-  "rdv": "energie",
-  "source": "https://www.gesinternational.it/brochures/Manuale_uso_CNR274.pdf#page=5"
- },
- {
-  "brand": "Nordelettronica",
-  "appliance": "Tableau de commande de la cellule (code sur l’afficheur)",
-  "models": "NE274, CNR274",
-  "kind": "energie",
-  "eq": [
-   "panneau"
-  ],
-  "code": "- - -",
-  "aliases": [
-   "trois tirets réservoir NE274",
-   "--- eau NE274"
-  ],
-  "meaning": "La sonde du réservoir est mal raccordée.",
-  "steps": [
-   "Remplissez un peu le réservoir et regardez si l’affichage revient."
-  ],
-  "workshop": "L’atelier contrôle le connecteur et la sonde du réservoir.",
-  "safety": "",
-  "product": "Sonde de niveau pour réservoir",
-  "rdv": "energie",
-  "source": "https://www.gesinternational.it/brochures/Manuale_uso_CNR274.pdf#page=5"
- },
- {
-  "brand": "Nordelettronica",
-  "appliance": "Tableau de commande de la cellule (code sur l’afficheur)",
-  "models": "NE274, CNR274",
-  "kind": "energie",
-  "eq": [
-   "panneau"
-  ],
-  "code": "Bouton 12 V clignote et bip",
-  "aliases": [
-   "NE274 bip batterie",
-   "alarme batterie NE274"
-  ],
-  "meaning": "Une batterie est basse : cellule sous 10 V ou moteur sous 11,8 V.",
-  "steps": [
-   "Éteignez les appareils 12 V et rechargez.",
-   "Sous 10 V plus d’une minute, le tableau coupe tout seul.",
-   "Rechargez dans les 2 jours pour ne pas abîmer la batterie."
-  ],
-  "workshop": "L’atelier teste la batterie si elle retombe vite.",
-  "safety": "",
-  "product": "Chargeur de batterie adapté à votre type de batterie",
-  "rdv": "energie",
-  "source": "https://www.gesinternational.it/brochures/Manuale_uso_CNR274.pdf#page=5"
- },
- {
-  "brand": "Nordelettronica",
-  "appliance": "Tableau de commande de la cellule (code sur l’afficheur)",
-  "models": "NE274, CNR274",
-  "kind": "energie",
-  "eq": [
-   "panneau"
-  ],
-  "code": "Symbole réservoir clignote",
-  "aliases": [
-   "NE274 réservoir clignote"
-  ],
-  "meaning": "Le réservoir d’eau propre est vide, ou un réservoir d’eaux usées est plein.",
-  "steps": [
-   "Remplissez l’eau propre ou videz les eaux usées sur une aire de service.",
-   "Un appui de plus de 3 secondes coupe ou remet l’alarme."
-  ],
-  "workshop": "Si l’affichage reste faux, la sonde est à nettoyer ou à changer.",
-  "safety": "",
-  "product": "Produit d’entretien pour réservoir d’eaux usées",
-  "rdv": "energie",
-  "source": "https://www.gesinternational.it/brochures/Manuale_uso_CNR274.pdf#page=5"
- },
- {
-  "brand": "Nordelettronica",
-  "appliance": "Tableau de commande de la cellule (symboles sur l’écran)",
-  "models": "NE269, CNR269",
-  "kind": "energie",
-  "eq": [
-   "panneau"
-  ],
-  "code": "Symbole fusible",
-  "aliases": [
-   "NE269 fusible",
-   "fusible grillé tableau NE269"
-  ],
-  "meaning": "Un fusible du boîtier électrique de la cellule est grillé.",
-  "steps": [
-   "Coupez le 12 V de la cellule.",
-   "Ouvrez le couvercle des fusibles et cherchez celui dont le fil est coupé.",
-   "Remplacez-le par un fusible de la même valeur (même couleur)."
-  ],
-  "workshop": "S’il grille encore, l’atelier cherche le court-circuit.",
-  "safety": "",
-  "product": "Assortiment de fusibles de rechange pour camping-car",
-  "rdv": "energie",
-  "source": "https://www.gesinternational.it/brochures/Manuale_uso_CNR269.pdf#page=5"
- },
- {
-  "brand": "Nordelettronica",
-  "appliance": "Tableau de commande de la cellule (symboles sur l’écran)",
-  "models": "NE269, CNR269",
-  "kind": "energie",
-  "eq": [
-   "panneau"
-  ],
-  "code": "Triangle « ! »",
-  "aliases": [
-   "NE269 triangle",
-   "NE269 attention"
-  ],
-  "meaning": "Le tableau ne communique plus avec le boîtier électrique.",
-  "steps": [
-   "Coupez le 12 V de la cellule, attendez une minute, rallumez."
-  ],
-  "workshop": "L’atelier contrôle le câble entre le tableau et le boîtier électrique.",
-  "safety": "",
-  "product": "Aucun produit nécessaire",
-  "rdv": "energie",
-  "source": "https://www.gesinternational.it/brochures/Manuale_uso_CNR269.pdf#page=5"
- },
- {
-  "brand": "Nordelettronica",
-  "appliance": "Tableau de commande de la cellule (symboles sur l’écran)",
-  "models": "NE269, CNR269",
-  "kind": "energie",
-  "eq": [
-   "panneau"
-  ],
-  "code": "- - -",
-  "aliases": [
-   "trois tirets réservoir NE269"
-  ],
-  "meaning": "La sonde du réservoir est mal raccordée.",
-  "steps": [
-   "Remplissez un peu le réservoir et regardez si l’affichage revient."
-  ],
-  "workshop": "L’atelier contrôle le connecteur et la sonde du réservoir.",
-  "safety": "",
-  "product": "Sonde de niveau pour réservoir",
-  "rdv": "energie",
-  "source": "https://www.gesinternational.it/brochures/Manuale_uso_CNR269.pdf#page=5"
- },
- {
-  "brand": "Nordelettronica",
-  "appliance": "Tableau de commande de la cellule (symboles sur l’écran)",
-  "models": "NE269, CNR269",
-  "kind": "energie",
-  "eq": [
-   "panneau"
-  ],
-  "code": "Écran batterie avec triangle et bip",
-  "aliases": [
-   "alarme batterie NE269"
-  ],
-  "meaning": "Une batterie est basse : cellule sous 10,5 V ou moteur sous 11,8 V.",
-  "steps": [
-   "Éteignez les appareils 12 V et rechargez.",
-   "Sous 10,5 V plus d’une minute, le tableau coupe tout seul."
-  ],
-  "workshop": "L’atelier teste la batterie si elle retombe vite.",
-  "safety": "",
-  "product": "Chargeur de batterie adapté à votre type de batterie",
-  "rdv": "energie",
-  "source": "https://www.gesinternational.it/brochures/Manuale_uso_CNR269.pdf#page=5"
- },
- {
   "brand": "Schaudt",
   "appliance": "Bloc électrique de la cellule (alarme et tensions à lire sur le tableau)",
   "models": "EBL 501, EBL 502",
@@ -13835,7 +13825,7 @@
   "eq": [
    "charg"
   ],
-  "code": "Plus de 12 V dans la cellule",
+  "code": "Pas de 12 V dans la cellule",
   "aliases": [
    "Schaudt pas de 12 V",
    "EBL plus de 12 V"
@@ -13954,7 +13944,7 @@
   "eq": [
    "charg"
   ],
-  "code": "Plus de 12 V dans la cellule",
+  "code": "Pas de 12 V dans la cellule",
   "aliases": [
    "Schaudt pas de 12 V",
    "EBL plus de 12 V"
@@ -15951,5 +15941,1385 @@
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
   "source": "https://downloads.psl.noaa.gov/Projects/MOSAiC/documents/manuals/EFOY/manuals/01%20-%20SFC%20User%20Manual_EFOY%20Pro%20800_2400%20Duo_v1612.pdf#page=71"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande NE274 (symboles et mots sur l’afficheur)",
+  "models": "NE274, avec boîtier de fusibles NE185 ou NE196",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole fusible",
+  "aliases": [
+   "NE274 fusible",
+   "fusible NE185 grillé"
+  ],
+  "meaning": "Un fusible du boîtier électrique de la cellule est grillé.",
+  "steps": [
+   "Coupez le 12 V de la cellule.",
+   "Ouvrez le couvercle des fusibles et cherchez celui dont le fil est coupé.",
+   "Remplacez-le par un fusible de même valeur (même couleur)."
+  ],
+  "workshop": "S’il grille encore, l’atelier cherche le court-circuit.",
+  "safety": "",
+  "product": "Assortiment de fusibles de rechange pour camping-car",
+  "rdv": "energie",
+  "source": "https://img1.wsimg.com/blobby/go/a5fc2b43-43c1-4c3d-9790-c974688b5f44/downloads/1350.274.03%20-%20NE274%20manual.pdf?ver=1618941333480#page=5"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande NE274 (symboles et mots sur l’afficheur)",
+  "models": "NE274, avec boîtier de fusibles NE185 ou NE196",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole de communication",
+  "aliases": [
+   "NE274 communication",
+   "NE274 dérivateur NE185"
+  ],
+  "meaning": "Le tableau ne communique plus avec le boîtier électrique (fusibles).",
+  "steps": [
+   "Coupez le 12 V de la cellule, attendez une minute, rallumez."
+  ],
+  "workshop": "L’atelier contrôle le câble entre le tableau et le boîtier électrique.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://img1.wsimg.com/blobby/go/a5fc2b43-43c1-4c3d-9790-c974688b5f44/downloads/1350.274.03%20-%20NE274%20manual.pdf?ver=1618941333480#page=5"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande NE274 (symboles et mots sur l’afficheur)",
+  "models": "NE274, avec boîtier de fusibles NE185 ou NE196",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Bouton B1 ou B2 clignote et bip",
+  "aliases": [
+   "NE274 bip batterie",
+   "alarme batterie NE274"
+  ],
+  "meaning": "Une batterie est basse : moteur (B1) sous 11,8 V ou cellule (B2) sous 10,5 V.",
+  "steps": [
+   "Éteignez les appareils 12 V et rechargez : route, soleil ou borne.",
+   "Sous 10,5 V, le tableau se coupe tout seul après 1 à 3 minutes selon la version.",
+   "Rechargez dans les 2 jours pour ne pas abîmer la batterie.",
+   "Un appui de plus de 3 secondes sur B1 ou B2 coupe ou remet l’alarme."
+  ],
+  "workshop": "L’atelier teste la batterie si elle retombe vite.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://img1.wsimg.com/blobby/go/a5fc2b43-43c1-4c3d-9790-c974688b5f44/downloads/1350.274.03%20-%20NE274%20manual.pdf?ver=1618941333480#page=5"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande NE274 (symboles et mots sur l’afficheur)",
+  "models": "NE274, avec boîtier de fusibles NE185 ou NE196",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole réservoir clignote",
+  "aliases": [
+   "NE274 réservoir clignote",
+   "S1 clignote",
+   "R1 clignote"
+  ],
+  "meaning": "L’eau propre (S1) est vide, ou un réservoir d’eaux usées (R1, R2) est plein.",
+  "steps": [
+   "Remplissez l’eau propre ou videz les eaux usées sur une aire de service."
+  ],
+  "workshop": "Si l’affichage reste faux, la sonde est à nettoyer ou à changer.",
+  "safety": "",
+  "product": "Produit d’entretien pour réservoir d’eaux usées",
+  "rdv": "energie",
+  "source": "https://img1.wsimg.com/blobby/go/a5fc2b43-43c1-4c3d-9790-c974688b5f44/downloads/1350.274.03%20-%20NE274%20manual.pdf?ver=1618941333480#page=5"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande NE274 (symboles et mots sur l’afficheur)",
+  "models": "NE274, avec boîtier de fusibles NE185 ou NE196",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "- - -",
+  "aliases": [
+   "trois tirets NE274",
+   "--- réservoir NE274"
+  ],
+  "meaning": "Le réservoir est mal raccordé au tableau.",
+  "steps": [
+   "Remplissez un peu le réservoir et regardez si l’affichage revient."
+  ],
+  "workshop": "L’atelier contrôle le connecteur et la sonde du réservoir.",
+  "safety": "",
+  "product": "Sonde de niveau pour réservoir",
+  "rdv": "energie",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/Karmann%20Davis%20590%20(2017)%20FR.pdf#page=77"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande NE274 (symboles et mots sur l’afficheur)",
+  "models": "NE274, avec boîtier de fusibles NE185 ou NE196",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "OPt",
+  "aliases": [
+   "OPT NE274",
+   "OPT température extérieure"
+  ],
+  "meaning": "Aucune sonde de température extérieure n’est montée : c’est une option.",
+  "steps": [
+   "Rien à réparer."
+  ],
+  "workshop": "L’atelier peut poser la sonde extérieure.",
+  "safety": "",
+  "product": "Thermomètre intérieur / extérieur pour camping-car",
+  "rdv": "energie",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/Karmann%20Davis%20590%20(2017)%20FR.pdf#page=77"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande NE274 (symboles et mots sur l’afficheur)",
+  "models": "NE274, avec boîtier de fusibles NE185 ou NE196",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Un seul tiret (température)",
+  "aliases": [
+   "NE274 tiret température"
+  ],
+  "meaning": "La sonde de température est en panne.",
+  "steps": [
+   "Notez si c’est la température intérieure ou extérieure."
+  ],
+  "workshop": "L’atelier remplace la sonde.",
+  "safety": "",
+  "product": "Thermomètre intérieur / extérieur pour camping-car",
+  "rdv": "energie",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/Karmann%20Davis%20590%20(2017)%20FR.pdf#page=77"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande NE293 (symboles et bips)",
+  "models": "NE293",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole batterie clignote",
+  "aliases": [
+   "NE293 batterie",
+   "NE293 bip batterie"
+  ],
+  "meaning": "Une batterie est basse : moteur sous 11,8 V ou cellule sous 10 V.",
+  "steps": [
+   "Éteignez les appareils 12 V et rechargez.",
+   "Sous 10 V pendant 3 minutes, tout se coupe tout seul."
+  ],
+  "workshop": "L’atelier teste la batterie si elle retombe vite.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://img1.wsimg.com/blobby/go/a5fc2b43-43c1-4c3d-9790-c974688b5f44/downloads/NE293%20manual.pdf?ver=1618941333480#page=5"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande NE293 (symboles et bips)",
+  "models": "NE293",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole réservoir clignote",
+  "aliases": [
+   "NE293 réservoir"
+  ],
+  "meaning": "Le réservoir d’eau propre est vide.",
+  "steps": [
+   "Remplissez-le."
+  ],
+  "workshop": "S’il est plein, la sonde est à contrôler.",
+  "safety": "",
+  "product": "Sonde de niveau pour réservoir",
+  "rdv": "energie",
+  "source": "https://img1.wsimg.com/blobby/go/a5fc2b43-43c1-4c3d-9790-c974688b5f44/downloads/NE293%20manual.pdf?ver=1618941333480#page=5"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande NE293 (symboles et bips)",
+  "models": "NE293",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Bip continu en roulant : marchepied",
+  "aliases": [
+   "NE293 marchepied ouvert",
+   "bip continu en roulant"
+  ],
+  "meaning": "Le marchepied est resté ouvert alors que le moteur tourne.",
+  "steps": [
+   "Arrêtez-vous et rentrez le marchepied.",
+   "S’il est bien rentré, son contact est peut-être sale ou déréglé."
+  ],
+  "workshop": "L’atelier contrôle le contact et le moteur du marchepied.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://img1.wsimg.com/blobby/go/a5fc2b43-43c1-4c3d-9790-c974688b5f44/downloads/NE293%20manual.pdf?ver=1618941333480#page=5"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande NE293 (symboles et bips)",
+  "models": "NE293",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Bip continu : prise 230 V branchée",
+  "aliases": [
+   "NE293 230 V moteur en marche"
+  ],
+  "meaning": "Le câble de la borne est encore branché alors que le moteur tourne.",
+  "steps": [
+   "Coupez le moteur.",
+   "Débranchez le câble avant de partir."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://img1.wsimg.com/blobby/go/a5fc2b43-43c1-4c3d-9790-c974688b5f44/downloads/NE293%20manual.pdf?ver=1618941333480#page=5"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande NE293 (symboles et bips)",
+  "models": "NE293",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Voyant de communication",
+  "aliases": [
+   "NE293 communication NE196"
+  ],
+  "meaning": "Le tableau ne communique plus avec le boîtier électrique.",
+  "steps": [
+   "Coupez le 12 V de la cellule, attendez une minute, rallumez."
+  ],
+  "workshop": "L’atelier contrôle le câble entre le tableau et le boîtier.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://img1.wsimg.com/blobby/go/a5fc2b43-43c1-4c3d-9790-c974688b5f44/downloads/NE293%20manual.pdf?ver=1618941333480#page=5"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande à voyants (boîtier de fusibles NE100)",
+  "models": "Tableaux du boîtier NE100, NE102 à écran",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Voyant rouge du voltmètre clignote",
+  "aliases": [
+   "NE100 rouge clignote",
+   "voltmètre rouge NE100"
+  ],
+  "meaning": "La batterie cellule est sous 10 V : lumières et pompe se coupent après 1 minute.",
+  "steps": [
+   "Éteignez tout et rechargez : route, soleil ou borne.",
+   "Un appui sur le bouton coupé le remet en marche 1 minute."
+  ],
+  "workshop": "L’atelier teste la batterie si elle retombe vite.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/NE100_2.pdf#page=13"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande à voyants (boîtier de fusibles NE100)",
+  "models": "Tableaux du boîtier NE100, NE102 à écran",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "B1 ou B2 clignote sur l’écran",
+  "aliases": [
+   "NE102 B2 clignote",
+   "NE102 B1 clignote"
+  ],
+  "meaning": "Batterie moteur (B1) sous 11 V, ou batterie cellule (B2) sous 10 V.",
+  "steps": [
+   "Éteignez les appareils 12 V et rechargez."
+  ],
+  "workshop": "L’atelier teste la batterie en cause.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/NE100_2.pdf#page=14"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande à voyants (boîtier de fusibles NE100)",
+  "models": "Tableaux du boîtier NE100, NE102 à écran",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "B2 clignote moteur en marche",
+  "aliases": [
+   "NE102 alternateur",
+   "NE102 B2 en roulant"
+  ],
+  "meaning": "La batterie cellule n’est pas rechargée par l’alternateur (écart de plus de 0,4 V avec la batterie moteur).",
+  "steps": [
+   "Regardez les fusibles près de la batterie moteur et de la batterie cellule."
+  ],
+  "workshop": "L’atelier contrôle le coupleur de batteries ou le booster.",
+  "safety": "",
+  "product": "Assortiment de fusibles de rechange pour camping-car",
+  "rdv": "energie",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/NE100_2.pdf#page=14"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande à voyants (boîtier de fusibles NE100)",
+  "models": "Tableaux du boîtier NE100, NE102 à écran",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "FULL clignote",
+  "aliases": [
+   "NE102 FULL"
+  ],
+  "meaning": "Le réservoir d’eaux usées est plein.",
+  "steps": [
+   "Videz-le sur une aire de service."
+  ],
+  "workshop": "S’il est vide, la sonde est encrassée ou en panne.",
+  "safety": "",
+  "product": "Produit d’entretien pour réservoir d’eaux usées",
+  "rdv": "energie",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/NE100_2.pdf#page=14"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande NE152 (voyants et bips)",
+  "models": "NE152 (Challenger, Chausson et marques du groupe)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Touche batterie clignote et bip",
+  "aliases": [
+   "NE152 batterie clignote",
+   "NE152 bip batterie"
+  ],
+  "meaning": "Une batterie est basse : moteur (B1) ou cellule (B2) sous 11 V.",
+  "steps": [
+   "Éteignez les appareils 12 V et rechargez."
+  ],
+  "workshop": "L’atelier teste la batterie en cause.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/Challenger_2012.pdf#page=21"
+ },
+ {
+  "brand": "Nordelettronica",
+  "appliance": "Tableau de commande NE152 (voyants et bips)",
+  "models": "NE152 (Challenger, Chausson et marques du groupe)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Touche réservoirs clignote et bip",
+  "aliases": [
+   "NE152 réservoir clignote"
+  ],
+  "meaning": "L’eau propre est vide ou les eaux usées sont pleines.",
+  "steps": [
+   "Remplissez ou videz selon le voyant qui clignote."
+  ],
+  "workshop": "Si l’affichage est faux, la sonde est à contrôler.",
+  "safety": "",
+  "product": "Produit d’entretien pour réservoir d’eaux usées",
+  "rdv": "energie",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/Challenger_2012.pdf#page=21"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande PC180 (symboles qui clignotent)",
+  "models": "PC180 TR (Challenger, Chausson et marques du groupe)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Voyant du bouton général clignote",
+  "aliases": [
+   "PC180 bouton général clignote",
+   "CBE ON/OFF clignote"
+  ],
+  "meaning": "La batterie cellule est à plat : la coupure automatique du 12 V est proche.",
+  "steps": [
+   "Éteignez les appareils inutiles et rechargez : route, soleil ou borne.",
+   "À 10 V, pompe, lumières et prises se coupent toutes seules.",
+   "Un appui sur le bouton général remet le 12 V pendant 1 minute."
+  ],
+  "workshop": "L’atelier teste la batterie si elle se vide vite.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://docs.campingcar-infos.com/docs/Challenger/Challenger%202015%20ManuelUtilisation.pdf#page=25"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande PC180 (symboles qui clignotent)",
+  "models": "PC180 TR (Challenger, Chausson et marques du groupe)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole batterie cellule (B2) clignote",
+  "aliases": [
+   "PC180 B2 clignote"
+  ],
+  "meaning": "La batterie cellule est déchargée (moins de 11 V).",
+  "steps": [
+   "Éteignez les appareils 12 V et rechargez.",
+   "Laissez le bouton général allumé : sur la borne ou au soleil, la batterie ne charge que tableau en marche."
+  ],
+  "workshop": "L’atelier teste la batterie si elle ne remonte pas.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://docs.campingcar-infos.com/docs/Challenger/Challenger%202015%20ManuelUtilisation.pdf#page=26"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande PC180 (symboles qui clignotent)",
+  "models": "PC180 TR (Challenger, Chausson et marques du groupe)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole batterie moteur (B1) clignote",
+  "aliases": [
+   "PC180 B1 clignote"
+  ],
+  "meaning": "La batterie moteur est déchargée (moins de 12 V).",
+  "steps": [
+   "Roulez pour la recharger, ou branchez un chargeur."
+  ],
+  "workshop": "Le garage teste la batterie moteur si cela revient.",
+  "safety": "",
+  "product": "Chargeur de maintien pour batterie moteur",
+  "rdv": "energie",
+  "source": "https://docs.campingcar-infos.com/docs/Challenger/Challenger%202015%20ManuelUtilisation.pdf#page=26"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande PC180 (symboles qui clignotent)",
+  "models": "PC180 TR (Challenger, Chausson et marques du groupe)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole eau propre clignote",
+  "aliases": [
+   "PC180 eau propre clignote"
+  ],
+  "meaning": "Le réservoir d’eau propre est vide.",
+  "steps": [
+   "Remplissez-le."
+  ],
+  "workshop": "S’il est plein, la sonde est à contrôler.",
+  "safety": "",
+  "product": "Sonde de niveau pour réservoir",
+  "rdv": "energie",
+  "source": "https://docs.campingcar-infos.com/docs/Challenger/Challenger%202015%20ManuelUtilisation.pdf#page=25"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande PC180 (symboles qui clignotent)",
+  "models": "PC180 TR (Challenger, Chausson et marques du groupe)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole eaux usées clignote",
+  "aliases": [
+   "PC180 eaux usées clignote"
+  ],
+  "meaning": "Le réservoir d’eaux usées est plein.",
+  "steps": [
+   "Videz-le sur une aire de service."
+  ],
+  "workshop": "S’il est vide, la sonde est encrassée ou en panne.",
+  "safety": "",
+  "product": "Produit d’entretien pour réservoir d’eaux usées",
+  "rdv": "energie",
+  "source": "https://docs.campingcar-infos.com/docs/Challenger/Challenger%202015%20ManuelUtilisation.pdf#page=25"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande PC150 (symboles qui clignotent)",
+  "models": "PC150 TR (Challenger, Chausson et marques du groupe)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Voyant du bouton général clignote",
+  "aliases": [
+   "PC150 bouton général clignote",
+   "CBE ON/OFF clignote"
+  ],
+  "meaning": "La batterie cellule est à plat : la coupure automatique du 12 V est proche.",
+  "steps": [
+   "Éteignez les appareils inutiles et rechargez : route, soleil ou borne.",
+   "À 10 V, pompe, lumières et prises se coupent toutes seules.",
+   "Un appui sur le bouton général remet le 12 V pendant 1 minute."
+  ],
+  "workshop": "L’atelier teste la batterie si elle se vide vite.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/Challenger_2012.pdf#page=19"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande PC150 (symboles qui clignotent)",
+  "models": "PC150 TR (Challenger, Chausson et marques du groupe)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole batterie cellule (B2) clignote",
+  "aliases": [
+   "PC150 B2 clignote"
+  ],
+  "meaning": "La batterie cellule est déchargée.",
+  "steps": [
+   "Éteignez les appareils 12 V et rechargez.",
+   "Laissez le bouton général allumé : sur la borne ou au soleil, la batterie ne charge que tableau en marche."
+  ],
+  "workshop": "L’atelier teste la batterie si elle ne remonte pas.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/Challenger_2012.pdf#page=19"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande PC150 (symboles qui clignotent)",
+  "models": "PC150 TR (Challenger, Chausson et marques du groupe)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole batterie moteur (B1) clignote",
+  "aliases": [
+   "PC150 B1 clignote"
+  ],
+  "meaning": "La batterie moteur est déchargée.",
+  "steps": [
+   "Roulez pour la recharger, ou branchez un chargeur."
+  ],
+  "workshop": "Le garage teste la batterie moteur si cela revient.",
+  "safety": "",
+  "product": "Chargeur de maintien pour batterie moteur",
+  "rdv": "energie",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/Challenger_2012.pdf#page=19"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande PC150 (symboles qui clignotent)",
+  "models": "PC150 TR (Challenger, Chausson et marques du groupe)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole eau propre clignote",
+  "aliases": [
+   "PC150 eau propre clignote"
+  ],
+  "meaning": "Le réservoir d’eau propre est vide.",
+  "steps": [
+   "Remplissez-le."
+  ],
+  "workshop": "S’il est plein, la sonde est à contrôler.",
+  "safety": "",
+  "product": "Sonde de niveau pour réservoir",
+  "rdv": "energie",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/Challenger_2012.pdf#page=19"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande PC150 (symboles qui clignotent)",
+  "models": "PC150 TR (Challenger, Chausson et marques du groupe)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole eaux usées clignote",
+  "aliases": [
+   "PC150 eaux usées clignote"
+  ],
+  "meaning": "Le réservoir d’eaux usées est plein.",
+  "steps": [
+   "Videz-le sur une aire de service."
+  ],
+  "workshop": "S’il est vide, la sonde est encrassée ou en panne.",
+  "safety": "",
+  "product": "Produit d’entretien pour réservoir d’eaux usées",
+  "rdv": "energie",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/Challenger_2012.pdf#page=19"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableaux de commande PC100 et PC200 (voyants qui clignotent)",
+  "models": "PC100, PC200, avec boîtier de fusibles DS300",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Bouton général clignote (PC100)",
+  "aliases": [
+   "PC100 bouton général clignote"
+  ],
+  "meaning": "La batterie cellule est à plat : à 10 V, le 12 V va se couper tout seul.",
+  "steps": [
+   "Éteignez les appareils inutiles et rechargez.",
+   "Éteignez puis rallumez le bouton général : le 12 V revient pendant 1 minute."
+  ],
+  "workshop": "L’atelier teste la batterie si elle se vide vite.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.12voltplanet.co.uk/user/downloads/CBE%20PC100%20KIT%20&%20PC200%20KIT%20instruction%20manual.pdf#page=4"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableaux de commande PC100 et PC200 (voyants qui clignotent)",
+  "models": "PC100, PC200, avec boîtier de fusibles DS300",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole batterie cellule (B2) clignote",
+  "aliases": [
+   "PC100 B2 clignote",
+   "PC200 B2 clignote"
+  ],
+  "meaning": "La batterie cellule est déchargée.",
+  "steps": [
+   "Éteignez les appareils 12 V et rechargez."
+  ],
+  "workshop": "L’atelier teste la batterie si elle ne remonte pas.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.12voltplanet.co.uk/user/downloads/CBE%20PC100%20KIT%20&%20PC200%20KIT%20instruction%20manual.pdf#page=4"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableaux de commande PC100 et PC200 (voyants qui clignotent)",
+  "models": "PC100, PC200, avec boîtier de fusibles DS300",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole batterie moteur (B1) clignote",
+  "aliases": [
+   "PC100 B1 clignote",
+   "PC200 B1 clignote"
+  ],
+  "meaning": "La batterie moteur est déchargée.",
+  "steps": [
+   "Roulez pour la recharger, ou branchez un chargeur."
+  ],
+  "workshop": "Le garage teste la batterie moteur si cela revient.",
+  "safety": "",
+  "product": "Chargeur de maintien pour batterie moteur",
+  "rdv": "energie",
+  "source": "https://www.12voltplanet.co.uk/user/downloads/CBE%20PC100%20KIT%20&%20PC200%20KIT%20instruction%20manual.pdf#page=4"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableaux de commande PC100 et PC200 (voyants qui clignotent)",
+  "models": "PC200",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole de tension minimale (PC200)",
+  "aliases": [
+   "PC200 tension minimale",
+   "PC200 coupure 12 V"
+  ],
+  "meaning": "La batterie cellule est tombée à 10 V : le 12 V est coupé pour la protéger. Frigo et marchepied restent alimentés.",
+  "steps": [
+   "Rechargez : tout revient seul au-dessus de 12 V.",
+   "Éteignez puis rallumez le bouton général : le 12 V revient pendant 1 minute."
+  ],
+  "workshop": "L’atelier teste la batterie si cela revient.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.12voltplanet.co.uk/user/downloads/CBE%20PC100%20KIT%20&%20PC200%20KIT%20instruction%20manual.pdf#page=5"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableaux de commande PC100 et PC200 (voyants qui clignotent)",
+  "models": "PC100, PC200, avec boîtier de fusibles DS300",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole eaux usées clignote",
+  "aliases": [
+   "PC100 eaux usées clignote",
+   "PC200 eaux usées clignote"
+  ],
+  "meaning": "Le réservoir d’eaux usées est plein.",
+  "steps": [
+   "Videz-le sur une aire de service."
+  ],
+  "workshop": "S’il est vide, la sonde est encrassée ou en panne.",
+  "safety": "",
+  "product": "Produit d’entretien pour réservoir d’eaux usées",
+  "rdv": "energie",
+  "source": "https://www.12voltplanet.co.uk/user/downloads/CBE%20PC100%20KIT%20&%20PC200%20KIT%20instruction%20manual.pdf#page=4"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableaux de commande PC100 et PC200 (voyants qui clignotent)",
+  "models": "PC200",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole eau propre clignote (PC200)",
+  "aliases": [
+   "PC200 eau propre clignote"
+  ],
+  "meaning": "Le réservoir d’eau propre est vide.",
+  "steps": [
+   "Remplissez-le."
+  ],
+  "workshop": "S’il est plein, la sonde est à contrôler.",
+  "safety": "",
+  "product": "Sonde de niveau pour réservoir",
+  "rdv": "energie",
+  "source": "https://www.12voltplanet.co.uk/user/downloads/CBE%20PC100%20KIT%20&%20PC200%20KIT%20instruction%20manual.pdf#page=5"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande à écran PC210 (symboles et bips)",
+  "models": "PC210, PC210-ST",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Batterie cellule clignote, 1 bip",
+  "aliases": [
+   "PC210 B2 1 bip",
+   "PC210 réserve batterie"
+  ],
+  "meaning": "La batterie cellule passe en réserve (11,5 V).",
+  "steps": [
+   "Éteignez les gros appareils et rechargez bientôt."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://magnummotorhomes.co.uk/wp-content/uploads/2018/01/CBE-PC210-Install.pdf#page=35"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande à écran PC210 (symboles et bips)",
+  "models": "PC210, PC210-ST",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Batterie cellule clignote, 2 bips",
+  "aliases": [
+   "PC210 B2 2 bips"
+  ],
+  "meaning": "La batterie cellule est déchargée (10,5 V). L’alarme s’arrête au-dessus de 12,5 V.",
+  "steps": [
+   "Éteignez tout et rechargez maintenant : route, soleil ou borne."
+  ],
+  "workshop": "L’atelier teste la batterie si elle se vide vite.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://magnummotorhomes.co.uk/wp-content/uploads/2018/01/CBE-PC210-Install.pdf#page=35"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande à écran PC210 (symboles et bips)",
+  "models": "PC210, PC210-ST",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole de tension minimale",
+  "aliases": [
+   "PC210 coupure 12 V",
+   "PC210 tension minimale"
+  ],
+  "meaning": "La batterie cellule est tombée à 10 V : pompe, lumières et chauffage sont coupés pour la protéger.",
+  "steps": [
+   "Rechargez : tout revient seul quand la tension dépasse 13,5 V.",
+   "Un appui sur marche/arrêt remet le 12 V pendant 1 minute.",
+   "Sous 9,5 V, le tableau s’éteint complètement."
+  ],
+  "workshop": "L’atelier teste la batterie si cela revient.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://magnummotorhomes.co.uk/wp-content/uploads/2018/01/CBE-PC210-Install.pdf#page=35"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande à écran PC210 (symboles et bips)",
+  "models": "PC210, PC210-ST",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole batterie moteur clignote",
+  "aliases": [
+   "PC210 B1 clignote"
+  ],
+  "meaning": "La batterie moteur est sous 12 V. L’alarme s’arrête au-dessus de 12,5 V.",
+  "steps": [
+   "Roulez pour la recharger, ou branchez un chargeur."
+  ],
+  "workshop": "Le garage teste la batterie moteur si cela revient.",
+  "safety": "",
+  "product": "Chargeur de maintien pour batterie moteur",
+  "rdv": "energie",
+  "source": "https://magnummotorhomes.co.uk/wp-content/uploads/2018/01/CBE-PC210-Install.pdf#page=35"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande à écran PC210 (symboles et bips)",
+  "models": "PC210, PC210-ST",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole eau propre clignote",
+  "aliases": [
+   "PC210 eau propre clignote"
+  ],
+  "meaning": "Il reste moins de 10 % d’eau propre.",
+  "steps": [
+   "Remplissez : l’alarme s’arrête au-dessus de 20 %."
+  ],
+  "workshop": "S’il est plein, la sonde est à contrôler.",
+  "safety": "",
+  "product": "Sonde de niveau pour réservoir",
+  "rdv": "energie",
+  "source": "https://magnummotorhomes.co.uk/wp-content/uploads/2018/01/CBE-PC210-Install.pdf#page=35"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande à écran PC210 (symboles et bips)",
+  "models": "PC210, PC210-ST",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole eaux usées clignote",
+  "aliases": [
+   "PC210 eaux usées clignote"
+  ],
+  "meaning": "Le réservoir d’eaux usées est plein.",
+  "steps": [
+   "Videz-le sur une aire de service."
+  ],
+  "workshop": "S’il est vide, la sonde est encrassée ou en panne.",
+  "safety": "",
+  "product": "Produit d’entretien pour réservoir d’eaux usées",
+  "rdv": "energie",
+  "source": "https://magnummotorhomes.co.uk/wp-content/uploads/2018/01/CBE-PC210-Install.pdf#page=35"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande à écran PC210 (symboles et bips)",
+  "models": "PC210, PC210-ST",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "t1 / t0",
+  "aliases": [
+   "PC210 t1",
+   "PC210 t0"
+  ],
+  "meaning": "Réglage des bips : t1 = bips en marche, t0 = bips coupés.",
+  "steps": [
+   "Appuyez 2 secondes sur PROG pour ouvrir les réglages et choisir."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://magnummotorhomes.co.uk/wp-content/uploads/2018/01/CBE-PC210-Install.pdf#page=36"
+ },
+ {
+  "brand": "Schaudt",
+  "appliance": "Tableau de commande à écran DT 201 (triangle qui clignote et message)",
+  "models": "DT 201, DT 201 B (Hymer et autres marques)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "CHARGE",
+  "aliases": [
+   "CHARGE !",
+   "LADEN",
+   "DT 201 CHARGE"
+  ],
+  "meaning": "La batterie cellule est basse : moins de 12 V, ou moins de 15 % de réserve.",
+  "steps": [
+   "Branchez la borne ou roulez.",
+   "Éteignez les appareils 12 V : le système se coupe seul au bout de 5 minutes.",
+   "S’il est coupé, le tableau ne se rallume qu’au-dessus de 11 V."
+  ],
+  "workshop": "L’atelier teste la batterie si le message revient vite.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.aandncaravanservices.co.uk/resources/Schaudt%20DT%20201B.pdf#page=18"
+ },
+ {
+  "brand": "Schaudt",
+  "appliance": "Tableau de commande à écran DT 201 (triangle qui clignote et message)",
+  "models": "DT 201, DT 201 B (Hymer et autres marques)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "DEFECT !",
+  "aliases": [
+   "DEFECT",
+   "DEFEKT",
+   "DT 201 batterie usée",
+   "DT 201 capacité 50 %"
+  ],
+  "meaning": "La batterie cellule chargée tient moins de la moitié de sa capacité : elle est en fin de vie.",
+  "steps": [
+   "Notez l’âge de la batterie."
+  ],
+  "workshop": "L’atelier teste et remplace la batterie.",
+  "safety": "",
+  "product": "Batterie cellule neuve adaptée à votre camping-car",
+  "rdv": "energie",
+  "source": "https://www.aandncaravanservices.co.uk/resources/Schaudt%20DT%20201B.pdf#page=18"
+ },
+ {
+  "brand": "Schaudt",
+  "appliance": "Tableau de commande à écran DT 201 (triangle qui clignote et message)",
+  "models": "DT 201, DT 201 B (Hymer et autres marques)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "CHARGE ! et « ? »",
+  "aliases": [
+   "DT 201 batterie ?"
+  ],
+  "meaning": "Le tableau ne connaît pas la charge de la batterie : normal après un remplacement ou une remise en route.",
+  "steps": [
+   "Rechargez complètement sur la borne : l’affichage redevient juste."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.aandncaravanservices.co.uk/resources/Schaudt%20DT%20201B.pdf#page=19"
+ },
+ {
+  "brand": "Schaudt",
+  "appliance": "Tableau de commande à écran DT 201 (triangle qui clignote et message)",
+  "models": "DT 201, DT 201 B (Hymer et autres marques)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "CHARGE ! et DATE",
+  "aliases": [
+   "DT 201 DATE batterie"
+  ],
+  "meaning": "Le tableau demande une charge complète d’entretien.",
+  "steps": [
+   "Branchez la borne jusqu’à la charge complète."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.aandncaravanservices.co.uk/resources/Schaudt%20DT%20201B.pdf#page=19"
+ },
+ {
+  "brand": "Schaudt",
+  "appliance": "Tableau de commande à écran DT 201 (triangle qui clignote et message)",
+  "models": "DT 201, DT 201 B (Hymer et autres marques)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "DATE",
+  "aliases": [
+   "DT 201 DATE"
+  ],
+  "meaning": "La date n’a pas été réglée.",
+  "steps": [
+   "Réglez la date et l’heure dans le menu du tableau."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.aandncaravanservices.co.uk/resources/Schaudt%20DT%20201B.pdf#page=19"
+ },
+ {
+  "brand": "Schaudt",
+  "appliance": "Tableau de commande à écran DT 201 (triangle qui clignote et message)",
+  "models": "DT 201, DT 201 B (Hymer et autres marques)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Réservoir avec « ? »",
+  "aliases": [
+   "DT 201 réservoir ?"
+  ],
+  "meaning": "La sonde du réservoir ne répond pas bien (moteur arrêté).",
+  "steps": [
+   "Nettoyez l’intérieur du réservoir avec un produit prévu pour cela, puis rincez."
+  ],
+  "workshop": "L’atelier contrôle la sonde et ses fils.",
+  "safety": "",
+  "product": "Produit d’entretien pour réservoir d’eaux usées",
+  "rdv": "energie",
+  "source": "https://www.aandncaravanservices.co.uk/resources/Schaudt%20DT%20201B.pdf#page=19"
+ },
+ {
+  "brand": "Schaudt",
+  "appliance": "Tableau de commande à écran DT 201 (triangle qui clignote et message)",
+  "models": "DT 201, DT 201 B (Hymer et autres marques)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Prise 230 V qui clignote",
+  "aliases": [
+   "DT 201 230 V coupé",
+   "DT 201 prise clignote"
+  ],
+  "meaning": "Le courant de la borne s’est coupé ou a été débranché.",
+  "steps": [
+   "Vérifiez la prise de la borne et le disjoncteur.",
+   "Si vous l’avez débranché exprès, validez avec OK : le symbole disparaît."
+  ],
+  "workshop": "Si la borne marche ailleurs, l’atelier contrôle la prise du véhicule.",
+  "safety": "",
+  "product": "Câble de branchement camping de section suffisante",
+  "rdv": "energie",
+  "source": "https://www.aandncaravanservices.co.uk/resources/Schaudt%20DT%20201B.pdf#page=19"
+ },
+ {
+  "brand": "Schaudt",
+  "appliance": "Tableau de commande à écran DT 201 (triangle qui clignote et message)",
+  "models": "DT 201, DT 201 B (Hymer et autres marques)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Réservoir qui clignote",
+  "aliases": [
+   "DT 201 réservoir clignote"
+  ],
+  "meaning": "L’eau propre est vide ou les eaux usées sont pleines.",
+  "steps": [
+   "Remplissez ou videz selon le symbole.",
+   "L’alarme des réservoirs se coupe dans le menu."
+  ],
+  "workshop": "Si l’affichage est faux, la sonde est à contrôler.",
+  "safety": "",
+  "product": "Produit d’entretien pour réservoir d’eaux usées",
+  "rdv": "energie",
+  "source": "https://www.aandncaravanservices.co.uk/resources/Schaudt%20DT%20201B.pdf#page=19"
+ },
+ {
+  "brand": "Schaudt",
+  "appliance": "Tableau de commande à écran DT 201 (triangle qui clignote et message)",
+  "models": "DT 201, DT 201 B (Hymer et autres marques)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Température avec « ? »",
+  "aliases": [
+   "DT 201 température ?"
+  ],
+  "meaning": "La sonde de température est en panne.",
+  "steps": [
+   "Notez si c’est l’intérieur ou l’extérieur."
+  ],
+  "workshop": "L’atelier remplace la sonde.",
+  "safety": "",
+  "product": "Thermomètre intérieur / extérieur pour camping-car",
+  "rdv": "energie",
+  "source": "https://www.aandncaravanservices.co.uk/resources/Schaudt%20DT%20201B.pdf#page=19"
+ },
+ {
+  "brand": "Schaudt",
+  "appliance": "Tableau de commande à écran DT 201 (triangle qui clignote et message)",
+  "models": "DT 201, DT 201 B (Hymer et autres marques)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Marchepied et bip",
+  "aliases": [
+   "DT 201 marchepied"
+  ],
+  "meaning": "Le marchepied est sorti alors que le moteur tourne.",
+  "steps": [
+   "Arrêtez-vous et rentrez-le.",
+   "S’il est bien rentré, coupez le bip dans le menu et regardez l’état du marchepied avant chaque départ."
+  ],
+  "workshop": "L’atelier contrôle le contact du marchepied.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.aandncaravanservices.co.uk/resources/Schaudt%20DT%20201B.pdf#page=20"
+ },
+ {
+  "brand": "Schaudt",
+  "appliance": "Tableau de commande à écran DT 201 (triangle qui clignote et message)",
+  "models": "DT 201, DT 201 B (Hymer et autres marques)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Bouteille de gaz qui clignote",
+  "aliases": [
+   "DT 201 bouteille de gaz",
+   "DT 201 gaz vide"
+  ],
+  "meaning": "Une bouteille de gaz est vide, ou les deux (avec un inverseur automatique).",
+  "steps": [
+   "Remplacez la bouteille vide.",
+   "Fermez toujours le robinet avant de la débrancher."
+  ],
+  "workshop": "L’atelier contrôle l’inverseur si le symbole reste.",
+  "safety": "Changez la bouteille dehors ou coffre ouvert, sans flamme ni cigarette.",
+  "product": "Aucun produit nécessaire",
+  "rdv": "energie",
+  "source": "https://www.aandncaravanservices.co.uk/resources/Schaudt%20DT%20201B.pdf#page=20"
+ },
+ {
+  "brand": "Pilote",
+  "appliance": "Tableau de commande avec échelle en pourcentage",
+  "models": "Pilote Explorateur 2010 et tableaux semblables",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Voyant rouge « recharger la batterie »",
+  "aliases": [
+   "Pilote voyant rouge batterie",
+   "alerte décharge Pilote"
+  ],
+  "meaning": "La batterie cellule n’a pas été bien rechargée depuis plus de 20 jours, ou il reste moins de 15 %.",
+  "steps": [
+   "Branchez la borne pendant 12 à 24 heures."
+  ],
+  "workshop": "L’atelier teste la batterie si le voyant revient vite.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/pilote_Explorateur_G742_2010.pdf#page=25"
+ },
+ {
+  "brand": "Pilote",
+  "appliance": "Tableau de commande avec échelle de voyants vert, jaune, rouge",
+  "models": "Pilote Aventura 2012 et tableaux semblables",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Voyants jaunes de la batterie",
+  "aliases": [
+   "Pilote voyants jaunes"
+  ],
+  "meaning": "La batterie est en partie déchargée (moins de 12,4 V).",
+  "steps": [
+   "Rechargez dès que possible : route, soleil ou borne."
+  ],
+  "workshop": "",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/Pilote%20Aventura%202012.pdf#page=27"
+ },
+ {
+  "brand": "Pilote",
+  "appliance": "Tableau de commande avec échelle de voyants vert, jaune, rouge",
+  "models": "Pilote Aventura 2012 et tableaux semblables",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Voyants rouges de la batterie",
+  "aliases": [
+   "Pilote voyants rouges"
+  ],
+  "meaning": "La batterie est vide (moins de 11,6 V).",
+  "steps": [
+   "Éteignez les appareils 12 V et rechargez tout de suite."
+  ],
+  "workshop": "L’atelier teste la batterie si elle ne remonte pas.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/Pilote%20Aventura%202012.pdf#page=27"
+ },
+ {
+  "brand": "Pilote",
+  "appliance": "Tableau de commande avec échelle de voyants vert, jaune, rouge",
+  "models": "Pilote Aventura 2012 et tableaux semblables",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Alarme batterie (moins de 11 V)",
+  "aliases": [
+   "Pilote alarme batterie"
+  ],
+  "meaning": "La batterie cellule va se vider complètement.",
+  "steps": [
+   "Éteignez tous les appareils 12 V.",
+   "Démarrez le moteur ou branchez la borne.",
+   "Contrôlez la tension le matin, avant d’allumer quoi que ce soit."
+  ],
+  "workshop": "L’atelier teste la batterie si cela revient.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/Pilote%20Aventura%202012.pdf#page=29"
+ },
+ {
+  "brand": "Pilote",
+  "appliance": "Tableau de commande avec échelle de voyants vert, jaune, rouge",
+  "models": "Pilote Aventura 2012 et tableaux semblables",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Voyant 230 V éteint, câble branché",
+  "aliases": [
+   "Pilote 230 V éteint"
+  ],
+  "meaning": "Le courant de la borne n’arrive pas.",
+  "steps": [
+   "Vérifiez la borne du camping.",
+   "Réarmez une fois le disjoncteur de la cellule."
+  ],
+  "workshop": "Si le disjoncteur ressaute, contrôle du circuit 230 V à l’atelier.",
+  "safety": "Présence de 230 V : ne démontez rien.",
+  "product": "Câble de branchement camping de section suffisante",
+  "rdv": "energie",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/Pilote%20Aventura%202012.pdf#page=30"
+ },
+ {
+  "brand": "Schaudt",
+  "appliance": "Centrale à aiguille avec témoin d’alarme (ancien tableau)",
+  "models": "Centrale montée sur Pilote 2003 (bloc EBL 264-9)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Témoin batterie clignote",
+  "aliases": [
+   "Schaudt témoin alarme batterie",
+   "témoin 10,8 V"
+  ],
+  "meaning": "La batterie cellule est sous 10,8 V : presque vide.",
+  "steps": [
+   "Rechargez tout de suite : borne ou route."
+  ],
+  "workshop": "L’atelier teste la batterie si elle ne remonte pas.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/MANUELPILOTEFR03.pdf#page=20"
+ },
+ {
+  "brand": "Scheiber",
+  "appliance": "Centrale électrique avec bouton test (ancien tableau)",
+  "models": "Scheiber 36.24110.00 (Pilote 2003)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Voyant eaux usées allumé",
+  "aliases": [
+   "Scheiber eaux usées"
+  ],
+  "meaning": "Le réservoir d’eaux usées est plein.",
+  "steps": [
+   "Videz-le sur une aire de service."
+  ],
+  "workshop": "S’il est vide, la sonde est encrassée ou en panne.",
+  "safety": "",
+  "product": "Produit d’entretien pour réservoir d’eaux usées",
+  "rdv": "energie",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/MANUELPILOTEFR03.pdf#page=23"
+ },
+ {
+  "brand": "Scheiber",
+  "appliance": "Centrale électrique avec bouton test (ancien tableau)",
+  "models": "Scheiber 36.24110.00 (Pilote 2003)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Voyant 230 V éteint, câble branché",
+  "aliases": [
+   "Scheiber 230 V éteint"
+  ],
+  "meaning": "Le chargeur ne reçoit pas le courant de la borne.",
+  "steps": [
+   "Vérifiez la borne et le câble.",
+   "Réarmez une fois le disjoncteur de la cellule."
+  ],
+  "workshop": "L’atelier contrôle le chargeur si la borne marche.",
+  "safety": "Présence de 230 V : ne démontez rien.",
+  "product": "Câble de branchement camping de section suffisante",
+  "rdv": "energie",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/MANUELPILOTEFR03.pdf#page=23"
  }
 ]
