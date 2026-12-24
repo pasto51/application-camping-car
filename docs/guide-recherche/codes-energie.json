@@ -15814,5 +15814,119 @@
   "product": "Aucun produit nécessaire",
   "rdv": "energie",
   "source": "https://www.aandncaravanservices.co.uk/resources/Schaudt%20DT%20201B.pdf#page=20"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande PC180 (symboles qui clignotent)",
+  "models": "PC180-ST et tableaux PC180 proches (Challenger, Chausson et marques du groupe)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Voyant du bouton général clignote",
+  "aliases": [
+   "PC180 bouton général clignote",
+   "CBE ON/OFF clignote"
+  ],
+  "meaning": "La batterie cellule est à plat : la coupure automatique du 12 V est proche.",
+  "steps": [
+   "Éteignez les appareils inutiles et rechargez : route, soleil ou borne.",
+   "À 10 V, le tableau coupe tout le 12 V tout seul, sauf le frigo, le marchepied et ce qui est branché directement sur la batterie.",
+   "Un appui sur le bouton général remet le 12 V pendant environ une minute."
+  ],
+  "workshop": "L’atelier teste la batterie si elle se vide vite.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.cbe.it/en/asset-frontend-path/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6Mzc2NjZ9.7NrToAubjOyaeB9D9y937BpI1vGkQVyP1Gwuai_-V5o"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande PC180 (symboles qui clignotent)",
+  "models": "PC180-ST et tableaux PC180 proches (Challenger, Chausson et marques du groupe)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole batterie cellule (B2) clignote",
+  "aliases": [
+   "PC180 B2 clignote"
+  ],
+  "meaning": "La batterie cellule est déchargée (moins de 11 V).",
+  "steps": [
+   "Éteignez les appareils 12 V et rechargez : route, soleil ou borne.",
+   "Batterie complètement vide : comptez au moins 10 heures de charge."
+  ],
+  "workshop": "L’atelier teste la batterie si elle ne remonte pas.",
+  "safety": "",
+  "product": "Chargeur de batterie adapté à votre type de batterie",
+  "rdv": "energie",
+  "source": "https://www.cbe.it/en/asset-frontend-path/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6Mzc2NjZ9.7NrToAubjOyaeB9D9y937BpI1vGkQVyP1Gwuai_-V5o"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande PC180 (symboles qui clignotent)",
+  "models": "PC180-ST et tableaux PC180 proches (Challenger, Chausson et marques du groupe)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole batterie moteur (B1) clignote",
+  "aliases": [
+   "PC180 B1 clignote"
+  ],
+  "meaning": "La batterie moteur est déchargée (moins de 12 V).",
+  "steps": [
+   "Roulez pour la recharger, ou branchez-vous à une borne : le bloc de charge l’entretient doucement."
+  ],
+  "workshop": "Le garage teste la batterie moteur si cela revient.",
+  "safety": "",
+  "product": "Chargeur de maintien pour batterie moteur",
+  "rdv": "energie",
+  "source": "https://www.cbe.it/en/asset-frontend-path/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6Mzc2NjZ9.7NrToAubjOyaeB9D9y937BpI1vGkQVyP1Gwuai_-V5o"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande PC180 (symboles qui clignotent)",
+  "models": "PC180-ST et tableaux PC180 proches (Challenger, Chausson et marques du groupe)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole eau propre clignote",
+  "aliases": [
+   "PC180 eau propre clignote"
+  ],
+  "meaning": "Le réservoir d’eau propre est vide.",
+  "steps": [
+   "Remplissez-le."
+  ],
+  "workshop": "S’il est plein, la sonde est à contrôler.",
+  "safety": "",
+  "product": "Sonde de niveau pour réservoir",
+  "rdv": "energie",
+  "source": "https://www.cbe.it/en/asset-frontend-path/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6Mzc2NjZ9.7NrToAubjOyaeB9D9y937BpI1vGkQVyP1Gwuai_-V5o"
+ },
+ {
+  "brand": "CBE",
+  "appliance": "Tableau de commande PC180 (symboles qui clignotent)",
+  "models": "PC180-ST et tableaux PC180 proches (Challenger, Chausson et marques du groupe)",
+  "kind": "energie",
+  "eq": [
+   "panneau"
+  ],
+  "code": "Symbole eaux usées clignote",
+  "aliases": [
+   "PC180 eaux usées clignote"
+  ],
+  "meaning": "Le réservoir d’eaux usées est plein.",
+  "steps": [
+   "Videz-le sur une aire de service."
+  ],
+  "workshop": "S’il est vide, la sonde est encrassée ou en panne.",
+  "safety": "",
+  "product": "Produit d’entretien pour réservoir d’eaux usées",
+  "rdv": "energie",
+  "source": "https://www.cbe.it/en/asset-frontend-path/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6Mzc2NjZ9.7NrToAubjOyaeB9D9y937BpI1vGkQVyP1Gwuai_-V5o"
  }
 ]

@@ -17,3 +17,4 @@
 - Voiture au chaud : 24 °C dehors, 40 °C dedans en 30 minutes, confirmé (canton de Fribourg) ; l'ombre et la vitre entrouverte ne suffisent pas.
 - Extincteur : pas obligatoire en France pour un camping-car privé, quel que soit le poids (Camping-Car Magazine, FFCC) ; conseillé, et obligatoire dans plusieurs pays.
 - Voiture tractée roues au sol avec un cadre : interdit en France hors dépannage (réponses ministérielles de 2014, 2016 et 2018, FFCC). Remorque porte-voiture seulement.
+- Tableaux CBE PC180 : codes repris de la notice officielle de CBE. L'affirmation « la batterie ne charge que si le tableau est allumé » n'est PAS confirmée par CBE (régulateur solaire relié directement à la batterie) : ne pas la publier.
