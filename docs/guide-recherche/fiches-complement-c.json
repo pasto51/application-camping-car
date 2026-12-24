@@ -544,5 +544,301 @@
    }
   ],
   "confiance": "faible"
+ },
+ {
+  "id": "aides-voyage-long",
+  "theme": "admin",
+  "type": "vie",
+  "titre": "RSA, chômage, minimum vieillesse : combien de temps puis-je partir ?",
+  "mots": [
+   "rsa et voyage",
+   "chômage et voyage",
+   "aspa étranger",
+   "minimum vieillesse voyage",
+   "partir à l'étranger allocation",
+   "perdre ses aides",
+   "caf voyage",
+   "france travail absence",
+   "rsa camping-car"
+  ],
+  "reponse": "Ces aides demandent de vivre surtout en France. Repères : 35 jours d'absence par an pour le chômage, 92 jours à l'étranger pour le RSA, plus de 9 mois par an en France pour le minimum vieillesse. Une retraite ordinaire, elle, n'est pas limitée.",
+  "verifier": [
+   {
+    "quoi": "Quelle aide touchez-vous ?",
+    "comment": "Regardez le nom exact sur votre relevé.",
+    "si": "Pension de retraite de vos cotisations : pas de limite de voyage. Minimum vieillesse (Aspa) : oui, une limite."
+   },
+   {
+    "quoi": "Combien de jours cette année ?",
+    "comment": "Additionnez tous vos séjours depuis le 1er janvier.",
+    "si": "Proche de la limite : écrivez à l'organisme avant de partir."
+   }
+  ],
+  "etapes": [
+   "Notez chaque date de sortie et de retour en France.",
+   "Chômage : déclarez toute absence de plus de 7 jours avant de partir.",
+   "RSA et minimum vieillesse : prévenez la Caf ou la caisse de retraite d'un long séjour.",
+   "Gardez les preuves : tickets de ferry, de péage, de camping."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Chômage : au-delà de 35 jours d'absence cumulés dans l'année civile, vous n'êtes plus considéré comme disponible (France Travail)",
+   "RSA : 92 jours à l'étranger au plus dans l'année ; au-delà, seuls les mois complets passés en France sont payés",
+   "Minimum vieillesse (Aspa) : avoir son foyer permanent en France, ou y séjourner plus de 9 mois dans l'année (service-public.gouv.fr)"
+  ],
+  "attention": "Ne pas déclarer un long séjour peut obliger à tout rembourser.",
+  "astuce": "Ces règles changent : demandez une réponse écrite à l'organisme, elle vous protège.",
+  "voir": [
+   "secu-nomade",
+   "domiciliation",
+   "vivre-annee"
+  ],
+  "sources": [
+   {
+    "url": "https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-changements-de-situation/declarer-une-absence.html",
+    "titre": "France Travail — Déclarer une absence",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.aide-sociale.fr/rsa-absence-territoire-francais/",
+    "titre": "Aide-sociale.fr — RSA et absence du territoire",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16871",
+    "titre": "Service-public — Allocation de solidarité aux personnes âgées (Aspa)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "phares-jaunis",
+  "theme": "porteur",
+  "type": "panne",
+  "titre": "Mes phares sont jaunes ou voilés",
+  "mots": [
+   "phares jaunis",
+   "phares opaques",
+   "phares ternes",
+   "phares voilés",
+   "je vois mal la nuit phares",
+   "rénover les phares",
+   "contrôle technique phares"
+  ],
+  "reponse": "C'est le vernis du plastique qui a vieilli au soleil. Un kit de rénovation de phares suffit s'ils sont seulement voilés en surface. S'ils sont fendus ou embués dedans, il faut les remplacer.",
+  "verifier": [
+   {
+    "quoi": "Dehors ou dedans ?",
+    "comment": "Passez un doigt mouillé sur le phare.",
+    "si": "Il s'éclaircit : c'est la surface, un kit suffit. Rien ne change : le voile est à l'intérieur."
+   },
+   {
+    "quoi": "L'ampoule",
+    "comment": "Les deux phares éclairent-ils pareil ?",
+    "si": "Un seul est faible : changez d'abord les ampoules, par paire."
+   }
+  ],
+  "etapes": [
+   "Lavez et séchez les phares.",
+   "Protégez la carrosserie autour avec le ruban de masquage du kit.",
+   "Poncez puis polissez en suivant la notice du kit.",
+   "Finissez toujours par le vernis anti-UV : sans lui, le jaune revient en quelques mois."
+  ],
+  "solutions": [
+   {
+    "nom": "Kit de rénovation avec vernis anti-UV",
+    "pour": "Voile en surface",
+    "plus": "Une heure de travail",
+    "moins": "À refaire un jour",
+    "budget": "Moins de 50 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Rénovation par un professionnel",
+    "pour": "Phares très jaunes",
+    "plus": "Tient plus longtemps",
+    "moins": "",
+    "budget": "80 à 120 € environ",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Phares neufs",
+    "pour": "Fendus, buée dedans",
+    "plus": "Éclairage d'origine",
+    "moins": "Cher",
+    "budget": "Plus de 300 € par phare",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Phare très opaque au contrôle technique : contre-visite à passer sous deux mois"
+  ],
+  "attention": "",
+  "astuce": "Une housse ou un parking à l'ombre ralentit beaucoup le jaunissement.",
+  "voir": [
+   "ct-preparer-la-veille",
+   "p_feux",
+   "nuit"
+  ],
+  "sources": [
+   {
+    "url": "https://blog.hunyvers.com/phares-de-camping-car-opaques/",
+    "titre": "Hunyvers — Rénover les phares opaques de son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.odopass.fr/blog/phare-opaque-terni-controle-technique-eviter-contre-visite-guide-complet",
+    "titre": "Odopass — Phare opaque et contrôle technique 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "videoprojecteur",
+  "theme": "multimedia",
+  "type": "projet",
+  "titre": "Regarder un film avec un petit vidéoprojecteur",
+  "mots": [
+   "vidéoprojecteur",
+   "mini projecteur",
+   "cinéma en camping-car",
+   "projecteur batterie",
+   "projeter un film dehors",
+   "écran de cinéma"
+  ],
+  "reponse": "Prenez un modèle de moins de 1,5 kg qui se recharge en USB-C. Il prend peu de place et use peu : un film de deux heures vide environ 10 % d'une batterie de 100 Ah.",
+  "verifier": [
+   {
+    "quoi": "Votre prise USB-C",
+    "comment": "Regardez les watts écrits dessus et la mention « PD ».",
+    "si": "Moins de 45 W ou pas de « PD » : ajoutez une prise 12 V plus puissante."
+   },
+   {
+    "quoi": "La lumière",
+    "comment": "Pouvez-vous faire le noir ?",
+    "si": "Non : gardez une télévision, l'image sera pâle."
+   }
+  ],
+  "etapes": [
+   "Projetez sur un store clair ou un écran souple.",
+   "Téléchargez le film avant : le réseau peut manquer.",
+   "Reliez une petite enceinte, le son intégré est faible."
+  ],
+  "solutions": [
+   {
+    "nom": "Projecteur à batterie intégrée",
+    "pour": "Soirées dehors",
+    "plus": "Aucun fil",
+    "moins": "Une à deux heures et demie d'autonomie",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Projecteur en USB-C",
+    "pour": "Usage régulier",
+    "plus": "Marche tant que la batterie cellule tient",
+    "moins": "Prise puissante nécessaire",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Télévision 12 V",
+    "pour": "Tous les soirs, en journée",
+    "plus": "Image nette même au jour",
+    "moins": "Prend de la place",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Consommation : 45 à 65 watts au plus",
+   "Film de deux heures : 9 à 13 Ah sur la batterie 12 V",
+   "300 à 500 lumens suffisent dans le noir"
+  ],
+  "attention": "",
+  "astuce": "Le soir dehors, baissez le son : la voix porte loin sur une aire.",
+  "voir": [
+   "batterie-tele",
+   "multimedia-tele-choisir",
+   "multimedia-musique-bruit"
+  ],
+  "sources": [
+   {
+    "url": "https://pico-projecteurs.fr/blog/mini-projecteur-camping-car/",
+    "titre": "Pico Projecteurs — Vidéoprojecteur camping-car : brancher et choisir",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "vomi-nettoyer",
+  "theme": "entretien",
+  "type": "panne",
+  "titre": "Quelqu'un a vomi dans le camping-car",
+  "mots": [
+   "vomi",
+   "vomissure",
+   "enfant malade tissu",
+   "odeur de vomi",
+   "nettoyer un siège",
+   "mal des transports nettoyage",
+   "moquette tachée"
+  ],
+  "reponse": "Aérez, mettez des gants, retirez le plus gros sans frotter, tamponnez, puis passez un nettoyant enzymatique pour tissus. C'est lui qui supprime l'odeur : un parfum ne fait que la cacher.",
+  "verifier": [
+   {
+    "quoi": "Jusqu'où est-ce descendu ?",
+    "comment": "Ouvrez la housse et touchez la mousse.",
+    "si": "Mousse mouillée : sortez-la, traitez-la et séchez-la à part."
+   },
+   {
+    "quoi": "Est-ce une maladie ?",
+    "comment": "Une autre personne est-elle malade ?",
+    "si": "Oui : lavez-vous bien les mains, gardez une serviette par personne."
+   }
+  ],
+  "etapes": [
+   "Retirez la matière avec une spatule ou du papier, sans l'écraser.",
+   "Tamponnez à l'eau froide ou tiède, jamais chaude : la chaleur fixe l'odeur.",
+   "Vaporisez le nettoyant enzymatique et laissez agir le temps écrit dessus.",
+   "Séchez à fond, fenêtres et lanterneaux ouverts."
+  ],
+  "solutions": [
+   {
+    "nom": "Nettoyant enzymatique pour tissus",
+    "pour": "Siège, coussin, moquette, matelas",
+    "plus": "Supprime l'odeur à la source",
+    "moins": "Il faut le laisser agir",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Nettoyage par injection et aspiration",
+    "pour": "Mousse atteinte, odeur qui revient",
+    "plus": "En profondeur",
+    "moins": "Rendez-vous, séchage",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "Gardez un nécessaire prêt : sacs fermés, gants, papier, nettoyant.",
+  "voir": [
+   "mal-transports",
+   "tissus-taches",
+   "odeur-animaux"
+  ],
+  "sources": [
+   {
+    "url": "https://www.proxiauto.fr/comment-nettoyer-vomi-voiture/",
+    "titre": "Proxi Auto — Comment nettoyer du vomi dans une voiture",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
  }
 ]
