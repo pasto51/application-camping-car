@@ -1,0 +1,5029 @@
+[
+ {
+  "theme": "eau",
+  "probleme": "Mon réservoir d'eaux grises a gelé, je ne peux plus le vider",
+  "variantes": [
+   "bac eaux usées gelé",
+   "vidange eaux grises bloquée par la glace",
+   "réservoir sous le châssis pris en glace",
+   "eaux sales gelées en roulant"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "deja": "c_tank_gel",
+  "solutions_vues": [
+   "Le réservoir suspendu sous le véhicule, sans isolation, gèle le premier",
+   "Mettre dedans un antigel non toxique prévu pour camping-car (pas l'antigel de voiture)",
+   "Faire isoler le réservoir et poser une résistance ou un film chauffant collé dessous",
+   "Laisser la vanne ouverte à l'arrêt avec un bac souple dessous : la glace se démoule facilement",
+   "Vider à moitié pleine : garder de la place pour verser de l'eau chaude en cas de prise en glace",
+   "Un professionnel peut diriger une gaine d'air chaud du chauffage vers le réservoir"
+  ],
+  "sources": [
+   "https://www.husvagnochcamping.se/artiklar/tips-och-rad/20250224/vi-undersoker-klarar-tankarna-kylan/",
+   "https://campingsverige.se/vintercamping",
+   "https://fdm.dk/node/13297",
+   "https://www.camperteam.pl/forum/printview.php?t=3244&start=0",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/ketju-83729464/",
+   "https://bobilverden.no/nyt-norsk-vinter-bobil-pa-sommerdekk/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "La vanne de vidange des eaux grises est bloquée par la glace alors que le réservoir est chauffé",
+  "variantes": [
+   "robinet eaux grises gelé",
+   "le réservoir est isolé mais la vanne ne s'ouvre plus",
+   "tuyau de vidange bouché par un glaçon"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "c_tank_gel",
+  "solutions_vues": [
+   "C'est la vanne et le bout de tuyau, non chauffés, qui gèlent en premier",
+   "Demander à l'atelier un cordon chauffant autour de la vanne et une isolation",
+   "Tuyau de sortie le plus court possible, en pente, sans partie à plat",
+   "Ne pas forcer : réchauffer doucement, puis ouvrir",
+   "Vanne placée à l'intérieur sur les véhicules prévus pour l'hiver"
+  ],
+  "sources": [
+   "https://www.husvagnochcamping.se/artiklar/tips-och-rad/20250224/vi-undersoker-klarar-tankarna-kylan/",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/ketju-83729464/",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/pakkaset-mietitytt/",
+   "https://caravanclub.se/content/uploads/FMC_NR_06_2020_201206.pdf",
+   "https://www.camperteam.pl/forum/printview.php?t=3244&start=0"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Mon tuyau d'eaux grises se bouche avec de la glace quand je roule vanne ouverte",
+  "variantes": [
+   "je roule robinet ouvert et ça gèle",
+   "le reste d'eau gèle dans le tuyau en roulant"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Le fond d'eau du réservoir éclabousse dans le tuyau et gèle au vent de la route",
+   "Vider entièrement puis fermer la vanne avant de partir",
+   "Antigel non toxique dans le réservoir avant de rouler"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/ketju-83729464/",
+   "https://www.camperteam.pl/forum/printview.php?t=3244&start=0"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Dans quel ordre chauffer et remplir l'eau quand il gèle ?",
+  "variantes": [
+   "je peux mettre de l'eau tout de suite en hiver ?",
+   "quand remplir le réservoir par grand froid",
+   "première mise en eau par -10"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "D'abord chauffer le véhicule à fond, un jour ou deux par grand froid, puis seulement mettre l'eau",
+   "Pour partir, faire l'inverse : vider toute l'eau, puis couper le chauffage",
+   "Ne pas ouvrir les robinets ni lancer la pompe tant que l'intérieur n'est pas chaud : une goutte gelée peut casser la pompe",
+   "Refermer la vanne antigel du chauffe-eau seulement une fois l'intérieur chaud"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/pakkaset-mietitytt/",
+   "https://bobilverden.no/nyt-norsk-vinter-bobil-pa-sommerdekk/",
+   "https://www.camperteam.pl/forum/printview.php?t=37854&start=60"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Ma pompe à eau ne démarre plus après une nuit de gel",
+  "variantes": [
+   "pompe à eau gelée",
+   "la pompe ronfle pas du tout après le froid",
+   "pompe cassée par le gel"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "h_pompe",
+  "solutions_vues": [
+   "De l'eau est restée dans le corps de la pompe et a gelé",
+   "Chauffer l'intérieur plusieurs heures avant de réessayer",
+   "Au moment de vider, faire tourner la pompe quelques secondes à vide pour chasser le reste d'eau",
+   "Vider aussi le petit filtre placé devant la pompe",
+   "Pompe fendue : la remplacer"
+  ],
+  "sources": [
+   "https://www.camperteam.pl/forum/printview.php?t=37854&start=60",
+   "https://www.husvagnochcamping.se/artiklar/tips-och-rad/20250224/vi-undersoker-klarar-tankarna-kylan/",
+   "https://www.bobilforeningen.no/informasjon/nyheter/vis/?T=Frostsikring+av+bobil&ID=16792"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Mes tuyaux d'eau gèlent dans les parois ou sous le plancher alors que le chauffage marche",
+  "variantes": [
+   "plus d'eau le matin mais il fait chaud dedans",
+   "bouchon de glace dans les tuyaux",
+   "l'eau ne coule plus au robinet de la salle de bain"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Le tuyau passe trop près d'une paroi froide, d'une porte arrière ou d'une grille d'aération",
+   "Laisser l'air chaud circuler : ouvrir placards et coffres, ne rien entasser contre les tuyaux",
+   "Rester au-dessus de 15 °C la nuit et ne pas trop baisser le chauffage",
+   "Faire isoler les tuyaux, ou les faire passer contre une gaine d'air chaud",
+   "Le chauffage électrique seul ne réchauffe pas les endroits cachés comme le fait l'air pulsé"
+  ],
+  "sources": [
+   "https://www.dcu.dk/da/artikler/dur-din-vogn-til-vintercamping",
+   "https://www.husvagnochcamping.se/artiklar/tips-och-rad/20250224/vi-undersoker-klarar-tankarna-kylan/",
+   "https://www.husbilhusvagn.se/nyheter/vinter-i-platis-sista-delen",
+   "https://www.camperteam.pl/forum/printview.php?t=37854&start=60",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/hui-paljonko-vesijarjestelma-kestaa-pakkasta/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "En roulant longtemps par grand froid, l'eau gèle à l'arrière alors que la cabine est chaude",
+  "variantes": [
+   "eau gelée à l'arrivée",
+   "le chauffage s'est arrêté en roulant et les tuyaux ont gelé",
+   "plus d'eau après la route en hiver"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Le chauffage de la cabine réchauffe la sonde de température : le chauffage de la cellule s'arrête et l'arrière gèle",
+   "Régler le chauffage de la cellule plus haut, ou baisser l'air de la cabine",
+   "Avec un chauffage à eau : mettre la pompe de circulation en marche continue",
+   "Vérifier que le chauffage de la cellule peut être utilisé en roulant (détendeur avec sécurité en cas d'accident)"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/ketju-68141129/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Comment vivre dans le camping-car en hiver sans remplir le réservoir d'eau ?",
+  "variantes": [
+   "camper en hiver sans eau",
+   "bidon d'eau à la place du réservoir",
+   "vaisselle sans utiliser le circuit d'eau"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Bidon alimentaire de 10 litres avec robinet posé sur le plan de travail",
+   "Bouteilles d'eau remplies pour rincer les toilettes et se laver les mains",
+   "Bassine dans l'évier, vidée à la main au point de vidange",
+   "Prendre la douche et faire la vaisselle dans les sanitaires du camping"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/liikkeelle-talvella/",
+   "https://www.husvagnochcamping.se/artiklar/tips-och-rad/20250224/vi-undersoker-klarar-tankarna-kylan/",
+   "https://bobilverden.no/nyt-norsk-vinter-bobil-pa-sommerdekk/",
+   "https://www.husbilhusvagn.se/nyheter/vinter-i-platis-sista-delen"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "La vanne antigel de mon chauffe-eau s'ouvre et vide toute mon eau",
+  "variantes": [
+   "FrostControl se déclenche",
+   "mon chauffe-eau se vide tout seul la nuit",
+   "l'eau coule sous le camping-car quand il fait froid",
+   "impossible de refermer la vanne antigel"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "C'est normal : la vanne vide le chauffe-eau quand il fait environ 3 °C autour d'elle, pour éviter qu'il éclate",
+   "Chauffer d'abord l'intérieur, attendre que l'endroit de la vanne soit bien réchauffé (environ 8 °C selon des utilisateurs), puis la réarmer",
+   "Ne jamais la bloquer fermée avec un objet : le chauffe-eau peut éclater",
+   "Sur les modèles électriques, une coupure du 12 V l'ouvre aussi",
+   "Si elle ne tient plus alors qu'il fait chaud : atelier"
+  ],
+  "sources": [
+   "https://campingferie.dk/vintercamping-for-foerste-gang/",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/hui-paljonko-vesijarjestelma-kestaa-pakkasta/",
+   "https://www.camperteam.pl/forum/printview.php?t=37854&start=60"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Quel antigel puis-je mettre dans l'eau, les siphons et les eaux grises ?",
+  "variantes": [
+   "antigel de voiture dans les eaux grises",
+   "liquide de refroidissement dans les siphons",
+   "produit hivernage camping-car"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Seulement un antigel non toxique vendu pour les camping-cars",
+   "L'antigel de voiture (glycol) est un poison pour les animaux et un déchet spécial",
+   "Quelques verres dans chaque siphon après chaque sortie d'hiver",
+   "Rincer le circuit avant de le réutiliser"
+  ],
+  "sources": [
+   "https://www.bobilforeningen.no/informasjon/nyheter/vis/?T=Frostsikring+av+bobil&ID=16792",
+   "https://campingsverige.se/vintercamping",
+   "https://www.camperteam.pl/forum/printview.php?t=37854&start=60",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/ketju-83729464/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Des morceaux de glace ont cassé les sondes de mon réservoir d'eaux grises",
+  "variantes": [
+   "jauge eaux grises cassée après le gel",
+   "un glaçon tape dans le réservoir en roulant"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Un bloc de glace décollé frappe l'intérieur du réservoir en roulant",
+   "Ne pas rouler avec un réservoir à moitié gelé : le dégeler et le vider avant",
+   "Remplacer les sondes à l'atelier"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/matkailuauto-ty-k-yt-ss/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Mon circuit d'eau est gelé : comment le dégeler sans tout casser ?",
+  "variantes": [
+   "dégeler les tuyaux du camping-car",
+   "tout est pris en glace, que faire"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "c_tank_gel",
+  "solutions_vues": [
+   "Couper la pompe (retirer son fusible)",
+   "Réchauffer lentement tout l'intérieur, placards et coffres ouverts",
+   "Quand l'eau coule de nouveau, contrôler chaque raccord avant de laisser la pompe sous tension",
+   "La glace pousse les tuyaux hors des raccords : chercher les fuites",
+   "Pas de flamme ni de décapeur thermique sur les tuyaux en plastique"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/talvivinkkien-muistilista/",
+   "https://www.camperteam.pl/forum/printview.php?t=37854&start=60",
+   "https://www.bobilforeningen.no/informasjon/nyheter/vis/?T=Frostsikring+av+bobil&ID=16792"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Je veux chauffer mon réservoir d'eau ou d'eaux grises : quelle résistance choisir ?",
+  "variantes": [
+   "résistance chauffante réservoir camping-car",
+   "tapis chauffant bac eaux usées",
+   "câble chauffant eaux grises",
+   "film chauffant 12 V ou 230 V"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Tapis chauffant collé sous le réservoir, avec boîtier isolant autour",
+   "Résistance plongée dans le réservoir",
+   "Cordon chauffant sur la vanne et le tuyau",
+   "En 12 V, la résistance vide la batterie en quelques heures à l'arrêt : l'utiliser en roulant ou branché",
+   "En 230 V : seulement avec une borne électrique",
+   "Un voyant sur l'interrupteur évite de l'oublier allumée",
+   "Pose par l'atelier : une résistance mal placée a déjà percé un tuyau"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/ketju-83729464/",
+   "https://www.camperteam.pl/forum/printview.php?t=3244&start=0",
+   "https://www.camperteam.pl/forum/printview.php?t=29225&start=0",
+   "https://bobilverden.no/nyt-norsk-vinter-bobil-pa-sommerdekk/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Le tuyau de remplissage ou la borne d'eau du camping est gelé",
+  "variantes": [
+   "pas d'eau à la borne en hiver",
+   "remplir le réservoir quand il gèle"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Arrosoir ou bidon plutôt que le tuyau par grand froid",
+   "Vider et ranger le tuyau au chaud après chaque usage",
+   "Choisir un camping ouvert l'hiver : l'arrivée d'eau y est chauffée"
+  ],
+  "sources": [
+   "https://polskicaravaning.pl/dzial/5-dobrze-wiedziec/artykuly/kamper-zima,51227",
+   "https://www.pincamp.de/magazin/inspiration/camper-stories/skandinavien-winter-wonderland"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "J'ai vidé mon eau avant l'hiver mais un robinet a quand même éclaté",
+  "variantes": [
+   "robinet fendu par le gel malgré la vidange",
+   "mitigeur cassé au printemps"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Quelques gouttes suffisent : ouvrir tous les robinets au milieu (chaud et froid)",
+   "Souffler doucement de l'air dans le circuit, robinets ouverts",
+   "Ne pas oublier l'électrovanne des toilettes, la douche et la douchette extérieure",
+   "Rouler un peu robinets ouverts et vannes ouvertes, pour faire sortir le reste",
+   "Chauffer l'intérieur un jour après la vidange pour sécher le circuit"
+  ],
+  "sources": [
+   "https://www.bobilforeningen.no/informasjon/nyheter/vis/?T=Frostsikring+av+bobil&ID=16792",
+   "https://www.camperteam.pl/forum/printview.php?t=37854&start=60",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/pakkaset-mietitytt/"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "Est-ce que mes toilettes peuvent geler en hiver ?",
+  "variantes": [
+   "cassette wc gelée",
+   "wc chimique par -20",
+   "la trappe de la cassette est prise en glace"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "La cassette gèle rarement si l'intérieur reste chauffé",
+   "Si son coffre n'est pas chauffé : produit pour toilettes compatible avec un antigel non toxique",
+   "Vider la cassette avant de laisser le véhicule sans chauffage",
+   "Vider aussi le petit réservoir de chasse"
+  ],
+  "sources": [
+   "https://www.husvagnochcamping.se/artiklar/tips-och-rad/20250224/vi-undersoker-klarar-tankarna-kylan/",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/pakkaset-mietitytt/",
+   "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/talvivinkkien-muistilista/"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "J'ai oublié de vider l'électrovanne de la chasse d'eau avant le gel",
+  "variantes": [
+   "la chasse d'eau fuit au printemps",
+   "électrovanne wc fendue"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Pompe coupée, garder le bouton de chasse appuyé longtemps pour laisser couler l'eau restée dans la vanne",
+   "Vanne fendue : la remplacer en magasin ou à l'atelier"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/pakkaset-mietitytt/",
+   "https://www.camperteam.pl/forum/printview.php?t=37854&start=60"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Le chauffage s'arrête par grand froid alors qu'il reste du gaz dans la bouteille",
+  "variantes": [
+   "il reste du liquide mais plus de gaz",
+   "bouteille givrée",
+   "butane en hiver",
+   "le gaz ne sort plus la nuit",
+   "ma bouteille fait clouc mais rien ne sort"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "deja": "nogas",
+  "solutions_vues": [
+   "Le butane ne sort plus de la bouteille vers 0 °C, le propane fonctionne jusqu'à environ -40 °C",
+   "En hiver : du propane pur",
+   "Avec un mélange, le propane part en premier et il reste du butane inutilisable",
+   "Plus la bouteille est vide et le chauffage fort, plus elle se refroidit",
+   "Ne jamais chauffer une bouteille avec une flamme ou un appareil"
+  ],
+  "sources": [
+   "https://polskicaravaning.pl/artykuly/abc-caravaningu-na-zimowe-wyjazdy-tylko-propan,53996",
+   "https://www.camperteam.pl/forum/printview.php?t=29225&start=0",
+   "https://www.camperteam.pl/forum/printview.php?t=9536&start=0",
+   "https://campingferie.dk/vintercamping-for-foerste-gang/",
+   "https://bobilverden.no/gass-pa-bobiltur-europa/"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "J'ai fait le plein de GPL dans le Sud : mon gaz ne marche plus en arrivant au froid",
+  "variantes": [
+   "gpl du sud en hiver",
+   "trop de butane dans mon réservoir gpl",
+   "plein gpl avant la montagne",
+   "gaz d'été dans la citerne"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Plus on va vers le sud, plus le GPL contient de butane (jusqu'à environ 70 %)",
+   "Arriver au froid avec le réservoir presque vide et refaire le plein sur place",
+   "Demander un gaz « hiver » (jusqu'à 95 % de propane)",
+   "Un réservoir placé dans un endroit chauffé pose moins de problème"
+  ],
+  "sources": [
+   "https://bobilverden.no/gass-pa-bobiltur-europa/",
+   "https://www.camperteam.pl/forum/printview.php?t=29225&start=0"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Mon détendeur de gaz givre ou se bloque par grand froid",
+  "variantes": [
+   "détendeur gelé",
+   "lyre givrée",
+   "plus de gaz le matin par -15"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "L'humidité du gaz gèle dans le détendeur : le remplacer ou le dégeler au chaud, hors du véhicule",
+   "Placer le trou d'aération du détendeur vers le bas",
+   "Petite résistance chauffante 12 V faite pour le détendeur",
+   "Détendeur trop faible pour le chauffage : demander un modèle plus fort au magasin"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/talvivinkkien-muistilista/",
+   "https://caravanclub.se/content/uploads/FMC_NR_06_2020_201206.pdf",
+   "https://www.camperteam.pl/forum/printview.php?t=29225&start=0",
+   "https://www.hymer.com/de/en/travel-enjoy/travel-advice/wintercamping-motorhome"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Combien de gaz faut-il pour se chauffer en hiver ?",
+  "variantes": [
+   "une bouteille de 13 kg dure combien de temps en hiver",
+   "consommation gaz chauffage camping-car",
+   "11 kg ça tient combien de jours"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "p_gaz",
+  "solutions_vues": [
+   "Environ 150 g à 300 g par heure selon le froid",
+   "Une bouteille de 11 kg : 2 à 3 jours par vrai froid, 3 à 5 jours chauffage au minimum",
+   "Prévoir au moins deux bouteilles pleines et un inverseur automatique",
+   "Se brancher au 230 V réduit beaucoup la consommation"
+  ],
+  "sources": [
+   "https://fdm.dk/node/13297",
+   "https://www.camperteam.pl/forum/printview.php?t=3244&start=0",
+   "https://polskicaravaning.pl/artykuly/abc-caravaningu-na-zimowe-wyjazdy-tylko-propan,53996",
+   "https://www.promobil.de/touren/nordcap-campingbus-reise-hund-camping-eis-schnee-polarlichter-norden-skandinavien/",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/talvikaytossa-lammityksen-riittavyys/",
+   "https://www.camperteam.pl/forum/printview.php?t=9536&start=0"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Ma bouteille de gaz se vide toujours en pleine nuit",
+  "variantes": [
+   "panne de gaz à 3 h du matin",
+   "réveillé par le froid",
+   "changer la bouteille en pyjama"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Inverseur automatique entre deux bouteilles",
+   "Changer la bouteille le soir, même s'il en reste un peu",
+   "Balance ou jauge de niveau pour bouteille",
+   "Version chauffée du détendeur pour l'hiver"
+  ],
+  "sources": [
+   "https://bilweb.se/nyheter/radgivaren-ger-tips-infor-vinterresan-med-husbilen",
+   "https://campingsverige.se/vintercamping",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailu-kotimaassa/perusasiat-matkailuautolle-talveen/",
+   "https://www.camperteam.pl/forum/printview.php?t=9536&start=0",
+   "https://bobilverden.no/deler-sine-rad-om-vintercamping-i-bobil/"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Puis-je couvrir ou isoler ma bouteille de gaz contre le froid ?",
+  "variantes": [
+   "couverture sur la bouteille de gaz",
+   "isoler le coffre à gaz",
+   "emballer la bouteille"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Non : la bouteille a besoin de la chaleur de l'air autour pour produire du gaz",
+   "Ne jamais boucher les aérations du coffre à gaz",
+   "Choisir du propane plutôt qu'isoler"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/talvivinkkien-muistilista/"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Ma bouteille en matériau composite ne donne plus assez de gaz par grand froid",
+  "variantes": [
+   "bouteille plastique légère en hiver",
+   "bouteille composite gel"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Un utilisateur suédois est revenu à une bouteille en acier, sans problème depuis",
+   "Le composite isole : la chaleur entre moins bien dans le gaz"
+  ],
+  "sources": [
+   "https://www.husbilsklubben.se/threads/gasol-eller-dieselv%C3%A4rmare.138311/page-2"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Quel chauffage choisir pour partir en hiver dans le Grand Nord : gaz, gazole ou eau chaude ?",
+  "variantes": [
+   "Truma ou Alde",
+   "chauffage gazole ou gaz",
+   "webasto ou gaz",
+   "chauffage central camping-car"
+  ],
+  "type": "projet",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Air pulsé au gaz : chauffe vite (moins d'une heure), souffle et poussière",
+   "Chauffage à eau : chaleur douce et silencieuse, mais lent, plus lourd et plus cher",
+   "Gazole : pas de bouteille à changer, mais consomme plus de courant",
+   "Compter au moins 6 kW en air pulsé pour le vrai froid",
+   "Rester branché au 230 V quand c'est possible"
+  ],
+  "sources": [
+   "https://moottori.fi/uutinen/karavaanarin-abc-matkailuajoneuvo-ymparivuotisessa-kaytossa-tata-se-vaatii/",
+   "https://campingferie.dk/vintercamping-for-foerste-gang/",
+   "https://bobilverden.no/kjenner-du-din-alde/",
+   "https://www.husbilhusvagn.se/nyheter/vinter-i-platis-sista-delen",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailu-kotimaassa/perusasiat-matkailuautolle-talveen/"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Mon chauffage électrique 230 V n'arrive pas à chauffer quand il gèle fort",
+  "variantes": [
+   "chauffage sur secteur insuffisant",
+   "2 kW ça suffit pas",
+   "il fait 6 degrés le matin en électrique"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Le 230 V donne 1,8 à 3 kW, le gaz 5 à 6 kW : utiliser les deux ensemble par grand froid",
+   "Environ 2 kW tiennent l'intérieur au-dessus de zéro jusqu'à -15 °C dehors, pas plus",
+   "Régler le chauffage sur « mixte » pour la nuit",
+   "Vérifier l'ampérage de la borne",
+   "Couvrir la cabine"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/talvikaytossa-lammityksen-riittavyys/",
+   "https://www.husvagnochcamping.se/artiklar/tips-och-rad/20250224/vi-undersoker-klarar-tankarna-kylan/",
+   "https://bobilverden.no/kjenner-du-din-alde/",
+   "https://moottori.fi/uutinen/karavaanarin-abc-matkailuajoneuvo-ymparivuotisessa-kaytossa-tata-se-vaatii/"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Faut-il couper le chauffage quand je pars skier la journée ?",
+  "variantes": [
+   "laisser le chauffage allumé en partant",
+   "baisser ou couper le chauffage",
+   "chauffage pendant l'absence"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Non : baisser de quelques degrés mais ne pas couper, sinon l'eau gèle",
+   "Réchauffer un véhicule glacé consomme plus que le garder chaud",
+   "Changer la bouteille de gaz avant de partir",
+   "Exemple vu : gaz fini pendant la sortie, tuyaux et pompe gelés au retour"
+  ],
+  "sources": [
+   "https://polskicaravaning.pl/dzial/5-dobrze-wiedziec/artykuly/kamper-zima,51227",
+   "https://www.husvagnochcamping.se/artiklar/tips-och-rad/20250224/vi-undersoker-klarar-tankarna-kylan/"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Combien de temps à l'avance dois-je préchauffer avant de partir en hiver ?",
+  "variantes": [
+   "préchauffer le camping-car",
+   "chauffer la veille du départ"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Par grand froid : un jour avant",
+   "Ouvrir placards, coffres et tiroirs, matelas relevés",
+   "Lanterneau entrouvert les premières heures pour faire sortir l'humidité",
+   "Commande à distance du chauffage par téléphone"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/liikkeelle-talvella/",
+   "https://moottori.fi/uutinen/karavaanarin-abc-matkailuajoneuvo-ymparivuotisessa-kaytossa-tata-se-vaatii/",
+   "https://caravanclub.se/content/uploads/FMC_NR_06_2020_201206.pdf",
+   "https://campingsverige.se/vintercamping"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "La neige bouche la cheminée ou l'arrivée d'air du chauffage",
+  "variantes": [
+   "chauffage en panne après une chute de neige",
+   "cheminée sous la neige",
+   "chauffage qui s'éteint quand il neige"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Dégager la cheminée et l'entrée d'air avant de rallumer",
+   "Rallonge de cheminée vendue par la marque du chauffage",
+   "Dégager la neige sous le véhicule et autour, ne jamais la pousser contre les parois",
+   "Détecteur de monoxyde de carbone en service"
+  ],
+  "sources": [
+   "https://campingsverige.se/vintercamping",
+   "https://fdm.dk/node/13297",
+   "https://fdm.dk/node/14920",
+   "https://caravanclub.se/content/uploads/FMC_NR_06_2020_201206.pdf"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "L'air froid vient de la cabine et des grandes vitres",
+  "variantes": [
+   "cabine glacée",
+   "courant d'air froid devant",
+   "pare-brise glacial",
+   "rideau isolant cabine"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "p_froid",
+  "solutions_vues": [
+   "Housse isolante extérieure sur le pare-brise et les vitres avant : évite aussi le givre et la buée",
+   "Rideau épais ou cloison souple entre cabine et cellule",
+   "Tapis isolant posé au sol de la cabine",
+   "Les isolants posés à l'intérieur favorisent la buée sur la vitre"
+  ],
+  "sources": [
+   "https://www.camperteam.pl/forum/printview.php?t=3244&start=0",
+   "https://caravanclub.se/content/uploads/FMC_NR_06_2020_201206.pdf",
+   "https://www.husvagnochcamping.se/artiklar/tips-och-rad/20240206/vintercamping-undvik-kallras/",
+   "https://www.camperteam.pl/forum/printview.php?t=9536&start=0",
+   "https://polskicaravaning.pl/dzial/5-dobrze-wiedziec/artykuly/kamper-zima,51227"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Dans mon fourgon, le froid entre par les portes arrière et la porte coulissante",
+  "variantes": [
+   "portes arrière glacées",
+   "fourgon mal isolé",
+   "courant d'air au-dessus du lit",
+   "givre sur les portes arrière"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Matelas isolants sur mesure à fixer aux portes arrière et latérale",
+   "Isoler aussi autour des fenêtres du lit",
+   "Entrer par les portes de cabine plutôt que par la coulissante pour garder la chaleur",
+   "Laisser au moins une sortie d'air chaud sous le lit arrière",
+   "Montants et joints de porte sont souvent nus : une caméra thermique montre les fuites"
+  ],
+  "sources": [
+   "https://www.husbilhusvagn.se/nyheter/vinter-i-platis-sista-delen",
+   "https://www.husvagnochcamping.se/artiklar/tips-och-rad/20250224/vi-undersoker-klarar-tankarna-kylan/",
+   "https://www.husvagnochcamping.se/artiklar/tips-och-rad/20240206/vintercamping-undvik-kallras/"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Le sol est glacé alors qu'il fait bon en haut",
+  "variantes": [
+   "pieds froids",
+   "plancher gelé",
+   "chauffage au sol camping-car"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "deja": "p_froid",
+  "solutions_vues": [
+   "Tapis épais sur tout le sol",
+   "Film ou tapis chauffant 230 V sous la moquette (seulement un appoint)",
+   "Chauffage au sol à eau relié au chauffage central",
+   "Double plancher chauffé sur les véhicules d'hiver"
+  ],
+  "sources": [
+   "https://www.dcu.dk/da/artikler/saadan-optimerer-du-din-vogn-til-vintercamping",
+   "https://fdm.dk/node/13297",
+   "https://moottori.fi/uutinen/karavaanarin-abc-matkailuajoneuvo-ymparivuotisessa-kaytossa-tata-se-vaatii/",
+   "https://www.dcu.dk/da/artikler/dur-din-vogn-til-vintercamping"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "L'air chaud n'arrive pas partout : un coin reste froid et humide",
+  "variantes": [
+   "placard glacé",
+   "matelas froid côté mur",
+   "la chambre est froide",
+   "une bouche ne souffle pas"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Ne pas remplir les coffres jusqu'aux parois : l'air chaud doit passer derrière",
+   "Faire poser des sorties d'air en plus sous les fenêtres et sous le lit",
+   "Faux plancher ajouré dans les coffres pour laisser passer l'air",
+   "Sur un chauffage à eau : petits ventilateurs posés par l'atelier vers la zone froide"
+  ],
+  "sources": [
+   "https://www.dcu.dk/da/artikler/saadan-optimerer-du-din-vogn-til-vintercamping",
+   "https://www.dcu.dk/da/artikler/dur-din-vogn-til-vintercamping",
+   "https://bobilverden.no/kjenner-du-din-alde/",
+   "https://moottori.fi/uutinen/karavaanarin-abc-matkailuajoneuvo-ymparivuotisessa-kaytossa-tata-se-vaatii/"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Le liquide de mon chauffage à eau protège-t-il assez du froid, et quand le changer ?",
+  "variantes": [
+   "glycol chauffage central",
+   "niveau de liquide Alde",
+   "tester l'antigel du chauffage"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_alde",
+  "solutions_vues": [
+   "Contrôler le niveau à froid, entre mini et maxi : il s'évapore un peu, appoint environ une fois par an",
+   "Faire mesurer la protection : -28 à -32 °C conseillé en Finlande, un mélange trop fort chauffe moins bien",
+   "Vidange tous les 5 ans avec le liquide de la marque, tous les 3 ans environ avec un autre",
+   "Des glouglous : manque de liquide ou air dans le circuit"
+  ],
+  "sources": [
+   "https://bobilverden.no/kjenner-du-din-alde/",
+   "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/talvivinkkien-muistilista/",
+   "https://bilweb.se/nyheter/radgivaren-ger-tips-infor-vinterresan-med-husbilen"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Comment faire chauffer plus vite mon chauffage central à eau ?",
+  "variantes": [
+   "Alde trop lent",
+   "chauffer vite le camping-car"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Mettre gaz et électricité en même temps",
+   "Fermer le circuit de la chambre et sa porte le temps de monter en température",
+   "Demander quelques heures plus tôt par la commande à distance"
+  ],
+  "sources": [
+   "https://bobilverden.no/kjenner-du-din-alde/"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Puis-je laisser le chauffage de la cellule allumé en roulant ?",
+  "variantes": [
+   "chauffage en marche sur la route",
+   "rouler avec le chauffage gaz",
+   "la cellule est froide quand on roule"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Oui si le véhicule a un détendeur avec sécurité en cas de choc : regarder la notice et les règles du pays",
+   "Chauffage au gazole prévu pour rouler",
+   "Échangeur qui utilise la chaleur du moteur pour la cellule",
+   "Fermer rideaux et stores des lanterneaux : les courants d'air refroidissent en roulant"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/ketju-68141129/"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Mon chauffage à air pulsé souffle de la poussière et assèche l'air",
+  "variantes": [
+   "poussière chauffage",
+   "air sec la nuit",
+   "nez sec chauffage"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Aspirer les bouches et la zone du chauffage avant l'hiver",
+   "Baisser un peu la nuit",
+   "Le chauffage à eau ne souffle pas"
+  ],
+  "sources": [
+   "https://moottori.fi/uutinen/karavaanarin-abc-matkailuajoneuvo-ymparivuotisessa-kaytossa-tata-se-vaatii/",
+   "https://campingferie.dk/vintercamping-for-foerste-gang/",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailu-kotimaassa/perusasiat-matkailuautolle-talveen/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "En hiver, ma batterie est vide au bout d'une ou deux nuits à cause du chauffage",
+  "variantes": [
+   "le chauffage vide la batterie",
+   "webasto mange la batterie",
+   "batterie morte au ski",
+   "90 ah pas assez l'hiver"
+  ],
+  "type": "manque",
+  "frequence": 5,
+  "deja": "p_autonomie",
+  "solutions_vues": [
+   "Le ventilateur ou la pompe du chauffage tourne sans arrêt, et l'éclairage dure plus longtemps",
+   "Le chauffage au gazole consomme plus de courant que celui au gaz",
+   "Le panneau solaire ne donne presque rien en hiver : ne pas compter dessus",
+   "Se brancher un jour sur deux ou trois, ou rouler avec un chargeur en roulant",
+   "Batterie plus grande ; lithium : exemple vu, encore 55 % après une longue nuit à -30 °C, avec chargeur en roulant adapté"
+  ],
+  "sources": [
+   "https://www.camperteam.pl/forum/printview.php?t=17965&start=0",
+   "https://www.husbilhusvagn.se/nyheter/vinter-i-platis-sista-delen",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/matkailuauto-ty-k-yt-ss/",
+   "https://help.mycamper.com/en/articles/685776-winter-camping-in-nordic-countries-what-to-know-before-your-trip"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Ma batterie lithium supporte-t-elle le gel ?",
+  "variantes": [
+   "lithium par -20",
+   "charger une batterie lithium en hiver",
+   "lifepo4 hivernage",
+   "ma lithium ne charge plus quand il fait froid"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "On peut l'utiliser jusqu'à environ -20 °C, mais ne pas la charger en dessous de 0 °C",
+   "L'électronique de la batterie coupe la charge toute seule quand il gèle",
+   "La placer dans la partie chauffée du véhicule",
+   "Modèles avec chauffage intégré pour le grand froid",
+   "Toujours avec un chargeur en roulant, un chargeur et un régulateur compatibles",
+   "Lire la notice : certaines garanties interdisent le stockage au gel"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/talvikaytossa-lammityksen-riittavyys/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "À partir de quel froid une batterie au plomb gèle-t-elle ?",
+  "variantes": [
+   "batterie gelée",
+   "batterie agm par grand froid",
+   "batterie déchargée en hiver"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "batdrain",
+  "solutions_vues": [
+   "Pleine, elle résiste à des froids extrêmes ; à moitié vide, elle peut geler vers -20 à -35 °C",
+   "Ne jamais la laisser déchargée au froid",
+   "La recharger à fond une fois par mois en hiver, ou la rentrer",
+   "Une batterie gelée ou gonflée ne se recharge pas : la remplacer"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/talvivinkkien-muistilista/",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/pakkaset-mietitytt/"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "energie",
+  "probleme": "Mon câble électrique est pris dans la glace ou la neige",
+  "variantes": [
+   "rallonge gelée au sol",
+   "câble 230 V cassé par le froid",
+   "câble raide en hiver"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Le suspendre ou le poser sur des cales, ne pas le laisser au sol",
+   "Le dérouler complètement",
+   "Ne pas tirer dessus : attendre ou dégager doucement, couper la borne avant",
+   "Câble souple prévu pour le grand froid (caoutchouc)"
+  ],
+  "sources": [
+   "https://caravanclub.se/content/uploads/FMC_NR_06_2020_201206.pdf",
+   "https://campingsverige.se/vintercamping",
+   "https://bobilverden.no/deler-sine-rad-om-vintercamping-i-bobil/",
+   "https://fdm.dk/node/13297"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Mon panneau solaire ne charge plus en hiver",
+  "variantes": [
+   "panneau sous la neige",
+   "soleil trop bas",
+   "solaire inutile en décembre"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Jours courts, soleil bas et neige : prévoir une autre recharge",
+   "Balayer la neige avec une brosse douce, sans racler",
+   "Prévoir la borne 230 V ou la recharge en roulant"
+  ],
+  "sources": [
+   "https://help.mycamper.com/en/articles/685776-winter-camping-in-nordic-countries-what-to-know-before-your-trip",
+   "https://polskicaravaning.pl/dzial/5-dobrze-wiedziec/artykuly/kamper-zima,51227",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/matkailuauto-ty-k-yt-ss/",
+   "https://www.camperteam.pl/forum/printview.php?t=17965&start=0"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Ma résistance d'eaux grises oubliée a vidé la batterie en quelques heures",
+  "variantes": [
+   "résistance 12 V vide batterie",
+   "consommation chauffage du réservoir"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Elle peut vider la batterie en quelques heures, même avec l'interrupteur général coupé sur certains véhicules",
+   "Faire poser un voyant bien visible",
+   "Ne l'allumer que branché ou en roulant"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/ketju-83729464/"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Mon frigo à gaz marche mal quand il fait froid dehors",
+  "variantes": [
+   "frigo trimixte en hiver",
+   "le frigo ne fait plus de froid par -10",
+   "le congélateur dégèle en hiver"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_froid",
+  "solutions_vues": [
+   "Sous environ +8 °C dehors, poser les caches d'hiver sur les grilles extérieures du frigo",
+   "Par grand gel, caches isolés de la marque pour les grands frigos",
+   "Ne jamais boucher la sortie des gaz brûlés : utiliser le cache prévu pour le modèle",
+   "Les retirer dès qu'il refait doux, sinon le frigo surchauffe"
+  ],
+  "sources": [
+   "https://bobilverden.no/kjoleskap-i-vinterbobil/",
+   "https://www.husbilhusvagn.se/guide/vinterbonad-husvagn-husbil-campa-vintern",
+   "https://www.dcu.dk/da/artikler/saadan-optimerer-du-din-vogn-til-vintercamping",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/ketju-83729464/"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Mon frigo est très long à démarrer dans un véhicule glacé",
+  "variantes": [
+   "frigo ne démarre pas à froid",
+   "combien de temps pour refroidir le frigo en hiver"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Un frigo à gaz fonctionne mal tant que l'intérieur est glacé : réchauffer d'abord le véhicule",
+   "Le mettre en route la veille",
+   "Patienter plusieurs heures avant de conclure à une panne"
+  ],
+  "sources": [
+   "https://bobilverden.no/kjoleskap-i-vinterbobil/"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Mon frigo refroidit mal en 230 V au camping alors qu'il marche au gaz",
+  "variantes": [
+   "tension trop basse au camping",
+   "frigo faible sur le secteur"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Mesurer la tension à la prise avec un testeur : en dessous de 220 V, le frigo perd de la force",
+   "Passer au gaz",
+   "Câble plus court ou plus gros, bien déroulé"
+  ],
+  "sources": [
+   "https://bobilverden.no/kjoleskap-i-vinterbobil/"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Conduite de gaz gelée, le frigo s'éteint par -25 °C : comment garder ses aliments ?",
+  "variantes": [
+   "frigo éteint au grand froid",
+   "glacière dehors avec de la neige"
+  ],
+  "type": "manque",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Passer le frigo en 230 V ou 12 V en attendant",
+   "Glacière rangée dans un endroit froid mais hors gel",
+   "Ne pas laisser les bocaux et bouteilles dans une soute non chauffée : ils éclatent"
+  ],
+  "sources": [
+   "https://www.promobil.de/touren/nordcap-campingbus-reise-hund-camping-eis-schnee-polarlichter-norden-skandinavien/",
+   "https://www.camperteam.pl/forum/printview.php?t=3244&start=0"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "De la glace se forme à l'intérieur des vitres et sur la porte",
+  "variantes": [
+   "givre à l'intérieur",
+   "porte gelée de l'intérieur",
+   "vitres glacées dedans le matin",
+   "buée qui gèle"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "deja": "p_buee",
+  "solutions_vues": [
+   "La vapeur de respiration et de cuisine gèle sur les parties froides",
+   "Couvrir la cabine par l'extérieur",
+   "Laisser un peu d'air entrer et sortir même par grand froid : lanterneau entrouvert",
+   "Chauffer aussi la cabine",
+   "Déshumidificateur électrique ou absorbeur d'humidité du magasin"
+  ],
+  "sources": [
+   "https://www.promobil.de/touren/nordcap-campingbus-reise-hund-camping-eis-schnee-polarlichter-norden-skandinavien/",
+   "https://www.husvagnochcamping.se/artiklar/tips-och-rad/20240206/vintercamping-undvik-kallras/",
+   "https://caravanclub.se/content/uploads/FMC_NR_01_2021_210219.pdf",
+   "https://campingferie.dk/vintercamping-for-foerste-gang/"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Faut-il aérer le camping-car quand il gèle dehors ?",
+  "variantes": [
+   "ouvrir le lanterneau en hiver",
+   "aération et chauffage",
+   "ventilation par grand froid"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "humid",
+  "solutions_vues": [
+   "Oui : quelques minutes plusieurs fois par jour, et un filet d'air en permanence",
+   "Ne jamais boucher les grilles d'aération basses et hautes",
+   "Cuisiner couvercle fermé et hotte en marche",
+   "Sécher les vêtements de ski dans la salle prévue du camping, pas à bord"
+  ],
+  "sources": [
+   "https://campingferie.dk/vintercamping-for-foerste-gang/",
+   "https://moottori.fi/uutinen/karavaanarin-abc-matkailuajoneuvo-ymparivuotisessa-kaytossa-tata-se-vaatii/",
+   "https://campingsverige.se/vintercamping",
+   "https://www.husbilhusvagn.se/guide/vinterbonad-husvagn-husbil-campa-vintern"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "La neige poudreuse entre par le lanterneau ou les grilles d'aération",
+  "variantes": [
+   "neige dans le camping-car",
+   "neige soufflée par l'aération du toit"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Capot protecteur ventilé à poser sur le lanterneau",
+   "Dégager la neige autour des aérations du toit après chaque tempête, sans les boucher",
+   "Fermer les aérations réglables côté vent le temps de la tempête"
+  ],
+  "sources": [
+   "https://fdm.dk/node/14920",
+   "https://bobilverden.no/nyt-norsk-vinter-bobil-pa-sommerdekk/"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Mon grand lanterneau laisse passer le froid l'hiver et la chaleur l'été",
+  "variantes": [
+   "courant d'air froid sous le lanterneau",
+   "lanterneau panoramique glacé"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "deja": "chaud",
+  "solutions_vues": [
+   "Isolant sur mesure pour lanterneau, posé dehors ou dedans selon le modèle",
+   "Il protège aussi du soleil et du bruit de la pluie",
+   "Store isolant double"
+  ],
+  "sources": [
+   "https://caravanclub.se/content/uploads/FMC_NR_01_2021_210219.pdf"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "La porte ou les coffres du camping-car sont collés par le gel",
+  "variantes": [
+   "porte de la cellule gelée",
+   "soute bloquée par la glace",
+   "joint collé par le gel",
+   "serrure gelée"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Dégivrant pour serrure, gardé sur soi et non dans le véhicule",
+   "Produit de soin pour joints en caoutchouc avant l'hiver",
+   "Brosser la neige sur les joints avant de fermer",
+   "Gouttière au-dessus de la porte : la neige fondue du toit coule et regèle sur la porte",
+   "Ne pas tirer fort : réchauffer l'intérieur, puis pousser sur tout le tour"
+  ],
+  "sources": [
+   "https://www.husvagnochcamping.se/artiklar/tips-och-rad/20240206/vintercamping-undvik-kallras/",
+   "https://help.mycamper.com/en/articles/685776-winter-camping-in-nordic-countries-what-to-know-before-your-trip",
+   "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/liikkeelle-talvella/"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Quand et comment enlever la neige du toit de mon camping-car ?",
+  "variantes": [
+   "déneiger le toit",
+   "poids de la neige sur le toit",
+   "neige sur les panneaux solaires"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "x_neige",
+  "solutions_vues": [
+   "Dès 15 à 20 cm : la neige peut peser plusieurs centaines de kilos",
+   "Brosse douce à long manche et échelle stable ; ne pas marcher sur un toit glissant",
+   "Éviter lanterneaux, panneaux et antenne",
+   "La brosser vers l'avant ou l'arrière, pas contre les parois : elle boucherait les aérations"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/talvivinkkien-muistilista/",
+   "https://www.bobilforeningen.no/informasjon/nyheter/vis/?T=Frostsikring+av+bobil&ID=16792",
+   "https://caravanclub.se/content/uploads/FMC_NR_06_2020_201206.pdf",
+   "https://polskicaravaning.pl/dzial/5-dobrze-wiedziec/artykuly/kamper-zima,51227"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "La neige du toit fond avec la chaleur du chauffage puis fait une couche de glace",
+  "variantes": [
+   "glace sur le toit",
+   "glaçons au bord du toit",
+   "neige qui fond et regèle"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Balayer la neige régulièrement si vous chauffez en continu",
+   "Garer le véhicule un peu en pente pour que l'eau s'écoule",
+   "En stationnement d'hiver inoccupé, ne pas chauffer sans raison",
+   "Faire contrôler l'étanchéité du toit au printemps"
+  ],
+  "sources": [
+   "https://bobilverden.no/nyt-norsk-vinter-bobil-pa-sommerdekk/",
+   "https://www.bobilforeningen.no/informasjon/nyheter/vis/?T=Frostsikring+av+bobil&ID=16792",
+   "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/talvivinkkien-muistilista/"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Comment savoir si mon camping-car est vraiment fait pour l'hiver ?",
+  "variantes": [
+   "véhicule 4 saisons",
+   "camping-car hivernisé",
+   "norme EN 1646",
+   "mon camping-car supporte combien de degrés"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "La norme EN 1646-1 distingue deux niveaux : chauffer à 20 °C en partant de 0 °C, ou en partant de -15 °C avec l'eau qui ne gèle pas",
+   "Demander le niveau au vendeur ou regarder la notice",
+   "Regarder : réservoirs chauffés, vanne à l'intérieur, double plancher, air chaud derrière les meubles",
+   "L'isolation ne suffit pas : l'air doit circuler",
+   "Essayer un week-end près de chez soi, ou louer avant d'acheter"
+  ],
+  "sources": [
+   "https://www.husbilhusvagn.se/guide/vinterbonad-husvagn-husbil-campa-vintern",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailu-kotimaassa/perusasiat-matkailuautolle-talveen/",
+   "https://campingferie.dk/vintercamping-for-foerste-gang/"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Mon auvent ou mon store casse sous la neige",
+  "variantes": [
+   "auvent effondré par la neige",
+   "store sous la neige"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "h_store",
+  "solutions_vues": [
+   "Ne jamais laisser un store ouvert quand il neige",
+   "Auvent d'hiver à toit en pente, avec double toit",
+   "Secouer la neige mouillée tout de suite : elle est la plus lourde"
+  ],
+  "sources": [
+   "https://campingsverige.se/vintercamping"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Mon marchepied électrique est bloqué par la glace ou le gravier",
+  "variantes": [
+   "marchepied gelé",
+   "marchepied qui ne rentre plus en hiver"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "step",
+  "solutions_vues": [
+   "Vérifier avant de partir qu'il est rentré",
+   "Dégager la glace doucement, ne pas forcer sur le moteur",
+   "En hiver, le laisser rentré et utiliser un marchepied posé au sol, antidérapant",
+   "Nettoyer et lubrifier avec un produit adapté après l'hiver"
+  ],
+  "sources": [
+   "https://www.husbilhusvagn.se/nyheter/vinter-i-platis-sista-delen"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Comment caler le camping-car sur la neige ou un sol gelé ?",
+  "variantes": [
+   "cales qui s'enfoncent dans la neige",
+   "vérins sur sol gelé",
+   "roues prises dans la glace"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Plaques larges sous les cales et les béquilles",
+   "Rouler sur des plaques : sinon les roues chaudes creusent la neige et sont prises dans la glace le matin",
+   "Piquets spéciaux sol gelé pour l'auvent",
+   "Remettre à niveau quand la neige tasse"
+  ],
+  "sources": [
+   "https://campingsverige.se/vintercamping",
+   "https://caravanclub.se/content/uploads/FMC_NR_06_2020_201206.pdf",
+   "https://bobilverden.no/nyt-norsk-vinter-bobil-pa-sommerdekk/"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "L'entrée est toujours pleine de neige et d'eau",
+  "variantes": [
+   "paillasson d'hiver",
+   "neige dans l'entrée",
+   "sol mouillé partout"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Auvent d'entrée ou sas d'hiver",
+   "Grand paillasson épais dehors et tapis lavable dedans",
+   "Brosse accrochée à la porte",
+   "Bac à chaussures"
+  ],
+  "sources": [
+   "https://bobilverden.no/deler-sine-rad-om-vintercamping-i-bobil/",
+   "https://campingsverige.se/vintercamping",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailu-kotimaassa/perusasiat-matkailuautolle-talveen/"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Mon pare-brise est trop haut pour le dégivrer",
+  "variantes": [
+   "gratter le pare-brise d'un intégral",
+   "glace sur le pare-brise du camping-car"
+  ],
+  "type": "manque",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Raclette à long manche",
+   "Housse extérieure de pare-brise : plus rien à gratter",
+   "Lave-glace d'hiver ; ne pas l'envoyer sur une vitre très froide, il gèle"
+  ],
+  "sources": [
+   "https://campingsverige.se/vintercamping",
+   "https://fdm.dk/node/14920",
+   "https://caravanclub.se/content/uploads/FMC_NR_01_2021_210219.pdf"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Mon moteur a démarré par grand froid puis s'est arrêté : le gazole a figé",
+  "variantes": [
+   "gasoil gelé",
+   "moteur cale après quelques minutes par -17",
+   "filtre à gazole bouché par la paraffine",
+   "diesel figé"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "x_gazolefige",
+  "solutions_vues": [
+   "Le gazole d'été ou d'automne se fige et bouche le filtre",
+   "Rajouter du gazole d'hiver ne suffit souvent pas : il faut de la chaleur",
+   "Appeler l'assistance : garage chauffé, réservoir vidé, filtre neuf (exemple vu : environ 185 euros)",
+   "Pour l'éviter : faire le plein sur place, avec le gazole de la région froide, avant la nuit",
+   "Ne pas ajouter d'essence dans un moteur moderne"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/ketju-67308111/",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/ketju-84955075/",
+   "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/talvivinkkien-muistilista/"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Quel gazole mettre avant de monter dans le Grand Nord ou en montagne ?",
+  "variantes": [
+   "gazole arctique",
+   "gazole hiver",
+   "diesel polaire",
+   "plein avant le ski"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Arriver avec un réservoir presque vide et faire le plein sur place : le gazole du nord résiste mieux au froid",
+   "Même un gazole d'hiver du sud du pays peut figer en Laponie",
+   "Additif antifigeant : à mettre avant le froid et avant le plein, seulement s'il est accepté par le constructeur"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/ketju-67308111/",
+   "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/talvivinkkien-muistilista/",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/ketju-84955075/",
+   "https://www.camperteam.pl/forum/printview.php?t=3244&start=0"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Mon chauffage au gazole ne démarre plus par grand froid, avant même le moteur",
+  "variantes": [
+   "webasto en panne par -20",
+   "chauffage gazole figé",
+   "fumée blanche chauffage gazole froid"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "g_web",
+  "solutions_vues": [
+   "Son petit tuyau se bouche en premier : c'est le signe que le gazole fige",
+   "Le faire tourner un moment juste après le plein de gazole d'hiver, pour remplir ses tuyaux avec le bon gazole",
+   "Vérifier la tension de la batterie",
+   "Atelier : filtre et tuyau"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/ketju-84955075/",
+   "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/talvivinkkien-muistilista/",
+   "https://help.mycamper.com/en/articles/685776-winter-camping-in-nordic-countries-what-to-know-before-your-trip"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Mon camping-car ne démarre plus par grand froid : batterie du moteur",
+  "variantes": [
+   "clac clac et rien",
+   "batterie faible par -25",
+   "démarrage impossible au ski"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "start",
+  "solutions_vues": [
+   "Une batterie perd à peu près la moitié de sa force à -25 °C",
+   "Mesurer : sous 12 V au repos, la recharger tout de suite",
+   "Booster de démarrage portable gardé au chaud",
+   "Chargeur de maintien branché en même temps que le chauffe-moteur",
+   "Une batterie vide gèle dès -10 °C environ : ne pas la démarrer avec des câbles si elle est gonflée"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/ketju-68648860/",
+   "https://www.promobil.de/touren/nordcap-campingbus-reise-hund-camping-eis-schnee-polarlichter-norden-skandinavien/",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/ketju-84955075/"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Je veux un chauffe-moteur pour démarrer par -30 °C",
+  "variantes": [
+   "préchauffage moteur",
+   "block heater",
+   "prise chauffe moteur scandinavie",
+   "Defa Calix"
+  ],
+  "type": "projet",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Réchauffeur électrique du bloc moteur : très efficace, demande une prise 230 V",
+   "Chauffage au gazole relié au moteur : marche sans prise",
+   "Tous les modèles ne vont pas sur tous les moteurs : faire vérifier et poser par l'atelier",
+   "Il ne recharge pas la batterie : prévoir aussi un chargeur"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/ketju-100460316/",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/ketju-68648860/",
+   "https://www.husbilhusvagn.se/nyheter/vinter-i-platis-sista-delen"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "L'AdBlue gèle-t-il en hiver ?",
+  "variantes": [
+   "adblue gelé",
+   "adblue -11",
+   "voyant adblue par grand froid"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_adblue",
+  "solutions_vues": [
+   "Il gèle vers -11 °C, c'est prévu : le véhicule le réchauffe en roulant",
+   "Remplir le réservoir avant le froid, garder le bidon à l'intérieur",
+   "Utiliser un produit de qualité",
+   "Voyant qui reste allumé après une longue route : atelier"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/matkailuauton-talvikaytto/"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Faut-il laisser tourner le moteur à l'arrêt pour se réchauffer ?",
+  "variantes": [
+   "moteur au ralenti en hiver",
+   "chauffer avec le moteur"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Non : le filtre à particules se bouche, c'est interdit dans plusieurs pays, et les gaz d'échappement peuvent entrer",
+   "Utiliser le chauffage de la cellule ou un chauffage au gazole"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/matkailuauton-talvikaytto/"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Mon frein à main est resté collé par le gel",
+  "variantes": [
+   "frein à main gelé",
+   "roues arrière bloquées le matin"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Par gel, garer sur du plat, vitesse engagée et cales sous les roues, sans serrer le frein à main",
+   "Si c'est collé : ne pas forcer, attendre le redoux ou appeler l'assistance",
+   "Câble qui gèle souvent : atelier"
+  ],
+  "sources": [
+   "https://campingsverige.se/vintercamping",
+   "https://caravanclub.se/content/uploads/FMC_NR_06_2020_201206.pdf",
+   "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/talvivinkkien-muistilista/"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "L'antigel de mon moteur protège-t-il assez pour la Laponie ?",
+  "variantes": [
+   "liquide de refroidissement -40",
+   "antigel moteur grand froid"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "x_gelcabine",
+  "solutions_vues": [
+   "Le faire mesurer au magasin ou à l'atelier : les Finlandais visent -40 °C",
+   "Contrôler aussi lave-glace, batterie, balais et joints",
+   "Le liquide du chauffage central se contrôle à part"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/talvivinkkien-muistilista/",
+   "https://campingsverige.se/vintercamping"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Quels pneus sont obligatoires en Suède en hiver pour un camping-car étranger ?",
+  "variantes": [
+   "pneus hiver Suède",
+   "pneus neige Scandinavie obligation",
+   "profondeur des pneus Suède"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Du 1er décembre au 31 mars, pneus hiver s'il y a neige, glace ou givre, aussi pour les étrangers",
+   "Jusqu'à 3,5 t : au moins 3 mm de profondeur",
+   "Plus de 3,5 t : au moins 5 mm, et pneus hiver sur tous les essieux du 10 novembre au 10 avril",
+   "Pneus cloutés autorisés du 1er octobre au 15 avril, interdits dans certaines rues",
+   "Même type de pneus sur toutes les roues"
+  ],
+  "sources": [
+   "https://www.transportstyrelsen.se/globalassets/global/vag/fordon/dack/tillatna-dackkombinationer-for-fordon-och-slap-vid-vintervaglag-2026-11-23-t.pdf",
+   "https://polisen.se/lagar-och-regler/trafik-och-fordon/vinter--och-sommardack/"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Faut-il des chaînes et des pneus hiver en Norvège avec un camping-car ?",
+  "variantes": [
+   "chaînes obligatoires Norvège",
+   "pneus neige Norvège camping-car plus de 3,5 t"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Pas de pneus hiver obligatoires en dessous de 3,5 t, mais le conducteur doit avoir assez d'accroche : en pratique, pneus hiver",
+   "Plus de 3,5 t : chaînes à bord du 1er novembre (16 octobre au nord) et pneus marqués alpins l'hiver",
+   "Les règles pour un camping-car lourd classé M1 sont discutées : vérifier auprès de l'administration des routes norvégienne avant de partir",
+   "Cloutés : du 1er novembre au dimanche après Pâques, du 16 octobre au 30 avril au nord ; sur toutes les roues"
+  ],
+  "sources": [
+   "https://www.vegvesen.no/om-oss/presse/aktuelt/2026/10/for-disse-kjoretoyene-er-det-ikke-nok-med-gode-vinterdekk/",
+   "https://www.naf.no/bilhold/dekk/bruk-av-piggdekk",
+   "https://forum.bobilforeningen.no/discussion/20/vinterdekk-pa-bobiler-over-3-5t"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Mes pneus cloutés sont-ils autorisés partout sur ma route ?",
+  "variantes": [
+   "pneus clous Allemagne",
+   "clous interdits",
+   "taxe pneus cloutés Oslo"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Interdits en Allemagne et dans d'autres pays : à vérifier pour chaque pays traversé",
+   "Taxe à payer dans plusieurs grandes villes de Norvège",
+   "Solution vue : les faire monter sur place, au nord, et les reprendre au retour"
+  ],
+  "sources": [
+   "https://bilweb.se/nyheter/radgivaren-ger-tips-infor-vinterresan-med-husbilen",
+   "https://fdm.dk/node/14920",
+   "https://www.naf.no/bilhold/dekk/bruk-av-piggdekk",
+   "https://www.pincamp.de/magazin/inspiration/camper-stories/skandinavien-winter-wonderland",
+   "https://www.promobil.de/touren/nordcap-campingbus-reise-hund-camping-eis-schnee-polarlichter-norden-skandinavien/"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Mon camping-car traction avant patine dans les côtes enneigées",
+  "variantes": [
+   "camping-car patine sur la neige",
+   "roues avant qui patinent",
+   "coincé dans la neige"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "x_patine",
+  "solutions_vues": [
+   "Alléger l'arrière et ne pas tout mettre dans la soute arrière",
+   "Pneus cloutés là où c'est permis, sinon pneus hiver récents",
+   "Chaînes à la bonne taille, essayées à la maison",
+   "Pelle, plaques d'accroche, corde de remorquage",
+   "Se garer face à la descente"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/liikkeelle-talvella/",
+   "https://bilweb.se/nyheter/radgivaren-ger-tips-infor-vinterresan-med-husbilen",
+   "https://moottori.fi/uutinen/karavaanarin-abc-matkailuajoneuvo-ymparivuotisessa-kaytossa-tata-se-vaatii/",
+   "https://www.promobil.de/touren/nordcap-campingbus-reise-hund-camping-eis-schnee-polarlichter-norden-skandinavien/"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Combien de distance pour freiner un camping-car chargé sur la neige ?",
+  "variantes": [
+   "freiner sur verglas",
+   "distance d'arrêt camping-car hiver"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "x_descente",
+  "solutions_vues": [
+   "Jusqu'à trois fois plus long que sur le sec",
+   "Rouler doucement, garder de l'espace, freiner tôt et doucement",
+   "Le verglas peut être là même si le thermomètre affiche plus de 0 °C, surtout à l'ombre et sur les ponts"
+  ],
+  "sources": [
+   "https://bilweb.se/nyheter/radgivaren-ger-tips-infor-vinterresan-med-husbilen",
+   "https://www.vegvesen.no/om-oss/presse/aktuelt/2026/10/for-disse-kjoretoyene-er-det-ikke-nok-med-gode-vinterdekk/"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "La glace tombée de mon toit a touché une autre voiture : suis-je responsable ?",
+  "variantes": [
+   "plaque de glace sur le toit",
+   "neige qui tombe en roulant",
+   "amende neige sur le toit"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Oui, le conducteur est responsable : dégager le toit avant de partir est une obligation dans plusieurs pays",
+   "Échelle télescopique et brosse à long manche",
+   "Vérifier après une nuit de chauffage : la neige fondue devient une plaque de glace"
+  ],
+  "sources": [
+   "https://bilweb.se/nyheter/radgivaren-ger-tips-infor-vinterresan-med-husbilen",
+   "https://polskicaravaning.pl/dzial/5-dobrze-wiedziec/artykuly/kamper-zima,51227",
+   "https://moottori.fi/uutinen/karavaanarin-abc-matkailuajoneuvo-ymparivuotisessa-kaytossa-tata-se-vaatii/"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Ma route est fermée ou je dois suivre un chasse-neige en convoi : que faire ?",
+  "variantes": [
+   "convoi cap Nord",
+   "col fermé Norvège",
+   "kolonnekjøring"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Regarder l'état des routes sur le site de l'administration avant de partir",
+   "Plein de carburant, vêtements chauds, eau, nourriture et gaz",
+   "Suivre le chasse-neige de près, sans jamais s'arrêter ni faire demi-tour",
+   "Accepter d'attendre un jour : une tempête passe"
+  ],
+  "sources": [
+   "https://www.promobil.de/touren/nordcap-campingbus-reise-hund-camping-eis-schnee-polarlichter-norden-skandinavien/",
+   "https://www.pincamp.de/magazin/inspiration/camper-stories/skandinavien-winter-wonderland",
+   "https://bilweb.se/nyheter/radgivaren-ger-tips-infor-vinterresan-med-husbilen"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Quel matériel emporter pour ne pas rester bloqué dans la neige ?",
+  "variantes": [
+   "équipement hiver camping-car",
+   "liste de secours grand froid"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Pelle solide, plaques d'accroche, corde, câbles ou booster",
+   "Couvertures, lampe frontale, gants, vêtements chauds accessibles depuis la cabine",
+   "Dégivrant, raclette longue, balai",
+   "Tapis étanche pour s'agenouiller en posant les chaînes",
+   "Réserve d'eau et de nourriture"
+  ],
+  "sources": [
+   "https://bilweb.se/nyheter/radgivaren-ger-tips-infor-vinterresan-med-husbilen",
+   "https://moottori.fi/uutinen/karavaanarin-abc-matkailuajoneuvo-ymparivuotisessa-kaytossa-tata-se-vaatii/",
+   "https://polskicaravaning.pl/dzial/5-dobrze-wiedziec/artykuly/kamper-zima,51227",
+   "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/liikkeelle-talvella/"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Puis-je utiliser des chaussettes à neige sur mon camping-car ?",
+  "variantes": [
+   "chaussettes neige camping-car",
+   "alternative aux chaînes"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Seulement pour les véhicules légers et à la bonne taille",
+   "Elles ne sont pas acceptées partout : l'Autriche est citée comme exception",
+   "Elles s'usent très vite sur la route dégagée : les retirer aussitôt"
+  ],
+  "sources": [
+   "https://polskicaravaning.pl/dzial/5-dobrze-wiedziec/artykuly/kamper-zima,51227"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Faut-il réserver un camping en hiver dans le Nord ?",
+  "variantes": [
+   "camping ouvert l'hiver en Laponie",
+   "camping d'hiver Suède",
+   "aires fermées en hiver"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Oui : beaucoup d'emplacements sont loués à la saison, et certains campings ne louent que des chalets l'hiver",
+   "Réserver permet au camping de déneiger la place",
+   "Demander l'ampérage de la borne, l'eau, les sanitaires chauffés et la salle de séchage",
+   "Demander où remplir ou échanger le gaz"
+  ],
+  "sources": [
+   "https://www.pincamp.de/magazin/inspiration/camper-stories/skandinavien-winter-wonderland",
+   "https://www.promobil.de/touren/nordcap-campingbus-reise-hund-camping-eis-schnee-polarlichter-norden-skandinavien/",
+   "https://caravanclub.se/content/uploads/FMC_NR_01_2021_210219.pdf",
+   "https://campingsverige.se/vintercamping"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Puis-je dormir n'importe où en Suède grâce au droit d'accès à la nature ?",
+  "variantes": [
+   "allemansrätten camping-car",
+   "camping sauvage Suède",
+   "dormir en forêt en Suède"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Non : ce droit vaut pour les marcheurs et les tentes, pas pour les véhicules",
+   "Rouler ou se garer sur un terrain, une plage, un pré ou en forêt est interdit",
+   "Une nuit sur un parking au bord d'une route est en général possible si aucun panneau ne l'interdit",
+   "Sur les aires publiques, souvent 24 h au plus",
+   "Demander l'accord s'il y a une maison à côté"
+  ],
+  "sources": [
+   "https://www.freedomtravel.se/2023/09/nyborjare-pa-camping/",
+   "https://husbilhusvagn.se/||fricamping-sa-funkar-det-har-ar-experternas-basta-tips"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Quelles règles pour passer la nuit en Norvège, aux Lofoten ?",
+  "variantes": [
+   "camping sauvage Norvège",
+   "dormir aux Lofoten",
+   "150 mètres des maisons"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Rester à 150 m au moins des maisons et chalets, ne pas rouler hors des routes",
+   "Ne pas dormir sur les places de croisement des petites routes",
+   "Respecter les panneaux d'interdiction : des lieux précis sont fermés aux camping-cars",
+   "Garder 4 m entre véhicules, à cause du feu",
+   "Vider seulement aux stations de vidange : une carte officielle les indique"
+  ],
+  "sources": [
+   "https://visitlofoten.com/bobilferie-i-lofoten/"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Je me suis garé dans la forêt et un camion de bois doit passer à 4 h du matin",
+  "variantes": [
+   "place de retournement en forêt",
+   "chemin forestier la nuit"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Ne jamais dormir sur une place de retournement ou devant une barrière",
+   "Ne pas passer une barrière ouverte : elle peut être refermée"
+  ],
+  "sources": [
+   "https://husbilhusvagn.se/||fricamping-sa-funkar-det-har-ar-experternas-basta-tips"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Je suis enlisé dans l'herbe mouillée d'un camping",
+  "variantes": [
+   "coincé dans l'herbe",
+   "il a fallu un tracteur",
+   "embourbé"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "x_patine",
+  "solutions_vues": [
+   "Marcher sur la place avant de s'y installer, garder les roues motrices sur le dur",
+   "Plaques d'accroche posées dès l'arrivée si le sol est mou",
+   "Ne pas faire patiner : accélérer très doucement, en deuxième si possible",
+   "Tracteur du camping ou assistance"
+  ],
+  "sources": [
+   "https://www.freedomtravel.se/2023/09/nyborjare-pa-camping/"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Comment bien me placer par rapport au voisin sur une aire ?",
+  "variantes": [
+   "distance entre camping-cars",
+   "sens de stationnement",
+   "4 mètres entre véhicules"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Garder environ 4 m entre véhicules, pour le feu",
+   "Se garer dans le même sens que les autres, pour l'intimité de chacun",
+   "Pas de bruit après 22 h, chien attaché",
+   "Arriver tôt en haute saison"
+  ],
+  "sources": [
+   "https://www.freedomtravel.se/2023/09/nyborjare-pa-camping/",
+   "https://visitlofoten.com/bobilferie-i-lofoten/"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Comment vivre dans un camping-car tout l'hiver en travaillant ?",
+  "variantes": [
+   "vivre à l'année en camping-car l'hiver",
+   "travailler dans le camping-car par grand froid"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Louer une place d'hiver fixe avec électricité",
+   "Eau en bidon et douche ailleurs les semaines les plus froides",
+   "Prévoir le budget chauffage : jusqu'à environ 48 kWh par jour par grand froid",
+   "Bouteille de gaz pleine d'avance et chauffage de secours"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/matkailuauto-ty-k-yt-ss/",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/talvikaytossa-lammityksen-riittavyys/",
+   "https://bobilverden.no/nyt-norsk-vinter-bobil-pa-sommerdekk/"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Nos vêtements de ski mouillent tout l'intérieur",
+  "variantes": [
+   "sécher les affaires de ski",
+   "chaussures mouillées camping-car"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": "p_tapis",
+  "solutions_vues": [
+   "Utiliser la salle de séchage du camping",
+   "Séchoir dans la douche avec une bouche d'air chaud, lanterneau entrouvert",
+   "Sèche-chaussures électrique",
+   "Bac étanche dans la soute chauffée"
+  ],
+  "sources": [
+   "https://campingsverige.se/vintercamping",
+   "https://polskicaravaning.pl/dzial/5-dobrze-wiedziec/artykuly/kamper-zima,51227"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Les nuits sans fin de l'hiver nordique nous pèsent",
+  "variantes": [
+   "il fait nuit tout le temps",
+   "moral hiver Laponie"
+  ],
+  "type": "vie",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Prévoir plus de batterie pour l'éclairage, à LED",
+   "Éclairage doux et réglable",
+   "Choisir un camping avec sauna, piscine ou salle commune",
+   "Sortir aux heures de jour"
+  ],
+  "sources": [
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/matkailuauto-ty-k-yt-ss/",
+   "https://bobilverden.no/deler-sine-rad-om-vintercamping-i-bobil/",
+   "https://help.mycamper.com/en/articles/685776-winter-camping-in-nordic-countries-what-to-know-before-your-trip"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "vie",
+  "probleme": "Les Finlandais conseillent un essai de deux jours avant un long voyage d'hiver : que tester ?",
+  "variantes": [
+   "premier hiver en camping-car",
+   "s'entraîner près de la maison"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Un week-end près de chez soi, par vrai froid",
+   "Noter la consommation de gaz et de courant",
+   "Tester la vidange, le remplissage, les chaînes",
+   "Repérer les courants d'air la main sur les parois"
+  ],
+  "sources": [
+   "https://campingferie.dk/vintercamping-for-foerste-gang/",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailu-kotimaassa/perusasiat-matkailuautolle-talveen/",
+   "https://www.camperteam.pl/forum/printview.php?t=3244&start=0"
+  ]
+ },
+ {
+  "theme": "famille",
+  "probleme": "Partir à la neige avec de jeunes enfants : comment faire ?",
+  "variantes": [
+   "bébé en camping-car l'hiver",
+   "enfants au ski en camping-car"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Vêtements en couches, moufles de rechange, thermos",
+   "Crème solaire et lunettes : la neige renvoie le soleil",
+   "Surveiller joues, nez et doigts : taches blanches = engelure, rentrer au chaud",
+   "Coin de jeu au chaud, camping avec piscine",
+   "Protéger les lits du froid des parois"
+  ],
+  "sources": [
+   "https://campingsverige.se/vintercamping",
+   "https://bobilverden.no/deler-sine-rad-om-vintercamping-i-bobil/"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "Comment reconnaître et éviter une engelure en camping d'hiver ?",
+  "variantes": [
+   "doigts blancs",
+   "froid aux pieds",
+   "engelure"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Peau blanche et sans sensation : rentrer, réchauffer doucement contre la peau ou à l'eau tiède, ne pas frotter",
+   "Cloques, peau dure ou noire : urgences, numéro 112",
+   "Gants fins sous les moufles pour les branchements",
+   "Ne pas toucher de métal à mains nues"
+  ],
+  "sources": [
+   "https://campingsverige.se/vintercamping"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "sante",
+  "probleme": "Mes yeux brûlent après une journée à la neige",
+  "variantes": [
+   "ophtalmie des neiges",
+   "coup de soleil aux yeux"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Le soleil réfléchi par la neige brûle les yeux : lunettes très filtrantes, aussi pour les enfants",
+   "Rester dans le noir et voir un médecin ou un pharmacien si la douleur dure"
+  ],
+  "sources": [
+   "https://campingsverige.se/vintercamping"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "securite",
+  "probleme": "Puis-je me chauffer avec la plaque de cuisson ou un réchaud ?",
+  "variantes": [
+   "chauffer avec la gazinière",
+   "réchaud pour se chauffer",
+   "barbecue dans l'auvent"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "x_co_alarme",
+  "solutions_vues": [
+   "Non, jamais : danger d'intoxication au monoxyde de carbone et d'incendie",
+   "Le charbon et le bois dans un espace fermé tuent, même éteints en apparence",
+   "Détecteur de monoxyde de carbone et détecteur de fumée",
+   "Chauffage de secours : demander au magasin un appareil fait pour l'intérieur d'un véhicule"
+  ],
+  "sources": [
+   "https://help.mycamper.com/en/articles/685776-winter-camping-in-nordic-countries-what-to-know-before-your-trip",
+   "https://www.moh.gov.sa/en/healthawareness/educationalcontent/publichealth/pages/safe-camping-in-winter.aspx"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Le courant est coupé au camping en mon absence et mon véhicule gèle",
+  "variantes": [
+   "coupure de courant en hiver",
+   "alerte température camping-car"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Régler le chauffage en mode mixte : le gaz prend le relais",
+   "Alarme de température par téléphone ou chauffage connecté",
+   "Demander au voisin ou au camping de surveiller"
+  ],
+  "sources": [
+   "https://caravanclub.se/content/uploads/FMC_NR_06_2020_201206.pdf",
+   "https://www.husvagnochcamping.se/artiklar/tips-och-rad/20250224/vi-undersoker-klarar-tankarna-kylan/",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/talvikaytossa-lammityksen-riittavyys/"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Quel extincteur et quelle couverture anti-feu garder à bord ?",
+  "variantes": [
+   "extincteur camping-car",
+   "couverture anti-feu",
+   "feu dans la cuisine"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Extincteur près de la sortie, couverture anti-feu près de la plaque",
+   "Détecteur de fumée",
+   "Garder 4 m entre véhicules",
+   "Savoir couper le gaz de l'extérieur"
+  ],
+  "sources": [
+   "https://bilweb.se/nyheter/radgivaren-ger-tips-infor-vinterresan-med-husbilen",
+   "https://visitlofoten.com/bobilferie-i-lofoten/"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Faut-il bloquer l'antenne ou la parabole avant l'hiver ?",
+  "variantes": [
+   "parabole sous la neige",
+   "antenne cassée par la neige"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": "h_sat",
+  "solutions_vues": [
+   "Parabole repliée et maintenue : la neige pèse dessus",
+   "Enlever la neige avant de la lever",
+   "Ne pas lancer la recherche si le mécanisme est gelé"
+  ],
+  "sources": [
+   "https://www.bobilforeningen.no/informasjon/nyheter/vis/?T=Frostsikring+av+bobil&ID=16792"
+  ]
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "Mon matelas est mouillé dessous en hiver",
+  "variantes": [
+   "condensation sous le matelas",
+   "matelas humide côté mur"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "deja": "p_lit",
+  "solutions_vues": [
+   "Sommier ou sous-matelas aéré du magasin",
+   "Relever le matelas dans la journée",
+   "Laisser l'air chaud passer sous le lit",
+   "Écarter le matelas de la paroi"
+  ],
+  "sources": [
+   "https://www.dcu.dk/da/artikler/dur-din-vogn-til-vintercamping",
+   "https://www.husvagnochcamping.se/artiklar/tips-och-rad/20250224/vi-undersoker-klarar-tankarna-kylan/",
+   "https://campingsverige.se/vintercamping"
+  ]
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "Je veux des tapis et un sol chaud faits pour mon véhicule",
+  "variantes": [
+   "moquette sur mesure",
+   "tapis d'hiver camping-car"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Tapis sur mesure : environ 4 500 à 9 000 couronnes danoises (600 à 1 200 euros)",
+   "Tapis isolant en rouleau à découper",
+   "Film chauffant sous tapis avec transformateur, posé par l'atelier"
+  ],
+  "sources": [
+   "https://www.dcu.dk/da/artikler/saadan-optimerer-du-din-vogn-til-vintercamping",
+   "https://caravanclub.se/content/uploads/FMC_NR_01_2021_210219.pdf"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Comment nettoyer le camping-car après un voyage sur des routes salées ?",
+  "variantes": [
+   "sel sur le châssis",
+   "laver après le ski",
+   "rouille après l'hiver"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_lavage",
+  "solutions_vues": [
+   "Rincer dessous, passages de roue et marchepied à l'eau dès que possible",
+   "Shampoing spécial camping-car pour la carrosserie, produit de soin pour les joints",
+   "Faire contrôler et protéger le châssis à l'atelier",
+   "Laisser sécher avant de garer sous abri"
+  ],
+  "sources": [
+   "https://campingsverige.se/vintercamping",
+   "https://fdm.dk/node/13297"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Comment ranger mon camping-car pendant l'hiver dans un pays froid ?",
+  "variantes": [
+   "hivernage",
+   "remiser le camping-car dehors",
+   "stockage dans une grange"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_stockage",
+  "solutions_vues": [
+   "Vider toute l'eau, robinets ouverts au milieu",
+   "Frigo, placards et coussins ouverts, absorbeur d'humidité",
+   "Batteries rechargées puis débranchées",
+   "Pneus au maximum autorisé, cales plutôt que frein à main",
+   "Bâche qui respire, jamais de plastique",
+   "Passer tous les mois : aérer, chercher l'eau, retirer les piles",
+   "Vérifier l'assurance : le propriétaire du hangar n'est pas toujours responsable"
+  ],
+  "sources": [
+   "https://fdm.dk/node/13297",
+   "https://autotrip.cz/zazimovani-obytnaku-karavanu/",
+   "https://www.bobilforeningen.no/informasjon/nyheter/vis/?T=Frostsikring+av+bobil&ID=16792",
+   "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/talvivinkkien-muistilista/"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Dans quel ordre débrancher la batterie et le panneau solaire pour l'hiver ?",
+  "variantes": [
+   "débrancher panneau solaire",
+   "régulateur solaire hivernage"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "D'abord le panneau du régulateur, ensuite la batterie ; à l'inverse au printemps",
+   "Couvrir le panneau avant de débrancher",
+   "En cas de doute : atelier"
+  ],
+  "sources": [
+   "https://autotrip.cz/zazimovani-obytnaku-karavanu/"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Des souris sont entrées pendant l'hivernage dans une grange",
+  "variantes": [
+   "souris dans le camping-car",
+   "crottes de souris",
+   "câbles rongés"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_souris",
+  "solutions_vues": [
+   "Retirer toute nourriture",
+   "Demander au magasin un répulsif et boucher les passages de câbles et tuyaux avec un produit adapté",
+   "Contrôler fils et tuyaux avant de repartir",
+   "Choisir un local fermé et propre"
+  ],
+  "sources": [
+   "https://fdm.dk/node/13297",
+   "https://autotrip.cz/zazimovani-obytnaku-karavanu/"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Quel niveau de charge pour ranger une batterie lithium l'hiver ?",
+  "variantes": [
+   "lithium hivernage",
+   "stocker batterie lifepo4"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "À moitié chargée environ, débranchée",
+   "Ne pas la charger sous 0 °C",
+   "La rentrer au chaud si elle est facile à sortir",
+   "Suivre la notice de la batterie"
+  ],
+  "sources": [
+   "https://autotrip.cz/zazimovani-obytnaku-karavanu/",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/talvikaytossa-lammityksen-riittavyys/"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Comment garder le camping-car frais en été sans climatisation ?",
+  "variantes": [
+   "il fait 40 dans le camping-car",
+   "dormir quand il fait chaud",
+   "camping-car four l'été"
+  ],
+  "type": "projet",
+  "frequence": 5,
+  "deja": "p_chaleur",
+  "solutions_vues": [
+   "Chercher une vraie ombre d'après-midi : elle peut faire gagner 5 à 10 °C",
+   "Mettre l'isolant du pare-brise à l'EXTÉRIEUR, avant que le soleil touche la vitre",
+   "Fermer fenêtres, stores et portes dès qu'il fait plus chaud dehors que dedans",
+   "Ouvrir tout la nuit et tôt le matin, moustiquaires fermées",
+   "Sortir le store, là où il est permis",
+   "Ajouter un lanterneau ventilé ou un ventilateur 12 V"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/5-smarte-tricks-gegen-die-hitze-im-camper-und-warum-ihr-kuehlschrank-jetzt-streikt/",
+   "https://www.camping-car.com/actualites/toute-l-actualite/31493-dans-votre-camping-car-comment-garder-la-tete-froide-quand-il-fait-trop-chaud/",
+   "https://www.caravanascruz.es/en/blog/102-operacion-calor-como-mantener-tu-autocaravana-fresca-este",
+   "https://www.tcs.ch/de/camping-reisen/camping-insider/ratgeber/ausruestung/hitze-im-camper-oder-wohnwagen.php"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Isolant de pare-brise : à l'intérieur ou à l'extérieur contre la chaleur ?",
+  "variantes": [
+   "rideau isotherme intérieur ou extérieur",
+   "pare-soleil camping-car qui ne sert à rien",
+   "volet extérieur pare-brise"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Contre le soleil : à l'extérieur, car la chaleur est arrêtée avant la vitre (jusqu'à 7 °C de moins selon un vendeur)",
+   "À l'intérieur, il aide un peu mais la chaleur est déjà entrée",
+   "L'extérieur prend plus de place replié et se retire avant de rouler",
+   "Un modèle fait pour votre cabine, vendu en magasin d'accessoires, tient mieux au vent"
+  ],
+  "sources": [
+   "https://www.caravanascruz.es/en/blog/102-operacion-calor-como-mantener-tu-autocaravana-fresca-este",
+   "https://www.promobil.de/tipps/5-smarte-tricks-gegen-die-hitze-im-camper-und-warum-ihr-kuehlschrank-jetzt-streikt/",
+   "https://www.matmut.fr/assurance/camping-car/conseils/lutter-chaleur-camping-car"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Dans quel sens garer le camping-car quand il fait très chaud ?",
+  "variantes": [
+   "orientation camping-car soleil",
+   "pare-brise au nord",
+   "quel côté au soleil l'après-midi"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_ombre",
+  "solutions_vues": [
+   "Ne pas mettre le pare-brise ni le grand côté vitré face au soleil de l'après-midi",
+   "Présenter plutôt l'arrière, mieux isolé et moins vitré",
+   "Mettre le côté des grilles du frigo à l'ombre ou au nord",
+   "Préférer l'herbe : l'asphalte et le gravier rendent la chaleur toute la soirée",
+   "Sous un arbre, attention à la résine et aux branches basses"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/5-smarte-tricks-gegen-die-hitze-im-camper-und-warum-ihr-kuehlschrank-jetzt-streikt/",
+   "https://www.caravanascruz.es/en/blog/102-operacion-calor-como-mantener-tu-autocaravana-fresca-este",
+   "https://camper.help/campingequipment-fuer-marokko/",
+   "https://www.camping-car.com/actualites/toute-l-actualite/31493-dans-votre-camping-car-comment-garder-la-tete-froide-quand-il-fait-trop-chaud/"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Quelle climatisation choisir : clim de toit, clim sous banquette, split mobile ou monobloc ?",
+  "variantes": [
+   "clim camping-car prix",
+   "climatiseur mobile camping-car",
+   "clim de coffre"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": "h_clim",
+  "solutions_vues": [
+   "Clim mobile en deux parties : dès 500 € environ, plus silencieuse et plus efficace qu'un monobloc à gros tuyau",
+   "Clim de toit : 3 000 à 3 600 € posée environ, refroidit tout le véhicule, ajoute 30 à 35 kg en hauteur et un peu de bruit pour les voisins",
+   "Clim sous banquette : baisse le poids, mais pose plus compliquée",
+   "Vérifier avant : charge permise sur le toit, poids restant du véhicule, branchement 230 V",
+   "Pose par l'atelier"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/5-smarte-tricks-gegen-die-hitze-im-camper-und-warum-ihr-kuehlschrank-jetzt-streikt/",
+   "https://www.autocentrum.pl/publikacje/pozostale/tania-klimatyzacja-w-kamperze/",
+   "https://motoryzacja.interia.pl/porady/news-klimatyzacja-do-przyczepy-kempingowej-trzy-najlepsze-rozwiaz,nId,7756520"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Puis-je faire marcher la climatisation sans branchement, sur mes batteries ?",
+  "variantes": [
+   "clim sur batterie lithium",
+   "clim 12 volts",
+   "clim sans 230V en bivouac"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": "p_autonomie",
+  "solutions_vues": [
+   "Une clim de toit demande environ 900 W : une batterie ordinaire est vide très vite",
+   "Il faut un gros parc lithium, un convertisseur plus puissant que la clim et beaucoup de panneaux solaires",
+   "Avec le lithium : toujours un booster de charge et un chargeur adaptés, posés par l'atelier",
+   "Moins cher : clim le soir en camping branché, ventilateur ou lanterneau ventilé en bivouac"
+  ],
+  "sources": [
+   "https://www.autocentrum.pl/publikacje/pozostale/tania-klimatyzacja-w-kamperze/",
+   "https://www.caravanascruz.es/en/blog/102-operacion-calor-como-mantener-tu-autocaravana-fresca-este",
+   "https://www.camping-car.com/actualites/toute-l-actualite/31493-dans-votre-camping-car-comment-garder-la-tete-froide-quand-il-fait-trop-chaud/",
+   "https://www.promobil.de/tipps/5-smarte-tricks-gegen-die-hitze-im-camper-und-warum-ihr-kuehlschrank-jetzt-streikt/"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Mon rafraîchisseur d'air à eau ne refroidit pas : est-ce une panne ?",
+  "variantes": [
+   "refroidisseur évaporatif humide",
+   "rafraîchisseur 12V inefficace",
+   "différence clim et rafraîchisseur"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "x_rafraich",
+  "solutions_vues": [
+   "Ce n'est pas une clim : il refroidit l'air en l'humidifiant, de 5 °C en moyenne",
+   "Il lui faut une fenêtre entrouverte de quelques centimètres, sinon l'air devient lourd",
+   "Vérifier l'eau et le filtre",
+   "Il marche bien par air sec (intérieur du Maroc, Espagne), mal en bord de mer humide",
+   "Il consomme très peu : bon choix pour rouler et pour le bivouac"
+  ],
+  "sources": [
+   "https://www.caravanascruz.es/en/blog/102-operacion-calor-como-mantener-tu-autocaravana-fresca-este",
+   "https://www.matmut.fr/assurance/camping-car/conseils/lutter-chaleur-camping-car"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "climat",
+  "probleme": "À quelle heure allumer la clim pour bien dormir ?",
+  "variantes": [
+   "clim camping réglage nuit",
+   "clim trop froide malade",
+   "combien de degrés clim camping-car"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "L'allumer une à deux heures avant de se coucher, vers 24 °C, pour refroidir aussi les murs et le matelas",
+   "Garder 5 à 7 °C d'écart au plus avec l'extérieur, jamais moins de 21 °C",
+   "Fermer fenêtres et rideaux avant",
+   "Ne pas laisser tourner le moteur la nuit pour la clim de cabine : bruit, carburant, gaz d'échappement"
+  ],
+  "sources": [
+   "https://www.caravanascruz.es/en/blog/102-operacion-calor-como-mantener-tu-autocaravana-fresca-este",
+   "https://www.matmut.fr/assurance/camping-car/conseils/lutter-chaleur-camping-car"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Comment créer un courant d'air qui rafraîchit vraiment ?",
+  "variantes": [
+   "effet cheminée lanterneau",
+   "ventilateur extracteur camping-car",
+   "air chaud coincé au plafond"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_ventiltoit",
+  "solutions_vues": [
+   "Entrouvrir le lanterneau et une fenêtre basse du côté à l'ombre : l'air chaud sort par le haut",
+   "Ajouter un lanterneau ventilé (environ 250 à 400 €) : il aspire l'air chaud du plafond",
+   "Il sert aussi à sortir la vapeur de la douche et de la cuisine",
+   "En plein jour, si l'air de dehors est plus chaud, tout fermer"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/5-smarte-tricks-gegen-die-hitze-im-camper-und-warum-ihr-kuehlschrank-jetzt-streikt/",
+   "https://www.caravanascruz.es/en/blog/102-operacion-calor-como-mantener-tu-autocaravana-fresca-este",
+   "https://www.camping-car.com/actualites/toute-l-actualite/31493-dans-votre-camping-car-comment-garder-la-tete-froide-quand-il-fait-trop-chaud/"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Le désert est brûlant le jour et glacial la nuit : comment s'équiper ?",
+  "variantes": [
+   "nuit froide désert Maroc",
+   "amplitude thermique camping-car",
+   "froid à Merzouga"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Prévoir de vraies couettes et des vêtements chauds même au Maroc",
+   "Avoir assez de gaz ou de gazole pour chauffer la nuit",
+   "Fermer les stores isolants le soir, les ouvrir le matin",
+   "Partir en automne, en hiver ou au printemps : éviter juin à septembre dans le Sud"
+  ],
+  "sources": [
+   "https://generationvoyage.fr/camping-car-maroc/",
+   "https://generationvoyage.fr/camping-car-tunisie/"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Mon frigo ne refroidit plus quand il fait plus de 30 °C",
+  "variantes": [
+   "frigo trimixte canicule",
+   "frigo tiède en été",
+   "ventilateur de frigo camping-car"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "deja": "p_frigochaud",
+  "solutions_vues": [
+   "Un frigo à gaz perd sa force dès 30 à 35 °C dehors : c'est normal",
+   "Mettre ses grilles à l'ombre et enlever les caches d'hiver",
+   "Le remplir la veille, l'ouvrir peu",
+   "Faire poser un petit ventilateur 12 V avec thermostat derrière le frigo : des voyageurs au Maroc en août l'ont jugé indispensable",
+   "Pour partir souvent au chaud : frigo à compression"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/5-smarte-tricks-gegen-die-hitze-im-camper-und-warum-ihr-kuehlschrank-jetzt-streikt/",
+   "https://www.fritz-berger.de/blog/reisen/reiseberichte/unsere-wohnmobil-tour-in-marokko-route-tipps-erfahrungen-teil-iii-2/",
+   "https://www.caravanascruz.es/en/blog/102-operacion-calor-como-mantener-tu-autocaravana-fresca-este"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Mon frigo à compression vide la batterie quand il fait très chaud",
+  "variantes": [
+   "frigo 12V consomme trop l'été",
+   "batterie vide au désert avec frigo",
+   "panneau solaire ne suit pas le frigo"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "deja": "p_autonomie",
+  "solutions_vues": [
+   "En plein soleil, le frigo travaille sans arrêt : 220 W de panneaux de toit n'ont pas suffi à des voyageurs au Sahara",
+   "Garer le côté du frigo au nord ou à l'ombre",
+   "Ajouter un panneau pliable posé au soleil, avec son propre régulateur : +120 à 140 W mesurés avec un 140 W",
+   "Suivre la vraie consommation avec un contrôleur de batterie"
+  ],
+  "sources": [
+   "https://camper.help/campingequipment-fuer-marokko/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "À la borne d'un camping lointain, la tension est trop forte et peut griller mes appareils",
+  "variantes": [
+   "surtension borne camping Maroc",
+   "chargeur grillé au camping",
+   "240V 250V camping-car"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "x_prise_borne",
+  "solutions_vues": [
+   "Mesurer la tension avec un testeur de prise avant de brancher le véhicule",
+   "Au Maroc, des voyageurs ont trouvé souvent plus de 230 V et des coupures",
+   "Débrancher si c'est trop haut, rouler sur batteries et solaire",
+   "S'équiper d'une protection contre les surtensions (relais de tension) posée par l'atelier"
+  ],
+  "sources": [
+   "https://camper.help/camping-in-marokko/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Une grosse batterie ou deux petites pour un long voyage ?",
+  "variantes": [
+   "deux batteries lithium en parallèle voyage",
+   "batterie en panne à l'étranger",
+   "redondance batterie"
+  ],
+  "type": "projet",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Deux batteries identiques : si l'une tombe en panne loin de chez vous, l'autre fait marcher le minimum",
+   "Dans certains pays, on ne trouve que des batteries au plomb",
+   "Lithium : toujours avec booster de charge, chargeur et régulateur adaptés",
+   "Pose par l'atelier : une masse mal faite a créé une fuite de courant chez un voyageur"
+  ],
+  "sources": [
+   "https://camper.help/campingequipment-fuer-marokko/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "L'application de ma batterie lithium affiche un niveau faux",
+  "variantes": [
+   "BMS bluetooth pas précis",
+   "batterie indique 60% puis coupe",
+   "contrôleur de batterie shunt"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "h_bat",
+  "solutions_vues": [
+   "L'électronique interne mesure mal les petits courants : le pourcentage dérive",
+   "Recharger à fond de temps en temps pour remettre l'affichage à 100 %",
+   "Ajouter un vrai contrôleur de batterie (avec shunt), vendu en magasin d'accessoires",
+   "Pose par l'atelier si vous n'êtes pas à l'aise"
+  ],
+  "sources": [
+   "https://camper.help/campingequipment-fuer-marokko/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "La chaleur use ma batterie : elle lâche en été",
+  "variantes": [
+   "batterie morte en été",
+   "batterie qui chauffe canicule",
+   "batterie moteur HS après chaleur"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "start",
+  "solutions_vues": [
+   "La forte chaleur affaiblit la batterie et raccourcit sa vie",
+   "Mesurer la tension au repos au multimètre, faire tester une batterie ancienne avant un long trajet",
+   "Regarder les bornes : propres et serrées",
+   "Garder le coffre à batterie aéré",
+   "Remplacer avant de partir plutôt qu'en panne au bout du monde"
+  ],
+  "sources": [
+   "https://sabq.org/article/x8kVDFG",
+   "https://www.albayan.ae/economy/business/automobiles/344412",
+   "https://www.camping-car.com/actualites/toute-l-actualite/31493-dans-votre-camping-car-comment-garder-la-tete-froide-quand-il-fait-trop-chaud/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Puis-je boire l'eau des campings et des stations au Maroc ou en Tunisie ?",
+  "variantes": [
+   "eau potable Maroc camping-car",
+   "eau de citerne camping",
+   "malade à cause de l'eau en voyage"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_eaupotable",
+  "solutions_vues": [
+   "Par prudence, eau en bouteille ou en bidon de 5 litres : on en trouve dans presque chaque village",
+   "Garder l'eau du réservoir pour la douche, la vaisselle et les toilettes",
+   "Mettre un filtre au remplissage : sable, rouille et algues restent dedans",
+   "Ajouter un filtre fixe ou un traitement prévu pour l'eau potable, vendu en magasin d'accessoires",
+   "Eau douteuse aussi pour les dents : prendre de l'eau sûre"
+  ],
+  "sources": [
+   "https://camper.help/campingequipment-fuer-marokko/",
+   "https://camper.help/camping-in-marokko/",
+   "https://camper.help/marokko-mit-dem-camper/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Mon réservoir met des heures à se remplir : le robinet a très peu de pression",
+  "variantes": [
+   "pas de pression robinet camping",
+   "remplir réservoir avec jerrican",
+   "pompe pour remplir l'eau"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "nowater",
+  "solutions_vues": [
+   "Vérifier que le filtre n'est pas bouché et que le tuyau n'est pas plié",
+   "Emporter un jerrican et un entonnoir ou un raccord : parfois il n'y a même pas de tuyau",
+   "Avoir une petite pompe de transfert 12 V, vendue en magasin d'accessoires",
+   "Remplir dès qu'on trouve une bonne eau, sans attendre d'être à sec"
+  ],
+  "sources": [
+   "https://camper.help/camping-in-marokko/",
+   "https://camper.help/campingequipment-fuer-marokko/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Puis-je prendre l'eau avec le tuyau qui se trouve à côté de la vidange des toilettes ?",
+  "variantes": [
+   "tuyau d'eau sale borne camping-car",
+   "robinet eau potable ou rinçage",
+   "contaminer son réservoir d'eau"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Non : ce tuyau sert à rincer les cassettes, il est plein de microbes",
+   "Prendre l'eau à la borne marquée « eau potable »",
+   "Toujours utiliser son propre tuyau alimentaire et son propre embout",
+   "Désinfecter l'embout avant de le visser, avec un produit prévu pour l'eau potable",
+   "Si c'est déjà fait : vider et traiter le réservoir avec un produit du magasin"
+  ],
+  "sources": [
+   "https://www.freedomtravel.se/2023/09/nyborjare-pa-camping/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Où vider mes eaux grises quand il n'y a ni borne ni égout ?",
+  "variantes": [
+   "eaux grises Maroc",
+   "vidange eaux usées Pologne",
+   "application indique une vidange qui n'existe pas"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Vider à fond dès qu'une vraie vidange se présente, sans attendre d'être plein",
+   "Demander au camping avant de payer : au sud du Maroc, il n'y a parfois rien, même si l'application dit le contraire",
+   "Consommer moins : douche courte, douchette à arrêt",
+   "Emporter un bac ou un réservoir à roulettes pour aller jusqu'au point de vidange",
+   "Ne jamais vider dans la nature"
+  ],
+  "sources": [
+   "https://camper.help/camping-in-marokko/",
+   "https://www.freedomtravel.se/en/2017/07/att-resa-med-husbil-polen/",
+   "https://www.hespress.com/515002-515002.html"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Mes eaux grises sentent très mauvais par forte chaleur",
+  "variantes": [
+   "odeur eaux grises l'été",
+   "mauvaise odeur évier canicule",
+   "réservoir eaux usées pue"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "evier",
+  "solutions_vues": [
+   "Vider souvent, tous les jours ou tous les deux jours quand il fait chaud",
+   "Rincer le réservoir à chaque vidange",
+   "Garder les bouchons sur l'évier et la douche",
+   "Mettre un produit pour eaux grises vendu en magasin d'accessoires"
+  ],
+  "sources": [
+   "https://husbilhusvagn.se/||fricamping-sa-funkar-det-har-ar-experternas-basta-tips",
+   "https://camper.help/camping-in-marokko/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Je vois une petite flaque dans la cellule selon la pente où je suis garé",
+  "variantes": [
+   "fuite d'eau camping-car plancher",
+   "eau par terre selon inclinaison",
+   "pompe à eau se relance toute seule"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "nowater",
+  "solutions_vues": [
+   "Pompe allumée, robinets fermés : si elle se relance seule, la fuite est sur le circuit sous pression",
+   "Si elle ne bouge pas : regarder le réservoir, ses bouchons et l'écoulement",
+   "Poser du papier absorbant sous chaque raccord pour trouver d'où ça goutte",
+   "Resserrer à la main le bouchon de vidange du réservoir, changer le joint s'il est usé",
+   "Atelier vite si la fuite continue : le bois du plancher pourrit"
+  ],
+  "sources": [
+   "https://www.freedomtravel.se/en/2025/08/vattenlacka-i-husbilen/",
+   "https://www.husvagnochcamping.se/artiklar/artikel/20201007/de-vanligaste-felen-pa-aldre-och-nyare-campingfordon/"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "Ma cassette est pleine au bout de trois jours : comment tenir plus longtemps ?",
+  "variantes": [
+   "autonomie cassette WC à deux",
+   "deuxième cassette",
+   "WC plein en bivouac"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "deja": "h_wc",
+  "solutions_vues": [
+   "Une cassette de 19 litres tient environ trois jours à deux",
+   "Utiliser les toilettes du camping, des stations ou des cafés dans la journée",
+   "Acheter une deuxième cassette, transportée vide ou bien fermée",
+   "Ou un réservoir de transport à roulettes",
+   "Pour les longs voyages sans vidange : toilettes sèches à séparation"
+  ],
+  "sources": [
+   "https://husbilhusvagn.se/||fricamping-sa-funkar-det-har-ar-experternas-basta-tips",
+   "https://camper.help/campingequipment-fuer-marokko/"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "Les toilettes sèches tiennent-elles vraiment par grosse chaleur ?",
+  "variantes": [
+   "toilettes à séparation avis voyage",
+   "toilette compost odeur chaleur",
+   "toilettes sèches Maroc"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": "p_wcseches",
+  "solutions_vues": [
+   "Retour d'un voyage de 12 200 km au Maroc : pas d'odeur, si la ventilation 12 V tourne tout le temps",
+   "Partie sèche vidée toutes les 2 à 3 semaines, urine (10 litres) tous les 4 jours au plus",
+   "Mettre le papier dans une poubelle à part",
+   "Moins facile à viser pour les femmes : essayer en magasin avant",
+   "Se renseigner sur où jeter les déchets dans chaque pays"
+  ],
+  "sources": [
+   "https://camper.help/campingequipment-fuer-marokko/"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "Où vider ma cassette dans un pays sans aire de camping-car ?",
+  "variantes": [
+   "vider cassette Maroc",
+   "vidange WC chimique Tunisie",
+   "cassette dans la nature interdit"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Dans les toilettes ou l'évacuation d'un camping, en demandant et en rinçant",
+   "Dans une station-service qui accepte",
+   "Jamais dans la nature, un oued ou un caniveau : c'est la première plainte des habitants à Dakhla",
+   "Choisir un produit WC sans danger pour les fosses, sans formol, vendu en magasin d'accessoires"
+  ],
+  "sources": [
+   "https://camper.help/camping-in-marokko/",
+   "https://www.hespress.com/515002-515002.html",
+   "https://generationvoyage.fr/camping-car-tunisie/"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Ma bouteille de gaz ne s'échange pas à l'étranger : que faire ?",
+  "variantes": [
+   "échanger bouteille de gaz étranger",
+   "bouteille consigne refusée",
+   "gaz en Espagne avec bouteille française"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "p_gazetranger",
+  "solutions_vues": [
+   "Avant de partir : compter ses besoins et partir avec deux bouteilles pleines",
+   "L'échange demande presque toujours une bouteille vide du même pays",
+   "Louer ou acheter une bouteille sur place : vérifier qu'elle entre dans le coffre",
+   "Emporter le jeu d'adaptateurs européens pour brancher le détendeur sur une bouteille locale",
+   "Pour de longs voyages : réservoir GPL fixe posé par l'atelier"
+  ],
+  "sources": [
+   "https://www.freedomtravel.se/en/2024/10/montera-fast-gasoltank-i-husbilen/",
+   "https://www.promobil.de/tipps/gasversorgung-im-ausland-diese-promobil-tipps-helfen-in-europa-und-marokko/"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Quel raccord de gaz faut-il au Maroc et où faire remplir ?",
+  "variantes": [
+   "gaz Maroc camping-car",
+   "remplir bouteille Maroc",
+   "détendeur bouteille marocaine"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "x_bouteilleraccord",
+  "solutions_vues": [
+   "Des voyageurs ont trouvé au Maroc des bouteilles au raccord français : simple pour un véhicule français",
+   "Une bouteille européenne n'est remplie que dans quelques usines à gaz (villes citées : Agadir, Tiznit, Safi, Nador, Mohammedia, Taza, Sidi Ifni)",
+   "Le plus simple : acheter une bouteille locale",
+   "Vérifier l'étanchéité au produit détecteur de fuite après le branchement",
+   "Un doute sur le raccord ou le détendeur : atelier"
+  ],
+  "sources": [
+   "https://www.fritz-berger.de/blog/reisen/reiseberichte/unsere-wohnmobil-tour-in-marokko-route-tipps-erfahrungen-teil-iii-2/",
+   "https://www.lameridionale.fr/fr/experiences-de-voyage/le-maroc-en-camping-car-nous-vous-donnons-les-cles"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "De combien d'adaptateurs GPL ai-je besoin en Europe ?",
+  "variantes": [
+   "embout GPL ACME DISH",
+   "adaptateur GPL Italie",
+   "adaptateur GPL Espagne"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_pleingpl",
+  "solutions_vues": [
+   "Il existe plusieurs raccords selon les pays : prendre le jeu complet (dès 40 € environ)",
+   "Vérifier le filetage de votre bouche de remplissage (M10, M12, M14, M16 ou M22) avant d'acheter",
+   "Raccord « ACME » : Allemagne, Belgique, Irlande, Luxembourg ; « DISH » : France, Italie, Grèce, Croatie, Danemark, Tchéquie, Hongrie",
+   "Remplir tôt : au nord de la Norvège, les pompes GPL sont très éloignées"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/gasversorgung-im-ausland-diese-promobil-tipps-helfen-in-europa-und-marokko/",
+   "https://www.freedomtravel.se/en/2026/08/resa-med-husbil-i-norge/",
+   "https://bobilverden.no/gass-pa-bobiltur-europa/"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "gaz",
+  "probleme": "La station refuse de remplir ma bouteille GPL à la pompe",
+  "variantes": [
+   "remplir bouteille GPL interdit",
+   "bouteille rechargeable refus station",
+   "contrôle bouteille gaz 10 ans"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_pleingpl",
+  "solutions_vues": [
+   "Beaucoup de stations refusent les bouteilles et acceptent seulement un réservoir avec bouche de remplissage extérieure",
+   "Ne jamais remplir soi-même une bouteille ordinaire : elle peut déborder de gaz, c'est dangereux et presque toujours interdit",
+   "Vérifier la date de contrôle de la bouteille : la Croatie veut un contrôle de moins de 5 ans",
+   "Solution durable : réservoir GPL fixe, posé et contrôlé par l'atelier"
+  ],
+  "sources": [
+   "https://www.freedomtravel.se/en/2024/10/montera-fast-gasoltank-i-husbilen/",
+   "https://www.promobil.de/tipps/gasversorgung-im-ausland-diese-promobil-tipps-helfen-in-europa-und-marokko/",
+   "https://bobilverden.no/gass-pa-bobiltur-europa/"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Mon coffre à gaz devient brûlant au soleil : est-ce dangereux ?",
+  "variantes": [
+   "bouteille de gaz canicule",
+   "pression gaz chaleur",
+   "coffre à gaz au soleil 50 degrés"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "gasodor",
+  "solutions_vues": [
+   "La pression monte beaucoup dans la bouteille quand elle chauffe",
+   "Garer le coffre à gaz à l'ombre",
+   "Vérifier que les aérations basses du coffre sont libres",
+   "Ne jamais remplir une bouteille au-delà de la limite",
+   "Odeur de gaz : fermer la bouteille, aérer, ne rien allumer, appeler un professionnel"
+  ],
+  "sources": [
+   "https://www.auto.cz/jaky-plyn-do-obytnaku-propan-butan-vitezi-v-lete-cisty-propan-v-zime-161567"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Flamme faible, frigo ou chauffage qui s'éteint : le gaz de l'étranger est-il sale ?",
+  "variantes": [
+   "gaz gras huileux détendeur",
+   "filtre à gaz camping-car",
+   "brûleur frigo encrassé"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "plaque",
+  "solutions_vues": [
+   "Un gaz de mauvaise qualité laisse des dépôts gras qui bouchent le brûleur du frigo et le détendeur",
+   "Essayer une autre bouteille pour comparer",
+   "Faire poser un filtre à gaz avant le détendeur",
+   "Nettoyage du brûleur et du détendeur : atelier seulement"
+  ],
+  "sources": [
+   "https://www.husvagnochcamping.se/artiklar/artikel/20201007/de-vanligaste-felen-pa-aldre-och-nyare-campingfordon/",
+   "https://www.auto.cz/jaky-plyn-do-obytnaku-propan-butan-vitezi-v-lete-cisty-propan-v-zime-161567"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Bouteille pour chariot élévateur ou bouteille de camping : est-ce la même chose ?",
+  "variantes": [
+   "bouteille phase liquide",
+   "bouteille gaz chariot",
+   "gaz liquide dans le détendeur"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Non : la bouteille pour chariot envoie du gaz liquide, dangereux pour vos appareils",
+   "Vérifier que la bouteille donne du gaz en « phase gazeuse »",
+   "En cas de doute, demander au revendeur avant de brancher"
+  ],
+  "sources": [
+   "https://www.auto.cz/jaky-plyn-do-obytnaku-propan-butan-vitezi-v-lete-cisty-propan-v-zime-161567"
+  ]
+ },
+ {
+  "theme": "cuisson",
+  "probleme": "Comment cuisiner en pleine chaleur sans transformer la cellule en four ?",
+  "variantes": [
+   "cuisiner dehors camping-car",
+   "plaque de cuisson chauffe la cellule",
+   "repas froids canicule"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Préparer des repas froids aux heures chaudes",
+   "Cuisiner tôt le matin ou tard le soir",
+   "Cuisiner dehors sur un réchaud stable, loin du véhicule et des tissus",
+   "À l'intérieur : lanterneau et hotte ouverts",
+   "Prise de gaz extérieure posée par l'atelier"
+  ],
+  "sources": [
+   "https://www.camping-car.com/actualites/toute-l-actualite/31493-dans-votre-camping-car-comment-garder-la-tete-froide-quand-il-fait-trop-chaud/",
+   "https://www.webteb.com/articles/%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D8%A7%D8%AB%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%AA%D8%AE%D9%8A%D9%8A%D9%85_16449"
+  ]
+ },
+ {
+  "theme": "cuisson",
+  "probleme": "Quand je cuisine l'hiver, l'eau coule des murs et des vitres",
+  "variantes": [
+   "buée quand je cuisine",
+   "condensation cuisson camping-car hiver",
+   "vapeur casserole"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "humid",
+  "solutions_vues": [
+   "Mettre un couvercle sur chaque casserole",
+   "Ouvrir un peu le lanterneau et allumer la hotte pendant la cuisson",
+   "Laisser le chauffage tourner : l'air chaud emporte l'humidité dehors",
+   "Essuyer les vitres juste après",
+   "Lanterneau ventilé si vous cuisinez beaucoup"
+  ],
+  "sources": [
+   "https://polskicaravaning.pl/dzial/5-dobrze-wiedziec/artykuly/kamper-zima,51227",
+   "https://campingsverige.se/vintercamping",
+   "https://www.husbilhusvagn.se/guide/vinterbonad-husvagn-husbil-campa-vintern",
+   "https://www.promobil.de/tipps/5-smarte-tricks-gegen-die-hitze-im-camper-und-warum-ihr-kuehlschrank-jetzt-streikt/"
+  ]
+ },
+ {
+  "theme": "cuisson",
+  "probleme": "Barbecue ou brasero sous l'auvent ou dans la cellule : quel danger ?",
+  "variantes": [
+   "charbon de bois tente CO",
+   "brasero pour se chauffer désert",
+   "barbecue à l'intérieur"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "x_co_alarme",
+  "solutions_vues": [
+   "Jamais de charbon ni de brasero dans un espace fermé, même éteint en apparence : gaz mortel sans odeur",
+   "Finir la cuisson, sortir tout dehors, éteindre complètement avant de dormir",
+   "Avoir un détecteur de monoxyde de carbone (CO) dans la cellule",
+   "Garder un extincteur à portée de main",
+   "Mal de tête à plusieurs : tous dehors, appeler les secours"
+  ],
+  "sources": [
+   "https://www.webteb.com/articles/%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D8%A7%D8%AB%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%AA%D8%AE%D9%8A%D9%8A%D9%85_16449",
+   "https://www.moh.gov.sa/en/healthawareness/educationalcontent/publichealth/pages/safe-camping-in-winter.aspx"
+  ]
+ },
+ {
+  "theme": "cuisson",
+  "probleme": "Les petits patins en caoutchouc de ma plaque de cuisson cassent",
+  "variantes": [
+   "grille de plaque qui bouge",
+   "caoutchouc grille gaz camping-car",
+   "grille casserole vibre en roulant"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "plaque",
+  "solutions_vues": [
+   "Panne courante sur les longs trajets et les pistes",
+   "Acheter les patins du bon modèle en magasin d'accessoires ou chez le concessionnaire",
+   "Retirer ou caler la grille avant une route en mauvais état"
+  ],
+  "sources": [
+   "https://camper.help/campingequipment-fuer-marokko/"
+  ]
+ },
+ {
+  "theme": "cuisson",
+  "probleme": "Je veux faire du pain, un gratin ou griller du pain sans four",
+  "variantes": [
+   "four camping sur gaz",
+   "griller du pain camping-car",
+   "cuire un gratin sans four"
+  ],
+  "type": "manque",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Four de camping rond qui se pose sur le brûleur (dès 15 à 35 €)",
+   "Plaque de répartition en inox : elle grille le pain et adoucit la flamme",
+   "Aérer pendant la cuisson",
+   "Vendus en magasin d'accessoires"
+  ],
+  "sources": [
+   "https://camper.help/campingequipment-fuer-marokko/"
+  ]
+ },
+ {
+  "theme": "cuisson",
+  "probleme": "Mon réchaud à cartouche ne marche plus quand il gèle",
+  "variantes": [
+   "cartouche butane froid",
+   "réchaud camping hiver",
+   "quel gaz pour réchaud par grand froid"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": "nogas",
+  "solutions_vues": [
+   "Le butane ne se change plus en gaz vers 0 °C, l'isobutane vers -12 °C, le propane tient jusqu'à -42 °C",
+   "Choisir une cartouche « hiver » avec du propane",
+   "Garder la cartouche au chaud dans le véhicule avant l'usage, jamais près d'une flamme",
+   "Utiliser le réchaud dehors seulement"
+  ],
+  "sources": [
+   "https://www.jeger.no/jaktutstyr/gassbrenner-stormkjokken-test/laer-deg-fysikken-bak-gassbrenneren"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Mon moteur perd de la force après des jours de poussière ou de sable",
+  "variantes": [
+   "filtre à air plein de sable",
+   "poussière moteur désert",
+   "camping-car n'avance plus après piste"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "x_filtre_air",
+  "solutions_vues": [
+   "Contrôler le filtre à air plus souvent que d'habitude, le changer s'il est gris",
+   "Emporter un filtre neuf",
+   "Garder ses distances derrière un autre véhicule pour ne pas rouler dans son nuage",
+   "À l'arrêt long : protéger l'entrée d'air avec une housse adaptée, à enlever avant de démarrer",
+   "Vérifier aussi le filtre d'habitacle"
+  ],
+  "sources": [
+   "https://blog.piecesetpneus.com/?p=163470"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "L'aiguille de température monte dans une longue côte par grosse chaleur",
+  "variantes": [
+   "moteur chauffe canicule",
+   "voyant température camping-car",
+   "radiateur bouché sable"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "x_surchauffe",
+  "solutions_vues": [
+   "Couper la clim, mettre le chauffage de cabine à fond, ralentir, s'arrêter à l'ombre",
+   "Attendre que le moteur soit froid avant d'ouvrir quoi que ce soit : risque de brûlure",
+   "Vérifier le niveau de liquide à froid et chercher une fuite dessous",
+   "Faire nettoyer le radiateur et le condenseur de clim, bouchés par la poussière et les insectes",
+   "Atelier si l'aiguille remonte"
+  ],
+  "sources": [
+   "https://sabq.org/article/x8kVDFG",
+   "https://www.albayan.ae/economy/business/automobiles/344412",
+   "https://blog.piecesetpneus.com/?p=163470"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Que vérifier sur le moteur avant de partir dans un pays très chaud ?",
+  "variantes": [
+   "contrôle avant voyage chaleur",
+   "niveaux avant Maroc",
+   "révision camping-car été"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Les six liquides : refroidissement, huile moteur, boîte, freins, direction, lave-glace",
+   "L'état des durites : ni bosse, ni craquelure, ni trace blanche",
+   "Le ventilateur du radiateur se met en marche à l'arrêt",
+   "Pneus : âge (chiffres sur le flanc), craquelures, pression à froid",
+   "Clim de cabine et son filtre",
+   "Faire faire la révision un mois avant, pas la veille"
+  ],
+  "sources": [
+   "https://www.albayan.ae/economy/business/automobiles/344412",
+   "https://sabq.org/article/x8kVDFG",
+   "https://blog.piecesetpneus.com/?p=163470"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "La clim de la cabine ne souffle plus assez froid",
+  "variantes": [
+   "clim cabine tiède",
+   "clim voiture odeur",
+   "recharge clim camping-car"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_climcabine",
+  "solutions_vues": [
+   "Changer le filtre d'habitacle",
+   "Regarder la grille avant : condenseur bouché par le sable ou les insectes",
+   "Mettre le recyclage d'air une fois la cabine aérée",
+   "Mauvaise odeur : nettoyant de circuit de clim vendu en magasin",
+   "Bruit ou air tiède : atelier (gaz, fuite, compresseur)"
+  ],
+  "sources": [
+   "https://syarah.com/carsguide/improve-car-ac/",
+   "https://sabq.org/article/x8kVDFG",
+   "https://blog.piecesetpneus.com/?p=163470"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Trouve-t-on le bon gazole en Tunisie ou au Maroc pour un moteur récent ?",
+  "variantes": [
+   "gazole 50 ppm Tunisie",
+   "gasoil sans soufre Maroc",
+   "FAP diesel mauvais gazole"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "En Tunisie, le gazole propre (« 50 ») se trouve surtout dans les villes : y faire le plein",
+   "Au sud, garder toujours un demi-réservoir : jusqu'à 100 km entre deux stations",
+   "Au Maroc, stations partout, mais ne pas rouler sur la réserve dans l'Atlas",
+   "Prévoir de l'argent liquide",
+   "Filtre à gazole neuf avant le départ, un autre dans la soute"
+  ],
+  "sources": [
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/conseils-aux-voyageurs-informations-utiles",
+   "https://generationvoyage.fr/camping-car-tunisie/",
+   "https://camper.help/marokko-mit-dem-camper/",
+   "https://www.lameridionale.fr/fr/experiences-de-voyage/le-maroc-en-camping-car-nous-vous-donnons-les-cles"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Faut-il renforcer les suspensions et les pneus pour les pistes ?",
+  "variantes": [
+   "suspension fourgon qui tape",
+   "pneus tout-terrain camping-car",
+   "rehausser fourgon aménagé"
+  ],
+  "type": "projet",
+  "frequence": 2,
+  "deja": "p_marche",
+  "solutions_vues": [
+   "Sur route goudronnée : rien à changer, juste ralentir",
+   "Beaucoup de pistes : pneus à flancs renforcés, dans une taille courante (16 pouces) pour en trouver partout",
+   "Suspension renforcée avant ET arrière : elle protège aussi les meubles",
+   "Plaque de protection sous le moteur",
+   "Travaux à l'atelier, avec déclaration si la hauteur change"
+  ],
+  "sources": [
+   "https://camper.help/campingequipment-fuer-marokko/"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Je suis ensablé : comment sortir ?",
+  "variantes": [
+   "camping-car dans le sable",
+   "enlisé à la plage",
+   "plaques de désensablage"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "x_patine",
+  "solutions_vues": [
+   "Arrêter d'accélérer : les roues creusent",
+   "Dégager le sable devant les roues motrices",
+   "Baisser un peu la pression, repartir tout doucement, regonfler aussitôt sur le dur",
+   "Glisser des plaques de désensablage sous les roues motrices",
+   "Emporter pelle, plaques, compresseur 12 V et manomètre",
+   "Demander de l'aide : au Maroc, elle arrive vite"
+  ],
+  "sources": [
+   "https://syarah.com/carsguide/desert-trip-car/",
+   "https://camper.help/campingequipment-fuer-marokko/"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "De combien dégonfler sur une piste ou dans le sable avec un fourgon ?",
+  "variantes": [
+   "pression pneus sable fourgon",
+   "dégonfler les pneus piste",
+   "regonfler avec compresseur"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "f_pneus_gonfle",
+  "solutions_vues": [
+   "Repère de voyageurs en fourgon : 15 à 25 % de moins sur la piste, moitié moins dans le sable, à 20 km/h au plus",
+   "Jamais sur un véhicule très chargé sans l'avis d'un professionnel du pneu",
+   "Regonfler à la pression normale avant de reprendre la route : un pneu mou chauffe et éclate",
+   "Compresseur capable d'atteindre la pression de votre véhicule"
+  ],
+  "sources": [
+   "https://camper.help/campingequipment-fuer-marokko/",
+   "https://syarah.com/carsguide/desert-trip-car/"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Un pneu peut-il éclater à cause de la chaleur ?",
+  "variantes": [
+   "éclatement pneu autoroute été",
+   "pression pneus canicule",
+   "pneu vieux camping-car"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "x_pneuage",
+  "solutions_vues": [
+   "Contrôler la pression à froid, le matin, avant chaque grande étape",
+   "Ne pas dégonfler un pneu chaud : la pression monte avec la température, c'est normal",
+   "Regarder l'âge et les craquelures : un pneu ancien est le premier à éclater",
+   "Ne pas surcharger, lever le pied, faire des pauses à l'ombre",
+   "Capteurs de pression pour être prévenu en roulant"
+  ],
+  "sources": [
+   "https://sabq.org/article/x8kVDFG",
+   "https://www.camping-car.com/actualites/toute-l-actualite/31493-dans-votre-camping-car-comment-garder-la-tete-froide-quand-il-fait-trop-chaud/",
+   "https://www.albayan.ae/economy/business/automobiles/344412"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Puis-je rouler de nuit au Maroc ou en Tunisie ?",
+  "variantes": [
+   "conduite de nuit Maroc",
+   "dromadaire sur la route",
+   "route sans éclairage"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "À éviter : dromadaires, chèvres, chiens, charrettes et piétons sans lumière",
+   "Partir tôt et arriver avant le coucher du soleil",
+   "Si vous êtes pris par la nuit : rouler lentement et s'arrêter dans la première station ou le premier parking gardé"
+  ],
+  "sources": [
+   "https://www.lameridionale.fr/fr/experiences-de-voyage/le-maroc-en-camping-car-nous-vous-donnons-les-cles",
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/conseils-aux-voyageurs-informations-utiles",
+   "https://camper.help/marokko-mit-dem-camper/"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Mon GPS m'envoie sur une piste ou une route qui n'existe pas",
+  "variantes": [
+   "Google Maps piste Maroc",
+   "GPS camping-car mauvaise route",
+   "carte hors ligne désert"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Garder deux applications : une pour les adresses, une carte hors ligne qui montre l'état de la route",
+   "Télécharger les cartes avant de partir",
+   "Demander aux habitants ou aux autres voyageurs avant une petite route",
+   "Faire demi-tour tôt : ne pas s'engager si on ne voit pas la fin",
+   "GPS pour camping-car réglé avec vos dimensions"
+  ],
+  "sources": [
+   "https://camper.help/marokko-mit-dem-camper/",
+   "https://camper.help/camping-in-marokko/"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "La route est très glissante dès les premières gouttes dans un pays sec",
+  "variantes": [
+   "pluie Maroc route glissante",
+   "première pluie patinoire",
+   "sable mouillé sur la route"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "La poussière et l'eau font une couche de boue : rouler très lentement",
+   "Ne pas traverser une grande flaque sans en voir le fond",
+   "Attendre une heure ou deux si l'orage est fort",
+   "Éviter les bords de route, souvent cassés"
+  ],
+  "sources": [
+   "https://camper.help/marokko-mit-dem-camper/"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Comment se passe un contrôle de police au Maroc ?",
+  "variantes": [
+   "barrage police Maroc",
+   "panneau halte gendarmerie",
+   "contrôle routier fréquents"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Ralentir à 20 km/h dès les premiers panneaux ronds",
+   "S'arrêter au panneau « stop » et attendre le signe pour repartir",
+   "Éteindre les feux gênants la nuit, baisser la vitre, papiers prêts",
+   "Aucun paiement sans reçu"
+  ],
+  "sources": [
+   "https://camper.help/marokko-mit-dem-camper/"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Je suis pris dans une tempête de sable : que faire ?",
+  "variantes": [
+   "vent de sable camping-car",
+   "chergui route",
+   "sable sur le pare-brise"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Allumer les feux, ralentir, augmenter les distances",
+   "S'arrêter loin de la chaussée si on ne voit plus la route",
+   "Fermer fenêtres, lanterneaux et grilles, couper la ventilation extérieure",
+   "Tourner l'arrière du véhicule au vent : le sable raye pare-brise et peinture",
+   "Se méfier des plaques de sable sur la route le lendemain"
+  ],
+  "sources": [
+   "https://camper.help/camping-in-marokko/",
+   "https://syarah.com/carsguide/desert-trip-car/",
+   "https://blog.piecesetpneus.com/?p=163470"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Un renne ou un élan surgit sur la route : que faire ?",
+  "variantes": [
+   "rennes sur la route Laponie",
+   "collision élan",
+   "animaux sur la route Finlande"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Ralentir dès le panneau « rennes » et au lever et coucher du jour",
+   "Voir un renne, c'est en attendre d'autres : freiner, patienter, ne pas klaxonner sans fin",
+   "Ils ne craignent pas les voitures et restent parfois au milieu",
+   "En cas de choc : feux de détresse, triangle, appeler la police du pays",
+   "Phares propres et longue portée légale"
+  ],
+  "sources": [
+   "https://mycamper.com/magazine/camping-finland-with-motorhome",
+   "https://nordnorge.com/en/artikkel/chase-the-northern-lights-by-car-in-the-tromso-region"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Les tunnels et les petites routes de Norvège me font peur avec un grand véhicule",
+  "variantes": [
+   "tunnel long Norvège camping-car",
+   "rond-point dans un tunnel",
+   "route étroite fjord croisement"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Allumer les feux, enlever les lunettes de soleil avant d'entrer",
+   "Certains tunnels sont sombres, avec un rond-point dedans ; le plus long fait 24,5 km",
+   "Se ranger aux places de croisement et laisser passer les plus rapides",
+   "Descendre en vitesse basse, pas sur les freins",
+   "Compter large sur le temps de trajet"
+  ],
+  "sources": [
+   "https://www.freedomtravel.se/en/2026/08/resa-med-husbil-i-norge/"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "L'arrière de mon camping-car touche en montant sur un ferry",
+  "variantes": [
+   "porte-à-faux ferry",
+   "racler l'arrière rampe bateau",
+   "camping-car touche bac"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Prévenir le personnel du port avant de monter : il vous guide",
+   "Monter très lentement et un peu en biais si on vous le dit",
+   "Faire descendre les passagers et vider le coffre arrière trop lourd",
+   "Rentrer le marchepied, retirer le porte-vélos bas",
+   "Coussins d'air arrière ou roulettes de protection, posés par l'atelier"
+  ],
+  "sources": [
+   "https://www.freedomtravel.se/en/2026/08/resa-med-husbil-i-norge/",
+   "https://www.taloustaito.fi/vapaalla/ensi-kertaa-matkailuauton-rattiin-mieti-mita-vuokraat-pakkaa-auto-huolella/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Combien de temps mon camping-car peut-il rester au Maroc ?",
+  "variantes": [
+   "admission temporaire Maroc 180 jours",
+   "véhicule 6 mois Maroc",
+   "amende douane Maroc camping-car"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Le véhicule : 180 jours par année civile, en une ou plusieurs fois, même s'il reste garé",
+   "La personne : 90 jours comme touriste, ce n'est pas la même règle",
+   "Compter les jours sur un carnet, garder le papier de douane",
+   "Au-delà : amende de 1 000 à 10 000 dirhams et saisie possible",
+   "Séjour à cheval sur le 31 décembre : demander la prolongation à la douane à partir du 1er décembre",
+   "Vérifier la règle de l'année auprès de la douane marocaine"
+  ],
+  "sources": [
+   "https://www.bladi.net/importation-voiture-maroc-que-mre-doivent-absolument-savoir%2C115168.html",
+   "https://www.fritz-berger.de/blog/reisen/reiseberichte/unsere-wohnmobil-tour-in-marokko-route-tipps-erfahrungen-teil-i/",
+   "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/marokko/einreise-zoll/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Mon assurance me couvre-t-elle au Maroc, en Tunisie ou en Turquie ?",
+  "variantes": [
+   "carte verte MA barrée",
+   "carte verte Turquie",
+   "assurance camping-car plus de 90 jours étranger"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Regarder la carte internationale d'assurance : la case du pays (MA, TN, TR) ne doit pas être barrée",
+   "Demander à l'assureur un écrit avec la durée : beaucoup s'arrêtent après trois mois",
+   "Turquie : vérifier que la partie asiatique est couverte aussi",
+   "Sinon, assurance courte durée achetée à la frontière (garanties plus basses)",
+   "Algérie : assurance à prendre au port, à la douane"
+  ],
+  "sources": [
+   "https://camper.help/camping-in-marokko/",
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/conseils-aux-voyageurs-informations-utiles",
+   "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/tuerkei/fahrzeug/",
+   "https://www.promobil.de/touren/ueberwintern-tuerkei-wohnmobil/",
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/algerie/conseils-aux-voyageurs-informations-utiles"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Je pars avec le camping-car d'un parent ou d'un ami : quels papiers ?",
+  "variantes": [
+   "camping-car prêté Maroc procuration",
+   "conduire un véhicule qui n'est pas à moi à l'étranger",
+   "camping-car de location Maroc"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Avoir une procuration écrite du propriétaire, avec une copie de sa pièce d'identité",
+   "Turquie : procuration tamponnée par le consulat conseillée",
+   "Véhicule de location : demander l'accord écrit du loueur pour chaque pays",
+   "Vérifier que l'assurance accepte un autre conducteur"
+  ],
+  "sources": [
+   "https://www.lameridionale.fr/fr/experiences-de-voyage/le-maroc-en-camping-car-nous-vous-donnons-les-cles",
+   "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/tuerkei/fahrzeug/",
+   "https://www.beyondcamping.de/mit-camper-durch-tuerkei/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Mon passeport est-il encore bon pour partir hors d'Europe ?",
+  "variantes": [
+   "passeport 6 mois Maroc",
+   "passeport abîmé refusé",
+   "carte d'identité Turquie"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Maroc : passeport obligatoire, en bon état, valable encore six mois",
+   "Turquie : 90 jours sur 180 ; avec un passeport, garder une page libre",
+   "Enfants : chacun son document, et autorisation si un seul parent voyage",
+   "Garder des photos des papiers dans son téléphone et une copie papier à bord"
+  ],
+  "sources": [
+   "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/marokko/einreise-zoll/",
+   "https://www.fritz-berger.de/blog/reisen/reiseberichte/unsere-wohnmobil-tour-in-marokko-route-tipps-erfahrungen-teil-i/",
+   "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/tuerkei/einreise-zoll/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Combien de temps puis-je garder mon camping-car en Tunisie ou en Algérie ?",
+  "variantes": [
+   "permis de circulation Tunisie 3 mois",
+   "titre de passage en douane Algérie",
+   "camping-car Tunisie durée"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Tunisie : un permis de circulation de trois mois est donné à l'entrée et repris à la sortie",
+   "Algérie : titre de passage en douane de 90 jours, délivré au port",
+   "Dépassement : régulariser à la douane AVANT la fin",
+   "Ranger ce papier avec la carte grise"
+  ],
+  "sources": [
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/conseils-aux-voyageurs-informations-utiles",
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/algerie/conseils-aux-voyageurs-informations-utiles"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Mon camping-car est accidenté ou volé dans un pays hors d'Europe : puis-je rentrer sans lui ?",
+  "variantes": [
+   "véhicule épave Tunisie douane",
+   "rapatriement camping-car Maroc",
+   "vol camping-car étranger douane"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Le véhicule est inscrit à votre nom à la douane : sans preuve, vous pouvez être bloqué ou payer des taxes",
+   "Faire un constat ou une plainte à la police tout de suite",
+   "Tunisie : le faire remorquer jusqu'à la douane, qui écrit un procès-verbal et annule le tampon du passeport",
+   "Prendre avant de partir une assistance avec rapatriement du véhicule hors d'Europe"
+  ],
+  "sources": [
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/conseils-aux-voyageurs-informations-utiles",
+   "https://www.lameridionale.fr/fr/experiences-de-voyage/le-maroc-en-camping-car-nous-vous-donnons-les-cles",
+   "https://www.bladi.net/importation-voiture-maroc-que-mre-doivent-absolument-savoir%2C115168.html"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Puis-je emporter mon drone au Maroc ou en Tunisie ?",
+  "variantes": [
+   "drone interdit Maroc",
+   "drone confisqué douane",
+   "autorisation drone Tunisie"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Maroc : interdit, il est confisqué à la frontière : le laisser à la maison",
+   "Tunisie : autorisation obligatoire avant le départ, sinon confiscation et risque de garde à vue",
+   "Regarder la règle de chaque pays traversé avant de charger"
+  ],
+  "sources": [
+   "https://viel-unterwegs.de/marokko-reisetipps",
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/conseils-aux-voyageurs-informations-utiles"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Quels médicaments et quelle nourriture puis-je passer à la frontière ?",
+  "variantes": [
+   "ordonnance médicaments Maroc",
+   "viande et fromage Norvège",
+   "pommes de terre Norvège interdites"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Médicaments en grande quantité : ordonnance du médecin, à votre nom, en français ou en anglais",
+   "Garder les boîtes d'origine",
+   "Norvège : 10 kg de viande, fromage et produits animaux par personne venant d'Europe ; pommes de terre interdites",
+   "Alcool en Norvège : quantités limitées, à vérifier avant",
+   "Déclarer en cas de doute"
+  ],
+  "sources": [
+   "https://camper.help/marokko-mit-dem-camper/",
+   "https://www.freedomtravel.se/en/2026/08/resa-med-husbil-i-norge/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Objets interdits au Maroc : la bombe lacrymogène de défense est-elle permise ?",
+  "variantes": [
+   "bombe anti-agression Maroc",
+   "couteau camping-car douane",
+   "objets interdits Maroc"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Non : bombes lacrymogènes et armes blanches sont interdites au Maroc",
+   "Les laisser à la maison",
+   "Garder les couteaux de cuisine rangés dans la cuisine",
+   "Se protéger autrement : alarme, serrures renforcées, parking gardé"
+  ],
+  "sources": [
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-informations-utiles"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Comment payer les péages en Norvège avec un camping-car étranger ?",
+  "variantes": [
+   "AutoPASS camping-car",
+   "Epass24 Norvège",
+   "facture péage Norvège reçue à la maison"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Rien à faire au péage : la plaque est photographiée",
+   "Avant de partir : créer un compte en ligne avec sa carte bancaire, ou prendre un badge",
+   "Le badge avec contrat donne 20 % de remise sur la plupart des péages",
+   "Enregistrer son véhicule (norme Euro, carburant) : sinon tarif le plus haut",
+   "Le badge se commande en ligne ou se prend dans un bureau de douane à la frontière"
+  ],
+  "sources": [
+   "https://www.freedomtravel.se/en/2026/08/resa-med-husbil-i-norge/",
+   "https://www.autopass.no/en/user/rates-and-discounts/",
+   "https://www.autopass.no/en/user/compulsory-tag/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Mon camping-car pèse plus de 3,5 tonnes : le badge est-il obligatoire en Norvège ?",
+  "variantes": [
+   "badge péage plus de 3,5 t Norvège",
+   "tarif poids lourd camping-car Norvège",
+   "M1 plus de 3500 kg péage"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Pas obligatoire pour un particulier en voyage privé",
+   "Mais sans badge ni contrat, vous payez le tarif des camions",
+   "Avec un badge, écrire au fournisseur pour prouver la catégorie « M1 » (carte grise) et passer au petit tarif",
+   "Camping-car au nom d'une société : badge obligatoire"
+  ],
+  "sources": [
+   "https://www.autopass.no/en/user/rates-and-discounts/",
+   "https://www.autopass.no/en/user/compulsory-tag/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Comment payer les autoroutes et les ponts en Turquie ?",
+  "variantes": [
+   "HGS Turquie camping-car",
+   "péage pont Istanbul",
+   "amende péage Turquie"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Pas d'argent liquide aux péages : il faut un compte HGS avec du crédit dessus",
+   "Le prendre à la poste (PTT) ou à la frontière",
+   "Vérifier le solde avant une autoroute ou un grand pont",
+   "Passage sans crédit : payer en ligne avant de quitter le pays",
+   "Éviter les autoroutes : les grandes routes gratuites sont souvent à quatre voies"
+  ],
+  "sources": [
+   "https://www.beyondcamping.de/mit-camper-durch-tuerkei/",
+   "https://www.promobil.de/touren/ueberwintern-tuerkei-wohnmobil/"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Première traversée vers le Maroc avec un camping-car : comment faire ?",
+  "variantes": [
+   "ferry Algésiras Tanger Med camping-car",
+   "prix ferry Maroc camping-car",
+   "quel port choisir pour le Maroc"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Compter 250 à 600 € pour le détroit selon la saison ; réserver tôt pendant les vacances",
+   "Tanger Med est hors de la ville et plus calme que Tanger Ville ; Ceuta est jugé plus simple par d'autres voyageurs",
+   "Faire tamponner les passeports à bord",
+   "Arriver tôt : le véhicule peut passer aux rayons X et devant un chien",
+   "Couper le gaz et l'alarme avant de monter à bord"
+  ],
+  "sources": [
+   "https://www.camping-car.com/actualites/toute-l-actualite/30614-15-jours-au-maroc-en-camping-car-ca-vaut-le-coup/",
+   "https://camper.help/marokko-mit-dem-camper/",
+   "https://www.fritz-berger.de/blog/reisen/reiseberichte/unsere-wohnmobil-tour-in-marokko-route-tipps-erfahrungen-teil-i/",
+   "https://www.lameridionale.fr/fr/experiences-de-voyage/le-maroc-en-camping-car-nous-vous-donnons-les-cles"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Quelle est la bonne saison pour le Maroc, la Tunisie ou la Turquie ?",
+  "variantes": [
+   "quand partir au Maroc camping-car",
+   "été au Maroc trop chaud",
+   "hiverner en Turquie"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Maroc : automne et printemps ; l'hiver au sud, mais les campings sont complets dès janvier",
+   "Désert tunisien : éviter de juin à septembre",
+   "Turquie : l'hiver est doux sur la côte sud, avec quelques gros orages",
+   "Croatie et Balkans l'hiver : beaucoup de campings fermés, repérer les étapes avant"
+  ],
+  "sources": [
+   "https://camper.help/camping-in-marokko/",
+   "https://www.camping-car.com/tourisme/balades-et-voyages/28317-retourner-au-maroc-en-camping-car/",
+   "https://generationvoyage.fr/camping-car-tunisie/",
+   "https://generationvoyage.fr/camping-car-maroc/",
+   "https://www.promobil.de/touren/ueberwintern-tuerkei-wohnmobil/"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Combien d'argent liquide faut-il garder au Maroc ?",
+  "variantes": [
+   "carte bancaire refusée Maroc",
+   "payer le gazole en espèces",
+   "distributeur 2000 dirhams"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "x_dab",
+  "solutions_vues": [
+   "La carte est rarement acceptée, même dans beaucoup de stations-service",
+   "Retirer dès l'arrivée : 2 000 dirhams au plus par retrait",
+   "Casser les gros billets au péage et au supermarché",
+   "Garder l'argent en deux endroits",
+   "Prévoir pour trois ou quatre jours avant de partir vers le sud"
+  ],
+  "sources": [
+   "https://camper.help/marokko-mit-dem-camper/",
+   "https://www.fritz-berger.de/blog/reisen/reiseberichte/unsere-wohnmobil-tour-in-marokko-route-tipps-erfahrungen-teil-i/"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Peut-on visiter l'Algérie ou le Sahara avec son camping-car ?",
+  "variantes": [
+   "visa Algérie camping-car",
+   "escorte Sahara",
+   "camping-car désert algérien"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Pays difficile à organiser seul : visa, assurance et papier de douane au port",
+   "Le Grand Sud se fait avec une agence agréée, parfois avec escorte",
+   "Lire les conseils aux voyageurs du ministère avant de réserver",
+   "Pas d'aires pour camping-cars : prévoir eau, gaz et cassette",
+   "Première fois : Maroc ou Tunisie sont plus simples"
+  ],
+  "sources": [
+   "https://generationvoyage.fr/camping-car-algerie/",
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/algerie/conseils-aux-voyageurs-informations-utiles"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Je veux aller voir les aurores boréales en camping-car : comment m'y prendre ?",
+  "variantes": [
+   "aurores boréales camping-car où dormir",
+   "Tromsø en camping-car",
+   "quelle application aurore boréale"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Il faut surtout un ciel sans nuages et loin des lumières : suivre la carte des nuages, pas seulement l'indice d'aurores",
+   "S'éloigner de la côte vers l'intérieur : le ciel y est plus souvent dégagé",
+   "Se garer sur un vrai parking, jamais au bord de la route",
+   "Rester sur les grands axes si vous ne connaissez pas la neige",
+   "Habits chauds, lampe frontale, pelle, repas et boissons à bord",
+   "Pas l'habitude de l'hiver : prendre une sortie avec un guide"
+  ],
+  "sources": [
+   "https://thehiddennorth.com/northern-lights-driving-guide-from-tromso-top-locations-safe-parking-and-winter-tips/",
+   "https://nordnorge.com/en/artikkel/chase-the-northern-lights-by-car-in-the-tromso-region"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Que faut-il savoir pour un voyage en Pologne avec un camping-car ?",
+  "variantes": [
+   "Pologne camping-car vidange",
+   "bivouac Pologne",
+   "pneus cloutés Pologne interdits"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Dormir dans la nature y est très limité : prévoir des campings",
+   "Vidange des eaux grises souvent absente : demander avant",
+   "Alcool au volant : 0,2 g/L",
+   "Pneus cloutés interdits",
+   "Bouteilles de gaz étrangères : prévoir assez, ou un réservoir GPL"
+  ],
+  "sources": [
+   "https://www.freedomtravel.se/en/2017/07/att-resa-med-husbil-polen/"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Une inondation coupe la route ou le ferry pendant mon voyage : que faire ?",
+  "variantes": [
+   "crue Maroc camping-car",
+   "route effondrée voyage",
+   "ferry annulé tempête"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "S'arrêter en hauteur et attendre : ne jamais traverser un oued en crue",
+   "Se renseigner auprès du camping, des gendarmes et des autres voyageurs",
+   "Prendre l'autoroute plutôt que les petites routes, plus fragiles",
+   "Garder toujours quatre jours d'eau, de nourriture, de médicaments et d'argent",
+   "Prévenir sa famille et sa compagnie de ferry"
+  ],
+  "sources": [
+   "https://www.camping-car.com/actualites/toute-l-actualite/31223-inondations-au-maroc-les-camping-caristes-impactes/",
+   "https://camper.help/marokko-mit-dem-camper/",
+   "https://www.sayidaty.net/node/1798977"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Peut-on dormir dehors en camping-car au Maroc ?",
+  "variantes": [
+   "bivouac Maroc interdit",
+   "dormir sur la plage Maroc",
+   "parking gardé Maroc prix"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Officiellement interdit, surtout forêts et plages ; contrôlé sur la côte, plus toléré à l'intérieur",
+   "Demander au propriétaire du terrain : on paie souvent 1 à 2 €",
+   "Parking gardé de nuit en ville, avec gardien",
+   "Camping : environ 25 à 100 dirhams la nuit",
+   "Partir sans discuter si les autorités le demandent"
+  ],
+  "sources": [
+   "https://www.hespress.com/1399428-1399428.html",
+   "https://camper.help/camping-in-marokko/",
+   "https://camper.help/marokko-mit-dem-camper/"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Où dormir en Tunisie quand il n'y a pas d'aire ?",
+  "variantes": [
+   "camping sauvage Tunisie interdit",
+   "aire camping-car Tunisie",
+   "dormir parking hôtel Tunisie"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Le camping sauvage est interdit : poursuites et expulsion possibles",
+   "Demander à un hôtel s'il loue une place",
+   "En ville, demander conseil au poste de police",
+   "Garder les papiers à portée de main"
+  ],
+  "sources": [
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/conseils-aux-voyageurs-informations-utiles",
+   "https://generationvoyage.fr/camping-car-tunisie/"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Puis-je passer la nuit sur une aire de repos au Danemark ?",
+  "variantes": [
+   "Danemark dormir parking",
+   "rasteplads autocamper",
+   "camping sauvage Danemark"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Oui pour se reposer avant de reprendre la route, si le panneau ne limite pas la durée",
+   "Ne rien sortir : ni table, ni store, ni cales",
+   "Lire le panneau : chaque ville peut avoir sa propre règle",
+   "Pour rester plus : camping ou aire pour camping-cars"
+  ],
+  "sources": [
+   "https://www.dcu.dk/da/artikler/maa-man-overnatte-paa-en-p-plads"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Où garer un camping-car dans une ville du Nord en hiver ?",
+  "variantes": [
+   "parking Tromsø camping-car",
+   "parking souterrain hauteur 2,20 m",
+   "interdiction de stationner déneigement"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Beaucoup de parkings couverts sont limités à 2,20 m de haut",
+   "En surface : rester entièrement dans les lignes, sinon amende",
+   "Regarder les panneaux de déneigement : la rue peut être interdite certains jours",
+   "Payer avec l'application de parking du pays, même si la borne est en panne",
+   "Dormir au camping et venir en bus"
+  ],
+  "sources": [
+   "https://www.visittromso.no/travel/getting-around/parking"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Où garer le camping-car pour visiter une grande ville du Sud ?",
+  "variantes": [
+   "parking Marrakech camping-car",
+   "visiter médina camping-car",
+   "parking gardé Fès"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Prendre un camping en périphérie et aller au centre en taxi",
+   "Ou un parking gardé près du centre, payé au gardien",
+   "Ne rien laisser en vue",
+   "Ne pas entrer dans une médina : rues trop étroites"
+  ],
+  "sources": [
+   "https://www.camping-car.com/actualites/toute-l-actualite/30614-15-jours-au-maroc-en-camping-car-ca-vaut-le-coup/",
+   "https://camper.help/marokko-mit-dem-camper/"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Puis-je installer mon camping-car dans le désert ou un parc en Arabie saoudite ?",
+  "variantes": [
+   "permis camping Arabie saoudite",
+   "kashta désert caravane",
+   "amende camping sans permis"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Parcs nationaux et terres végétales : permis gratuit à demander avant",
+   "Onze parcs ouverts aux caravanes et camping-cars annoncés en 2022 : vérifier la liste actuelle",
+   "Amende de 500 à 3 000 riyals sans permis ; ordures jetées : 500 riyals la première fois",
+   "Feu seulement aux endroits prévus",
+   "Avoir un extincteur et le matériel de sécurité demandé"
+  ],
+  "sources": [
+   "https://www.alwatan.com.sa/article/1111356",
+   "https://www.okaz.com.sa/news/local/2089754"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Où ne pas s'installer dans le désert ou près d'un oued ?",
+  "variantes": [
+   "camper dans un oued sec",
+   "crue soudaine désert",
+   "bon emplacement bivouac"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_vol",
+  "solutions_vues": [
+   "Jamais dans le lit d'un oued, même sec : la pluie tombée loin arrive d'un coup",
+   "Choisir un endroit plat et un peu en hauteur",
+   "Arriver de jour pour voir le terrain",
+   "Se garer dos au vent, loin des herbes hautes et des tas de pierres (serpents, scorpions)",
+   "Dire à quelqu'un où vous êtes"
+  ],
+  "sources": [
+   "https://www.sayidaty.net/node/1798977",
+   "https://www.webteb.com/articles/%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D8%A7%D8%AB%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%AA%D8%AE%D9%8A%D9%8A%D9%85_16449",
+   "https://camper.help/camping-in-marokko/"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Mon alarme a sonné toute la nuit et a vidé les batteries",
+  "variantes": [
+   "batterie vide après alarme",
+   "cambriolage camping-car alarme",
+   "alarme camping-car autonomie"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_alarme",
+  "solutions_vues": [
+   "Couper l'alarme avec la télécommande, puis vérifier la tension des deux batteries",
+   "Recharger au plus vite : une batterie vidée s'abîme",
+   "Régler la durée de la sirène dans la notice (arrêt automatique)",
+   "Se faire prévenir sur le téléphone plutôt que par la sirène seule",
+   "Atelier si elle se déclenche sans raison"
+  ],
+  "sources": [
+   "https://www.freedomtravel.se/2021/03/efter-inbrottet-i-husbilen/"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "On a cassé ma vitre et volé mes clés de soutes : que faire dans l'ordre ?",
+  "variantes": [
+   "cambriolage camping-car démarches",
+   "double des clés de soute",
+   "vitre cassée camping-car"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_vol",
+  "solutions_vues": [
+   "Porter plainte, prendre des photos, appeler l'assurance",
+   "Mettre à l'abri papiers et objets chers, fermer la vitre avec un film de protection solide",
+   "Faire changer les serrures ouvertes par les clés volées",
+   "Noter le numéro de chaque clé et garder un double à la maison : certains doubles sont introuvables",
+   "Ne jamais laisser le trousseau complet à bord"
+  ],
+  "sources": [
+   "https://www.freedomtravel.se/2021/03/efter-inbrottet-i-husbilen/"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Comment se sentir en sécurité la nuit loin de tout ?",
+  "variantes": [
+   "peur de dormir en bivouac",
+   "dormir seule en camping-car étranger",
+   "endroit sûr pour la nuit"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_vol",
+  "solutions_vues": [
+   "Préférer un camping, un parking gardé ou un endroit avec d'autres camping-cars",
+   "Lire les avis récents sur l'application avant d'arriver",
+   "Arriver de jour, repérer la sortie, se garer prêt à repartir",
+   "Fermer portes et lanterneaux bas, garder le téléphone chargé",
+   "Si l'endroit ne vous plaît pas : partir, même tard, vers un lieu éclairé"
+  ],
+  "sources": [
+   "https://www.beyondcamping.de/mit-camper-durch-tuerkei/",
+   "https://fr.le360.ma/lifestyle/camping-caristes-au-maroc-les-raisons-dun-engouement-qui-ne-faiblit-pas_Q3QSMPKCUBAMDENZKOGWZCUC7M/",
+   "https://www.camping-car.com/actualites/toute-l-actualite/30614-15-jours-au-maroc-en-camping-car-ca-vaut-le-coup/"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Y a-t-il des zones dangereuses au sud du Maroc ?",
+  "variantes": [
+   "mines Sahara occidental",
+   "route Dakhla sécurité",
+   "zone interdite désert"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Rester sur la route goudronnée de la côte : des mines sont signalées à l'est",
+   "Ne jamais suivre une trace dans le sable sans guide",
+   "Lire les conseils aux voyageurs du ministère avant de partir",
+   "S'arrêter à chaque poste et garder des copies de ses papiers"
+  ],
+  "sources": [
+   "https://camper.help/camping-in-marokko/",
+   "https://camper.help/marokko-mit-dem-camper/"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Je suis en panne au bord d'une route, par grand froid ou en plein soleil",
+  "variantes": [
+   "panne hiver Laponie",
+   "panne désert que faire",
+   "kit survie voiture"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Se garer le plus loin possible de la chaussée, feux de détresse, gilet, triangle",
+   "Rester près du véhicule : il protège et se voit de loin",
+   "Froid : habits chauds et couvertures avant d'avoir froid",
+   "Chaleur : ombre à côté du véhicule, boire souvent",
+   "Kit à bord : lampe frontale, pelle, eau, nourriture, batterie de téléphone, station d'énergie"
+  ],
+  "sources": [
+   "https://nordnorge.com/en/artikkel/chase-the-northern-lights-by-car-in-the-tromso-region",
+   "https://www.freedomtravel.se/en/2025/11/kylan-kom-och-allt-i-husbilen-fros-till-is/",
+   "https://syarah.com/carsguide/desert-trip-car/"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "Piqûre de scorpion ou morsure de serpent en voyage : les bons gestes",
+  "variantes": [
+   "scorpion Maroc que faire",
+   "serpent bivouac",
+   "morsure serpent premiers secours"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Appeler les secours tout de suite, même sans douleur",
+   "S'éloigner, rester calme, bouger le moins possible",
+   "Enlever bagues, montre et habits serrés avant que ça gonfle",
+   "Ne pas couper, ne pas aspirer, ne pas mettre de glace, ne pas attraper l'animal",
+   "Couvrir avec un pansement propre et sec",
+   "Enfant piqué : urgence absolue"
+  ],
+  "sources": [
+   "https://altibbi.com/amp/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%B7%D8%A8%D9%8A%D8%A9/%D8%A7%D8%B3%D8%B9%D8%A7%D9%81-%D8%A7%D9%88%D9%84%D9%8A/%D9%84%D8%AF%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%B1%D8%A8-%D9%88%D9%84%D8%AF%D8%BA%D8%A9-%D8%A7%D9%84%D8%A7%D9%81%D8%B9%D9%89-%D9%88%D8%A7%D8%B3%D8%B9%D8%A7%D9%81%D8%A7%D8%AA%D9%87%D9%85%D8%A7-%D8%A7%D9%84%D8%A7%D9%88%D9%84%D9%8A%D8%A9-2844",
+   "https://www.moh.gov.sa/en/healthawareness/educationalcontent/publichealth/pages/safe-camping-in-winter.aspx"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "Comment éviter les scorpions et les serpents quand on campe ?",
+  "variantes": [
+   "scorpion dans les chaussures",
+   "animaux dangereux désert",
+   "dormir dehors désert"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Rentrer les chaussures, les secouer avant de les mettre",
+   "Ne pas marcher pieds nus la nuit, prendre une lampe",
+   "Ne pas soulever les pierres ni le bois à main nue",
+   "Ne pas dormir à même le sol ; garder porte et moustiquaire fermées",
+   "S'installer loin des herbes hautes et des tas de pierres"
+  ],
+  "sources": [
+   "https://www.moh.gov.sa/en/healthawareness/educationalcontent/publichealth/pages/safe-camping-in-winter.aspx",
+   "https://altibbi.com/amp/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%B7%D8%A8%D9%8A%D8%A9/%D8%A7%D8%B3%D8%B9%D8%A7%D9%81-%D8%A7%D9%88%D9%84%D9%8A/%D9%84%D8%AF%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%B1%D8%A8-%D9%88%D9%84%D8%AF%D8%BA%D8%A9-%D8%A7%D9%84%D8%A7%D9%81%D8%B9%D9%89-%D9%88%D8%A7%D8%B3%D8%B9%D8%A7%D9%81%D8%A7%D8%AA%D9%87%D9%85%D8%A7-%D8%A7%D9%84%D8%A7%D9%88%D9%84%D9%8A%D8%A9-2844",
+   "https://camper.help/camping-in-marokko/"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "Quels vaccins avant un long voyage au Maroc en camping-car ?",
+  "variantes": [
+   "vaccin Maroc hépatite A",
+   "rage chiens errants Maroc",
+   "centre de vaccination voyage"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Mettre à jour les vaccins habituels",
+   "Hépatite A conseillée, en principe 15 jours avant le départ",
+   "Rage : à voir pour un long séjour loin des villes, et pour les jeunes enfants",
+   "Morsure ou griffure de chien ou de chat : laver longtemps à l'eau, puis médecin le jour même",
+   "Prendre rendez-vous dans un centre de vaccination un à deux mois avant"
+  ],
+  "sources": [
+   "https://www.pasteur.fr/fr/centre-medical/preparer-son-voyage/maroc"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "Faut-il craindre les tiques en Suède, en Finlande ou dans les pays baltes ?",
+  "variantes": [
+   "tique Suède camping",
+   "vaccin encéphalite à tiques",
+   "tique chien voyage nord"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Actives dès 5 °C, surtout de mars à novembre",
+   "Elles peuvent donner une maladie grave du cerveau (encéphalite à tiques), dans le sud et le centre de la Suède et autour de la Baltique",
+   "Un vaccin existe : en parler au médecin plusieurs mois avant",
+   "Pantalon long, chaussettes hautes, se regarder chaque soir, enfants et chien aussi",
+   "Tire-tique dans la trousse ; fièvre après une piqûre : médecin"
+  ],
+  "sources": [
+   "https://www.1177.se/undersokning-behandling/vaccinationer/vaccination-mot-tbe/"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "Les nuées de moustiques de Laponie gâchent notre été",
+  "variantes": [
+   "moustiques Laponie quand",
+   "moucherons Finlande camping-car",
+   "quel anti-moustique Laponie"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "p_moustiques",
+  "solutions_vues": [
+   "Période la plus dure : de la Saint-Jean à fin juillet ; venir en août ou en juin",
+   "S'installer sur une hauteur ou un lieu venté, loin des marais et des forêts denses",
+   "Moustiquaire à toutes les ouvertures, même le lanterneau et la porte",
+   "Habits clairs, longs et larges, filet de tête",
+   "Produit au DEET (pas avant 3 ans) ; les appareils à ultrasons ne servent à rien"
+  ],
+  "sources": [
+   "https://levi.fi/en/news-and-stories/are-there-mosquitoes-in-lapland-in-summer",
+   "https://nhi.no/livsstil/egenomsorg/slik-forebygger-du-myggstikk/myggmiddel",
+   "https://www.taloustaito.fi/vapaalla/ensi-kertaa-matkailuauton-rattiin-mieti-mita-vuokraat-pakkaa-auto-huolella/",
+   "https://mycamper.com/magazine/camping-finland-with-motorhome"
+  ]
+ },
+ {
+  "theme": "famille",
+  "probleme": "Puis-je laisser mon enfant ou mon chien quelques minutes dans le camping-car au soleil ?",
+  "variantes": [
+   "chien enfermé camping-car chaleur",
+   "enfant voiture canicule",
+   "température intérieure camping-car soleil"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Non, jamais : l'intérieur peut dépasser l'extérieur de 20 °C",
+   "Emmener tout le monde, ou rester à deux à tour de rôle",
+   "Une clim peut s'arrêter seule (coupure de borne) : ne pas compter dessus",
+   "Pour le chien : appareil qui envoie la température sur le téléphone, en plus d'une personne proche",
+   "Enfant ou animal amorphe : ombre, eau, urgences"
+  ],
+  "sources": [
+   "https://motoryzacja.interia.pl/porady/news-klimatyzacja-do-przyczepy-kempingowej-trzy-najlepsze-rozwiaz,nId,7756520",
+   "https://www.who.int/ar/news-room/fact-sheets/detail/climate-change-heat-and-health"
+  ]
+ },
+ {
+  "theme": "famille",
+  "probleme": "Partir au Maroc avec de jeunes enfants : est-ce raisonnable ?",
+  "variantes": [
+   "Maroc camping-car avec bébé",
+   "camping avec jeux enfants Maroc",
+   "road trip famille Maroc"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Une famille avec deux enfants de 2 et 7 ans l'a fait en 14 jours et s'est sentie en sécurité",
+   "Prévoir l'itinéraire avant, avec des trajets courts",
+   "Choisir des campings avec piscine ou jeux",
+   "Eau en bouteille, chapeau, crème solaire, trousse de médicaments",
+   "Vaccins à jour, autorisation de sortie si un seul parent voyage"
+  ],
+  "sources": [
+   "https://www.camping-car.com/actualites/toute-l-actualite/30614-15-jours-au-maroc-en-camping-car-ca-vaut-le-coup/",
+   "https://www.pasteur.fr/fr/centre-medical/preparer-son-voyage/maroc",
+   "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/marokko/einreise-zoll/"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Je veux passer l'hiver au soleil : comment ne pas gêner les habitants ?",
+  "variantes": [
+   "hivernant Maroc camping-car",
+   "camping-caristes mal vus",
+   "respecter les habitants"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Vider eaux et cassette seulement aux endroits prévus",
+   "Acheter dans les petits commerces du village",
+   "S'habiller et se tenir avec respect, surtout pendant le ramadan",
+   "Ne pas occuper une plage ou un parking pendant des semaines",
+   "Ramener ses déchets jusqu'à une vraie poubelle"
+  ],
+  "sources": [
+   "https://www.hespress.com/515002-515002.html",
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-informations-utiles",
+   "https://camper.help/camping-in-marokko/"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Je voyage seul : comment trouver des compagnons de route ?",
+  "variantes": [
+   "camping-cariste solo",
+   "voyager à plusieurs Maroc",
+   "groupe camping-car départ"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Demander sur les sites et clubs de camping-caristes, avec la date et l'itinéraire",
+   "Voyage organisé en convoi avec un accompagnateur",
+   "Se retrouver dans les campings d'hivernage",
+   "Faire un court essai ensemble avant un long voyage",
+   "Garder son indépendance : son eau, son gaz, son argent"
+  ],
+  "sources": [
+   "https://generationvoyage.fr/camping-car-maroc/",
+   "https://fr.le360.ma/lifestyle/camping-caristes-au-maroc-les-raisons-dun-engouement-qui-ne-faiblit-pas_Q3QSMPKCUBAMDENZKOGWZCUC7M/"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Des vendeurs, des enfants ou des animaux viennent sans arrêt autour du camping-car",
+  "variantes": [
+   "vendeurs insistants Maroc",
+   "chat qui mendie camping",
+   "chiens qui aboient la nuit"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Rester poli et ferme, accepter un thé quand on a le temps",
+   "Ne pas donner d'argent ni de bonbons aux enfants : passer par l'école ou l'association du village",
+   "Ne pas nourrir les animaux, ne rien laisser dehors la nuit",
+   "Bouchons d'oreilles contre les aboiements",
+   "Changer d'endroit ou choisir un camping fermé"
+  ],
+  "sources": [
+   "https://camper.help/marokko-mit-dem-camper/",
+   "https://www.fritz-berger.de/blog/reisen/reiseberichte/unsere-wohnmobil-tour-in-marokko-route-tipps-erfahrungen-teil-iii-2/"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Le soleil de minuit nous empêche de dormir",
+  "variantes": [
+   "dormir en Laponie l'été",
+   "il fait jour toute la nuit Norvège",
+   "occultation camping-car"
+  ],
+  "type": "vie",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Fermer tous les stores, sans oublier le lanterneau et la cabine",
+   "Ajouter des rideaux ou panneaux occultants sur mesure, vendus en magasin d'accessoires",
+   "Garder des heures fixes pour le repas et le coucher",
+   "Masque de nuit"
+  ],
+  "sources": [
+   "https://levi.fi/en/news-and-stories/are-there-mosquitoes-in-lapland-in-summer",
+   "https://mycamper.com/magazine/camping-finland-with-motorhome"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "vie",
+  "probleme": "Où faire laver son linge et se doucher pendant un long voyage ?",
+  "variantes": [
+   "laverie en voyage camping-car",
+   "douche camping",
+   "bonnet de douche sandales"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Une nuit de camping par semaine : douche, machine, vidanges, recharge",
+   "Laveries en libre-service dans les stations et les villes",
+   "Sandales et trousse de douche toujours prêtes dans un sac",
+   "Chauffer la salle d'eau et aérer si le linge sèche dedans"
+  ],
+  "sources": [
+   "https://www.taloustaito.fi/vapaalla/ensi-kertaa-matkailuauton-rattiin-mieti-mita-vuokraat-pakkaa-auto-huolella/",
+   "https://www.dcu.dk/da/artikler/dur-din-vogn-til-vintercamping",
+   "https://husbilhusvagn.se/||fricamping-sa-funkar-det-har-ar-experternas-basta-tips"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Comment avoir Internet au Maroc ou en Turquie sans facture énorme ?",
+  "variantes": [
+   "carte SIM Maroc",
+   "eSIM Turquie",
+   "4G désert Maroc"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "p_internet",
+  "solutions_vues": [
+   "Couper les données à l'étranger avant de passer la frontière",
+   "Maroc : acheter une carte SIM d'un opérateur local en boutique ; la 4G va jusqu'aux portes du désert",
+   "Turquie : installer la carte eSIM AVANT d'arriver, car certains services sont bloqués sur place",
+   "La mettre dans un routeur 12 V avec une antenne extérieure : débit doublé chez des voyageurs",
+   "Télécharger cartes et films avant le départ"
+  ],
+  "sources": [
+   "https://camper.help/marokko-mit-dem-camper/",
+   "https://camper.help/camping-in-marokko/",
+   "https://www.beyondcamping.de/mit-camper-durch-tuerkei/",
+   "https://camper.help/campingequipment-fuer-marokko/"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Mon forfait s'arrête après deux semaines en Norvège ou en Europe",
+  "variantes": [
+   "limite données Europe forfait",
+   "roaming coupé",
+   "usage raisonnable internet étranger"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_routeur",
+  "solutions_vues": [
+   "Lire la limite « Europe » de son forfait : elle est souvent plus petite qu'en France",
+   "Suivre sa consommation dans l'application de l'opérateur",
+   "Prendre une carte de secours (SIM locale ou eSIM)",
+   "Baisser la qualité des vidéos, utiliser le wifi du camping"
+  ],
+  "sources": [
+   "https://www.freedomtravel.se/en/2026/08/resa-med-husbil-i-norge/"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Mon routeur ou ma tablette chauffe et s'arrête dans le placard",
+  "variantes": [
+   "routeur 4G surchauffe",
+   "appareil trop chaud camping-car",
+   "écran GPS chaud au soleil"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_routeur",
+  "solutions_vues": [
+   "Sortir l'appareil du placard et du soleil, le laisser refroidir",
+   "Laisser un vide d'air autour du routeur",
+   "Alimenter par un convertisseur 12 V stable : une batterie lithium en charge dépasse 14 V",
+   "Ne jamais laisser téléphone ou tablette sur le tableau de bord"
+  ],
+  "sources": [
+   "https://camper.help/campingequipment-fuer-marokko/"
+  ]
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "Des vis de meubles sortent et des tiroirs lâchent sur les mauvaises routes",
+  "variantes": [
+   "meuble qui se détache camping-car",
+   "table qui bouge fourgon",
+   "vis arrachée contreplaqué"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "x_craque",
+  "solutions_vues": [
+   "Emporter un jeu de vis et un tournevis, contrôler table, tiroirs et charnières chaque semaine",
+   "Vis arrachée : en mettre une un peu plus grosse, sans traverser le meuble",
+   "Alléger les tiroirs et les placards hauts",
+   "Ralentir sur les pistes : les meubles ne sont pas faits pour ça",
+   "Meuble mural qui bouge : atelier"
+  ],
+  "sources": [
+   "https://camper.help/campingequipment-fuer-marokko/"
+  ]
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "Comment ranger habits d'hiver et d'été pour un long voyage ?",
+  "variantes": [
+   "sac de compression camping-car",
+   "manque de place vêtements",
+   "partir l'été revenir l'hiver"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_rangement",
+  "solutions_vues": [
+   "Mettre la saison inutile dans des sacs à compression, dans la soute",
+   "Placards pour les habits du moment seulement",
+   "Lourd en bas et au milieu, léger en haut",
+   "Peser le véhicule chargé avant de partir"
+  ],
+  "sources": [
+   "https://camper.help/campingequipment-fuer-marokko/",
+   "https://www.husbilhusvagn.se/nyheter/vinter-i-platis-sista-delen"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "De l'eau coule du toit depuis que je suis garé autrement",
+  "variantes": [
+   "fuite toit selon la pente",
+   "infiltration quand garé penché",
+   "tache d'humidité plafond"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "humid",
+  "solutions_vues": [
+   "L'eau reste sur un côté du toit quand le véhicule penche : le remettre à plat ou penché vers une gouttière",
+   "Sécher et regarder autour des lanterneaux, de l'antenne et des passages de câbles",
+   "S'abriter en attendant, noter où l'eau arrive avec des photos",
+   "Provisoire : mastic d'étanchéité pour camping-car, vendu en magasin d'accessoires",
+   "Atelier vite : réparation et mesure d'humidité"
+  ],
+  "sources": [
+   "https://www.freedomtravel.se/2019/11/vattenlacka-i-husbilstaket/",
+   "https://www.husvagnochcamping.se/artiklar/artikel/20201007/de-vanligaste-felen-pa-aldre-och-nyare-campingfordon/"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Le sable et la poussière entrent partout dans la cellule",
+  "variantes": [
+   "poussière camping-car piste",
+   "sable dans les rails de fenêtre",
+   "joints de porte poussière"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_marche",
+  "solutions_vues": [
+   "Fermer fenêtres, lanterneaux et porte avant une piste",
+   "Regarder les joints de porte et de soute : les faire changer s'ils sont écrasés",
+   "Aspirateur sans fil : passer dans les rails, les charnières et les grilles",
+   "Tapis d'entrée et balayette, chaussures dehors",
+   "Essuyer les joints, puis produit pour joints vendu en magasin"
+  ],
+  "sources": [
+   "https://camper.help/campingequipment-fuer-marokko/",
+   "https://blog.piecesetpneus.com/?p=163470"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Comment protéger la peinture et le pare-brise contre le sable et le soleil ?",
+  "variantes": [
+   "vent de sable peinture",
+   "carrosserie ternie soleil",
+   "pare-brise rayé sable"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Se garer dos au vent",
+   "Ne pas essuyer le sable à sec : rincer d'abord, sinon il raye",
+   "Laver avant de mettre une cire de protection",
+   "Rincer aussi le dessous et les passages de roues : sable + humidité = rouille",
+   "Housse de pare-brise à l'arrêt, balais d'essuie-glace neufs"
+  ],
+  "sources": [
+   "https://blog.piecesetpneus.com/?p=163470",
+   "https://camper.help/camping-in-marokko/"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Mon marchepied grince ou se bloque après les pistes poussiéreuses",
+  "variantes": [
+   "marchepied plein de sable",
+   "marchepied électrique qui force",
+   "graisser marchepied"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "step",
+  "solutions_vues": [
+   "Le nettoyer à l'eau douce et à la brosse, rentré puis sorti",
+   "Enlever les graviers du mécanisme, contact coupé",
+   "Graisser avec un produit sec (spray silicone ou téflon) : la graisse épaisse colle le sable",
+   "S'il force encore : le laisser rentré et passer à l'atelier"
+  ],
+  "sources": [
+   "https://camper.help/campingequipment-fuer-marokko/",
+   "https://blog.piecesetpneus.com/?p=163470"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Que contrôler sur le camping-car au retour d'un voyage au désert ?",
+  "variantes": [
+   "révision après Maroc",
+   "nettoyage après désert",
+   "camping-car plein de sable"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Laver au jet, d'abord le dessous, sans viser les joints ni les grilles",
+   "Changer le filtre à air et le filtre d'habitacle",
+   "Vider, rincer et désinfecter le réservoir d'eau avec un produit prévu pour ça, changer les filtres",
+   "Regarder les flancs des pneus : coupures et bosses",
+   "Faire contrôler suspension, freins et étanchéité par l'atelier"
+  ],
+  "sources": [
+   "https://blog.piecesetpneus.com/?p=163470",
+   "https://camper.help/campingequipment-fuer-marokko/"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Le contrôle d'étanchéité chaque année est-il vraiment obligatoire ?",
+  "variantes": [
+   "garantie étanchéité camping-car",
+   "contrôle humidité annuel",
+   "perte de garantie infiltration"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Pour garder la garantie d'étanchéité du constructeur : oui, à la date prévue dans le carnet",
+   "Garder le rapport de chaque contrôle",
+   "Avant d'acheter un véhicule d'occasion : faire mesurer l'humidité par un professionnel indépendant",
+   "Une réparation peut coûter plus cher que le véhicule : mieux vaut trouver tôt"
+  ],
+  "sources": [
+   "https://www.husvagnochcamping.se/artiklar/artikel/20201007/de-vanligaste-felen-pa-aldre-och-nyare-campingfordon/"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Le gel est arrivé avant que j'aie préparé l'hivernage : que faire ?",
+  "variantes": [
+   "gel surprise camping-car",
+   "pas eu le temps de vidanger",
+   "tout est gelé dans le camping-car"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "winter",
+  "solutions_vues": [
+   "Ne pas allumer la pompe ni le chauffe-eau tant que tout est gelé",
+   "Brancher le véhicule au 230 V et chauffer doucement l'intérieur, portes de placards ouvertes",
+   "Batterie moteur vide : la recharger ; elle gèle plus vite quand elle est vide",
+   "Quand c'est dégelé : ouvrir tous les robinets, chercher les fuites, vidanger",
+   "L'an prochain : vidanger dès la première nuit annoncée sous 0 °C"
+  ],
+  "sources": [
+   "https://www.freedomtravel.se/en/2025/11/kylan-kom-och-allt-i-husbilen-fros-till-is/",
+   "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/hui-paljonko-vesijarjestelma-kestaa-pakkasta/"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Je ne trouve pas de garage pour l'hiver : que vérifier avant de louer une place ?",
+  "variantes": [
+   "hivernage camping-car hangar",
+   "place d'hiver camping-car",
+   "garage agricole camping-car"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "deja": "p_stockage",
+  "solutions_vues": [
+   "Chercher tôt, dès la fin de l'été",
+   "Demander : puis-je venir quand je veux ? y a-t-il du courant ? de l'aération ?",
+   "Vérifier la hauteur de la porte et la protection contre l'incendie et le vol",
+   "Prévenir son assurance de l'adresse",
+   "Couper et sortir le gaz si le propriétaire le demande"
+  ],
+  "sources": [
+   "https://www.freedomtravel.se/en/2022/11/vinterforvaring-av-husbil-3/"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "Coup de chaleur dans le camping-car : comment l'éviter et le reconnaître ?",
+  "variantes": [
+   "insolation camping-car",
+   "malaise chaleur",
+   "confusion et peau brûlante"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Signes d'urgence : confusion, propos bizarres, malaise, perte de connaissance : appeler les secours (112 en Europe)",
+   "Mettre la personne à l'ombre et la rafraîchir en attendant",
+   "Faire boire seulement si elle est bien réveillée",
+   "Pour l'éviter : un verre d'eau par heure, 2 à 3 litres par jour, sans attendre la soif",
+   "Passer 2 à 3 heures par jour dans un endroit frais (magasin, bibliothèque, musée)",
+   "Surveiller de près bébés et plus de 65 ans"
+  ],
+  "sources": [
+   "https://www.who.int/ar/news-room/fact-sheets/detail/climate-change-heat-and-health",
+   "https://www.moh.gov.sa/en/healthawareness/educationalcontent/publichealth/pages/safe-camping-in-winter.aspx",
+   "https://www.camping-car.com/actualites/toute-l-actualite/31493-dans-votre-camping-car-comment-garder-la-tete-froide-quand-il-fait-trop-chaud/"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "Mes médicaments supportent-ils la chaleur ou le gel dans le camping-car ?",
+  "variantes": [
+   "insuline camping-car chaleur",
+   "médicaments congelés",
+   "garder médicaments au frais"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Lire la notice : « entre 2 et 8 °C » veut dire au frigo, les autres sous 25 ou 30 °C, dans leur boîte, à l'ombre",
+   "Jamais dans la cabine ni le coffre en plein soleil, même en roulant",
+   "Transport : étui isotherme ; avec un bloc froid seulement pour ceux du frigo, sans les faire geler",
+   "Prendre assez de médicaments pour tout le voyage, avec l'ordonnance",
+   "Un doute : montrer la boîte à un pharmacien"
+  ],
+  "sources": [
+   "https://ansm.sante.fr/dossiers-thematiques/transport-et-conservation-des-medicaments",
+   "https://www.camping-car.com/actualites/toute-l-actualite/31493-dans-votre-camping-car-comment-garder-la-tete-froide-quand-il-fait-trop-chaud/"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "Je tombe malade loin d'une grande ville au Maroc : où se faire soigner ?",
+  "variantes": [
+   "médecin Maroc camping-car",
+   "clinique Maroc voyageur",
+   "assurance rapatriement camping-cariste"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Bonnes cliniques privées à Rabat, Casablanca, Tanger et Fès ; peu de moyens à la campagne",
+   "Prendre avant de partir une assistance avec frais médicaux et rapatriement",
+   "Noter le numéro de l'assistance sur papier, près de la cabine",
+   "Emporter une vraie trousse et ses traitements",
+   "Partir tôt vers la ville quand l'état se dégrade, sans attendre la nuit"
+  ],
+  "sources": [
+   "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/marokko/einreise-zoll/"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "Comment éviter d'être malade du ventre en voyage ?",
+  "variantes": [
+   "diarrhée du voyageur camping-car",
+   "turista Maroc",
+   "laver les légumes en voyage"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Se laver les mains avant de cuisiner et de manger",
+   "Eau sûre pour boire, se brosser les dents et laver fruits et légumes",
+   "Manger cuit et chaud, éplucher soi-même les fruits",
+   "Vérifier que le frigo reste froid : jeter en cas de doute",
+   "Boire beaucoup si cela arrive ; fièvre, sang ou enfant : médecin",
+   "Prévoir de vider la cassette plus souvent"
+  ],
+  "sources": [
+   "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/marokko/einreise-zoll/",
+   "https://camper.help/campingequipment-fuer-marokko/"
+  ]
+ },
+ {
+  "theme": "famille",
+  "probleme": "Je voyage avec mon chien au Maroc : quels papiers pour l'aller ET le retour ?",
+  "variantes": [
+   "chien Maroc camping-car retour",
+   "titrage rage chien Maroc",
+   "passeport chien Maroc"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Passeport européen, puce et vaccin rage de moins de six mois",
+   "Certificat de santé officiel fait juste avant le départ",
+   "Pour revenir en Europe : prise de sang contre la rage faite AVANT de partir, au plus tôt 30 jours après le vaccin",
+   "Commencer les démarches chez le vétérinaire plusieurs mois avant",
+   "Garder le chien en laisse : chiens errants et rage"
+  ],
+  "sources": [
+   "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/marokko/einreise-zoll/",
+   "https://camper.help/marokko-mit-dem-camper/"
+  ]
+ },
+ {
+  "theme": "famille",
+  "probleme": "Puis-je emmener mon chien en Turquie avec le camping-car ?",
+  "variantes": [
+   "chien Turquie camping-car",
+   "race de chien interdite Turquie",
+   "prise de sang rage Turquie"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Certificat de santé officiel fait juste avant le voyage",
+   "Vaccins : rage, parvovirose, hépatite et leptospirose",
+   "Certaines races sont interdites (pitbull, tosa, dogue argentin, fila brasileiro, american staffordshire, american bully)",
+   "Pour revenir en Europe : prise de sang contre la rage, au plus tôt 30 jours après le vaccin, notée dans le passeport",
+   "À préparer plusieurs mois avant"
+  ],
+  "sources": [
+   "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/tuerkei/einreise-zoll/"
+  ]
+ },
+ {
+  "theme": "famille",
+  "probleme": "Mon chien peut-il courir librement en Laponie ?",
+  "variantes": [
+   "chien et rennes",
+   "chien en laisse Suède",
+   "promener son chien en Laponie"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Non près des rennes : le garder en laisse",
+   "Encore plus au printemps, quand les petits naissent",
+   "Regarder les panneaux et demander au camping",
+   "Tiques : traitement avant le départ et contrôle chaque soir"
+  ],
+  "sources": [
+   "https://www.naturvardsverket.se/497366/globalassets/vagledning/allemansratten/material/handbok-gora-allemansratt-120x120mm.pdf",
+   "https://www.1177.se/undersokning-behandling/vaccinationer/vaccination-mot-tbe/"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "climat",
+  "probleme": "Un ventilateur suffit-il quand il fait 40 °C ?",
+  "variantes": [
+   "ventilateur 12V canicule",
+   "ventilateur ou climatisation camping-car",
+   "ventilateur souffle de l'air chaud"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_ventiltoit",
+  "solutions_vues": [
+   "En dessous de 40 °C : oui, il soulage bien",
+   "À 40 °C et plus : non, l'air chaud réchauffe le corps ; il faut un endroit climatisé",
+   "Avec une clim : la régler sur 27 °C et ajouter un ventilateur, on ressent 4 °C de moins",
+   "La nuit : ventilateur près du lanterneau pour faire entrer l'air frais"
+  ],
+  "sources": [
+   "https://www.who.int/ar/news-room/fact-sheets/detail/climate-change-heat-and-health"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Comment payer les petits ferries des fjords en Norvège ?",
+  "variantes": [
+   "ferry fjord camping-car prix",
+   "FerryPay",
+   "bac Norvège paiement plaque"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "x_ferry",
+  "solutions_vues": [
+   "Sur la plupart des lignes : la plaque est lue, la facture arrive ensuite",
+   "S'inscrire avant avec sa carte bancaire et sa plaque (service en ligne ou badge) pour ne pas payer le tarif le plus haut",
+   "Le badge de péage donne une petite remise sur ces ferries",
+   "Certaines lignes se paient à part, sur place ou en ligne : regarder le panneau au port"
+  ],
+  "sources": [
+   "https://www.freedomtravel.se/en/2026/08/resa-med-husbil-i-norge/"
+  ]
+ }
+]

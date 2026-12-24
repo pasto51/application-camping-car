@@ -1,0 +1,4357 @@
+[
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "Liquide des freins insuffisant / frein à main tiré",
+  "aliases": [
+   "voyant frein rouge",
+   "point d’exclamation rouge dans un cercle",
+   "frein à main"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Il manque du liquide de frein dans le bocal, ou le frein à main est resté serré.",
+  "steps": [
+   "Desserrez complètement le frein à main : si le voyant s’éteint, c’était lui.",
+   "S’il reste allumé ou s’il s’allume en roulant, arrêtez-vous immédiatement dans un endroit sûr.",
+   "Regardez, sans rien ouvrir, si le niveau du bocal de liquide de frein est entre MIN et MAX."
+  ],
+  "workshop": "Une baisse de niveau peut venir d’une fuite : le réseau contrôle le circuit de freinage avant de repartir.",
+  "safety": "Un liquide de frein bas peut annoncer une perte de freinage : ne repartez pas pour « finir le trajet ».",
+  "product": "Aucun produit nécessaire",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=161"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "Anomalie airbag",
+  "aliases": [
+   "voyant airbag",
+   "voyant srs"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le système d’airbags est en défaut : airbags ou prétensionneurs peuvent ne pas fonctionner, ou se déclencher à tort.",
+  "steps": [
+   "Coupez et remettez le contact : le voyant doit s’éteindre après quelques secondes.",
+   "S’il reste allumé, ou s’il s’allume en roulant, ne débranchez rien sous les sièges ni au volant.",
+   "Faites contrôler avant de continuer le voyage."
+  ],
+  "workshop": "Lecture du calculateur d’airbag et réparation par le réseau, sans attendre.",
+  "safety": "N’intervenez jamais vous-même sur les airbags ni sur leurs branchements.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=162"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "Température excessive du liquide de refroidissement",
+  "aliases": [
+   "voyant température",
+   "surchauffe moteur",
+   "thermomètre rouge"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Le moteur chauffe trop.",
+  "steps": [
+   "Arrêtez-vous et coupez le moteur. Après une montée ou un remorquage en pleine charge : arrêtez-vous 2 à 3 minutes moteur tournant légèrement accéléré, puis coupez.",
+   "Laissez refroidir complètement.",
+   "Moteur froid seulement, regardez le vase d’expansion : le niveau doit être entre MIN et MAX.",
+   "S’il est bas, ouvrez le bouchon très lentement et complétez avec le liquide prévu."
+  ],
+  "workshop": "Si le voyant revient après l’appoint : fuite, pompe, thermostat ou ventilateur à contrôler par le réseau.",
+  "safety": "N’ouvrez jamais le bouchon moteur chaud : le liquide sous pression brûle.",
+  "product": "Liquide de refroidissement conforme à la notice du véhicule",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=162"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "Charge de la batterie insuffisante",
+  "aliases": [
+   "voyant batterie",
+   "voyant alternateur"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "L’alternateur ne recharge plus la batterie du moteur (allumé fixe ou clignotant).",
+  "steps": [
+   "Coupez les gros consommateurs : climatisation, dégivrage, frigo en 12 V, chauffage de sièges.",
+   "Rejoignez l’atelier le plus proche sans couper le moteur en route : il pourrait ne pas redémarrer.",
+   "Si la direction devient dure ou si le moteur chauffe en même temps, arrêtez-vous : la courroie est peut-être cassée."
+  ],
+  "workshop": "Alternateur, régulateur ou courroie à contrôler immédiatement.",
+  "safety": "",
+  "product": "Démarreur portable 12 V (booster de démarrage)",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=163"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "Pression d’huile moteur insuffisante (voyant fixe)",
+  "aliases": [
+   "voyant huile",
+   "burette rouge fixe"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "L’huile n’arrive plus sous pression dans le moteur : il peut casser en quelques instants.",
+  "steps": [
+   "Coupez immédiatement le moteur.",
+   "Attendez quelques minutes sur sol plat, puis contrôlez le niveau à la jauge.",
+   "Même si vous faites l’appoint, ne redémarrez pas pour rouler si le voyant s’allume encore : appelez l’assistance."
+  ],
+  "workshop": "Contrôle de la pression d’huile, de la pompe et du capteur.",
+  "safety": "",
+  "product": "Huile moteur de la norme indiquée dans la notice du véhicule, en bidon d’appoint",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=163"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "Huile moteur détériorée (voyant clignotant)",
+  "aliases": [
+   "voyant huile clignote",
+   "vidange huile ducato",
+   "huile dégradée"
+  ],
+  "couleur": "rouge clignotant",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Sur les moteurs avec filtre à particules, l’huile est usée (diluée par les nettoyages du filtre). Ce n’est pas un manque d’huile.",
+  "steps": [
+   "Ne rajoutez pas d’huile : cela ne sert à rien.",
+   "Faites la vidange au plus tôt, au plus tard dans les 500 km après le premier allumage.",
+   "Évitez les longues montées à pleine charge d’ici là."
+  ],
+  "workshop": "Vidange et remise à zéro du compteur d’huile. Si on attend, le moteur se limite tout seul à 3 000 tr/min, puis à 1 500 tr/min.",
+  "safety": "",
+  "product": "Huile moteur de la norme indiquée dans la notice du véhicule, en bidon d’appoint",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=163"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "Portes ou coffre mal fermés",
+  "aliases": [
+   "porte ouverte"
+  ],
+  "couleur": "rouge",
+  "rouler": "oui",
+  "meaning": "Une porte de cabine, une porte arrière ou le capot n’est pas bien fermé.",
+  "steps": [
+   "Arrêtez-vous et refermez franchement toutes les portes, une par une.",
+   "Si le voyant reste allumé alors que tout est fermé, le contacteur d’une porte est sale ou en panne."
+  ],
+  "workshop": "Remplacement du contacteur de porte.",
+  "safety": "Roulez seulement une fois les portes vérifiées.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=164"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "Ceintures de sécurité non bouclées",
+  "aliases": [
+   "voyant ceinture"
+  ],
+  "couleur": "rouge",
+  "rouler": "oui",
+  "meaning": "La ceinture du conducteur n’est pas attachée.",
+  "steps": [
+   "Bouclez la ceinture.",
+   "Si le voyant reste allumé ceinture bouclée, faites contrôler la boucle."
+  ],
+  "workshop": "Contrôle de la boucle de ceinture.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=164"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "Anomalie EBD (voyant frein rouge + ABS orange ensemble)",
+  "aliases": [
+   "voyant frein et abs allumés",
+   "répartiteur de freinage"
+  ],
+  "couleur": "rouge + orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le répartiteur électronique de freinage est en panne : au freinage fort, les roues arrière peuvent se bloquer et le véhicule partir en travers.",
+  "steps": [
+   "Arrêtez-vous dès que c’est possible.",
+   "Si vous devez déplacer le véhicule : très lentement, avec de grandes distances et sans freinage brusque.",
+   "Rejoignez l’atelier le plus proche ou appelez l’assistance."
+  ],
+  "workshop": "Diagnostic immédiat du bloc ABS/EBD.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=164"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "Anomalie du système d’injection (voyant moteur)",
+  "aliases": [
+   "voyant moteur",
+   "check engine",
+   "eobd",
+   "voyant injection"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le calculateur du moteur a relevé un défaut d’injection ou d’antipollution : perte de puissance, fumée ou consommation plus forte possibles.",
+  "steps": [
+   "Roulez sans forcer le moteur et sans vitesse élevée.",
+   "Notez dans quelles conditions il s’est allumé (froid, montée, après un plein).",
+   "Faites lire le défaut dès que possible : un voyant orange n’oblige pas à arrêter le voyage sur-le-champ, mais rouler longtemps ainsi abîme le moteur et le filtre à particules."
+  ],
+  "workshop": "Lecture du code défaut à la prise diagnostic.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=165"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "Airbag passager désactivé",
+  "aliases": [
+   "airbag passager off"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "L’airbag du passager est coupé par la clé ou le menu : voulu si un siège enfant dos à la route est posé devant.",
+  "steps": [
+   "Vérifiez si vous l’avez coupé pour un siège enfant.",
+   "Réactivez-le dès qu’un adulte s’assoit à cette place.",
+   "S’il clignote, c’est le voyant général d’airbag qui est en panne : voyez l’atelier."
+  ],
+  "workshop": "Contrôle du système d’airbag si le voyant clignote.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=165"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "Anomalie du système ABS",
+  "aliases": [
+   "voyant abs"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "L’antiblocage des roues ne marche plus. Le freinage normal reste efficace.",
+  "steps": [
+   "Roulez prudemment, en évitant les freinages brusques, surtout sur route mouillée.",
+   "Voyez l’atelier dès que possible."
+  ],
+  "workshop": "Lecture du défaut ABS par le réseau.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=166"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "Réserve de carburant",
+  "aliases": [
+   "réserve",
+   "voyant pompe à essence"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "Il reste environ 10 à 12 litres de gazole.",
+  "steps": [
+   "Faites le plein à la prochaine station.",
+   "Si le voyant clignote, c’est la jauge qui est en défaut : comptez vos kilomètres jusqu’à l’atelier."
+  ],
+  "workshop": "Contrôle de la jauge si le voyant clignote.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=166"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "Préchauffage des bougies",
+  "aliases": [
+   "voyant ressort",
+   "spirale orange",
+   "voyant préchauffage clignote"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "Le moteur diesel chauffe ses bougies avant le démarrage.",
+  "steps": [
+   "Attendez que le voyant s’éteigne, puis démarrez tout de suite.",
+   "S’il clignote : défaut de préchauffage, le démarrage à froid sera difficile. Allez à l’atelier au plus vite."
+  ],
+  "workshop": "Bougies ou boîtier de préchauffage à contrôler si le voyant clignote.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=166"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "Présence d’eau dans le filtre à gazole",
+  "aliases": [
+   "eau dans le gasoil",
+   "voyant filtre gazole"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Il y a de l’eau dans le gazole : elle peut détruire la pompe et les injecteurs.",
+  "steps": [
+   "Si le voyant s’allume juste après un plein, coupez le moteur immédiatement et ne redémarrez pas.",
+   "Sinon, allez au plus vite à l’atelier faire purger le filtre."
+  ],
+  "workshop": "Purge du filtre, et vidange du réservoir si le plein était mauvais.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=167"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "Anomalie de la protection Fiat CODE",
+  "aliases": [
+   "voyant clé",
+   "antidémarrage",
+   "fiat code"
+  ],
+  "couleur": "orange",
+  "rouler": "",
+  "meaning": "L’antidémarrage ne reconnaît pas la clé, ou signale une tentative d’effraction.",
+  "steps": [
+   "Coupez le contact, retirez la clé, attendez, puis réessayez.",
+   "Essayez avec l’autre clé.",
+   "Si le voyant clignote moteur tournant : le véhicule démarre, mais il n’est plus protégé."
+  ],
+  "workshop": "Contrôle de la clé et de l’antidémarrage, reprogrammation d’une clé.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=167"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "Anomalie des feux extérieurs",
+  "aliases": [
+   "ampoule grillée"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "Un feu ne marche plus : ampoule grillée, fusible ou fil coupé.",
+  "steps": [
+   "Allumez tous les feux et faites le tour du véhicule pour trouver celui qui manque.",
+   "Remplacez l’ampoule, puis contrôlez le fusible avec le schéma de la notice."
+  ],
+  "workshop": "Recherche de coupure si l’ampoule et le fusible sont bons.",
+  "safety": "La nuit, ne roulez pas sans feux de croisement ou sans feux stop.",
+  "product": "Coffret d’ampoules et de fusibles de rechange pour votre véhicule",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=168"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "Signalisation d’avarie générique",
+  "aliases": [
+   "triangle orange",
+   "avarie générique"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Voyant commun à plusieurs petites pannes : capteur de pression d’huile, coupure de carburant après un choc, capteur de pluie, aide au stationnement.",
+  "steps": [
+   "Lisez le message affiché à côté.",
+   "Après un choc ou un gros trou, le système a pu couper le gazole : suivez la remise en marche décrite dans votre notice, seulement s’il n’y a ni odeur ni fuite de gazole.",
+   "Sinon, faites lire le défaut."
+  ],
+  "workshop": "Lecture du défaut au tableau de bord et au calculateur.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=168"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "Nettoyage du filtre à particules en cours (DPF)",
+  "aliases": [
+   "fap",
+   "dpf",
+   "filtre à particules bouché"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "Le filtre à particules a besoin de se nettoyer. Ce n’est pas une panne.",
+  "steps": [
+   "Continuez à rouler une quinzaine de minutes à 60 km/h environ, moteur au-dessus de 2 000 tr/min, jusqu’à ce que le voyant s’éteigne.",
+   "Évitez de couper le moteur pendant ce temps.",
+   "Respectez toujours la route et la limitation de vitesse."
+  ],
+  "workshop": "Si le voyant ne s’éteint pas ou si le voyant moteur s’ajoute : nettoyage forcé à l’atelier.",
+  "safety": "",
+  "product": "Additif de nettoyage pour filtre à particules diesel, si vous faites surtout de petits trajets",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=169"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "ESP / ASR (antidérapage)",
+  "aliases": [
+   "esp",
+   "asr",
+   "voyant voiture qui glisse"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Clignotant : le système corrige un dérapage. Fixe : il est en panne ou coupé.",
+  "steps": [
+   "S’il clignote, levez le pied : la route glisse.",
+   "S’il reste fixe, vérifiez qu’on n’a pas appuyé sur le bouton ASR.",
+   "Coupez et remettez le contact ; s’il revient, roulez prudemment jusqu’à l’atelier."
+  ],
+  "workshop": "Lecture du défaut par le réseau.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=170"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "Usure des plaquettes de frein",
+  "aliases": [
+   "voyant plaquettes"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Les plaquettes de frein sont au bout.",
+  "steps": [
+   "Prenez rendez-vous pour les remplacer dès que possible.",
+   "D’ici là, évitez les grands cols et anticipez les freinages."
+  ],
+  "workshop": "Remplacement des plaquettes (et contrôle des disques).",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=170"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "Anomalie de direction assistée",
+  "aliases": [
+   "volant dur"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "L’assistance de direction ne marche plus : le volant devient dur, mais il tourne toujours.",
+  "steps": [
+   "Tenez fermement le volant et ralentissez.",
+   "Allez à l’atelier au plus vite."
+  ],
+  "workshop": "Niveau de liquide, pompe et courroie à contrôler.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=171"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "Anomalie de la boîte automatique",
+  "aliases": [
+   "boîte comfort-matic",
+   "voyant boîte robotisée"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Clignotant : défaut de la boîte robotisée ou automatique. Fixe : huile de boîte trop chaude.",
+  "steps": [
+   "Voyant fixe : arrêtez-vous et attendez que l’huile refroidisse et que le voyant s’éteigne.",
+   "Voyant clignotant : faites contrôler la boîte au plus tôt."
+  ],
+  "workshop": "Lecture du défaut de boîte par le réseau.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=172"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "Anomalie des suspensions à réglage automatique",
+  "aliases": [
+   "voyant suspension",
+   "suspension pneumatique d’origine"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "La suspension pneumatique d’origine (essieu arrière) a un problème.",
+  "steps": [
+   "Coupez et remettez le contact : le voyant doit s’éteindre après quelques secondes.",
+   "S’il reste allumé, regardez si l’arrière est plus bas que d’habitude ou penché.",
+   "Roulez doucement jusqu’à l’atelier."
+  ],
+  "workshop": "Recherche de fuite d’air, compresseur et capteur de hauteur.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=172"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250 (notice 2011-2012)",
+  "kind": "porteur",
+  "code": "Présence possible de verglas sur la route",
+  "aliases": [
+   "température qui clignote",
+   "flocon"
+  ],
+  "couleur": "",
+  "rouler": "oui",
+  "meaning": "La température extérieure est de 3 °C ou moins : l’affichage de la température clignote.",
+  "steps": [
+   "Ralentissez et gardez vos distances, surtout sur les ponts et à l’ombre.",
+   "Pensez aussi à l’eau du camping-car : réservoir, tuyaux et vidange peuvent geler."
+  ],
+  "workshop": "Aucun passage à l’atelier nécessaire.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf#page=172"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Pression d’huile moteur trop basse",
+  "aliases": [
+   "voyant huile",
+   "burette rouge"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "L’huile n’a pas assez de pression : risque de casse du moteur.",
+  "steps": [
+   "Symbole fixe : arrêtez-vous, coupez le moteur et ne l’utilisez plus.",
+   "Symbole allumé brièvement ou clignotant quelques secondes : contrôlez le niveau d’huile et complétez si besoin.",
+   "S’il revient avec un bon niveau, faites remorquer."
+  ],
+  "workshop": "Contrôle de la pression d’huile par le réseau.",
+  "safety": "",
+  "product": "Huile moteur de la norme indiquée dans la notice du véhicule, en bidon d’appoint",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=126"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Niveau d’huile moteur trop haut ou trop bas",
+  "aliases": [
+   "niveau huile"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le niveau d’huile n’est pas entre le minimum et le maximum.",
+  "steps": [
+   "Garez-vous à plat, moteur coupé depuis quelques minutes, et contrôlez la jauge.",
+   "Trop bas : ajoutez l’huile prévue, par petites quantités, sans dépasser le maximum.",
+   "Trop haut : ne roulez pas longtemps ainsi, faites retirer le trop-plein à l’atelier."
+  ],
+  "workshop": "Correction du niveau et recherche de fuite ou de dilution.",
+  "safety": "",
+  "product": "Huile moteur de la norme indiquée dans la notice du véhicule, en bidon d’appoint",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=127"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Surchauffe du liquide de refroidissement",
+  "aliases": [
+   "voyant température"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Le moteur est trop chaud.",
+  "steps": [
+   "Arrêtez-vous et coupez le moteur, puis laissez-le refroidir.",
+   "Après un effort (col, remorque) : ralentissez ; si le voyant reste allumé, arrêtez-vous 2 à 3 minutes moteur tournant légèrement accéléré, puis coupez.",
+   "À froid seulement, vérifiez le niveau du vase d’expansion (MIN/MAX) et complétez."
+  ],
+  "workshop": "Si le voyant revient : atelier avant de repartir.",
+  "safety": "Bouchon jamais ouvert moteur chaud : risque de brûlure.",
+  "product": "Liquide de refroidissement conforme à la notice du véhicule",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=119"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Liquide de frein bas / frein de stationnement serré",
+  "aliases": [
+   "voyant frein"
+  ],
+  "couleur": "rouge ou orange",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Frein à main resté serré, ou liquide de frein insuffisant.",
+  "steps": [
+   "Desserrez le frein à main.",
+   "Si le voyant s’allume en roulant ou reste allumé : arrêtez-vous immédiatement et faites contrôler."
+  ],
+  "workshop": "Recherche de fuite et contrôle du freinage.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=117"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Panne EBD (répartiteur de freinage)",
+  "aliases": [
+   "trois voyants allumés frein abs esp"
+  ],
+  "couleur": "rouge + orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Les voyants frein, ABS et antidérapage sont allumés ensemble : les roues arrière peuvent se bloquer au freinage.",
+  "steps": [
+   "Roulez très doucement, sans freiner fort.",
+   "Allez directement à l’atelier le plus proche."
+  ],
+  "workshop": "Diagnostic immédiat du freinage.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=118"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Panne d’airbag",
+  "aliases": [
+   "voyant airbag"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le système d’airbag est en défaut.",
+  "steps": [
+   "Coupez et remettez le contact.",
+   "Si le voyant reste, faites contrôler immédiatement."
+  ],
+  "workshop": "Diagnostic airbag par le réseau.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=118"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Panne de direction assistée électrique",
+  "aliases": [
+   "volant dur",
+   "voyant volant"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "L’assistance de la direction s’est coupée : volant dur, mais la direction répond toujours.",
+  "steps": [
+   "Arrêtez-vous, coupez le contact une vingtaine de secondes, puis redémarrez.",
+   "Si vous venez de débrancher ou de remplacer la batterie : tournez le volant à fond d’un côté puis de l’autre, ou roulez une centaine de mètres tout droit.",
+   "Si le voyant reste : atelier."
+  ],
+  "workshop": "Diagnostic de la direction électrique.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=119"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Panne de l’alternateur",
+  "aliases": [
+   "voyant batterie"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "La batterie du véhicule n’est plus rechargée en roulant.",
+  "steps": [
+   "Coupez les appareils gourmands.",
+   "Allez à l’atelier au plus tôt, sans couper le moteur en chemin."
+  ],
+  "workshop": "Alternateur et courroie à contrôler.",
+  "safety": "",
+  "product": "Démarreur portable 12 V (booster de démarrage)",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=127"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Panne de la boîte automatique",
+  "aliases": [
+   "boîte 9 vitesses",
+   "boîte automatique ducato"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "La boîte automatique a un défaut (symbole rouge et bip).",
+  "steps": [
+   "Arrêtez-vous, coupez le contact quelques instants et redémarrez.",
+   "Si le symbole revient, allez à l’atelier au plus tôt, sans forcer."
+  ],
+  "workshop": "Lecture du défaut de boîte.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=127"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Huile de boîte automatique trop chaude",
+  "aliases": [
+   "boîte de vitesses surchauffe"
+  ],
+  "couleur": "orange",
+  "rouler": "non : attendez l’extinction",
+  "meaning": "L’huile de la boîte a chauffé (col, manœuvres, remorque).",
+  "steps": [
+   "Arrêtez-vous, moteur coupé ou au ralenti.",
+   "Attendez que le symbole s’éteigne avant de repartir.",
+   "Repartez doucement, en évitant les longues manœuvres en patinage."
+  ],
+  "workshop": "Atelier si cela se reproduit sans effort particulier.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=132"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Freins surchauffés",
+  "aliases": [
+   "frein qui chauffe",
+   "overheating brakes"
+  ],
+  "couleur": "orange",
+  "rouler": "non : laissez refroidir",
+  "meaning": "Les freins ont trop chauffé, en général dans une longue descente.",
+  "steps": [
+   "Arrêtez-vous dès que possible dans un endroit sûr et laissez refroidir sans serrer longtemps la pédale.",
+   "Repartez en rapport court : c’est le moteur qui retient le véhicule, pas les freins."
+  ],
+  "workshop": "Contrôle des freins si l’odeur ou le voyant persiste.",
+  "safety": "Des freins trop chauds freinent moins, puis plus du tout.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=131"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Usure des plaquettes de frein",
+  "aliases": [
+   "plaquettes"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Les plaquettes avant ou arrière sont usées.",
+  "steps": [
+   "Prenez rendez-vous rapidement."
+  ],
+  "workshop": "Remplacement des plaquettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=128"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Panne injection / EOBD (voyant moteur)",
+  "aliases": [
+   "voyant moteur",
+   "check engine"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Défaut du moteur ou de l’antipollution.",
+  "steps": [
+   "Continuez à allure modérée, sans forcer.",
+   "Faites lire le défaut rapidement : rouler longtemps ainsi peut abîmer le moteur ou le pot catalytique."
+  ],
+  "workshop": "Lecture du code défaut.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=120"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Panne du système d’AdBlue (UREA)",
+  "aliases": [
+   "adblue",
+   "urea",
+   "démarrage impossible dans km",
+   "scr"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Mauvais liquide, consommation anormale ou panne du système antipollution. Un compte à rebours se lance avant le blocage du démarrage.",
+  "steps": [
+   "Vérifiez que vous avez mis de l’AdBlue et rien d’autre dans le bouchon bleu.",
+   "Notez la distance restante affichée.",
+   "Prenez rendez-vous tout de suite : à moins de 200 km, le message devient permanent avec un bip."
+  ],
+  "workshop": "Diagnostic du système SCR (pompe, injecteur, capteur, logiciel). Un simple plein d’AdBlue ne suffit pas.",
+  "safety": "Ne coupez pas le moteur dans un endroit isolé quand le compteur arrive à zéro : il ne redémarrera pas.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=120"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Niveau d’AdBlue bas",
+  "aliases": [
+   "adblue bas",
+   "voyant bleu adblue"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "Il faut remettre de l’AdBlue.",
+  "steps": [
+   "Faites le plein d’AdBlue dans le bouchon bleu, jamais dans le gazole.",
+   "Mettez une quantité suffisante, remettez le contact et attendez que le message disparaisse."
+  ],
+  "workshop": "Atelier si le message reste après le plein.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=121"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Panne ABS",
+  "aliases": [
+   "abs"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "L’antiblocage est hors service, les freins normaux marchent.",
+  "steps": [
+   "Roulez prudemment, gardez vos distances.",
+   "Faites contrôler."
+  ],
+  "workshop": "Lecture du défaut ABS.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=121"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Préchauffage / panne des bougies",
+  "aliases": [
+   "bougies de préchauffage"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "Allumé : attendez avant de démarrer. Clignotant : le préchauffage est en panne.",
+  "steps": [
+   "Attendez l’extinction pour démarrer.",
+   "S’il clignote, faites contrôler avant les grands froids."
+  ],
+  "workshop": "Contrôle des bougies de préchauffage.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=121"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Antidérapage ESC / ASR et aide en côte",
+  "aliases": [
+   "esc",
+   "hill holder"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Clignotant : il agit. Fixe : panne ou système coupé. L’aide au démarrage en côte peut tomber avec lui.",
+  "steps": [
+   "Vérifiez que le système n’a pas été coupé au bouton.",
+   "Coupez et remettez le contact.",
+   "S’il reste fixe, roulez prudemment jusqu’à l’atelier."
+  ],
+  "workshop": "Lecture du défaut.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=122"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Pression des pneus (iTPMS / TPMS)",
+  "aliases": [
+   "tpms",
+   "voyant pneu",
+   "point d’exclamation pneu"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Fixe : un pneu est sous-gonflé. Clignotant environ une minute puis fixe : c’est la surveillance qui est en panne.",
+  "steps": [
+   "Contrôlez les quatre pneus à froid et gonflez à la pression de l’étiquette du véhicule.",
+   "Regardez s’il y a une coupure, une vis ou une hernie.",
+   "Après gonflage, réinitialisez dans le menu.",
+   "S’il clignote, faites lire le système."
+  ],
+  "workshop": "Réparation du pneu ou diagnostic des capteurs.",
+  "safety": "Un pneu de camping-car sous-gonflé chauffe et peut éclater : contrôlez avant de continuer.",
+  "product": "Compresseur 12 V avec manomètre, pour pneus de camping-car",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=123"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Eau dans le filtre à gazole",
+  "aliases": [
+   "eau dans le gazole"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "De l’eau est arrivée jusqu’au filtre.",
+  "steps": [
+   "Juste après un plein : coupez le moteur et faites remorquer.",
+   "Sinon, atelier au plus vite pour la purge."
+  ],
+  "workshop": "Purge du filtre à gazole.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=130"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Nettoyage du filtre à particules (DPF)",
+  "aliases": [
+   "dpf",
+   "fap"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "Le filtre demande un nettoyage : c’est normal, pas une panne.",
+  "steps": [
+   "Roulez environ 15 minutes à 60 km/h, moteur au-dessus de 2 000 tr/min.",
+   "Ne remettez pas à plus tard : au-delà d’une trentaine de kilomètres ou de 2 heures d’alerte ignorée, le voyant moteur s’allume et le filtre peut s’abîmer."
+  ],
+  "workshop": "Nettoyage forcé à l’atelier si le voyant reste.",
+  "safety": "",
+  "product": "Additif de nettoyage pour filtre à particules diesel, si vous faites surtout de petits trajets",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=133"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Huile moteur dégradée",
+  "aliases": [
+   "vidange obligatoire"
+  ],
+  "couleur": "rouge ou orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "L’huile est usée par les nettoyages du filtre à particules : le symbole revient par périodes jusqu’à la vidange.",
+  "steps": [
+   "Prenez rendez-vous pour une vidange au plus tôt.",
+   "N’ajoutez pas d’huile pour l’éteindre : cela ne change rien."
+  ],
+  "workshop": "Vidange et remise à zéro.",
+  "safety": "",
+  "product": "Huile moteur de la norme indiquée dans la notice du véhicule, en bidon d’appoint",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=134"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "SERVICE (entretien programmé)",
+  "aliases": [
+   "clé plate",
+   "révision",
+   "entretien dans km"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "L’entretien approche : le message arrive 2 000 km ou 30 jours avant.",
+  "steps": [
+   "Prenez rendez-vous.",
+   "Le compteur est remis à zéro par le réseau après l’entretien."
+  ],
+  "workshop": "Révision et remise à zéro du compteur.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=133"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Coupure de carburant déclenchée",
+  "aliases": [
+   "fuel cut-off",
+   "inertie"
+  ],
+  "couleur": "orange",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Le système a coupé le gazole, en général après un choc.",
+  "steps": [
+   "Vérifiez qu’il n’y a ni odeur ni fuite de gazole, dedans et sous le véhicule.",
+   "Suivez la remise en marche décrite dans votre notice.",
+   "S’il y a la moindre fuite : ne redémarrez pas, appelez l’assistance."
+  ],
+  "workshop": "Contrôle du circuit de gazole après un choc.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=129"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Panne du Stop & Start",
+  "aliases": [
+   "start and stop"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "Le moteur ne se coupe plus tout seul aux arrêts.",
+  "steps": [
+   "Ce n’est pas grave pour rouler.",
+   "Vérifiez que la fonction n’est pas coupée au bouton.",
+   "Pensez à l’état de la batterie moteur : si elle est ancienne, faites-la tester."
+  ],
+  "workshop": "Lecture du défaut, test de batterie.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=129"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Panne HELP / SOS",
+  "aliases": [
+   "ecall",
+   "sos"
+  ],
+  "couleur": "rouge",
+  "rouler": "oui",
+  "meaning": "L’appel d’urgence automatique ne marche plus (système ou batterie de secours).",
+  "steps": [
+   "Le véhicule roule normalement.",
+   "En cas d’accident, il faudra appeler le 112 vous-même.",
+   "Faites contrôler."
+  ],
+  "workshop": "Contrôle du boîtier d’appel d’urgence.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=128"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Coupe-circuit du chauffage additionnel déclenché",
+  "aliases": [
+   "chauffage gazole coupé"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "L’arrivée de gazole du chauffage de cabine additionnel a été coupée par sécurité.",
+  "steps": [
+   "Après un choc, vérifiez l’absence de fuite et d’odeur de gazole.",
+   "Suivez la remise en marche de la notice, ou faites-la faire."
+  ],
+  "workshop": "Contrôle du chauffage additionnel.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=134"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato série 9 (depuis 2021, notice de fin 2023)",
+  "kind": "porteur",
+  "code": "Panne de l’attelage / remorque",
+  "aliases": [
+   "trailer",
+   "remorque"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Un feu de la remorque ou le branchement est en défaut.",
+  "steps": [
+   "Contrôlez la prise de remorque et chaque feu, avec quelqu’un derrière.",
+   "Remplacez l’ampoule en cause."
+  ],
+  "workshop": "Contrôle du faisceau d’attelage.",
+  "safety": "Feux de remorque en panne : ne roulez pas de nuit.",
+  "product": "Testeur de prise de remorque 13 broches",
+  "source": "https://rent-help.roadsurfer.com/hc/de/article_attachments/49953676661395#page=137"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X290 (F96) depuis 2019",
+  "kind": "porteur",
+  "code": "Voyant de pression des pneus qui reste allumé (codes C1010, C1012, C1014, C1015)",
+  "aliases": [
+   "C1010",
+   "C1012",
+   "C1014",
+   "C1015",
+   "tpms ducato"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le voyant de surveillance des pneus reste allumé alors que les pneus sont bien gonflés. Sur ces modèles, le logiciel du système peut être en cause.",
+  "steps": [
+   "Contrôlez d’abord la pression des quatre pneus à froid.",
+   "Réinitialisez le système dans le menu.",
+   "S’il revient avec des pneus corrects, parlez au garage de ces codes et de la mise à jour du logiciel."
+  ],
+  "workshop": "Contrôle des capteurs et des fusibles, puis mise à jour du logiciel.",
+  "safety": "",
+  "product": "Compresseur 12 V avec manomètre, pour pneus de camping-car",
+  "source": "https://www.hella.com/techworld/fr/bi/pdf/fiat-ducato-voyant-d-alerte-systeme-de-controle-de-la-pression-des-pneus/fiat-ducato-voyant-d-alerte-systeme-de-controle-de-la-pression-des-pneus.pdf#page=1"
+ },
+ {
+  "brand": "Citroën",
+  "appliance": "Tableau de bord Citroën Jumper",
+  "models": "Jumper (guide 2021)",
+  "kind": "porteur",
+  "code": "Température du liquide de refroidissement",
+  "aliases": [
+   "voyant température",
+   "aiguille dans le rouge"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "L’aiguille est sur H ou dans le rouge : le moteur surchauffe.",
+  "steps": [
+   "Arrêtez-vous impérativement et coupez le contact.",
+   "Attendez le refroidissement : le ventilateur peut encore tourner une dizaine de minutes.",
+   "À froid, dévissez le bouchon de deux tours pour laisser tomber la pression, retirez-le et complétez le niveau."
+  ],
+  "workshop": "Atelier si le niveau rebaisse ou si le voyant revient.",
+  "safety": "Circuit sous pression : risque de brûlure si on ouvre à chaud.",
+  "product": "Liquide de refroidissement conforme à la notice du véhicule",
+  "source": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf#page=11"
+ },
+ {
+  "brand": "Citroën",
+  "appliance": "Tableau de bord Citroën Jumper",
+  "models": "Jumper (guide 2021)",
+  "kind": "porteur",
+  "code": "Pression d’huile / huile dégradée",
+  "aliases": [
+   "voyant huile"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Clignotant : l’huile est usée, il faut vidanger. Fixe : manque d’huile ou panne grave.",
+  "steps": [
+   "Fixe : arrêtez-vous, coupez, contrôlez la jauge à plat et complétez ; si le voyant reste, ne repartez pas.",
+   "Clignotant : vidange dès que possible ; au deuxième niveau d’alerte, le moteur perd de la puissance."
+  ],
+  "workshop": "Vidange, ou contrôle de la pression d’huile.",
+  "safety": "",
+  "product": "Huile moteur de la norme indiquée dans la notice du véhicule, en bidon d’appoint",
+  "source": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf#page=12"
+ },
+ {
+  "brand": "Citroën",
+  "appliance": "Tableau de bord Citroën Jumper",
+  "models": "Jumper (guide 2021)",
+  "kind": "porteur",
+  "code": "Charge de la batterie",
+  "aliases": [
+   "voyant batterie"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le circuit de charge a un défaut.",
+  "steps": [
+   "Coupez le contact et regardez si les cosses de la batterie sont bien serrées et propres.",
+   "Si le voyant reste moteur tournant, faites dépanner."
+  ],
+  "workshop": "Alternateur, courroie, régulateur.",
+  "safety": "",
+  "product": "Démarreur portable 12 V (booster de démarrage)",
+  "source": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf#page=12"
+ },
+ {
+  "brand": "Citroën",
+  "appliance": "Tableau de bord Citroën Jumper",
+  "models": "Jumper (guide 2021)",
+  "kind": "porteur",
+  "code": "Direction assistée",
+  "aliases": [
+   "volant dur"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "L’assistance de direction est en panne.",
+  "steps": [
+   "Roulez prudemment à allure modérée jusqu’à l’atelier."
+  ],
+  "workshop": "Diagnostic de la direction.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf#page=12"
+ },
+ {
+  "brand": "Citroën",
+  "appliance": "Tableau de bord Citroën Jumper",
+  "models": "Jumper (guide 2021)",
+  "kind": "porteur",
+  "code": "Liquide de frein",
+  "aliases": [
+   "voyant frein"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Le niveau de liquide de frein a baissé.",
+  "steps": [
+   "Arrêtez-vous impérativement.",
+   "Faites contrôler le circuit : ne vous contentez pas de compléter."
+  ],
+  "workshop": "Recherche de fuite, plaquettes, circuit.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf#page=12"
+ },
+ {
+  "brand": "Citroën",
+  "appliance": "Tableau de bord Citroën Jumper",
+  "models": "Jumper (guide 2021)",
+  "kind": "porteur",
+  "code": "Répartiteur de freinage (REF)",
+  "aliases": [
+   "ref",
+   "abs + frein"
+  ],
+  "couleur": "rouge + orange",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Voyant frein et ABS ensemble : risque de blocage des roues arrière.",
+  "steps": [
+   "Arrêtez-vous et faites dépanner."
+  ],
+  "workshop": "Diagnostic immédiat du freinage.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf#page=12"
+ },
+ {
+  "brand": "Citroën",
+  "appliance": "Tableau de bord Citroën Jumper",
+  "models": "Jumper (guide 2021)",
+  "kind": "porteur",
+  "code": "Suspension pneumatique",
+  "aliases": [
+   "voyant suspension"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "La suspension pneumatique d’origine est en défaut.",
+  "steps": [
+   "Vérifiez que l’arrière n’est pas anormalement bas.",
+   "Allez à l’atelier, à petite allure."
+  ],
+  "workshop": "Recherche de fuite, compresseur, capteur.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf#page=12"
+ },
+ {
+  "brand": "Citroën",
+  "appliance": "Tableau de bord Citroën Jumper",
+  "models": "Jumper (guide 2021)",
+  "kind": "porteur",
+  "code": "Service",
+  "aliases": [
+   "clé service"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Temporaire : petite anomalie. Fixe : anomalie sérieuse, avec un message.",
+  "steps": [
+   "Lisez le message affiché : il dit quel système est en cause.",
+   "Fixe : prenez rendez-vous sans attendre."
+  ],
+  "workshop": "Lecture du défaut par le réseau.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf#page=12"
+ },
+ {
+  "brand": "Citroën",
+  "appliance": "Tableau de bord Citroën Jumper",
+  "models": "Jumper (guide 2021)",
+  "kind": "porteur",
+  "code": "Filtre à particules (FAP)",
+  "aliases": [
+   "fap"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "Fixe : le filtre se nettoie. Ce n’est pas une panne.",
+  "steps": [
+   "Continuez à rouler, sans couper le moteur, jusqu’à l’extinction du témoin."
+  ],
+  "workshop": "Atelier si le témoin ne s’éteint pas.",
+  "safety": "",
+  "product": "Additif de nettoyage pour filtre à particules diesel, si vous faites surtout de petits trajets",
+  "source": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf#page=13"
+ },
+ {
+  "brand": "Citroën",
+  "appliance": "Tableau de bord Citroën Jumper",
+  "models": "Jumper (guide 2021)",
+  "kind": "porteur",
+  "code": "Autodiagnostic moteur",
+  "aliases": [
+   "voyant moteur"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Défaut du moteur ou de la dépollution.",
+  "steps": [
+   "Roulez doucement et faites lire le défaut rapidement."
+  ],
+  "workshop": "Lecture du code à la prise diagnostic.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf#page=13"
+ },
+ {
+  "brand": "Citroën",
+  "appliance": "Tableau de bord Citroën Jumper",
+  "models": "Jumper (guide 2021)",
+  "kind": "porteur",
+  "code": "Sous-gonflage",
+  "aliases": [
+   "voyant pneu"
+  ],
+  "couleur": "orange",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Un pneu est dégonflé ou crevé.",
+  "steps": [
+   "Arrêtez-vous dès que possible sans coup de volant ni coup de frein.",
+   "Contrôlez les pneus, gonflez ou montez la roue de secours."
+  ],
+  "workshop": "Réparation du pneu.",
+  "safety": "",
+  "product": "Compresseur 12 V avec manomètre, pour pneus de camping-car",
+  "source": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf#page=13"
+ },
+ {
+  "brand": "Citroën",
+  "appliance": "Tableau de bord Citroën Jumper",
+  "models": "Jumper (guide 2021)",
+  "kind": "porteur",
+  "code": "Antidémarrage",
+  "aliases": [
+   "clé non reconnue"
+  ],
+  "couleur": "orange",
+  "rouler": "",
+  "meaning": "La clé n’est pas reconnue.",
+  "steps": [
+   "Essayez avec l’autre clé.",
+   "Éloignez les autres clés et badges du contacteur."
+  ],
+  "workshop": "Contrôle de la clé et de l’antidémarrage.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf#page=13"
+ },
+ {
+  "brand": "Citroën",
+  "appliance": "Tableau de bord Citroën Jumper",
+  "models": "Jumper (guide 2021)",
+  "kind": "porteur",
+  "code": "Présence d’eau dans le filtre à gazole",
+  "aliases": [
+   "eau gazole"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "De l’eau est dans le filtre : risque d’abîmer l’injection.",
+  "steps": [
+   "Allez à l’atelier sans délai.",
+   "Juste après un plein : mieux vaut ne pas repartir."
+  ],
+  "workshop": "Purge du filtre.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf#page=14"
+ },
+ {
+  "brand": "Citroën",
+  "appliance": "Tableau de bord Citroën Jumper",
+  "models": "Jumper (guide 2021)",
+  "kind": "porteur",
+  "code": "AdBlue : autonomie de 2 400 à 600 km",
+  "aliases": [
+   "adblue",
+   "témoin adblue"
+  ],
+  "couleur": "orange fixe",
+  "rouler": "oui",
+  "meaning": "Le réservoir d’AdBlue baisse.",
+  "steps": [
+   "Faites l’appoint à la prochaine station ou au magasin.",
+   "Versez dans le bouchon bleu seulement."
+  ],
+  "workshop": "Aucun passage nécessaire si le message s’éteint après l’appoint.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf#page=14"
+ },
+ {
+  "brand": "Citroën",
+  "appliance": "Tableau de bord Citroën Jumper",
+  "models": "Jumper (guide 2021)",
+  "kind": "porteur",
+  "code": "AdBlue : moins de 600 km",
+  "aliases": [
+   "démarrage impossible",
+   "adblue 0 km"
+  ],
+  "couleur": "orange clignotant",
+  "rouler": "oui",
+  "meaning": "Le réservoir est presque vide ; l’alerte se répète tous les 50 km.",
+  "steps": [
+   "Faites l’appoint avant d’arriver à zéro.",
+   "À zéro, le moteur ne redémarre plus : il faut alors remettre au moins 5 litres."
+  ],
+  "workshop": "Atelier si le moteur ne redémarre pas après un appoint de 5 litres.",
+  "safety": "Ne coupez pas le moteur à 0 km loin d’une station.",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf#page=14"
+ },
+ {
+  "brand": "Citroën",
+  "appliance": "Tableau de bord Citroën Jumper",
+  "models": "Jumper (guide 2021)",
+  "kind": "porteur",
+  "code": "Défaut antipollution SCR",
+  "aliases": [
+   "défaut antipollution",
+   "démarrage impossible dans km",
+   "scr"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "L’antipollution à l’AdBlue est en panne. Après 50 km le défaut est confirmé ; le démarrage est bloqué au bout de 400 km.",
+  "steps": [
+   "Un simple plein d’AdBlue ne règle pas ce défaut.",
+   "Allez à l’atelier du réseau avant la fin du compte à rebours."
+  ],
+  "workshop": "Diagnostic et réparation du SCR : seul le réseau peut lever le blocage.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf#page=14"
+ },
+ {
+  "brand": "Citroën",
+  "appliance": "Tableau de bord Citroën Jumper",
+  "models": "Jumper (guide 2021)",
+  "kind": "porteur",
+  "code": "Entretien (clé)",
+  "aliases": [
+   "clé plate",
+   "révision"
+  ],
+  "couleur": "blanc",
+  "rouler": "oui",
+  "meaning": "La révision approche ou est dépassée.",
+  "steps": [
+   "Prenez rendez-vous.",
+   "Si vous faites l’entretien vous-même : contact mis, appuyez ensemble sur frein et accélérateur plus de 15 secondes pour remettre à zéro."
+  ],
+  "workshop": "Révision.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf#page=16"
+ },
+ {
+  "brand": "Citroën",
+  "appliance": "Tableau de bord Citroën Jumper",
+  "models": "Jumper (guide 2021)",
+  "kind": "porteur",
+  "code": "Plaquettes de frein",
+  "aliases": [
+   "plaquettes"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Les plaquettes sont usées.",
+  "steps": [
+   "Prenez rendez-vous rapidement."
+  ],
+  "workshop": "Remplacement des plaquettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf#page=13"
+ },
+ {
+  "brand": "Citroën",
+  "appliance": "Tableau de bord Citroën Jumper",
+  "models": "Jumper (guide 2021)",
+  "kind": "porteur",
+  "code": "Franchissement de ligne (caméra)",
+  "aliases": [
+   "caméra",
+   "ligne blanche"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "La caméra ne voit plus les lignes.",
+  "steps": [
+   "Nettoyez le pare-brise devant la caméra, dehors et dedans.",
+   "S’il revient, faites contrôler la caméra (aussi après un changement de pare-brise)."
+  ],
+  "workshop": "Contrôle ou réglage de la caméra.",
+  "safety": "",
+  "product": "Nettoyant pour pare-brise",
+  "source": "https://service.citroen.com/ACddb/modeles/jumper/eGuide_jumper_jumper_ed01-21/pdfs/9999_9999_369_fr-FR.pdf#page=13"
+ },
+ {
+  "brand": "Peugeot",
+  "appliance": "Tableau de bord Peugeot Boxer",
+  "models": "Boxer III 2.0 / 2.2 diesel Euro 6.2 (septembre 2019 à mai 2021)",
+  "kind": "porteur",
+  "code": "Démarrage du moteur impossible dans 100 km (code P20EE)",
+  "aliases": [
+   "P20EE",
+   "adblue boxer",
+   "défaut antipollution"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "L’antipollution (AdBlue / SCR) est jugée pas assez efficace. Sur ces modèles, le logiciel du moteur peut être trop sévère.",
+  "steps": [
+   "Vérifiez que le plein d’AdBlue est fait avec du produit récent.",
+   "Notez la distance restante.",
+   "Au garage, parlez du code P20EE et de la mise à jour du logiciel moteur : elle peut éviter de changer des pièces pour rien."
+  ],
+  "workshop": "Contrôle des composants du SCR, puis mise à jour du logiciel moteur.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://www.hella.com/techworld/be-fr/bi/pdf/peugeot-boxer-iii-voyants-defaut-p20ee/peugeot-boxer-iii-voyants-defaut-p20ee.pdf#page=1"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 4 (depuis 2024)",
+  "kind": "porteur",
+  "code": "Témoin STOP",
+  "aliases": [
+   "stop",
+   "voyant stop rouge"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Arrêt obligatoire : il s’allume seul ou avec un autre voyant (huile, batterie, freins, température).",
+  "steps": [
+   "Arrêtez-vous dès que la circulation le permet.",
+   "Coupez le moteur et ne le redémarrez pas.",
+   "Regardez quel autre voyant est allumé : c’est lui qui donne la cause.",
+   "Appelez l’assistance."
+  ],
+  "workshop": "Dépannage sur place ou remorquage.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.user-manual.renault.com/fr/content/xdd/getting-know-your-vehicle/temoins-lumineux"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 4 (depuis 2024)",
+  "kind": "porteur",
+  "code": "Témoin d’alerte (clé / avertissement)",
+  "aliases": [
+   "voyant clé",
+   "service"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Un défaut est détecté, moins urgent que STOP. Il peut s’accompagner d’un message.",
+  "steps": [
+   "Lisez le message à l’écran.",
+   "Roulez avec ménagement jusqu’au garage, au plus tôt : ignorer ce voyant peut abîmer le véhicule."
+  ],
+  "workshop": "Lecture du défaut.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.user-manual.renault.com/fr/content/xdd/getting-know-your-vehicle/temoins-lumineux"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 4 (depuis 2024)",
+  "kind": "porteur",
+  "code": "Témoin de pression d’huile",
+  "aliases": [
+   "voyant huile"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Avec STOP : l’huile manque de pression.",
+  "steps": [
+   "Arrêtez-vous et coupez le contact immédiatement.",
+   "Contrôlez le niveau à la jauge, à plat.",
+   "Si le niveau est bon, ne redémarrez pas : la panne est ailleurs. Appelez l’assistance."
+  ],
+  "workshop": "Contrôle de la pression d’huile.",
+  "safety": "",
+  "product": "Huile moteur de la norme indiquée dans la notice du véhicule, en bidon d’appoint",
+  "source": "https://www.user-manual.renault.com/fr/content/xdd/getting-know-your-vehicle/temoins-lumineux"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 4 (depuis 2024)",
+  "kind": "porteur",
+  "code": "Témoin de charge de la batterie",
+  "aliases": [
+   "voyant batterie"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Avec STOP : surcharge ou décharge du circuit électrique.",
+  "steps": [
+   "Arrêtez-vous et coupez.",
+   "Appelez l’assistance : le moteur peut s’arrêter en route."
+  ],
+  "workshop": "Alternateur, courroie, régulateur.",
+  "safety": "",
+  "product": "Démarreur portable 12 V (booster de démarrage)",
+  "source": "https://www.user-manual.renault.com/fr/content/xdd/getting-know-your-vehicle/temoins-lumineux"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 4 (depuis 2024)",
+  "kind": "porteur",
+  "code": "Température du liquide de refroidissement",
+  "aliases": [
+   "voyant température",
+   "thermomètre bleu"
+  ],
+  "couleur": "bleu ou rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Bleu : moteur froid, c’est normal. Rouge : le moteur surchauffe.",
+  "steps": [
+   "Bleu : évitez les hauts régimes jusqu’à extinction.",
+   "Rouge : arrêtez-vous, laissez tourner au ralenti une à deux minutes ; si la température ne baisse pas, coupez.",
+   "Contrôlez le niveau seulement une fois le moteur froid."
+  ],
+  "workshop": "Recherche de fuite ou de panne de ventilateur.",
+  "safety": "Ne dévissez jamais le bouchon à chaud.",
+  "product": "Liquide de refroidissement conforme à la notice du véhicule",
+  "source": "https://www.user-manual.renault.com/fr/content/xdd/getting-know-your-vehicle/temoins-lumineux"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 4 (depuis 2024)",
+  "kind": "porteur",
+  "code": "Témoin d’antipollution",
+  "aliases": [
+   "voyant moteur"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Fixe : l’antipollution est en défaut. Clignotant : le moteur a des ratés, risque d’abîmer le catalyseur.",
+  "steps": [
+   "Clignotant : levez le pied jusqu’à ce qu’il ne clignote plus.",
+   "Fixe : prenez rendez-vous au plus tôt."
+  ],
+  "workshop": "Lecture du code défaut.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.user-manual.renault.com/fr/content/xdd/getting-know-your-vehicle/temoins-lumineux"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 4 (depuis 2024)",
+  "kind": "porteur",
+  "code": "Témoin de freinage",
+  "aliases": [
+   "voyant frein"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Avec STOP : niveau de liquide de frein trop bas ou panne du freinage. Seul : frein de stationnement serré.",
+  "steps": [
+   "Desserrez le frein de stationnement.",
+   "S’il s’allume au freinage ou reste avec STOP : arrêtez-vous et appelez l’assistance."
+  ],
+  "workshop": "Contrôle du circuit de freinage.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.user-manual.renault.com/fr/content/xdd/getting-know-your-vehicle/temoins-lumineux"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 4 (depuis 2024)",
+  "kind": "porteur",
+  "code": "Alerte de perte de pression des pneus",
+  "aliases": [
+   "tpms",
+   "sous-gonflage"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Un pneu est sous-gonflé ou crevé, ou le système est en défaut s’il clignote puis reste fixe.",
+  "steps": [
+   "Contrôlez et gonflez les pneus à froid.",
+   "Relancez l’apprentissage de la pression dans le menu."
+  ],
+  "workshop": "Réparation du pneu ou diagnostic du système.",
+  "safety": "",
+  "product": "Compresseur 12 V avec manomètre, pour pneus de camping-car",
+  "source": "https://www.user-manual.renault.com/fr/content/xdd/getting-know-your-vehicle/temoins-lumineux"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 3 (notice 2016)",
+  "kind": "porteur",
+  "code": "Témoin STOP",
+  "aliases": [
+   "stop"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Arrêt immédiat obligatoire, parfois avec un autre témoin.",
+  "steps": [
+   "Arrêtez-vous, coupez le moteur, ne redémarrez pas.",
+   "Faites appel au réseau."
+  ],
+  "workshop": "Dépannage ou remorquage.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.autojm.fr/pdf/notices/RENAULT/renault-master.pdf#page=83"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 3 (notice 2016)",
+  "kind": "porteur",
+  "code": "Préchauffage",
+  "aliases": [
+   "bougies"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "Allumé contact mis : les bougies chauffent. Attendez l’extinction pour démarrer.",
+  "steps": [
+   "Attendez l’extinction, puis démarrez.",
+   "S’il s’allume moteur tournant, faites contrôler."
+  ],
+  "workshop": "Bougies ou boîtier de préchauffage.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.autojm.fr/pdf/notices/RENAULT/renault-master.pdf#page=84"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 3 (notice 2016)",
+  "kind": "porteur",
+  "code": "SURCHAUFFE DU MOTEUR",
+  "aliases": [
+   "surchauffe moteur",
+   "température"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Le moteur est trop chaud (message avec le témoin STOP).",
+  "steps": [
+   "Arrêtez-vous, coupez le moteur.",
+   "Laissez refroidir avant de contrôler le niveau.",
+   "Ne redémarrez pas : appelez le réseau."
+  ],
+  "workshop": "Recherche de la cause de la surchauffe.",
+  "safety": "Bouchon jamais ouvert à chaud.",
+  "product": "Liquide de refroidissement conforme à la notice du véhicule",
+  "source": "https://www.autojm.fr/pdf/notices/RENAULT/renault-master.pdf#page=96"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 3 (notice 2016)",
+  "kind": "porteur",
+  "code": "PANNE DE L’INJECTION",
+  "aliases": [
+   "injection a controler"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Défaut grave de l’injection (message avec le témoin STOP).",
+  "steps": [
+   "Arrêtez-vous immédiatement, coupez le moteur et ne redémarrez pas.",
+   "Appelez l’assistance."
+  ],
+  "workshop": "Diagnostic injection.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.autojm.fr/pdf/notices/RENAULT/renault-master.pdf#page=96"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 3 (notice 2016)",
+  "kind": "porteur",
+  "code": "BOITE VITESSES SURCHAUFFE",
+  "aliases": [
+   "boîte robotisée chaude"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "La boîte robotisée est trop chaude.",
+  "steps": [
+   "Arrêtez-vous et laissez refroidir.",
+   "Évitez de tenir le véhicule en côte avec l’accélérateur."
+  ],
+  "workshop": "Atelier si cela revient.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.autojm.fr/pdf/notices/RENAULT/renault-master.pdf#page=96"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 3 (notice 2016)",
+  "kind": "porteur",
+  "code": "CREVAISON",
+  "aliases": [
+   "pneu crevé"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Un pneu est crevé ou perd vite sa pression.",
+  "steps": [
+   "Arrêtez-vous sans freiner brusquement.",
+   "Changez la roue ou utilisez le kit de réparation."
+  ],
+  "workshop": "Réparation ou remplacement du pneu.",
+  "safety": "",
+  "product": "Kit anticrevaison pour utilitaire, avec compresseur 12 V",
+  "source": "https://www.autojm.fr/pdf/notices/RENAULT/renault-master.pdf#page=96"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 3 (notice 2016)",
+  "kind": "porteur",
+  "code": "FILTRE GAZOLE A PURGER",
+  "aliases": [
+   "eau dans le gazole"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Il y a de l’eau dans le filtre à gazole.",
+  "steps": [
+   "Allez à l’atelier au plus tôt en roulant doucement.",
+   "Juste après un plein, ne repartez pas."
+  ],
+  "workshop": "Purge ou remplacement du filtre.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.autojm.fr/pdf/notices/RENAULT/renault-master.pdf#page=95"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 3 (notice 2016)",
+  "kind": "porteur",
+  "code": "ESC A CONTROLER",
+  "aliases": [
+   "esp",
+   "esc"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "L’antidérapage est en défaut.",
+  "steps": [
+   "Coupez et remettez le contact.",
+   "Roulez avec ménagement jusqu’au garage."
+  ],
+  "workshop": "Lecture du défaut.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.autojm.fr/pdf/notices/RENAULT/renault-master.pdf#page=95"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 3 (notice 2016)",
+  "kind": "porteur",
+  "code": "BOITE VITESSES A CONTROLER",
+  "aliases": [
+   "boîte quickshift"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Défaut de la boîte robotisée ou automatique.",
+  "steps": [
+   "Roulez doucement jusqu’au garage, au plus tôt."
+  ],
+  "workshop": "Diagnostic de boîte.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.autojm.fr/pdf/notices/RENAULT/renault-master.pdf#page=95"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 3 (notice 2016)",
+  "kind": "porteur",
+  "code": "ECLAIRAGE AUTO A CONTROLER",
+  "aliases": [
+   "feux auto"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "L’allumage automatique des feux est en panne.",
+  "steps": [
+   "Allumez les feux à la main.",
+   "Faites contrôler à l’occasion."
+  ],
+  "workshop": "Contrôle du capteur.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.autojm.fr/pdf/notices/RENAULT/renault-master.pdf#page=95"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 3 (notice 2016)",
+  "kind": "porteur",
+  "code": "NIVEAU ADBLUE FAIBLE",
+  "aliases": [
+   "adblue"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "Le réservoir d’AdBlue baisse.",
+  "steps": [
+   "Faites l’appoint d’AdBlue.",
+   "Après le plein, démarrez et attendez une dizaine de secondes à l’arrêt avant de rouler."
+  ],
+  "workshop": "Atelier si le message reste après le plein.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://www.autojm.fr/pdf/notices/RENAULT/renault-master.pdf#page=111"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 3 (notice 2016)",
+  "kind": "porteur",
+  "code": "ADBLUE A REMPLIR",
+  "aliases": [
+   "adblue"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "Il faut remettre de l’AdBlue rapidement.",
+  "steps": [
+   "Faites l’appoint dès la prochaine station.",
+   "Prévoyez un bidon en réserve : comptez environ 3,5 litres pour 1 000 km."
+  ],
+  "workshop": "Atelier si le message reste après le plein.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://www.autojm.fr/pdf/notices/RENAULT/renault-master.pdf#page=111"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 3 (notice 2016)",
+  "kind": "porteur",
+  "code": "xxxKM BLOCAGE AJOUT ADBLUE",
+  "aliases": [
+   "blocage démarrage adblue",
+   "km blocage"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "Dans le nombre de kilomètres affiché, le moteur ne redémarrera plus tant qu’il n’y aura pas d’AdBlue.",
+  "steps": [
+   "Faites l’appoint maintenant.",
+   "Ne coupez pas le moteur loin d’un point de vente si le compteur est presque à zéro."
+  ],
+  "workshop": "Atelier si le message reste après le plein.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://www.autojm.fr/pdf/notices/RENAULT/renault-master.pdf#page=111"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 3 (notice 2016)",
+  "kind": "porteur",
+  "code": "0KM BLOCAGE AJOUT ADBLUE",
+  "aliases": [
+   "adblue vide",
+   "ne démarre plus adblue"
+  ],
+  "couleur": "orange",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Réservoir d’AdBlue vide : le moteur ne redémarre plus après la coupure du contact.",
+  "steps": [
+   "Versez de l’AdBlue (norme ISO 22241) dans son réservoir.",
+   "Remettez le contact, démarrez et attendez une dizaine de secondes.",
+   "Il gèle vers -10 °C : par grand froid, laissez le système se réchauffer."
+  ],
+  "workshop": "Atelier si le démarrage reste bloqué après le plein.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://www.autojm.fr/pdf/notices/RENAULT/renault-master.pdf#page=111"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 3 (notice 2016)",
+  "kind": "porteur",
+  "code": "ANTIPOLLUTION A CONTROLER",
+  "aliases": [
+   "antipollution"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "L’antipollution est en panne : ce n’est pas un manque d’AdBlue.",
+  "steps": [
+   "Prenez rendez-vous au plus tôt dans le réseau.",
+   "Sans réparation, un compte à rebours de 1 100 km se lance avant le blocage du démarrage."
+  ],
+  "workshop": "Diagnostic du système antipollution.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.autojm.fr/pdf/notices/RENAULT/renault-master.pdf#page=112"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 3 (notice 2016)",
+  "kind": "porteur",
+  "code": "xxxKM BLOCAGE ANTIPOLL.",
+  "aliases": [
+   "blocage antipollution"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Panne d’antipollution confirmée : il reste moins de 1 100 km avant que le véhicule ne redémarre plus.",
+  "steps": [
+   "L’alerte revient tous les 100 km : allez au réseau sans attendre.",
+   "Remettre de l’AdBlue ne suffit pas."
+  ],
+  "workshop": "Réparation du système antipollution par le réseau.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.autojm.fr/pdf/notices/RENAULT/renault-master.pdf#page=112"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 3 (notice 2016)",
+  "kind": "porteur",
+  "code": "0KM BLOCAGE ANTIPOLL.",
+  "aliases": [
+   "antipollution 0 km"
+  ],
+  "couleur": "orange",
+  "rouler": "si le moteur tourne : allez directement au garage sans couper",
+  "meaning": "Après la prochaine coupure de contact, le moteur ne redémarrera pas.",
+  "steps": [
+   "Si le moteur tourne, allez directement au réseau sans le couper.",
+   "Si le moteur est arrêté : appelez l’assistance."
+  ],
+  "workshop": "Dépannage par le réseau.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.autojm.fr/pdf/notices/RENAULT/renault-master.pdf#page=112"
+ },
+ {
+  "brand": "Renault",
+  "appliance": "Tableau de bord Renault Master",
+  "models": "Master 3 (notice 2016)",
+  "kind": "porteur",
+  "code": "Voyant antipollution clignotant, vitesse limitée à 20 km/h",
+  "aliases": [
+   "bridé 20 km/h",
+   "mode dégradé adblue"
+  ],
+  "couleur": "orange clignotant",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Sur certaines versions, réservoir d’AdBlue vide ou panne non réparée : au prochain redémarrage, le véhicule est bridé à environ 20 km/h.",
+  "steps": [
+   "Remettez de l’AdBlue : la limite tombe si c’était un réservoir vide.",
+   "Si l’AdBlue est plein, c’est une panne : réseau."
+  ],
+  "workshop": "Diagnostic du système antipollution.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://www.autojm.fr/pdf/notices/RENAULT/renault-master.pdf#page=113"
+ },
+ {
+  "brand": "Ford",
+  "appliance": "Tableau de bord Ford Transit",
+  "models": "Transit (notice de mars 2006)",
+  "kind": "porteur",
+  "code": "Témoin de freins (avec ABS ou ESP)",
+  "aliases": [
+   "voyant frein"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Frein à main serré, ou niveau de liquide bas. Avec le témoin ABS ou ESP : panne du freinage.",
+  "steps": [
+   "Desserrez le frein à main.",
+   "Si ABS ou ESP est allumé en même temps : arrêtez-vous dès que c’est sûr et faites contrôler avant de repartir."
+  ],
+  "workshop": "Contrôle immédiat du freinage.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/transit%20(cg3527fr)%2003-2006.pdf#page=58"
+ },
+ {
+  "brand": "Ford",
+  "appliance": "Tableau de bord Ford Transit",
+  "models": "Transit (notice de mars 2006)",
+  "kind": "porteur",
+  "code": "Témoin d’allumage (charge)",
+  "aliases": [
+   "voyant batterie"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "La batterie n’est plus rechargée.",
+  "steps": [
+   "Coupez les appareils électriques inutiles.",
+   "Faites contrôler immédiatement."
+  ],
+  "workshop": "Alternateur et courroie.",
+  "safety": "",
+  "product": "Démarreur portable 12 V (booster de démarrage)",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/transit%20(cg3527fr)%2003-2006.pdf#page=58"
+ },
+ {
+  "brand": "Ford",
+  "appliance": "Tableau de bord Ford Transit",
+  "models": "Transit (notice de mars 2006)",
+  "kind": "porteur",
+  "code": "Témoin d’anomalie du moteur",
+  "aliases": [
+   "voyant moteur"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Fixe : défaut moteur, puissance parfois limitée. Clignotant : ratés du moteur.",
+  "steps": [
+   "Clignotant : réduisez immédiatement la vitesse, sans accélérations.",
+   "Faites lire le défaut au plus tôt.",
+   "Sur le diesel, ce témoin sert aussi au préchauffage : attendez l’extinction avant de démarrer."
+  ],
+  "workshop": "Lecture du code défaut.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/transit%20(cg3527fr)%2003-2006.pdf#page=59"
+ },
+ {
+  "brand": "Ford",
+  "appliance": "Tableau de bord Ford Transit",
+  "models": "Transit (notice de mars 2006)",
+  "kind": "porteur",
+  "code": "Témoin de pression d’huile",
+  "aliases": [
+   "voyant huile"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "L’huile n’a pas de pression.",
+  "steps": [
+   "Arrêtez-vous et coupez immédiatement.",
+   "Contrôlez le niveau à la jauge.",
+   "Ne repartez pas, même si le niveau est correct."
+  ],
+  "workshop": "Contrôle de la pression d’huile.",
+  "safety": "",
+  "product": "Huile moteur de la norme indiquée dans la notice du véhicule, en bidon d’appoint",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/transit%20(cg3527fr)%2003-2006.pdf#page=60"
+ },
+ {
+  "brand": "Ford",
+  "appliance": "Tableau de bord Ford Transit",
+  "models": "Transit (notice de mars 2006)",
+  "kind": "porteur",
+  "code": "Témoin d’eau dans le carburant",
+  "aliases": [
+   "eau gazole"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Trop d’eau dans le filtre à gazole.",
+  "steps": [
+   "Faites vidanger le filtre immédiatement : l’eau abîme l’injection."
+  ],
+  "workshop": "Vidange du filtre à gazole.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/transit%20(cg3527fr)%2003-2006.pdf#page=61"
+ },
+ {
+  "brand": "Ford",
+  "appliance": "Tableau de bord Ford Transit",
+  "models": "Transit (notice de mars 2006)",
+  "kind": "porteur",
+  "code": "Témoin ESP / antipatinage",
+  "aliases": [
+   "esp"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Clignotant : il corrige un dérapage. Fixe : panne, le système se coupe tout seul.",
+  "steps": [
+   "Levez le pied s’il clignote.",
+   "Fixe : roulez prudemment, faites contrôler."
+  ],
+  "workshop": "Lecture du défaut.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/transit%20(cg3527fr)%2003-2006.pdf#page=61"
+ },
+ {
+  "brand": "Ford",
+  "appliance": "Tableau de bord Ford Transit",
+  "models": "Transit (notice de mars 2006)",
+  "kind": "porteur",
+  "code": "INCIDENT MOTEUR",
+  "aliases": [
+   "message incident moteur"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Panne grave du moteur annoncée à l’écran.",
+  "steps": [
+   "Arrêtez-vous et coupez le moteur dès que possible.",
+   "Appelez l’assistance."
+  ],
+  "workshop": "Diagnostic moteur.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/transit%20(cg3527fr)%2003-2006.pdf#page=64"
+ },
+ {
+  "brand": "Ford",
+  "appliance": "Tableau de bord Ford Transit",
+  "models": "Transit (notice de mars 2006)",
+  "kind": "porteur",
+  "code": "NIVEAU HUILE INSUFFISANT",
+  "aliases": [
+   "huile"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Il manque de l’huile moteur.",
+  "steps": [
+   "Arrêtez-vous, coupez le moteur.",
+   "Contrôlez la jauge à plat et complétez avec l’huile prévue."
+  ],
+  "workshop": "Recherche de fuite si le niveau rebaisse.",
+  "safety": "",
+  "product": "Huile moteur de la norme indiquée dans la notice du véhicule, en bidon d’appoint",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/transit%20(cg3527fr)%2003-2006.pdf#page=64"
+ },
+ {
+  "brand": "Ford",
+  "appliance": "Tableau de bord Ford Transit",
+  "models": "Transit (notice de mars 2006)",
+  "kind": "porteur",
+  "code": "EAU DETECTEE DANS CARBURANT",
+  "aliases": [
+   "eau gazole"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "De l’eau est dans le filtre à gazole.",
+  "steps": [
+   "Faites vidanger le filtre tout de suite."
+  ],
+  "workshop": "Vidange du filtre à gazole.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/transit%20(cg3527fr)%2003-2006.pdf#page=64"
+ },
+ {
+  "brand": "Ford",
+  "appliance": "Tableau de bord Ford Transit",
+  "models": "Transit (notice de mars 2006)",
+  "kind": "porteur",
+  "code": "ECHEANCE REMPLAC. HUILE",
+  "aliases": [
+   "vidange",
+   "remplac. huile bientot"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "La vidange est à faire.",
+  "steps": [
+   "Prenez rendez-vous pour la vidange.",
+   "Le message « REMPLAC. HUILE BIENTOT » vous prévient avant."
+  ],
+  "workshop": "Vidange et remise à zéro.",
+  "safety": "",
+  "product": "Huile moteur de la norme indiquée dans la notice du véhicule, en bidon d’appoint",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/transit%20(cg3527fr)%2003-2006.pdf#page=64"
+ },
+ {
+  "brand": "Ford",
+  "appliance": "Tableau de bord Ford Transit",
+  "models": "Transit (notice de mars 2006)",
+  "kind": "porteur",
+  "code": "TEMP. EXT. FAIBLE",
+  "aliases": [
+   "gel",
+   "verglas"
+  ],
+  "couleur": "rouge ou jaune",
+  "rouler": "oui",
+  "meaning": "Il fait froid dehors : rouge sous 0 °C, jaune sous 4 °C.",
+  "steps": [
+   "Ralentissez : verglas possible.",
+   "Protégez aussi l’eau du camping-car du gel."
+  ],
+  "workshop": "Aucun passage nécessaire.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.campingcar-bricoloisirs.net/telechargement/pdf/transit%20(cg3527fr)%2003-2006.pdf#page=64"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 906 (notice officielle nord-américaine 2014 ; le texte affiché change selon la langue)",
+  "kind": "porteur",
+  "code": "Check Diesel Exhaust Fluid (AdBlue à compléter)",
+  "aliases": [
+   "adblue",
+   "def",
+   "contrôler adblue"
+  ],
+  "couleur": "",
+  "rouler": "oui",
+  "meaning": "Le réservoir d’AdBlue est bientôt vide.",
+  "steps": [
+   "Faites le plein d’AdBlue.",
+   "Sans appoint, le véhicule compte ensuite les démarrages restants avant de se bloquer."
+  ],
+  "workshop": "Atelier si le message reste après le plein.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://assets.mbvans.com/Mercedes-Benz-Vans/Manuals/2014/2014-Mercedes-Benz-Sprinter-Operators-Manual.pdf#page=215"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 906 (notice officielle nord-américaine 2014 ; le texte affiché change selon la langue)",
+  "kind": "porteur",
+  "code": "XX starts remaining (démarrages restants)",
+  "aliases": [
+   "start impossible",
+   "démarrages restants",
+   "no start"
+  ],
+  "couleur": "",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Réservoir d’AdBlue vide ou antipollution en panne : le moteur ne pourra plus démarrer après le nombre affiché.",
+  "steps": [
+   "Faites le plein d’AdBlue tout de suite.",
+   "Si le message reste après le plein : c’est une panne. Allez au réseau avant d’arriver à zéro."
+  ],
+  "workshop": "Diagnostic de l’antipollution (SCR).",
+  "safety": "Chaque coupure du moteur compte pour un démarrage.",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://assets.mbvans.com/Mercedes-Benz-Vans/Manuals/2014/2014-Mercedes-Benz-Sprinter-Operators-Manual.pdf#page=205"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 906 (notice officielle nord-américaine 2014 ; le texte affiché change selon la langue)",
+  "kind": "porteur",
+  "code": "Idle Mode (ralenti forcé)",
+  "aliases": [
+   "ralenti",
+   "bridé 8 km/h"
+  ],
+  "couleur": "",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Le véhicule est bridé au pas (environ 8 km/h) parce que l’antipollution est vide ou en panne.",
+  "steps": [
+   "Mettez-vous en sécurité.",
+   "Faites le plein d’AdBlue ; s’il est déjà plein, appelez l’assistance."
+  ],
+  "workshop": "Réparation de l’antipollution et déblocage par le réseau.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://assets.mbvans.com/Mercedes-Benz-Vans/Manuals/2014/2014-Mercedes-Benz-Sprinter-Operators-Manual.pdf#page=216"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 906 (notice officielle nord-américaine 2014 ; le texte affiché change selon la langue)",
+  "kind": "porteur",
+  "code": "Exhaust Filter: Drive at high engine speed",
+  "aliases": [
+   "filtre à particules",
+   "régime élevé"
+  ],
+  "couleur": "",
+  "rouler": "oui",
+  "meaning": "Le filtre à particules doit se nettoyer.",
+  "steps": [
+   "Roulez avec le moteur au-dessus de 2 000 tr/min jusqu’à ce que le message disparaisse.",
+   "S’il reste après une vingtaine de minutes, allez à l’atelier."
+  ],
+  "workshop": "Nettoyage forcé du filtre.",
+  "safety": "",
+  "product": "Additif de nettoyage pour filtre à particules diesel, si vous faites surtout de petits trajets",
+  "source": "https://assets.mbvans.com/Mercedes-Benz-Vans/Manuals/2014/2014-Mercedes-Benz-Sprinter-Operators-Manual.pdf#page=215"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 906 (notice officielle nord-américaine 2014 ; le texte affiché change selon la langue)",
+  "kind": "porteur",
+  "code": "Coolant: Stop, turn engine off",
+  "aliases": [
+   "liquide refroidissement",
+   "surchauffe"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Le moteur est trop chaud.",
+  "steps": [
+   "Arrêtez-vous et coupez le moteur.",
+   "Regardez si la courroie d’accessoires est en place ; cassée, ne repartez pas.",
+   "Contrôlez le niveau une fois froid."
+  ],
+  "workshop": "Courroie, ventilateur, pompe ou fuite.",
+  "safety": "Ne rien ouvrir à chaud.",
+  "product": "Liquide de refroidissement conforme à la notice du véhicule",
+  "source": "https://assets.mbvans.com/Mercedes-Benz-Vans/Manuals/2014/2014-Mercedes-Benz-Sprinter-Operators-Manual.pdf#page=216"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 906 (notice officielle nord-américaine 2014 ; le texte affiché change selon la langue)",
+  "kind": "porteur",
+  "code": "Coolant: Check level",
+  "aliases": [
+   "niveau liquide refroidissement"
+  ],
+  "couleur": "",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le niveau de liquide de refroidissement est trop bas.",
+  "steps": [
+   "Moteur froid, complétez jusqu’au repère.",
+   "S’il rebaisse, cherchez une fuite avec l’atelier."
+  ],
+  "workshop": "Recherche de fuite.",
+  "safety": "",
+  "product": "Liquide de refroidissement conforme à la notice du véhicule",
+  "source": "https://assets.mbvans.com/Mercedes-Benz-Vans/Manuals/2014/2014-Mercedes-Benz-Sprinter-Operators-Manual.pdf#page=217"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 906 (notice officielle nord-américaine 2014 ; le texte affiché change selon la langue)",
+  "kind": "porteur",
+  "code": "Water in fuel",
+  "aliases": [
+   "eau dans le gazole"
+  ],
+  "couleur": "",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Il y a de l’eau dans le séparateur du filtre à gazole.",
+  "steps": [
+   "Faites vider le séparateur d’eau rapidement."
+  ],
+  "workshop": "Purge du filtre à gazole.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://assets.mbvans.com/Mercedes-Benz-Vans/Manuals/2014/2014-Mercedes-Benz-Sprinter-Operators-Manual.pdf#page=217"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 906 (notice officielle nord-américaine 2014 ; le texte affiché change selon la langue)",
+  "kind": "porteur",
+  "code": "Engine oil level: add 1.0 qt / 1.0 L",
+  "aliases": [
+   "niveau huile",
+   "ajouter huile"
+  ],
+  "couleur": "",
+  "rouler": "oui",
+  "meaning": "Il manque de l’huile.",
+  "steps": [
+   "Ajoutez environ 1 litre de l’huile prévue, à plat, moteur chaud arrêté depuis quelques minutes.",
+   "Contrôlez ensuite à la jauge."
+  ],
+  "workshop": "Recherche de fuite si cela se répète.",
+  "safety": "",
+  "product": "Huile moteur de la norme indiquée dans la notice du véhicule, en bidon d’appoint",
+  "source": "https://assets.mbvans.com/Mercedes-Benz-Vans/Manuals/2014/2014-Mercedes-Benz-Sprinter-Operators-Manual.pdf#page=217"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 906 (notice officielle nord-américaine 2014 ; le texte affiché change selon la langue)",
+  "kind": "porteur",
+  "code": "Engine oil: Reduce oil level",
+  "aliases": [
+   "trop d’huile"
+  ],
+  "couleur": "",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Il y a trop d’huile.",
+  "steps": [
+   "Ne roulez pas longtemps ainsi : le moteur peut s’abîmer.",
+   "Faites retirer le trop-plein."
+  ],
+  "workshop": "Mise à niveau et recherche de la cause.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://assets.mbvans.com/Mercedes-Benz-Vans/Manuals/2014/2014-Mercedes-Benz-Sprinter-Operators-Manual.pdf#page=217"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 906 (notice officielle nord-américaine 2014 ; le texte affiché change selon la langue)",
+  "kind": "porteur",
+  "code": "Engine oil: Stop, turn engine off",
+  "aliases": [
+   "huile stop"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Niveau d’huile trop bas, danger pour le moteur.",
+  "steps": [
+   "Arrêtez-vous, coupez, contrôlez la jauge.",
+   "Si le niveau est trop bas et que vous ne pouvez pas compléter : remorquage."
+  ],
+  "workshop": "Contrôle du niveau et de la pression.",
+  "safety": "",
+  "product": "Huile moteur de la norme indiquée dans la notice du véhicule, en bidon d’appoint",
+  "source": "https://assets.mbvans.com/Mercedes-Benz-Vans/Manuals/2014/2014-Mercedes-Benz-Sprinter-Operators-Manual.pdf#page=218"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 906 (notice officielle nord-américaine 2014 ; le texte affiché change selon la langue)",
+  "kind": "porteur",
+  "code": "Brake fluid: Visit workshop",
+  "aliases": [
+   "liquide de frein"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Il manque du liquide de frein.",
+  "steps": [
+   "Arrêtez-vous dès que possible en sécurité.",
+   "Regardez le bocal : sous le MIN, ne repartez pas et ne complétez pas vous-même.",
+   "Au-dessus du MIN : roulez prudemment jusqu’à l’atelier."
+  ],
+  "workshop": "Recherche de fuite.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://assets.mbvans.com/Mercedes-Benz-Vans/Manuals/2014/2014-Mercedes-Benz-Sprinter-Operators-Manual.pdf#page=210"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 906 (notice officielle nord-américaine 2014 ; le texte affiché change selon la langue)",
+  "kind": "porteur",
+  "code": "EBD (répartiteur de freinage)",
+  "aliases": [
+   "ebv"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Les roues arrière peuvent se bloquer.",
+  "steps": [
+   "Ne repartez pas.",
+   "Appelez l’assistance."
+  ],
+  "workshop": "Diagnostic du freinage.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://assets.mbvans.com/Mercedes-Benz-Vans/Manuals/2014/2014-Mercedes-Benz-Sprinter-Operators-Manual.pdf#page=210"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 906 (notice officielle nord-américaine 2014 ; le texte affiché change selon la langue)",
+  "kind": "porteur",
+  "code": "Brake wear: Visit workshop",
+  "aliases": [
+   "plaquettes"
+  ],
+  "couleur": "",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Plaquettes de frein usées.",
+  "steps": [
+   "Prenez rendez-vous tout de suite."
+  ],
+  "workshop": "Remplacement des plaquettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://assets.mbvans.com/Mercedes-Benz-Vans/Manuals/2014/2014-Mercedes-Benz-Sprinter-Operators-Manual.pdf#page=209"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 906 (notice officielle nord-américaine 2014 ; le texte affiché change selon la langue)",
+  "kind": "porteur",
+  "code": "ABS / ESP / BAS: Visit workshop",
+  "aliases": [
+   "abs",
+   "esp",
+   "bas"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "L’aide au freinage ou à la stabilité est en panne ; les freins normaux marchent.",
+  "steps": [
+   "Message « unavailable » (indisponible) : roulez un peu à plus de 20 km/h, il peut s’éteindre tout seul.",
+   "Sinon, roulez prudemment jusqu’à l’atelier."
+  ],
+  "workshop": "Lecture du défaut.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://assets.mbvans.com/Mercedes-Benz-Vans/Manuals/2014/2014-Mercedes-Benz-Sprinter-Operators-Manual.pdf#page=208"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 906 (notice officielle nord-américaine 2014 ; le texte affiché change selon la langue)",
+  "kind": "porteur",
+  "code": "Release brake",
+  "aliases": [
+   "frein à main"
+  ],
+  "couleur": "rouge",
+  "rouler": "oui, une fois le frein desserré",
+  "meaning": "Vous roulez avec le frein à main serré.",
+  "steps": [
+   "Desserrez complètement le frein à main."
+  ],
+  "workshop": "Réglage du frein si le message reste.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://assets.mbvans.com/Mercedes-Benz-Vans/Manuals/2014/2014-Mercedes-Benz-Sprinter-Operators-Manual.pdf#page=211"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 906 (notice officielle nord-américaine 2014 ; le texte affiché change selon la langue)",
+  "kind": "porteur",
+  "code": "Restraint system: Visit workshop (SRS)",
+  "aliases": [
+   "airbag",
+   "srs"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le système d’airbags est en panne.",
+  "steps": [
+   "Faites contrôler immédiatement.",
+   "Ne touchez à rien sous les sièges."
+  ],
+  "workshop": "Diagnostic airbag.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://assets.mbvans.com/Mercedes-Benz-Vans/Manuals/2014/2014-Mercedes-Benz-Sprinter-Operators-Manual.pdf#page=211"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 906 (notice officielle nord-américaine 2014 ; le texte affiché change selon la langue)",
+  "kind": "porteur",
+  "code": "Alternator / Battery: Visit workshop",
+  "aliases": [
+   "batterie",
+   "alternateur"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "La batterie n’est plus rechargée.",
+  "steps": [
+   "Arrêtez-vous et regardez la courroie (moteur arrêté).",
+   "Courroie cassée : ne repartez pas.",
+   "Courroie en place : allez directement à l’atelier."
+  ],
+  "workshop": "Alternateur ou courroie.",
+  "safety": "",
+  "product": "Démarreur portable 12 V (booster de démarrage)",
+  "source": "https://assets.mbvans.com/Mercedes-Benz-Vans/Manuals/2014/2014-Mercedes-Benz-Sprinter-Operators-Manual.pdf#page=221"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 906 (notice officielle nord-américaine 2014 ; le texte affiché change selon la langue)",
+  "kind": "porteur",
+  "code": "Electrical Step (marchepied électrique)",
+  "aliases": [
+   "marchepied"
+  ],
+  "couleur": "",
+  "rouler": "oui, marchepied rentré",
+  "meaning": "Le marchepied électrique d’origine ne s’est pas bien rentré ou sorti.",
+  "steps": [
+   "Ouvrez et refermez la porte coulissante.",
+   "Regardez si une pierre ou de la boue le bloque.",
+   "Rentrez-le à la main avant de rouler."
+  ],
+  "workshop": "Contrôle du moteur et des contacteurs.",
+  "safety": "Un marchepied sorti peut accrocher un trottoir ou un cycliste.",
+  "product": "Lubrifiant sec pour mécanisme de marchepied",
+  "source": "https://assets.mbvans.com/Mercedes-Benz-Vans/Manuals/2014/2014-Mercedes-Benz-Sprinter-Operators-Manual.pdf#page=221"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 906 (notice officielle nord-américaine 2014 ; le texte affiché change selon la langue)",
+  "kind": "porteur",
+  "code": "Check tire(s)",
+  "aliases": [
+   "pneu",
+   "tpms"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Un pneu perd de la pression.",
+  "steps": [
+   "Arrêtez-vous en sécurité et contrôlez les pneus.",
+   "Gonflez à la pression indiquée, puis relancez le système."
+  ],
+  "workshop": "Réparation du pneu.",
+  "safety": "",
+  "product": "Compresseur 12 V avec manomètre, pour pneus de camping-car",
+  "source": "https://assets.mbvans.com/Mercedes-Benz-Vans/Manuals/2014/2014-Mercedes-Benz-Sprinter-Operators-Manual.pdf#page=221"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 906 (notice officielle nord-américaine 2014 ; le texte affiché change selon la langue)",
+  "kind": "porteur",
+  "code": "Warning: Tire defect",
+  "aliases": [
+   "crevaison"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Un pneu perd vite sa pression.",
+  "steps": [
+   "Arrêtez-vous sans coup de volant ni coup de frein.",
+   "Montez la roue de secours ou appelez l’assistance."
+  ],
+  "workshop": "Remplacement du pneu.",
+  "safety": "",
+  "product": "Kit anticrevaison pour utilitaire, avec compresseur 12 V",
+  "source": "https://assets.mbvans.com/Mercedes-Benz-Vans/Manuals/2014/2014-Mercedes-Benz-Sprinter-Operators-Manual.pdf#page=221"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 906 (notice officielle nord-américaine 2014 ; le texte affiché change selon la langue)",
+  "kind": "porteur",
+  "code": "Hood open",
+  "aliases": [
+   "capot ouvert"
+  ],
+  "couleur": "",
+  "rouler": "non : refermez d’abord le capot",
+  "meaning": "Le capot est mal fermé.",
+  "steps": [
+   "Arrêtez-vous tout de suite et refermez le capot : il pourrait se lever en roulant."
+  ],
+  "workshop": "Contrôle de la serrure de capot.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://assets.mbvans.com/Mercedes-Benz-Vans/Manuals/2014/2014-Mercedes-Benz-Sprinter-Operators-Manual.pdf#page=222"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 906 (notice officielle nord-américaine 2014 ; le texte affiché change selon la langue)",
+  "kind": "porteur",
+  "code": "Check wash. fluid",
+  "aliases": [
+   "lave-glace"
+  ],
+  "couleur": "",
+  "rouler": "oui",
+  "meaning": "Il manque du lave-glace.",
+  "steps": [
+   "Remplissez le réservoir, avec un produit antigel l’hiver."
+  ],
+  "workshop": "Aucun.",
+  "safety": "",
+  "product": "Lave-glace, vendu en bidon",
+  "source": "https://assets.mbvans.com/Mercedes-Benz-Vans/Manuals/2014/2014-Mercedes-Benz-Sprinter-Operators-Manual.pdf#page=222"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 906 (notice officielle nord-américaine 2014 ; le texte affiché change selon la langue)",
+  "kind": "porteur",
+  "code": "Voyant moteur après une panne sèche",
+  "aliases": [
+   "panne sèche",
+   "check engine"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le réservoir a été vidé : l’air dans le circuit fait démarrer difficilement.",
+  "steps": [
+   "Remettez du gazole et démarrez trois ou quatre fois d’affilée.",
+   "Le voyant s’éteint ensuite tout seul ; sinon, atelier."
+  ],
+  "workshop": "Purge du circuit et lecture du défaut.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://assets.mbvans.com/Mercedes-Benz-Vans/Manuals/2014/2014-Mercedes-Benz-Sprinter-Operators-Manual.pdf#page=229"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 907 (depuis 2018), aussi Vito et Classe V diesel",
+  "kind": "porteur",
+  "code": "Remplir AdBlue : start impossible dans XXX km",
+  "aliases": [
+   "start impossible",
+   "kein start in",
+   "no start in",
+   "adblue nachfüllen",
+   "démarrage impossible"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "Le réservoir d’AdBlue est passé sous sa réserve. Quand le compteur arrive à zéro, le moteur ne redémarre plus.",
+  "steps": [
+   "Faites le plein d’AdBlue avant la fin des kilomètres affichés : à la pompe ou en bidon.",
+   "Remettez le contact et attendez que le message disparaisse.",
+   "Si le message revient alors que le plein est fait, ce n’est plus un manque d’AdBlue mais une panne."
+  ],
+  "workshop": "Diagnostic du système AdBlue si le message reste après le plein.",
+  "safety": "Ne coupez pas le moteur loin d’une station quand il reste très peu de kilomètres.",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://carwiki.de/mercedes-adblue-nachfuellen-kein-start/"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter, Vito, Classe V diesel",
+  "kind": "porteur",
+  "code": "Contrôler AdBlue (AdBlue prüfen / Check AdBlue)",
+  "aliases": [
+   "adblue prüfen",
+   "check adblue",
+   "défaut adblue"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le système AdBlue est en panne : ce n’est pas un réservoir vide. Le message peut ensuite se transformer en « start impossible dans … km ».",
+  "steps": [
+   "Lisez bien le mot affiché : « remplir » veut dire manque, « contrôler » veut dire panne.",
+   "Si le réservoir n’est pas vide, n’en rajoutez pas au hasard.",
+   "Allez directement à l’atelier et ne garez pas le véhicule là où vous ne pourriez pas être dépanné.",
+   "Demandez une prise en charge en garantie ou en geste commercial."
+  ],
+  "workshop": "Lecture des défauts avec l’outil du constructeur : capteur NOx, chauffage, dosage ou niveau. Un capteur neuf doit être appris par l’outil.",
+  "safety": "Faire supprimer l’antipollution n’est pas une solution : le véhicule n’est plus conforme.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://carwiki.de/mercedes-adblue-pruefen/"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Tableau de bord Mercedes Sprinter",
+  "models": "Sprinter 907 (antipollution de 4e génération)",
+  "kind": "porteur",
+  "code": "Message AdBlue qui revient après réparation (P13DF00 / P300685)",
+  "aliases": [
+   "P13DF00",
+   "P300685",
+   "P13DF"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "La réparation est faite mais le compte à rebours reste : la remise à zéro de l’avertissement n’a pas été faite avec l’outil du constructeur.",
+  "steps": [
+   "Si l’on vous propose de changer encore des pièces, montrez cette information : la note technique du constructeur demande de ne rien remplacer.",
+   "Retournez dans le réseau pour la remise à zéro complète."
+  ],
+  "workshop": "Remise à zéro de l’avertissement SCR/AdBlue avec l’outil constructeur, batterie maintenue en charge.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11029272-0001.pdf#page=1"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Module de commande camping Marco Polo",
+  "models": "Marco Polo (notice de mai 2021)",
+  "kind": "porteur",
+  "code": "Batterie additionnelle : sous-tension",
+  "aliases": [
+   "batterie faible marco polo"
+  ],
+  "couleur": "rouge",
+  "rouler": "oui",
+  "meaning": "La batterie de cellule est trop déchargée (symbole rouge).",
+  "steps": [
+   "Branchez le véhicule sur le 230 V ou roulez pour recharger.",
+   "Coupez la glacière et les lumières en attendant."
+  ],
+  "workshop": "Test de la batterie de cellule si cela revient vite.",
+  "safety": "",
+  "product": "Batterie de cellule de remplacement (AGM ou lithium avec booster de charge)",
+  "source": "https://moba.i.mercedes-benz.com/baix/vans/pdfs/za_marco_polo_05_21/ZA_MarcoPolo_05-21_fr_FR.pdf#page=77"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Module de commande camping Marco Polo",
+  "models": "Marco Polo (notice de mai 2021)",
+  "kind": "porteur",
+  "code": "Glacière : température supérieure à 20 °C",
+  "aliases": [
+   "frigo marco polo"
+  ],
+  "couleur": "",
+  "rouler": "oui",
+  "meaning": "La glacière ne refroidit pas assez.",
+  "steps": [
+   "Vérifiez que le couvercle est fermé et que rien ne gêne l’aération.",
+   "Contrôlez la charge de la batterie additionnelle.",
+   "N’y mettez pas d’aliments chauds."
+  ],
+  "workshop": "Contrôle de la glacière.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://moba.i.mercedes-benz.com/baix/vans/pdfs/za_marco_polo_05_21/ZA_MarcoPolo_05-21_fr_FR.pdf#page=77"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Module de commande camping Marco Polo",
+  "models": "Marco Polo (notice de mai 2021)",
+  "kind": "porteur",
+  "code": "Glacière arrêtée",
+  "aliases": [
+   "frigo coupé"
+  ],
+  "couleur": "",
+  "rouler": "oui",
+  "meaning": "La glacière s’est coupée : batterie trop basse ou fusible.",
+  "steps": [
+   "Rechargez la batterie additionnelle.",
+   "Contrôlez le fusible de la glacière avec la notice."
+  ],
+  "workshop": "Contrôle électrique si le fusible saute à nouveau.",
+  "safety": "",
+  "product": "Coffret de fusibles de rechange",
+  "source": "https://moba.i.mercedes-benz.com/baix/vans/pdfs/za_marco_polo_05_21/ZA_MarcoPolo_05-21_fr_FR.pdf#page=77"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Module de commande camping Marco Polo",
+  "models": "Marco Polo (notice de mai 2021)",
+  "kind": "porteur",
+  "code": "Eau propre : moins de 25 %",
+  "aliases": [
+   "eau propre"
+  ],
+  "couleur": "rouge",
+  "rouler": "oui",
+  "meaning": "Le réservoir d’eau propre est presque vide.",
+  "steps": [
+   "Faites le plein d’eau potable.",
+   "Coupez la pompe si le réservoir est vide."
+  ],
+  "workshop": "Contrôle de la sonde si l’affichage est faux.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://moba.i.mercedes-benz.com/baix/vans/pdfs/za_marco_polo_05_21/ZA_MarcoPolo_05-21_fr_FR.pdf#page=77"
+ },
+ {
+  "brand": "Mercedes",
+  "appliance": "Module de commande camping Marco Polo",
+  "models": "Marco Polo (notice de mai 2021)",
+  "kind": "porteur",
+  "code": "Eaux usées : réservoir plein",
+  "aliases": [
+   "eaux grises"
+  ],
+  "couleur": "rouge",
+  "rouler": "oui",
+  "meaning": "Le réservoir d’eaux usées est plein.",
+  "steps": [
+   "Videz-le sur une aire de service."
+  ],
+  "workshop": "Contrôle de la sonde si l’affichage reste plein après la vidange.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://moba.i.mercedes-benz.com/baix/vans/pdfs/za_marco_polo_05_21/ZA_MarcoPolo_05-21_fr_FR.pdf#page=77"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Tableau de bord Volkswagen",
+  "models": "Voyants communs aux Volkswagen diesel (page officielle, exemple d’une Golf 8 ; les symboles des Crafter et Transporter peuvent varier un peu)",
+  "kind": "porteur",
+  "code": "Pression d’huile moteur (burette rouge)",
+  "aliases": [
+   "stop huile"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "L’huile n’a pas assez de pression.",
+  "steps": [
+   "Arrêtez-vous et coupez le moteur.",
+   "Contrôlez le niveau d’huile à plat.",
+   "Même avec un bon niveau, ne redémarrez pas : appelez l’assistance."
+  ],
+  "workshop": "Contrôle de la pression d’huile.",
+  "safety": "",
+  "product": "Huile moteur de la norme indiquée dans la notice du véhicule, en bidon d’appoint",
+  "source": "https://www.volkswagen.fr/fr/entretenir-ma-volkswagen/informations-client/voyants-et-temoins-lumineux/voyants-et-temoins-lumineux-vehicules-thermiques/pression-d-huile-moteur.html"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Tableau de bord Volkswagen",
+  "models": "Voyants communs aux Volkswagen diesel (page officielle, exemple d’une Golf 8 ; les symboles des Crafter et Transporter peuvent varier un peu)",
+  "kind": "porteur",
+  "code": "Niveau d’huile moteur (burette jaune)",
+  "aliases": [
+   "huile jaune"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le niveau d’huile est à contrôler ou le capteur est en défaut.",
+  "steps": [
+   "Contrôlez le niveau dès que possible et complétez si besoin.",
+   "Faites contrôler si le voyant reste."
+  ],
+  "workshop": "Contrôle du niveau et du capteur.",
+  "safety": "",
+  "product": "Huile moteur de la norme indiquée dans la notice du véhicule, en bidon d’appoint",
+  "source": "https://www.volkswagen.fr/fr/entretenir-ma-volkswagen/informations-client/voyants-et-temoins-lumineux/voyants-et-temoins-lumineux-vehicules-thermiques/systeme-d-huile-moteur.html"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Tableau de bord Volkswagen",
+  "models": "Voyants communs aux Volkswagen diesel (page officielle, exemple d’une Golf 8 ; les symboles des Crafter et Transporter peuvent varier un peu)",
+  "kind": "porteur",
+  "code": "Liquide de refroidissement",
+  "aliases": [
+   "température"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Niveau trop bas ou moteur trop chaud.",
+  "steps": [
+   "Arrêtez-vous, coupez, laissez refroidir.",
+   "Moteur froid : contrôlez le niveau et complétez."
+  ],
+  "workshop": "Recherche de fuite.",
+  "safety": "Bouchon jamais ouvert à chaud.",
+  "product": "Liquide de refroidissement conforme à la notice du véhicule",
+  "source": "https://www.volkswagen.fr/fr/entretenir-ma-volkswagen/informations-client/voyants-et-temoins-lumineux/voyants-et-temoins-lumineux-vehicules-thermiques/liquide-de-refroidissement-rouge.html"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Tableau de bord Volkswagen",
+  "models": "Voyants communs aux Volkswagen diesel (page officielle, exemple d’une Golf 8 ; les symboles des Crafter et Transporter peuvent varier un peu)",
+  "kind": "porteur",
+  "code": "Appoint d’AdBlue ! Démarrage moteur impossible dans XXX km",
+  "aliases": [
+   "adblue faible",
+   "kein motorstart in"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "Il faut refaire le plein d’AdBlue avant la distance affichée.",
+  "steps": [
+   "Faites l’appoint d’AdBlue à la prochaine occasion.",
+   "Remettez le contact et vérifiez que le message a disparu."
+  ],
+  "workshop": "Atelier si le message reste après le plein.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://www.volkswagen.fr/fr/entretenir-ma-volkswagen/informations-client/voyants-et-temoins-lumineux/voyants-et-temoins-lumineux-vehicules-thermiques/niveau-d-adblue-faible.html"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Tableau de bord Volkswagen",
+  "models": "Voyants communs aux Volkswagen diesel (page officielle, exemple d’une Golf 8 ; les symboles des Crafter et Transporter peuvent varier un peu)",
+  "kind": "porteur",
+  "code": "Démarrage moteur impossible ! (AdBlue)",
+  "aliases": [
+   "adblue vide"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Réservoir d’AdBlue vide : le moteur ne redémarrera plus.",
+  "steps": [
+   "Versez de l’AdBlue tout de suite, avant d’essayer de redémarrer.",
+   "Si le réservoir est plein : panne du système, appelez l’assistance."
+  ],
+  "workshop": "Diagnostic du système AdBlue.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://www.volkswagen.fr/fr/entretenir-ma-volkswagen/informations-client/voyants-et-temoins-lumineux/voyants-et-temoins-lumineux-vehicules-thermiques/niveau-d-adblue-insuffisant.html"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Tableau de bord Volkswagen",
+  "models": "Voyants communs aux Volkswagen diesel (page officielle, exemple d’une Golf 8 ; les symboles des Crafter et Transporter peuvent varier un peu)",
+  "kind": "porteur",
+  "code": "Filtre à particules",
+  "aliases": [
+   "fap",
+   "dpf"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le filtre est chargé de suie et doit se nettoyer.",
+  "steps": [
+   "Faites un trajet régulier sur route, comme l’explique la notice de votre modèle, jusqu’à l’extinction.",
+   "S’il reste allumé, allez à l’atelier."
+  ],
+  "workshop": "Nettoyage forcé du filtre.",
+  "safety": "",
+  "product": "Additif de nettoyage pour filtre à particules diesel, si vous faites surtout de petits trajets",
+  "source": "https://www.volkswagen.fr/fr/entretenir-ma-volkswagen/informations-client/voyants-et-temoins-lumineux/voyants-et-temoins-lumineux-vehicules-thermiques/filtre-a-particules.html"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Tableau de bord Volkswagen",
+  "models": "Voyants communs aux Volkswagen diesel (page officielle, exemple d’une Golf 8 ; les symboles des Crafter et Transporter peuvent varier un peu)",
+  "kind": "porteur",
+  "code": "Contrôle moteur / dépollution",
+  "aliases": [
+   "voyant moteur",
+   "epc"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Fixe : une pièce de l’antipollution est en défaut. Clignotant : ratés de combustion qui abîment le catalyseur.",
+  "steps": [
+   "Clignotant : levez le pied.",
+   "Faites lire le défaut dès que possible."
+  ],
+  "workshop": "Lecture du code défaut.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.volkswagen.fr/fr/entretenir-ma-volkswagen/informations-client/voyants-et-temoins-lumineux/voyants-et-temoins-lumineux-vehicules-thermiques/systeme-d-echappement.html"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Tableau de bord Volkswagen",
+  "models": "Voyants communs aux Volkswagen diesel (page officielle, exemple d’une Golf 8 ; les symboles des Crafter et Transporter peuvent varier un peu)",
+  "kind": "porteur",
+  "code": "Usure des plaquettes de frein",
+  "aliases": [
+   "plaquettes"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Les plaquettes avant sont usées.",
+  "steps": [
+   "Prenez rendez-vous rapidement et freinez en douceur d’ici là."
+  ],
+  "workshop": "Remplacement des plaquettes.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.volkswagen.fr/fr/entretenir-ma-volkswagen/informations-client/voyants-et-temoins-lumineux/voyants-et-temoins-lumineux-vehicules-thermiques/indicateur-d-usure-des-plaquettes-de-frein.html"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Tableau de bord Volkswagen",
+  "models": "Voyants communs aux Volkswagen diesel (page officielle, exemple d’une Golf 8 ; les symboles des Crafter et Transporter peuvent varier un peu)",
+  "kind": "porteur",
+  "code": "Frein de stationnement électronique",
+  "aliases": [
+   "frein à main électrique"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Allumé : le frein est serré. Clignotant : il ne se serre ou ne se desserre pas bien.",
+  "steps": [
+   "Appuyez sur la pédale de frein et desserrez.",
+   "S’il clignote, calez les roues à l’arrêt et faites contrôler."
+  ],
+  "workshop": "Contrôle du frein électrique.",
+  "safety": "",
+  "product": "Cales de roue pour camping-car",
+  "source": "https://www.volkswagen.fr/fr/entretenir-ma-volkswagen/informations-client/voyants-et-temoins-lumineux/voyants-et-temoins-lumineux-vehicules-thermiques/frein-de-stationnement-electronique.html"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Tableau de bord Volkswagen",
+  "models": "Voyants communs aux Volkswagen diesel (page officielle, exemple d’une Golf 8 ; les symboles des Crafter et Transporter peuvent varier un peu)",
+  "kind": "porteur",
+  "code": "Témoin d’alerte central",
+  "aliases": [
+   "triangle"
+  ],
+  "couleur": "orange ou rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Un message est affiché à l’écran : il donne la vraie cause.",
+  "steps": [
+   "Lisez le message.",
+   "Jaune : à traiter dès que possible. Rouge : arrêtez-vous."
+  ],
+  "workshop": "Selon le message.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.volkswagen.fr/fr/entretenir-ma-volkswagen/informations-client/voyants-et-temoins-lumineux/voyants-et-temoins-lumineux-vehicules-thermiques/temoin-d-alerte-central.html"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California (toit, chauffage, glacière)",
+  "models": "California T5 / T6 / T6.1 (liste relevée par un club de propriétaires, non officielle)",
+  "kind": "porteur",
+  "code": "1010",
+  "aliases": [],
+  "couleur": "",
+  "rouler": "non tant que le toit n’est pas fermé et verrouillé",
+  "meaning": "Court-circuit à la masse sur la commande du toit relevable.",
+  "steps": [
+   "Ne forcez pas sur le toit.",
+   "Effacez l’erreur par le menu caché du panneau, puis réessayez une fois."
+  ],
+  "workshop": "Contrôle du câblage et de la pompe du toit.",
+  "safety": "Ne roulez jamais toit ouvert ou mal verrouillé.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://vwcaliforniaclub.com/goto/post?id=444231"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California (toit, chauffage, glacière)",
+  "models": "California T5 / T6 / T6.1 (liste relevée par un club de propriétaires, non officielle)",
+  "kind": "porteur",
+  "code": "1001",
+  "aliases": [],
+  "couleur": "",
+  "rouler": "non tant que le toit n’est pas fermé et verrouillé",
+  "meaning": "Fusible ou court-circuit au plus sur la commande du toit relevable.",
+  "steps": [
+   "Contrôlez les fusibles du toit avec la notice.",
+   "Effacez l’erreur, puis réessayez une fois."
+  ],
+  "workshop": "Contrôle électrique du toit.",
+  "safety": "Ne roulez jamais toit ouvert ou mal verrouillé.",
+  "product": "Coffret de fusibles de rechange",
+  "source": "https://vwcaliforniaclub.com/goto/post?id=444231"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California (toit, chauffage, glacière)",
+  "models": "California T5 / T6 / T6.1 (liste relevée par un club de propriétaires, non officielle)",
+  "kind": "porteur",
+  "code": "1100",
+  "aliases": [],
+  "couleur": "",
+  "rouler": "non tant que le toit n’est pas fermé et verrouillé",
+  "meaning": "Court-circuit sur la sortie « ouvrir » du toit relevable.",
+  "steps": [
+   "N’insistez pas sur le bouton.",
+   "Fermez le toit à la main selon la notice avant de rouler."
+  ],
+  "workshop": "Contrôle électrique du toit.",
+  "safety": "Ne roulez jamais toit ouvert ou mal verrouillé.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://vwcaliforniaclub.com/goto/post?id=444231"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California (toit, chauffage, glacière)",
+  "models": "California T5 / T6 / T6.1 (liste relevée par un club de propriétaires, non officielle)",
+  "kind": "porteur",
+  "code": "1101",
+  "aliases": [],
+  "couleur": "",
+  "rouler": "non tant que le toit n’est pas fermé et verrouillé",
+  "meaning": "Fusible de la fonction « fermer » du toit relevable.",
+  "steps": [
+   "Contrôlez les fusibles du toit avec la notice.",
+   "Fermez le toit à la main selon la notice avant de rouler."
+  ],
+  "workshop": "Contrôle électrique du toit.",
+  "safety": "Ne roulez jamais toit ouvert ou mal verrouillé.",
+  "product": "Coffret de fusibles de rechange",
+  "source": "https://vwcaliforniaclub.com/goto/post?id=444231"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California (toit, chauffage, glacière)",
+  "models": "California T5 / T6 / T6.1 (liste relevée par un club de propriétaires, non officielle)",
+  "kind": "porteur",
+  "code": "2101",
+  "aliases": [],
+  "couleur": "",
+  "rouler": "",
+  "meaning": "Fusible de la commande du chauffage stationnaire.",
+  "steps": [
+   "Contrôlez le fusible du chauffage avec la notice."
+  ],
+  "workshop": "Contrôle du chauffage.",
+  "safety": "",
+  "product": "Coffret de fusibles de rechange",
+  "source": "https://vwcaliforniaclub.com/goto/post?id=444231"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California (toit, chauffage, glacière)",
+  "models": "California T5 / T6 / T6.1 (liste relevée par un club de propriétaires, non officielle)",
+  "kind": "porteur",
+  "code": "3101",
+  "aliases": [],
+  "couleur": "",
+  "rouler": "",
+  "meaning": "Coupure ou fusible sur la sortie de la glacière.",
+  "steps": [
+   "Contrôlez le fusible de la glacière.",
+   "Vérifiez la charge de la batterie de cellule."
+  ],
+  "workshop": "Contrôle de la glacière.",
+  "safety": "",
+  "product": "Coffret de fusibles de rechange",
+  "source": "https://vwcaliforniaclub.com/goto/post?id=444231"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Panneau de commande California (toit, chauffage, glacière)",
+  "models": "California T5 / T6 / T6.1 (liste relevée par un club de propriétaires, non officielle)",
+  "kind": "porteur",
+  "code": "3011",
+  "aliases": [],
+  "couleur": "",
+  "rouler": "",
+  "meaning": "Sonde de température de la glacière coupée ou en défaut.",
+  "steps": [
+   "Coupez puis remettez la glacière.",
+   "Surveillez la température avec un thermomètre de frigo."
+  ],
+  "workshop": "Remplacement de la sonde.",
+  "safety": "",
+  "product": "Thermomètre de réfrigérateur",
+  "source": "https://vwcaliforniaclub.com/goto/post?id=444231"
+ },
+ {
+  "brand": "Volkswagen",
+  "appliance": "Toit relevable électrique California",
+  "models": "California T6.1",
+  "kind": "porteur",
+  "code": "Erreur toit relevable, veuillez consulter un atelier (Error pop-up roof)",
+  "aliases": [
+   "pop-up roof",
+   "toit california bloqué",
+   "toit ne se ferme pas"
+  ],
+  "couleur": "rouge",
+  "rouler": "non tant que le toit n’est pas fermé et verrouillé",
+  "meaning": "Le panneau ne sait plus dans quelle position est le toit : le bouton ne répond plus, ou une alarme sonne en roulant alors que le toit est fermé.",
+  "steps": [
+   "Arrêtez-vous et vérifiez de l’extérieur que le toit est bien fermé des deux côtés.",
+   "Remettez le contact et essayez de monter un peu le toit, puis de le refermer.",
+   "Des propriétaires ont débloqué le panneau en retirant puis en remettant les fusibles de l’unité camping (repérez-les avec la notice).",
+   "Si l’erreur revient, ne refaites pas l’essai en boucle : atelier."
+  ],
+  "workshop": "Capteurs de position du toit, pompe hydraulique, mise à jour du logiciel.",
+  "safety": "Ne roulez jamais toit ouvert ou mal verrouillé.",
+  "product": "Aucun produit nécessaire",
+  "source": "https://mail.vwcaliforniaclub.com/goto/post?id=466673"
+ },
+ {
+  "brand": "Peugeot",
+  "appliance": "Tableau de bord Peugeot Expert / Traveller",
+  "models": "Expert, Traveller (notice 2025) — base de nombreux vans aménagés",
+  "kind": "porteur",
+  "code": "STOP (défaut majeur)",
+  "aliases": [
+   "stop"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Panne grave du moteur, des freins, de la direction, de la boîte ou de l’électricité.",
+  "steps": [
+   "Arrêtez-vous dès que c’est sûr, coupez le contact.",
+   "Lisez le message affiché avec lui.",
+   "Appelez l’assistance."
+  ],
+  "workshop": "Dépannage ou remorquage.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.autojm.fr/pdf/notices/PEUGEOT/expert-traveller-2025.pdf#page=82"
+ },
+ {
+  "brand": "Peugeot",
+  "appliance": "Tableau de bord Peugeot Expert / Traveller",
+  "models": "Expert, Traveller (notice 2025) — base de nombreux vans aménagés",
+  "kind": "porteur",
+  "code": "Température du liquide de refroidissement",
+  "aliases": [
+   "surchauffe"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Le moteur est trop chaud.",
+  "steps": [
+   "Arrêtez-vous et coupez.",
+   "Laissez refroidir avant de compléter le niveau."
+  ],
+  "workshop": "Recherche de fuite ou de panne de ventilateur.",
+  "safety": "Bouchon jamais ouvert à chaud.",
+  "product": "Liquide de refroidissement conforme à la notice du véhicule",
+  "source": "https://www.autojm.fr/pdf/notices/PEUGEOT/expert-traveller-2025.pdf#page=83"
+ },
+ {
+  "brand": "Peugeot",
+  "appliance": "Tableau de bord Peugeot Expert / Traveller",
+  "models": "Expert, Traveller (notice 2025) — base de nombreux vans aménagés",
+  "kind": "porteur",
+  "code": "Pression d’huile moteur",
+  "aliases": [
+   "huile"
+  ],
+  "couleur": "rouge",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Le graissage du moteur ne se fait plus.",
+  "steps": [
+   "Arrêtez-vous, coupez, contrôlez le niveau.",
+   "Ne redémarrez pas si le niveau est bon : appelez l’assistance."
+  ],
+  "workshop": "Contrôle de la pression d’huile.",
+  "safety": "",
+  "product": "Huile moteur de la norme indiquée dans la notice du véhicule, en bidon d’appoint",
+  "source": "https://www.autojm.fr/pdf/notices/PEUGEOT/expert-traveller-2025.pdf#page=83"
+ },
+ {
+  "brand": "Peugeot",
+  "appliance": "Tableau de bord Peugeot Expert / Traveller",
+  "models": "Expert, Traveller (notice 2025) — base de nombreux vans aménagés",
+  "kind": "porteur",
+  "code": "Charge de batterie",
+  "aliases": [
+   "batterie"
+  ],
+  "couleur": "rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le circuit de charge est en défaut : cosses sales, courroie détendue ou coupée.",
+  "steps": [
+   "Coupez, regardez les cosses de la batterie et la courroie.",
+   "Allez directement à l’atelier si la courroie est en place."
+  ],
+  "workshop": "Alternateur, courroie.",
+  "safety": "",
+  "product": "Démarreur portable 12 V (booster de démarrage)",
+  "source": "https://www.autojm.fr/pdf/notices/PEUGEOT/expert-traveller-2025.pdf#page=82"
+ },
+ {
+  "brand": "Peugeot",
+  "appliance": "Tableau de bord Peugeot Expert / Traveller",
+  "models": "Expert, Traveller (notice 2025) — base de nombreux vans aménagés",
+  "kind": "porteur",
+  "code": "Direction assistée électrique",
+  "aliases": [
+   "volant dur"
+  ],
+  "couleur": "orange ou rouge",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Panne de l’assistance de direction.",
+  "steps": [
+   "Roulez prudemment, à vitesse modérée, jusqu’à l’atelier."
+  ],
+  "workshop": "Diagnostic de la direction.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.autojm.fr/pdf/notices/PEUGEOT/expert-traveller-2025.pdf#page=83"
+ },
+ {
+  "brand": "Peugeot",
+  "appliance": "Tableau de bord Peugeot Expert / Traveller",
+  "models": "Expert, Traveller (notice 2025) — base de nombreux vans aménagés",
+  "kind": "porteur",
+  "code": "Autonomie AdBlue 2 400 à 800 km",
+  "aliases": [
+   "adblue"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "Le niveau d’AdBlue baisse : témoin allumé une trentaine de secondes à chaque démarrage.",
+  "steps": [
+   "Faites l’appoint quand vous pouvez."
+  ],
+  "workshop": "Aucun, si le message disparaît après l’appoint.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://www.autojm.fr/pdf/notices/PEUGEOT/expert-traveller-2025.pdf#page=86"
+ },
+ {
+  "brand": "Peugeot",
+  "appliance": "Tableau de bord Peugeot Expert / Traveller",
+  "models": "Expert, Traveller (notice 2025) — base de nombreux vans aménagés",
+  "kind": "porteur",
+  "code": "Autonomie AdBlue 800 à 100 km",
+  "aliases": [
+   "adblue"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "Témoin AdBlue fixe : l’appoint devient pressé.",
+  "steps": [
+   "Faites rapidement l’appoint."
+  ],
+  "workshop": "Atelier si le message reste après l’appoint.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://www.autojm.fr/pdf/notices/PEUGEOT/expert-traveller-2025.pdf#page=86"
+ },
+ {
+  "brand": "Peugeot",
+  "appliance": "Tableau de bord Peugeot Expert / Traveller",
+  "models": "Expert, Traveller (notice 2025) — base de nombreux vans aménagés",
+  "kind": "porteur",
+  "code": "Autonomie AdBlue inférieure à 100 km",
+  "aliases": [
+   "adblue vide",
+   "démarrage interdit"
+  ],
+  "couleur": "orange clignotant",
+  "rouler": "oui",
+  "meaning": "Témoin AdBlue clignotant : à zéro, le moteur ne redémarrera plus.",
+  "steps": [
+   "Faites l’appoint tout de suite.",
+   "Réservoir déjà vide : versez au moins 10 litres d’AdBlue pour débloquer le démarrage."
+  ],
+  "workshop": "Atelier si le moteur ne redémarre pas après 10 litres.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://www.autojm.fr/pdf/notices/PEUGEOT/expert-traveller-2025.pdf#page=86"
+ },
+ {
+  "brand": "Peugeot",
+  "appliance": "Tableau de bord Peugeot Expert / Traveller",
+  "models": "Expert, Traveller (notice 2025) — base de nombreux vans aménagés",
+  "kind": "porteur",
+  "code": "Défaut antipollution : démarrage impossible dans 1 100 km",
+  "aliases": [
+   "démarrage impossible dans 1100 km",
+   "uréa",
+   "urea",
+   "défaut antipollution"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "L’antipollution SCR est en panne (témoins AdBlue, Service et moteur ensemble).",
+  "steps": [
+   "Remettre de l’AdBlue ne suffit pas.",
+   "Prenez rendez-vous tout de suite : il reste au plus 1 100 km avant le blocage."
+  ],
+  "workshop": "Diagnostic du système SCR et du réservoir d’AdBlue.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.autojm.fr/pdf/notices/PEUGEOT/expert-traveller-2025.pdf#page=86"
+ },
+ {
+  "brand": "Peugeot",
+  "appliance": "Tableau de bord Peugeot Expert / Traveller",
+  "models": "Expert, Traveller (notice 2025) — base de nombreux vans aménagés",
+  "kind": "porteur",
+  "code": "Filtre à particules : risque de colmatage",
+  "aliases": [
+   "fap"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le filtre commence à se boucher.",
+  "steps": [
+   "Roulez à 60 km/h au moins, moteur au-dessus de 2 500 tr/min, jusqu’à l’extinction du témoin."
+  ],
+  "workshop": "Nettoyage forcé, ou plein d’additif du filtre si le message parle d’additif.",
+  "safety": "",
+  "product": "Additif de nettoyage pour filtre à particules diesel, si vous faites surtout de petits trajets",
+  "source": "https://www.autojm.fr/pdf/notices/PEUGEOT/expert-traveller-2025.pdf#page=88"
+ },
+ {
+  "brand": "Peugeot",
+  "appliance": "Tableau de bord Peugeot Expert / Traveller",
+  "models": "Expert, Traveller (notice 2025) — base de nombreux vans aménagés",
+  "kind": "porteur",
+  "code": "Présence d’eau dans le filtre à carburant",
+  "aliases": [
+   "eau gazole"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Il y a de l’eau dans le filtre à gazole : risque d’abîmer l’injection.",
+  "steps": [
+   "Allez à l’atelier sans attendre."
+  ],
+  "workshop": "Purge du filtre.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.autojm.fr/pdf/notices/PEUGEOT/expert-traveller-2025.pdf#page=88"
+ },
+ {
+  "brand": "Peugeot",
+  "appliance": "Tableau de bord Peugeot Expert / Traveller",
+  "models": "Expert, Traveller (notice 2025) — base de nombreux vans aménagés",
+  "kind": "porteur",
+  "code": "Sous-gonflage (TPMS)",
+  "aliases": [
+   "pneu"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Un pneu manque de pression. Clignotant puis fixe avec Service : la surveillance est en panne.",
+  "steps": [
+   "Contrôlez et gonflez les pneus au plus vite.",
+   "Réinitialisez le système après le gonflage."
+  ],
+  "workshop": "Réparation du pneu ou diagnostic.",
+  "safety": "",
+  "product": "Compresseur 12 V avec manomètre, pour pneus de camping-car",
+  "source": "https://www.autojm.fr/pdf/notices/PEUGEOT/expert-traveller-2025.pdf#page=87"
+ },
+ {
+  "brand": "Peugeot",
+  "appliance": "Tableau de bord Peugeot Expert / Traveller",
+  "models": "Expert, Traveller (notice 2025) — base de nombreux vans aménagés",
+  "kind": "porteur",
+  "code": "Voyant moteur (MIL)",
+  "aliases": [
+   "check engine"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Clignotant : le catalyseur risque d’être détruit. Fixe : défaut de l’antipollution ou du moteur.",
+  "steps": [
+   "Clignotant : levez le pied et rejoignez l’atelier au plus près.",
+   "Fixe : faites lire le défaut."
+  ],
+  "workshop": "Lecture du code défaut.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://www.autojm.fr/pdf/notices/PEUGEOT/expert-traveller-2025.pdf#page=87"
+ },
+ {
+  "brand": "Peugeot",
+  "appliance": "Tableau de bord Peugeot Expert / Traveller",
+  "models": "Expert, Traveller (notice 2025) — base de nombreux vans aménagés",
+  "kind": "porteur",
+  "code": "Capteur d’aide à la conduite occulté",
+  "aliases": [
+   "nettoyer le capteur"
+  ],
+  "couleur": "orange",
+  "rouler": "oui",
+  "meaning": "La caméra ou le radar est sale : givre, boue, moustiques.",
+  "steps": [
+   "Arrêtez-vous et nettoyez la caméra du pare-brise ou le capteur avant."
+  ],
+  "workshop": "Réglage de la caméra si le message revient capteur propre.",
+  "safety": "",
+  "product": "Nettoyant pour pare-brise",
+  "source": "https://www.autojm.fr/pdf/notices/PEUGEOT/expert-traveller-2025.pdf#page=83"
+ },
+ {
+  "brand": "Peugeot",
+  "appliance": "Tableau de bord Peugeot Expert / Traveller",
+  "models": "Expert, Traveller (notice 2025) — base de nombreux vans aménagés",
+  "kind": "porteur",
+  "code": "Défaut frein de stationnement",
+  "aliases": [
+   "frein électrique"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le frein de stationnement électrique ne se serre plus tout seul.",
+  "steps": [
+   "À l’arrêt, tirez la commande et maintenez-la 7 à 15 secondes, jusqu’au voyant.",
+   "Si cela ne marche pas : garez-vous à plat, engagez un rapport et calez les roues."
+  ],
+  "workshop": "Réparation du frein électrique.",
+  "safety": "Ne descendez jamais du véhicule sans l’avoir immobilisé.",
+  "product": "Cales de roue pour camping-car",
+  "source": "https://www.autojm.fr/pdf/notices/PEUGEOT/expert-traveller-2025.pdf#page=85"
+ },
+ {
+  "brand": "Iveco",
+  "appliance": "Tableau de bord Iveco Daily",
+  "models": "Daily 4x4 (notice constructeur en anglais) ; même famille que le Daily des gros camping-cars",
+  "kind": "porteur",
+  "code": "Voyant EDC fixe (injection)",
+  "aliases": [
+   "edc",
+   "voyant moteur iveco"
+  ],
+  "couleur": "orange",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Défaut sérieux de l’injection : le moteur marche moins bien.",
+  "steps": [
+   "Roulez prudemment jusqu’à l’atelier le plus proche."
+  ],
+  "workshop": "Lecture du défaut d’injection.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://up.picr.de/43646940jx.pdf#page=163"
+ },
+ {
+  "brand": "Iveco",
+  "appliance": "Tableau de bord Iveco Daily",
+  "models": "Daily 4x4 (notice constructeur en anglais) ; même famille que le Daily des gros camping-cars",
+  "kind": "porteur",
+  "code": "Voyant EDC clignotant",
+  "aliases": [
+   "edc clignote"
+  ],
+  "couleur": "orange clignotant",
+  "rouler": "non : arrêtez-vous",
+  "meaning": "Défaut très grave : des sécurités peuvent être perdues et le moteur peut s’arrêter.",
+  "steps": [
+   "Garez-vous au bord de la route.",
+   "Appelez l’assistance."
+  ],
+  "workshop": "Remorquage et diagnostic.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://up.picr.de/43646940jx.pdf#page=163"
+ },
+ {
+  "brand": "Iveco",
+  "appliance": "Tableau de bord Iveco Daily",
+  "models": "Daily 4x4 (notice constructeur en anglais) ; même famille que le Daily des gros camping-cars",
+  "kind": "porteur",
+  "code": "Voyant antidémarrage",
+  "aliases": [
+   "immobilizer",
+   "clé"
+  ],
+  "couleur": "orange",
+  "rouler": "",
+  "meaning": "La clé n’est pas reconnue, ou la batterie est très faible.",
+  "steps": [
+   "Coupez le contact, attendez plus de 30 secondes, remettez-le.",
+   "Essayez l’autre clé.",
+   "Contrôlez la charge de la batterie du véhicule."
+  ],
+  "workshop": "Contrôle de la clé et de l’antidémarrage.",
+  "safety": "",
+  "product": "Démarreur portable 12 V (booster de démarrage)",
+  "source": "https://up.picr.de/43646940jx.pdf#page=157"
+ },
+ {
+  "brand": "Iveco",
+  "appliance": "Tableau de bord Iveco Daily",
+  "models": "Daily 4x4 (notice constructeur en anglais) ; même famille que le Daily des gros camping-cars",
+  "kind": "porteur",
+  "code": "Clé plate / SERVICE",
+  "aliases": [
+   "spanner",
+   "révision"
+  ],
+  "couleur": "",
+  "rouler": "oui",
+  "meaning": "L’entretien approche : distance, jours ou heures de moteur restants. Des tirets : l’échéance est passée.",
+  "steps": [
+   "Prenez rendez-vous pour l’entretien."
+  ],
+  "workshop": "Révision.",
+  "safety": "",
+  "product": "Aucun produit nécessaire",
+  "source": "https://up.picr.de/43646940jx.pdf#page=21"
+ },
+ {
+  "brand": "Fiat",
+  "appliance": "Tableau de bord Fiat Ducato",
+  "models": "Ducato X250, X290 et suivants (retours de propriétaires de camping-cars)",
+  "kind": "porteur",
+  "code": "Kilométrage qui clignote",
+  "aliases": [
+   "odomètre clignote",
+   "compteur kilométrique clignote",
+   "proxi",
+   "km qui clignote",
+   "odometer flashing"
+  ],
+  "couleur": "",
+  "rouler": "oui",
+  "meaning": "Un des boîtiers électroniques du véhicule n’est plus reconnu. Cela arrive souvent après un changement d’autoradio, la pose d’une alarme ou une batterie moteur faible. Le véhicule roule normalement.",
+  "steps": [
+   "Coupez le contact, attendez, redémarrez : parfois le clignotement disparaît.",
+   "Rechargez bien la batterie du moteur, surtout après l’hivernage.",
+   "Souvenez-vous de ce qui a été changé : autoradio, GPS d’origine, alarme, attelage.",
+   "Regardez si un autre voyant (airbag, ceinture) est allumé : c’est lui qu’il faut d’abord régler."
+  ],
+  "workshop": "Lecture des défauts, puis « alignement proxi » : le garage remet à jour la liste des boîtiers du véhicule (par exemple en déclarant qu’il n’y a plus d’autoradio d’origine).",
+  "safety": "",
+  "product": "Chargeur de maintien pour la batterie du moteur",
+  "source": "https://www.motorhomefun.co.uk/forum/threads/new-ducato-odometer-flashing-constantly.197529/"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P0401",
+  "aliases": [
+   "vanne egr",
+   "egr"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Les gaz d’échappement renvoyés dans le moteur (circuit EGR) sont en quantité insuffisante. Souvent de la suie, mais pas toujours la vanne elle-même.",
+  "steps": [
+   "Vous pouvez rouler prudemment, sans forcer.",
+   "Notez les autres codes présents.",
+   "Demandez au garage de contrôler les conduits et les capteurs avant de remplacer la vanne."
+  ],
+  "workshop": "Contrôle de la vanne EGR, des conduits, du capteur et du filtre à particules ; nettoyage ou remplacement.",
+  "safety": "",
+  "product": "Lecteur de codes défaut OBD (prise diagnostic) compatible avec votre véhicule",
+  "source": "https://carverif.fr/pages/code-defaut/p-0401"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P0403",
+  "aliases": [
+   "egr"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "La commande électrique de la vanne EGR est en défaut.",
+  "steps": [
+   "Roulez sans forcer jusqu’au garage."
+  ],
+  "workshop": "Contrôle de la commande, des fils et de la vanne.",
+  "safety": "",
+  "product": "Lecteur de codes défaut OBD (prise diagnostic) compatible avec votre véhicule",
+  "source": "https://carverif.fr/pages/code-defaut/p-0403"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P0299",
+  "aliases": [
+   "turbo",
+   "manque de puissance",
+   "mode dégradé"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "sur courte distance, jusqu'au garage",
+  "meaning": "Le turbo ne donne pas assez de pression : manque de puissance dans les côtes, mode dégradé.",
+  "steps": [
+   "Levez le pied et évitez les longues montées.",
+   "Moteur froid et arrêté, regardez si une grosse durite d’air du turbo est débranchée ou fendue (souvent : sifflement, trace d’huile).",
+   "N’acceptez pas un turbo neuf sans recherche de fuite d’air."
+  ],
+  "workshop": "Contrôle des durites, de l’échangeur, de la commande du turbo et du capteur de pression.",
+  "safety": "",
+  "product": "Lecteur de codes défaut OBD (prise diagnostic) compatible avec votre véhicule",
+  "source": "https://carverif.fr/pages/code-defaut/p-0299"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P0234",
+  "aliases": [
+   "surpression turbo"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le turbo donne trop de pression : le moteur se met en sécurité.",
+  "steps": [
+   "Roulez doucement, sans accélérations fortes."
+  ],
+  "workshop": "Contrôle de la commande du turbo, des tuyaux de dépression et du capteur.",
+  "safety": "",
+  "product": "Lecteur de codes défaut OBD (prise diagnostic) compatible avec votre véhicule",
+  "source": "https://carverif.fr/pages/code-defaut/p-0234"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P2002",
+  "aliases": [
+   "fap",
+   "dpf"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "sur courte distance, jusqu'au garage",
+  "meaning": "Le filtre à particules ne retient plus assez la suie, d’après les capteurs. Cela ne veut pas dire qu’il faut le changer.",
+  "steps": [
+   "Si le voyant du filtre clignote, si le moteur est bridé ou si vous sentez le brûlé : arrêtez de rouler.",
+   "Sinon, courte distance jusqu’au garage.",
+   "Pensez aux petits trajets : ils interrompent les nettoyages du filtre."
+  ],
+  "workshop": "Contrôle du capteur de pression, de ses petites durites et des fuites d’échappement avant de toucher au filtre.",
+  "safety": "",
+  "product": "Additif de nettoyage pour filtre à particules diesel",
+  "source": "https://carverif.fr/pages/code-defaut/p-2002"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P2463",
+  "aliases": [
+   "fap bouché",
+   "suie"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "sur courte distance, jusqu'au garage",
+  "meaning": "Le filtre à particules est trop chargé en suie.",
+  "steps": [
+   "Faites un trajet régulier sur route si le véhicule le permet et si aucun autre voyant ne s’allume.",
+   "Ne coupez pas le moteur pendant le nettoyage.",
+   "Si le voyant reste, n’attendez pas : garage."
+  ],
+  "workshop": "Nettoyage forcé du filtre et recherche de la cause (capteurs, trajets courts).",
+  "safety": "",
+  "product": "Additif de nettoyage pour filtre à particules diesel",
+  "source": "https://carverif.fr/pages/code-defaut/p-2463"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P2459",
+  "aliases": [
+   "régénération"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le filtre à particules se nettoie trop souvent ou pas assez.",
+  "steps": [
+   "Faites régulièrement de vrais trajets sur route.",
+   "Faites contrôler avant le contrôle technique : ce code peut le faire échouer."
+  ],
+  "workshop": "Contrôle du capteur de pression différentielle et des nettoyages.",
+  "safety": "",
+  "product": "Additif de nettoyage pour filtre à particules diesel",
+  "source": "https://carverif.fr/pages/code-defaut/p-2459"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P2453",
+  "aliases": [
+   "capteur pression différentielle"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "La mesure de pression du filtre à particules est incohérente.",
+  "steps": [
+   "Roulez prudemment jusqu’au garage."
+  ],
+  "workshop": "Capteur de pression, ses durites, ou filtre chargé.",
+  "safety": "",
+  "product": "Lecteur de codes défaut OBD (prise diagnostic) compatible avec votre véhicule",
+  "source": "https://carverif.fr/pages/code-defaut/p-2453"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P0471",
+  "aliases": [
+   "pression échappement"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "La mesure de pression d’échappement est incohérente.",
+  "steps": [
+   "Roulez prudemment, faites contrôler."
+  ],
+  "workshop": "Capteur, petites durites bouchées par la suie, ou échappement trop chargé.",
+  "safety": "",
+  "product": "Lecteur de codes défaut OBD (prise diagnostic) compatible avec votre véhicule",
+  "source": "https://carverif.fr/pages/code-defaut/p-0471"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P0087",
+  "aliases": [
+   "pression rail",
+   "filtre gazole"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "La pression du gazole dans la rampe d’injection est trop basse : perte de puissance, ratés, calage possible.",
+  "steps": [
+   "Vérifiez depuis quand le filtre à gazole n’a pas été changé.",
+   "Souvenez-vous de votre dernier plein (carburant douteux, eau).",
+   "Roulez doucement ; si le moteur cale, arrêtez-vous."
+  ],
+  "workshop": "Filtre à gazole, pompe, régulateur et injecteurs.",
+  "safety": "",
+  "product": "Lecteur de codes défaut OBD (prise diagnostic) compatible avec votre véhicule",
+  "source": "https://carverif.fr/pages/code-defaut/p-0087"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P0101",
+  "aliases": [
+   "débitmètre",
+   "filtre à air"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "La mesure d’air du moteur (débitmètre) est incohérente.",
+  "steps": [
+   "Contrôlez que le filtre à air est propre et bien posé.",
+   "Regardez si une durite d’air est débranchée."
+  ],
+  "workshop": "Contrôle du débitmètre, des durites et du connecteur.",
+  "safety": "",
+  "product": "Lecteur de codes défaut OBD (prise diagnostic) compatible avec votre véhicule",
+  "source": "https://carverif.fr/pages/code-defaut/p-0101"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P0128",
+  "aliases": [
+   "thermostat",
+   "moteur froid"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le moteur ne chauffe pas assez vite : le thermostat reste souvent ouvert.",
+  "steps": [
+   "Moteur froid, contrôlez le niveau de liquide de refroidissement.",
+   "Regardez si le chauffage de cabine est tiède seulement."
+  ],
+  "workshop": "Remplacement du thermostat ou contrôle de la sonde.",
+  "safety": "",
+  "product": "Liquide de refroidissement conforme à la notice du véhicule",
+  "source": "https://carverif.fr/pages/code-defaut/p-0128"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P0380",
+  "aliases": [
+   "bougies de préchauffage"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le préchauffage du moteur diesel est en défaut : démarrage difficile par temps froid.",
+  "steps": [
+   "Attendez l’extinction du voyant de préchauffage avant de démarrer.",
+   "Si le moteur ne part pas à froid, n’insistez pas au démarreur."
+  ],
+  "workshop": "Bougies, boîtier de préchauffage, fusible et câbles.",
+  "safety": "",
+  "product": "Démarreur portable 12 V (booster de démarrage)",
+  "source": "https://carverif.fr/pages/code-defaut/p-0380"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P0670",
+  "aliases": [
+   "boîtier de préchauffage"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "oui",
+  "meaning": "Le boîtier qui commande les bougies de préchauffage est en défaut.",
+  "steps": [
+   "Faites tester la batterie du moteur : faible, elle perturbe le préchauffage."
+  ],
+  "workshop": "Contrôle du boîtier, des bougies et des câbles.",
+  "safety": "",
+  "product": "Démarreur portable 12 V (booster de démarrage)",
+  "source": "https://carverif.fr/pages/code-defaut/p-0670"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P0335",
+  "aliases": [
+   "capteur pmh",
+   "capteur vilebrequin"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le capteur qui suit la rotation du moteur (vilebrequin) donne un mauvais signal : calage ou démarrage impossible.",
+  "steps": [
+   "Limitez les trajets : le moteur peut s’arrêter en roulant.",
+   "Faites contrôler vite."
+  ],
+  "workshop": "Contrôle du capteur, du câble et du connecteur.",
+  "safety": "",
+  "product": "Lecteur de codes défaut OBD (prise diagnostic) compatible avec votre véhicule",
+  "source": "https://carverif.fr/pages/code-defaut/p-0335"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P0340",
+  "aliases": [
+   "arbre à cames"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le capteur d’arbre à cames donne un mauvais signal.",
+  "steps": [
+   "Faites contrôler rapidement, surtout si le moteur démarre mal ou fait un bruit nouveau."
+  ],
+  "workshop": "Capteur, câble, ou calage de la distribution.",
+  "safety": "",
+  "product": "Lecteur de codes défaut OBD (prise diagnostic) compatible avec votre véhicule",
+  "source": "https://carverif.fr/pages/code-defaut/p-0340"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P0500",
+  "aliases": [
+   "compteur vitesse"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le calculateur ne reçoit plus la vitesse du véhicule : compteur, régulateur ou boîte perturbés.",
+  "steps": [
+   "Surveillez votre vitesse avec un GPS en attendant.",
+   "Regardez si le voyant ABS est aussi allumé."
+  ],
+  "workshop": "Capteur de vitesse ou de roue, réseau électronique.",
+  "safety": "",
+  "product": "Lecteur de codes défaut OBD (prise diagnostic) compatible avec votre véhicule",
+  "source": "https://carverif.fr/pages/code-defaut/p-0500"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P0562",
+  "aliases": [
+   "tension basse",
+   "batterie"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "oui",
+  "meaning": "La tension électrique du véhicule est trop basse.",
+  "steps": [
+   "Contrôlez les cosses de la batterie du moteur.",
+   "Mesurez la batterie moteur arrêté, puis moteur tournant.",
+   "Cherchez un accessoire ajouté qui consomme à l’arrêt."
+  ],
+  "workshop": "Test de la batterie, de l’alternateur et des masses.",
+  "safety": "",
+  "product": "Chargeur de maintien pour la batterie du moteur",
+  "source": "https://carverif.fr/pages/code-defaut/p-0562"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P0420",
+  "aliases": [
+   "catalyseur"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "Le catalyseur semble moins efficace. Cela peut venir d’une fuite d’échappement ou d’une sonde.",
+  "steps": [
+   "Voyant fixe : roulez prudemment jusqu’au garage.",
+   "Voyant clignotant ou moteur qui broute : évitez de rouler longtemps."
+  ],
+  "workshop": "Contrôle des sondes et de l’échappement avant de remplacer le catalyseur.",
+  "safety": "",
+  "product": "Lecteur de codes défaut OBD (prise diagnostic) compatible avec votre véhicule",
+  "source": "https://carverif.fr/pages/code-defaut/p-0420"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P0544",
+  "aliases": [
+   "sonde température échappement"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "La sonde de température des gaz d’échappement ne répond plus correctement.",
+  "steps": [
+   "Roulez sans forcer, faites contrôler : cette sonde protège le turbo et le filtre."
+  ],
+  "workshop": "Remplacement ou contrôle de la sonde et de son câble.",
+  "safety": "",
+  "product": "Lecteur de codes défaut OBD (prise diagnostic) compatible avec votre véhicule",
+  "source": "https://carverif.fr/pages/code-defaut/p-0544"
+ },
+ {
+  "brand": "Tous véhicules",
+  "appliance": "Code défaut du moteur (prise diagnostic OBD)",
+  "models": "Tous porteurs",
+  "kind": "porteur",
+  "code": "P20EE",
+  "aliases": [
+   "adblue",
+   "scr",
+   "nox"
+  ],
+  "couleur": "orange (voyant moteur)",
+  "rouler": "avec prudence jusqu'au garage",
+  "meaning": "L’antipollution à l’AdBlue (SCR) ne réduit pas assez les gaz polluants. Un compte à rebours avant blocage du démarrage peut suivre.",
+  "steps": [
+   "Contrôlez le niveau d’AdBlue et la date du bidon utilisé.",
+   "Notez les kilomètres restants avant blocage.",
+   "Demandez si une mise à jour du logiciel existe pour votre modèle avant de changer des pièces."
+  ],
+  "workshop": "Capteurs NOx, injecteur d’AdBlue, fuite d’échappement, logiciel, puis catalyseur en dernier.",
+  "safety": "",
+  "product": "Bidon d’AdBlue (norme ISO 22241) avec bec verseur",
+  "source": "https://www.carwhere.com/obd-codes/p20ee"
+ }
+]

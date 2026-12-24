@@ -1,0 +1,5608 @@
+[
+ {
+  "theme": "admin",
+  "probleme": "Mon camping-car est neuf et il a déjà plein de petits défauts",
+  "variantes": [
+   "défauts sur véhicule neuf",
+   "mon camping-car neuf est toujours à l’atelier",
+   "maladies de jeunesse",
+   "Kinderkrankheiten",
+   "64 % des propriétaires ont eu un problème dans l’année"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Noter et photographier chaque défaut, puis le déclarer par écrit au vendeur tout de suite",
+   "Garantie du constructeur et garantie légale : ne pas les confondre",
+   "Faire réparer les défauts pendant la garantie plutôt que d’attendre",
+   "Demander les travaux l’hiver, quand les ateliers sont moins pris"
+  ],
+  "sources": [
+   "https://www.promobil.de/weitere-ratgeber/neu-gekauft-schon-defekt-die-haeufigsten-probleme-junger-wohnmobile/",
+   "https://www.promobil.de/weitere-ratgeber/sachmangel-schaden-wohnmobil-qualitaet-report/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "J’attends des mois un rendez-vous à l’atelier ou une pièce sous garantie",
+  "variantes": [
+   "délai atelier camping-car",
+   "pas de rendez-vous avant 3 mois",
+   "pièce introuvable",
+   "Werkstatttermin"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Prendre rendez-vous en basse saison (hiver) pour les travaux non urgents",
+   "Demander si un autre atelier agréé peut faire la garantie",
+   "Écrire au vendeur avec une date limite pour réparer",
+   "Garder un dossier : photos, dates, courriers"
+  ],
+  "sources": [
+   "https://www.promobil.de/weitere-ratgeber/sachmangel-schaden-wohnmobil-qualitaet-report/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "J’ai raté la date du contrôle d’étanchéité : ma garantie est-elle perdue ?",
+  "variantes": [
+   "contrôle d’étanchéité oublié",
+   "garantie étanchéité perdue",
+   "contrôle humidité annuel en retard",
+   "Dichtigkeitsprüfung versäumt"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Regarder dans le carnet la marge acceptée par le constructeur (souvent 8 semaines, selon Pincamp)",
+   "Appeler vite un atelier agréé par la marque : un contrôle fait soi-même ne compte pas",
+   "Garder le tampon et le rapport de mesure",
+   "Noter un rappel pour l’année suivante"
+  ],
+  "sources": [
+   "https://www.pincamp.de/magazin/ratgeber/wohnmobil-camper-van/dichtigkeitspruefung-alle-infos",
+   "https://www.fairgarage.com/de-de/dichtigkeitspruefung-wohnmobil",
+   "https://www.promobil.de/weitere-ratgeber/dichtigkeitspruefung-am-reisemobil-die-erfahrungen-unserer-leser/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Je veux acheter un camping-car d’occasion : comment voir s’il a de l’humidité cachée ?",
+  "variantes": [
+   "infiltration cachée occasion",
+   "acheter camping-car d’occasion pièges",
+   "odeur de renfermé à la visite",
+   "vochtschade tweedehands"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Sentir en entrant : odeur de moisi = méfiance",
+   "Soulever matelas et coussins, ouvrir placards et soutes, chercher taches, parois gondolées, bois mou",
+   "Regarder les points faibles : fenêtres, lanterneaux, arêtes, bas de caisse, bac de douche",
+   "Demander le dernier rapport de mesure d’humidité",
+   "Faire passer une mesure d’humidité par un professionnel avant de payer"
+  ],
+  "sources": [
+   "https://www.promobil.de/werkstatt/wohnwagen-fuer-12-500-euro-gekauft-hinter-der-verkleidung-lauern-massive-schaeden/",
+   "https://nkc.nl/pdf/491-0220_infographic-camper-kopen_3.pdf"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Que faut-il contrôler sur le porteur quand j’achète un camping-car d’occasion ?",
+  "variantes": [
+   "contrôle avant achat camping-car",
+   "checklist camper d’occasion",
+   "courroie de distribution à faire ?",
+   "aankoopkeuring camper"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Essai sur route obligatoire (certains sont très désagréables à conduire)",
+   "Vérifier la date de la courroie de distribution et de la batterie moteur (environ 5 ans de vie)",
+   "Chercher fuites d’huile, rouille, freins et feux",
+   "Peser le véhicule et comparer aux limites par essieu",
+   "Faire faire une expertise d’achat et négocier avec le rapport"
+  ],
+  "sources": [
+   "https://nkc.nl/pdf/491-0220_infographic-camper-kopen_3.pdf",
+   "https://www.promobil.de/fahrzeuge/sprinter-ducato-co-diese-maengel-treffen-camper-am-haertesten/"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Après 6 ans, mon fourgon perd de l’huile, a des soucis de freins ou de feux au contrôle technique",
+  "variantes": [
+   "Ducato fuite d’huile",
+   "contre-visite freins feux",
+   "rouille conduites de frein",
+   "TÜV-Report Transporter"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_flaque",
+  "solutions_vues": [
+   "Regarder sous le véhicule s’il y a des taches fraîches",
+   "Vérifier le niveau d’huile et tous les feux avant chaque départ",
+   "Faire contrôler les conduites et flexibles de frein tous les deux ans",
+   "Prendre rendez-vous à l’atelier avant l’été, pas après"
+  ],
+  "sources": [
+   "https://www.promobil.de/fahrzeuge/sprinter-ducato-co-diese-maengel-treffen-camper-am-haertesten/"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "Ma cassette de toilettes est gelée : impossible de la sortir ou d’ouvrir la trappe",
+  "variantes": [
+   "cassette WC gelée",
+   "toilette gelée au ski",
+   "Kassette festgefroren",
+   "le coulissant ne bouge plus par grand froid"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Ne jamais forcer sur la trappe : elle casse",
+   "Laisser le chauffage réchauffer la zone, jamais d’eau bouillante ni de flamme",
+   "Vider plus souvent par grand froid",
+   "Utiliser un antigel prévu pour toilettes de camping-car",
+   "Laisser ouvert le placard des toilettes pour que la chaleur passe"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/7-winterpannen-im-wohnmobil-vermeiden-sie-diese-kleinen-fehler/"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Il a neigé toute la nuit et mon frigo au gaz ne marche plus",
+  "variantes": [
+   "cheminée du frigo bouchée par la neige",
+   "grille de frigo enneigée",
+   "Kühlschrankkamin zugeschneit"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "h_frigo",
+  "solutions_vues": [
+   "Regarder les grilles extérieures du frigo et enlever la neige sans rien casser",
+   "Si l’évacuation des gaz brûlés est bouchée : éteindre le frigo",
+   "Vérifier les grilles après chaque grosse chute de neige"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/7-winterpannen-im-wohnmobil-vermeiden-sie-diese-kleinen-fehler/"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "En hiver, ma bouteille de gaz est vide en 2 ou 3 jours",
+  "variantes": [
+   "consommation gaz ski",
+   "combien de bouteilles pour une semaine au ski",
+   "11 kg tient combien de temps en hiver",
+   "Gasverbrauch Wintercamping"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "p_gaz",
+  "solutions_vues": [
+   "Compter environ 11 kg pour 2 à 3 jours par grand froid",
+   "Partir avec deux bouteilles pleines et un inverseur automatique",
+   "Isoler la cabine et baisser la nuit sans couper",
+   "Brancher un chauffage électrique d’appoint quand le camping a le courant au forfait"
+  ],
+  "sources": [
+   "https://www.test.de/Wohnmobil-und-Wohnwagen-Fit-fuers-Wintercamping-10006065/",
+   "https://www.promobil.de/tipps/7-winterpannen-im-wohnmobil-vermeiden-sie-diese-kleinen-fehler/"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Mon détendeur de gaz givre et le gaz ne passe plus par grand froid",
+  "variantes": [
+   "détendeur gelé",
+   "bouchon de glace gaz",
+   "Eis-Ex",
+   "drukregelaar bevroren"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "nogas",
+  "solutions_vues": [
+   "Utiliser du propane : le butane ne passe plus en gaz autour de 0 °C",
+   "Installer un réchauffeur électrique de détendeur",
+   "Garder les bouteilles debout et le coffre à gaz aéré",
+   "Faire contrôler le détendeur s’il a plus de 10 ans"
+  ],
+  "sources": [
+   "https://www.promobil.de/werkstatt/8-tipps-fuers-wintercamping-mit-dem-wohnmobil-fit-in-den-winter/",
+   "https://www.anwbcamping.nl/inspiratie/advies/tips-tricks/kampeeruitrusting-voor-de-winter"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Mon frein à main est gelé, le camping-car ne bouge plus",
+  "variantes": [
+   "frein à main collé par le gel",
+   "roue bloquée après une nuit à -10",
+   "Handbremse festgefroren",
+   "handrem vastgevroren"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_freinmain",
+  "solutions_vues": [
+   "Avancer et reculer très doucement pour décoller",
+   "Par grand froid : garer en première, avec des cales, frein à main desserré",
+   "Éviter de se garer juste après un lavage ou une route mouillée"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/7-winterpannen-im-wohnmobil-vermeiden-sie-diese-kleinen-fehler/",
+   "https://www.anwbcamping.nl/inspiratie/advies/voor-beginners/winterkamperen-dit-zijn-de-beste-tips-en-aanbevelingen-voor-kampeerplaatsen"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Mon réservoir d’eau s’est vidé tout seul une nuit froide",
+  "variantes": [
+   "la vanne antigel s’est ouverte",
+   "Frostwächter ausgelöst",
+   "flaque sous le camping-car le matin",
+   "FrostControl",
+   "mon eau propre a disparu"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_fuite",
+  "solutions_vues": [
+   "C’est souvent la sécurité antigel du chauffe-eau : elle ouvre vers 3 °C pour protéger l’appareil",
+   "Chauffer la cellule, puis refermer la vanne",
+   "Ouvrir le placard où se trouve la vanne pour que l’air chaud y circule",
+   "Si l’eau coule encore alors qu’il fait bon : couper la pompe et chercher une fuite"
+  ],
+  "sources": [
+   "https://www.test.de/Wohnmobil-und-Wohnwagen-Fit-fuers-Wintercamping-10006065/",
+   "https://www.promobil.de/tipps/7-winterpannen-im-wohnmobil-vermeiden-sie-diese-kleinen-fehler/"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Le dessous de mon matelas est mouillé en hiver",
+  "variantes": [
+   "matelas trempé dessous",
+   "condensation sous le lit",
+   "Matratze klamm",
+   "moisissure sous matelas camping-car"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_humide",
+  "solutions_vues": [
+   "Soulever le matelas chaque matin et aérer",
+   "Mettre un sommier ventilé ou une grille d’aération sous le matelas",
+   "Laisser passer l’air chaud sous le lit",
+   "Poser une couche isolante quand le lit est au-dessus d’une soute froide"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/7-winterpannen-im-wohnmobil-vermeiden-sie-diese-kleinen-fehler/",
+   "https://www.pincamp.de/magazin/inspiration/camper-stories/skandinavien-winter-wonderland"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Mes eaux grises gèlent dès qu’il fait froid",
+  "variantes": [
+   "réservoir d’eaux usées gelé",
+   "vanne d’eaux grises gelée",
+   "grijswatertank bevroren",
+   "Abwassertank einfrieren"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "c_tank_gel",
+  "solutions_vues": [
+   "Laisser la vanne ouverte avec un seau dessous et vider le seau souvent",
+   "Installer une résistance chauffante ou un réservoir isolé et chauffé",
+   "Vérifier que le tuyau de vidange est assez large et bien vertical",
+   "Mettre un antigel prévu pour réservoirs d’eaux usées"
+  ],
+  "sources": [
+   "https://www.anwbcamping.nl/inspiratie/advies/voor-beginners/winterkamperen-dit-zijn-de-beste-tips-en-aanbevelingen-voor-kampeerplaatsen",
+   "https://www.fritz-berger.de/blog/hilfe-beratung/hygiene-sanitaer/den-abwassertank-vor-frost-schuetzen/"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Je veux aller au cap Nord ou en Laponie en plein hiver avec mon camping-car",
+  "variantes": [
+   "Laponie en hiver camping-car",
+   "cap Nord en janvier",
+   "aurores boréales en camping-car",
+   "Nordkap Winter",
+   "kamperen Lapland winter"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Pneus hiver récents, chaînes, pelle, câble, couvertures et plein de carburant en permanence",
+   "Vider toute l’eau et vivre avec un bidon ; antigel dans la chasse des toilettes",
+   "Isoler fenêtres, cabine et porte ; deuxième chauffage en secours",
+   "Dormir dans des campings ouverts l’hiver (eau chauffée, séchoir, cuisine) et prévenir par message pour qu’on déneige la place",
+   "Consulter chaque jour l’état des routes et des cols",
+   "Faire de petites étapes"
+  ],
+  "sources": [
+   "https://www.pincamp.de/magazin/inspiration/camper-stories/skandinavien-winter-wonderland",
+   "https://www.promobil.de/touren/winter-wohnwagen-reise-nordkap/",
+   "https://www.promobil.de/touren/nordcap-campingbus-reise-hund-camping-eis-schnee-polarlichter-norden-skandinavien/"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "En Norvège, un col est fermé et on me fait attendre en convoi derrière un chasse-neige",
+  "variantes": [
+   "kolonnekjøring",
+   "convoi Norvège col fermé",
+   "Ledebil"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Se ranger dans la file et attendre la voiture-guide",
+   "Avoir toujours réservoir plein, couvertures, boissons chaudes et lampe",
+   "Vérifier les fermetures sur le site des routes norvégiennes avant de partir"
+  ],
+  "sources": [
+   "https://www.pincamp.de/magazin/inspiration/camper-stories/skandinavien-winter-wonderland"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Mes pneus hiver ne tiennent pas sur la glace du Grand Nord : faut-il des clous ?",
+  "variantes": [
+   "pneus cloutés camping-car",
+   "Spikes Wohnmobil",
+   "verglas Norvège"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "deja": "x_neige",
+  "solutions_vues": [
+   "Au nord du cercle polaire, les habitants roulent avec des pneus à clous",
+   "Faire monter des pneus cloutés sur place, en Norvège ou en Suède",
+   "Ou prendre des chaînes adaptées à la taille des pneus",
+   "Rouler tôt dans la journée et attendre le salage"
+  ],
+  "sources": [
+   "https://www.pincamp.de/magazin/inspiration/camper-stories/skandinavien-winter-wonderland"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Mon camping-car dort depuis l’été : est-ce que mon gazole d’été va figer cet hiver ?",
+  "variantes": [
+   "gazole d’été dans le réservoir",
+   "Sommerdiesel Winter",
+   "plein de gazole hiver avant hivernage"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "x_gazolefige",
+  "solutions_vues": [
+   "Le gazole d’été peut boucher le filtre dès 0 °C environ ; celui d’hiver tient vers -20 °C",
+   "Faire le plein de gazole d’hiver avant de ranger le véhicule",
+   "En montagne ou au nord : faire le plein sur place, le gazole y est adapté",
+   "Ne pas mettre d’essence dans le gazole"
+  ],
+  "sources": [
+   "https://camper.help/winter-checkliste/",
+   "https://www.alpacacamping.de/content/winterdiesel/"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Est-ce que l’AdBlue gèle ? Que faire de mon bidon l’hiver ?",
+  "variantes": [
+   "AdBlue gelé",
+   "AdBlue -11 degrés",
+   "bidon AdBlue éclaté"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_adblue",
+  "solutions_vues": [
+   "L’AdBlue gèle vers -11 °C et remarche une fois dégelé",
+   "Ne pas laisser de bidon dans le véhicule l’hiver : il peut éclater",
+   "Avant un voyage au grand froid, ne pas remplir le réservoir à ras bord (conseil d’atelier cité)"
+  ],
+  "sources": [
+   "https://camper.help/winter-checkliste/",
+   "https://www.promobil.de/touren/nordcap-campingbus-reise-hund-camping-eis-schnee-polarlichter-norden-skandinavien/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Faut-il débrancher les batteries pour l’hiver ?",
+  "variantes": [
+   "hivernage batterie",
+   "débrancher batterie moteur messages d’erreur",
+   "Batterie abklemmen Winter"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Batterie moteur : ne pas la débrancher sans réfléchir, cela peut créer des messages d’erreur ; la recharger toutes les quelques semaines",
+   "Batterie cellule : couper l’interrupteur général ou la débrancher",
+   "Plomb, AGM, gel : stocker pleines ; lithium : vers 80 %",
+   "Retirer tous les adaptateurs USB des prises 12 V"
+  ],
+  "sources": [
+   "https://camper.help/winter-checkliste/",
+   "https://www.promobil.de/werkstatt/8-tipps-fuers-wintercamping-mit-dem-wohnmobil-fit-in-den-winter/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Ma batterie lithium ne charge plus quand il gèle",
+  "variantes": [
+   "lithium 0 degré charge bloquée",
+   "BMS coupe charge froid",
+   "Lithium lädt nicht bei Kälte"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "h_lith",
+  "solutions_vues": [
+   "La plupart des batteries lithium bloquent la charge sous 0 °C : c’est une protection",
+   "Réchauffer l’endroit où est la batterie",
+   "Batterie lithium avec chauffage intégré si l’on part souvent au froid, avec booster et chargeur prévus pour le lithium (atelier)",
+   "Installer la batterie dans la partie chauffée"
+  ],
+  "sources": [
+   "https://camper.help/winter-checkliste/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "En hiver mes panneaux solaires ne donnent presque plus rien",
+  "variantes": [
+   "solaire hiver",
+   "panneau solaire décembre",
+   "Solar im Winter"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "h_solaire",
+  "solutions_vues": [
+   "En décembre il y a moins de 20 kWh de soleil par m², contre plus de 160 en juin et juillet (météo allemande)",
+   "Compter sur la charge en roulant avec un booster, ou sur le branchement 230 V",
+   "Pile à combustible pour les longs séjours d’hiver sans prise",
+   "Enlever la neige et la saleté des panneaux",
+   "Panneau pliable que l’on oriente vers le soleil bas"
+  ],
+  "sources": [
+   "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/",
+   "https://camper.help/winter-checkliste/"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Qu’est-ce qu’il ne faut pas laisser dans le camping-car l’hiver ?",
+  "variantes": [
+   "bouteilles éclatées par le gel",
+   "conserves gelées",
+   "hivernage que retirer",
+   "batteries vélo gel"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Sortir tous les liquides : huile, sauces, conserves, produits ménagers",
+   "Sortir batteries de vélo, powerbanks, outils sans fil",
+   "Sortir médicaments et extincteur à eau s’il y en a",
+   "Ne pas laisser de nourriture sèche : elle attire les souris"
+  ],
+  "sources": [
+   "https://camper.help/winter-checkliste/"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "De la mousse et des feuilles se tassent entre mon store et le toit",
+  "variantes": [
+   "gouttière du store bouchée",
+   "feuilles derrière le store",
+   "Rinne Markise Dach"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": "p_lavage",
+  "solutions_vues": [
+   "Nettoyer cette rigole à l’automne : l’eau stagnante abîme les joints",
+   "Vérifier l’état du mastic en même temps",
+   "Se faire aider : travailler depuis une échelle stable, pas sur le toit mouillé"
+  ],
+  "sources": [
+   "https://camper.help/winter-checkliste/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Comment vider toute l’eau pour l’hiver sans rien oublier ?",
+  "variantes": [
+   "vidange hivernage camping-car",
+   "purger les tuyaux",
+   "boiler legen vorst",
+   "Restwasser Leitungen"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "c_tank_vidange",
+  "solutions_vues": [
+   "Vider eau propre, eaux grises, chauffe-eau, pompe, filtre et siphons",
+   "Ouvrir tous les robinets au milieu (entre chaud et froid), pommeau de douche posé au sol",
+   "Rouler un peu puis revider : il reste toujours de l’eau",
+   "Souffler le circuit avec un kit à air comprimé prévu pour cela, à basse pression",
+   "Laisser la vanne de vidange ouverte tout l’hiver"
+  ],
+  "sources": [
+   "https://camper.help/winter-checkliste/",
+   "https://topgear.nl/autonieuws/camper-winterklaar-maken-boiler-legen-vorstschade-voorkomen/"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Où faire sécher les affaires de ski ou mouillées dans un petit camping-car ?",
+  "variantes": [
+   "sécher combinaison de ski",
+   "vêtements mouillés camping-car",
+   "voortent winterkamperen",
+   "chaussures mouillées"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Choisir un camping avec local de séchage",
+   "Monter un auvent d’hiver : sas contre le froid et place pour le matériel",
+   "Barre dans la douche avec arrivée d’air chaud",
+   "Aérer souvent : le linge mouillé met beaucoup d’eau dans l’air"
+  ],
+  "sources": [
+   "https://www.anwbcamping.nl/inspiratie/advies/voor-beginners/winterkamperen-dit-zijn-de-beste-tips-en-aanbevelingen-voor-kampeerplaatsen",
+   "https://www.test.de/Feuchtigkeit-in-Wohnmobil-und-Wohnwagen-11-Tipps-fuer-weniger-Naesse-im-Camper-6190933-0/"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Quel taux d’humidité faut-il dans un camping-car ?",
+  "variantes": [
+   "hygromètre camping-car",
+   "taux d’humidité idéal",
+   "Luftfeuchtigkeit Wohnmobil"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "humid",
+  "solutions_vues": [
+   "Viser 40 à 60 %",
+   "Installer un petit hygromètre",
+   "Aérer en grand matin et soir et après cuisine ou douche, même l’hiver",
+   "Ne jamais boucher les aérations d’origine",
+   "Continuer à chauffer et aérer en rentrant de voyage jusqu’à revenir dans la bonne zone"
+  ],
+  "sources": [
+   "https://www.test.de/Feuchtigkeit-in-Wohnmobil-und-Wohnwagen-11-Tipps-fuer-weniger-Naesse-im-Camper-6190933-0/"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Les absorbeurs d’humidité servent-ils à quelque chose l’hiver ?",
+  "variantes": [
+   "absorbeur humidité camping-car stocké",
+   "granulés anti-humidité",
+   "Entfeuchter Granulat"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "deja": "p_stockage",
+  "solutions_vues": [
+   "Dans un camping-car, l’air circule tout le temps : les granulés seuls changent peu de chose",
+   "Ne pas emballer le véhicule de façon étanche",
+   "Mieux : véhicule vide d’eau, matelas relevés, placards ouverts, aération, et déshumidificateur électrique si une prise est disponible"
+  ],
+  "sources": [
+   "https://camper.help/winter-checkliste/"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Je débute : quelles erreurs éviter quand je conduis un camping-car ?",
+  "variantes": [
+   "premier voyage camping-car",
+   "débutant camping-car",
+   "Anfängerfehler Wohnmobil",
+   "j’ai peur de conduire"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_manoeuvre",
+  "solutions_vues": [
+   "S’entraîner sur un grand parking vide, essayer freinage et virages",
+   "Tourner plus tard qu’en voiture : l’arrière coupe le virage",
+   "Noter hauteur, largeur et longueur près du volant",
+   "Se faire guider dehors par le passager pour les branches et en marche arrière",
+   "Garder de la distance : le freinage est plus long",
+   "Faire des étapes courtes et des pauses"
+  ],
+  "sources": [
+   "https://www.tcs.ch/de/camping-reisen/camping-insider/ratgeber/sicheres-reisen/die-10-haeufigsten-anfaengerfehler-von-wohnmobilisten.php",
+   "https://www.promobil.de/tipps/wohnmobil-fahren-lernen-tipps-7-dumme-fahrfehler-camping-anfaenger/"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Tout est tombé du frigo ou des placards au premier virage",
+  "variantes": [
+   "frigo ouvert en roulant",
+   "oublié de verrouiller",
+   "checklist avant départ",
+   "vaisselle cassée"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": "p_frigoporte",
+  "solutions_vues": [
+   "Faire une liste à cocher avant de démarrer : frigo verrouillé, placards, lanterneaux, marchepied, câble 230 V, gaz, antenne",
+   "Ranger le lourd en bas",
+   "Utiliser des tapis antiglisse et des séparateurs de placard"
+  ],
+  "sources": [
+   "https://camperstyle.de/podcast/anfaengerfehler/",
+   "https://www.tcs.ch/de/camping-reisen/camping-insider/ratgeber/sicheres-reisen/die-10-haeufigsten-anfaengerfehler-von-wohnmobilisten.php"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "A-t-on le droit de se lever ou de dormir dans la cellule pendant que ça roule ?",
+  "variantes": [
+   "dormir en roulant camping-car",
+   "enfants dans la cellule",
+   "ceinture obligatoire à l’arrière",
+   "aller aux toilettes en roulant"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Non : chacun assis et attaché sur une place prévue avec ceinture",
+   "Vérifier sur la carte grise le nombre de places assises",
+   "S’arrêter pour les pauses ; attacher aussi les animaux"
+  ],
+  "sources": [
+   "https://www.tcs.ch/de/camping-reisen/camping-insider/ratgeber/sicheres-reisen/die-10-haeufigsten-anfaengerfehler-von-wohnmobilisten.php"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Faut-il rouler avec le réservoir d’eau plein ?",
+  "variantes": [
+   "poids eau camping-car",
+   "rouler réservoir plein ou vide",
+   "Fahrwasser",
+   "1 litre = 1 kg"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_poids",
+  "solutions_vues": [
+   "1 litre pèse 1 kg : partir avec la moitié ou moins suffit souvent",
+   "Remplir à l’arrivée ou à la dernière aire",
+   "Vider les eaux grises avant de rouler",
+   "Utiliser la position « rouler » du réservoir s’il en a une"
+  ],
+  "sources": [
+   "https://www.tcs.ch/de/camping-reisen/camping-insider/ratgeber/sicheres-reisen/die-10-haeufigsten-anfaengerfehler-von-wohnmobilisten.php"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Combien risque-t-on si on est en surcharge à l’étranger ?",
+  "variantes": [
+   "amende surcharge camping-car Autriche",
+   "surcharge Suisse",
+   "surcharge Italie tolérance",
+   "Wohnmobil überladen Strafe"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": "p_poids",
+  "solutions_vues": [
+   "Tableau ADAC (montants à revérifier avant de partir)",
+   "France jusqu’à 3,5 t : 135 € jusqu’à 500 kg de trop, puis 135 € par tranche de 500 kg ; au-delà de 5 % le véhicule est immobilisé",
+   "Belgique : 50 à 5 000 € jusqu’à 500 kg de trop ; interdiction de repartir au-delà de 5 %",
+   "Italie : 5 % toléré, puis de 42 à 695 € selon le dépassement",
+   "Autriche : amende dès 2 % environ, 300 à 10 000 € à partir de 15 %, départ interdit possible dès 2 %",
+   "Suisse : environ 110 € jusqu’à 100 kg, poursuite pénale au-delà de 5 %",
+   "Pays-Bas : poursuites à partir de 5 %, arrêt vers 10 %",
+   "Il faut décharger sur place avant de repartir",
+   "Se peser chargé, essieu par essieu, avant de partir"
+  ],
+  "sources": [
+   "https://www.adac.de/reise-freizeit/camping/wohnmobil-ueberladen-strafen/",
+   "https://www.promobil.de/tipps/ueberladung-gewicht-wohnmobil-strafen/",
+   "https://www.promobil.de/tipps/wohnmobil-verkehrsvorschriften-europa/"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Au Brenner (Autriche), une balance dans la route pèse les camping-cars : quelle voie prendre ?",
+  "variantes": [
+   "pesage automatique Brenner",
+   "pont de Lueg",
+   "Luegbrücke Waage",
+   "voie de droite Brenner 3,5 t"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Jours chargés : voie de droite réservée à moins de 3,5 t, voie de gauche pour les plus de 3,5 t",
+   "Des balances dans la chaussée envoient les véhicules trop lourds au contrôle de police",
+   "Mauvaise voie : au moins 90 €, plus l’amende de surcharge à partir de 140 €",
+   "Se peser avant de partir et alléger"
+  ],
+  "sources": [
+   "https://www.promobil.de/weitere-ratgeber/fahrbahnwaagen-am-brenner-fuer-leichte-wohnmobile-wird-die-rechte-spur-zur-bussgeldfalle/"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "En Espagne, en Italie ou au Portugal, faut-il un panneau rayé derrière mon porte-vélos ?",
+  "variantes": [
+   "panneau V20",
+   "plaque rouge et blanche porte-vélos",
+   "Warntafel Italien Spanien",
+   "panneau porte-vélos Italie"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Oui en Espagne et au Portugal : panneau 50 × 50 cm réfléchissant à 3 bandes rouges",
+   "Italie : panneau à 5 bandes rouges ; plus exigé depuis août 2023 si le porte-vélos a feux et plaque répétée (à revérifier)",
+   "Prendre un panneau en aluminium, pas en plastique",
+   "Amende citée : dès 80 € en Italie, 200 € en Espagne"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/wohnmobil-verkehrsvorschriften-europa/"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Je viens d’un camping-car de plus de 3,5 t : qu’est-ce qui change sur la route ?",
+  "variantes": [
+   "plus de 3,5 tonnes règles",
+   "angles morts autocollants",
+   "péage plus de 3,5 t",
+   "interdiction de dépasser"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "France : autocollants angles morts sur les deux côtés et à l’arrière, sinon 135 €",
+   "Limitations de vitesse, péages et permis différents selon le pays",
+   "Suisse : le panneau « interdit aux camions de dépasser » ne vise plus les camping-cars depuis 2021",
+   "Préparer les boîtiers de péage avant le départ (Autriche, Norvège…)"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/wohnmobil-verkehrsvorschriften-europa/"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Une amende prise à l’étranger me suit-elle jusqu’en France ?",
+  "variantes": [
+   "amende étranger camping-car",
+   "payer une amende étrangère",
+   "Bußgeld Ausland"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Oui dans l’Union européenne : une amende non payée peut être envoyée dans votre pays",
+   "Payer dans le délai : il y a parfois une réduction",
+   "Garder les preuves de paiement"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/ueberladung-gewicht-wohnmobil-strafen/"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "J’ai heurté un animal sauvage à l’étranger : que dois-je faire ?",
+  "variantes": [
+   "collision élan renne Suède",
+   "accident gibier Finlande",
+   "Wildunfall Norwegen"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "S’arrêter, se protéger, feux de détresse, gilet",
+   "Appeler : 112 en Finlande, 175 en Norvège, la police en Suède",
+   "En Italie, repartir sans s’arrêter est puni",
+   "Faire des photos pour l’assurance"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/wohnmobil-verkehrsvorschriften-europa/"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Mon camping-car risque-t-il vraiment d’être volé ? Comment le protéger ?",
+  "variantes": [
+   "vol de camping-car",
+   "vol Ducato",
+   "Wohnmobil Diebstahl",
+   "traceur antivol"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "p_vol",
+  "solutions_vues": [
+   "Les vols augmentent en Allemagne ; devant la maison, en gardiennage ou en voyage, partout",
+   "Du moins cher au plus cher : blocage de volant ou de roue, serrures de cabine en plus, alarme, antidémarrage codé, traceur GPS",
+   "Ranger dans un lieu fermé et surveillé",
+   "Vérifier ce que l’assurance exige"
+  ],
+  "sources": [
+   "https://www.promobil.de/fahrzeuge/reisemobil-diebstahl-europa-sicherheit-stellplatz/"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Est-ce dangereux de dormir sur une aire d’autoroute ?",
+  "variantes": [
+   "dormir aire d’autoroute camping-car",
+   "cambriolage pendant la nuit",
+   "Raststätte Einbruch",
+   "gaz soporifique"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_vol",
+  "solutions_vues": [
+   "Oui, c’est là qu’il y a le plus de cambriolages : préférer une aire de camping-cars ou un camping",
+   "Se garer entre des camions ne protège pas",
+   "Fermer et doubler les portes de cabine, ranger papiers et téléphone hors de vue",
+   "Choisir une place éclairée et occupée"
+  ],
+  "sources": [
+   "https://www.test.de/Einbruch-und-Diebstahlschutz-beim-Campingmobil-Im-Optimalfall-ist-nichts-zu-holen-5760448-0/",
+   "https://www.promobil.de/tour/gefaehrliche-orte-wohnmobil-bundeslaender-straftaten-polizeibericht/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "On m’a volé mes affaires dans le camping-car : qui rembourse ?",
+  "variantes": [
+   "assurance contenu camping-car",
+   "vol à bord remboursement",
+   "Hausratversicherung Wohnmobil",
+   "inboedel camper"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "L’assurance habitation couvre rarement le contenu du camping-car : le vérifier avant",
+   "Demander une garantie « contenu » ou « effets personnels » au contrat camping-car",
+   "Garder factures et photos des objets",
+   "Porter plainte sur place, garder le récépissé"
+  ],
+  "sources": [
+   "https://www.test.de/Einbruch-und-Diebstahlschutz-beim-Campingmobil-Im-Optimalfall-ist-nichts-zu-holen-5760448-0/",
+   "https://www.nkc.nl/veelgestelde-vragen-camperverzekering/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Mes panneaux solaires et mon store ajoutés sont-ils assurés ?",
+  "variantes": [
+   "assurer les accessoires camping-car",
+   "valeur assurée accessoires",
+   "zonnepanelen meeverzekerd"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Pas toujours : déclarer chaque accessoire posé après l’achat pour augmenter la valeur assurée",
+   "Garder les factures de pose"
+  ],
+  "sources": [
+   "https://www.nkc.nl/veelgestelde-vragen-algemeen-verzekeringen/"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Si je tombe malade ou en panne loin, mon camping-car est-il rapatrié ?",
+  "variantes": [
+   "rapatriement camping-car",
+   "assistance étranger camping-car poids longueur",
+   "Repatriëring camper"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Vérifier que l’assistance couvre les camping-cars : limite de poids, longueur, âge et pays",
+   "Vérifier si un chauffeur est fourni quand le conducteur est malade",
+   "Numéro d’assistance enregistré dans le téléphone et noté à bord"
+  ],
+  "sources": [
+   "https://www.nkc.nl/campervragen/",
+   "https://www.nkc.nl/veelgestelde-vragen-camperverzekering/"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Que faire du double des clés quand on voyage ou qu’on met le camping-car en gardiennage ?",
+  "variantes": [
+   "double de clé camping-car",
+   "perdu les clés en voyage",
+   "reservesleutel camper"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_serrure",
+  "solutions_vues": [
+   "L’emporter en voyage, mais jamais visible dans le véhicule",
+   "Le confier au passager plutôt que de tout garder sur soi",
+   "Le reprendre au gardiennage quand on part"
+  ],
+  "sources": [
+   "https://www.nkc.nl/campervragen/"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "famille",
+  "probleme": "En vieillissant, monter à bord, aller au lit ou se laver devient difficile",
+  "variantes": [
+   "camping-car senior",
+   "lit trop haut",
+   "marche trop haute",
+   "seniorengerecht"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "p_marche",
+  "solutions_vues": [
+   "Marche double stable et antidérapante, puis marche électrique",
+   "Poignées de maintien dans l’entrée et la douche, tapis de douche antidérapant",
+   "Veilleuse à détecteur pour la nuit",
+   "Pour l’achat : lit bas ou lit qui descend très bas, boîte automatique, caméra de recul, clim"
+  ],
+  "sources": [
+   "https://www.promobil.de/zubehoer/15-zubehoerteile-fuer-rentnerinnen-rentner-komfortabel-sicher/",
+   "https://www.promobil.de/weitere-ratgeber/rente-im-wohnmobil-so-gelingt-der-ruhestand-auf-raedern/",
+   "https://www.promobil.de/kaufberatung/die-7-wichtigsten-ausstattungskriterien-fuer-renten-wohnmobile-sicher-und-komfortabel/"
+  ]
+ },
+ {
+  "theme": "famille",
+  "probleme": "À partir de quel âge ne faut-il plus conduire un camping-car ?",
+  "variantes": [
+   "conduire camping-car à 75 ans",
+   "visite médicale permis senior",
+   "Rückmeldefahrt"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "La nouvelle règle européenne ne rend pas la visite médicale obligatoire partout : voir la règle du pays",
+   "Faire une heure de conduite accompagnée avec un moniteur pour connaître ses points faibles",
+   "Étapes plus courtes, conduite de jour, aides à la conduite",
+   "Faire contrôler vue et audition"
+  ],
+  "sources": [
+   "https://www.promobil.de/weitere-ratgeber/rueckmeldefahrten-erhoehen-fahrsicherheit-mit-dem-wohmobil/"
+  ]
+ },
+ {
+  "theme": "famille",
+  "probleme": "Je suis grand : je me cogne partout et je ne tiens pas dans le lit",
+  "variantes": [
+   "lit trop court camping-car",
+   "1,90 m camping-car",
+   "große Menschen Wohnmobil"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Essayer avant l’achat : dormir allongé avec les pieds à plat, s’asseoir au volant, sous la douche, dans l’entrée",
+   "Vérifier la longueur utile (coins arrondis, pentes)",
+   "Rails et rehausses de siège de cabine posés par un atelier",
+   "Bordures en mousse sur les angles de placard"
+  ],
+  "sources": [
+   "https://www.promobil.de/kaufberatung/diese-5-problemzonen-sollten-grosse-menschen-im-wohnmobil-kennen/"
+  ]
+ },
+ {
+  "theme": "famille",
+  "probleme": "Je suis en fauteuil roulant (ou mon conjoint) : peut-on avoir un camping-car adapté ?",
+  "variantes": [
+   "camping-car PMR",
+   "camping-car handicap",
+   "behindertengerechtes Wohnmobil",
+   "rampe fauteuil"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Il existe des modèles avec rampe ou élévateur, passages larges, lit électrique",
+   "Louer un modèle adapté avant d’acheter",
+   "Équiper un fourgon : élévateur, siège pivotant, commandes au volant, par un atelier spécialisé",
+   "Choisir des campings avec sanitaires accessibles"
+  ],
+  "sources": [
+   "https://www.pincamp.de/magazin/ratgeber/wohnmobil-camper-van/behindertengerechte-wohnmobile-tipps-zum-barrierefreien-campingurlaub"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Je veux vivre toute l’année en camping-car : quelle adresse, quel courrier, quelle assurance santé ?",
+  "variantes": [
+   "vivre en camping-car à l’année",
+   "domiciliation camping-car",
+   "vanlife à temps plein",
+   "Leben im Wohnmobil Meldeadresse",
+   "briefadres"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Garder une adresse administrative : famille, amis ou organisme de domiciliation (en France, voir CCAS et associations)",
+   "Faire suivre et numériser le courrier par une personne de confiance",
+   "Vérifier l’assurance santé et le contrat camping-car : certains assureurs refusent l’usage à l’année",
+   "Tester plusieurs semaines en location avant de vendre sa maison",
+   "Prévoir une réserve d’argent pour les réparations (10 000 € conseillés par promobil)"
+  ],
+  "sources": [
+   "https://www.adac.de/reise-freizeit/ratgeber/reisetipps/vanlife-leben-im-wohnmobil/",
+   "https://www.campercontact.com/nl/blog/wonen-in-een-camper-regels-en-mogelijkheden-in-nederland",
+   "https://www.promobil.de/weitere-ratgeber/rente-im-wohnmobil-so-gelingt-der-ruhestand-auf-raedern/"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Je veux partir plusieurs mois ou une année : que préparer avant ?",
+  "variantes": [
+   "année sabbatique camping-car",
+   "grand voyage",
+   "Langzeitreise Camper"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Voir mairie, assurance maladie, impôts et assureur du véhicule avant le départ",
+   "Louer ou faire surveiller le logement",
+   "Vérifier la date du contrôle technique et du contrôle d’étanchéité pendant l’absence",
+   "Copies numériques de tous les papiers"
+  ],
+  "sources": [
+   "https://www.tcs.ch/de/camping-reisen/camping-insider/ratgeber/reisevorbereitung/langzeitreise-mit-dem-camper-planen.php"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "La vie à deux dans si peu de place nous pèse",
+  "variantes": [
+   "on se dispute en camping-car",
+   "manque d’intimité",
+   "réalité de la vanlife",
+   "enger Raum Streit"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Se répartir les tâches (eau, toilettes, cuisine, route)",
+   "Se garder du temps chacun dehors",
+   "S’attendre à des jours sans eau, sans courant ou sans vraie toilette",
+   "Tester avant de se lancer à l’année"
+  ],
+  "sources": [
+   "https://www.promobil.de/reise/vanlife-lektionen-reportage-leben-campingbus/",
+   "https://utopia.de/ratgeber/vanlife-leben-im-camper/"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "Ma cassette sent dans les toilettes même trappe fermée",
+  "variantes": [
+   "odeur WC camping-car été",
+   "la cassette n’est pas étanche",
+   "Thetford stinkt",
+   "toilet stinkt camper"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "h_wc",
+  "solutions_vues": [
+   "En place, la cassette laisse passer l’air par son aération : ce n’est pas un défaut de fermeture",
+   "Vider plus souvent par forte chaleur et rincer, papier spécial pour toilettes de camping-car",
+   "Mettre assez d’eau au départ (environ 3 litres) et un bon additif",
+   "Changer le joint à lèvre et l’entretenir avec un produit prévu pour joints",
+   "Poser un kit ventilateur d’extraction (dès 144 € cité)"
+  ],
+  "sources": [
+   "https://camper.help/unangenehme-geruche-aus-der-toilettenkassetten-ursache-und-losungen/",
+   "https://www.promobil.de/werkstatt/geruchs-absauger-chemie-wc-wohnmobil/",
+   "https://www.autobild.de/artikel/campingtoiletten-arten-funktion-14043883.html"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "Il reste du papier et des saletés collés dans ma cassette, elle ne se rince plus",
+  "variantes": [
+   "cassette encrassée",
+   "papier collé dans la cassette",
+   "dépôts d’urine cassette",
+   "kalk toiletcassette"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "h_wc",
+  "solutions_vues": [
+   "Rincer deux fois avec beaucoup d’eau et secouer",
+   "Utiliser un nettoyant spécial pour réservoir de toilettes et laisser agir",
+   "Papier toilette qui se défait vite",
+   "Remplacer la cassette si les dépôts ne partent plus"
+  ],
+  "sources": [
+   "https://camper.help/unangenehme-geruche-aus-der-toilettenkassetten-ursache-und-losungen/",
+   "https://www.promobil.de/tipps/camping-wc-basiswissen-18-fakten-campingklo-kassettentoilette/"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "Je voudrais remplacer ma cassette par des toilettes sèches à séparation",
+  "variantes": [
+   "Trenntoilette nachrüsten",
+   "toilettes sèches camping-car",
+   "wc sans chimie",
+   "composttoilet camper"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Modèles simples dès 120 € environ, modèles finis dès 1 000 €",
+   "Solides en sac dans la poubelle, urine dans des toilettes",
+   "Vérifier la place, l’aération et la hauteur d’assise",
+   "Autres pistes : cassette à sac, toilettes à combustion (chères, gaz et courant)"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/camping-wc-basiswissen-18-fakten-campingklo-kassettentoilette/",
+   "https://www.promobil.de/ratgeber/trenntoiletten-im-wohnmobil-die-umweltbewusste-alternative-kassetten-klos/"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "Où ai-je le droit de vider mes toilettes ?",
+  "variantes": [
+   "vider cassette où",
+   "vidange WC chimique interdite",
+   "Chemietoilette entsorgen",
+   "puis-je vider dans des WC publics"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Seulement aux points de vidange prévus : aires, campings, certaines stations",
+   "Jamais dans la nature, dans un égout de rue ou une bouche d’eau de pluie",
+   "Repérer les vidanges à l’avance avec une application",
+   "Sans produit chimique, des toilettes ordinaires peuvent être acceptées si l’exploitant est d’accord"
+  ],
+  "sources": [
+   "https://www.fritz-berger.de/blog/hilfe-beratung/hygiene-sanitaer/wo-und-wie-entleere-ich-die-chemietoilette/",
+   "https://www.alpacacamping.de/content/chemietoilette-entsorgen/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "En été, combien de temps puis-je garder l’eau dans mon réservoir ?",
+  "variantes": [
+   "eau croupie réservoir",
+   "eau du réservoir chaleur",
+   "Wasser kippt Tank",
+   "légionelle camping-car"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "c_tank_odeur",
+  "solutions_vues": [
+   "Par forte chaleur : changer l’eau tous les 3 à 5 jours ; jamais plus de 2 à 3 semaines sans l’utiliser",
+   "Eau trouble, odeur ou dépôt gluant : ne plus l’utiliser, vider, nettoyer et désinfecter",
+   "Nettoyer réservoir et tuyaux deux fois par an avec un produit pour réservoir d’eau potable",
+   "Boire de l’eau en bouteille ou filtrée"
+  ],
+  "sources": [
+   "https://www.promobil.de/zubehoer/6-tipps-wie-ihr-wasser-im-wohnmobil-trotz-sommerhitze-nicht-kippt/",
+   "https://www.fritz-berger.de/blog/hilfe-beratung/hygiene-sanitaer/frischwassertank-im-wohnmobil-reinigen/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Combien d’eau faut-il par jour et par personne ?",
+  "variantes": [
+   "consommation eau camping-car",
+   "mon eau ne tient que 2 jours",
+   "Wasserverbrauch Wohnmobil"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "p_eau",
+  "solutions_vues": [
+   "Très économe : 10 à 15 litres par personne et par jour ; en vrai plutôt 20 à 30 litres",
+   "Pommeau de douche économe avec bouton d’arrêt, robinet à mousseur",
+   "Se doucher au camping ou à la piscine",
+   "Bidons ou réservoir souple en réserve",
+   "Le plus petit réservoir (eaux grises ou cassette) décide de l’autonomie"
+  ],
+  "sources": [
+   "https://www.promobil.de/ihr-traum-vom-freien-campen-mit-dieser-checkliste-wird-er-endlich-wahr/",
+   "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Combien de temps puis-je tenir sans me brancher ? Comment le calculer ?",
+  "variantes": [
+   "autonomie camping-car calcul",
+   "combien d’ampères par jour",
+   "Autarkie berechnen",
+   "bilan électrique"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "p_autonomie",
+  "solutions_vues": [
+   "Couple avec téléphone, éclairage, pompe, ordinateur et télé : environ 480 Wh par jour ; famille de 4 : 850 Wh (ADAC)",
+   "100 Ah lithium = environ 960 Wh utilisables ; 100 Ah AGM = environ 600 Wh",
+   "Panneau de 140 W : environ 470 Wh par jour en moyenne (test promobil)",
+   "Noter ses consommations pendant quelques jours",
+   "Ce qui arrête en premier : souvent la cassette ou l’eau, pas le courant"
+  ],
+  "sources": [
+   "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/",
+   "https://www.promobil.de/ihr-traum-vom-freien-campen-mit-dieser-checkliste-wird-er-endlich-wahr/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Je veux ma machine à café et mon sèche-cheveux partout : que faut-il installer ?",
+  "variantes": [
+   "convertisseur 230 V",
+   "Wechselrichter Kaffeemaschine",
+   "quelle puissance de convertisseur",
+   "koffiezetapparaat camper"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": "p_appareils",
+  "solutions_vues": [
+   "Batterie lithium assez grosse, booster de charge en roulant, chargeur compatible, puis convertisseur pur sinus",
+   "Appareil combiné chargeur-convertisseur avec priorité au secteur : moins de câblage",
+   "Pose par un atelier : câbles gros et courts, fusible",
+   "Moins cher : cafetière au gaz, sèche-cheveux au camping"
+  ],
+  "sources": [
+   "https://www.promobil.de/zubehoer/wechselrichter-nachruesten-einbau-app-und-netzvorrangschaltung/",
+   "https://www.promobil.de/tipps/stromverbrauch-wohnmobil-umfrage/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Comment économiser ma batterie sans rien acheter ?",
+  "variantes": [
+   "économiser batterie camping-car",
+   "petits consommateurs cachés",
+   "Standby Verbraucher"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": "p_autonomie",
+  "solutions_vues": [
+   "Couper vraiment antenne, télé et routeur (pas en veille)",
+   "Baisser ou couper le chauffage en partant",
+   "Recharger téléphones et ordinateurs en roulant",
+   "Remplacer les ampoules restantes par des LED",
+   "Couper l’interrupteur général quand on s’absente longtemps"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/stromverbrauch-wohnmobil-umfrage/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Même en roulant longtemps, ma batterie cellule n’est jamais pleine",
+  "variantes": [
+   "la batterie cellule charge mal en roulant",
+   "Euro 6 alternateur",
+   "Ladebooster nötig ?"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "nocharge",
+  "solutions_vues": [
+   "Sur les véhicules récents, l’alternateur ralentit dès que la batterie moteur est pleine",
+   "Installer un booster de charge : environ 25 A pour 100 Ah de batterie (repère promobil)",
+   "Obligatoire avec une batterie lithium",
+   "Pose par l’atelier ou le magasin"
+  ],
+  "sources": [
+   "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Faut-il changer la courroie de distribution si j’ai peu roulé ?",
+  "variantes": [
+   "courroie Ducato 2.3 âge",
+   "Zahnriemen Wohnmobil Alter",
+   "courroie 10 ans 30 000 km",
+   "distributieriem camper"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Oui : sur un camping-car, la limite d’âge arrive presque toujours avant la limite de kilomètres",
+   "Regarder dans le carnet la date du dernier changement et la règle du constructeur (km ou années)",
+   "Une courroie qui casse détruit le moteur (Ducato 2.3 : moteur à courroie)",
+   "La faire changer par un garage, avec la pompe à eau"
+  ],
+  "sources": [
+   "https://kfz-dietrich.com/blog/fiat-ducato-wohnmobil-basis-typische-probleme/"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Le moteur broute, manque de puissance, un voyant s’allume (vanne EGR encrassée)",
+  "variantes": [
+   "EGR Ducato",
+   "perte de puissance camping-car",
+   "moteur en mode secours vanne EGR"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_modedegrade",
+  "solutions_vues": [
+   "Ne pas forcer : lever le pied et noter les circonstances",
+   "Encrassement vu vers 80 000 à 120 000 km sur Ducato",
+   "Éviter les trajets très courts à froid, rouler de temps en temps à régime soutenu",
+   "Faire lire les défauts et nettoyer ou remplacer la vanne au garage"
+  ],
+  "sources": [
+   "https://kfz-dietrich.com/blog/fiat-ducato-wohnmobil-basis-typische-probleme/"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Le filtre à particules se bouche parce que je fais des petits trajets",
+  "variantes": [
+   "FAP camping-car",
+   "régénération interrompue",
+   "DPF Wohnmobil Kurzstrecke"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_modedegrade",
+  "solutions_vues": [
+   "Ne pas couper le moteur pendant une régénération",
+   "Faire régulièrement un trajet plus long sur route",
+   "Si le voyant reste allumé : garage sans attendre"
+  ],
+  "sources": [
+   "https://kfz-dietrich.com/blog/fiat-ducato-wohnmobil-basis-typische-probleme/"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Ça sent les gaz ou ça souffle au moteur : joints d’injecteurs",
+  "variantes": [
+   "joint injecteur cuivre Ducato",
+   "tchouc tchouc moteur",
+   "bruit de souffle injecteur"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Écouter un souffle régulier moteur ouvert, sans toucher",
+   "Usure vue vers 100 000 à 150 000 km sur Ducato",
+   "Faire remplacer les joints avant que l’injecteur ne se colle (garage)"
+  ],
+  "sources": [
+   "https://kfz-dietrich.com/blog/fiat-ducato-wohnmobil-basis-typische-probleme/"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Le véhicule broute et saute en marche arrière, surtout en montée",
+  "variantes": [
+   "broutement marche arrière Ducato",
+   "embrayage saccade recul",
+   "Ruckeln beim Rückwärtsfahren"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "x_marchearriere",
+  "solutions_vues": [
+   "Reculer avec le moins de charge possible, sans faire patiner",
+   "Éviter de reculer en montée : se garer dans l’autre sens",
+   "Faire contrôler l’embrayage et les supports moteur au garage",
+   "Véhicule sous garantie : le signaler par écrit"
+  ],
+  "sources": [
+   "https://www.promobil.de/werkstatt/ruckeln-beim-rueckwaertsfahren/"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "La boîte robotisée Comfort-Matic affiche « vitesse non disponible » ou passe au point mort",
+  "variantes": [
+   "Comfort-Matic panne",
+   "vitesse non disponible Ducato",
+   "Gang nicht verfügbar"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_boiteauto",
+  "solutions_vues": [
+   "S’arrêter, couper le contact, attendre et redémarrer",
+   "Ne jamais retenir le véhicule en côte avec l’accélérateur : frein à main ou frein",
+   "Faire changer le liquide du système selon l’âge",
+   "Réparation souvent chère (4 300 à 4 900 € cités par des lecteurs) : demander un second avis"
+  ],
+  "sources": [
+   "https://www.promobil.de/werkstatt/ducato-comfort-matic-leser-berichten-von-teuren-pannen/"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Le message AdBlue annonce que le moteur ne redémarrera plus dans quelques kilomètres",
+  "variantes": [
+   "AdBlue compte à rebours",
+   "kein Motorstart in 300 km",
+   "SCR Ducato erreur"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_adblue",
+  "solutions_vues": [
+   "Photographier le message et noter les kilomètres restants",
+   "Vérifier le niveau d’AdBlue, sans trop remplir",
+   "Contrôler la batterie moteur : une tension faible provoque de faux défauts",
+   "Ne pas faire effacer le défaut sans chercher la cause",
+   "Garage avant la fin du compte à rebours : une fois arrêté, il ne repart plus"
+  ],
+  "sources": [
+   "https://kfz-dietrich.com/blog/fiat-ducato-2-3-multijet-adblue-scr-notlauf-diagnose/"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "L’AdBlue a cristallisé après des mois d’arrêt",
+  "variantes": [
+   "cristaux blancs AdBlue",
+   "AdBlue vieux",
+   "AdBlue kristallisiert Wohnmobil"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_adblue",
+  "solutions_vues": [
+   "Ne pas laisser un fond de réservoir des mois : rouler et consommer",
+   "Essuyer tout de suite un débordement",
+   "Si un voyant s’allume : contrôle au garage, pas de produit maison"
+  ],
+  "sources": [
+   "https://kfz-dietrich.com/blog/fiat-ducato-2-3-multijet-adblue-scr-notlauf-diagnose/",
+   "https://www.camperforum.nl/viewtopic.php?p=2386719"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Il y a une boue noire dans mon gazole (bactéries), le filtre se bouche",
+  "variantes": [
+   "peste du diesel",
+   "bactéries gazole",
+   "Dieselpest",
+   "diesel bacterie camper"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Elle se forme quand le gazole reste des mois avec un peu d’eau",
+   "Rouler régulièrement plutôt que laisser dormir",
+   "Stocker réservoir plein (moins de condensation) et avec un additif anti-bactéries adapté",
+   "Si le moteur cale ou manque de puissance : nettoyage du réservoir et du filtre au garage (1 000 à 2 000 € cités)"
+  ],
+  "sources": [
+   "https://www.promobil.de/ratgeber/reisemobil-tanken-dieselpest-schaeden-vermeiden/"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "De l’eau coule dans la cabine sur les pieds du passager",
+  "variantes": [
+   "eau cabine Ducato",
+   "tapis mouillé camping-car cabine",
+   "Wasser im Fußraum"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "x_cabine_eau",
+  "solutions_vues": [
+   "Ouvrir le capot : enlever les feuilles qui bouchent les évacuations sous le pare-brise",
+   "Regarder les joints de porte et le bas du pare-brise",
+   "Clim en marche : le tuyau d’évacuation peut être bouché",
+   "Sécher vite pour éviter l’oxydation des prises électriques sous le tapis",
+   "Si l’eau revient : garage"
+  ],
+  "sources": [
+   "https://carwiki.de/fiat-ducato-wasser-fussraum-kofferraum"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Depuis la pose d’un accessoire électrique, des voyants bizarres s’allument",
+  "variantes": [
+   "faux contacts après pose accessoire",
+   "défaut électronique après montage",
+   "CAN-Bus Fehler Nachrüstung"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "dash",
+  "solutions_vues": [
+   "Noter quel accessoire a été posé et quand",
+   "Le débrancher (fusible) et voir si les voyants disparaissent",
+   "Faire reprendre le branchement par un professionnel : on ne se pique pas au hasard sur le faisceau du porteur"
+  ],
+  "sources": [
+   "https://kfz-dietrich.com/blog/fiat-ducato-wohnmobil-basis-typische-probleme/"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Mes pneus ont encore du profil mais ils ont plus de 6 ans : faut-il les changer ?",
+  "variantes": [
+   "âge pneus camping-car",
+   "DOT pneu",
+   "pneus craquelés",
+   "Reifenalter Wohnmobil"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "tyres",
+  "solutions_vues": [
+   "Lire la date DOT sur le flanc (semaine et année)",
+   "Craquelures, hernies ou plats : à changer tout de suite",
+   "L’ANWB conseille 10 ans maximum ; certains assureurs demandent 6 ans",
+   "Choisir des pneus prévus pour camping-car (marquage CP) avec le bon indice de charge"
+  ],
+  "sources": [
+   "https://www.anwb.nl/wegenwacht/informatie/tips/op-pad-met-je-caravan-of-camper"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Mes pneus font des plats après l’hiver et ça vibre au printemps",
+  "variantes": [
+   "méplats pneus stockage",
+   "Standplatten",
+   "vierkante banden camper"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_vibre",
+  "solutions_vues": [
+   "Avant le stockage : gonfler environ 0,5 bar de plus",
+   "Déplacer le véhicule d’un demi-tour de roue de temps en temps",
+   "Utiliser des cales arrondies prévues pour cela, vendues en magasin",
+   "Au printemps, remettre la bonne pression avant de rouler"
+  ],
+  "sources": [
+   "https://www.anwb.nl/wegenwacht/informatie/tips/op-pad-met-je-caravan-of-camper"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Quelle pression mettre dans mes pneus et quand la mesurer ?",
+  "variantes": [
+   "pression pneus 5,5 bar",
+   "bandenspanning camper",
+   "mesurer à froid"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "tyres",
+  "solutions_vues": [
+   "Regarder l’étiquette de la portière et le poids réel de chaque essieu",
+   "Mesurer à froid : au moins 2 heures après avoir roulé",
+   "Contrôler une fois par mois et avant chaque départ",
+   "Souvent 4,5 à 5,5 bar en camping-car ; trop gonflé, le véhicule rebondit et freine moins bien",
+   "La pression monte d’environ 0,5 bar pour 20 °C de plus : ne pas dégonfler à chaud"
+  ],
+  "sources": [
+   "https://www.unive.nl/camperverzekering/bandenspanning-camper"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Mes freins sentent le chaud dans une longue descente",
+  "variantes": [
+   "descente col camping-car",
+   "freins qui chauffent",
+   "frein moteur",
+   "afdaling camper remmen"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "x_descente",
+  "solutions_vues": [
+   "Descendre dans la vitesse où l’on serait monté",
+   "Freiner fort et court, puis relâcher, au lieu de garder le pied dessus",
+   "S’arrêter et laisser refroidir sans mettre le frein à main si ça fume",
+   "Faire contrôler le liquide de frein et les plaquettes avant la montagne"
+  ],
+  "sources": [
+   "https://www.anwb.nl/wegenwacht/informatie/tips/op-pad-met-je-caravan-of-camper"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "L’assistance me dit que ma panne était évitable : que vérifier avant les vacances ?",
+  "variantes": [
+   "contrôle avant départ camping-car",
+   "batterie faible huile basse",
+   "vakantiecheck camper"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "winter",
+  "solutions_vues": [
+   "Niveau d’huile et liquide de refroidissement (souvent trop bas, contrôle ANWB 2025)",
+   "État de la batterie moteur (point faible n° 1 des véhicules qui roulent peu)",
+   "Âge et pression des pneus",
+   "Peser le véhicule chargé",
+   "Faire ce contrôle deux semaines avant, pas la veille"
+  ],
+  "sources": [
+   "https://www.anwb.nl/over-anwb/nieuws/2025/juli/vakantiecheck-2025-slechte-accus-en-overbeladen-caravans",
+   "https://www.anwb.nl/over-anwb/nieuws/2024/september/anwb-alarmcentrale-blikt-terug-op-druk-hoogseizoen"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Sur mon camping-car récent, charnières, tiroirs et boutons poussoirs lâchent",
+  "variantes": [
+   "meubles qui se démontent",
+   "push-lock cassé neuf",
+   "Möbel Wohnmobil defekt",
+   "tiroir qui déraille"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "deja": "p_placard",
+  "solutions_vues": [
+   "Resserrer les vis à la main, sans forcer (panneaux légers)",
+   "Alléger les placards hauts : le lourd va en bas",
+   "Remplacer le bouton poussoir ou la charnière par une pièce du magasin d’accessoires",
+   "Véhicule jeune : déclarer en garantie (1 propriétaire sur 3 touché jusqu’à 4 ans)"
+  ],
+  "sources": [
+   "https://www.promobil.de/weitere-ratgeber/neu-gekauft-schon-defekt-die-haeufigsten-probleme-junger-wohnmobile/"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Mon frigo à gaz refroidit mal parce que le camping-car n’est pas droit",
+  "variantes": [
+   "frigo à absorption pente",
+   "frigo ne fait plus de froid sur terrain en pente",
+   "Absorberkühlschrank Schräglage"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "h_frigo",
+  "solutions_vues": [
+   "Poser un petit niveau à bulle dans le frigo",
+   "Au-delà d’environ 2,5 à 3 degrés, un frigo à absorption perd de sa force, même branché sur la borne",
+   "Mettre des cales de mise à niveau",
+   "Un frigo à compresseur supporte bien mieux la pente"
+  ],
+  "sources": [
+   "https://www.promobil.de/weitere-ratgeber/wohnmobil-schraeg-geparkt-warum-sie-probleme-bekommen/"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Mon frigo à absorption ne tient plus le froid dès qu’il fait 30 °C dehors",
+  "variantes": [
+   "frigo canicule",
+   "Kühlschrank kühlt nicht bei Hitze",
+   "koelkast camper warm weer"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "p_frigochaud",
+  "solutions_vues": [
+   "Garer le côté frigo à l’ombre",
+   "Dégager et dépoussiérer les grilles extérieures, surtout celle du haut",
+   "Refroidir le frigo la veille, sur 230 V, et y mettre des aliments déjà froids",
+   "Ne pas le bourrer : l’air doit circuler",
+   "Faire poser des ventilateurs derrière les grilles (kit de magasin)"
+  ],
+  "sources": [
+   "https://www.promobil.de/weitere-ratgeber/wohnmobil-kuehlschrank-kuehlt-nicht-bei-hitze-6-tipps-die-helfen/",
+   "https://www.fritz-berger.de/blog/hilfe-beratung/technikratgeber/kuehlschrankventilator-im-wohnwagen-und-wohnmobil-einbauen/"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "En roulant, mon frigo sur 12 V ne refroidit pas",
+  "variantes": [
+   "frigo 12 V en route",
+   "Kühlschrank 12 V nur halten",
+   "frigo tiède à l’arrivée"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "h_frigo",
+  "solutions_vues": [
+   "C’est normal pour un frigo à absorption : le 12 V garde le froid mais n’en fabrique presque pas",
+   "Le refroidir à fond avant de partir (230 V ou gaz)",
+   "Limiter les ouvertures pendant la route",
+   "Pour de longs trajets : penser à un frigo à compresseur"
+  ],
+  "sources": [
+   "https://www.promobil.de/weitere-ratgeber/wohnmobil-kuehlschrank-kuehlt-nicht-bei-hitze-6-tipps-die-helfen/",
+   "https://roadsurfer.com/de/blog/wohnmobil-ratgeber/wohnmobilkuehlschrank/"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Quand le compresseur du frigo démarre, la lumière baisse ou le chauffage se coupe",
+  "variantes": [
+   "chute de tension frigo compresseur",
+   "frigo compresseur coupe tout",
+   "spanningsval koelkast"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "x_compstop",
+  "solutions_vues": [
+   "Mesurer la tension de la batterie au repos puis frigo en marche (multimètre, 12 V)",
+   "Regarder si les cosses de batterie sont propres et serrées",
+   "Un porte-fusible chaud ou jauni montre un mauvais contact : à remplacer",
+   "Si la batterie est bonne : faire contrôler les câbles trop fins par l’atelier"
+  ],
+  "sources": [
+   "https://www.camperforum.nl/viewtopic.php?t=8492846"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "climat",
+  "probleme": "La clim de toit goutte à l’intérieur quand je suis garé en pente",
+  "variantes": [
+   "clim goutte dans le camping-car",
+   "Klimaanlage tropft Wohnmobil",
+   "airco lekt"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "x_climgoutte",
+  "solutions_vues": [
+   "Se remettre à niveau : Truma donne 8 % de pente au maximum pour certaines clims",
+   "Vérifier que les trous d’évacuation sur le toit ne sont pas bouchés par des feuilles",
+   "Si ça goutte encore à plat : atelier"
+  ],
+  "sources": [
+   "https://www.promobil.de/weitere-ratgeber/wohnmobil-schraeg-geparkt-warum-sie-probleme-bekommen/"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Mon chauffage gazole se met en défaut quand je suis en pente ou avec peu de gazole",
+  "variantes": [
+   "chauffage diesel réservoir bas",
+   "Dieselheizung Schräglage Störung",
+   "Truma D manque de carburant"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "g_trumad",
+  "solutions_vues": [
+   "Le chauffage ne puise plus quand il reste peu de gazole : faire le plein (il garde une réserve pour rouler)",
+   "Se garer à plat",
+   "Relancer le chauffage après un arrêt complet",
+   "Si le défaut revient à plat avec le plein : atelier"
+  ],
+  "sources": [
+   "https://www.promobil.de/weitere-ratgeber/wohnmobil-schraeg-geparkt-warum-sie-probleme-bekommen/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "L’eau reste dans un coin du bac à douche",
+  "variantes": [
+   "douche ne se vide pas en pente",
+   "Wasser steht in der Dusche",
+   "une seule évacuation douche"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_doucheevac",
+  "solutions_vues": [
+   "Se mettre à niveau ou incliner légèrement vers l’évacuation",
+   "Une douche à deux évacuations se vide mieux : vérifier que la deuxième n’est pas bouchée",
+   "Nettoyer le siphon et la bonde",
+   "Une eau qui reste finit par sentir : passer la raclette"
+  ],
+  "sources": [
+   "https://www.promobil.de/weitere-ratgeber/wohnmobil-schraeg-geparkt-warum-sie-probleme-bekommen/"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Mon chauffage à eau (Alde) perd son liquide ou le vase d’expansion se vide",
+  "variantes": [
+   "fuite Alde",
+   "niveau glycol qui baisse",
+   "Alde Heizung undicht"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_alde",
+  "solutions_vues": [
+   "Regarder le niveau dans le vase d’expansion et le noter chaque semaine",
+   "Chercher des traces roses, bleues ou collantes près des raccords et des convecteurs",
+   "Pas de produit colmatant : il peut boucher la pompe et les tuyaux",
+   "Compléter seulement avec le liquide prévu, puis faire trouver la fuite à l’atelier"
+  ],
+  "sources": [
+   "https://ducatoforum.de/forum2018/forum/index.php?thread%2F152627-alde-heizung-undicht%2F=",
+   "https://www.wohnmobilforum.de/w-t35607.html"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "La pompe de mon chauffage gazole claque et il ne démarre plus après une panne sèche",
+  "variantes": [
+   "pompe à gazole chauffage qui claque",
+   "prise d’air chauffage diesel",
+   "Dieselheizung Luft in der Leitung"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "g_web",
+  "solutions_vues": [
+   "Refaire le plein puis relancer plusieurs fois : la pompe doit se réamorcer",
+   "Une pompe qui claque fort tourne à vide",
+   "Batterie faible ou câble trop fin : le chauffage se coupe au démarrage",
+   "S’il fume ou refuse encore : atelier"
+  ],
+  "sources": [
+   "https://www.camperforum.nl/viewtopic.php?t=8474388",
+   "https://www.camperforum.nl/viewtopic.php?t=8453105"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "energie",
+  "probleme": "Mon booster ne charge pas quand il fait soleil et que je roule",
+  "variantes": [
+   "booster et solaire en conflit",
+   "booster coupe",
+   "Ladebooster Solar gleichzeitig"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_booster",
+  "solutions_vues": [
+   "Le panneau solaire fait monter la tension : le booster peut croire la batterie pleine",
+   "Regarder les deux appareils : est-ce que la batterie est vraiment pleine ?",
+   "Faire vérifier les réglages (type de batterie identique partout) à l’atelier"
+  ],
+  "sources": [
+   "https://camperforum.nl/viewtopic.php?p=2377346"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "energie",
+  "probleme": "Un porte-fusible de ma batterie a fondu",
+  "variantes": [
+   "fusible fondu batterie cellule",
+   "porte-fusible chaud",
+   "zekeringhouder gesmolten"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "burn",
+  "solutions_vues": [
+   "Couper tout et débrancher la charge",
+   "Ne pas remettre un fusible plus fort",
+   "Faire remplacer porte-fusible et cosses, et vérifier la section des câbles à l’atelier",
+   "Souvent vu après une pose de lithium ou d’un convertisseur sans revoir les câbles ni poser de booster"
+  ],
+  "sources": [
+   "https://camperforum.nl/viewtopic.php?p=2377346"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "gaz",
+  "probleme": "À quel âge faut-il changer le détendeur et les tuyaux de gaz ?",
+  "variantes": [
+   "date détendeur gaz",
+   "tuyau gaz périmé",
+   "Druckregler 10 Jahre",
+   "gasslang vervangen"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": "h_gaz",
+  "solutions_vues": [
+   "Lire la date marquée sur le détendeur et sur la lyre",
+   "Allemagne : 10 ans maximum pour détendeur et tuyaux souples ; en France, regarder la date limite imprimée sur le tuyau",
+   "Date illisible, tuyau craquelé ou collant : à remplacer",
+   "Faire faire le remplacement et l’essai d’étanchéité par un professionnel"
+  ],
+  "sources": [
+   "https://www.adac.de/news/gaspruefung-camper-wohnwagen/",
+   "https://kfz-dietrich.com/blog/wohnmobil-gasanlage-pruefpflicht-tüv/"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "J’achète un camping-car allemand : c’est quoi le contrôle gaz G607 ?",
+  "variantes": [
+   "Gasprüfung G607",
+   "carnet jaune gaz",
+   "contrôle gaz obligatoire Allemagne"
+  ],
+  "type": "admin",
+  "frequence": 2,
+  "deja": null,
+  "solutions_vues": [
+   "Contrôle de l’installation gaz tous les deux ans, redevenu obligatoire en Allemagne le 19 juin 2025",
+   "Demander le carnet de contrôle gaz au vendeur : c’est une bonne preuve d’entretien",
+   "Défaut le plus courant : détendeur de plus de 10 ans",
+   "En France, faire quand même vérifier l’étanchéité du gaz régulièrement"
+  ],
+  "sources": [
+   "https://www.adac.de/news/gaspruefung-camper-wohnwagen/",
+   "https://www.test.de/Neue-Pruefordnung-Gaspruefung-wieder-Pflicht-fuer-Camper-6228243-0/"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "À l’étranger, ma bouteille de gaz est vide et on refuse de me l’échanger",
+  "variantes": [
+   "changer bouteille gaz étranger",
+   "adaptateur gaz Europe",
+   "Gasflasche Ausland",
+   "gasfles buitenland adapter"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "p_gazetranger",
+  "solutions_vues": [
+   "Chaque pays a ses raccords : une bouteille française ne s’échange pas ailleurs",
+   "Kit de raccords pour bouteilles étrangères (4 raccords couvrent environ 24 pays, 25 à 40 €)",
+   "Acheter ou louer une bouteille du pays si on reste longtemps",
+   "Partir avec deux bouteilles pleines",
+   "Pour voyager souvent : bouteille rechargeable au GPL, posée par un professionnel"
+  ],
+  "sources": [
+   "https://www.promobil.de/zubehoer/gasflaschen-adapter-fuer-europa-entnahme-und-fuellung-leicht-erklaert/",
+   "https://camperstyle.de/gas-adapter-camping-europa/",
+   "https://www.fritz-berger.de/blog/hilfe-beratung/strom-gas/gas-im-ausland-das-muss-du-als-camper-wissen/"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Puis-je remplir moi-même ma bouteille de gaz à la pompe GPL ?",
+  "variantes": [
+   "remplir bouteille propane GPL",
+   "Gasflasche selbst füllen",
+   "zelf gasfles vullen"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_pleingpl",
+  "solutions_vues": [
+   "Non pour une bouteille d’échange : interdit dans beaucoup de pays et dangereux (pas d’arrêt à 80 %)",
+   "Seulement avec une bouteille ou un réservoir prévu pour, avec arrêt automatique",
+   "À l’étranger, certaines stations remplissent pour vous avec un raccord adapté"
+  ],
+  "sources": [
+   "https://camperstyle.de/gas-adapter-camping-europa/",
+   "https://www.test.de/Camping-Gasflaschen-Anschluss-verpasst-6024548-0/"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Comment avoir du gaz en Norvège ou en Suède ?",
+  "variantes": [
+   "gaz Norvège bouteille",
+   "AGA Linde bouteille",
+   "gas Noorwegen camper"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_gazetranger",
+  "solutions_vues": [
+   "Partir avec deux bouteilles pleines de propane",
+   "Raccord pour les bouteilles nordiques dans le kit européen",
+   "Des stations remplissent les réservoirs GPL (chaînes spécialisées en Norvège)",
+   "Chauffer au gazole ou à l’électricité au camping pour garder le gaz"
+  ],
+  "sources": [
+   "https://loudavymkrokem.cz/nl/noorwegen-camper-regels/",
+   "https://camperstyle.de/gas-adapter-camping-europa/"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "À −25 °C, le gaz n’arrive plus alors que la bouteille est pleine de propane",
+  "variantes": [
+   "gaz gelé conduite",
+   "Gasleitung eingefroren",
+   "propane grand froid"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "nogas",
+  "solutions_vues": [
+   "Vérifier que c’est bien du propane et pas du butane (le butane ne donne plus sous 0 °C)",
+   "L’humidité peut geler dans le détendeur : un réchauffeur de détendeur prévu pour cela existe",
+   "Garder une deuxième source de chaleur (électrique au camping, gazole)",
+   "Ne jamais chauffer une bouteille ou une conduite avec une flamme"
+  ],
+  "sources": [
+   "https://www.promobil.de/touren/winter-wohnwagen-reise-nordkap/"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "securite",
+  "probleme": "Comment éviter que les voleurs entrent par la cabine la nuit ?",
+  "variantes": [
+   "porte de cabine ouverte la nuit",
+   "vol pendant le sommeil",
+   "sangle portières camping-car"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "p_vol",
+  "solutions_vues": [
+   "Passer la ceinture dans la poignée de porte et la boucler, ou poser une sangle entre les deux portières",
+   "Verrous supplémentaires sur portes de cabine et de cellule (magasin d’accessoires)",
+   "Renforts de baies",
+   "Quitter les aires d’autoroute pour dormir"
+  ],
+  "sources": [
+   "https://www.test.de/Einbruch-und-Diebstahlschutz-beim-Campingmobil-Im-Optimalfall-ist-nichts-zu-holen-5760448-0/"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "On peut voler mon fourgon sans clé (copie du signal) : comment l’éviter ?",
+  "variantes": [
+   "vol par relais clé",
+   "keyless Ducato",
+   "Funkschlüssel Relay Angriff"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_vol",
+  "solutions_vues": [
+   "Ranger la clé dans une pochette qui bloque les ondes",
+   "Antivol visible : canne de volant, bloque-pédales",
+   "Traceur caché avec sa propre batterie, en plus de l’alarme : les brouilleurs de GPS existent"
+  ],
+  "sources": [
+   "https://www.test.de/Einbruch-und-Diebstahlschutz-beim-Campingmobil-Im-Optimalfall-ist-nichts-zu-holen-5760448-0/"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "On m’a volé mes papiers en voyage : que faire ?",
+  "variantes": [
+   "papiers volés étranger",
+   "copie passeport cloud",
+   "Ausweis gestohlen Urlaub"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Avant de partir : photographier papiers, carte grise, permis et assurance, et les garder en ligne et sur le téléphone",
+   "Porter plainte sur place : le papier de la police sert de justificatif",
+   "Appeler le consulat pour un papier provisoire",
+   "Bloquer les cartes bancaires tout de suite"
+  ],
+  "sources": [
+   "https://www.test.de/Einbruch-und-Diebstahlschutz-beim-Campingmobil-Im-Optimalfall-ist-nichts-zu-holen-5760448-0/"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "En Norvège, ai-je le droit de dormir partout avec mon camping-car ?",
+  "variantes": [
+   "droit d’accès à la nature Norvège",
+   "allemannsretten camping-car",
+   "wildkamperen Noorwegen camper"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Le droit de nature vaut pour les tentes, pas pour les véhicules : on reste sur route et parking",
+   "À 150 m au moins des maisons",
+   "Lofoten et lieux très fréquentés : interdictions de nuit affichées",
+   "Cap Nord : durée de stationnement limitée",
+   "Une nuit en camping coûte environ 350 à 550 couronnes"
+  ],
+  "sources": [
+   "https://loudavymkrokem.cz/nl/noorwegen-camper-regels/"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Comment payer les péages et les ferries en Norvège avec un camping-car ?",
+  "variantes": [
+   "AutoPASS camping-car",
+   "péage Norvège 3,5 t",
+   "ferry Norvège tarif longueur"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Commander le badge AutoPASS 2 à 4 semaines avant : 20 % de moins",
+   "Plus de 3,5 t : badge obligatoire, sinon tarif camion et grosse amende",
+   "Ferries payés à la longueur (seuil vers 6 m) : un compte prépayé baisse beaucoup le prix"
+  ],
+  "sources": [
+   "https://loudavymkrokem.cz/nl/noorwegen-camper-regels/"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Combien de kilomètres prévoir par jour en Norvège ?",
+  "variantes": [
+   "étapes Norvège camping-car",
+   "routes étroites Norvège",
+   "Trollstigen camping-car"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "150 à 200 km par jour, pas plus : routes étroites, ferries, tunnels",
+   "Se ranger sur les places marquées M pour laisser croiser",
+   "Regarder la longueur autorisée sur les routes de montagne",
+   "Respecter les limites : amendes parmi les plus chères d’Europe"
+  ],
+  "sources": [
+   "https://loudavymkrokem.cz/nl/noorwegen-camper-regels/"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Pneus hiver et chaînes : que faut-il en Norvège, Autriche ou Allemagne l’hiver ?",
+  "variantes": [
+   "pneus neige obligatoires Autriche",
+   "Winterreifenpflicht Wohnmobil",
+   "chaînes plus de 3,5 t Norvège"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "x_neige",
+  "solutions_vues": [
+   "Pneus marqués avec la montagne et le flocon (3PMSF)",
+   "Norvège, plus de 3,5 t : pneus hiver et chaînes à bord de mi-novembre à fin mars",
+   "Garder au moins 4 mm de profil en hiver",
+   "S’entraîner à monter les chaînes à la maison"
+  ],
+  "sources": [
+   "https://loudavymkrokem.cz/nl/noorwegen-camper-regels/"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Mon camping-car diesel peut-il entrer dans les villes étrangères (zones à faibles émissions) ?",
+  "variantes": [
+   "ZFE Europe camping-car",
+   "Umweltplakette Crit’Air Belgique LEZ",
+   "milieuzone buitenland camper",
+   "zone écologique Espagne"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Allemagne : vignette verte à coller, valable à vie",
+   "Belgique (Anvers, Bruxelles, Gand) : diesel Euro 5 au minimum, inscription ou ticket journée, contrôle par caméras",
+   "Espagne : villes de plus de 50 000 habitants ; la vignette Crit’Air est acceptée presque partout, sauf Barcelone (inscription)",
+   "Genève : vignette locale, Crit’Air acceptée",
+   "Le plus simple : dormir en périphérie et prendre les transports"
+  ],
+  "sources": [
+   "https://www.nkc.nl/artikel/milieuzones-en-tolregeling-in-het-buitenland/"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Vignette ou boîtier : comment payer l’autoroute en Autriche et en Suisse ?",
+  "variantes": [
+   "vignette Autriche camping-car",
+   "GO-Box",
+   "redevance poids lourds Suisse camping-car"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Autriche jusqu’à 3,5 t : vignette (numérique possible) ; plus de 3,5 t : boîtier GO-Box",
+   "Suisse jusqu’à 3,5 t : vignette annuelle ; plus de 3,5 t : redevance à la journée via l’appli officielle",
+   "L’Allemagne ne fait pas payer les camping-cars",
+   "Acheter la vignette numérique assez tôt et sur le site officiel seulement"
+  ],
+  "sources": [
+   "https://www.nkc.nl/artikel/milieuzones-en-tolregeling-in-het-buitenland/"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "J’ai pris une autoroute française sans barrière : comment payer ?",
+  "variantes": [
+   "flux libre péage",
+   "péage sans barrière A13",
+   "betalen tol zonder slagboom"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Payer en ligne sous 72 heures sur le site officiel, avec la plaque",
+   "Un badge de télépéage évite d’y penser",
+   "Attention aux faux SMS et aux faux sites de péage"
+  ],
+  "sources": [
+   "https://www.nkc.nl/artikel/milieuzones-en-tolregeling-in-het-buitenland/"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Quelles petites règles de conduite changent selon le pays ?",
+  "variantes": [
+   "règles routières Europe camping-car",
+   "feux de jour obligatoires",
+   "alcool zéro Hongrie"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Alcool : zéro toléré en Tchéquie et Hongrie",
+   "Feux allumés de jour obligatoires dans plusieurs pays",
+   "Gilet, triangle : un gilet par personne à portée de main",
+   "Vérifier la vitesse autorisée pour plus de 3,5 t : elle est plus basse"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/wohnmobil-verkehrsvorschriften-europa/"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Quels pays interdisent de dormir hors camping en camping-car ?",
+  "variantes": [
+   "wildcampen Europe",
+   "amende nuit parking Croatie",
+   "vrij staan met camper buitenland"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Croatie et Pays-Bas : interdit (jusqu’à 400 € et 500 € d’amende citées)",
+   "Portugal : règles strictes, amendes citées jusqu’à 600 €",
+   "Italie : dépend de la commune, amendes de 100 à 500 €",
+   "Belgique : une nuit tolérée, mais interdit sur la côte et en Flandre",
+   "Dans tous les pays : jamais dans une réserve naturelle",
+   "Demander à l’office de tourisme ou à la commune"
+  ],
+  "sources": [
+   "https://www.autozeitung.de/wo-darf-man-wildcampen-206376.html",
+   "https://www.promobil.de/tipps/stellplaetze-europa-regeln-fuer-wohnmobile/",
+   "https://www.oeamtc.at/autotouring/news/wildcampen-in-europa-80874490"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Quelle différence entre stationner et camper sur un parking ?",
+  "variantes": [
+   "store ouvert parking interdit",
+   "camper ou stationner",
+   "Übernachten oder Campen"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Rester dans le véhicule : pas de store, pas de table, pas de cales voyantes, rien dehors",
+   "Sur un terrain privé : demander l’accord du propriétaire",
+   "Un panneau interdit : on part, même tard"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/stellplaetze-europa-regeln-fuer-wohnmobile/"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Toutes les aires sont pleines le soir en été",
+  "variantes": [
+   "aire complète que faire",
+   "Stellplatz voll",
+   "camperplaats vol"
+  ],
+  "type": "manque",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Arriver avant 16 h",
+   "Avoir toujours deux adresses de rechange à moins de 20 km",
+   "Appli d’aires avec avis récents et réservation",
+   "Élargir à la campagne : ferme, domaine, petit camping",
+   "Voyager hors vacances scolaires"
+  ],
+  "sources": [
+   "https://www.promobil.de/ratgeber/was-camper-2025-wirklich-nervt-die-10-groessten-aergernisse/"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Mes voisins d’aire font du bruit ou laissent tourner leur moteur",
+  "variantes": [
+   "voisin bruyant camping",
+   "rücksichtslose Camper",
+   "groupe électrogène voisin",
+   "geluidsoverlast camping"
+  ],
+  "type": "vie",
+  "frequence": 5,
+  "deja": "x_bruitnuit",
+  "solutions_vues": [
+   "En parler poliment, tôt, en souriant",
+   "Demander au gérant plutôt que de se disputer",
+   "Changer d’emplacement avant la nuit",
+   "Bouchons d’oreilles et store occultant"
+  ],
+  "sources": [
+   "https://www.promobil.de/ratgeber/was-camper-2025-wirklich-nervt-die-10-groessten-aergernisse/",
+   "https://www.promobil.de/weitere-ratgeber/streit-zwischen-campern-was-sind-ihre-erfahrungen/"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Quelles règles de politesse sur une aire de camping-cars ?",
+  "variantes": [
+   "bonnes manières aire",
+   "Stellplatz-Knigge",
+   "ne pas se coller aux voisins"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Laisser de la distance, ne pas se coller à un véhicule seul",
+   "Fermer les portes doucement après 22 h, pas de manœuvre longue la nuit",
+   "Ne rien laisser dehors, ne pas traverser l’emplacement des autres",
+   "Vidanger seulement à la borne, sans que le tuyau d’eau propre touche la cassette",
+   "Chien en laisse, crottes ramassées",
+   "Repartir sans laisser de trace : c’est ce qui garde les aires ouvertes"
+  ],
+  "sources": [
+   "https://www.promobil.de/weitere-ratgeber/diese-camping-suenden-begehen-nur-horror-stellplatz-nachbarn/",
+   "https://www.promobil.de/tipps/stellplatz-knigge-15-benimm-regeln-fuer-wohnmobilisten-unterwegs/"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Où se garer pour visiter une ville avec un camping-car ?",
+  "variantes": [
+   "parking ville camping-car",
+   "trop haut pour le parking",
+   "Parken Stadt Wohnmobil",
+   "parkeren stad camper"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Parkings relais (P+R) sans barre de hauteur, puis tram ou bus",
+   "Vérifier sur la vue satellite qu’il y a la place de sortir",
+   "Vélo pliant ou électrique pour finir",
+   "Ne pas laisser d’objets visibles : un camping-car garé en ville attire les voleurs"
+  ],
+  "sources": [
+   "https://www.promobil.de/ratgeber/was-camper-2025-wirklich-nervt-die-10-groessten-aergernisse/"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Les aires et l’électricité deviennent chères : comment faire baisser la note ?",
+  "variantes": [
+   "prix aire camping-car",
+   "électricité payante camping",
+   "Stellplatz zu teuer"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Comparer le prix de l’électricité avant de brancher (5 € pour 2 kWh cités)",
+   "Chauffer et cuisiner au gaz quand le courant est cher",
+   "Panneaux solaires et batterie lithium (avec booster) pour se passer de la borne",
+   "Alterner nuits payantes et nuits gratuites autorisées",
+   "Cartes de réduction hors saison"
+  ],
+  "sources": [
+   "https://www.promobil.de/ratgeber/was-camper-2025-wirklich-nervt-die-10-groessten-aergernisse/"
+  ]
+ },
+ {
+  "theme": "famille",
+  "probleme": "Puis-je mettre un siège enfant sur la banquette de mon camping-car ?",
+  "variantes": [
+   "siège auto camping-car",
+   "Kindersitz Wohnmobil",
+   "kinderzitje camper",
+   "ceinture ventrale siège enfant"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Vérifier que la place est bien prévue pour la route (carte grise) et a une ceinture 3 points",
+   "Beaucoup d’anciens camping-cars n’ont qu’une ceinture ventrale : la plupart des sièges récents ne vont pas dessus",
+   "Pas de siège sur une place de côté ou face à la table si elle ne se replie pas",
+   "Essayer le siège dans le véhicule avant d’acheter"
+  ],
+  "sources": [
+   "https://www.adac.de/verkehr/verkehrssicherheit/kindersicherheit/kindersitzberater/kindersitz-bus-wohnmobil/",
+   "https://www.promobil.de/tipp/kinderschutz-im-wohnmobil-wichtige-tipps-und-tricks/"
+  ]
+ },
+ {
+  "theme": "famille",
+  "probleme": "Je voudrais ajouter des fixations Isofix dans mon camping-car",
+  "variantes": [
+   "Isofix camping-car",
+   "ajouter Isofix banquette",
+   "Isofix nachrüsten Wohnmobil"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Vérifier si le constructeur le propose en option pour ce modèle",
+   "Jamais de montage maison avec des pièces d’internet : danger et problème d’assurance",
+   "Pose par un atelier spécialisé, avec contrôle officiel",
+   "Sinon : siège homologué fixé avec la ceinture 3 points"
+  ],
+  "sources": [
+   "https://www.promobil.de/weitere-ratgeber/kann-man-isofix-im-wohnmobil-nachruesten/",
+   "https://www.srf.ch/news/panorama/unterschaetzte-gefahr-tcs-test-kindersitze-im-wohnmobil-schneiden-schlecht-ab"
+  ]
+ },
+ {
+  "theme": "famille",
+  "probleme": "J’ai peur que mon enfant tombe du lit en hauteur ou de la capucine",
+  "variantes": [
+   "filet anti-chute lit camping-car",
+   "Absturzsicherung Alkoven",
+   "valbeveiliging stapelbed camper"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "x_lit_haut",
+  "solutions_vues": [
+   "Pas d’enfant de moins de 3 ans dans la capucine ou le lit superposé : lit du bas",
+   "Filet anti-chute solide et testé (magasin d’accessoires ou puériculture), pas de filet à grosses mailles ni élastique",
+   "Barrière obligatoire selon la norme si le lit est à plus de 1 m du sol",
+   "Échelle fixée et veilleuse"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipp/kinderschutz-im-wohnmobil-wichtige-tipps-und-tricks/"
+  ]
+ },
+ {
+  "theme": "famille",
+  "probleme": "Quel camping-car choisir quand on a des enfants ?",
+  "variantes": [
+   "camping-car familial",
+   "combien de places carte grise",
+   "Wohnmobil Familie Kindersitze"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Aller le visiter avec les enfants et leurs sièges auto, et les monter",
+   "Compter les places avec ceinture 3 points, pas les lits",
+   "Vérifier qu’on peut couper l’airbag passager pour un bébé",
+   "Peser : une famille et ses affaires dépassent vite 3,5 t"
+  ],
+  "sources": [
+   "https://www.srf.ch/news/panorama/unterschaetzte-gefahr-tcs-test-kindersitze-im-wohnmobil-schneiden-schlecht-ab",
+   "https://www.adac.de/verkehr/verkehrssicherheit/kindersicherheit/kindersitzberater/kindersitz-bus-wohnmobil/"
+  ]
+ },
+ {
+  "theme": "famille",
+  "probleme": "Comment voyager loin avec de jeunes enfants sans s’épuiser ?",
+  "variantes": [
+   "route longue enfants camping-car",
+   "étapes avec bébé",
+   "reizen met kinderen camper"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Étapes courtes, pause toutes les deux heures",
+   "Rester plusieurs jours au même endroit",
+   "Laisser les enfants attachés tant que ça roule, même pour dormir",
+   "Une activité par jour, pas trois"
+  ],
+  "sources": [
+   "https://www.adac.de/verkehr/verkehrssicherheit/kindersicherheit/kindersitzberater/kindersitz-bus-wohnmobil/",
+   "https://www.promobil.de/tipp/kinderschutz-im-wohnmobil-wichtige-tipps-und-tricks/"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "Mon fourgon est encore en travaux : puis-je l’assurer comme camping-car ?",
+  "variantes": [
+   "assurance fourgon aménagé",
+   "assurer un véhicule en cours d’aménagement",
+   "zelfbouwcamper verzekeren"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Prévenir l’assureur avant de commencer",
+   "Garder photos et factures de chaque étape",
+   "L’assureur peut demander un rapport d’inspection",
+   "Faire modifier la carte grise (France : passage en VASP caravane) dès que c’est fini"
+  ],
+  "sources": [
+   "https://www.nkc.nl/veelgestelde-vragen-camperverzekering/"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Comment bien passer une semaine de ski en camping-car ?",
+  "variantes": [
+   "camping-car au ski",
+   "Wintercamping Tipps",
+   "winterkamperen camper"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_froid",
+  "solutions_vues": [
+   "Réserver le camping 2 à 3 mois avant (peu de places l’hiver)",
+   "Mettre des planches sous les roues et les vérins pour qu’ils ne gèlent pas dans le sol",
+   "Faire passer le câble électrique hors du passage du chasse-neige, sans le laisser geler sous la neige",
+   "Garder les aérations libres de neige",
+   "Déneiger le toit et le lanterneau de ventilation"
+  ],
+  "sources": [
+   "https://www.anwbcamping.nl/inspiratie/advies/voor-beginners/winterkamperen-dit-zijn-de-beste-tips-en-aanbevelingen-voor-kampeerplaatsen"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Le vent a soulevé mon store : comment le fixer correctement ?",
+  "variantes": [
+   "store arraché vent",
+   "store retourné sur le toit",
+   "Markise Sturm sichern",
+   "luifel storm"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "p_ventstore",
+  "solutions_vues": [
+   "Au moindre vent fort ou si on s’absente : rentrer le store",
+   "Fixer les deux pieds au sol ou dans les supports de la paroi, jamais posés simplement",
+   "Ajouter les sangles tempête prévues pour stores (magasin d’accessoires)",
+   "Un store cassé par une rafale est souvent irréparable : toile, bras et boîtier"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/tipps-wohnmobil-markise-schaeden-vermeiden/",
+   "https://www.promobil.de/weitere-ratgeber/sommergewitter-im-campingurlaub-so-schuetzen-sie-markise-und-wohnmobil/"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "La pluie fait une poche d’eau sur mon store",
+  "variantes": [
+   "poche d’eau store",
+   "store plié par la pluie",
+   "Wassersack Markise"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "h_store",
+  "solutions_vues": [
+   "Baisser un pied plus que l’autre pour que l’eau coule",
+   "Ajouter une barre de tension au milieu (accessoire)",
+   "Vider la poche en poussant doucement par-dessous, puis rentrer le store",
+   "15 à 20 litres suffisent à faire plier les pieds"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/tipps-wohnmobil-markise-schaeden-vermeiden/"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Mon store ne se referme plus complètement",
+  "variantes": [
+   "store ne rentre plus dans le boîtier",
+   "façade du store tordue",
+   "Markise schließt nicht"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "h_store",
+  "solutions_vues": [
+   "Le ressortir et enlever feuilles et saletés avec un balai télescopique",
+   "Regarder si la toile fait des plis d’un côté : la rouler droit",
+   "Ne pas forcer la manivelle",
+   "Si la façade est tordue : atelier"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/tipps-wohnmobil-markise-schaeden-vermeiden/"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "J’ai dû rentrer mon store mouillé : que faire ?",
+  "variantes": [
+   "store moisi",
+   "taches d’humidité toile",
+   "Stockflecken Markise"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "h_store",
+  "solutions_vues": [
+   "Le ressortir et le faire sécher dès que possible, à la maison au plus tard",
+   "Une toile laissée humide se tache de moisi",
+   "Brosser les saletés sèches, puis nettoyant pour toile de store du magasin",
+   "Ne pas l’enrouler en plein soleil très chaud : la toile fait des plis"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/tipps-wohnmobil-markise-schaeden-vermeiden/",
+   "https://www.promobil.de/tipps/markise-reinigen-pflegen/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "L’assurance paie-t-elle un store cassé par la tempête ?",
+  "variantes": [
+   "assurance store",
+   "sinistre vent camping-car",
+   "Markise Versicherung Sturm"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": "h_store",
+  "solutions_vues": [
+   "Vérifier que le store est écrit dans le contrat (accessoire fixé)",
+   "Photographier tout de suite, garder l’alerte météo du jour",
+   "En Allemagne la tempête compte à partir de force 8 ; en France, regarder la garantie événements climatiques de son contrat",
+   "Un store laissé ouvert malgré une alerte peut être refusé"
+  ],
+  "sources": [
+   "https://camperstyle.de/versicherungswissen-unwetter-und-hagelschaden-bei-wohnwagen-und-wohnmobil/"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Orage violent annoncé pendant que je suis au camping : que faire ?",
+  "variantes": [
+   "orage camping-car",
+   "tempête camping",
+   "Gewitter Wohnmobil",
+   "onweer camper"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Rentrer store, table, chaises et auvent",
+   "S’éloigner des arbres et des bords de rivière",
+   "Fermer lanterneaux et baies, débrancher la prise 230 V",
+   "Rester dans le véhicule fermé pendant l’orage"
+  ],
+  "sources": [
+   "https://www.promobil.de/weitere-ratgeber/sommergewitter-im-campingurlaub-so-schuetzen-sie-markise-und-wohnmobil/",
+   "https://camperstyle.de/unwetter-im-campingurlaub-8-tipps-mit-denen-du-gut-durch-sturm-gewitter-und-dauerregen-kommst-413597/"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Comment nettoyer les fenêtres en plastique sans les rayer ni les fendre ?",
+  "variantes": [
+   "laver baies acrylique",
+   "produit vitres camping-car",
+   "Acrylglas reinigen",
+   "acrylaat ramen schoonmaken"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "p_baie",
+  "solutions_vues": [
+   "Rincer d’abord à l’eau tiède pour enlever le sable, jamais frotter à sec",
+   "Nettoyant pour baies acryliques du magasin avec un gant microfibre propre, un pour dehors et un pour dedans",
+   "Jamais de produit à vitres ordinaire, d’alcool ou de solvant : la baie se fendille en quelques minutes"
+  ],
+  "sources": [
+   "https://camper.help/acrylglas-pflegen/",
+   "https://www.dometic.com/de-de/lp/acrylic-glass-cleaner"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "De petites fissures en étoile apparaissent dans ma baie",
+  "variantes": [
+   "baie fendillée",
+   "craquelures fenêtre camping-car",
+   "Spannungsrisse Acrylglas"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_baie",
+  "solutions_vues": [
+   "Cause fréquente : un nettoyant avec alcool ou solvant, ou un produit pour joints non adapté",
+   "Arrêter ce produit, passer au nettoyant acrylique",
+   "Petite fissure : résine spéciale acrylique, fenêtre ouverte (kit de magasin)",
+   "Fissure qui avance ou qui prend l’eau : changer la baie"
+  ],
+  "sources": [
+   "https://camper.help/gummidichtung-an-tueren-fenstern-und-luken-richtig-pflegen/",
+   "https://www.fritz-berger.de/blog/hilfe-beratung/instandhaltung/steinschlag-und-tiefe-kratzer-aus-dem-wohnwagenfenster-entfernen.html"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Mes baies sont rayées : peut-on les rattraper ?",
+  "variantes": [
+   "polir fenêtre camping-car",
+   "rayures plexiglas",
+   "Acrylglas polieren"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_baie",
+  "solutions_vues": [
+   "Petites rayures : pâte à polir pour acrylique, à la main, à l’ombre",
+   "Pas plus d’une fois par an",
+   "Rayure où l’ongle accroche : ponçage par un professionnel ou baie neuve",
+   "Garer loin des branches"
+  ],
+  "sources": [
+   "https://camper.help/acrylglas-pflegen/",
+   "https://www.fritz-berger.de/blog/hilfe-beratung/instandhaltung/fenster-von-wohnwagen-und-wohnmobil-reinigen-und-polieren/"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Il y a de la buée entre les deux vitres de ma baie",
+  "variantes": [
+   "condensation double vitrage camping-car",
+   "eau dans la baie",
+   "Fenster beschlagen zwischen den Scheiben"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_baie",
+  "solutions_vues": [
+   "Souvent normal : l’acrylique laisse passer un peu d’humidité, ça s’en va par temps sec et chaud",
+   "Si la baie a de petits bouchons d’aération : suivre la notice du fabricant pour sécher",
+   "Beaucoup d’eau ou buée permanente : la baie n’est plus étanche, à remplacer"
+  ],
+  "sources": [
+   "https://wissensdatenbank.dethleffs.de/hc/de/article_attachments/7861435108509",
+   "https://www.pincamp.de/magazin/ratgeber/wohnmobil-camper-van/fenster-acryl-rahmen"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Quel produit mettre sur les joints des portes, baies et lanterneaux ?",
+  "variantes": [
+   "entretien joints caoutchouc",
+   "joint qui colle",
+   "Gummidichtung pflegen"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_portedouche",
+  "solutions_vues": [
+   "Nettoyer à l’eau puis appliquer un soin caoutchouc compatible acrylique (lire l’étiquette)",
+   "Deux fois par an, avant l’hiver et au printemps",
+   "Éviter les produits avec alcool : ils peuvent fendre les baies"
+  ],
+  "sources": [
+   "https://camper.help/gummidichtung-an-tueren-fenstern-und-luken-richtig-pflegen/"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Il fait trop chaud dans la soute et froid à la table ou dans la salle de bains",
+  "variantes": [
+   "chaleur mal répartie",
+   "air chaud ne va pas à la salle de bains",
+   "kalte Füße Dinette",
+   "warmte slecht verdeeld"
+  ],
+  "type": "manque",
+  "frequence": 5,
+  "deja": "p_froid",
+  "solutions_vues": [
+   "Vérifier qu’aucune bouche d’air n’est cachée par des bagages ou un tapis",
+   "Fermer un peu les bouches trop chaudes pour pousser l’air ailleurs",
+   "Ajouter une ou deux bouches près des vitres et de la table (petite pièce de magasin)",
+   "Refaire isoler les tuyaux qui passent sous le plancher à l’atelier"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/combi-warmluft-heizung-im-wohnmobil-einfach-selbst-optimieren-kaelte-wegblasen/"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Mon chauffage ne donne pas assez de chaleur quand il gèle : est-il trop petit ?",
+  "variantes": [
+   "chauffage trop faible",
+   "4 kW ou 6 kW",
+   "Combi 4 zu schwach"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_froid",
+  "solutions_vues": [
+   "Démarrer tôt, avant le coucher du soleil, et ne pas laisser refroidir la nuit",
+   "Chauffer d’abord le salon, puis la chambre",
+   "Isoler la cabine : c’est par les grandes vitres que part le plus de chaleur",
+   "Au camping : ajouter la résistance électrique si le chauffage en a une",
+   "Les intégraux perdent plus que les autres : volets ou housse extérieure"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/combi-warmluft-heizung-im-wohnmobil-einfach-selbst-optimieren-kaelte-wegblasen/",
+   "https://www.promobil.de/werkstatt/leserfrage-heizung-schwache-heizleistung-fehlermeldung/"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "En pleine nuit d’hiver mon chauffage s’arrête : par quoi commencer ?",
+  "variantes": [
+   "chauffage coupe la nuit",
+   "Heizung fällt nachts aus",
+   "verwarming camper stopt"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "deja": "heater",
+  "solutions_vues": [
+   "Allumer un feu de la cuisine : pas de flamme = plus de gaz",
+   "Bouteille vide (une 11 kg part en quelques jours de gel) ou butane au lieu de propane",
+   "Détendeur gelé : réchauffeur de détendeur, jamais de flamme",
+   "Regarder la tension de la batterie",
+   "Prévoir l’inverseur automatique et deux bouteilles pour ne pas sortir la nuit"
+  ],
+  "sources": [
+   "https://camperstyle.de/heizung-im-wohnmobil-oder-wohnwagen-bleibt-kalt-die-haeufigsten-ursachen-und-was-du-sofort-tun-kannst-424155/"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Mon détendeur est plein d’huile et mes appareils marchent mal",
+  "variantes": [
+   "résidu huileux gaz",
+   "détendeur huileux",
+   "Öl im Gasregler"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "h_gaz",
+  "solutions_vues": [
+   "Signe : flammes faibles, défauts du chauffage alors que la bouteille est pleine",
+   "Un détendeur huileux ne se nettoie pas : il se remplace",
+   "Faire poser un filtre à gaz avant le détendeur (professionnel) et changer sa cartouche",
+   "Vérifier à l’atelier que les tuyaux ne sont pas touchés"
+  ],
+  "sources": [
+   "https://camperstyle.de/heizung-im-wohnmobil-oder-wohnwagen-bleibt-kalt-die-haeufigsten-ursachen-und-was-du-sofort-tun-kannst-424155/"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Propane ou butane : que choisir pour l’hiver et l’étranger ?",
+  "variantes": [
+   "différence butane propane",
+   "bouteille bleue gel",
+   "Butan friert"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "nogas",
+  "solutions_vues": [
+   "Sous 0 °C : propane seulement, le butane ne sort plus de la bouteille",
+   "À l’étranger, une bouteille d’échange peut être un mélange : demander du propane l’hiver",
+   "Petites bouteilles bleues : du butane, réserver à l’été"
+  ],
+  "sources": [
+   "https://camperstyle.de/heizung-im-wohnmobil-oder-wohnwagen-bleibt-kalt-die-haeufigsten-ursachen-und-was-du-sofort-tun-kannst-424155/"
+  ]
+ },
+ {
+  "theme": "gaz",
+  "probleme": "Comment savoir combien il reste de gaz dans ma bouteille ?",
+  "variantes": [
+   "jauge gaz",
+   "niveau bouteille",
+   "Füllstandsanzeige Gasflasche",
+   "gasfles niveau meten"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "p_gaz",
+  "solutions_vues": [
+   "Peser la bouteille et retirer le poids à vide marqué dessus",
+   "Capteur à ultrasons qui se colle ou se pose sous la bouteille, lu sur le téléphone",
+   "Noter la date de chaque changement pour connaître sa consommation"
+  ],
+  "sources": [
+   "https://camperstyle.de/heizung-im-wohnmobil-oder-wohnwagen-bleibt-kalt-die-haeufigsten-ursachen-und-was-du-sofort-tun-kannst-424155/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "À partir de quand pourrai-je conduire un camping-car de 4,25 t avec le permis B ?",
+  "variantes": [
+   "permis B 4,25 tonnes",
+   "nouvelle directive permis",
+   "B-Führerschein 4,25 t",
+   "rijbewijs B 4250 kg"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": "p_poids",
+  "solutions_vues": [
+   "La règle européenne est votée ; les pays doivent l’appliquer à partir du 26 novembre 2029",
+   "Il faudra une formation (au moins 7 heures) ou un examen, et avoir le permis depuis 2 ans",
+   "D’ici là : 3,5 t au maximum avec le permis B, sinon permis C1"
+  ],
+  "sources": [
+   "https://www.promobil.de/weitere-ratgeber/eu-frist-bremst-campende-b-fuehrerschein-fuer-wohnmobile-bis-4-25-tonnen-erst-ab-2029/",
+   "https://www.adac.de/reise-freizeit/camping/fuehrerscheinklasse-b-wohnmobile/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Puis-je faire augmenter le poids autorisé de mon camping-car ?",
+  "variantes": [
+   "augmenter PTAC",
+   "reclasser camping-car 3,8 t",
+   "Auflastung Wohnmobil",
+   "maximummassa verhogen"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": "p_poids",
+  "solutions_vues": [
+   "Possible souvent jusqu’à 3 800 kg, plus haut si le châssis est prévu pour (châssis « heavy »)",
+   "Souvent avec des suspensions à air renforcées à l’arrière",
+   "Passer par un atelier spécialisé, puis contrôle officiel et carte grise",
+   "Coût cité en Allemagne : autour de 2 000 €",
+   "Attention : au-dessus de 3,5 t, permis, vitesse, péages et interdictions changent"
+  ],
+  "sources": [
+   "https://www.adac.de/reise-freizeit/camping/auflastung-von-wohnmobilen/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Je n’ai presque plus de charge utile : comment perdre du poids ?",
+  "variantes": [
+   "charge utile trop faible",
+   "alléger camping-car",
+   "Zuladung zu gering",
+   "laadvermogen camper"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "p_poids",
+  "solutions_vues": [
+   "Peser le véhicule prêt à partir, avec tout le monde à bord",
+   "Rouler avec peu d’eau : 100 litres = 100 kg",
+   "Faire les courses sur place",
+   "Vaisselle, chaises et bouteilles de gaz légères",
+   "Batterie lithium (avec booster) à la place de deux batteries plomb",
+   "Sortir ce qui n’a pas servi pendant les deux derniers voyages"
+  ],
+  "sources": [
+   "https://www.adac.de/fahrzeugwelt/magazin/reise-freizeit/gewicht-wohnmobil-tipps/",
+   "https://www.adac.de/reise-freizeit/ratgeber/tests/ueberladung-wohnmobil/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Avant d’acheter neuf, comment savoir s’il restera assez de charge utile ?",
+  "variantes": [
+   "masse en ordre de marche",
+   "options poids camping-car neuf",
+   "Masse in fahrbereitem Zustand"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_poids",
+  "solutions_vues": [
+   "Demander le poids réel avec toutes les options (certificat de conformité)",
+   "La masse officielle compte seulement le conducteur (75 kg), pas la famille ni les bagages",
+   "Compter environ 475 kg pour une famille de quatre (calcul ADAC)",
+   "Dans un comparatif, un modèle familial dépassait déjà de 115 kg avec la famille à bord"
+  ],
+  "sources": [
+   "https://www.adac.de/reise-freizeit/ratgeber/tests/ueberladung-wohnmobil/"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Puis-je mettre deux vélos électriques sur mon porte-vélos ?",
+  "variantes": [
+   "porte-vélos vélo électrique poids",
+   "charge maximale porte-vélos",
+   "E-Bikes Fahrradträger Gewicht",
+   "fietsendrager e-bike"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "h_portevelos",
+  "solutions_vues": [
+   "Un vélo électrique pèse 20 à 30 kg : lire la charge maximale du porte-vélos ET des portes",
+   "Enlever les batteries pendant le trajet (2 à 3 kg chacune)",
+   "Le poids derrière l’essieu charge beaucoup l’essieu arrière : le peser",
+   "Sur portes de fourgon : préférer un porte-vélos fixé au châssis ou à l’attelage"
+  ],
+  "sources": [
+   "https://www.autobild.de/artikel/e-bikes-als-reisegefaehrten-was-camper-beim-transport-beachten-muessen-26435385.html",
+   "https://camperstyle.de/fahrradtraeger-motorradtraeger-wohnmobil-kastenwagen/"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Les charnières de mes portes arrière souffrent à cause du porte-vélos",
+  "variantes": [
+   "porte arrière fourgon affaissée",
+   "charnière porte arrière Ducato",
+   "Hecktür Scharnier Fahrradträger"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_portesar",
+  "solutions_vues": [
+   "Enlever les vélos et regarder si la porte retombe",
+   "Alléger : un seul vélo, batterie retirée",
+   "Passer à un porte-vélos sur attelage ou châssis",
+   "Faire régler ou remplacer les charnières à l’atelier"
+  ],
+  "sources": [
+   "https://camperstyle.de/fahrradtraeger-motorradtraeger-wohnmobil-kastenwagen/",
+   "https://www.promobil.de/zubehoer/wohnmobil-fahrradtraeger-e-bikes-test/"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Mon porte-vélos est trop haut : je n’arrive pas à y poser les vélos",
+  "variantes": [
+   "monter vélo porte-vélos haut",
+   "Fahrradlift Wohnmobil",
+   "fietslift camper"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "deja": "h_portevelos",
+  "solutions_vues": [
+   "Enlever batterie, sacoches et compteur avant de soulever",
+   "Marchepied stable",
+   "Porte-vélos à descente électrique ou à manivelle",
+   "Porter les vélos sur l’attelage ou dans la soute, bien attachés"
+  ],
+  "sources": [
+   "https://www.autobild.de/artikel/e-bikes-als-reisegefaehrten-was-camper-beim-transport-beachten-muessen-26435385.html"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Puis-je mettre mes vélos dans la soute garage ?",
+  "variantes": [
+   "vélo dans la soute",
+   "fixation vélo garage",
+   "Fahrräder Heckgarage"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_rangement",
+  "solutions_vues": [
+   "Vérifier la charge maximale de la soute et de l’essieu arrière",
+   "Les attacher sur des rails de fixation : un vélo libre devient un projectile",
+   "Protéger les parois",
+   "Garder l’accès au coffre à gaz et aux vannes"
+  ],
+  "sources": [
+   "https://www.fritz-berger.de/blog/hilfe-beratung/technikratgeber/fahrraeder-sicher-in-der-heckgarage-verstauen/",
+   "https://camperstyle.de/fahrradtraeger-motorradtraeger-wohnmobil-kastenwagen/"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Je voudrais faire marcher ma clim sans être branché",
+  "variantes": [
+   "clim sur batterie",
+   "autonomie climatisation lithium",
+   "Klimaanlage autark",
+   "airco op accu camper"
+  ],
+  "type": "projet",
+  "frequence": 5,
+  "deja": "p_chaleur",
+  "solutions_vues": [
+   "Il faut un convertisseur au moins aussi puissant que la clim et une grosse batterie lithium",
+   "Une batterie lithium donne environ 90 % de sa capacité, une AGM 50 %",
+   "Pose par un atelier : câbles, fusibles, booster et chargeur compatibles",
+   "Compter le poids et rester réaliste : quelques heures, pas toute la journée",
+   "Moins cher : ombre, volets extérieurs, ventilateur de toit"
+  ],
+  "sources": [
+   "https://www.promobil.de/zubehoer/klimaanlage-im-wohnmobil-autark-betreiben-so-geht-s/"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "La clim fait sauter la borne du camping",
+  "variantes": [
+   "clim disjoncte camping",
+   "clim 6 ampères",
+   "Klimaanlage Sicherung Campingplatz"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "no230",
+  "solutions_vues": [
+   "Au démarrage, une clim demande bien plus de courant qu’en marche",
+   "Éteindre chauffe-eau, bouilloire et chargeur avant de l’allumer",
+   "Demander un emplacement 10 ou 16 A",
+   "Clim avec démarrage progressif ou courant limité réglable (à vérifier avant d’acheter)"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/sind-6-ampere-strom-auf-dem-campingplatz-genug/",
+   "https://www.autobild.de/artikel/klimaanlage-im-wohnmobil-nachruesten-20595541.html"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Clim de toit ou clim dans un coffre : laquelle choisir ?",
+  "variantes": [
+   "choisir clim camping-car",
+   "Dachklimaanlage oder Staukasten",
+   "airco camper kiezen"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": "h_clim",
+  "solutions_vues": [
+   "Clim de toit : environ 30 kg en hauteur, prend la place d’un lanterneau, rafraîchit mieux",
+   "Clim de coffre : garde les lanterneaux, mais il faut des tuyaux d’air et de la place en bas",
+   "Vérifier charge utile et hauteur totale après pose",
+   "Penser au bruit pour soi et les voisins",
+   "Un ventilateur de toit suffit souvent en climat sec"
+  ],
+  "sources": [
+   "https://www.promobil.de/zubehoer/klimaanlage-im-wohnmobil-autark-betreiben-so-geht-s/",
+   "https://www.autobild.de/artikel/klimaanlage-im-wohnmobil-nachruesten-20595541.html"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "Comment garder le camping-car frais en pleine canicule sans clim ?",
+  "variantes": [
+   "canicule camping-car",
+   "étouffant le soir",
+   "Hitze im Wohnmobil",
+   "hitte camper"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "p_chaleur",
+  "solutions_vues": [
+   "Volet isolant posé DEHORS sur le pare-brise, c’est le plus efficace",
+   "Garer l’avant ou l’arrière au soleil, pas le grand côté ; herbe plutôt que goudron",
+   "Ouvrir la nuit et tôt le matin, tout fermer quand il fait plus chaud dehors",
+   "Créer un courant d’air : baies en face l’une de l’autre et lanterneau ouvert",
+   "Ventilateur de toit ou à pince"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/5-smarte-tricks-gegen-die-hitze-im-camper-und-warum-ihr-kuehlschrank-jetzt-streikt/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Avec 6 ampères au camping, que puis-je brancher en même temps ?",
+  "variantes": [
+   "6A camping",
+   "ça saute au camping",
+   "6 Ampere Campingplatz",
+   "campingplaats 6 ampère"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "no230",
+  "solutions_vues": [
+   "6 A = environ 1 300 W : un seul gros appareil à la fois",
+   "Bouilloire, cafetière, chauffage d’appoint ou friteuse à air : jamais ensemble",
+   "Mettre frigo et eau chaude sur le gaz pendant qu’on cuisine",
+   "Appareils « basse puissance » vendus en magasin de camping",
+   "Si ça saute : éteindre, puis demander au camping de réarmer"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/sind-6-ampere-strom-auf-dem-campingplatz-genug/",
+   "https://www.outdoor-renner.de/blog/camping-strom-6-ampere-vs-10-16.html"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "La prise du camping est différente de la mienne",
+  "variantes": [
+   "adaptateur prise bleue",
+   "prise domestique camping",
+   "CEE Adapter Schuko",
+   "verloopstekker camping"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "x_prise_borne",
+  "solutions_vues": [
+   "Prise bleue européenne (CEE) dans la plupart des campings ; adaptateur vers prise de maison à garder à bord",
+   "Prévoir un adaptateur court prévu pour l’extérieur, pas une multiprise de maison",
+   "Italie, Suisse, Royaume-Uni : prises différentes possibles",
+   "Inversion possible des fils à l’étranger : testeur de prise"
+  ],
+  "sources": [
+   "https://www.promobil.de/zubehoer/schuko-adapter-im-wohnmobil-risiken-bei-landstrom-erklaert/",
+   "https://camperstyle.de/strom-wohnwagen-wohnmobil-landstrom/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Quelle rallonge électrique prendre et faut-il la dérouler entièrement ?",
+  "variantes": [
+   "câble 25 m camping-car",
+   "section câble 2,5 mm²",
+   "Kabeltrommel abrollen"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_rallonge",
+  "solutions_vues": [
+   "Câble 3 × 2,5 mm², souple et prévu pour l’extérieur, 25 m au maximum d’habitude",
+   "La dérouler entièrement : enroulée, elle chauffe et peut fondre",
+   "Un câble trop fin fait chuter la tension et le chargeur marche mal",
+   "Garder les raccords au sec et hors du passage"
+  ],
+  "sources": [
+   "https://www.fritz-berger.de/blog/hilfe-beratung/strom-gas/sicherer-strom-beim-campen-1,5-oder-2,5-mm2-so-vermeidest-du-spannungsprobleme-und-ausfaelle/"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Antenne satellite ou télé par internet : que choisir ?",
+  "variantes": [
+   "satellite ou streaming",
+   "télé 4G camping-car",
+   "Sat-Anlage oder Streaming",
+   "tv kijken camper internet"
+  ],
+  "type": "projet",
+  "frequence": 5,
+  "deja": "p_tele",
+  "solutions_vues": [
+   "Satellite : gratuit après l’achat (1 000 à 2 500 € l’automatique) et marche sans réseau, mais pas sous les arbres",
+   "Internet : box 4G/5G et antenne de toit, 500 à 1 000 € environ, marche sous les arbres, mais abonnement",
+   "À l’étranger, les forfaits « illimités » sont limités et certaines chaînes se bloquent",
+   "Beaucoup gardent les deux"
+  ],
+  "sources": [
+   "https://www.promobil.de/zubehoer/sat-anlage-oder-streaming-der-grosse-vergleich/"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Au Portugal, en Espagne ou en Norvège, je ne capte plus la télé par satellite",
+  "variantes": [
+   "zone de réception satellite",
+   "antenne trop petite étranger",
+   "Astra Portugal Empfang"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "h_sat",
+  "solutions_vues": [
+   "Une antenne plate marche surtout au centre de l’Europe",
+   "Plus on va au bord (Portugal, Norvège), plus il faut une grande parabole",
+   "Demander la carte de couverture avant d’acheter",
+   "Sinon : télé par internet avec une carte SIM du pays"
+  ],
+  "sources": [
+   "https://www.pincamp.de/magazin/ratgeber/wohnmobil/sat-anlage-wohnmobil",
+   "https://www.promobil.de/zubehoer/wohnmobil-satellitenanlagen-vergleich-vorteile-nachteile/"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Je suis garé sous des arbres et la télé satellite ne marche pas",
+  "variantes": [
+   "antenne sous les arbres",
+   "pas d’image arbre",
+   "Bäume Satellitenempfang"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "deja": "h_sat",
+  "solutions_vues": [
+   "Il faut le ciel dégagé vers le sud",
+   "Déplacer le véhicule de quelques mètres",
+   "Parabole mobile sur trépied à poser à distance avec un câble",
+   "Sinon télé par internet : le téléphone passe sous les arbres"
+  ],
+  "sources": [
+   "https://www.promobil.de/zubehoer/sat-anlage-oder-streaming-der-grosse-vergleich/",
+   "https://www.pincamp.de/magazin/ratgeber/wohnmobil/sat-anlage-wohnmobil"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Mon forfait internet se bloque à l’étranger",
+  "variantes": [
+   "roaming limite données",
+   "usage raisonnable",
+   "Fair Use Roaming",
+   "data buitenland camper"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "p_internet",
+  "solutions_vues": [
+   "En Union européenne, Norvège et Islande : pas de surcoût, mais une limite de données même avec un forfait illimité",
+   "Suisse, Royaume-Uni, Maroc : vérifier, c’est souvent payant",
+   "Acheter une carte SIM prépayée du pays pour les longs séjours",
+   "Télécharger films, cartes et musique avant de partir en wifi"
+  ],
+  "sources": [
+   "https://www.pincamp.de/magazin/ratgeber/internet-im-wohnmobil",
+   "https://www.promobil.de/zubehoer/sat-anlage-oder-streaming-der-grosse-vergleich/"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Le wifi du camping ne marche qu’à l’accueil",
+  "variantes": [
+   "wifi camping faible",
+   "WLAN Campingplatz schwach",
+   "camping wifi slecht"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "x_wifi_camping",
+  "solutions_vues": [
+   "Ne pas compter dessus pour travailler",
+   "Récepteur wifi de toit si le signal arrive un peu",
+   "Box 4G/5G avec antenne extérieure : la carrosserie étouffe le signal",
+   "Choisir l’emplacement en regardant le réseau du téléphone avant de s’installer"
+  ],
+  "sources": [
+   "https://www.pincamp.de/magazin/ratgeber/internet-im-wohnmobil",
+   "https://www.fritz-berger.de/blog/hilfe-beratung/technikratgeber/mobiles-internet-im-wohnmobil-4g-5g-wlan-router-fuer-camping-und-unterwegs/"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Je pars seule en camping-car : comment me sentir en sécurité ?",
+  "variantes": [
+   "femme seule camping-car",
+   "voyager seule van",
+   "alleine als Frau Wohnmobil",
+   "alleen reizen vrouw camper"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Dormir sur des aires fréquentées et bien notées, pas sur les aires d’autoroute",
+   "Rester garé dans le sens du départ, sièges dégagés, clé à portée",
+   "Faire confiance à son instinct : si le lieu ne plaît pas, on part",
+   "Fermer portes de cabine et de cellule, lampe puissante à portée",
+   "Donner sa position à un proche chaque soir"
+  ],
+  "sources": [
+   "https://www.promobil.de/touren/solo-im-camper-unterwegs-so-ueberwinden-sie-diese-7-aengste-sorgen/",
+   "https://roadsurfer.com/de/blog/alleine-campen-und-reisen-alleine-anna-von-reiselustig/",
+   "https://autovermietung.adac.de/magazin/solo-reisen-als-frau.md"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Je me sens seul(e) en voyage",
+  "variantes": [
+   "solitude camping-car",
+   "rencontrer du monde",
+   "Einsamkeit unterwegs"
+  ],
+  "type": "vie",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Choisir des campings avec activités ou espace commun",
+   "Rejoindre un club ou un voyage organisé de camping-caristes",
+   "Groupes en ligne de voyageurs seuls",
+   "Garder un rendez-vous téléphonique fixe avec ses proches"
+  ],
+  "sources": [
+   "https://www.promobil.de/touren/solo-im-camper-unterwegs-so-ueberwinden-sie-diese-7-aengste-sorgen/"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Les sanitaires du camping sont sales",
+  "variantes": [
+   "douches sales camping",
+   "toilettes camping hygiène",
+   "Sanitäranlagen dreckig"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Lire les avis récents avant de réserver",
+   "Garder douche et toilettes du véhicule prêtes à servir",
+   "Claquettes, produit désinfectant et trousse à part",
+   "Certains campings louent des sanitaires privés"
+  ],
+  "sources": [
+   "https://www.promobil.de/touren/solo-im-camper-unterwegs-so-ueberwinden-sie-diese-7-aengste-sorgen/"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "Comment voyager longtemps avec un traitement médical ?",
+  "variantes": [
+   "médicaments voyage camping-car",
+   "ordonnance étranger",
+   "Medikamente unterwegs"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Prévoir toute la durée du voyage, et un peu plus",
+   "Emporter les notices : le même médicament a un autre nom ailleurs",
+   "Ordonnance et mot du médecin en anglais, surtout pour les piqûres",
+   "Voir son médecin quelques semaines avant",
+   "Trousse toujours à la même place"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipp/reisen-krankheit-sorgsamer-umgang-medikamente/",
+   "https://www.evz.de/reisen-verkehr/gesundheit/urlaubsvorbereitungen.html"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "Comment garder mon insuline ou mes médicaments au frais en camping-car ?",
+  "variantes": [
+   "insuline camping-car",
+   "médicaments au frais",
+   "Insulin kühlen Wohnmobil"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_frigochaud",
+  "solutions_vues": [
+   "Insuline de réserve entre 2 et 8 °C : thermomètre dans le frigo",
+   "Ne jamais la laisser toucher un pain de glace ni le fond du frigo : le gel la détruit",
+   "Prévoir une pochette isotherme pour les pannes et les sorties",
+   "Frigo à absorption en été : contrôler la température plusieurs fois par jour"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipp/reisen-krankheit-sorgsamer-umgang-medikamente/",
+   "https://www.apotheken-umschau.de/gesund-bleiben/reise/reiseapotheke-packen-checkliste-transport-kuehlung-1554047.html"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "Je tombe malade à l’étranger : qui paie ?",
+  "variantes": [
+   "carte européenne maladie",
+   "médecin à l’étranger",
+   "krank im Ausland",
+   "ziek in het buitenland"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Demander la carte européenne d’assurance maladie avant de partir (gratuite)",
+   "Elle n’est pas toujours acceptée : il faut parfois payer puis se faire rembourser",
+   "Garder factures et ordonnances",
+   "Assurance voyage ou assistance avec rapatriement",
+   "112 dans toute l’Europe en urgence"
+  ],
+  "sources": [
+   "https://www.evz.de/reisen-verkehr/gesundheit/urlaubsvorbereitungen.html"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "Que mettre dans la trousse de secours du camping-car ?",
+  "variantes": [
+   "pharmacie de bord",
+   "trousse premiers secours",
+   "Reiseapotheke Wohnmobil",
+   "EHBO camper"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Pansements, désinfectant, bandes, ciseaux",
+   "Antidouleur, anti-diarrhée, allergie, brûlures, mal des transports",
+   "Pince à tiques",
+   "Thermomètre et numéros utiles",
+   "Contrôler les dates chaque printemps : la chaleur abîme les médicaments"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/erste-hilfe-reiseapotheke-notfall-set-unterwegs/",
+   "https://www.pincamp.de/magazin/ratgeber/tipps-tricks/reiseapotheke-medizin-medikamente"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "J’ai une tique après une promenade : que faire ?",
+  "variantes": [
+   "tique camping",
+   "enlever une tique",
+   "Zecke Camping",
+   "tekenbeet kamperen"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "La retirer vite avec un tire-tique, en tournant, sans écraser",
+   "Désinfecter et noter la date et l’endroit",
+   "Rougeur qui s’agrandit ou fièvre dans les semaines après : médecin",
+   "Europe centrale et du Nord : demander à son médecin le vaccin contre l’encéphalite à tiques"
+  ],
+  "sources": [
+   "https://www.evz.de/reisen-verkehr/gesundheit/urlaubsvorbereitungen.html",
+   "https://www.pincamp.de/magazin/ratgeber/tipps-tricks/reiseapotheke-medizin-medikamente"
+  ]
+ },
+ {
+  "theme": "famille",
+  "probleme": "Comment attacher mon chien pendant que je roule ?",
+  "variantes": [
+   "ceinture chien",
+   "caisse de transport",
+   "Hund sichern Wohnmobil",
+   "hond vastzetten camper"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Jamais libre : au freinage il devient un projectile et gêne le conducteur",
+   "Caisse solide sanglée au sol ou à la banquette, ou harnais de sécurité relié à une ceinture 3 points, sans jeu",
+   "Ne pas poser une caisse simplement sur un siège",
+   "Pause toutes les 2 à 3 heures"
+  ],
+  "sources": [
+   "https://de.style.yahoo.com/reisen-mit-tier-so-sicherst-du-deinen-hund-im-wohnmobil-richtig-142812504.html",
+   "https://www.adac.de/gesundheit/gesund-unterwegs/reisen-mit-dem-tier/hund-auto-hitze/"
+  ]
+ },
+ {
+  "theme": "famille",
+  "probleme": "Puis-je laisser mon chien seul dans le camping-car l’été ?",
+  "variantes": [
+   "chien enfermé chaleur",
+   "coup de chaleur chien",
+   "Hund allein im Wohnmobil Hitze"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "p_chien",
+  "solutions_vues": [
+   "Non dès qu’il fait chaud : à 20 °C dehors, un véhicule fermé peut monter à 46 °C en une heure",
+   "Une clim peut s’arrêter : ne jamais s’y fier",
+   "Si c’est inévitable quelques minutes : ombre, aération, eau, alarme de température sur le téléphone",
+   "Signes de danger : halètement fort, oreilles rouges, vertiges. Rafraîchir et vétérinaire"
+  ],
+  "sources": [
+   "https://www.adac.de/gesundheit/gesund-unterwegs/reisen-mit-dem-tier/hund-auto-hitze/"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Mon voisin se plaint de mon camping-car garé dans la rue",
+  "variantes": [
+   "camping-car devant la maison",
+   "stationnement longue durée rue",
+   "Wohnmobil Anwohner Ärger",
+   "camper voor de deur"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "deja": "p_stockage",
+  "solutions_vues": [
+   "Regarder la règle de sa commune (en France, 7 jours au même endroit au maximum, moins si un arrêté le dit)",
+   "Ne pas boucher une sortie ni la vue d’une fenêtre",
+   "Passer voir le véhicule tous les 3 jours : des panneaux de travaux peuvent arriver",
+   "Solution durable : place privée ou gardiennage"
+  ],
+  "sources": [
+   "https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/wohnmobil-anwohner-parken/"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Où ranger mon camping-car l’hiver si je n’ai pas de place ?",
+  "variantes": [
+   "gardiennage camping-car",
+   "hivernage hangar",
+   "Winterstellplatz Wohnmobil",
+   "camper stalling"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": "p_stockage",
+  "solutions_vues": [
+   "Hangar agricole, gardiennage fermé ou place privée louée",
+   "Demander : porte assez haute, accès l’hiver, assurance, prise pour garder la batterie",
+   "Un hangar sec protège mieux qu’une housse",
+   "Le vider de son eau et de ses aliments avant"
+  ],
+  "sources": [
+   "https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/wohnmobil-anwohner-parken/"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "Je veux aménager un fourgon moi-même : par où commencer ?",
+  "variantes": [
+   "aménager son van",
+   "fourgon aménagé soi-même",
+   "Selbstausbau Kastenwagen",
+   "camper zelf ombouwen"
+  ],
+  "type": "projet",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Vérifier la rouille avant d’acheter : tout sera caché ensuite",
+   "Dessiner le plan des meubles, de l’eau et des câbles avant de visser",
+   "Peser le fourgon vide et compter chaque meuble",
+   "Lire tout de suite les règles d’homologation du pays (France : dossier VASP)",
+   "Gaz et 230 V : pose et contrôle par un professionnel"
+  ],
+  "sources": [
+   "https://www.promobil.de/selbstausbau-wohnmobil/",
+   "https://bau.de/text/240215-camper-selbst-ausbauen-montage"
+  ]
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "Mon fourgon aménagé rouille ou moisit derrière l’isolant",
+  "variantes": [
+   "condensation isolation van",
+   "moisissure derrière les panneaux",
+   "Dampfsperre Kastenwagen",
+   "condens isolatie camper"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_humide",
+  "solutions_vues": [
+   "Air humide + tôle froide = eau : l’isolant doit coller à la tôle, sans vide",
+   "Barrière contre la vapeur bien étanche côté intérieur",
+   "Isolant qui ne boit pas l’eau (mousse à cellules fermées)",
+   "Aérer et chauffer en même temps, surtout quand on cuisine",
+   "Si c’est déjà mouillé : ouvrir le panneau le plus touché et sécher avant de refermer"
+  ],
+  "sources": [
+   "https://bau.de/text/240215-camper-selbst-ausbauen-montage",
+   "https://www.promobil.de/selbstausbau-wohnmobil/"
+  ]
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "J’achète un ancien camion militaire ou une ambulance pour en faire un camping-car",
+  "variantes": [
+   "ambulance aménagée",
+   "camion militaire camping-car",
+   "Rettungswagen Camper"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Rester sous 3,5 t si on n’a que le permis B",
+   "Aux enchères, pas d’essai : lire le rapport et prévoir un budget de remise en état",
+   "Couleurs et gyrophares officiels à enlever",
+   "Demander avant l’achat ce que l’administration exige pour changer la carte grise"
+  ],
+  "sources": [
+   "https://web.de/magazine/reise/einsatzfahrzeuge-camper-ausbauen-schnaeppchen-traum-behoerden-frust-42019652"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Que faut-il faire du gaz et du frigo sur un ferry ?",
+  "variantes": [
+   "ferry gaz fermé",
+   "frigo ferry",
+   "Fähre Gas zudrehen",
+   "veerboot camper koelkast"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "x_ferry",
+  "solutions_vues": [
+   "Fermer la bouteille de gaz avant d’embarquer : obligatoire",
+   "Frigo éteint pendant la traversée : partir avec aliments déjà froids et pains de glace",
+   "Certains bateaux ont des prises 230 V : à demander à la réservation",
+   "Rouvrir le gaz au premier arrêt après le débarquement",
+   "Couper l’alarme si elle sonne avec les mouvements du bateau"
+  ],
+  "sources": [
+   "https://www.fritz-berger.de/blog/reisen/reiseziele/mit-dem-camper-auf-die-faehre.html",
+   "https://www.promobil.de/touren/erste-faehrfahrt-mit-dem-wohnmobil-diese-fehler-werden-richtig-teuer/"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "On m’a fait payer un supplément au ferry parce que mon camping-car était plus long",
+  "variantes": [
+   "longueur ferry erreur",
+   "hauteur camping-car ferry",
+   "Fähre falsche Maße"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "x_ferry",
+  "solutions_vues": [
+   "Mesurer longueur AVEC porte-vélos et attelage, hauteur AVEC antenne et clim",
+   "Donner ces mesures à la réservation",
+   "Arriver en avance",
+   "Demander si on peut rester dans le véhicule (rare) ou s’il faut une cabine",
+   "Chien : demander les règles de chaque compagnie"
+  ],
+  "sources": [
+   "https://www.fritz-berger.de/blog/reisen/reiseziele/mit-dem-camper-auf-die-faehre.html",
+   "https://camperstyle.de/wohnwagen-wohnmobil-auf-faehre-82222/"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Je pars l’hiver au Maroc : gaz, eau, électricité, comment faire ?",
+  "variantes": [
+   "Maroc camping-car gaz",
+   "Marokko camper gas",
+   "hiverner au Maroc"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Partir avec le plein de gaz : bouteilles françaises difficiles à remplir sur place",
+   "Bouteilles marocaines possibles avec un raccord, mais des voyageurs signalent un gaz sale qui encrasse le frigo",
+   "Faire le plein d’eau dans les grandes stations et les campings",
+   "Courant faible ou absent par endroits : être autonome avec solaire et bonne batterie",
+   "Vérifier que l’assurance couvre le Maroc avant de partir"
+  ],
+  "sources": [
+   "https://camperforum.nl/viewtopic.php?p=1664980",
+   "https://www.anwb.nl/vakantie/marokko/reisvoorbereiding/kampeerinformatie"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "vie",
+  "probleme": "Comment laver et sécher le linge en voyage ?",
+  "variantes": [
+   "machine à laver camping-car",
+   "laver son linge en route",
+   "Wäsche unterwegs",
+   "was doen camper"
+  ],
+  "type": "manque",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Laveries des supermarchés, stations et campings : lavage et séchage dans la foulée",
+   "Emporter 7 à 10 jours de linge et laver une fois par semaine",
+   "Petite machine de voyage (3 kg, 15 minutes) si on a l’eau et le courant",
+   "Sécher dehors : dans le véhicule, ça fait de la buée",
+   "Lessive en feuilles : pas de bidon qui coule"
+  ],
+  "sources": [
+   "https://www.promobil.de/zubehoer/waesche-waschen-trocknen-reise-zubehoer-tipps/",
+   "https://viel-unterwegs.de/waesche-waschen-unterwegs/"
+  ]
+ },
+ {
+  "theme": "cuisson",
+  "probleme": "Comment faire un gratin ou du pain sans four ?",
+  "variantes": [
+   "four de camping",
+   "Omnia",
+   "backen ohne Backofen",
+   "oven camper"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": "p_four",
+  "solutions_vues": [
+   "Four rond posé sur un feu de la plaque : gaz ou plaque électrique, pas sur l’induction sans disque adapté",
+   "Commencer à feu doux, puis baisser",
+   "Mini-four électrique : demande trop de courant pour beaucoup de campings",
+   "Barbecue à gaz avec couvercle dehors"
+  ],
+  "sources": [
+   "https://www.pincamp.de/magazin/ratgeber/camping-kochen/brot-3-rezepte-campingofen-omnia",
+   "https://camper.help/?p=33516"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Mon réservoir d’eau se vide tout seul, il y a une flaque sous le camping-car",
+  "variantes": [
+   "l’eau part toute seule",
+   "vanne antigel ouverte",
+   "Frischwasser läuft aus",
+   "schoonwatertank loopt leeg"
+  ],
+  "type": "panne",
+  "frequence": 5,
+  "deja": "p_fuite",
+  "solutions_vues": [
+   "Vanne antigel du chauffe-eau : elle s’ouvre seule sous 3 à 4 °C et ne se referme qu’au-dessus d’environ 7 °C : chauffer la cellule puis refermer",
+   "Bouchon du réservoir en position « route » : il laisse partir l’eau au-dessus d’un certain niveau",
+   "Vannes de vidange près du chauffe-eau et sous le véhicule : une est restée ouverte",
+   "Rien de tout cela : chercher une fuite, puis atelier"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/10-camping-fehler-anfaengerprobleme-loesung/",
+   "https://www.promobil.de/tipps/hilfe-das-wohnmobil-spinnt-10-pannen-klassiker-sofort-tricks/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Ma pompe à eau se met en marche toute seule de temps en temps, robinets fermés",
+  "variantes": [
+   "pompe qui claque la nuit",
+   "pompe se relance",
+   "Druckpumpe springt an",
+   "waterpomp slaat aan"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "h_pompe",
+  "solutions_vues": [
+   "C’est presque toujours une petite fuite : la pression baisse, la pompe repart",
+   "Couper la pompe au tableau pour la nuit",
+   "Regarder robinets, douche, raccords et sous le véhicule quand la pompe tourne",
+   "Goutte d’un petit tuyau sous le chauffe-eau : purgeur sale ou usé, à nettoyer ou changer (atelier)",
+   "Pompe récente avec détection de fuite et arrêt automatique"
+  ],
+  "sources": [
+   "https://camper.help/entlueftungsventil-truma-6000-undicht/",
+   "https://www.promobil.de/zubehoer/4-gruende-warum-ihre-alte-wasserpumpe-im-wohnmobil-in-rente-muss-und-wie-der-umstieg-gelingt/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Après l’hiver, ma pompe immergée ne tourne plus",
+  "variantes": [
+   "pompe immergée bloquée",
+   "Tauchpumpe klemmt",
+   "dompelpomp vast"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "h_pompe",
+  "solutions_vues": [
+   "Vérifier l’interrupteur de la pompe au tableau, puis la batterie, puis le fusible",
+   "Ouvrir la trappe du réservoir et secouer doucement la pompe : elle est souvent collée",
+   "Toujours rien : pompe neuve (peu chère, facile à trouver en magasin)"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/10-camping-fehler-anfaengerprobleme-loesung/",
+   "https://www.tcs.ch/de/camping-reisen/camping-insider/ratgeber/reisevorbereitung/wohnmobilpannen-und-pannenbehebung.php"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "La pompe ne démarre qu’avec un seul de mes robinets",
+  "variantes": [
+   "contacteur robinet",
+   "micro-interrupteur robinet",
+   "Mikroschalter Wasserhahn"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_robinet",
+  "solutions_vues": [
+   "Pompe immergée : chaque robinet a un petit contact qui s’oxyde",
+   "Si les autres robinets marchent, c’est ce contact",
+   "Changer le contact ou le robinet complet",
+   "Pour le faire durer : fermer sans brusquer et vider l’eau l’hiver"
+  ],
+  "sources": [
+   "https://www.fritz-berger.de/blog/hilfe-beratung/instandhaltung/lebensdauer-der-mikroschalter-in-den-armaturen-von-wohnwagen-und-wohnmobil-verlaengern/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "La pompe à eau est trop bruyante, je réveille tout le monde la nuit",
+  "variantes": [
+   "pompe bruyante",
+   "vibration pompe à eau",
+   "Wasserpumpe laut"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "deja": "h_pompe",
+  "solutions_vues": [
+   "Vérifier que la pompe est posée sur ses plots en caoutchouc et ne touche pas un meuble",
+   "Ajouter un petit vase d’expansion (accessoire) : la pompe s’arrête moins souvent",
+   "Pompe à vitesse variable, plus silencieuse"
+  ],
+  "sources": [
+   "https://www.promobil.de/zubehoer/4-gruende-warum-ihre-alte-wasserpumpe-im-wohnmobil-in-rente-muss-und-wie-der-umstieg-gelingt/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Puis-je jeter l’eau des pâtes ou l’huile dans l’évier ?",
+  "variantes": [
+   "eau de cuisson eaux grises",
+   "graisse évier",
+   "Nudelwasser Abfluss",
+   "vet in de gootsteen"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "evier",
+  "solutions_vues": [
+   "Non : amidon et gras collent dans la cuve et les tuyaux, puis ça sent",
+   "Récupérer l’eau et la jeter à la borne ou dans un évier du camping",
+   "Essuyer les poêles avant de les laver",
+   "Filtre dans l’évier",
+   "Déjà bouché ou qui sent : nettoyant spécial cuves, jamais de déboucheur de maison"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/nudelwasser-im-wohnmobil-abfluss-fatale-folgen-fuer-ihren-abwassertank/"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Puis-je laisser couler mes eaux grises par terre ?",
+  "variantes": [
+   "vidange eaux grises sauvage",
+   "Grauwasser ablassen",
+   "grijs water lozen"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "greydrain",
+  "solutions_vues": [
+   "Non : interdit et très mal vu, même en roulant",
+   "Vider à chaque borne, sans attendre que la cuve soit pleine",
+   "Garder la vanne fermée entre deux vidanges : sinon les restes sèchent dans la cuve",
+   "Petit bac roulant si on reste longtemps au même endroit"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/10-camping-fehler-anfaengerprobleme-loesung/",
+   "https://roadsurfer.com/de/blog/wohnmobil-ratgeber/frischwasser-abwasser-im-wohnmobil/"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "À quelle fréquence vider ma cassette de toilettes et comment ne pas éclabousser ?",
+  "variantes": [
+   "vider cassette sans éclaboussures",
+   "Kassette entleeren",
+   "cassettetoilet legen"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_cassette",
+  "solutions_vues": [
+   "Tous les 2 à 4 jours à deux (cassette de 17 à 19 litres), avant qu’elle soit pleine",
+   "Bouton d’aération enfoncé pendant qu’on verse, bec vers le bas",
+   "Rincer avec le tuyau prévu pour les cassettes, jamais celui de l’eau potable",
+   "Remettre le produit sanitaire et un peu d’eau"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/10-camping-fehler-anfaengerprobleme-loesung/"
+  ]
+ },
+ {
+  "theme": "wc",
+  "probleme": "Le voyant dit que la cassette n’est pas pleine mais elle déborde",
+  "variantes": [
+   "indicateur cassette faux",
+   "toilette remonte",
+   "Kassette voll Anzeige"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "h_wc",
+  "solutions_vues": [
+   "Ne pas attendre le voyant : compter les jours",
+   "Flotteur collé par des dépôts : nettoyant pour cassette du magasin",
+   "Ne jamais rouler avec une cassette pleine"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/10-camping-fehler-anfaengerprobleme-loesung/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Quand je démarre le moteur après avoir vidé la batterie cellule, le gros fusible saute",
+  "variantes": [
+   "fusible batterie cellule saute au démarrage",
+   "Jumbo-Sicherung",
+   "fusible charge alternateur"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "nocharge",
+  "solutions_vues": [
+   "Recharger d’abord sur la prise 230 V, puis démarrer : le courant sera moins fort",
+   "Le gros fusible est près de la batterie cellule ou du moteur ; le changer par le même",
+   "S’il saute encore : atelier"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/bordtechnik-einmaleins-einsteiger-tipps-fuer-den-campingurlaub/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Ma batterie se recharge en une heure et se vide aussi vite",
+  "variantes": [
+   "batterie HS signes",
+   "batterie qui remonte toute seule",
+   "Bordbatterie defekt erkennen"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "h_bat",
+  "solutions_vues": [
+   "C’est le signe d’une batterie en fin de vie, souvent après 6 ans",
+   "Autre signe : la tension remonte d’un coup quand on éteint tout",
+   "Faire un test de capacité",
+   "Remplacer toutes les batteries du parc en même temps, avec un chargeur réglé sur le bon type"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/bordtechnik-einmaleins-einsteiger-tipps-fuer-den-campingurlaub/"
+  ]
+ },
+ {
+  "theme": "energie",
+  "probleme": "Que faut-il faire la veille du départ pour partir avec des batteries pleines et un frigo froid ?",
+  "variantes": [
+   "préparer camping-car veille",
+   "brancher avant départ",
+   "24 h Landstrom"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_autonomie",
+  "solutions_vues": [
+   "Brancher sur 230 V 24 heures avant",
+   "Frigo sur 230 V, réglage fort",
+   "Y mettre des aliments déjà froids le matin du départ",
+   "Fermer vannes de vidange et vanne antigel avant de remplir l’eau"
+  ],
+  "sources": [
+   "https://www.tcs.ch/de/camping-reisen/camping-insider/ratgeber/reisevorbereitung/wohnmobilpannen-und-pannenbehebung.php"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Ai-je le droit de rouler avec le frigo sur le gaz ?",
+  "variantes": [
+   "frigo gaz en roulant",
+   "gaz ouvert route",
+   "Kühlschrank Gas während der Fahrt"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "h_frigo",
+  "solutions_vues": [
+   "Seulement si le détendeur a une sécurité en cas de choc et des tuyaux avec coupure",
+   "Sinon fermer la bouteille et mettre le frigo sur 12 V",
+   "En France, cela vaut aussi pour les véhicules d’avant 2007",
+   "À la station-service et sur un ferry : flamme interdite, éteindre le frigo soi-même (en mode automatique, il peut passer au gaz après l’arrêt du moteur)"
+  ],
+  "sources": [
+   "https://www.tcs.ch/de/camping-reisen/camping-insider/ratgeber/reisevorbereitung/wohnmobilpannen-und-pannenbehebung.php",
+   "https://www.promobil.de/tipps/kuehlschrank-wohnmobil-gas-waehrend-fahrt/"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Le ventilateur de mon chauffage tourne mais il ne chauffe pas",
+  "variantes": [
+   "souffle froid chauffage",
+   "lampe jaune clignote 3 fois",
+   "Gebläse läuft Heizung kalt"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "g_truma",
+  "solutions_vues": [
+   "Fermer la fenêtre près de la cheminée du chauffage : un contact bloque l’allumage quand elle est ouverte",
+   "Si elle est fermée : le petit contact du cadre a pu glisser",
+   "Vérifier le gaz : feu de cuisson allumé pendant que le chauffage démarre ; si la flamme s’écroule, bouteille ou détendeur",
+   "Sinon atelier"
+  ],
+  "sources": [
+   "https://www.promobil.de/werkstatt/leserfrage-heizung-schwache-heizleistung-fehlermeldung/",
+   "https://www.promobil.de/tipps/bordtechnik-einmaleins-einsteiger-tipps-fuer-den-campingurlaub/"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "La cuisinière marche mais le chauffage au gaz se met en défaut",
+  "variantes": [
+   "gaz pour cuisson mais pas chauffage",
+   "Kocher geht Heizung nicht"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "nogas",
+  "solutions_vues": [
+   "Le chauffage demande bien plus de gaz que la cuisinière",
+   "Test : allumer un feu puis le chauffage ; flamme qui baisse = bouteille presque vide, froide ou détendeur fatigué",
+   "Changer de bouteille avant de démonter quoi que ce soit",
+   "Filtre à gaz contre les saletés"
+  ],
+  "sources": [
+   "https://www.promobil.de/werkstatt/leserfrage-heizung-schwache-heizleistung-fehlermeldung/",
+   "https://www.promobil.de/tipps/bordtechnik-einmaleins-einsteiger-tipps-fuer-den-campingurlaub/"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Mon camping-car intégral est glacé dans la cabine en roulant l’hiver",
+  "variantes": [
+   "chauffage cabine faible",
+   "pieds froids conducteur",
+   "Fahrerhausheizung Ducato schwach"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "p_froid",
+  "solutions_vues": [
+   "Le chauffage du porteur suffit rarement pour un grand intégral",
+   "Fermer la cabine par un rideau isolant derrière les sièges",
+   "Allumer le chauffage de la cellule en roulant s’il est prévu pour (sécurité gaz)",
+   "Tapis isolant, joints de portières, chauffage de sièges"
+  ],
+  "sources": [
+   "https://www.promobil.de/werkstatt/leserfrage-heizung-schwache-heizleistung-fehlermeldung/"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Il y a un courant d’air froid : puis-je boucher les aérations l’hiver ?",
+  "variantes": [
+   "boucher grille aération",
+   "courant d’air lanterneau",
+   "Zwangsbelüftung verschließen",
+   "ventilatie afplakken"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "p_froid",
+  "solutions_vues": [
+   "Non : les aérations fixes (toit, bas de porte, plancher) évitent l’asphyxie et le monoxyde de carbone",
+   "Ce qu’on peut couvrir : les vitres (volets isolants) et les grilles du frigo avec les caches d’hiver prévus, selon la notice",
+   "Mettre un rideau devant la porte, un tapis épais, sans couvrir la grille",
+   "Cheminée du chauffage libre de neige"
+  ],
+  "sources": [
+   "https://camperstyle.de/gefahr-beim-wintercamping-warum-du-die-zwangsbelueftung-im-camper-niemals-verschliessen-darfst-424151/"
+  ]
+ },
+ {
+  "theme": "frigo",
+  "probleme": "Quand poser les caches d’hiver sur les grilles du frigo ?",
+  "variantes": [
+   "cache grille frigo hiver",
+   "Winterabdeckung Kühlschrank",
+   "winterkap koelkast"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "h_frigo",
+  "solutions_vues": [
+   "Quand il fait froid : sous 6 à 10 °C selon le fabricant, voir la notice",
+   "Les retirer dès qu’il fait plus doux, sinon le frigo ne refroidit plus",
+   "Modèle fait pour son frigo, jamais un carton ou du ruban"
+  ],
+  "sources": [
+   "https://camperstyle.de/gefahr-beim-wintercamping-warum-du-die-zwangsbelueftung-im-camper-niemals-verschliessen-darfst-424151/"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Est-ce dangereux de dormir avec le chauffage allumé ?",
+  "variantes": [
+   "dormir chauffage gaz",
+   "monoxyde nuit",
+   "nachts heizen Wohnmobil",
+   "verwarming aan slapen"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "p_detecteur",
+  "solutions_vues": [
+   "Non si le chauffage est fixe, contrôlé, et sa cheminée dégagée : il prend l’air dehors",
+   "Détecteur de monoxyde de carbone à hauteur du lit, prévu pour véhicules de loisirs",
+   "Jamais de barbecue, réchaud ou brasero dedans ni dans l’auvent, même éteint",
+   "Ne jamais se chauffer avec la cuisinière",
+   "Mal de tête, vertiges : sortir tout le monde, aérer, appeler le 112"
+  ],
+  "sources": [
+   "https://camperstyle.de/kohlenmonoxid-unterschaetzte-gefahr-in-wohnwagen-und-wohnmobilen/"
+  ]
+ },
+ {
+  "theme": "chauffage",
+  "probleme": "Mon chauffage s’est allumé avec un gros bruit d’explosion",
+  "variantes": [
+   "claquement au démarrage chauffage",
+   "Verpuffung Heizung"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "heater",
+  "solutions_vues": [
+   "Couper le chauffage et fermer la bouteille",
+   "Ne pas le rallumer : la chambre de combustion ou le tuyau des fumées a pu s’abîmer",
+   "Contrôle à l’atelier avant de s’en servir"
+  ],
+  "sources": [
+   "https://camperstyle.de/kohlenmonoxid-unterschaetzte-gefahr-in-wohnwagen-und-wohnmobilen/"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Peut-on utiliser le chauffage dans un garage fermé ou un hangar ?",
+  "variantes": [
+   "chauffage dans hangar",
+   "tester chauffage garage"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Non : les fumées restent dans le bâtiment",
+   "Sortir le véhicule pour l’essayer",
+   "Pareil dans un auvent fermé : la cheminée ne doit pas y souffler"
+  ],
+  "sources": [
+   "https://camperstyle.de/kohlenmonoxid-unterschaetzte-gefahr-in-wohnwagen-und-wohnmobilen/"
+  ]
+ },
+ {
+  "theme": "securite",
+  "probleme": "Mon camping-car peut-il mettre le feu à l’herbe sèche ?",
+  "variantes": [
+   "garer herbe sèche",
+   "pot d’échappement incendie",
+   "Waldbrand Wohnmobil Katalysator"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Oui : le pot catalytique peut monter à 800 °C",
+   "Se garer sur du dur ou de l’herbe rase",
+   "Laisser refroidir les freins après une longue descente avant d’aller dans l’herbe",
+   "Extincteur accessible et mégots dans un cendrier fermé"
+  ],
+  "sources": [
+   "https://www.promobil.de/weitere-ratgeber/vorsicht-camper-so-schnell-loest-ihr-wohnmobil-einen-waldbrand-aus/"
+  ]
+ },
+ {
+  "theme": "cuisson",
+  "probleme": "Ai-je le droit de faire un barbecue au camping ou sur une aire ?",
+  "variantes": [
+   "barbecue interdit camping",
+   "charbon ou gaz",
+   "Grillen Campingplatz",
+   "barbecueën camping"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": "p_dehors",
+  "solutions_vues": [
+   "Lire le règlement : le charbon est souvent interdit sur l’emplacement",
+   "Gaz ou électrique : le plus souvent accepté, mais pas toujours en période d’incendie",
+   "Sud de l’Europe en été : feu souvent totalement interdit",
+   "Sur une aire ou un parking : non, c’est du camping",
+   "Cendres froides avant de les jeter"
+  ],
+  "sources": [
+   "https://www.grillfuerst.de/magazin/ratgeber/grillen-campingplatz-rechtslage/",
+   "https://www.promobil.de/weitere-ratgeber/vorsicht-camper-so-schnell-loest-ihr-wohnmobil-einen-waldbrand-aus/"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Des souris sont entrées pendant l’hivernage",
+  "variantes": [
+   "crottes de souris",
+   "câbles rongés",
+   "Mäuse im Wohnmobil",
+   "muizen camper"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_souris",
+  "solutions_vues": [
+   "Vérifier : petites crottes, trous dans les cartons, lumière qui ne marche plus (câble rongé)",
+   "Retirer toute nourriture, même en sachet, et les croquettes",
+   "Grilles métalliques fines sur les ouvertures de soute et tuyaux d’air ; bondes fermées",
+   "Pièges qui attrapent vivant ; pas de poison (animal mort caché, danger pour enfant et chien)",
+   "Faire contrôler les câbles si une panne apparaît"
+  ],
+  "sources": [
+   "https://camperstyle.de/ungeziefer-camper-vorbeugen-loswerden/",
+   "https://www.promobil.de/tipps/achtung-maeuse-so-bekaempfen-sie-die-groesste-gefahr-im-winterlager/"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Des fourmis envahissent mon camping-car",
+  "variantes": [
+   "fourmis camping",
+   "Ameisen im Camper",
+   "mieren camper"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "p_insectes",
+  "solutions_vues": [
+   "Chercher ce qui touche le sol : câble, tuyau, cales, marchepied",
+   "Ranger tout ce qui est sucré, essuyer les miettes",
+   "Barrière ou appât anti-fourmis de magasin, loin des enfants et animaux",
+   "Déplacer le véhicule de quelques mètres"
+  ],
+  "sources": [
+   "https://camperstyle.de/ungeziefer-camper-vorbeugen-loswerden/"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Des moucherons minuscules passent à travers ma moustiquaire et piquent",
+  "variantes": [
+   "midges Écosse",
+   "moucherons Norvège",
+   "Gnitzen Fliegengitter",
+   "knutten camper"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_moustiques",
+  "solutions_vues": [
+   "Les mailles ordinaires arrêtent les moustiques, pas les tout petits moucherons",
+   "Moustiquaire à mailles très fines au-dessus du lit",
+   "Se garer dans un endroit venté, loin de l’eau qui dort",
+   "Répulsif et vêtements clairs, serrés"
+  ],
+  "sources": [
+   "https://www.promobil.de/zubehoer/mueckenschutz-beim-camping-die-besten-tipps-gegen-stiche/"
+  ]
+ },
+ {
+  "theme": "stationnement",
+  "probleme": "Où se garer pour avoir moins de moustiques ?",
+  "variantes": [
+   "éviter moustiques",
+   "choisir emplacement",
+   "Mückenplage Campingplatz"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_moustiques",
+  "solutions_vues": [
+   "Loin des étangs, fossés, réservoirs d’eau et haies humides",
+   "Endroit avec un peu de vent",
+   "Fermer les moustiquaires avant d’allumer la lumière",
+   "Le moustique tigre pique aussi le jour : ne pas laisser d’eau dans les seaux"
+  ],
+  "sources": [
+   "https://www.promobil.de/zubehoer/mueckenschutz-beim-camping-die-besten-tipps-gegen-stiche/"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Quelle liste suivre pour remettre mon camping-car en route au printemps ?",
+  "variantes": [
+   "remise en service printemps",
+   "sortie d’hivernage",
+   "Auswintern Checkliste",
+   "voorjaarsbeurt camper"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": "winter",
+  "solutions_vues": [
+   "Moteur : traces de rongeurs, fuites, niveaux, batterie chargée 12 heures",
+   "Pneus : remettre la bonne pression, chercher plats et craquelures",
+   "Toit, lanterneaux, passages de câbles et joints : fissures, taches d’eau, odeurs",
+   "Eau : rincer, désinfecter avec un produit de magasin, vérifier les fuites",
+   "Essayer frigo, chauffage, feux, store et marchepied avant le premier départ",
+   "Gaz : date des tuyaux et du détendeur"
+  ],
+  "sources": [
+   "https://www.promobil.de/weitere-ratgeber/wohnmobil-auswintern-checkliste-fuer-den-saisonstart/",
+   "https://www.promobil.de/tipps/checkliste-zum-auswintern-des-wohnmobils-fruehjahr/"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Puis-je passer mon camping-car au lavage automatique ou au nettoyeur haute pression ?",
+  "variantes": [
+   "laver camping-car rouleaux",
+   "haute pression joints",
+   "Waschanlage Wohnmobil"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_lavage",
+  "solutions_vues": [
+   "Pas de portique pour voitures : trop petit, et les brosses abîment baies, antennes et panneaux solaires",
+   "Station spéciale camping-cars, ou lavage à la main avec beaucoup d’eau et une brosse souple",
+   "Haute pression : au moins 30 cm de distance, jamais sur les grilles d’aération",
+   "Rouleau de toit toujours coupé"
+  ],
+  "sources": [
+   "https://www.fritz-berger.de/blog/hilfe-beratung/wissen-fuer-campingeinsteiger/kann-ich-mein-wohnmobil-in-der-waschanlage-reinigen.html",
+   "https://www.promobil.de/tipps/wohnmobil-wohnwage-aussen-waschen/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Je loue un camping-car : comment éviter les mauvaises surprises ?",
+  "variantes": [
+   "location camping-car caution",
+   "état des lieux",
+   "Wohnmobil mieten Kaution",
+   "camper huren borg"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Faire le tour avec le loueur : photos datées, toit et dessous compris",
+   "Noter tous les défauts sur l’état des lieux et garder un double",
+   "Caution souvent autour de 1 500 € : lire la franchise et l’assurance intérieure",
+   "Vérifier pays autorisés, kilomètres, animaux et annulation",
+   "Réserver en ligne ne donne pas le droit de changer d’avis"
+  ],
+  "sources": [
+   "https://www.adac.de/reise-freizeit/ratgeber/reisetipps/rechtliche-tipps-zur-wohnmobilmiete/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Le loueur garde ma caution pour un défaut qui existait déjà",
+  "variantes": [
+   "caution non rendue",
+   "litige location camping-car",
+   "Kaution einbehalten"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Relire l’état des lieux de départ et envoyer les photos par écrit",
+   "Demander une facture ou un devis de réparation",
+   "Contester par lettre recommandée, puis association de consommateurs ou médiateur"
+  ],
+  "sources": [
+   "https://www.adac.de/reise-freizeit/ratgeber/reisetipps/rechtliche-tipps-zur-wohnmobilmiete/",
+   "https://www.promobil.de/tipps/wer-haftet-fuer-schaeden-am-miet-wohnmobil-und-wann-koennen-sich-mieter-wehren/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Je voudrais louer mon camping-car à d’autres pour payer mes frais",
+  "variantes": [
+   "louer son camping-car",
+   "Wohnmobil privat vermieten",
+   "camper verhuren"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Prévenir l’assurance : le contrat normal ne couvre pas la location",
+   "Passer par une plateforme avec assurance incluse, ou contrat spécial",
+   "Contrat écrit, caution et état des lieux avec photos",
+   "Montrer chauffage, gaz, eau et toilettes au locataire",
+   "Les revenus sont à déclarer aux impôts"
+  ],
+  "sources": [
+   "https://www.autobild.de/artikel/wohnmobil-privat-vermieten-so-klappt-es-rechtssicher-07a0fb3-28799013.html"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Je vends mon camping-car : comment fixer le prix et éviter les arnaques ?",
+  "variantes": [
+   "vendre camping-car particulier",
+   "reprise concession",
+   "Wohnmobil verkaufen",
+   "camper verkopen"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Laver, photographier au soleil, écrire tous les défauts",
+   "Joindre factures, contrôles d’étanchéité et notices",
+   "Comparer reprise en concession (rapide, moins cher payé) et vente directe",
+   "Refuser tout trop-payé à rembourser et ne pas envoyer ses papiers par internet",
+   "Accompagner l’essai et ne donner les clés qu’après paiement vérifié"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipp/gebrauchte-wohnmobile-erfolgreich-verkaufen-im-internet-privatverkauf-inserieren/",
+   "https://camper.help/gebrauchtkauf-und-gebrauchtverkauf-eines-wohnmobils/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Un camping-car ancien de location est-il une bonne affaire ?",
+  "variantes": [
+   "acheter ex-location",
+   "Wohnmobil aus Vermietflotte",
+   "tweedehands huurcamper"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Souvent récent et moins cher, mais très utilisé : regarder meubles, charnières, sièges",
+   "Demander l’historique des réparations et de l’étanchéité",
+   "Ils arrivent surtout en septembre et octobre : s’inscrire chez le loueur dès l’hiver d’avant",
+   "Négocier les petits défauts, faire passer une mesure d’humidité"
+  ],
+  "sources": [
+   "https://camper.help/gebrauchtkauf-und-gebrauchtverkauf-eines-wohnmobils/"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Mes vélos frottent et rayent l’arrière de mon camping-car",
+  "variantes": [
+   "guidon raye carrosserie",
+   "pédale touche paroi",
+   "Fahrräder kratzen Heckwand"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "h_portevelos",
+  "solutions_vues": [
+   "Garder un espace entre guidon, pédales et paroi",
+   "Tourner le guidon, protéger les pédales et le cadre avec des housses de magasin",
+   "Resserrer les sangles après 20 km",
+   "Vérifier que les feux et la plaque restent visibles"
+  ],
+  "sources": [
+   "https://www.tcs.ch/de/camping-reisen/camping-insider/ratgeber/reisevorbereitung/wohnmobilpannen-und-pannenbehebung.php"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "L’arrière de mon camping-car touche à l’entrée d’un ferry ou d’une pente",
+  "variantes": [
+   "porte-à-faux arrière",
+   "talonner rampe",
+   "Überhang setzt auf Fähre"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Connaître sa garde au sol et son porte-à-faux",
+   "Prendre la rampe lentement et le plus droit possible, demander au personnel de guider",
+   "Vérifier que marchepied, vérins et béquilles sont bien remontés",
+   "Suspension à air arrière pour relever l’arrière à la demande"
+  ],
+  "sources": [
+   "https://www.promobil.de/werkstatt/leserfragen-hubstuetzen-standfestigkeit-sturm-problematische-bodenfreiheit/"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Par grand vent, dois-je rentrer mes vérins hydrauliques ?",
+  "variantes": [
+   "vérins hydrauliques tempête",
+   "camping-car qui bouge vent",
+   "Hubstützen Sturm"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_verinshydro",
+  "solutions_vues": [
+   "Sur vérins, le véhicule bouge moins, mais le risque de basculer est à peine plus grand",
+   "Le danger ne vient que d’un vent de type ouragan : changer d’endroit",
+   "Se garer face au vent, rentrer store et antenne"
+  ],
+  "sources": [
+   "https://www.promobil.de/werkstatt/leserfragen-hubstuetzen-standfestigkeit-sturm-problematische-bodenfreiheit/"
+  ]
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "J’ai mal au dos après une nuit dans le camping-car",
+  "variantes": [
+   "matelas camping-car dur",
+   "mal au dos lit",
+   "Matratze Wohnmobil Rücken",
+   "matras camper"
+  ],
+  "type": "manque",
+  "frequence": 5,
+  "deja": "p_lit",
+  "solutions_vues": [
+   "Se garer bien à plat",
+   "Surmatelas d’au moins 4 cm : le moins cher",
+   "Ressorts à plots sous le matelas à la place d’un simple panneau",
+   "Matelas en mousse froide sur mesure, avec tissu respirant dessous",
+   "Le changer dès qu’il se creuse (des habitués le font au bout de 5 à 6 ans)"
+  ],
+  "sources": [
+   "https://www.promobil.de/weitere-ratgeber/guter-schlaf-im-wohnmobil-erfahrungen-und-tipps/",
+   "https://www.promobil.de/tipps/die-richtige-wohnmobil-matratze-nie-wieder-rueckenschmerzen-beim-camping/",
+   "https://www.fritz-berger.de/blog/hilfe-beratung/kaufberatung/im-campingurlaub-erholsam-schlafen/"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Je me lève la nuit et je dois passer par-dessus l’autre personne",
+  "variantes": [
+   "lit transversal fourgon",
+   "grimper sur son partenaire",
+   "über den Partner klettern",
+   "overstappen bed"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "p_lit",
+  "solutions_vues": [
+   "Dormir tête-bêche ou celui qui se lève au bord",
+   "Veilleuse à détecteur au sol",
+   "Au prochain achat : lits jumeaux ou lit central",
+   "Petite marche stable au pied du lit"
+  ],
+  "sources": [
+   "https://www.promobil.de/weitere-ratgeber/guter-schlaf-im-wohnmobil-erfahrungen-und-tipps/"
+  ]
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "La banquette du salon est inconfortable pour manger ou regarder la télé",
+  "variantes": [
+   "dossier trop droit",
+   "assise dure",
+   "Sitzgruppe unbequem"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "deja": "p_banquette",
+  "solutions_vues": [
+   "Coussin de dos et mousse plus ferme sur mesure (sellier ou magasin)",
+   "Hauteur confortable : 44 à 50 cm du sol, profondeur 43 à 48 cm",
+   "Utiliser le siège passager tourné comme fauteuil",
+   "À l’achat : s’asseoir 20 minutes à deux"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/wohnmobil-ergonomie-sitz-und-schlafkomfort-verbessern/"
+  ]
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Je suis mal assis au volant et j’ai mal au dos sur la route",
+  "variantes": [
+   "siège conducteur trop haut",
+   "mal de dos conduite",
+   "Fahrersitz Ducato zu hoch"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "p_siege",
+  "solutions_vues": [
+   "Régler : dos collé au dossier, cuisses posées, pieds à plat",
+   "Coussin lombaire ou housse de siège adaptée",
+   "Embase plus basse pour les grands (pose atelier)",
+   "Pause toutes les deux heures, marcher 5 minutes"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/wohnmobil-ergonomie-sitz-und-schlafkomfort-verbessern/"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "L’internet par satellite vaut-il le coup en camping-car ?",
+  "variantes": [
+   "Starlink utile",
+   "Starlink Mini consommation",
+   "satelliet internet camper"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_starlink",
+  "solutions_vues": [
+   "Oui surtout pour ceux qui travaillent loin des antennes ; sinon la 4G/5G suffit et coûte moins cher",
+   "Compter 25 à 40 W en continu pour le petit modèle : prévoir batterie et solaire",
+   "Abonnement mensuel, pause payante et règles qui changent : lire les conditions du moment",
+   "Ne remplace pas le forfait du téléphone, et certains pays (Espagne) interdisent l’usage en roulant"
+  ],
+  "sources": [
+   "https://camper.help/die-negativen-seiten-von-starlink/",
+   "https://www.simdealz.de/starlink-wohnmobil/"
+  ]
+ },
+ {
+  "theme": "vie",
+  "probleme": "Je voudrais travailler à distance depuis mon camping-car",
+  "variantes": [
+   "télétravail van",
+   "bureau camping-car",
+   "Homeoffice Wohnmobil",
+   "werken vanuit de camper"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": "p_internet",
+  "solutions_vues": [
+   "Deux accès internet différents : box 4G/5G et téléphone d’un autre opérateur",
+   "Faire les visioconférences aux heures creuses et vérifier le réseau avant de s’installer",
+   "Compter l’électricité de l’ordinateur : solaire et lithium (avec booster)",
+   "Siège et table à la bonne hauteur",
+   "Prévenir employeur et assurance si on travaille depuis l’étranger"
+  ],
+  "sources": [
+   "https://www.campercontact.com/nl/blog/wonen-in-je-camper-praktische-tips",
+   "https://www.pincamp.de/magazin/ratgeber/internet-im-wohnmobil"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "vie",
+  "probleme": "Comment rester propre quand on dort plusieurs jours sans camping ?",
+  "variantes": [
+   "se laver sans camping",
+   "douche économique",
+   "Duschen autark",
+   "douchen vrij staan"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Douche courte avec pommeau économique et bouton d’arrêt",
+   "Piscines, stations-service, aires avec douches",
+   "Gant de toilette et lingettes sans rinçage",
+   "Une nuit de camping par semaine pour douche, linge et vidanges"
+  ],
+  "sources": [
+   "https://www.kampeermeneer.nl/wonen-in-een-camper/",
+   "https://www.campercontact.com/nl/blog/wonen-in-je-camper-praktische-tips"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Mon lanterneau fuit encore alors qu’on l’a déjà rejointé",
+  "variantes": [
+   "fuite lanterneau mastic",
+   "joint qui ne tient pas",
+   "dakluik lekt nog",
+   "Dachluke undicht"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "lant",
+  "solutions_vues": [
+   "Ajouter du mastic par-dessus ne tient pas : l’eau passe dessous",
+   "La bonne réparation : démonter le lanterneau, tout nettoyer, remettre un mastic butyle neuf (atelier si on n’est pas à l’aise sur le toit)",
+   "Trouver le vrai point d’entrée : l’eau peut venir d’une vis de store ou de galerie plus loin",
+   "Protéger en attendant avec une bâche, sécher l’intérieur"
+  ],
+  "sources": [
+   "https://camperforum.nl/viewtopic.php?t=8473265",
+   "https://camperforum.nl/viewtopic.php?t=8414113"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "cellule",
+  "probleme": "L’eau entre par les fixations de mon store sur le toit du fourgon",
+  "variantes": [
+   "store fourgon infiltration",
+   "gouttière fourgon rouille",
+   "luifel montageplaten lek"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "x_gouttiere",
+  "solutions_vues": [
+   "Regarder si les pattes du store ont plié ou décollé du toit",
+   "Rouille autour : à traiter vite",
+   "Faire démonter, refaire l’étanchéité et renforcer à l’atelier",
+   "Ne pas accrocher de poids au store"
+  ],
+  "sources": [
+   "https://camperforum.nl/viewtopic.php?t=8474444"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Mon niveau de liquide de refroidissement baisse et le garage ne trouve rien",
+  "variantes": [
+   "perte liquide refroidissement Ducato",
+   "fuite pompe à eau moteur",
+   "lekkage koelvloeistof"
+  ],
+  "type": "panne",
+  "frequence": 3,
+  "deja": "x_surchauffe",
+  "solutions_vues": [
+   "Noter le niveau à froid chaque semaine",
+   "Chercher des traces sèches colorées : colliers, pompe à eau, tuyau métallique rouillé",
+   "Demander un essai de pression du circuit et du bouchon",
+   "Ne jamais ouvrir le bouchon moteur chaud"
+  ],
+  "sources": [
+   "https://camperforum.nl/viewtopic.php?t=8480362",
+   "https://camperforum.nl/viewtopic.php?t=8438581"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "famille",
+  "probleme": "Je vais en Norvège ou en Finlande avec mon chien : que faut-il à la frontière ?",
+  "variantes": [
+   "ver chien Norvège",
+   "échinocoque",
+   "Bandwurmbehandlung Norwegen",
+   "hond Noorwegen ontworming"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Puce, passeport européen, vaccin rage à jour (fait au moins 21 jours avant)",
+   "Traitement contre le ver du renard par un vétérinaire, entre 24 et 120 heures avant l’entrée, noté dans le passeport",
+   "Longue route : prévoir un vétérinaire en chemin pour rester dans ce délai",
+   "Même traitement pour l’Irlande, l’Irlande du Nord et Malte",
+   "En Norvège, passer à la douane par la file rouge ; un oubli coûte au moins 7 000 couronnes et 24 heures de garde"
+  ],
+  "sources": [
+   "https://fjordline.com/de/p/wenn-sie-mit-hund-oder-katze-nach-norwegen-wollen",
+   "https://europa.eu/youreurope/citizens/travel/carry/animal-plant/index_de.htm",
+   "https://www.esccap.de/parasitenschutz/finnland"
+  ]
+ },
+ {
+  "theme": "famille",
+  "probleme": "Peut-on voyager en camping-car avec un chat ?",
+  "variantes": [
+   "chat en camping-car",
+   "litière camping-car",
+   "Katze im Wohnmobil",
+   "kat mee in camper"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Oui si le chat supporte la route et les changements : essayer d’abord des sorties courtes",
+   "Harnais et laisse habitués à la maison, jamais dehors sans surveillance dans un lieu nouveau",
+   "Caisse de transport attachée pendant la route",
+   "Litière fermée et litière habituelle",
+   "Très petit fourgon : pas assez de place pour un chat toujours enfermé"
+  ],
+  "sources": [
+   "https://camperstyle.de/campen-reisen-katzen-wohnmobil-68452/",
+   "https://www.pincamp.de/magazin/ratgeber/tipps-tricks/camping-katze-tipps"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "Mon enfant a mal au cœur à l’arrière du camping-car",
+  "variantes": [
+   "mal des transports",
+   "vomit en voiture",
+   "Reiseübelkeit Kinder",
+   "wagenziek"
+  ],
+  "type": "vie",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Le placer face à la route, avec la vue vers l’avant",
+   "Pas d’écran ni de livre : jeux de parole, musique",
+   "Repas léger avant de partir, ni ventre vide ni gras",
+   "Pauses régulières à l’air, odeurs fortes évitées",
+   "Médicament : jamais avant 3 ans, sinon avis du médecin ou du pharmacien"
+  ],
+  "sources": [
+   "https://www.adac.de/gesundheit/gesund-unterwegs/strasse/reiseuebelkeit-kinder/"
+  ]
+ },
+ {
+  "theme": "sante",
+  "probleme": "Je dors avec un appareil contre l’apnée : comment faire sans branchement ?",
+  "variantes": [
+   "PPC camping-car",
+   "CPAP 12 V",
+   "Schlafapnoe Wohnmobil",
+   "slaapapneu camper"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Lire la puissance sur l’appareil et demander au fournisseur s’il existe un câble 12 V d’origine",
+   "En 12 V direct on perd moins qu’en passant par un convertisseur (20 à 30 % de pertes)",
+   "Baisser ou couper l’humidificateur chauffant si le médecin est d’accord",
+   "Batterie de secours prévue pour l’appareil, ou batterie cellule plus grande",
+   "Essayer une nuit à la maison avant de partir"
+  ],
+  "sources": [
+   "https://www.promobil.de/zubehoer/12-volt-zubehoer-fuers-camping/",
+   "https://sleepfoundation.org/cpap/how-to-camp-with-a-cpap-machine"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Quels papiers pour aller au Royaume-Uni en camping-car ?",
+  "variantes": [
+   "ETA Angleterre",
+   "passeport Écosse",
+   "Einreise Großbritannien Wohnmobil",
+   "camper Engeland papieren"
+  ],
+  "type": "admin",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Passeport valable pour toute la durée : la carte d’identité ne suffit plus",
+   "Autorisation de voyage électronique (ETA) pour chaque personne, enfants compris, à demander sur l’application ou le site officiel",
+   "Vérifier que l’assurance couvre le Royaume-Uni",
+   "Regarder les règles sur les aliments transportés avant de remplir le frigo"
+  ],
+  "sources": [
+   "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/grossbritannien/uebersicht/einreise-zoll/",
+   "https://www.promobil.de/weitere-ratgeber/grossbritannien-einreise-visum-eta/"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Puis-je entrer dans Londres avec mon camping-car diesel ?",
+  "variantes": [
+   "zone Londres camping-car",
+   "LEZ ULEZ",
+   "Umweltzone London Wohnmobil"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Dormir hors de la zone et prendre le train ou le métro : le plus simple",
+   "Regarder la norme Euro sur la carte grise et vérifier la plaque sur le site officiel des transports de Londres",
+   "S’enregistrer avant : ne pas le faire coûte une amende même si le véhicule est propre",
+   "Sinon payer la taxe du jour, le week-end aussi"
+  ],
+  "sources": [
+   "https://www.pincamp.de/magazin/ratgeber/reisehinweise-faehren/grossbritannien-london-wohnmobil-low-emission-zone/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Mon camping-car dépasse 3,5 t : dois-je coller les autocollants « angles morts » ?",
+  "variantes": [
+   "autocollant angle mort",
+   "camping-car plus de 3,5 t France",
+   "Aufkleber toter Winkel Frankreich"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Oui en France depuis le 1er janvier 2021 pour les plus de 3,5 t, sur les deux côtés et à l’arrière",
+   "Amende de 135 € sinon",
+   "Modèle officiel en magasin d’accessoires, à poser à la bonne hauteur"
+  ],
+  "sources": [
+   "https://www.tcs.ch/de/camping-reisen/camping-insider/ratgeber/sicheres-reisen/verkehrsregeln-gesetze-und-hinweise-fuer-camper.php"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Je traverse la Suisse avec plus de 3,5 t : que faut-il payer ?",
+  "variantes": [
+   "redevance poids lourds Suisse",
+   "PSVA camping-car",
+   "Schwerverkehrsabgabe Wohnmobil"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Une redevance à la durée remplace la vignette, sur toutes les routes, même hors autoroute",
+   "C’est le poids maximal inscrit sur la carte grise qui compte, pas le poids réel",
+   "Elle se paie en ligne avant d’entrer, jours d’arrêt compris"
+  ],
+  "sources": [
+   "https://www.adac.de/fahrzeugwelt/maut-vignette/schweiz/schwerverkehrsabgabe/"
+  ]
+ },
+ {
+  "theme": "voyage",
+  "probleme": "Existe-t-il un seul badge de péage pour plusieurs pays ?",
+  "variantes": [
+   "télépéage Europe",
+   "badge Italie Espagne Portugal",
+   "Telepass Wohnmobil"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Oui : certains badges marchent en France, Italie, Espagne et Portugal",
+   "Choisir la catégorie de son véhicule (hauteur, poids) à la commande"
+  ],
+  "sources": [
+   "https://www.tcs.ch/de/camping-reisen/camping-insider/ratgeber/sicheres-reisen/verkehrsregeln-gesetze-und-hinweise-fuer-camper.php"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "conduite",
+  "probleme": "Qu’est-ce qui change au volant au-dessus de 3,5 t ?",
+  "variantes": [
+   "vitesse plus de 3,5 t",
+   "interdiction de doubler camping-car",
+   "Überholverbot Wohnmobil 3,5 t"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Vitesse plus basse : par exemple 100 km/h sur autoroute en Allemagne, 80 km/h en Autriche",
+   "Panneaux d’interdiction de doubler et de circuler des poids lourds : ils peuvent s’appliquer à vous",
+   "Péages au boîtier dans plusieurs pays (Autriche, Slovénie)",
+   "Permis C1 selon la date du permis et le poids"
+  ],
+  "sources": [
+   "https://www.promobil.de/ratgeber/3-5-tonnen-grenze-wohnmobile-fuehrerschein-maut-tempolimit/",
+   "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/oesterreich/uebersicht/tempolimits/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Vaut-il mieux acheter ou louer un camping-car ?",
+  "variantes": [
+   "acheter ou louer",
+   "Wohnmobil kaufen oder mieten",
+   "camper kopen of huren"
+  ],
+  "type": "projet",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Compter ses semaines de voyage par an",
+   "Exemple d’un fourgon à crédit : l’achat ne devient intéressant qu’à partir d’environ 8 semaines par an, après la première année",
+   "Pour les seules vacances d’été, la location reste moins chère",
+   "Louer deux modèles différents avant d’acheter"
+  ],
+  "sources": [
+   "https://www.promobil.de/kaufberatung/wohnmobil-kaufen-oder-mieten/"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Combien coûte un camping-car par an, à part l’essence ?",
+  "variantes": [
+   "budget annuel camping-car",
+   "coût entretien",
+   "Wohnmobil Kosten pro Jahr",
+   "kosten camper per jaar"
+  ],
+  "type": "savoir-faire",
+  "frequence": 5,
+  "deja": null,
+  "solutions_vues": [
+   "Additionner assurance, entretien, contrôles, gardiennage et pneus",
+   "Ordre de grandeur allemand : 500 à 1 000 € d’entretien et 300 à 1 200 € de place abritée par an",
+   "La perte de valeur est souvent le plus gros coût : 10 à 20 % la première année, 5 à 10 % ensuite",
+   "Mettre de côté 1 000 à 2 000 € par an pour un véhicule ancien"
+  ],
+  "sources": [
+   "https://www.campercontact.com/de/blog/wohnmobil-kosten"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Mon vendeur de camping-car fait faillite avant la livraison",
+  "variantes": [
+   "concession en faillite acompte",
+   "Händler insolvent Anzahlung",
+   "dealer failliet camper"
+  ],
+  "type": "admin",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "Ne plus rien verser",
+   "Déclarer sa créance par écrit à la personne chargée de la faillite (en France, le mandataire judiciaire), avec les preuves de paiement",
+   "Garder les mensualités du crédit et prévenir la banque",
+   "La garantie du fabricant reste valable : le contacter directement",
+   "Avant d’acheter : petit acompte seulement, solde contre remise du véhicule et des papiers"
+  ],
+  "sources": [
+   "https://www.adac.de/rund-ums-fahrzeug/auto-kaufen-verkaufen/autohaus-insolvent-bedeutung-fuer-kunden/",
+   "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/verbraucherrechte-bei-firmeninsolvenzen-10630"
+  ]
+ },
+ {
+  "theme": "admin",
+  "probleme": "Le loueur a fermé alors que j’ai déjà payé mes vacances",
+  "variantes": [
+   "location annulée faillite",
+   "Vermieter insolvent",
+   "verhuurder failliet"
+  ],
+  "type": "admin",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Demander à sa banque le remboursement du paiement par carte (procédure de contestation)",
+   "Déclarer sa créance dans la procédure de faillite",
+   "Vérifier son assurance voyage",
+   "Payer par carte et le plus tard possible"
+  ],
+  "sources": [
+   "https://www.adac.de/news/reise-ihre-rechte-bei-camper-pleite/"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "L’image de ma caméra de recul clignote ou disparaît par moments",
+  "variantes": [
+   "caméra qui saute",
+   "Rückfahrkamera flackert",
+   "achteruitrijcamera beeld weg"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "p_camera",
+  "solutions_vues": [
+   "Ouvrir et fermer la porte arrière : si l’image change, le câble est coupé au niveau de la charnière (panne la plus courante)",
+   "Regarder les feux de recul : s’ils ne s’allument pas, le problème vient du contact de marche arrière",
+   "Buée dans l’objectif : caméra plus étanche, à remplacer",
+   "Réparation du câble à l’atelier"
+  ],
+  "sources": [
+   "https://kfz-dietrich.com/blog/auto-rueckfahrkamera-funktioniert-nicht-werkstatt/"
+  ]
+ },
+ {
+  "theme": "multimedia",
+  "probleme": "Caméra de recul à poser : avec ou sans fil ?",
+  "variantes": [
+   "caméra sans fil camping-car",
+   "caméra solaire",
+   "Funk oder Kabel Rückfahrkamera"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": "p_camera",
+  "solutions_vues": [
+   "Avec fil : image la plus stable, pose plus longue (atelier)",
+   "Sans fil numérique : pose facile, parfois un léger retard d’image",
+   "Caméra solaire aimantée : aucune alimentation à tirer, à recharger s’il fait sombre",
+   "Double caméra pour garder la vue arrière en roulant"
+  ],
+  "sources": [
+   "https://www.promobil.de/zubehoer/solar-funk-rueckfahrkamera/",
+   "https://www.pincamp.de/magazin/ratgeber/wohnmobil-camper-van/rueckfahrkamera-nachruesten-funk-oder-kabel"
+  ]
+ },
+ {
+  "theme": "cuisson",
+  "probleme": "Je n’ai pas de place pour préparer à manger",
+  "variantes": [
+   "plan de travail trop petit",
+   "petite cuisine fourgon",
+   "Arbeitsfläche Wohnmobil",
+   "weinig werkblad camper"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "p_dehors",
+  "solutions_vues": [
+   "Planche ou couvercle posé sur l’évier et la plaque éteinte",
+   "Rallonge rabattable au bout du meuble",
+   "Table pliante dehors sous le store",
+   "Ustensiles qui s’empilent, bacs dans les tiroirs, boîtes plates"
+  ],
+  "sources": [
+   "https://camper.help/kueche-und-kochen-moeglichkeiten-im-camper/",
+   "https://www.promobil.de/ratgeber/kochen-im-wohnmobil-fuenf-geniale-campingkuechen-hacks-fuer-unterwegs/"
+  ]
+ },
+ {
+  "theme": "cuisson",
+  "probleme": "Puis-je remplacer ma cuisinière au gaz par une plaque à induction ?",
+  "variantes": [
+   "induction camping-car",
+   "cuisiner sans gaz",
+   "Induktion Wohnmobil autark",
+   "inductie camper"
+  ],
+  "type": "projet",
+  "frequence": 4,
+  "deja": "p_convertisseur",
+  "solutions_vues": [
+   "Au camping : oui, avec une borne d’au moins 10 A",
+   "Sans branchement : un litre d’eau bouillante prend environ 15 % d’une batterie de 100 Ah",
+   "Il faut une batterie lithium (avec booster), un gros convertisseur et des casseroles qui attirent l’aimant",
+   "Le plus souple : garder le gaz et ajouter une petite plaque réglée bas (900 W)",
+   "Porteur d’un stimulateur cardiaque : demander l’avis du médecin"
+  ],
+  "sources": [
+   "https://www.promobil.de/zubehoer/induktionskochfeld-wohnmobil/",
+   "https://camper.help/kochen-mit-einer-induktionsherdplatte-im-camper/"
+  ]
+ },
+ {
+  "theme": "cuisson",
+  "probleme": "Où ranger mes provisions pour que rien ne vole ni ne moisisse ?",
+  "variantes": [
+   "ranger provisions camping-car",
+   "paquets ouverts",
+   "Vorräte Wohnmobil"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Boîtes plates fermées ou sachets refermables pour pâtes, riz, farine",
+   "Lourd en bas, léger en haut",
+   "Tapis antiglisse et séparations dans les placards",
+   "Rien d’ouvert : cela attire fourmis et souris"
+  ],
+  "sources": [
+   "https://www.promobil.de/ratgeber/kochen-im-wohnmobil-fuenf-geniale-campingkuechen-hacks-fuer-unterwegs/",
+   "https://stellplatz.info/blog/wohnmobil-kueche-tipps"
+  ]
+ },
+ {
+  "theme": "eau",
+  "probleme": "Ça sent l’égout dans la cellule pendant que je roule",
+  "variantes": [
+   "odeur évacuation en roulant",
+   "siphon vide",
+   "rioollucht rijden camper",
+   "Abwassergeruch Fahrt"
+  ],
+  "type": "panne",
+  "frequence": 4,
+  "deja": "evier",
+  "solutions_vues": [
+   "Verser de l’eau dans l’évier, le lavabo et la douche : le siphon vide laisse remonter l’odeur",
+   "Mettre les bouchons pendant la route",
+   "Nettoyer la cuve d’eaux grises avec un produit de magasin",
+   "Vérifier qu’aucun tuyau ne fuit dans un placard",
+   "Faire ajouter une aération de la cuve ou de meilleurs siphons (atelier)"
+  ],
+  "sources": [
+   "https://camperforum.nl/viewtopic.php?p=2216771",
+   "https://camperforum.nl/viewtopic.php?p=1443805"
+  ],
+  "confiance": "faible"
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Monter dans le camping-car est trop haut quand je suis sur les cales",
+  "variantes": [
+   "marche trop haute sur cales",
+   "marchepied supplémentaire",
+   "Einstieg zu hoch",
+   "instap te hoog"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "p_marche",
+  "solutions_vues": [
+   "Marchepied posé au sol, large et antidérapant, bien stable sur l’herbe",
+   "Double marche si le plancher est haut",
+   "Barre d’appui près de la porte",
+   "Marchepied électrique double (pose atelier)"
+  ],
+  "sources": [
+   "https://www.pincamp.de/magazin/ratgeber/zubehoer/klapptritt-fuer-wohnmobile",
+   "https://www.fritz-berger.de/blog/hilfe-beratung/technikratgeber/trittstufen-fuer-wohnmobil-und-wohnwagen/"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Je pars parfois avec le marchepied sorti",
+  "variantes": [
+   "oubli marchepied",
+   "alarme marchepied",
+   "Trittstufe vergessen"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "step",
+  "solutions_vues": [
+   "Se faire une liste de départ, avec un tour complet du véhicule",
+   "Alarme sonore reliée au contact : elle existe sur beaucoup de marchepieds électriques",
+   "Relais qui rentre la marche tout seul au démarrage (atelier)"
+  ],
+  "sources": [
+   "https://www.fritz-berger.de/blog/hilfe-beratung/technikratgeber/trittstufen-fuer-wohnmobil-und-wohnwagen/"
+  ]
+ },
+ {
+  "theme": "cellule",
+  "probleme": "Le dessous de mon camping-car est en bois : comment le protéger ?",
+  "variantes": [
+   "plancher bois dessous",
+   "peinture dessous écaillée",
+   "Holzunterboden Wohnmobil",
+   "houten bodem camper"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "p_plancher",
+  "solutions_vues": [
+   "Regarder chaque année les bords et les raccords avec les parois",
+   "Bois sec obligatoire avant de peindre : plusieurs jours à l’abri",
+   "Produit de protection prévu pour les dessous de camping-car, conseillé en magasin ; pas une lasure de jardin",
+   "Bois mou ou noir : atelier avant toute peinture"
+  ],
+  "sources": [
+   "https://www.promobil.de/werkstatt/der-richtige-unterbodenschutz-1/",
+   "https://www.promobil.de/tipps/wohnmobil-wohnwage-aussen-waschen/"
+  ]
+ },
+ {
+  "theme": "amenagement",
+  "probleme": "Ma soute est glacée et pleine de gouttes l’hiver : comment l’isoler ?",
+  "variantes": [
+   "isoler soute",
+   "condensation garage camping-car",
+   "Heckgarage dämmen"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": "p_froid",
+  "solutions_vues": [
+   "Isoler par l’extérieur du plancher est le plus efficace, par l’intérieur le plus simple",
+   "Plaques de mousse dure qui ne boivent pas l’eau, protégées contre les chocs",
+   "Ne jamais boucher les aérations de la soute à gaz ni les grilles basses",
+   "Arrivée d’air chaud dans la soute si le chauffage le permet"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipp/leserfrage-isolation-waermeisolationswert-garagenboden-daemmung/"
+  ]
+ },
+ {
+  "theme": "porteur",
+  "probleme": "Pneus camping-car (CP) ou utilitaire (C) : que puis-je monter ?",
+  "variantes": [
+   "pneu CP ou C",
+   "pneu hiver camping-car taille",
+   "CP-Reifen C-Reifen",
+   "CP banden camper"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": null,
+  "solutions_vues": [
+   "La taille doit être la même, l’indice de charge et de vitesse au moins égaux à ceux de la carte grise",
+   "CP : renforcé, accepte plus de pression, utile pour un véhicule lourd et souvent arrêté",
+   "C : possible si la charge suffit, avec la pression donnée par le fabricant du pneu",
+   "En cas de doute, demander l’accord écrit du constructeur"
+  ],
+  "sources": [
+   "https://www.promobil.de/werkstatt/leserfragen-thema-cp-oder-c-reifen-auf-dem-wohnmobil/"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Que faire des coussins et du matelas pendant l’hivernage ?",
+  "variantes": [
+   "coussins moisis hiver",
+   "ranger coussins",
+   "Polster überwintern",
+   "kussens winterstalling"
+  ],
+  "type": "savoir-faire",
+  "frequence": 4,
+  "deja": "winter",
+  "solutions_vues": [
+   "Tout sécher avant de fermer",
+   "Coussins debout, écartés des parois froides ; matelas soulevé pour que l’air passe dessous",
+   "Housses en tissu, jamais de plastique fermé",
+   "Aérer toutes les 2 à 4 semaines par temps sec, placards ouverts",
+   "Tache profonde ou odeur qui reste : nettoyage professionnel ou remplacement"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/schimmelgefahr-im-wohnmobil-warum-sie-die-polster-im-winter-aufstellen-sollten/"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Comment garder mon camping-car sec dans un garage non chauffé ?",
+  "variantes": [
+   "déshumidificateur garage",
+   "garage humide camping-car",
+   "Garagenentfeuchter Wohnmobil"
+  ],
+  "type": "manque",
+  "frequence": 3,
+  "deja": null,
+  "solutions_vues": [
+   "Au-dessus de 70 % d’humidité, moisissure et rouille arrivent : poser un petit hygromètre",
+   "Aérer par temps sec",
+   "Déshumidificateur qui marche au froid (à adsorption) : le type classique marche mal quand il fait froid"
+  ],
+  "sources": [
+   "https://www.tcs.ch/de/camping-reisen/camping-insider/ratgeber/ausruestung/schimmelpilz-im-campingfahrzeug-unerwuenscht.php"
+  ]
+ },
+ {
+  "theme": "climat",
+  "probleme": "J’ai froid au lit sans vouloir chauffer toute la nuit",
+  "variantes": [
+   "couverture chauffante 12 V",
+   "Heizdecke Wohnmobil",
+   "elektrische deken camper"
+  ],
+  "type": "manque",
+  "frequence": 4,
+  "deja": "p_froid",
+  "solutions_vues": [
+   "Couverture chauffante 12 V : 40 W pendant 5 heures = 200 Wh, à comparer à sa batterie",
+   "Préférer le 12 V direct au 230 V par convertisseur",
+   "Couette plus chaude et surmatelas",
+   "Fermer la cabine par un rideau isolant"
+  ],
+  "sources": [
+   "https://www.promobil.de/zubehoer/heizkissen-12v-decken-powerstation-was-sinnvoll-ist/"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Traces noires, mousse, résine, insectes : quel produit pour chaque tache ?",
+  "variantes": [
+   "traînées noires",
+   "mousse sur le toit",
+   "résine de pin",
+   "Regenstreifen Wohnmobil"
+  ],
+  "type": "savoir-faire",
+  "frequence": 3,
+  "deja": "p_lavage",
+  "solutions_vues": [
+   "D’abord rincer à grande eau pour enlever le sable qui raye",
+   "Traces de pluie, résine, insectes : un nettoyant prévu pour chacun, vendu en magasin de camping-car",
+   "Mousse : nettoyant pour camping-car, pas un produit de terrasse (trop fort)",
+   "Jamais d’alcool à brûler sur les baies",
+   "Finir par une cire de protection : la saleté accroche moins"
+  ],
+  "sources": [
+   "https://www.promobil.de/tipps/wohnmobil-wohnwage-aussen-waschen/"
+  ]
+ }
+]

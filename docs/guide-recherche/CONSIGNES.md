@@ -43,3 +43,22 @@ Un tableau d'objets, même format que `server/seed/codes/truma.json` (à lire d'
 
 ## Compte rendu
 Votre message final reste court : fichier écrit, nombre d'entrées, les 10 découvertes les plus importantes, ce que vous n'avez pas pu lire.
+
+## Format E — fiches pays (`pays-*.json`)
+Un tableau d'objets :
+{"id":"norvege","pays":"Norvège","nuit":"où dormir : ce qui est permis, toléré, interdit, amendes","camper_stationner":"la différence entre stationner et camper, si elle existe","vitesse":{"moins_3t5":{"ville":"","route":"","voie_rapide":"","autoroute":""},"plus_3t5":{…}},"peages":"vignette, badge, payer après coup, >3,5 t","villes_zones":"zones à faibles émissions, ZTL, vignettes, inscriptions","obligatoire":["équipements obligatoires à bord"],"hiver":"pneus, chaînes, dates","gaz":"bouteilles et raccords trouvés sur place, GPL","electricite":"prises de camping, adaptateurs","eau_vidange":"où vider, règles","animaux":"passeport, vaccins, vermifuge, chiens","papiers":"identité, visa, assurance, carte verte, permis","sante_urgences":"numéros, carte européenne","argent":"","dangers":["vols, route, faune, météo"],"meilleure_periode":"","bon_a_savoir":[],"arnaques_pieges":[],"sources":[{"url","titre","langue"}],"verifie_le":"2026-12-24","confiance":"élevée|moyenne|faible"}
+Les lois changent : sources officielles d'abord (service public, ministère, police, office du tourisme, automobile clubs), date de la page notée.
+
+## Étape 2 — écrire les fiches d'un thème (format B)
+1. Point de départ : tous les `problemes-*.json` déjà écrits (filtrez sur vos thèmes ; d'autres arrivent encore : relisez-les avant de finir) et EXISTANT.txt.
+2. Regroupez les doublons : une fiche par vrai besoin, avec TOUTES les façons de le dire dans « mots » (les variantes des listes, l'argot, les fautes). C'est ce qui fait marcher la recherche.
+3. Une PANNE déjà dans EXISTANT.txt n'est pas refaite : mettez son identifiant dans « voir » d'une fiche liée. Faites les pannes nouvelles, et surtout les manques, projets, savoir-faire et questions de vie.
+4. Cherchez en ligne ce qu'il faut pour chaque fiche : la méthode exacte, les chiffres, les solutions comparées, les prix actuels en France, les pièges. Pas de fiche écrite de mémoire : au moins une source lue par fiche, deux si elle touche à la sécurité, à la santé ou à la loi.
+5. Une bonne fiche :
+   - répond d'abord en une à trois phrases, sans détour ;
+   - apprend à vérifier soi-même, pas à pas, avec ce que chaque résultat veut dire (exemple : multimètre sur 20 V continu, fil rouge sur le plus, batterie au repos depuis 2 h : 12,7 V = pleine, 12,2 V = à moitié…) ;
+   - commence par ce qui ne coûte rien, et dit quand un achat ne servirait à rien ;
+   - compare 2 à 5 solutions réelles (pour qui, avantages, limites, budget, qui la pose) ;
+   - relie les sujets : chauffer un réservoir consomme du courant ; une batterie lithium ordinaire ne se recharge pas sous 0 °C ; le butane gèle, le propane non…
+   - tient en une page de téléphone.
+6. Les données utiles à un petit calculateur ou un tableau (consommation des appareils, litres d'eau par usage, kilos de gaz par jour, autonomie…) vont dans `tables-<theme>.json` : tableau de {"id","titre","colonnes":[],"lignes":[[]],"notes","sources":[]}.
