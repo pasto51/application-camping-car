@@ -172,7 +172,7 @@
     "pour": "Voir venir la panne",
     "plus": "Plus de surprise",
     "moins": "Il faut penser à la lire",
-    "budget": "environ 78 à 110 €",
+    "budget": "environ 83 à 109 € (12/2026)",
     "qui": "magasin"
    },
    {
@@ -299,7 +299,7 @@
     "pour": "Voir le niveau depuis le lit",
     "plus": "Marche avec toutes les bouteilles, même composites",
     "moins": "Une pile à changer, un peu de hauteur perdue",
-    "budget": "environ 78 €",
+    "budget": "environ 83 € (12/2026)",
     "qui": "magasin"
    },
    {
@@ -641,7 +641,7 @@
     "pour": "Être prévenu avant",
     "plus": "Sans travaux",
     "moins": "Il faut quand même changer la bouteille",
-    "budget": "78 à 110 €",
+    "budget": "environ 83 à 109 € (12/2026)",
     "qui": "magasin"
    },
    {
@@ -759,7 +759,7 @@
     "pour": "Brancher une bouteille locale",
     "plus": "Petit, pas cher",
     "moins": "Ne sert pas pour les bouteilles à clip (Espagne, Portugal)",
-    "budget": "environ 25 € (jusqu’à 100 € le jeu complet)",
+    "budget": "environ 25 à 95 € selon le nombre de raccords",
     "qui": "magasin"
    },
    {
@@ -1549,11 +1549,6 @@
     "url": "https://vancore.fr/wp-content/uploads/Manuel-utilisation-Kit-GPL-sous-chassis-25L-Fiat-DUCATO-pack-remplissage-Borel.pdf",
     "titre": "Manuel d’un réservoir GPL sous châssis",
     "langue": "fr"
-   },
-   {
-    "url": "https://aida.ineris.fr/reglementation/arrete-070602-relatif-a-prevention-risques-dincendie-dexplosion-dasphyxie-vehicules",
-    "titre": "Arrêté du 7 juin 2002 : gaz dans les véhicules aménagés (INERIS)",
-    "langue": "fr"
    }
   ],
   "confiance": "moyenne"
@@ -1719,8 +1714,8 @@
   ],
   "sources": [
    {
-    "url": "https://aida.ineris.fr/reglementation/arrete-070602-relatif-a-prevention-risques-dincendie-dexplosion-dasphyxie-vehicules",
-    "titre": "Arrêté du 7 juin 2002 : gaz dans les véhicules aménagés (INERIS)",
+    "url": "https://www.bulletin-officiel.developpement-durable.gouv.fr/documents/Bulletinofficiel-0033367/TREP2403943A.pdf",
+    "titre": "Bulletin officiel : organisme habilité à contrôler le gaz des véhicules de loisirs (2024)",
     "langue": "fr"
    },
    {
@@ -2225,7 +2220,7 @@
   "id": "gaz-rouler-ouvert",
   "theme": "gaz",
   "type": "savoir-faire",
-  "titre": "Ai-je le droit de rouler avec le gaz ouvert ?",
+  "titre": "Puis-je rouler avec le gaz ouvert ?",
   "mots": [
    "rouler gaz ouvert",
    "fermer le gaz en roulant",
@@ -2241,7 +2236,7 @@
    "secumotion",
    "monocontrol"
   ],
-  "reponse": "En France, oui, mais seulement si le véhicule date de 2007 ou après ET s’il a un détendeur avec capteur de choc et un tuyau qui se coupe s’il est arraché. Sinon, fermez la bouteille avant de démarrer.",
+  "reponse": "Seulement si votre véhicule est équipé pour : un détendeur qui coupe le gaz en cas de choc et une protection si le tuyau est arraché. Sinon, fermez la bouteille avant de démarrer. Les avis se contredisent sur ce que dit exactement la loi française ; cette règle de sécurité, elle, fait l'unanimité.",
   "verifier": [
    {
     "quoi": "La date de première mise en circulation",
@@ -2285,7 +2280,7 @@
     "pour": "Véhicule de 2007 ou après, voyages d’hiver",
     "plus": "Chauffe et refroidit en route",
     "moins": "Pose et contrôle",
-    "budget": "environ 120 à 220 € avant pose",
+    "budget": "environ 160 à 220 € (2019) avant pose",
     "qui": "atelier"
    },
    {
@@ -2337,7 +2332,7 @@
     "langue": "fr"
    }
   ],
-  "confiance": "élevée"
+  "confiance": "moyenne"
  },
  {
   "id": "gaz-coupe-apres-choc",
@@ -2395,7 +2390,7 @@
     "pour": "Il coupe sans raison ou ne se réarme pas",
     "plus": "Sûr",
     "moins": "Rendez-vous",
-    "budget": "environ 120 € la pièce avant pose",
+    "budget": "environ 160 € la pièce (2019) avant pose",
     "qui": "atelier"
    }
   ],
@@ -2425,8 +2420,8 @@
     "langue": "fr"
    },
    {
-    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/truma-lance-un-nouveau-detendeur-a-capteur-de-choc-pour-bouteilles-de-gaz/",
-    "titre": "Camping-car.com : détendeur à capteur de choc pour bouteilles de gaz",
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/24684-truma-monocontrol-duocontrol-cs-gasfilter-nouveaux-detendeurs-et-filtre-a-gaz-truma-pour-camping-cars/",
+    "titre": "Camping-car.com : détendeurs simple et double, filtre à gaz",
     "langue": "fr"
    }
   ],
@@ -2630,11 +2625,6 @@
    {
     "url": "https://services.totalenergies.fr/faq/q/acces-parkings-souterrains-interdit-vehicules-gpl",
     "titre": "TotalEnergies : véhicules GPL et parkings souterrains",
-    "langue": "fr"
-   },
-   {
-    "url": "https://aida.ineris.fr/node/28869",
-    "titre": "INERIS : texte sur les parcs de stationnement couverts",
     "langue": "fr"
    }
   ],
@@ -3072,8 +3062,8 @@
   ],
   "sources": [
    {
-    "url": "https://aida.ineris.fr/reglementation/arrete-070602-relatif-a-prevention-risques-dincendie-dexplosion-dasphyxie-vehicules",
-    "titre": "Arrêté du 7 juin 2002 : gaz dans les véhicules aménagés (INERIS)",
+    "url": "https://www.bulletin-officiel.developpement-durable.gouv.fr/documents/Bulletinofficiel-0033367/TREP2403943A.pdf",
+    "titre": "Bulletin officiel : organisme habilité à contrôler le gaz des véhicules de loisirs (2024)",
     "langue": "fr"
    },
    {
@@ -3136,7 +3126,7 @@
   ],
   "solutions": [],
   "chiffres": [
-   "Prix : environ 40 à 50 € (12/2026), 20 à 45 minutes",
+   "Prix : environ 40 à 80 €, 20 à 45 minutes",
    "Amende en Allemagne : 15 à 60 € selon le retard"
   ],
   "attention": "",
@@ -3801,11 +3791,6 @@
     "langue": "fr"
    },
    {
-    "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2012-1538-281212-relatif-a-mise-place-dune-consigne-dun-systeme-reprise",
-    "titre": "Décret 2012-1538 : consigne et reprise des bouteilles de gaz (INERIS)",
-    "langue": "fr"
-   },
-   {
     "url": "https://www.castorama.fr/consigne-de-gaz-propane-13-kg-primagaz/3760073960164_CAFR.prd",
     "titre": "Prix de la consigne d’une bouteille de 13 kg",
     "langue": "fr"
@@ -4074,11 +4059,6 @@
    {
     "url": "https://helpcenter.hymer.com/hc/fr-be/article_attachments/26537866619549",
     "titre": "Mode d’emploi d’un camping-car Hymer (2024)",
-    "langue": "fr"
-   },
-   {
-    "url": "https://aida.ineris.fr/reglementation/arrete-070602-relatif-a-prevention-risques-dincendie-dexplosion-dasphyxie-vehicules",
-    "titre": "Arrêté du 7 juin 2002 : gaz dans les véhicules aménagés (INERIS)",
     "langue": "fr"
    }
   ],
@@ -4914,11 +4894,6 @@
     "langue": "fr"
    },
    {
-    "url": "https://aida.ineris.fr/reglementation/arrete-070602-relatif-a-prevention-risques-dincendie-dexplosion-dasphyxie-vehicules",
-    "titre": "Arrêté du 7 juin 2002 : gaz dans les véhicules aménagés (INERIS)",
-    "langue": "fr"
-   },
-   {
     "url": "https://www.dometic.com/fr-fr/produit/dometic-ovn-0250-9103303725",
     "titre": "Fiche d’un four à gaz de 25 litres",
     "langue": "fr"
@@ -5561,7 +5536,7 @@
    {
     "quoi": "L’extincteur",
     "comment": "Regardez l’aiguille et la date.",
-    "si": "Aiguille dans le vert et date bonne : à garder près de la porte, pas au fond. Sinon, à remplacer."
+    "si": "Aiguille dans le vert et date bonne : à garder à portée de main, mais pas au-dessus du feu. Sinon, à remplacer."
    },
    {
     "quoi": "La couverture anti-feu",
@@ -5595,7 +5570,7 @@
     "pour": "Tous",
     "plus": "Pour les feux de tissu, de liquide et de gaz",
     "moins": "Salit beaucoup",
-    "budget": "environ 23 € (12/2026)",
+    "budget": "environ 20 € (12/2026)",
     "qui": "magasin"
    },
    {
@@ -5645,9 +5620,9 @@
     "langue": "fr"
    },
    {
-    "url": "https://docs.campingcar-infos.com/docs/Roller-Team/RollerTeam%202025%20ManuelUtilisation.pdf",
-    "titre": "Manuel d’utilisation Roller Team 2025",
-    "langue": "fr"
+    "url": "https://www.thetford.com/app/uploads/2025/05/UM_Topline-SHB980-981_EN_SINS2010-0325-V05.pdf",
+    "titre": "Mode d’emploi d’une plaque Thetford Topline (2025)",
+    "langue": "en"
    },
    {
     "url": "https://helpcenter.hymer.com/hc/fr-be/article_attachments/26537866619549",
@@ -5708,7 +5683,7 @@
     "pour": "Tous les véhicules avec gaz, gazole ou poêle",
     "plus": "La seule façon d’être prévenu",
     "moins": "À remplacer à sa date",
-    "budget": "",
+    "budget": "environ 33 € (12/2026)",
     "qui": "magasin"
    },
    {
@@ -8626,7 +8601,7 @@
     "pour": "Véhicule de 2007 ou après",
     "plus": "Le gaz fait bien plus de froid",
     "moins": "Interdit en station et sur les ferrys",
-    "budget": "environ 120 à 220 € avant pose",
+    "budget": "environ 160 à 220 € (2019) avant pose",
     "qui": "atelier"
    },
    {
@@ -8678,11 +8653,6 @@
    {
     "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/24684-truma-monocontrol-duocontrol-cs-gasfilter-nouveaux-detendeurs-et-filtre-a-gaz-truma-pour-camping-cars/",
     "titre": "Camping-car.com : détendeurs simple et double, filtre à gaz",
-    "langue": "fr"
-   },
-   {
-    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/truma-lance-un-nouveau-detendeur-a-capteur-de-choc-pour-bouteilles-de-gaz/",
-    "titre": "Camping-car.com : détendeur à capteur de choc pour bouteilles de gaz",
     "langue": "fr"
    }
   ],
@@ -9182,11 +9152,6 @@
     "url": "https://www.thetford.com/app/uploads/2025/05/IM_T2000_EN_693097-0425-V02.pdf",
     "titre": "Thetford : notice de pose des frigos T2000",
     "langue": "en"
-   },
-   {
-    "url": "https://aida.ineris.fr/reglementation/arrete-070602-relatif-a-prevention-risques-dincendie-dexplosion-dasphyxie-vehicules",
-    "titre": "Arrêté du 7 juin 2002 : gaz dans les véhicules aménagés (INERIS)",
-    "langue": "fr"
    }
   ],
   "confiance": "élevée"
@@ -10505,6 +10470,11 @@
     "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
     "titre": "Notice des réfrigérateurs Dometic RMD",
     "langue": "fr"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/09/UM_N4000_FR.pdf",
+    "titre": "Notice des réfrigérateurs Thetford N4000",
+    "langue": "fr"
    }
   ],
   "confiance": "moyenne"
@@ -10937,7 +10907,7 @@
     "pour": "Bouteille d’un autre type ou d’un autre pays",
     "plus": "Garde votre détendeur et sa sécurité",
     "moins": "Bien choisir le modèle",
-    "budget": "environ 25 € le petit jeu européen",
+    "budget": "environ 25 à 95 € selon le nombre de raccords",
     "qui": "magasin"
    },
    {
@@ -10945,7 +10915,7 @@
     "pour": "Détendeur trop vieux, ou vissé sur la bouteille",
     "plus": "Tout est neuf et accordé",
     "moins": "Pose par un professionnel",
-    "budget": "environ 120 à 220 € avant pose",
+    "budget": "environ 160 à 220 € (2019) avant pose",
     "qui": "atelier"
    }
   ],
@@ -10991,11 +10961,6 @@
     "url": "https://www.wikicampers.fr/blog/les-differents-adaptateurs-gaz-electricite-par-pays-europeens",
     "titre": "Wikicampers : les adaptateurs gaz et électricité par pays",
     "langue": "fr"
-   },
-   {
-    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/truma-lance-un-nouveau-detendeur-a-capteur-de-choc-pour-bouteilles-de-gaz/",
-    "titre": "Camping-car.com : détendeur à capteur de choc pour bouteilles de gaz",
-    "langue": "fr"
    }
   ],
   "confiance": "élevée"
@@ -11031,7 +10996,7 @@
    {
     "quoi": "La pression",
     "comment": "Lisez « mbar » sur le détendeur et sur chaque appareil.",
-    "si": "50 mbar : ancien montage. Ne mettez jamais un détendeur de 30 à la place sans l’atelier : tous les appareils doivent suivre."
+    "si": "30 partout : bien. Un autre chiffre, 50 par exemple : ne changez pas le détendeur seul, tous les appareils doivent suivre. Atelier."
    },
    {
     "quoi": "Le coffre",
@@ -11068,7 +11033,7 @@
     "pour": "Pièces anciennes",
     "plus": "Sécurité moderne",
     "moins": "Pose par un professionnel",
-    "budget": "environ 120 à 220 € avant pose",
+    "budget": "environ 160 à 220 € (2019) avant pose",
     "qui": "atelier"
    },
    {
@@ -11134,11 +11099,6 @@
    {
     "url": "https://www.camping-car-plus.com/securite-caravane/protection-antivol/alarmes-et-detecteurs-gaz/",
     "titre": "Alarmes et détecteurs de gaz (magasin d’accessoires)",
-    "langue": "fr"
-   },
-   {
-    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/truma-lance-un-nouveau-detendeur-a-capteur-de-choc-pour-bouteilles-de-gaz/",
-    "titre": "Camping-car.com : détendeur à capteur de choc pour bouteilles de gaz",
     "langue": "fr"
    }
   ],
