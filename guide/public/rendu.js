@@ -7,8 +7,10 @@
   'use strict';
 
   const NOM = 'Le Grand Guide du camping-car';
-  const e = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const lien = (url) => (/^https?:\/\//.test(url) ? e(url) : '#');
+  const brut = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  // Le même, avec les espaces insécables du français : jamais de « : » ni de « °C » seul en début de ligne.
+  const e = (s) => brut(String(s ?? '').replace(/ ([:;?!»%€])/g, '\u00a0$1').replace(/« /g, '«\u00a0').replace(/(\d) (?=(?:°C|V|W|A|Ah|Wh|kWh|kg|g|km|km\/h|m|cm|mm|l|L|h|min|t|bars?|litres?|tonnes?|jours?|ans|mois|\d{3})(?![a-zà-ÿ0-9]))/gi, '$1\u00a0'));
+  const lien = (url) => (/^https?:\/\//.test(url) ? brut(url) : '#');
   const nombre = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202f');
   const majuscule = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
@@ -50,7 +52,7 @@
   // ---------- Recherche ----------
   const champ = (q = '', grand = false) => `<form class="chercher${grand ? ' grand' : ''}" action="/guide/recherche" method="get" role="search" data-chercher>
     <label for="q">${grand ? 'Dites-le avec vos mots' : 'Chercher dans le guide'}</label>
-    <div class="champ"><input id="q" name="q" type="search" value="${e(q)}" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" maxlength="160" placeholder="${grand ? 'Ma batterie est vide le matin' : 'Votre question ou un code d’erreur'}"><button type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Chercher</span></button></div></form>`;
+    <div class="champ"><input id="q" name="q" type="search" value="${brut(q)}" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" maxlength="160" placeholder="${grand ? 'Ma batterie est vide le matin' : 'Votre question ou un code d’erreur'}"><button type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Chercher</span></button></div></form>`;
   function carteResultat(r) {
     const t = TYPES[r.type] || TYPES['savoir-faire'];
     const extrait = r.genre === 'p' ? 'Dépannage pas à pas : répondez aux questions.' : r.genre === 'y' ? 'Dormir, vitesses, péages, gaz, règles, pièges.' : r.genre === 't' ? 'Tableau de chiffres.' : r.reponse;
@@ -196,7 +198,7 @@ ${m.notices.length ? `<p><a class="bouton clair" href="/guide/notices/${e(m.id)}
       titre: `Codes d’erreur ${m.nom}`, description: `Tous les codes d’erreur ${m.nom} expliqués simplement : ce qu’ils veulent dire et que faire.`,
       html: `${filAriane(['Codes d’erreur', '/guide/codes'])}<h1>Codes d’erreur ${e(m.nom)}</h1>
 <div class="filtre" data-filtre hidden><label for="filtre">Le code affiché</label><input id="filtre" type="search" autocomplete="off" autocapitalize="characters" spellcheck="false"></div>
-${[...parAppareil].map(([a, l], i) => `<details class="groupe" ${parAppareil.size === 1 || i === 0 ? 'open' : ''}><summary><strong>${e(a)}</strong> <small>${l.length} code${l.length > 1 ? 's' : ''}</small></summary><ul class="codes">${l.map((c) => `<li data-code="${e(c.codes.map((x) => [x.c, ...x.a].map(Recherche.code).join(' ')).join(' '))}"><a href="/guide/code/${e(m.id)}/${e(c.id)}"><b class="plaque">${e(c.codes[0].c)}${c.codes.length > 1 ? ' …' : ''}</b><span>${e(c.sens)}</span></a></li>`).join('')}</ul></details>`).join('')}
+${[...parAppareil].map(([a, l], i) => `<details class="groupe" ${parAppareil.size === 1 || i === 0 ? 'open' : ''}><summary><strong>${e(a)}</strong> <small>${l.length} code${l.length > 1 ? 's' : ''}</small></summary><ul class="codes">${l.map((c) => `<li data-code="${brut(c.codes.map((x) => [x.c, ...x.a].map(Recherche.code).join(' ')).join(' '))}"><a href="/guide/code/${e(m.id)}/${e(c.id)}"><b class="plaque">${e(c.codes[0].c)}${c.codes.length > 1 ? ' …' : ''}</b><span>${e(c.sens)}</span></a></li>`).join('')}</ul></details>`).join('')}
 ${m.notices.length ? `<p><a class="bouton clair" href="/guide/notices/${e(m.id)}">Notices ${e(m.nom)}</a></p>` : ''}`,
     };
   }
@@ -219,7 +221,7 @@ ${m.notices.length ? `<p><a class="bouton clair" href="/guide/notices/${e(m.id)}
     ['poids', 'Suis-je trop lourd ?', 'Ce que vous emportez face au poids autorisé'],
   ];
   const num = (id, label, val, attrs = '', unite = '') => `<p class="num-champ"><label for="${id}">${e(label)}</label><span class="uni"><input id="${id}" name="${id}" type="number" inputmode="decimal" value="${val}" ${attrs}>${unite ? `<span class="unite">${e(unite)}</span>` : ''}</span></p>`;
-  const choix = (id, label, l, val) => `<p class="num-champ"><label for="${id}">${e(label)}</label><select id="${id}" name="${id}">${l.map(([v, t]) => `<option value="${e(v)}"${v === val ? ' selected' : ''}>${e(t)}</option>`).join('')}</select></p>`;
+  const choix = (id, label, l, val) => `<p class="num-champ"><label for="${id}">${e(label)}</label><select id="${id}" name="${id}">${l.map(([v, t]) => `<option value="${brut(v)}"${v === val ? ' selected' : ''}>${e(t)}</option>`).join('')}</select></p>`;
   const coche = (id, label, on) => `<p class="coche"><input type="checkbox" id="${id}" name="${id}"${on ? ' checked' : ''}><label for="${id}">${e(label)}</label></p>`;
   const FORMULAIRES = {
     electricite: (s) => `<fieldset><legend>Votre batterie de cellule</legend>${choix('type', 'Type', [['agm', 'AGM ou gel'], ['lithium', 'Lithium']], 'agm')}${num('ah', 'Capacité totale', 100, 'min="20" max="2000" step="5"', 'Ah')}</fieldset>
