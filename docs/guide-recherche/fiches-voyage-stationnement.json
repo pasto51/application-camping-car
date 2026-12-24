@@ -4299,7 +4299,7 @@
    },
    {
     "quoi": "La règle du pays",
-    "comment": "La Tunisie, le Maroc et d’autres limitent la sortie de leur monnaie.",
+    "comment": "Certains pays, comme la Tunisie, demandent de déclarer l’argent à l’entrée.",
     "si": "Changez peu à la fois et gardez les reçus."
    }
   ],
@@ -4406,6 +4406,901 @@
    {
     "url": "https://diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-entree-sejour",
     "titre": "France Diplomatie — Maroc, entrée et séjour",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "preparer-grand-voyage",
+  "theme": "voyage",
+  "type": "projet",
+  "titre": "Préparer un grand voyage : que faire 6 mois, 1 mois, 1 semaine et la veille ?",
+  "mots": [
+   "préparer un grand voyage",
+   "check-list voyage",
+   "par quoi commencer",
+   "calendrier de préparation",
+   "liste avant départ",
+   "partir longtemps",
+   "rétroplanning",
+   "que faire avant de partir",
+   "grand départ",
+   "préparation camping-car voyage"
+  ],
+  "reponse": "Six mois avant : papiers et santé. Un mois avant : véhicule et assurance. Une semaine avant : pleins et réservations. La veille : le tour du véhicule. Presque tous les voyages gâchés le sont par un papier périmé, un pneu ou une assurance qui ne couvre pas le pays.",
+  "verifier": [
+   {
+    "quoi": "Les dates de fin",
+    "comment": "Passeport, contrôle technique, contrôle du gaz, assurance, carte bancaire, permis : écrivez-les sur une seule feuille.",
+    "si": "Une date tombe pendant le voyage : renouvelez avant de partir."
+   },
+   {
+    "quoi": "Les pays",
+    "comment": "Listez-les dans l’ordre, même ceux que vous traversez.",
+    "si": "Lisez la fiche de chacun : nuit, péage, gaz, animaux."
+   },
+   {
+    "quoi": "Le poids",
+    "comment": "Pesez le véhicule chargé comme au départ.",
+    "si": "Trop lourd : on enlève maintenant, pas à la frontière."
+   }
+  ],
+  "etapes": [
+   "6 MOIS : passeports, permis international si besoin, vaccins, visa, chien (puce, rage), ferry d’été, contrôle technique en avance.",
+   "3 MOIS : assurance et assistance pays par pays, dents et lunettes, choix du gaz.",
+   "1 MOIS : garage (freins, pneus, courroie, vidange), batteries, chauffage, eau, pièces de secours, ordonnances.",
+   "1 SEMAINE : cartes hors ligne, copies des papiers, péages et vignettes, banque prévenue, frigo mis en route.",
+   "LA VEILLE : pleins, pression des pneus, gaz, eau, courses, soutes fermées, une nuit complète de sommeil.",
+   "JOUR 1 : petite étape de moins de 150 km, près d’un atelier : on corrige ce qui manque."
+  ],
+  "solutions": [
+   {
+    "nom": "Une nuit d’essai à 30 km",
+    "pour": "Tous",
+    "plus": "Révèle les oublis",
+    "moins": "Une soirée",
+    "budget": "0 à 15 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Révision avant voyage",
+    "pour": "Plus de 3 000 km prévus",
+    "plus": "Évite la panne loin de tout",
+    "moins": "À réserver un mois avant",
+    "budget": "Sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Vaccins : s’informer 1 à 2 mois avant",
+   "Animaux : jusqu’à 6 mois avant pour certains pays"
+  ],
+  "attention": "",
+  "astuce": "Le tableau « calendrier de préparation » se coche ligne par ligne.",
+  "voir": [
+   "papiers-voyage",
+   "sante-voyage",
+   "vehicule-grand-depart",
+   "assurance-hors-europe",
+   "itineraire",
+   "retour-voyage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/assets/docs/tcs-camping-insider/camping-checklisten/check-list-preparation-voyage-de-longue-duree.pdf",
+    "titre": "TCS — Liste de préparation d’un voyage de longue durée",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/preparer-son-voyage-en-camping-car-a-l-etranger/",
+    "titre": "Wikicampers — Préparer son voyage à l’étranger",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.sante.fr/vaccinations-en-cas-de-voyage-letranger",
+    "titre": "Santé.fr — Vaccinations en cas de voyage (12/01/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "papiers-voyage",
+  "theme": "voyage",
+  "type": "admin",
+  "titre": "Quels papiers emporter pour voyager en camping-car ?",
+  "mots": [
+   "papiers voyage",
+   "passeport",
+   "carte d’identité périmée",
+   "permis international",
+   "carte grise",
+   "carte verte",
+   "visa",
+   "photocopie papiers",
+   "dossier voyage",
+   "documents véhicule"
+  ],
+  "reponse": "Pour chaque personne : passeport ou carte d’identité, permis, carte européenne d’assurance maladie. Pour le véhicule : carte grise à votre nom, assurance, contrôle technique, contrat d’assistance. Hors Union européenne, ajoutez passeport, carte internationale d’assurance et parfois permis international.",
+  "verifier": [
+   {
+    "quoi": "Le pays le plus exigeant",
+    "comment": "Cherchez sa règle sur le site officiel « Conseils aux voyageurs ».",
+    "si": "Certains veulent un passeport valable plusieurs mois après l’entrée (Turquie : 150 jours)."
+   },
+   {
+    "quoi": "Le nom sur la carte grise",
+    "comment": "Est-ce le vôtre ?",
+    "si": "Non (location, parent, société) : prenez une autorisation écrite du propriétaire."
+   },
+   {
+    "quoi": "Le pays sur la carte d’assurance",
+    "comment": "Son code est-il présent, non rayé ?",
+    "si": "Rayé : pas couvert. Achetez une assurance à la frontière ou évitez-le."
+   }
+  ],
+  "etapes": [
+   "Photographiez tout, gardez une copie en ligne et une copie papier dans une autre cachette.",
+   "Demandez la carte internationale d’assurance à votre assureur, elle est gratuite et n’est plus envoyée seule.",
+   "Demandez tôt le permis international : il est gratuit mais long à obtenir.",
+   "Remplissez un formulaire de constat dans deux langues à l’avance."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Permis international : gratuit, valable 3 ans",
+   "Carte internationale d’assurance encore demandée : Maroc, Tunisie, Turquie, Albanie, Macédoine du Nord, Moldavie, Ukraine, Azerbaïdjan"
+  ],
+  "attention": "Au Maroc et en Turquie, le véhicule est inscrit à votre nom à l’entrée : vous ne pouvez pas ressortir sans lui.",
+  "astuce": "",
+  "voir": [
+   "papiers-controle-route",
+   "assurance-hors-europe",
+   "urgence-etranger",
+   "papiers-identite",
+   "enfants-voyage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/preparer-son-voyage-en-camping-car-a-l-etranger/",
+    "titre": "Wikicampers — Préparer son voyage à l’étranger",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.cic.fr/fr/particuliers/assurance/fin-carte-verte-assurance-auto.html",
+    "titre": "CIC — Fin de la carte verte et carte internationale d’assurance",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2694",
+    "titre": "Service-Public.fr — Attestation d’assurance du véhicule",
+    "langue": "fr"
+   },
+   {
+    "url": "https://diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-entree-sejour",
+    "titre": "France Diplomatie — Maroc, entrée et séjour",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "sante-voyage",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Santé : quoi prévoir avant un voyage en camping-car ?",
+  "mots": [
+   "santé voyage",
+   "vaccins",
+   "trousse de secours",
+   "pharmacie de bord",
+   "carte européenne assurance maladie",
+   "ceam",
+   "mal de dos au volant",
+   "médecin à l’étranger",
+   "dentiste avant de partir",
+   "moustiques"
+  ],
+  "reponse": "Voyez votre médecin un à deux mois avant : vaccins, ordonnances, trousse. En Europe, prenez la carte européenne d’assurance maladie, gratuite. Elle ne paie ni les secours en montagne ni le rapatriement : il faut une assistance.",
+  "verifier": [
+   {
+    "quoi": "Le pays",
+    "comment": "Lisez la page santé du pays sur « Conseils aux voyageurs ».",
+    "si": "Vaccin conseillé : certains demandent plusieurs semaines avant d’agir."
+   },
+   {
+    "quoi": "La carte européenne",
+    "comment": "Une par personne, enfants compris. Regardez la date.",
+    "si": "Périmée ou trop tard : demandez un certificat provisoire."
+   },
+   {
+    "quoi": "Vos contrats",
+    "comment": "Assistance de la carte bancaire, de la mutuelle, du véhicule : durée et plafond ?",
+    "si": "Voyage de plus de 3 mois : souvent plus couvert."
+   }
+  ],
+  "etapes": [
+   "Dents, lunettes et contrôle du traitement avant de partir.",
+   "Trousse : pansements, désinfectant, tire-tique, thermomètre, contre la douleur, la diarrhée, les brûlures, les allergies, solution de réhydratation, répulsif, crème solaire, plus vos traitements.",
+   "Notez groupe sanguin, allergies, traitements et contacts sur une fiche en français et en anglais.",
+   "Repérez l’hôpital le plus proche à chaque long séjour."
+  ],
+  "solutions": [
+   {
+    "nom": "Carte européenne",
+    "pour": "Union, Islande, Norvège, Liechtenstein, Suisse, Royaume-Uni",
+    "plus": "Gratuite",
+    "moins": "Pas de rapatriement",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Assurance voyage santé",
+    "pour": "Hors Europe",
+    "plus": "Hôpital et retour payés",
+    "moins": "Lire l’âge limite et les maladies connues",
+    "budget": "Selon l’âge et la durée",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Vaccins : s’informer 1 à 2 mois avant le départ"
+  ],
+  "attention": "Fièvre au retour d’un pays chaud : consultez vite et dites où vous étiez.",
+  "astuce": "",
+  "voir": [
+   "soins-etranger",
+   "douane-medicaments",
+   "canicule-voyage",
+   "secu-nomade"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34441",
+    "titre": "Service-Public.fr — Carte européenne d’assurance maladie",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.sante.fr/vaccinations-en-cas-de-voyage-letranger",
+    "titre": "Santé.fr — Vaccinations en cas de voyage (12/01/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/fiches-pratiques/risques/les-principaux-risques-sanitaires/vaccinations",
+    "titre": "France Diplomatie — Vaccinations (26/11/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "cartes-et-change",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Payer à l’étranger sans frais cachés",
+  "mots": [
+   "carte bancaire étranger",
+   "frais bancaires",
+   "retirer de l’argent",
+   "change",
+   "payer en euros ou en monnaie locale",
+   "carte bloquée",
+   "plafond de carte",
+   "distributeur",
+   "caution station-service",
+   "revolut",
+   "couronnes"
+  ],
+  "reponse": "En zone euro, payez comme en France. Ailleurs, payez par carte dans la MONNAIE DU PAYS et refusez toujours la conversion en euros proposée par la machine. Retirez peu de fois, mais des sommes plus grosses.",
+  "verifier": [
+   {
+    "quoi": "Votre carte",
+    "comment": "Demandez à la banque les frais hors zone euro et les plafonds.",
+    "si": "Une carte ordinaire coûte en moyenne 3 € pour 100 € payés et près de 6 € pour 100 € retirés."
+   },
+   {
+    "quoi": "L’écran du terminal",
+    "comment": "« Payer en euros ? »",
+    "si": "Répondez NON : leur taux est moins bon."
+   },
+   {
+    "quoi": "Le type de carte",
+    "comment": "Est-ce une carte à débit immédiat avec autorisation systématique ?",
+    "si": "Certains péages et stations la refusent."
+   }
+  ],
+  "etapes": [
+   "Prévenez la banque des pays et des dates.",
+   "Partez avec deux cartes de deux réseaux, rangées séparément.",
+   "Notez le numéro d’opposition ailleurs que dans le téléphone.",
+   "À la pompe automatique, une somme peut être bloquée quelques jours : gardez de la marge.",
+   "Gardez un peu de monnaie pour les bornes d’eau et les parkings."
+  ],
+  "solutions": [
+   {
+    "nom": "Carte de votre banque",
+    "pour": "Zone euro",
+    "plus": "Rien à faire",
+    "moins": "Frais ailleurs",
+    "budget": "Selon la banque",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Carte sans frais à l’étranger",
+    "pour": "Voyages réguliers",
+    "plus": "Économie vite rentable",
+    "moins": "Ouvrir un compte, plafonds de retrait",
+    "budget": "Gratuite à quelques euros par mois",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Espèces du pays",
+    "pour": "Maroc, Balkans, campagnes",
+    "plus": "Accepté partout",
+    "moins": "Vol, change",
+    "budget": "À changer dans une banque",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Hors zone euro (07/2026) : 3,02 € de frais en moyenne pour 100 € payés, 5,84 € pour 100 € retirés"
+  ],
+  "attention": "Pas de change dans la rue.",
+  "astuce": "",
+  "voir": [
+   "douane-argent-liquide",
+   "budget-route",
+   "p_vol",
+   "banque-nomade"
+  ],
+  "sources": [
+   {
+    "url": "https://banque.meilleurtaux.com/banque-en-ligne/actualites/2026-juillet/carte-a-letranger-comprendre-et-limiter-les-frais.html",
+    "titre": "Meilleurtaux — Carte à l’étranger : comprendre et limiter les frais (07/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "urgence-etranger",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Accident, vol de papiers, panne à l’étranger : qui appeler ?",
+  "mots": [
+   "urgence étranger",
+   "112",
+   "vol passeport",
+   "papiers volés",
+   "consulat",
+   "ambassade",
+   "accident à l’étranger",
+   "panne à l’étranger",
+   "rapatriement",
+   "laissez-passer",
+   "appeler les secours"
+  ],
+  "reponse": "Danger ou blessé : 112, gratuit, dans toute l’Union européenne et beaucoup de pays voisins. Panne ou accident sans blessé : votre assistance AVANT tout dépanneur. Papiers volés : police locale, puis consulat.",
+  "verifier": [
+   {
+    "quoi": "Où êtes-vous ?",
+    "comment": "Lisez la position sur le téléphone ou la borne kilométrique.",
+    "si": "Donnez-la en premier : si la ligne coupe, on vous trouve."
+   },
+   {
+    "quoi": "Le contrat d’assistance",
+    "comment": "Numéro depuis l’étranger, numéro de contrat, poids et longueur acceptés.",
+    "si": "Écrivez-les sur une feuille collée dans la cabine."
+   }
+  ],
+  "etapes": [
+   "ACCIDENT : gilet, triangle, tout le monde derrière la glissière, 112. Photos, constat, noms des témoins. Ne signez rien que vous ne comprenez pas.",
+   "PANNE : appelez l’assistance, faites confirmer la prise en charge avant qu’un dépanneur ne touche au véhicule.",
+   "VOL : plainte à la police locale, opposition sur les cartes, puis consulat avec la copie de la plainte.",
+   "Inscrivez le voyage sur le service officiel « Fil d’Ariane » avant de partir : vous recevez les alertes."
+  ],
+  "solutions": [
+   {
+    "nom": "Copies des papiers en ligne",
+    "pour": "Tous",
+    "plus": "Refaire un papier va bien plus vite",
+    "moins": "À préparer avant",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Assistance avec véhicule relais et rapatriement",
+    "pour": "Hors de France",
+    "plus": "Évite des milliers d’euros",
+    "moins": "Limites de poids, d’âge et de durée",
+    "budget": "Selon le contrat",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "La déclaration de vol ou de perte du permis permet de conduire 2 mois"
+  ],
+  "attention": "Autoroute à l’étranger : bien souvent, seul le dépanneur agréé peut intervenir. Appelez la borne, puis l’assistance.",
+  "astuce": "Le lexique de dépannage donne 40 phrases en 8 langues à montrer à l’écran.",
+  "voir": [
+   "assistance",
+   "panne-autoroute",
+   "accident-sinistre",
+   "plainte",
+   "langues-panne"
+  ],
+  "sources": [
+   {
+    "url": "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/indexamp_fr.htm",
+    "titre": "Union européenne — Le 112, numéro d’urgence",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/assistance-et-securite/vol-ou-perte-de-documents-a-l-etranger?lang=en",
+    "titre": "France Diplomatie — Vol ou perte de documents à l’étranger",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "peages-france",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Péages en France : quelle classe, et comment payer sans barrière ?",
+  "mots": [
+   "péage",
+   "classe 2",
+   "classe 3",
+   "télépéage",
+   "badge",
+   "flux libre",
+   "a13",
+   "a14",
+   "a79",
+   "amende péage",
+   "erreur de classe",
+   "faux sms péage",
+   "hauteur 3 mètres péage",
+   "tarif camping-car autoroute"
+  ],
+  "reponse": "Moins de 3 m de haut et 3,5 t au plus : classe 2. Plus haut ou plus lourd : classe 3. Sur les autoroutes sans barrière (A13, A14, A79 et d’autres), vous avez 72 heures pour payer en ligne, sinon l’amende tombe.",
+  "verifier": [
+   {
+    "quoi": "La classe affichée",
+    "comment": "Regardez l’écran avant de payer.",
+    "si": "Classe 3 à tort (antenne, climatisation) : appuyez sur l’interphone, gardez le ticket. Ne reculez jamais."
+   },
+   {
+    "quoi": "Un panneau « flux libre »",
+    "comment": "Un portique avec caméras, sans barrière ?",
+    "si": "Notez le nom de la société et payez le jour même."
+   },
+   {
+    "quoi": "Un SMS de péage",
+    "comment": "Vous demande-t-il de cliquer ?",
+    "si": "C’est une arnaque : allez vous-même sur le site officiel."
+   }
+  ],
+  "etapes": [
+   "Choisissez une voie avec employé ou carte, sans barre de hauteur.",
+   "Restez au milieu : la machine mesure la hauteur à l’essieu avant et au-dessus.",
+   "Pour le flux libre : site de la société, bureau de tabac agréé ou badge.",
+   "Mauvaise classe payée : réclamez en ligne avec la photo de la carte grise."
+  ],
+  "solutions": [
+   {
+    "nom": "Badge de télépéage",
+    "pour": "Longs trajets, flux libre",
+    "plus": "Rien à faire",
+    "moins": "Frais les mois d’usage",
+    "budget": "Environ 2 € par mois utilisé",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Badge spécial camping-car d’un club",
+    "pour": "Hauteur proche de 3 m",
+    "plus": "Garantit la classe 2 sur un réseau",
+    "moins": "Ce réseau seulement",
+    "budget": "Selon l’offre",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Routes nationales",
+    "pour": "Pas pressé",
+    "plus": "0 € de péage, de beaux villages",
+    "moins": "Plus long, plus de carburant",
+    "budget": "Carburant",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Flux libre oublié : 90 € de plus, 10 € si vous payez sous 15 jours ; 375 € après 2 mois"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "peages-etranger",
+   "grande-hauteur",
+   "pl-35t",
+   "france"
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecologie.gouv.fr/peage-flux-libre",
+    "titre": "Ministère de la Transition écologique — Péage à flux libre",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/classes-vehicules",
+    "titre": "Vinci Autoroutes — Classes de véhicules au péage",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/conseils/autoroute-mode-demploi/camping-car-passage-peage/",
+    "titre": "Vinci Autoroutes — Le camping-car au péage",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "peages-etranger",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Péages, vignettes et badges à l’étranger : que prendre avant de partir ?",
+  "mots": [
+   "vignette suisse",
+   "vignette autriche",
+   "badge europe",
+   "péage portugal",
+   "péage italie",
+   "telepass",
+   "via verde",
+   "autopass",
+   "go-box",
+   "péage norvège",
+   "péage électronique étranger",
+   "quel badge"
+  ],
+  "reponse": "Trois systèmes : barrière (Espagne, Italie, Grèce, Croatie), vignette à acheter avant (Suisse, Autriche, Slovénie, Tchéquie, Hongrie…), et portique électronique (Portugal, Norvège). Un badge français « Europe » couvre France, Espagne, Portugal et Italie, pas les pays à vignette.",
+  "verifier": [
+   {
+    "quoi": "Le poids autorisé",
+    "comment": "3,5 t ou moins, ou plus ?",
+    "si": "Plus de 3,5 t : autre système presque partout, avec boîtier ou déclaration avant la frontière."
+   },
+   {
+    "quoi": "Le site",
+    "comment": "Est-ce le site officiel du pays ?",
+    "si": "Beaucoup de revendeurs prennent une commission. Partez du lien de la fiche pays."
+   },
+   {
+    "quoi": "La plaque",
+    "comment": "Relisez-la avant de payer.",
+    "si": "Une lettre fausse : vignette sans valeur."
+   }
+  ],
+  "etapes": [
+   "Listez les pays traversés et lisez la ligne « péages » de chaque fiche.",
+   "Achetez la vignette électronique avant la frontière, et gardez la preuve.",
+   "Collez le badge où la notice le dit, loin d’un pare-brise athermique.",
+   "Au retour, retirez la carte bancaire et la plaque des comptes : des trajets erronés arrivent."
+  ],
+  "solutions": [
+   {
+    "nom": "Badge quatre pays",
+    "pour": "France, Espagne, Portugal, Italie, 3,5 t au plus",
+    "plus": "Un seul boîtier",
+    "moins": "Supplément par pays et par mois",
+    "budget": "2 à 5 € par mois utilisé, plus 0 à 14 € au départ",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Boîtier pour plus de 3,5 t",
+    "pour": "Autriche, Italie, Norvège et autres",
+    "plus": "Plusieurs pays",
+    "moins": "Offre d’un club suisse, d’autres existent",
+    "budget": "Selon l’offre",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Payer pays par pays",
+    "pour": "Un seul voyage",
+    "plus": "Rien à garder",
+    "moins": "Des démarches à chaque frontière",
+    "budget": "Prix du péage",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "On vous réclame un péage jamais pris ? Contestez en ligne avec vos dates et lieux.",
+  "astuce": "",
+  "voir": [
+   "suisse",
+   "autriche",
+   "portugal",
+   "norvege",
+   "italie",
+   "slovenie",
+   "plus-35t-europe",
+   "peages-france"
+  ],
+  "sources": [
+   {
+    "url": "https://www.journaldugeek.com/meilleur-badge-telepeage/badge-telepeage-europe/",
+    "titre": "Journal du Geek — Badges de télépéage pour l’Europe comparés (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/informations-touristiques/bon-a-savoir/peages-frais/camper-box.php",
+    "titre": "TCS — Boîtier de péage pour camping-cars de plus de 3,5 t",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "budget-route",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Calculer le budget d’un voyage en camping-car",
+  "mots": [
+   "budget voyage",
+   "combien coûte",
+   "consommation camping-car",
+   "prix gazole",
+   "coût au kilomètre",
+   "budget par jour",
+   "cher ou pas cher",
+   "calculer carburant",
+   "dépenses voyage"
+  ],
+  "reponse": "Carburant = kilomètres ÷ 100 × consommation × prix du litre. Pour 1 000 km à 10 litres et 1,92 € : 192 €. Ajoutez les nuits, les péages, les repas, puis 10 à 15 % d’imprévu.",
+  "verifier": [
+   {
+    "quoi": "Votre vraie consommation",
+    "comment": "Plein complet, notez les kilomètres, refaites le plein : litres ÷ kilomètres × 100.",
+    "si": "Beaucoup de profilés sont vers 9 à 11 litres ; à 120-130 km/h, un véhicule haut monte bien plus."
+   },
+   {
+    "quoi": "Le prix du pays",
+    "comment": "Regardez le gazole du jour dans chaque pays.",
+    "si": "Faites le plein avant un pays cher."
+   },
+   {
+    "quoi": "La nuit",
+    "comment": "Combien de nuits gratuites, d’aires, de campings ?",
+    "si": "C’est le poste qui varie le plus."
+   }
+  ],
+  "etapes": [
+   "Écrivez les kilomètres prévus et ajoutez 20 % de détours.",
+   "Multipliez les nuits par un prix moyen.",
+   "Ajoutez ferry, vignettes, assurance en plus, visites.",
+   "Gardez une réserve « panne » à part.",
+   "Suivez les dépenses une semaine, puis corrigez."
+  ],
+  "solutions": [
+   {
+    "nom": "Rouler à 90-100 km/h",
+    "pour": "Tous",
+    "plus": "Moins de carburant, moins de bruit",
+    "moins": "Plus long",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Rester deux nuits par étape",
+    "pour": "Tous",
+    "plus": "Moins de kilomètres par jour",
+    "moins": "Moins de lieux",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Alterner nuits gratuites et payantes",
+    "pour": "Budget serré",
+    "plus": "Divise le poste nuit",
+    "moins": "Demande de l’organisation",
+    "budget": "0 à 15 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Gazole moyen en France : 1,923 € le litre (18/12/2026)",
+   "Un couple britannique : 24 025 £ pour un an en Europe, dont environ un cinquième de carburant (mise à jour 2027)",
+   "Dépense moyenne sur place : 39 € par jour et par personne, hors stationnement (06/2026)"
+  ],
+  "attention": "",
+  "astuce": "Le calculateur : distance, consommation, prix du litre, nuits, péages.",
+  "voir": [
+   "km-par-jour",
+   "peages-france",
+   "voyage-un-an",
+   "cartes-et-change"
+  ],
+  "sources": [
+   {
+    "url": "https://stephanelarue.com/gazole-le-plein-de-50-litres-coute-96-e-avant-noel-105-e-a-paris/",
+    "titre": "Prix du gazole en France (18/12/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://thegapdecaders.com/cost-of-touring-europe-in-a-motorhome/",
+    "titre": "The Gap Decaders — Budget réel d’un an en Europe (mis à jour pour 2027)",
+    "langue": "en"
+   },
+   {
+    "url": "https://forum-auto.matmut.fr/forum/PILOTE/PACIFIC/CONSOMMATION-CAMPING-CAR/4690554/24045",
+    "titre": "Forum Auto Matmut — Consommation réelle d’un camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.banquedesterritoires.fr/le-camping-car-un-tourisme-decale-en-croissance-et-qui-penche-louest",
+    "titre": "Banque des Territoires — Le camping-car, un tourisme décalé (10/06/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "amende-etranger",
+  "theme": "voyage",
+  "type": "admin",
+  "titre": "J’ai reçu une amende de l’étranger : dois-je la payer ?",
+  "mots": [
+   "amende étranger",
+   "pv italien",
+   "ztl amende",
+   "radar espagne",
+   "amende allemagne",
+   "amende londres",
+   "recouvrement étranger",
+   "excès de vitesse à l’étranger",
+   "amende reçue des mois après"
+  ],
+  "reponse": "Oui, en général : les pays de l’Union se transmettent les noms des conducteurs, et une amende oubliée peut augmenter ou vous attendre au prochain passage. Vérifiez d’abord que le courrier est vrai et qu’il vous concerne.",
+  "verifier": [
+   {
+    "quoi": "Le courrier",
+    "comment": "Date, lieu, plaque, photo, autorité ?",
+    "si": "Vous n’y étiez pas : contestez avec vos preuves (tickets, péages)."
+   },
+   {
+    "quoi": "Le site de paiement",
+    "comment": "Tapez vous-même l’adresse officielle.",
+    "si": "Un lien dans un SMS ou un courriel : méfiance."
+   },
+   {
+    "quoi": "Le montant",
+    "comment": "Y a-t-il un prix réduit si l’on paie vite ?",
+    "si": "Souvent quelques jours seulement."
+   }
+  ],
+  "etapes": [
+   "Traduisez avec le téléphone.",
+   "Payez ou contestez dans le délai écrit, avec une copie de tout.",
+   "Location : le loueur ajoute souvent des frais de dossier.",
+   "Aucun point n’est retiré sur le permis français."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Huit infractions sont poursuivies d’un pays à l’autre dans l’Union depuis 2015 : vitesse, ceinture, feu rouge, alcool, drogue, casque, voie interdite, téléphone"
+  ],
+  "attention": "Arrêté sur place à l’étranger, vous pouvez devoir payer tout de suite. Refuser peut faire garder le véhicule.",
+  "astuce": "",
+  "voir": [
+   "italie",
+   "royaume-uni",
+   "amende-stationnement",
+   "plus-35t-europe"
+  ],
+  "sources": [
+   {
+    "url": "https://www.cec-zev.eu/publications/cp/infractions-routieres-risques/",
+    "titre": "Centre européen de la consommation — Infractions à l’étranger",
+    "langue": "fr"
+   },
+   {
+    "url": "https://mondial.paris/actualites/auto-pratique/pv-de-l-etranger-pourquoi-comment-payer-comment-contester-33712.html",
+    "titre": "Mondial de l’Auto — PV de l’étranger : payer ou contester",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "vehicule-grand-depart",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Que vérifier sur le véhicule avant plusieurs milliers de kilomètres ?",
+  "mots": [
+   "révision avant voyage",
+   "contrôle avant départ",
+   "pneus avant voyage",
+   "pièces de secours",
+   "roue de secours",
+   "outils à emporter",
+   "kit de dépannage",
+   "garage avant vacances",
+   "courroie"
+  ],
+  "reponse": "Pneus, freins, batterie, niveaux, éclairage : ces cinq points d’abord. Faites la révision un mois avant, pas la veille, et roulez au moins 200 km avant le grand départ.",
+  "verifier": [
+   {
+    "quoi": "Les pneus",
+    "comment": "Âge (4 chiffres sur le flanc), usure, fissures, pression à froid avec le véhicule chargé.",
+    "si": "Plus de 6 à 7 ans, fissures ou bosse : à remplacer avant."
+   },
+   {
+    "quoi": "Les freins",
+    "comment": "Bruit, vibration, pédale molle ?",
+    "si": "Atelier, sans attendre."
+   },
+   {
+    "quoi": "La cellule",
+    "comment": "Une nuit complète sans branchement : chauffage, eau chaude, frigo au gaz.",
+    "si": "Ce qui tombe en panne chez vous coûte moins cher que loin."
+   }
+  ],
+  "etapes": [
+   "Vérifiez les rappels du constructeur.",
+   "Préparez : ampoules, fusibles de chaque calibre, colliers, bouchon de réservoir, joint de robinet, gants, lampe, câbles ou booster de démarrage, sangle.",
+   "Emportez les notices en version hors ligne.",
+   "Repérez les ateliers de votre marque le long de la route."
+  ],
+  "solutions": [
+   {
+    "nom": "Compresseur 12 V et manomètre",
+    "pour": "Tous",
+    "plus": "Remet la bonne pression n’importe où",
+    "moins": "À choisir assez puissant pour un utilitaire",
+    "budget": "40 à 150 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Vraie roue de secours",
+    "pour": "Hors Europe, longs trajets",
+    "plus": "Repart sans attendre",
+    "moins": "Poids et place",
+    "budget": "Sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Kit de réparation",
+    "pour": "Europe de l’Ouest",
+    "plus": "Léger",
+    "moins": "Inutile si le flanc est déchiré",
+    "budget": "30 à 60 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "Notez les tailles de pneus et de batterie sur la fiche papiers : introuvables, elles se commandent d’avance.",
+  "voir": [
+   "tyres",
+   "f_pneus_gonfle",
+   "p_tpms",
+   "start",
+   "controle-technique",
+   "p_poids"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/assets/docs/tcs-camping-insider/camping-checklisten/check-list-preparation-voyage-de-longue-duree.pdf",
+    "titre": "TCS — Liste de préparation d’un voyage de longue durée",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.matmut.fr/assurance/camping-car/conseils/reglementation-stationner-camping-car",
+    "titre": "Matmut — Stationner en camping-car : la réglementation (08/2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/assistance-et-securite/vol-ou-perte-de-documents-a-l-etranger?lang=en",
+    "titre": "France Diplomatie — Vol ou perte de documents à l’étranger",
     "langue": "fr"
    }
   ],

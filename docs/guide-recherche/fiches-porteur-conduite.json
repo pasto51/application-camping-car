@@ -1299,5 +1299,984 @@
    }
   ],
   "confiance": "élevée"
+ },
+ {
+  "id": "pneus-4-saisons",
+  "theme": "porteur",
+  "type": "projet",
+  "titre": "Faut-il des pneus quatre saisons sur un camping-car ?",
+  "mots": [
+   "pneus 4 saisons",
+   "quatre saisons",
+   "all season",
+   "toutes saisons",
+   "pneu hiver camping-car",
+   "loi montagne",
+   "3pmsf",
+   "m+s",
+   "pneu neige",
+   "rouler toute l'année",
+   "allwetterreifen"
+  ],
+  "reponse": "Oui, pour la plupart des gens qui roulent aussi l'hiver ou passent en montagne. Vérifiez le dessin « montagne avec flocon » (3PMSF) sur le flanc : avec lui, vous êtes en règle dans les zones de montagne françaises du 1er novembre au 31 mars. Le sigle M+S seul ne suffit pas.",
+  "verifier": [
+   {
+    "quoi": "Vos pneus actuels",
+    "comment": "Cherchez sur le flanc une petite montagne à trois pointes avec un flocon.",
+    "si": "Présent sur les quatre roues : en règle en zone de montagne. M+S seul : il faut des chaînes ou des chaussettes à bord."
+   },
+   {
+    "quoi": "Vos trajets",
+    "comment": "Comptez les jours passés sous 7 °C ou en montagne.",
+    "si": "Presque jamais : le pneu d'été suffit. Souvent : quatre saisons. Neige chaque semaine : pneus hiver."
+   },
+   {
+    "quoi": "Le dessin qui reste",
+    "comment": "Jauge dans la rainure.",
+    "si": "Moins de 4 mm : le pneu n'accroche plus assez sur la neige."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Garder l'été et emporter chaînes ou chaussettes",
+    "pour": "Une montée en montagne par an",
+    "plus": "Pas cher",
+    "moins": "À monter dans le froid, 50 km/h maximum",
+    "budget": "31 à 169 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Pneu CP ou C quatre saisons marqué 3PMSF",
+    "pour": "Voyager toute l'année en Europe",
+    "plus": "Un seul jeu",
+    "moins": "Moins fort que l'été par grosse chaleur et que l'hiver dans la grosse neige",
+    "budget": "200 à 225 € pièce en 16 pouces",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Pneus hiver sur les quatre roues",
+    "pour": "Vivre ou skier en montagne",
+    "plus": "La meilleure adhérence",
+    "moins": "Deux montages par an ; peu de modèles CP",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Zones de montagne en France : obligation du 1er novembre au 31 mars.",
+   "La gomme hiver a un avantage dès 7 °C."
+  ],
+  "attention": "Même avec de bons pneus, un panneau « chaînes obligatoires » impose de les monter.",
+  "astuce": "",
+  "voir": [
+   "pneus-cp",
+   "monter-chaines",
+   "chaines-ou-chaussettes",
+   "x_neige",
+   "tyres"
+  ],
+  "sources": [
+   {
+    "url": "https://www.continental-tires.com/fr/fr/tire-knowledge/les-bons-pneus-pour-camping-car-securite/",
+    "titre": "Continental : pneus de camping-car, choix, marquage CP et pression",
+    "langue": "fr"
+   },
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/26367-equipements-hiver-faisons-le-point/",
+    "titre": "Camping-car.com : équipements d'hiver, le point",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/exterieur-cabine-cellule/chaines-neige/",
+    "titre": "Camping-car Plus : prix des chaînes et chaussettes (décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tyrepress.com/2025/06/year-round-travel-auto-bild-test-all-season-tyres-on-motorhomes/",
+    "titre": "Tyrepress : essai de pneus toutes saisons sur un véhicule de loisirs chargé",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "equilibrage-geometrie",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Mon volant tremble ou le véhicule tire d'un côté : équilibrage ou géométrie ?",
+  "mots": [
+   "volant qui tremble",
+   "vibration volant",
+   "ça vibre à 90",
+   "équilibrage des roues",
+   "géométrie",
+   "parallélisme",
+   "le camping-car tire à droite",
+   "pneu usé à l'intérieur",
+   "tremblement",
+   "plomb d'équilibrage",
+   "tire d'un côté",
+   "vibre entre 80 et 100"
+  ],
+  "reponse": "Le volant tremble au-dessus de 80 à 90 km/h : équilibrage. Le véhicule tire d'un côté ou les pneus s'usent sur un bord : géométrie. Ça tremble seulement en freinant : disques de frein.",
+  "verifier": [
+   {
+    "quoi": "La pression des quatre pneus",
+    "comment": "À froid, avec un manomètre.",
+    "si": "Un écart entre les deux pneus d'un même essieu suffit à faire tirer le véhicule."
+   },
+   {
+    "quoi": "Quand ça vibre",
+    "comment": "Notez la vitesse où cela commence.",
+    "si": "Disparaît sous 80 km/h : équilibrage. Présent à basse vitesse : pneu déformé, géométrie ou suspension. Au freinage seulement : disques."
+   },
+   {
+    "quoi": "L'usure des pneus",
+    "comment": "Passez la main de l'intérieur vers l'extérieur du pneu avant.",
+    "si": "Un bord plus usé que l'autre : géométrie."
+   },
+   {
+    "quoi": "Un petit plomb manquant",
+    "comment": "Cherchez une trace propre ou de colle sur la jante.",
+    "si": "Trace nette : un plomb est tombé, équilibrage."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Remettre la bonne pression",
+    "pour": "Toujours en premier",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Équilibrage des quatre roues",
+    "pour": "Volant qui tremble à vitesse stable",
+    "plus": "Rapide, peu cher",
+    "moins": "Demandez si la machine accepte vos roues",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Géométrie, véhicule chargé",
+    "pour": "Tire d'un côté, usure d'un bord, choc contre un trottoir",
+    "plus": "Pneus qui durent, volant droit",
+    "moins": "Il faut un banc assez long et assez solide",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Contrôle des disques, rotules, cardans et amortisseurs",
+    "pour": "Vibration qui reste après l'équilibrage",
+    "plus": "Trouve la vraie cause",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Un défaut d'équilibrage se sent au-dessus de 90 km/h, avec un maximum souvent vers 110 km/h."
+  ],
+  "attention": "Un volant qui se met à trembler d'un coup : ralentissez, arrêtez-vous, regardez les pneus et les boulons de roue.",
+  "astuce": "Faites la géométrie avec le véhicule chargé comme en vacances.",
+  "voir": [
+   "p_vibre",
+   "x_direction",
+   "p_bruitavant",
+   "amortisseurs",
+   "pneus-plats-hivernage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.idgarages.com/fr-fr/prestations/parallelisme/vibrations-du-volant-causes-et-solutions",
+    "titre": "idGarages : vibrations du volant, causes et solutions",
+    "langue": "fr"
+   },
+   {
+    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
+    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "pneus-plats-hivernage",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Ça vibre après l'hiver : mes pneus ont-ils un plat ?",
+  "mots": [
+   "pneu ovalisé",
+   "plat sur les pneus",
+   "méplat",
+   "vibre après hivernage",
+   "pneus carrés",
+   "ça tape au démarrage",
+   "flat spot",
+   "standplatten",
+   "volant vibre après des mois sans rouler"
+  ],
+  "reponse": "Souvent, oui : après des semaines sans bouger, le pneu garde un petit plat là où il touchait le sol. Un plat léger s'efface en roulant, pneus à la bonne pression. S'il reste après quelques dizaines de kilomètres, faites contrôler les pneus.",
+  "verifier": [
+   {
+    "quoi": "La pression",
+    "comment": "À froid, avant de partir.",
+    "si": "Très basse : le pneu a été écrasé, faites-le voir avant l'autoroute."
+   },
+   {
+    "quoi": "Le flanc",
+    "comment": "Cherchez pli, bosse ou craquelure près du sol.",
+    "si": "Un de ces signes : ne partez pas en voyage avec."
+   },
+   {
+    "quoi": "L'évolution",
+    "comment": "Roulez sur route, sans dépasser 80 km/h.",
+    "si": "Les vibrations s'en vont : plat léger. Elles restent : équilibrage, puis changement du pneu."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Rouler, pneus à la bonne pression",
+    "pour": "Plat léger",
+    "plus": "Gratuit",
+    "moins": "Ne marche pas sur un vieux pneu",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Cales de stockage arrondies",
+    "pour": "Prochain hiver",
+    "plus": "Le pneu garde sa forme",
+    "moins": "À ranger l'été",
+    "budget": "16 à 43 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Changer les pneus de l'essieu",
+    "pour": "Vibration qui reste ou pneu ancien",
+    "plus": "Règle le problème",
+    "moins": "Dépense",
+    "budget": "environ 400 € les deux en 16 pouces, sans le montage",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Pour l'arrêt d'hiver : + 0,5 bar, et un petit déplacement chaque mois."
+  ],
+  "attention": "",
+  "astuce": "Remettez la pression normale avant de reprendre la route : beaucoup l'oublient et trouvent le véhicule dur et bruyant.",
+  "voir": [
+   "immobilisation-hiver",
+   "pneus-age-dot",
+   "p_vibre"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/hivernage-de-votre-camping-car-ou-caravane.php",
+    "titre": "TCS : hivernage du camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
+    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/exterieur-cabine-cellule/cales-et-stabilisation/",
+    "titre": "Camping-car Plus : prix des cales et plaques (décembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "pneu-eclate-chaleur",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Comment éviter l'éclatement d'un pneu en été ?",
+  "mots": [
+   "pneu éclaté",
+   "éclatement pneu",
+   "pneu qui explose",
+   "canicule pneus",
+   "pneu arrière éclaté autoroute",
+   "chaleur pneu",
+   "pneu qui chauffe",
+   "reifenplatzer",
+   "que faire si un pneu éclate",
+   "reventón"
+  ],
+  "reponse": "Un pneu éclate surtout quand il est trop vieux, pas assez gonflé ou trop chargé, puis que la chaleur s'ajoute. La veille du départ, contrôlez les trois : pression à froid, date, poids sur l'essieu arrière.",
+  "verifier": [
+   {
+    "quoi": "La pression à froid",
+    "comment": "La veille, pas à la station après 100 km.",
+    "si": "Un pneu a perdu bien plus que les autres : fuite, à faire voir."
+   },
+   {
+    "quoi": "L'âge",
+    "comment": "Quatre derniers chiffres après DOT.",
+    "si": "Plus de 5 ans : contrôle par un professionnel. Plus de 8 ans : à changer avant de partir."
+   },
+   {
+    "quoi": "Le poids de l'essieu arrière",
+    "comment": "Pesée, coffre plein et vélos posés.",
+    "si": "Au-dessus du maximum de la plaque : enlevez ou avancez du poids."
+   },
+   {
+    "quoi": "Les flancs",
+    "comment": "Regardez aussi le côté intérieur des roues arrière.",
+    "si": "Bosse, coupure, fente : pneu à changer. Un choc contre un trottoir peut faire éclater le pneu des mois plus tard."
+   }
+  ],
+  "etapes": [
+   "Si un pneu éclate en roulant : tenez le volant à deux mains et gardez votre voie.",
+   "Ne freinez pas fort : levez le pied et laissez ralentir.",
+   "Feux de détresse, arrêt le plus à droite possible.",
+   "Sortez du côté opposé à la circulation, derrière la glissière, puis appelez."
+  ],
+  "solutions": [
+   {
+    "nom": "Contrôle des quatre pneus avant l'été",
+    "pour": "Tous",
+    "plus": "Évite le pire",
+    "moins": "",
+    "budget": "à demander, souvent offert",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Capteurs de pression",
+    "pour": "Longs trajets, grande chaleur",
+    "plus": "Alerte dès que la pression baisse",
+    "moins": "Pile à changer",
+    "budget": "à partir de 130 € environ",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Rouler tôt le matin et moins vite",
+    "pour": "Canicule",
+    "plus": "Pneus et moteur moins chauds",
+    "moins": "Départ matinal",
+    "budget": "0 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Un pneu chaud affiche environ 0,3 bar de plus : c'est normal, ne dégonflez pas."
+  ],
+  "attention": "Un pneu éclaté abîme souvent le passage de roue, des tuyaux ou des fils : faites contrôler le dessous avant de repartir.",
+  "astuce": "",
+  "voir": [
+   "pneus-age-dot",
+   "pression-pneus",
+   "essieu-arriere-surcharge",
+   "canicule-route",
+   "crevaison-sans-roue"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/pneumatiques-des-caravanes-et-des-camping-cars.php",
+    "titre": "TCS : pneus des camping-cars, conseils d'un expert",
+    "langue": "fr"
+   },
+   {
+    "url": "https://africa.michelin.com/fr/auto/conseil/changer-pneus/combien-dure-un-pneu",
+    "titre": "Michelin : combien dure un pneu",
+    "langue": "fr"
+   },
+   {
+    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
+    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://docs.campingcar-infos.com/docs/Hobby/Hobby%202022%20ModeEmploi%20Vans%20Vantana.pdf",
+    "titre": "Mode d'emploi fourgons Hobby Vantana 2022",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/exterieur-cabine-cellule/jantes,pneus,roues-et-accessoires/",
+    "titre": "Camping-car Plus : prix des accessoires de roues (décembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "adblue-remplir",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "AdBlue : où le mettre, quand, et comment éviter les pannes ?",
+  "mots": [
+   "adblue",
+   "ad blue",
+   "urée",
+   "liquide bleu",
+   "bouchon bleu",
+   "adblue cristallisé",
+   "cristaux blancs",
+   "plus d'adblue",
+   "démarrage impossible dans 1000 km",
+   "adblue gelé",
+   "adblue périmé",
+   "où acheter de l'adblue",
+   "bidon adblue hiver",
+   "adblue camping-car qui dort"
+  ],
+  "reponse": "C'est le liquide du bouchon bleu, à part du gazole, sur les diesels récents. Remplissez dès la première alerte : réservoir vide, le moteur ne redémarre plus. Essuyez tout ce qui déborde, car il sèche en cristaux qui bouchent.",
+  "verifier": [
+   {
+    "quoi": "Le message du tableau de bord",
+    "comment": "Lisez la distance restante.",
+    "si": "Un nombre de kilomètres : il manque du liquide. Message d'antipollution alors que le plein est fait : atelier."
+   },
+   {
+    "quoi": "Le bouchon",
+    "comment": "Cherchez le bouchon bleu, près de celui du gazole ou sous le capot.",
+    "si": "Traces blanches autour : ancien débordement, à rincer à l'eau claire et à essuyer."
+   },
+   {
+    "quoi": "Le bidon",
+    "comment": "Regardez la date et l'endroit où il était rangé.",
+    "si": "Plus d'un an, ou ouvert depuis plus de trois mois, ou resté au soleil : ne l'utilisez pas."
+   }
+  ],
+  "etapes": [
+   "Véhicule à plat, moteur coupé, gants.",
+   "Versez doucement, à la pompe pour voitures ou avec un bidon à bec verseur. Pas à ras bord s'il va geler.",
+   "Mettez plusieurs litres d'un coup : une petite dose ne suffit pas toujours à éteindre le message.",
+   "Refermez, essuyez, mettez le contact quelques instants, puis démarrez.",
+   "Le message peut rester un peu avant de partir."
+  ],
+  "solutions": [
+   {
+    "nom": "Pompe AdBlue en station",
+    "pour": "Partout où il y en a",
+    "plus": "Pas de bidon à jeter",
+    "moins": "Débit parfois fort : risque de débordement",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Bidon à bec verseur",
+    "pour": "Voyage loin des stations",
+    "plus": "Toujours sous la main",
+    "moins": "Se garde mal une fois ouvert",
+    "budget": "environ 10 € les 5 litres, 15 à 20 € les 10 litres",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Produit contre les cristaux",
+    "pour": "Véhicule souvent arrêté",
+    "plus": "Dissout les dépôts dans le circuit",
+    "moins": "Ne répare pas une pompe ou une sonde en panne ; il faut au moins 5 litres dans le réservoir",
+    "budget": "environ 30 € le flacon",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Diagnostic à l'atelier",
+    "pour": "Message qui reste après le plein",
+    "plus": "Trouve pompe, sonde ou injecteur",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Gèle vers − 11 °C : le système se réchauffe seul et remarche en 20 minutes environ.",
+   "Se garde entre 0 et 30 °C, environ 12 mois fermé, 2 à 3 mois ouvert.",
+   "En moyenne 2 litres pour 1 000 km."
+  ],
+  "attention": "De l'AdBlue dans le gazole, ou l'inverse : ne démarrez pas, appelez l'assistance. Ne le coupez avec rien.",
+  "astuce": "Avant l'hivernage, laissez de la place dans le réservoir et rangez le bidon à l'abri du gel.",
+  "voir": [
+   "p_adblue",
+   "p_modedegrade",
+   "erreur-carburant"
+  ],
+  "sources": [
+   {
+    "url": "https://services.totalenergies.fr/faq/q/utilisation-adblue-en-hiver",
+    "titre": "TotalEnergies : AdBlue en hiver",
+    "langue": "fr"
+   },
+   {
+    "url": "https://services.totalenergies.fr/faq/q/adblue-comment-eviter-la-cristallisation-de-ladblue",
+    "titre": "TotalEnergies : éviter la cristallisation",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/a-quoi-sert-ladblue",
+    "titre": "Wikicampers : AdBlue et camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/30844-entretien-du-camping-car-nettoyer-un-reservoir-dadblue-encrasse/",
+    "titre": "Camping-car.com : réservoir d'AdBlue encrassé",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "fap-petits-trajets",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Je fais surtout de petits trajets : que faire pour mon filtre à particules ?",
+  "mots": [
+   "fap",
+   "filtre à particules",
+   "fap bouché",
+   "régénération",
+   "voyant fap",
+   "petits trajets diesel",
+   "odeur de brûlé en roulant",
+   "décalaminage",
+   "fap encrassé",
+   "partikelfilter"
+  ],
+  "reponse": "Le filtre se nettoie tout seul, mais seulement quand l'échappement est très chaud. Après plusieurs petits trajets, faites un vrai parcours sur route ou autoroute, moteur chaud, à allure stable. C'est gratuit et cela suffit le plus souvent.",
+  "verifier": [
+   {
+    "quoi": "Le voyant",
+    "comment": "Regardez sa couleur.",
+    "si": "Orange, moteur normal : partez rouler sur grande route. Orange avec perte de puissance, ou rouge : atelier, n'insistez pas."
+   },
+   {
+    "quoi": "Le niveau d'huile",
+    "comment": "Moteur froid, véhicule à plat, jauge.",
+    "si": "Au-dessus du maximum : montrez-le à l'atelier avant de rouler."
+   },
+   {
+    "quoi": "La notice",
+    "comment": "Cherchez « filtre à particules ».",
+    "si": "Certains modèles demandent eux-mêmes un trajet de nettoyage par un message."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Un trajet de 30 à 40 minutes sur grande route, toutes les deux à trois semaines",
+    "pour": "Tous les diesels avec filtre",
+    "plus": "Bon aussi pour la batterie et les freins",
+    "moins": "Un peu de gazole",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Additif pour filtre à particules, versé dans le gazole",
+    "pour": "Beaucoup de ville",
+    "plus": "Aide la suie à brûler",
+    "moins": "N'ouvre pas un filtre déjà bouché",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Nettoyage lancé par l'atelier",
+    "pour": "Voyant qui revient",
+    "plus": "Évite de changer le filtre",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Filtre neuf",
+    "pour": "Filtre plein de cendres, très gros kilométrage",
+    "plus": "Repart de zéro",
+    "moins": "Très cher : jusqu'à 3 000 francs suisses sur une voiture",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "La suie brûle vers 550 °C : impossible sur 5 km.",
+   "Beaucoup de filtres sont pleins de cendres entre 120 000 et 200 000 km."
+  ],
+  "attention": "Pendant et après un nettoyage, l'échappement est brûlant : ne vous arrêtez pas sur de l'herbe sèche ou des feuilles.",
+  "astuce": "Demandez à la vidange une huile prévue pour filtre à particules : une autre l'encrasse.",
+  "voir": [
+   "dash",
+   "p_modedegrade",
+   "p_adblue",
+   "huile-moteur"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/mam/Digital-Media/PDF/Info-Sheet/filtre-particules-defecteux.pdf",
+    "titre": "TCS : filtre à particules défectueux",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.liqui-moly.com/fr/fr/produits/conseils-et-themes/remede-contre-les-filtres-a-particules-diesel-encrasses.html",
+    "titre": "Liqui Moly : filtres à particules encrassés",
+    "langue": "fr"
+   },
+   {
+    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
+    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "huile-moteur",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Huile moteur : comment vérifier le niveau et laquelle mettre ?",
+  "mots": [
+   "niveau d'huile",
+   "vérifier l'huile",
+   "jauge d'huile",
+   "faire l'appoint",
+   "quelle huile",
+   "voyant burette",
+   "vidange",
+   "huile ducato",
+   "mon moteur boit de l'huile",
+   "voyant de pression d'huile"
+  ],
+  "reponse": "Véhicule à plat, moteur arrêté depuis 5 à 10 minutes : le niveau doit être entre MIN et MAX sur la jauge. Entre les deux traits, il y a environ un litre. N'ajoutez que l'huile dont la norme est écrite dans votre notice.",
+  "verifier": [
+   {
+    "quoi": "Le niveau",
+    "comment": "Sortez la jauge, essuyez-la, replongez-la à fond, ressortez-la.",
+    "si": "Sous MIN : ajoutez un demi-litre, attendez, contrôlez. Au-dessus de MAX : n'ajoutez rien, montrez-le à l'atelier."
+   },
+   {
+    "quoi": "Le voyant rouge en forme de burette",
+    "comment": "Il s'allume en roulant.",
+    "si": "Arrêtez-vous et coupez le moteur tout de suite. Rouler encore peut casser le moteur."
+   },
+   {
+    "quoi": "La date de vidange",
+    "comment": "Étiquette sous le capot ou facture.",
+    "si": "Beaucoup de ville : un an. Sinon : deux ans au plus (notice Fiat)."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Bidon d'un litre de la bonne huile à bord",
+    "pour": "Longs voyages",
+    "plus": "Appoint possible tout de suite",
+    "moins": "Exactement la norme de la notice",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Vidange avec filtre à huile",
+    "pour": "Selon les années ou le tableau de bord",
+    "plus": "Moteur protégé",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Entre MIN et MAX : environ 1 litre (notice Fiat).",
+   "Consommation maximale admise : 400 g d'huile pour 1 000 km (notice Fiat).",
+   "Vidange : au plus tard tous les 24 mois, 12 mois si surtout de la ville (notice Fiat)."
+  ],
+  "attention": "Trop d'huile est aussi dangereux que pas assez. Moteur chaud : risque de brûlure.",
+  "astuce": "Photographiez l'étiquette de l'huile utilisée à la vidange : vous achèterez la même partout en Europe.",
+  "voir": [
+   "dash",
+   "entretien-peu-roule",
+   "fap-petits-trajets"
+  ],
+  "sources": [
+   {
+    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
+    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://docs.campingcar-infos.com/docs/Hobby/Hobby%202022%20ModeEmploi%20Vans%20Vantana.pdf",
+    "titre": "Mode d'emploi fourgons Hobby Vantana 2022",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gazole-contamine",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Mon gazole peut-il s'abîmer quand le camping-car ne roule pas ?",
+  "mots": [
+   "gazole vieux",
+   "bactéries gazole",
+   "algues dans le réservoir",
+   "eau dans le gazole",
+   "filtre à gazole bouché",
+   "gazole périmé",
+   "boue noire dans le gazole",
+   "ratés du moteur après l'hiver",
+   "dieselpest",
+   "eau dans le filtre à gazole"
+  ],
+  "reponse": "Oui, s'il y a un peu d'eau dans le réservoir : des microbes s'y installent et forment une boue qui bouche le filtre. La parade est simple : réservoir bien rempli avant l'arrêt, et rouler de temps en temps.",
+  "verifier": [
+   {
+    "quoi": "Le voyant « eau dans le gazole »",
+    "comment": "Un dessin de filtre avec des gouttes, au tableau de bord.",
+    "si": "Allumé : atelier sans attendre, l'eau abîme l'injection."
+   },
+   {
+    "quoi": "Les signes",
+    "comment": "Démarrage long, à-coups, perte de puissance après des mois d'arrêt.",
+    "si": "Le filtre à gazole est la première chose à faire changer."
+   },
+   {
+    "quoi": "Le dernier plein",
+    "comment": "Notez la date et la saison.",
+    "si": "Plein d'été et gel annoncé : voyez la fiche du gazole d'hiver."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Remplir presque complètement avant l'arrêt",
+    "pour": "Tous",
+    "plus": "Moins de buée, donc moins d'eau",
+    "moins": "Laissez un peu de place : le gazole gonfle à la chaleur",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Additif contre les microbes du gazole",
+    "pour": "Arrêts longs, bord de mer",
+    "plus": "Empêche le développement",
+    "moins": "Dose exacte à respecter",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Filtre à gazole neuf et purge de l'eau",
+    "pour": "Ratés du moteur, voyant eau",
+    "plus": "Remet en route",
+    "moins": "Si la boue est installée, il faut aussi nettoyer le réservoir",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Un additif ne répare pas un filtre déjà bouché. Ne démontez pas le filtre vous-même : injection sous très haute pression.",
+  "astuce": "",
+  "voir": [
+   "p_gasoileau",
+   "gazole-hiver",
+   "immobilisation-hiver"
+  ],
+  "sources": [
+   {
+    "url": "https://www.liqui-moly.com/fr/produits/conseils-et-themes/la-contamination-du-diesel-sous-controle-voila-comment-proteger-votre-moteur-de-bateau.html",
+    "titre": "Liqui Moly : contamination du gazole",
+    "langue": "fr"
+   },
+   {
+    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
+    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/hivernage-de-votre-camping-car-ou-caravane.php",
+    "titre": "TCS : hivernage du camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "embrayage-menager",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Comment ne pas brûler mon embrayage avec un camping-car lourd ?",
+  "mots": [
+   "embrayage qui sent",
+   "odeur d'embrayage",
+   "embrayage qui patine",
+   "brûler l'embrayage",
+   "marche arrière qui chauffe",
+   "monter sur les cales embrayage",
+   "démarrage en côte",
+   "ça sent le brûlé en manoeuvre",
+   "broute en marche arrière"
+  ],
+  "reponse": "L'embrayage s'use surtout dans les manœuvres lentes : marche arrière en côte, montée sur les cales, démarrages répétés. Faites court, choisissez la marche avant quand c'est possible, et laissez refroidir s'il y a une odeur.",
+  "verifier": [
+   {
+    "quoi": "Patine-t-il ?",
+    "comment": "Sur route plate et vide, vitesse haute, accélérez fort.",
+    "si": "Le moteur monte dans les tours mais pas la vitesse : embrayage usé, atelier."
+   },
+   {
+    "quoi": "L'odeur",
+    "comment": "Odeur âcre après une manœuvre.",
+    "si": "Une fois : laissez refroidir. À chaque manœuvre : à faire contrôler."
+   },
+   {
+    "quoi": "La pédale",
+    "comment": "Elle reste au plancher ou change de hauteur.",
+    "si": "Commande hydraulique en cause : atelier, évitez de rouler."
+   }
+  ],
+  "etapes": [
+   "Montez sur les cales en marche avant quand c'est possible, d'un seul mouvement.",
+   "En côte, tenez le véhicule au frein à main, jamais avec l'embrayage.",
+   "Ne gardez pas la main sur le levier ni le pied sur la pédale en roulant.",
+   "Boîte robotisée : même règle, elle a aussi un embrayage. Ne tenez pas le véhicule en côte avec l'accélérateur."
+  ],
+  "solutions": [
+   {
+    "nom": "Cales à pente douce",
+    "pour": "Mise à niveau",
+    "plus": "Moins d'effort pour monter",
+    "moins": "Prennent de la place",
+    "budget": "20 à 85 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Contrôle de l'embrayage et de sa commande",
+    "pour": "Odeur fréquente, pédale molle",
+    "plus": "Dit s'il reste de la marge",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Embrayage neuf",
+    "pour": "Patinage confirmé",
+    "plus": "Repart pour longtemps",
+    "moins": "Grosse réparation : demandez deux devis, avec et sans volant moteur",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Un embrayage qui patine peut vous laisser en travers de la route en pleine montée : ne partez pas en montagne avec.",
+  "astuce": "Sur certains Ducato, un broutement en marche arrière dans la pente est un défaut connu : en parler au réseau avant de payer.",
+  "voir": [
+   "p_embrayage",
+   "x_marchearriere",
+   "p_manoeuvre",
+   "boite-automatique",
+   "p_niveau"
+  ],
+  "sources": [
+   {
+    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
+    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/COMFORT-MATIC%20de%20Fiat%20Ducato.pdf",
+    "titre": "Notice Fiat : boîte Comfort-Matic du Ducato",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/exterieur-cabine-cellule/cales-et-stabilisation/",
+    "titre": "Camping-car Plus : prix des cales et plaques (décembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "liquide-refroidissement",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Liquide de refroidissement : comment le contrôler et lequel mettre ?",
+  "mots": [
+   "liquide de refroidissement",
+   "antigel moteur",
+   "vase d'expansion",
+   "le niveau baisse",
+   "quelle couleur de liquide",
+   "liquide rose",
+   "liquide bleu",
+   "mettre de l'eau dans le radiateur",
+   "antigel laponie",
+   "mauvais liquide sous le capot"
+  ],
+  "reponse": "Contrôle moteur froid seulement : le niveau doit être entre les repères du petit réservoir transparent. Prenez le liquide dont la norme est dans la notice : la couleur ne suffit pas, et on ne mélange pas deux types.",
+  "verifier": [
+   {
+    "quoi": "Le niveau, moteur froid",
+    "comment": "Regardez à travers le réservoir, bouchon fermé.",
+    "si": "Entre les repères : bon. Au-dessous : complétez, notez la date, contrôlez une semaine plus tard."
+   },
+   {
+    "quoi": "S'il baisse encore",
+    "comment": "Cherchez une tache sous le véhicule, un tapis de cabine mouillé, de la buée grasse sur le pare-brise.",
+    "si": "Un de ces signes : fuite, atelier. Rien de visible : recherche de fuite à l'atelier."
+   },
+   {
+    "quoi": "La protection contre le gel",
+    "comment": "Demandez la mesure à la révision, avec le chiffre en degrés.",
+    "si": "Moins bonne que le froid prévu : à refaire avant de partir au Nord."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Liquide à la norme de votre notice, prêt à l'emploi",
+    "pour": "Petit appoint",
+    "plus": "Aucun mélange à faire",
+    "moins": "Prendre le bon type",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Vidange complète du circuit",
+    "pour": "Liquide ancien, inconnu ou mélangé",
+    "plus": "Protection sûre",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Recherche de fuite sous pression",
+    "pour": "Niveau qui baisse",
+    "plus": "Trouve même une petite fuite",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Grand froid, notice Fiat : 60 % de liquide pour 40 % d'eau déminéralisée."
+  ],
+  "attention": "N'ouvrez jamais le bouchon moteur chaud : le liquide brûlant jaillit. Aiguille dans le rouge : arrêt, moteur coupé, assistance. Mauvais liquide versé quelque part sous le capot : ne démarrez pas.",
+  "astuce": "",
+  "voir": [
+   "x_surchauffe",
+   "p_flaque",
+   "monter-col",
+   "canicule-route"
+  ],
+  "sources": [
+   {
+    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
+    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://docs.campingcar-infos.com/docs/Hobby/Hobby%202022%20ModeEmploi%20Vans%20Vantana.pdf",
+    "titre": "Mode d'emploi fourgons Hobby Vantana 2022",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
  }
 ]

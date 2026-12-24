@@ -546,17 +546,43 @@
   "frequence": 4,
   "deja": "p_rouille",
   "solutions_vues": [
-   "Ducato 2006-2014 : passages de roue, portes, sous le plancher",
+   "partout : passages de roue, bas de caisse, coutures du dessous, points de levage ; la rouille part souvent de l’intérieur des parties creuses",
    "Sprinter 1995-2006 et premiers 2006 : passages de roue, bas de caisse, bas de portes, traverse avant, trappe à carburant",
    "anciens Crafter : arrière et tuyaux de frein",
    "rouille près d’un point de suspension : grave, à montrer à un professionnel avant d’acheter",
-   "protéger le dessous par un traitement anticorrosion et rincer le sel après l’hiver"
+   "se méfier d’une épaisse couche noire sous le véhicule : elle peut cacher la rouille"
   ],
   "sources": [
-   "https://vanlifenederland.nl/campervan-kopen/types-modellen/fiat-ducato-camper-voor-nadelen-uitgelegd/",
    "https://sprinterpedia.pages.dev/faults/rust-and-corrosion",
    "https://www.promobil.de/kaufberatung/basisfahrzeug-gebrauchte-wohnmobile-maengelreport/",
-   "https://kfz-dietrich.com/blog/fiat-ducato-wohnmobil-basis-typische-probleme/"
+   "https://www.promobil.de/werkstatt/rost-schutz-wohnmobil-werkstatt-konservierung/",
+   "https://kfz-dietrich.com/blog/unterbodenversiegelung-wohnmobil-transporter-fiat-ducato-sprinter-langzeitschutz/"
+  ]
+ },
+ {
+  "theme": "entretien",
+  "probleme": "Faut-il protéger le dessous de mon camping-car contre la rouille, même neuf ?",
+  "variantes": [
+   "traitement antirouille camping-car",
+   "cire corps creux",
+   "blaxon dessous",
+   "protection châssis sel",
+   "rouille bord de mer"
+  ],
+  "type": "projet",
+  "frequence": 3,
+  "deja": "p_rouille",
+  "solutions_vues": [
+   "utile même neuf : un atelier spécialisé a trouvé des parties creuses sans aucune protection sur un Ducato sorti d’usine",
+   "l’eau de condensation, la poussière et le sel attaquent de l’intérieur",
+   "les séjours à la mer et à la neige accélèrent la rouille : rincer le dessous à l’eau claire au retour",
+   "cire dans les parties creuses et sur le dessous, posée en atelier, puis contrôle régulier",
+   "éviter les couches épaisses et cassantes : l’eau se glisse dessous",
+   "garder le carnet d’entretien complet : la garantie contre la rouille en dépend"
+  ],
+  "sources": [
+   "https://www.promobil.de/werkstatt/rost-schutz-wohnmobil-werkstatt-konservierung/",
+   "https://kfz-dietrich.com/blog/unterbodenversiegelung-wohnmobil-transporter-fiat-ducato-sprinter-langzeitschutz/"
   ]
  },
  {
@@ -603,8 +629,7 @@
    "galets, tendeur et pompe à eau en même temps, en atelier"
   ],
   "sources": [
-   "https://kfz-dietrich.com/blog/fiat-ducato-wohnmobil-basis-typische-probleme/",
-   "https://vanlifenederland.nl/campervan-kopen/types-modellen/fiat-ducato-camper-voor-nadelen-uitgelegd/"
+   "https://kfz-dietrich.com/blog/fiat-ducato-wohnmobil-basis-typische-probleme/"
   ]
  },
  {
@@ -622,13 +647,15 @@
   "deja": null,
   "solutions_vues": [
    "la courroie baigne dans l’huile : elle peut s’effriter et boucher le graissage",
-   "Ford a réduit l’intervalle à 6 ans ou 160 000 km (au lieu de 10 ans ou 240 000 km)",
-   "signes : voyant de pression d’huile, cliquetis, ralenti irrégulier, démarrage difficile",
+   "remplacement cité à 160 000 km, et à 6 ou 8 ans selon les sources : demander à Ford l’intervalle de votre véhicule",
+   "contrôle conseillé dès 120 000 km",
+   "signes : voyant moteur ou de pression d’huile qui s’allume par moments, cliquetis au démarrage, démarrage difficile",
    "voyant d’huile rouge : arrêter le moteur tout de suite",
-   "huile à la bonne norme et vidanges plus rapprochées, surtout avec beaucoup de petits trajets"
+   "huile à la bonne norme et vidanges jamais repoussées"
   ],
   "sources": [
-   "https://www.parkers.co.uk/car-news/ford-wet-belt-issues/",
+   "https://blog.vierol-shop.de/en/ford-2-0-ecoblue-wet-belt-identify-risks-and-prevent-engine-damage/",
+   "https://uk.haynes.com/pages/maintenance-plans-car-ford-transit-2013-2025",
    "https://www.motorhomefun.co.uk/forum/threads/ford-wet-belt-issues.265879/"
   ]
  },
@@ -1393,6 +1420,28 @@
  },
  {
   "theme": "exterieur",
+  "probleme": "Mon marchepied électrique ne sort plus quand il gèle",
+  "variantes": [
+   "marchepied gelé",
+   "marche bloquée par la glace",
+   "marchepied hiver neige"
+  ],
+  "type": "panne",
+  "frequence": 2,
+  "deja": "step",
+  "solutions_vues": [
+   "mécanisme gelé : la protection anti-coincement l’arrête",
+   "enlever la glace et la neige, puis réessayer sans forcer",
+   "ne jamais monter sur une marche à moitié sortie",
+   "avant l’hiver : nettoyer et lubrifier le mécanisme",
+   "dépannage : petit marchepied pliant antidérapant"
+  ],
+  "sources": [
+   "https://helpcenter.hymer.com/hc/fr-be/article_attachments/26537866619549#page=280"
+  ]
+ },
+ {
+  "theme": "exterieur",
   "probleme": "Mon marchepied électrique ne réagit plus du tout",
   "variantes": [
    "marchepied mort",
@@ -1459,6 +1508,28 @@
    "https://www.motorhomefun.co.uk/forum/threads/urgent-e-p-levelling-jacks-fail.261835/",
    "https://www.motorhomefun.co.uk/forum/threads/problem-with-e-p-levellers.136848/",
    "https://www.promobil.de/werkstatt/hydraulische-hubstuetzenanlagen-nivellierung/"
+  ]
+ },
+ {
+  "theme": "exterieur",
+  "probleme": "Mon camping-car bouge ou penche alors qu’il est sur ses vérins",
+  "variantes": [
+   "vérin ne touche pas le sol",
+   "vérin qui s'enfonce",
+   "bascule sur vérins",
+   "vérins sol mou"
+  ],
+  "type": "savoir-faire",
+  "frequence": 2,
+  "deja": "p_verinshydro",
+  "solutions_vues": [
+   "vérifier que les quatre vérins touchent le sol ; sinon rentrer la paire et la ressortir",
+   "sol mou : plaques larges sous les pieds des vérins",
+   "ne jamais lever toutes les roues du sol, ne jamais se glisser dessous",
+   "ne pas marcher dans le véhicule pendant la mise à niveau automatique"
+  ],
+  "sources": [
+   "https://helpcenter.hymer.com/hc/fr-be/article_attachments/26537866619549#page=74"
   ]
  },
  {

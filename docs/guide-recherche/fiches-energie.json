@@ -2125,5 +2125,766 @@
    }
   ],
   "confiance": "élevée"
+ },
+ {
+  "id": "batterie-fin-de-vie",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Ma batterie est-elle morte ? Combien de temps dure-t-elle ?",
+  "mots": [
+   "batterie hs signes",
+   "durée de vie batterie cellule",
+   "sulfatation",
+   "batterie se recharge en une heure",
+   "batterie se vide aussi vite",
+   "10,8 volts",
+   "batterie à 11 volts c'est grave",
+   "batterie de 6 ans",
+   "récupérer une batterie",
+   "désulfater batterie",
+   "batterie qui remonte toute seule"
+  ],
+  "reponse": "Une batterie AGM tient souvent 4 à 6 ans, une gel jusqu'à 8 ans si elle est bien traitée. Le signe qui ne trompe pas : elle se remplit très vite et se vide aussi vite. Aucun chargeur ne lui rendra sa réserve.",
+  "verifier": [
+   {
+    "quoi": "L'âge",
+    "comment": "Cherchez la date gravée ou l'étiquette, sinon l'année du véhicule.",
+    "si": "Plus de 5 ou 6 ans : ne cherchez pas ailleurs avant de l'avoir testée."
+   },
+   {
+    "quoi": "La vitesse de charge",
+    "comment": "Notez combien de temps met le chargeur à passer en « pleine ».",
+    "si": "Une heure alors qu'elle était vide : elle n'a presque plus de réserve."
+   },
+   {
+    "quoi": "Le repos",
+    "comment": "Après 24 h de charge puis 6 h de repos, mesurez.",
+    "si": "12,7 V : charge correcte. Moins de 12,4 V : elle ne garde plus la charge."
+   },
+   {
+    "quoi": "L'épreuve",
+    "comment": "Allumez de quoi prendre 5 A (lampes, ventilateur, télé) pendant 2 heures.",
+    "si": "Au-dessus de 12,2 V : encore bonne. Sous 11,5 V : finie."
+   }
+  ],
+  "etapes": [
+   "Ce qui la tue : rester vide. Des cristaux durcissent sur les plaques, c'est la sulfatation.",
+   "Rechargez dès 12,2 V, jamais « à la fin de la semaine ».",
+   "Faites une charge complète de 24 à 48 h toutes les 6 à 8 semaines.",
+   "Réglez le chargeur sur le bon type de batterie."
+  ],
+  "solutions": [
+   {
+    "nom": "Une charge complète de 48 h, puis un nouveau test",
+    "pour": "Batterie restée basse peu de temps",
+    "plus": "Gratuit",
+    "moins": "Ne répare pas une batterie sulfatée depuis des mois",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Test en magasin",
+    "pour": "Doute",
+    "plus": "Mesure la vraie capacité",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Batterie neuve du même type",
+    "pour": "Test mauvais",
+    "plus": "",
+    "moins": "Trouver aussi ce qui a tué l'ancienne",
+    "budget": "165 à 530 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "À 30 % de décharge, une AGM fait environ 1 500 recharges ; à 80 %, seulement 400",
+   "À 10,8 V au repos, une batterie au plomb est vide et sûrement abîmée si cela a duré"
+  ],
+  "attention": "Batterie gonflée, chaude ou fendue : ne la rechargez pas.",
+  "astuce": "",
+  "voir": [
+   "mesurer-batterie",
+   "remplacer-batterie-cellule",
+   "hivernage-batteries",
+   "batterie-vide-matin",
+   "h_bat"
+  ],
+  "sources": [
+   {
+    "url": "https://www.hunyvers.com/blog/controler-entretenir-batterie-camping-car",
+    "titre": "Contrôler et entretenir ses batteries de camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/bordtechnik-einmaleins-einsteiger-tipps-fuer-den-campingurlaub/",
+    "titre": "Technique de bord pour débutants",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.victronenergy.com/upload/documents/Datasheet-GEL-and-AGM-Batteries-FR.pdf",
+    "titre": "Fiche technique fabricant : batteries gel et AGM",
+    "langue": "fr"
+   },
+   {
+    "url": "https://faq.carado.com/hc/da/article_attachments/27606915685149",
+    "titre": "Manuel d'utilisation constructeur (camping-cars, édition française)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/basiswissen-bordbatterie-wohnmobil/",
+    "titre": "Les types de batteries de bord",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/wartung-inspektion/autobatterie-testen/",
+    "titre": "ADAC : tester sa batterie, tableau tension et charge",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "hivernage-batteries",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Que faire de mes batteries pendant l'hiver ?",
+  "mots": [
+   "débrancher batterie cellule hiver",
+   "couper les batteries hivernage",
+   "enlever la batterie l'hiver",
+   "batterie morte après hivernage",
+   "faut il débrancher les batteries",
+   "hivernage batterie",
+   "camping car arrêté plusieurs mois",
+   "mainteneur de charge",
+   "batterie moteur hiver"
+  ],
+  "reponse": "Rechargez à fond, coupez tout ce qui consomme, puis rechargez toutes les 6 à 8 semaines. La sortir du véhicule n'est pas obligatoire : une batterie au plomb pleine ne gèle pas.",
+  "verifier": [
+   {
+    "quoi": "Reste-t-il un courant caché ?",
+    "comment": "Coupez le bouton général, attendez une semaine, comparez les volts au repos.",
+    "si": "Elle a baissé de plus de 0,1 V : alarme, marchepied, régulateur ou tableau consomment encore."
+   },
+   {
+    "quoi": "Panneau solaire",
+    "comment": "Le véhicule est-il dehors, au clair, sans bâche ?",
+    "si": "Il aide, mais en décembre 100 W ne donnent que 50 à 120 Wh par jour : vérifiez quand même."
+   },
+   {
+    "quoi": "Garage",
+    "comment": "Y a-t-il une prise de courant ?",
+    "si": "Un chargeur d'entretien peut rester branché tout l'hiver."
+   }
+  ],
+  "etapes": [
+   "Chargez au moins 24 heures à la borne ou à la maison.",
+   "Coupez le 12 V au tableau, le coupe-batterie s'il existe, le détecteur seulement si personne ne dort à bord.",
+   "AGM, gel, plomb : pleine, puis recharge complète toutes les 6 à 8 semaines.",
+   "Lithium : entre 60 et 80 %, puis éteinte complètement par l'application ou son interrupteur. Ne la rechargez jamais sous 0 °C.",
+   "Batterie moteur : ne la débranchez pas sans lire la notice, l'électronique récente n'aime pas cela. Rechargez-la ou roulez une bonne heure par mois.",
+   "Au printemps, une charge de 24 h avant le premier départ."
+  ],
+  "solutions": [
+   {
+    "nom": "Recharger une journée toutes les 6 à 8 semaines",
+    "pour": "Prise à portée",
+    "plus": "Gratuit",
+    "moins": "Il faut y penser : mettez un rappel",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Coupe-batterie sur la cellule",
+    "pour": "Pas de prise au garage",
+    "plus": "Stoppe toutes les fuites",
+    "moins": "La batterie perd quand même 2 à 3 % par mois au frais",
+    "budget": "5 à 30 €, hors pose",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Chargeur d'entretien adapté au type de batterie",
+    "pour": "Prise au garage",
+    "plus": "On n'y pense plus",
+    "moins": "Choisir le bon réglage (gel, AGM ou lithium)",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Perte seule d'une batterie au plomb : environ 3 % par mois au frais, jusqu'à 20 % par mois à 35 °C"
+  ],
+  "attention": "Une batterie au plomb déchargée gèle dès 0 à -3 °C et ne se répare pas.",
+  "astuce": "",
+  "voir": [
+   "batterie-gelee",
+   "coupe-batterie",
+   "lithium-froid",
+   "batterie-moteur-vide",
+   "brancher-maison"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/muss-die-wohnmobil-batterie-im-winter-wirklich-raus-batterie-ratgeber-fuer-die-winterpause/",
+    "titre": "Faut-il sortir la batterie en hiver ?",
+    "langue": "de"
+   },
+   {
+    "url": "https://faq.carado.com/hc/da/article_attachments/27606915685149",
+    "titre": "Manuel d'utilisation constructeur (camping-cars, édition française)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camper.help/winter-checkliste/",
+    "titre": "Liste de contrôle pour l'hiver",
+    "langue": "de"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/1579/5179/files/TROJAN_DeepCycleBatteryStorage_0512.pdf",
+    "titre": "Fabricant de batteries : stockage et température de gel",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "batterie-gelee",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "À partir de quel froid ma batterie gèle-t-elle ?",
+  "mots": [
+   "batterie gelée",
+   "batterie agm par grand froid",
+   "batterie déchargée en hiver",
+   "batterie gonflée par le gel",
+   "batterie moteur -20",
+   "batterie a gelé que faire"
+  ],
+  "reponse": "Tout dépend de sa charge. Pleine, une batterie au plomb, gel ou AGM résiste à plus de 50 degrés sous zéro. À moitié vide, elle gèle vers -20 °C. Vide, elle gèle dès les premières gelées.",
+  "verifier": [
+   {
+    "quoi": "La charge",
+    "comment": "Mesurez au repos avant la nuit froide.",
+    "si": "12,7 V : rien à craindre. 12,2 V : à recharger avant un grand froid. 11,8 V : risque dès ce soir."
+   },
+   {
+    "quoi": "Après une nuit glaciale",
+    "comment": "Regardez le bac : bombé, fendu, couvercle déformé ?",
+    "si": "Oui : elle est morte, à remplacer. Non : laissez dégeler à l'abri avant tout."
+   }
+  ],
+  "etapes": [
+   "Si vous pensez qu'elle a gelé, n'essayez ni de la charger ni de démarrer.",
+   "Laissez-la revenir doucement au-dessus de 0 °C, dans un local aéré.",
+   "Contrôlez qu'elle n'est pas fendue, puis chargez-la lentement et faites-la tester."
+  ],
+  "solutions": [
+   {
+    "nom": "Garder la batterie pleine",
+    "pour": "Tout l'hiver",
+    "plus": "Gratuit, la meilleure protection",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Assistance de votre assurance",
+    "pour": "Batterie moteur gelée, vous êtes bloqué",
+    "plus": "Souvent incluse, parfois même devant chez vous",
+    "moins": "Voir votre contrat",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Batterie neuve",
+    "pour": "Bac fendu ou gonflé",
+    "plus": "",
+    "moins": "",
+    "budget": "165 à 300 € pour 80 à 100 Ah",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Gel vers -69 °C à 100 %, -27 °C à 62 %, -15 °C à 40 %, -7 °C à 20 % de charge"
+  ],
+  "attention": "Recharger une batterie gelée peut la faire éclater et projeter de l'acide.",
+  "astuce": "",
+  "voir": [
+   "lithium-froid",
+   "hivernage-batteries",
+   "start",
+   "mesurer-batterie"
+  ],
+  "sources": [
+   {
+    "url": "https://cdn.shopify.com/s/files/1/1579/5179/files/TROJAN_DeepCycleBatteryStorage_0512.pdf",
+    "titre": "Fabricant de batteries : stockage et température de gel",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.rollsbattery.com/wp-content/uploads/2026/05/Manuel-DUtilisation-de-la-Batterie-Rolls.pdf",
+    "titre": "Fabricant de batteries : manuel d'utilisation",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.groupama.fr/assurance-auto/conseils/batterie-gelee/",
+    "titre": "Batterie gelée : que faire",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/muss-die-wohnmobil-batterie-im-winter-wirklich-raus-batterie-ratgeber-fuer-die-winterpause/",
+    "titre": "Faut-il sortir la batterie en hiver ?",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "chaleur-batterie",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "La chaleur use ma batterie : comment la protéger ?",
+  "mots": [
+   "batterie morte en été",
+   "batterie qui chauffe canicule",
+   "batterie moteur hs après chaleur",
+   "batterie pays chauds",
+   "température compartiment batterie"
+  ],
+  "reponse": "La chaleur vieillit une batterie bien plus que le froid. À 35 °C, une batterie arrêtée perd jusqu'à 20 % de sa charge par mois, contre 3 % au frais. Garez-vous à l'ombre côté batterie et contrôlez-la plus souvent.",
+  "verifier": [
+   {
+    "quoi": "Où est-elle ?",
+    "comment": "Soute sans air, plancher au-dessus de l'échappement, siège en plein soleil ?",
+    "si": "Endroit qui dépasse 40 °C : à aérer ou à déplacer."
+   },
+   {
+    "quoi": "Pendant la charge",
+    "comment": "Après une heure de borne, approchez la main sans toucher.",
+    "si": "Tiède : normal. Très chaude : coupez et faites contrôler le chargeur."
+   }
+  ],
+  "etapes": [
+   "L'été, mesurez la tension toutes les deux semaines, véhicule à l'arrêt.",
+   "Avant un voyage dans le sud, faites tester une batterie de plus de 4 ans."
+  ],
+  "solutions": [
+   {
+    "nom": "Se garer à l'ombre côté batterie",
+    "pour": "Tout l'été",
+    "plus": "Gratuit",
+    "moins": "Le panneau solaire, lui, veut du soleil",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Chargeur avec sonde de température",
+    "pour": "Longs séjours au chaud",
+    "plus": "Baisse la tension quand la batterie chauffe",
+    "moins": "",
+    "budget": "100 à 200 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Batterie gel",
+    "pour": "Pays chauds, petits courants",
+    "plus": "Supporte mieux la chaleur que l'AGM",
+    "moins": "Charge lente",
+    "budget": "175 à 470 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "L'autodécharge double à chaque tranche de 10 °C en plus"
+  ],
+  "attention": "Batterie brûlante, gonflée ou qui sent l'œuf pourri : coupez la charge et aérez.",
+  "astuce": "",
+  "voir": [
+   "odeur-chaleur-couper",
+   "choisir-batterie",
+   "p_batchauffe"
+  ],
+  "sources": [
+   {
+    "url": "https://faq.carado.com/hc/da/article_attachments/27606915685149",
+    "titre": "Manuel d'utilisation constructeur (camping-cars, édition française)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.victronenergy.com/upload/documents/Datasheet-GEL-and-AGM-Batteries-FR.pdf",
+    "titre": "Fiche technique fabricant : batteries gel et AGM",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/basiswissen-bordbatterie-wohnmobil/",
+    "titre": "Les types de batteries de bord",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.hunyvers.com/blog/controler-entretenir-batterie-camping-car",
+    "titre": "Contrôler et entretenir ses batteries de camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "coupe-batterie",
+  "theme": "energie",
+  "type": "projet",
+  "titre": "Faut-il un coupe-batterie ?",
+  "mots": [
+   "coupe circuit",
+   "coupe batterie",
+   "robinet de batterie",
+   "interrupteur batterie",
+   "couper la batterie cellule",
+   "isoler la batterie",
+   "anti décharge"
+  ],
+  "reponse": "Oui si le véhicule dort longtemps sans prise de courant : c'est le moyen le plus sûr d'arrêter toutes les petites fuites. Il ne remplace pas une recharge, car une batterie se vide aussi un peu toute seule.",
+  "verifier": [
+   {
+    "quoi": "L'avez-vous déjà ?",
+    "comment": "Cherchez un gros interrupteur rouge ou noir près de la batterie, sur le bloc électrique ou au pied d'un siège.",
+    "si": "Beaucoup de véhicules en ont un, resté sur « marche » depuis l'achat."
+   },
+   {
+    "quoi": "Ce qui doit rester branché",
+    "comment": "Listez alarme, traceur, détecteur de gaz.",
+    "si": "Un coupe-batterie général les éteint aussi : demandez un câblage à part."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Utiliser le bouton général du tableau",
+    "pour": "Quelques jours d'arrêt",
+    "plus": "Gratuit",
+    "moins": "Ne coupe pas tout : chauffage, marchepied, régulateur restent alimentés",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Coupe-batterie manuel",
+    "pour": "Hivernage sans prise",
+    "plus": "Simple et sûr",
+    "moins": "Il faut y penser au retour",
+    "budget": "5 à 30 €, hors pose",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Sécurité de tension basse automatique",
+    "pour": "Peur d'oublier une lampe ou une résistance",
+    "plus": "Coupe avant que la batterie s'abîme",
+    "moins": "Coupe aussi en pleine soirée si la batterie est faible",
+    "budget": "environ 53 €, hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Petites fuites d'un véhicule arrêté : tableau, chauffage en veille, marchepied, régulateur solaire, alarme"
+  ],
+  "attention": "Batterie déconnectée : ne branchez ni chargeur ni panneau, et ne mettez pas le contact, certains blocs électriques ne le supportent pas.",
+  "astuce": "Accrochez une étiquette au volant : « batterie cellule coupée ». C'est la première fausse panne du printemps.",
+  "voir": [
+   "hivernage-batteries",
+   "batterie-moteur-vide",
+   "no12v"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/muss-die-wohnmobil-batterie-im-winter-wirklich-raus-batterie-ratgeber-fuer-die-winterpause/",
+    "titre": "Faut-il sortir la batterie en hiver ?",
+    "langue": "de"
+   },
+   {
+    "url": "https://faq.carado.com/hc/da/article_attachments/27606915685149",
+    "titre": "Manuel d'utilisation constructeur (camping-cars, édition française)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-coupe-batterie.html",
+    "titre": "Prix relevés : coupe-batteries",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-coupleur-separateur-1.html",
+    "titre": "Prix relevés : coupleurs-séparateurs",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "odeur-chaleur-couper",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Ça sent mauvais ou ça chauffe : que couper, et dans quel ordre ?",
+  "mots": [
+   "odeur électrique",
+   "odeur oeuf pourri batterie",
+   "odeur d'acide dans le camping car",
+   "ça sent le brûlé",
+   "batterie qui gonfle",
+   "fumée tableau électrique",
+   "tout débrancher en urgence",
+   "prise qui chauffe",
+   "batterie bout"
+  ],
+  "reponse": "Sortez tout le monde, puis coupez d'où vient le courant : la borne, le bouton général 12 V, le coupe-batterie. Aérez en grand. Ne rebranchez rien avant d'avoir trouvé. S'il y a de la fumée ou des flammes, éloignez-vous et appelez le 112.",
+  "verifier": [
+   {
+    "quoi": "Quelle odeur ?",
+    "comment": "Depuis la porte, sans vous pencher dessus.",
+    "si": "Œuf pourri ou acide : batterie en surcharge ou en fin de vie. Plastique brûlé : fil, prise ou appareil. Odeur de gaz : fermez la bouteille, ne touchez à aucun interrupteur."
+   },
+   {
+    "quoi": "Qu'est-ce qui était branché ?",
+    "comment": "Borne, soleil, route : notez ce qui chargeait à ce moment.",
+    "si": "L'odeur vient en charge : chargeur, régulateur ou batterie."
+   },
+   {
+    "quoi": "Une fois froid",
+    "comment": "Regardez sans démonter : prise brunie, bac gonflé, fil fondu.",
+    "si": "La trace montre le coupable à l'atelier : prenez une photo."
+   }
+  ],
+  "etapes": [
+   "Faites sortir tout le monde, animaux compris. Aucune flamme, aucune cigarette.",
+   "À la borne : coupez d'abord le disjoncteur de la borne, puis débranchez le câble.",
+   "Coupez le bouton général 12 V, puis le coupe-batterie s'il est facile d'accès.",
+   "Couvrez le panneau solaire : lui seul ne s'éteint pas.",
+   "Ouvrez portes, lanterneaux et coffre de batterie, attendez au moins 30 minutes.",
+   "Ne percez ni ne déplacez une batterie gonflée. Appelez l'atelier ou l'assistance."
+  ],
+  "solutions": [
+   {
+    "nom": "Contrôle du chargeur, du régulateur et de la batterie",
+    "pour": "Après une odeur de batterie",
+    "plus": "Évite que la neuve subisse le même sort",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Batterie neuve",
+    "pour": "Batterie gonflée, chaude ou qui a senti",
+    "plus": "",
+    "moins": "",
+    "budget": "165 à 530 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Détecteur de fumée et extincteur adapté",
+    "pour": "Aucun à bord",
+    "plus": "Quelques secondes gagnées",
+    "moins": "À placer loin de la plaque de cuisson",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Une batterie au plomb en charge dégage de l'hydrogène : mélangé à l'air, il peut exploser à la moindre étincelle"
+  ],
+  "attention": "Odeur de batterie : pas de briquet, pas d'interrupteur manipulé juste à côté. Projection d'acide : rincez à l'eau longtemps et appelez le 15 ou le 112.",
+  "astuce": "",
+  "voir": [
+   "p_batchauffe",
+   "burn",
+   "rappel-separateur",
+   "boitier-electrique-chauffe"
+  ],
+  "sources": [
+   {
+    "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6120.pdf",
+    "titre": "INRS : charge des batteries au plomb, prévenir l'explosion",
+    "langue": "fr"
+   },
+   {
+    "url": "https://faq.carado.com/hc/da/article_attachments/27606915685149",
+    "titre": "Manuel d'utilisation constructeur (camping-cars, édition française)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.rollsbattery.com/wp-content/uploads/2026/05/Manuel-DUtilisation-de-la-Batterie-Rolls.pdf",
+    "titre": "Fabricant de batteries : manuel d'utilisation",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/accessori/occhio-alle-batterie/274475",
+    "titre": "Discussion : batterie chaude en charge",
+    "langue": "it"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "rappel-separateur",
+  "theme": "energie",
+  "type": "panne",
+  "titre": "Y a-t-il un rappel de sécurité sur mon séparateur de batterie ?",
+  "mots": [
+   "rappel cbe csb2",
+   "csb2-lt",
+   "séparateur qui chauffe",
+   "coupleur séparateur brûlé",
+   "rappel électrique camping car",
+   "risque incendie séparateur"
+  ],
+  "reponse": "Oui, un rappel existe : les séparateurs CBE CSB2 et CSB2-LT vendus ou posés après le 1er juin 2021 peuvent surchauffer et prendre feu. S'il y en a un chez vous, il faut le faire débrancher et échanger.",
+  "verifier": [
+   {
+    "quoi": "Le modèle",
+    "comment": "Lisez l'étiquette du petit boîtier placé entre les deux batteries, ou la facture d'achat.",
+    "si": "CSB2 ou CSB2-LT posé après juin 2021 : vous êtes concerné."
+   },
+   {
+    "quoi": "Un doute",
+    "comment": "Donnez marque, modèle et année du véhicule à votre concession.",
+    "si": "Elle voit si un échange a déjà été fait."
+   }
+  ],
+  "etapes": [
+   "Faites débrancher l'appareil au plus vite par un professionnel.",
+   "Contactez la concession ou le fabricant pour l'échange.",
+   "En attendant, la batterie cellule se recharge à la borne ou au soleil, pas en roulant."
+  ],
+  "solutions": [
+   {
+    "nom": "Échange du séparateur",
+    "pour": "Appareil concerné",
+    "plus": "Pris en charge par le fabricant",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Booster de charge à la place",
+    "pour": "Véhicule récent ou projet lithium",
+    "plus": "Meilleure charge en roulant",
+    "moins": "",
+    "budget": "109 à 360 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Rappel publié en octobre 2022"
+  ],
+  "attention": "Ne dormez pas à bord avec un séparateur concerné en service.",
+  "astuce": "",
+  "voir": [
+   "odeur-chaleur-couper",
+   "recharger-en-roulant",
+   "booster-choisir",
+   "ct-rappel-constructeur"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/28045-cbe-lance-un-rappel-sur-les-appareils-csb2-et-csb2-lt-qui-equipent-certains-camping-cars/",
+    "titre": "Rappel de sécurité : séparateurs de batterie",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "boitier-electrique-chauffe",
+  "theme": "energie",
+  "type": "panne",
+  "titre": "Mon boîtier électrique de cellule chauffe, noircit ou fond",
+  "mots": [
+   "ebox surchauffe",
+   "connecteur fondu",
+   "centrale electrique brulée",
+   "boitier électrique noirci",
+   "porte fusible fondu",
+   "fusible fondu batterie cellule",
+   "porte-fusible chaud",
+   "bloc électrique qui chauffe",
+   "fusible 12v frigo qui chauffe"
+  ],
+  "reponse": "Un connecteur qui brunit chauffe parce qu'il serre mal ou qu'il laisse passer trop de courant. Le frigo à gaz sur 12 V en roulant est le premier suspect : 10 à 20 ampères pendant des heures. Coupez-le et ne laissez jamais un connecteur brûlé en service.",
+  "verifier": [
+   {
+    "quoi": "Le frigo",
+    "comment": "Passez-le au gaz ou sur arrêt, roulez une heure, approchez la main du boîtier.",
+    "si": "Il reste froid : c'est bien le circuit du frigo."
+   },
+   {
+    "quoi": "Les traces",
+    "comment": "Regardez, sans rien débrancher, les prises et porte-fusibles.",
+    "si": "Brun, noir ou déformé : la pièce est à changer, pas seulement le fusible."
+   },
+   {
+    "quoi": "Le calibre",
+    "comment": "Comparez les fusibles au schéma du couvercle.",
+    "si": "Fusible plus fort que prévu : c'est peut-être la cause."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Couper le frigo 12 V en attendant",
+    "pour": "Tout de suite",
+    "plus": "Gratuit, évite l'incendie",
+    "moins": "Un frigo bien froid tient quelques heures porte fermée",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Remise en état du connecteur et circuit séparé avec relais pour le frigo",
+    "pour": "Boîtier encore bon",
+    "plus": "Le gros courant ne passe plus par l'électronique",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Réparation de la carte par un spécialiste, ou bloc neuf",
+    "pour": "Carte noircie",
+    "plus": "",
+    "moins": "Prix élevé pour un bloc complet",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Frigo à gaz sur 12 V : 120 à 170 W, soit 10 à 14 A"
+  ],
+  "attention": "Fusible plus fort ou fil à la place du fusible : c'est le départ de feu assuré.",
+  "astuce": "",
+  "voir": [
+   "odeur-chaleur-couper",
+   "fusible-trouver",
+   "burn",
+   "centrale-introuvable"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/surchauffe-ebox-reich-sur-burstner/270183",
+    "titre": "Discussion : boîtier électrique qui surchauffe",
+    "langue": "fr"
+   },
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Fabricant : notice de grand frigo à absorption",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.rollsbattery.com/wp-content/uploads/2026/05/Manuel-DUtilisation-de-la-Batterie-Rolls.pdf",
+    "titre": "Fabricant de batteries : manuel d'utilisation",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/changer-un-fusible-dans-un-camping-car",
+    "titre": "Changer un fusible dans un camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
  }
 ]

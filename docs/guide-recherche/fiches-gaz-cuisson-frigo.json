@@ -1138,12 +1138,12 @@
    "recharger campingaz",
    "petite bouteille van"
   ],
-  "reponse": "Elle s’échange dans une bonne partie de l’Europe de l’Ouest, c’est son grand avantage. Mais elle contient peu de gaz et coûte cinq fois plus cher au kilo : c’est une bouteille pour cuisiner, pas pour chauffer.",
+  "reponse": "Elle s’échange dans une bonne partie de l’Europe de l’Ouest, c’est son grand avantage. Mais elle contient peu de gaz et coûte quatre à cinq fois plus cher au kilo : c’est une bouteille pour cuisiner, pas pour chauffer.",
   "verifier": [
    {
     "quoi": "Ce que vous voulez faire marcher",
     "comment": "Cuisson seulement, ou aussi frigo et chauffage ?",
-    "si": "Cuisson : elle tient plusieurs semaines. Chauffage : vide en une journée."
+    "si": "Cuisson : une à deux semaines. Chauffage : vide en un jour ou deux."
    },
    {
     "quoi": "Le raccord",
@@ -1210,5 +1210,1909 @@
    }
   ],
   "confiance": "moyenne"
+ },
+ {
+  "id": "gaz-remplir-bouteille-gpl",
+  "theme": "gaz",
+  "type": "savoir-faire",
+  "titre": "Puis-je remplir ma bouteille de gaz ordinaire à la pompe GPL ?",
+  "mots": [
+   "remplir bouteille 13 kg avec gpl",
+   "remplir sa bouteille soi même",
+   "gpl dans bouteille propane",
+   "recharger bouteille station service",
+   "adaptateur gpl bouteille",
+   "gaz moins cher gpl",
+   "remplir bouteille gaz gpl",
+   "transvaser du gaz",
+   "remplir une bouteille avec une autre",
+   "raccord pour remplir",
+   "recharger ma bouteille 13 kg",
+   "gpl bouteille interdit",
+   "remplir butane au gpl",
+   "gasflasche selbst füllen"
+  ],
+  "reponse": "Non : c’est interdit et dangereux. Une bouteille consignée n’a rien pour arrêter le plein à 80 % ; trop remplie, elle peut cracher du gaz ou éclater au premier coup de chaud. Pour faire le plein à la pompe, il faut un réservoir ou une bouteille prévus pour cela.",
+  "verifier": [
+   {
+    "quoi": "Votre bouteille est-elle consignée ?",
+    "comment": "Regardez : elle porte une marque de gaz et vous avez un bulletin de consignation.",
+    "si": "Oui : elle s’échange, elle ne se remplit jamais, ni à la pompe ni en transvasant."
+   },
+   {
+    "quoi": "Est-ce une bouteille prévue pour le GPL ?",
+    "comment": "Cherchez une jauge, une prise de remplissage séparée et la mention d’arrêt à 80 %.",
+    "si": "Les trois sont là : elle est faite pour. Le droit de la remplir dépend encore du pays et de la station."
+   },
+   {
+    "quoi": "On vous vend une bouteille « compatible partout »",
+    "comment": "Demandez le certificat de la bouteille et de son arrêt à 80 %.",
+    "si": "Pas de papier : n’achetez pas. Une voyageuse y a perdu environ 400 €."
+   }
+  ],
+  "etapes": [
+   "Calculez ce que vous payez vraiment en gaz sur un an.",
+   "Moins de 6 à 8 bouteilles par an : restez à l’échange, en comparant les prix.",
+   "Plus : demandez un devis pour un réservoir fixe avec remplissage par l’extérieur."
+  ],
+  "solutions": [
+   {
+    "nom": "Échanger la bouteille au moins cher",
+    "pour": "Moins de 6 à 8 bouteilles par an",
+    "plus": "Rien à acheter, en règle partout en France",
+    "moins": "Il faut porter la bouteille",
+    "budget": "35 à 48 € les 13 kg (12/2026)",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Réservoir GPL fixe, remplissage par l’extérieur",
+    "pour": "Gros rouleurs, hiver, étranger",
+    "plus": "En règle, arrêt automatique à 80 %, environ 2 € le kilo",
+    "moins": "Prix, pose et papiers",
+    "budget": "dès 679 € avant pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Bouteille GPL rechargeable, fixée, avec prise de remplissage extérieure",
+    "pour": "Coffre à gaz existant",
+    "plus": "Moins de travaux",
+    "moins": "Certaines stations et certains pays la refusent",
+    "budget": "environ 300 à 370 € la bouteille, plus la pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Arrêt du plein à 80 % : le vide restant laisse la place au gaz quand il chauffe",
+   "Pression du propane : 5,4 bars à 10 °C, 14 bars à 43 °C",
+   "Économie : environ 27 € de GPL au lieu de 35 à 48 € pour 13 kg"
+  ],
+  "attention": "Les raccords de remplissage vendus en ligne se vissent sur une bouteille ordinaire : cela ne rend pas l’opération permise ni sûre. En cas d’accident, l’assurance peut refuser de payer.",
+  "astuce": "Un raccord de prélèvement et un raccord de remplissage se ressemblent. Pour brancher une bouteille étrangère, demandez bien « prélèvement ».",
+  "voir": [
+   "p_pleingpl",
+   "gaz-gpl-choisir",
+   "gaz-gpl-refus",
+   "gaz-prix",
+   "gaz-gpl-papiers"
+  ],
+  "sources": [
+   {
+    "url": "https://www.francegazliquides.fr/les-usages/usages-domestiques/caravanes-camping-cars/",
+    "titre": "France Gaz Liquides : caravanes et camping-cars",
+    "langue": "fr"
+   },
+   {
+    "url": "https://vancore.fr/blog/conseils/quel-gaz-utiliser-en-van-amenage",
+    "titre": "VanCore : quel gaz utiliser",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.vanmeenen.com/fr/remplissage-bouteille-gpl-reglementation/",
+    "titre": "Van Meenen : règles de remplissage des bouteilles GPL",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.laplanetedecaro.com/gaz-camping-car-changement-de-pays/",
+    "titre": "La planète de Caro : le gaz quand on change de pays (récit de voyage)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://engineeringtoolbox.com/propane-butane-mix-d_1043.html",
+    "titre": "Engineering ToolBox : pression du propane, du butane et des mélanges",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.freedomtravel.se/en/2024/10/montera-fast-gasoltank-i-husbilen/",
+    "titre": "FREEDOMtravel : faire poser un réservoir de gaz fixe",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-gpl-choisir",
+  "theme": "gaz",
+  "type": "projet",
+  "titre": "Réservoir GPL ou bouteille rechargeable : que faire poser ?",
+  "mots": [
+   "installer gpl camping car",
+   "citerne gpl",
+   "réservoir gaz fixe",
+   "gaslow",
+   "alugas",
+   "bouteille rechargeable",
+   "prix installation gpl",
+   "kit gpl",
+   "réservoir sous châssis",
+   "remplir au gpl légalement",
+   "passer au gpl",
+   "bombolone",
+   "tankflasche",
+   "ne plus porter de bouteille"
+  ],
+  "reponse": "Le réservoir fixe sous le véhicule est la solution la mieux acceptée partout : on fait le plein par l’extérieur, comme du carburant. La bouteille rechargeable va dans le coffre existant, mais des stations la refusent.",
+  "verifier": [
+   {
+    "quoi": "La place",
+    "comment": "Demandez à l’atelier s’il reste un espace sous le plancher, loin de l’échappement.",
+    "si": "Oui : réservoir fixe. Non : bouteille rechargeable dans le coffre."
+   },
+   {
+    "quoi": "Le poids",
+    "comment": "Pesez le véhicule plein.",
+    "si": "Un réservoir de 30 litres ajoute environ 12,5 kg de gaz plus son propre poids. Déjà à la limite : retirez une bouteille."
+   },
+   {
+    "quoi": "Vos stations",
+    "comment": "Cherchez le GPL sur vos trajets habituels.",
+    "si": "Rare autour de vous : gardez une bouteille classique en secours."
+   }
+  ],
+  "etapes": [
+   "Demandez deux devis à des centres agréés GPL.",
+   "Exigez : prise de remplissage extérieure, arrêt à 80 %, jauge, embouts pour l’étranger.",
+   "Demandez le certificat de l’installation et gardez-le à bord.",
+   "Prévenez votre assurance."
+  ],
+  "solutions": [
+   {
+    "nom": "Bouteille rechargeable de 30 litres dans le coffre",
+    "pour": "Petit budget, coffre large",
+    "plus": "Moins de travaux",
+    "moins": "Refusée dans certains pays et stations",
+    "budget": "environ 360 € la bouteille, plus la pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Kit simple avec une bouteille ou un réservoir",
+    "pour": "Usage courant",
+    "plus": "Prise extérieure, en règle",
+    "moins": "Une seule réserve",
+    "budget": "dès 679 € avant pose (presse, 12,5 kg)",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Kit double",
+    "pour": "Hiver, vie à l’année",
+    "plus": "Bascule et grande autonomie",
+    "moins": "Prix et poids",
+    "budget": "dès 1 899 € avant pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Réservoir sous châssis",
+    "pour": "Longs voyages, coffre libéré",
+    "plus": "Bas, lourd en bas, jamais à porter",
+    "moins": "Place sous le véhicule, pose par un pro",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "30 litres : environ 24 litres utiles, soit environ 12,5 kg de gaz",
+   "Contrôle ou remplacement à 10 ans selon le pays et le matériel"
+  ],
+  "attention": "Le GPL de la cellule ne sert pas au moteur. Une installation posée par un particulier doit être contrôlée par un organisme agréé.",
+  "astuce": "Gardez une bouteille classique pleine en secours : la pompe peut être en panne ou refuser.",
+  "voir": [
+   "p_pleingpl",
+   "gaz-gpl-rentable",
+   "gaz-gpl-papiers",
+   "gaz-gpl-embouts",
+   "gaz-gpl-refus"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29511-5-solutions-gpl-pour-remplacer-le-gaz-dans-votre-camping-car/",
+    "titre": "Camping-car.com : 5 solutions GPL",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/equipements-gaz/gpl/reservoir-gpl-12.5kg-30l-campko-13100.html",
+    "titre": "Fiche d’un réservoir GPL de 30 litres (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/equipements-gaz/gpl/kit-gpl-campko-13107.html",
+    "titre": "Fiche d’un kit GPL complet (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.freedomtravel.se/en/2024/10/montera-fast-gasoltank-i-husbilen/",
+    "titre": "FREEDOMtravel : faire poser un réservoir de gaz fixe",
+    "langue": "en"
+   },
+   {
+    "url": "https://vancore.fr/wp-content/uploads/Manuel-utilisation-Kit-GPL-sous-chassis-25L-Fiat-DUCATO-pack-remplissage-Borel.pdf",
+    "titre": "Manuel d’un réservoir GPL sous châssis",
+    "langue": "fr"
+   },
+   {
+    "url": "https://aida.ineris.fr/reglementation/arrete-070602-relatif-a-prevention-risques-dincendie-dexplosion-dasphyxie-vehicules",
+    "titre": "Arrêté du 7 juin 2002 : gaz dans les véhicules aménagés (INERIS)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "gaz-gpl-rentable",
+  "theme": "gaz",
+  "type": "savoir-faire",
+  "titre": "Le GPL est-il rentable pour mon camping-car ?",
+  "mots": [
+   "gpl rentable",
+   "gpl ou bouteilles",
+   "amortir gpl",
+   "prix gpl au kilo",
+   "économie gpl",
+   "combien coûte le gpl",
+   "gaz moins cher",
+   "gpl vaut le coup",
+   "calcul gpl bouteille",
+   "prix du gaz gpl"
+  ],
+  "reponse": "Le GPL revient à environ 2 € le kilo contre 2,70 à 3,80 € en bouteille de 13 kg. Avec une pose à 1 000 €, il faut environ 60 à 70 bouteilles pour s’y retrouver : on le choisit d’abord pour le confort et l’étranger, pas pour l’économie.",
+  "verifier": [
+   {
+    "quoi": "Votre nombre de bouteilles par an",
+    "comment": "Reprenez vos tickets ou votre carnet.",
+    "si": "2 à 3 par an : jamais rentable. 15 par an et plus : amorti en 4 à 6 ans."
+   },
+   {
+    "quoi": "Le prix que vous payez",
+    "comment": "Comparez avec la grande surface la moins chère.",
+    "si": "Passer de 48 € à 35 € la bouteille rapporte autant, sans travaux."
+   }
+  ],
+  "etapes": [
+   "Écart par bouteille : prix de votre recharge moins 27 €.",
+   "Divisez le devis de pose par cet écart : c’est le nombre de bouteilles à consommer pour rentrer dans vos frais."
+  ],
+  "solutions": [
+   {
+    "nom": "Changer d’enseigne pour la recharge",
+    "pour": "Petits consommateurs",
+    "plus": "Économie tout de suite",
+    "moins": "Il faut la bouteille de cette marque",
+    "budget": "35 € au lieu de 48 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Kit GPL",
+    "pour": "Hiver, vie à l’année, longs voyages",
+    "plus": "Plus de bouteille à porter, plein à l’étranger",
+    "moins": "Long à amortir",
+    "budget": "dès 679 € avant pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "GPL : 1,07 € le litre en moyenne le 24/12/2026 (0,93 à 1,41 € selon la station)",
+   "13 kg = environ 25 litres = environ 27 €",
+   "Recharge de 13 kg : 34,65 à 48 € (12/2026)"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "p_pleingpl",
+   "gaz-prix",
+   "gaz-gpl-choisir",
+   "gaz-remplir-bouteille-gpl"
+  ],
+  "sources": [
+   {
+    "url": "https://leprixducarburant.com/gpl/",
+    "titre": "Prix moyen du GPL en France au 24 décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://lepropane.com/bouteilles/prix/comparaison",
+    "titre": "Prix des bouteilles de gaz relevés en décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29511-5-solutions-gpl-pour-remplacer-le-gaz-dans-votre-camping-car/",
+    "titre": "Camping-car.com : 5 solutions GPL",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "gaz-gpl-papiers",
+  "theme": "gaz",
+  "type": "admin",
+  "titre": "Réservoir GPL : quels papiers et que dire à l’assurance ?",
+  "mots": [
+   "gpl carte grise",
+   "homologation gpl cellule",
+   "certificat gpl",
+   "gpl assurance",
+   "déclarer réservoir gpl",
+   "gpl contrôle",
+   "réservoir gaz homologué",
+   "papiers gpl",
+   "gpl légal",
+   "modification gaz déclaration",
+   "r67"
+  ],
+  "reponse": "Gardez à bord le certificat de l’installation de gaz : c’est lui qui prouve qu’elle est en règle, à la pompe comme après un accident. Et prévenez votre assurance par écrit de toute installation ajoutée.",
+  "verifier": [
+   {
+    "quoi": "Qui a posé l’installation ?",
+    "comment": "Professionnel ou particulier ?",
+    "si": "Professionnel : il remet un certificat complémentaire. Particulier : un organisme agréé doit contrôler."
+   },
+   {
+    "quoi": "Ce que dit votre contrat",
+    "comment": "Cherchez « modification du véhicule » ou « aménagements ».",
+    "si": "La modification n’est pas déclarée : envoyez une lettre ou un message, gardez la réponse."
+   },
+   {
+    "quoi": "Vous allez en Italie ?",
+    "comment": "Regardez si le réservoir figure sur la carte grise.",
+    "si": "Il n’y figure pas : la station peut refuser le plein."
+   }
+  ],
+  "etapes": [
+   "Demandez à l’atelier : certificat, facture détaillée, notice du réservoir, date de fabrication.",
+   "Photographiez la plaque du réservoir.",
+   "Rangez le tout avec la carte grise, une copie sur le téléphone.",
+   "Notez la date de contrôle à 10 ans dans le carnet."
+  ],
+  "solutions": [
+   {
+    "nom": "Certificat complémentaire de l’installateur",
+    "pour": "Toute modification du gaz",
+    "plus": "Exigé par le texte français",
+    "moins": "À demander le jour de la pose",
+    "budget": "compris dans la pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Contrôle par un organisme agréé",
+    "pour": "Véhicule d’occasion ou aménagé soi-même",
+    "plus": "Met les choses au clair",
+    "moins": "Payant",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Une modification non déclarée peut faire refuser une indemnisation.",
+  "astuce": "",
+  "voir": [
+   "attestation-gaz",
+   "homologuer-fourgon",
+   "assurance-choisir",
+   "gaz-gpl-refus",
+   "gaz-controle"
+  ],
+  "sources": [
+   {
+    "url": "https://aida.ineris.fr/reglementation/arrete-070602-relatif-a-prevention-risques-dincendie-dexplosion-dasphyxie-vehicules",
+    "titre": "Arrêté du 7 juin 2002 : gaz dans les véhicules aménagés (INERIS)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.francegazliquides.fr/les-usages/usages-domestiques/caravanes-camping-cars/",
+    "titre": "France Gaz Liquides : caravanes et camping-cars",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.credit-agricole.fr/particulier/conseils/magazine/tout-un-mag/vehicule-van-amenage-modifie-declaration-assurance.html",
+    "titre": "Crédit Agricole : véhicule modifié, que déclarer à l’assurance",
+    "langue": "fr"
+   },
+   {
+    "url": "https://frattincampercaravan.it/blog/bombolone-gpl-camper/",
+    "titre": "Frattin Camper : réservoir GPL fixe, règles italiennes 2026",
+    "langue": "it"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "gaz-gpl-faire-le-plein",
+  "theme": "gaz",
+  "type": "savoir-faire",
+  "titre": "Comment faire le plein de GPL, pas à pas ?",
+  "mots": [
+   "faire le plein gpl",
+   "comment remplir réservoir gpl",
+   "pistolet gpl",
+   "pompe gpl marche pas",
+   "la pompe s’arrête",
+   "le gpl ne rentre pas",
+   "gpl refoule",
+   "plein gpl impossible",
+   "bouton pompe gpl",
+   "réservoir bloqué à 80 %",
+   "brancher pistolet gpl",
+   "premier plein gpl"
+  ],
+  "reponse": "Moteur et appareils coupés, on visse l’embout, on verrouille le pistolet, on garde le bouton de la pompe appuyé jusqu’à l’arrêt automatique à 80 %. Mettez des gants : le gaz qui s’échappe brûle par le froid.",
+  "verifier": [
+   {
+    "quoi": "Le plein ne démarre pas",
+    "comment": "Regardez si l’embout est vissé à fond et le pistolet verrouillé.",
+    "si": "Mal verrouillé : la pompe ne pousse rien. Recommencez calmement."
+   },
+   {
+    "quoi": "Le plein s’arrête tout de suite",
+    "comment": "Regardez la jauge du réservoir.",
+    "si": "Déjà vers 80 % : il est plein, c’est normal. Jauge basse : relâchez, réappuyez sur le bouton. Toujours rien : clapet fatigué, atelier."
+   },
+   {
+    "quoi": "Le compte est faible",
+    "comment": "Un réservoir de 30 litres prend 24 litres.",
+    "si": "Moins de 24 litres depuis le vide : essayez une autre station avant de penser à une panne."
+   }
+  ],
+  "etapes": [
+   "Coupez le moteur, le frigo au gaz, le chauffage ; pas de cigarette ni de téléphone à la main.",
+   "Fermez les robinets de gaz.",
+   "Vissez l’embout du pays, à la main, bien droit.",
+   "Mettez des gants, posez le pistolet et verrouillez-le.",
+   "Appuyez sur le bouton de la pompe et GARDEZ-LE appuyé.",
+   "La pompe s’arrête seule vers 80 % : relâchez, n’insistez pas.",
+   "Déverrouillez : un petit « pschitt » est normal, tenez le visage loin.",
+   "Retirez l’embout, remettez le bouchon, puis rouvrez le gaz."
+  ],
+  "solutions": [
+   {
+    "nom": "Gants de protection",
+    "pour": "À chaque plein",
+    "plus": "Évite la brûlure par le froid",
+    "moins": "À garder près de la trappe",
+    "budget": "quelques euros",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Joint et embout neufs",
+    "pour": "Pistolet qui fuit ou s’accroche mal",
+    "plus": "Petit prix",
+    "moins": "Bien choisir le diamètre",
+    "budget": "45 à 50 € le jeu de quatre",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Arrêt automatique à 80 %",
+   "30 litres = 24 litres utiles = environ 12,5 kg"
+  ],
+  "attention": "Si du gaz continue de sortir après le débranchement, éloignez-vous, prévenez la station, ne démarrez pas.",
+  "astuce": "",
+  "voir": [
+   "p_pleingpl",
+   "gaz-gpl-embouts",
+   "gaz-gpl-refus",
+   "gaz-gpl-stations"
+  ],
+  "sources": [
+   {
+    "url": "https://womoo.de/ratgeber/lpg-adapter-in-europa/",
+    "titre": "womoo : quel embout GPL dans quel pays",
+    "langue": "de"
+   },
+   {
+    "url": "https://lautomobiliste.fr/22/12/2026/plein-gpl-totalenergies-brulures-froid/",
+    "titre": "L’Automobiliste : plein de GPL et brûlures par le froid",
+    "langue": "fr"
+   },
+   {
+    "url": "https://vancore.fr/wp-content/uploads/Manuel-utilisation-Kit-GPL-sous-chassis-25L-Fiat-DUCATO-pack-remplissage-Borel.pdf",
+    "titre": "Manuel d’un réservoir GPL sous châssis",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29511-5-solutions-gpl-pour-remplacer-le-gaz-dans-votre-camping-car/",
+    "titre": "Camping-car.com : 5 solutions GPL",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-gpl-embouts",
+  "theme": "gaz",
+  "type": "manque",
+  "titre": "Je n’ai pas le bon embout pour le GPL à l’étranger",
+  "mots": [
+   "embout GPL",
+   "adaptateur GPL",
+   "acme",
+   "dish",
+   "baïonnette",
+   "euronozzle",
+   "raccord gpl espagne",
+   "raccord gpl allemagne",
+   "raccord gpl italie",
+   "gpl portugal",
+   "combien d’adaptateurs gpl",
+   "kit gpl europe",
+   "pistolet gpl ne va pas",
+   "adaptateur pompe"
+  ],
+  "reponse": "Il existe quatre embouts en Europe, et votre prise française n’en accepte qu’un. Achetez le jeu des quatre avant de partir et gardez-le près de la trappe.",
+  "verifier": [
+   {
+    "quoi": "Votre prise de remplissage",
+    "comment": "Demandez à l’installateur ou lisez la facture : type et diamètre (de M10 à M22).",
+    "si": "C’est ce diamètre qu’il faut donner au magasin."
+   },
+   {
+    "quoi": "Le pays",
+    "comment": "France, Italie, Autriche, Grèce : coupelle (Dish). Allemagne, Belgique, Luxembourg, Irlande, Suisse : à visser (ACME). Pays-Bas, Royaume-Uni, Norvège : baïonnette. Espagne : Euronozzle, parfois baïonnette.",
+    "si": "Pour le Portugal, les sources se contredisent : emportez les quatre."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Jeu de quatre embouts",
+    "pour": "Tout voyage à l’étranger",
+    "plus": "Un seul achat",
+    "moins": "À ranger au sec",
+    "budget": "45 à 50 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Un seul embout",
+    "pour": "Un seul pays",
+    "plus": "Moins cher",
+    "moins": "Ne sert que là",
+    "budget": "à partir de 15 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "4 embouts : Dish, ACME, baïonnette, Euronozzle"
+  ],
+  "attention": "Si l’embout ne se visse pas à la main, bien droit, ce n’est pas le bon. Ne forcez pas et ne superposez pas deux embouts.",
+  "astuce": "",
+  "voir": [
+   "p_pleingpl",
+   "gaz-gpl-faire-le-plein",
+   "gaz-etranger"
+  ],
+  "sources": [
+   {
+    "url": "https://womoo.de/ratgeber/lpg-adapter-in-europa/",
+    "titre": "womoo : quel embout GPL dans quel pays",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.wohnwagenratgeber.de/gas-adapter-europa-laender-uebersicht",
+    "titre": "Wohnwagenratgeber : adaptateurs gaz par pays",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/gasversorgung-im-ausland-diese-promobil-tipps-helfen-in-europa-und-marokko/",
+    "titre": "promobil : s’approvisionner en gaz à l’étranger",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.obelink.fr/drehmeister-kit-d-adaptateurs-gpl-europe-781835.html",
+    "titre": "Jeu de 4 embouts GPL pour l’Europe (magasin de camping)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.laplanetedecaro.com/gaz-camping-car-changement-de-pays/",
+    "titre": "La planète de Caro : le gaz quand on change de pays (récit de voyage)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-gpl-refus",
+  "theme": "gaz",
+  "type": "panne",
+  "titre": "La station refuse de remplir mon GPL : que faire ?",
+  "mots": [
+   "station refuse gpl",
+   "remplir bouteille GPL interdit",
+   "refus gpl espagne",
+   "refus gpl italie",
+   "prohibido llenar",
+   "pompiste refuse gpl",
+   "interdiction gpl camping car",
+   "bombolone rifiutato",
+   "no se puede repostar glp",
+   "on refuse de remplir mon réservoir",
+   "station gpl interdite camping car"
+  ],
+  "reponse": "Le pompiste peut refuser, et souvent il ne veut pas de bouteille mobile. Montrez la prise extérieure et le certificat du réservoir fixe ; s’il refuse encore, allez à la station suivante.",
+  "verifier": [
+   {
+    "quoi": "Ce que voit le pompiste",
+    "comment": "Remplissage par une trappe extérieure, ou bouteille dans un coffre ouvert ?",
+    "si": "Trappe extérieure : il accepte plus souvent. Coffre ouvert : il pense à une bouteille interdite."
+   },
+   {
+    "quoi": "Le pays",
+    "comment": "Allemagne et Pays-Bas : bouteille mobile interdite à la pompe. Italie : bouteille mobile interdite, réservoir à inscrire sur la carte grise.",
+    "si": "Dans ces pays, seul le réservoir fixe en règle passe."
+   },
+   {
+    "quoi": "La date",
+    "comment": "Regardez l’année du réservoir ou de la bouteille.",
+    "si": "Plus de 10 ans (5 ans depuis le contrôle en Croatie) : le refus est normal."
+   }
+  ],
+  "etapes": [
+   "Restez poli, montrez le certificat et la prise extérieure.",
+   "Demandez une station avec du personnel plutôt qu’un automate.",
+   "Repérez toujours deux stations sur votre route.",
+   "En dernier recours : bouteille locale et raccord de prélèvement."
+  ],
+  "solutions": [
+   {
+    "nom": "Certificat et photo du réservoir à portée de main",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "Ne garantit rien",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Prise de remplissage extérieure",
+    "pour": "Bouteille rechargeable dans le coffre",
+    "plus": "Mieux acceptée",
+    "moins": "Pose par un pro",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Réservoir fixe inscrit sur la carte grise",
+    "pour": "Voyages fréquents en Italie",
+    "plus": "En règle",
+    "moins": "Démarches",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Italie : amende annoncée de 2 000 à 4 000 € pour le client qui remplit une bouteille mobile"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "p_pleingpl",
+   "gaz-gpl-papiers",
+   "gaz-gpl-stations",
+   "gaz-etranger"
+  ],
+  "sources": [
+   {
+    "url": "https://www.vanmeenen.com/fr/remplissage-bouteille-gpl-reglementation/",
+    "titre": "Van Meenen : règles de remplissage des bouteilles GPL",
+    "langue": "fr"
+   },
+   {
+    "url": "https://frattincampercaravan.it/blog/bombolone-gpl-camper/",
+    "titre": "Frattin Camper : réservoir GPL fixe, règles italiennes 2026",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/remplissage-du-gpl-dans-les-camping-cars/436848",
+    "titre": "Forum Routard : remplissage du GPL dans les camping-cars",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/gasversorgung-im-ausland-diese-promobil-tipps-helfen-in-europa-und-marokko/",
+    "titre": "promobil : s’approvisionner en gaz à l’étranger",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.laplanetedecaro.com/gaz-camping-car-changement-de-pays/",
+    "titre": "La planète de Caro : le gaz quand on change de pays (récit de voyage)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "gaz-gpl-stations",
+  "theme": "gaz",
+  "type": "panne",
+  "titre": "Je ne trouve plus de station GPL",
+  "mots": [
+   "station gpl fermée",
+   "où trouver du gpl",
+   "gpl total suspendu",
+   "plus de gpl",
+   "carte station gpl",
+   "gpl autoroute",
+   "gplc",
+   "station gpl près de moi",
+   "gpl totalenergies décembre 2026",
+   "rupture gpl",
+   "prix gpl"
+  ],
+  "reponse": "Depuis le 7 décembre 2026, une grande enseigne a suspendu le GPL dans 250 de ses stations. Cherchez la station avant de partir, sur le site officiel prix-carburants.gouv.fr (case GPLc), et appelez.",
+  "verifier": [
+   {
+    "quoi": "La station vend-elle encore du GPL ?",
+    "comment": "Cherchez-la sur prix-carburants.gouv.fr en cochant GPLc, regardez la date du prix.",
+    "si": "Prix de moins de 2 jours : la pompe marche sans doute. Prix ancien : appelez."
+   },
+   {
+    "quoi": "Votre réserve",
+    "comment": "Lisez la jauge.",
+    "si": "Moins d’un quart : faites le plein à la prochaine station, pas à la suivante."
+   }
+  ],
+  "etapes": [
+   "Repérez deux stations sur chaque étape.",
+   "Faites le plein à mi-réservoir, surtout l’hiver.",
+   "Gardez une bouteille classique pleine en secours."
+  ],
+  "solutions": [
+   {
+    "nom": "Bouteille classique de secours",
+    "pour": "Tous les réservoirs fixes",
+    "plus": "On n’est jamais à sec",
+    "moins": "Du poids en plus",
+    "budget": "environ 27 à 35 € de consigne, plus le gaz",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Échanger du gaz contre du courant au camping",
+    "pour": "Attendre la station suivante",
+    "plus": "Frigo et eau chaude sur la prise",
+    "moins": "Il faut une borne",
+    "budget": "prix du camping",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "250 stations suspendues, environ 150 maintenues dans cette enseigne (12/2026)",
+   "Prix moyen : 1,07 € le litre (24/12/2026)"
+  ],
+  "attention": "",
+  "astuce": "Une grande enseigne en moins ne veut pas dire la fin du GPL : d’autres enseignes en vendent. Vérifiez au cas par cas.",
+  "voir": [
+   "p_pleingpl",
+   "gaz-gpl-refus",
+   "gaz-gpl-faire-le-plein"
+  ],
+  "sources": [
+   {
+    "url": "https://services.totalenergies.fr/actualites/securite-gplc",
+    "titre": "TotalEnergies : suspension du GPLc dans 250 stations (décembre 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.letribunaldunet.fr/automobile/gpl-totalenergies-250-stations.html",
+    "titre": "Le Tribunal du Net : GPL suspendu dans 250 stations",
+    "langue": "fr"
+   },
+   {
+    "url": "https://leprixducarburant.com/gpl/",
+    "titre": "Prix moyen du GPL en France au 24 décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-gpl-sud-hiver",
+  "theme": "gaz",
+  "type": "panne",
+  "titre": "J’ai fait le plein de GPL dans le Sud et mon gaz ne marche plus au froid",
+  "mots": [
+   "gpl du sud en hiver",
+   "trop de butane dans mon réservoir gpl",
+   "gaz d’été dans la citerne",
+   "plein gpl avant la montagne",
+   "gpl ne gazéifie pas",
+   "plus de gaz réservoir plein",
+   "bombolone non gassifica",
+   "gpl gelé",
+   "mélange gpl été hiver",
+   "gpl espagne hiver"
+  ],
+  "reponse": "Le GPL est un mélange. Plein d’été ou de pays chaud, il contient surtout du butane, qui ne sort plus vers 0 °C. Le réservoir est plein mais rien n’arrive.",
+  "verifier": [
+   {
+    "quoi": "Le réservoir est-il vraiment plein ?",
+    "comment": "Lisez la jauge.",
+    "si": "Jauge haute et pas de gaz par temps froid : c’est le mélange."
+   },
+   {
+    "quoi": "La température",
+    "comment": "Regardez le thermomètre dehors.",
+    "si": "Au-dessus de 5 °C, tout devrait repartir seul. Sinon, cherchez une autre cause (robinet, sécurité du tuyau)."
+   }
+  ],
+  "etapes": [
+   "Descendez vers une région plus douce ou garez le véhicule au soleil, côté réservoir.",
+   "Branchez une bouteille de propane si vous en avez une.",
+   "Refaites le plein dans la région froide : le mélange y contient plus de propane.",
+   "La prochaine fois : arrivez en montagne presque vide, puis faites le plein sur place."
+  ],
+  "solutions": [
+   {
+    "nom": "Bouteille de propane en secours",
+    "pour": "Tout séjour au froid",
+    "plus": "Marche jusque vers −42 °C",
+    "moins": "Poids, place",
+    "budget": "35 à 48 € la recharge",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Appoint électrique au camping",
+    "pour": "Dépanner une nuit",
+    "plus": "Chauffe sans gaz",
+    "moins": "Il faut une borne",
+    "budget": "prix du camping",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "France : environ 60 % de propane l’hiver, 40 % l’été",
+   "À −7 °C : 1,9 bar avec 70 % de propane, 0,7 bar avec 30 %"
+  ],
+  "attention": "Ne chauffez jamais un réservoir ou une bouteille avec une flamme, un sèche-cheveux ou une résistance non prévue pour.",
+  "astuce": "",
+  "voir": [
+   "nogas",
+   "gaz-butane-ou-propane",
+   "gaz-detendeur-givre",
+   "p_froid"
+  ],
+  "sources": [
+   {
+    "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6093.pdf",
+    "titre": "INRS ED 6093 : véhicules fonctionnant au GPL",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/11-kg-gasflasche-im-wohnmobil-wie-lange-reicht-sie-wirklich-mit-kostenlosem-verbrauchsrechner-423990/",
+    "titre": "CamperStyle : combien de temps dure une bouteille de 11 kg",
+    "langue": "de"
+   },
+   {
+    "url": "https://engineeringtoolbox.com/propane-butane-mix-d_1043.html",
+    "titre": "Engineering ToolBox : pression du propane, du butane et des mélanges",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-rouler-ouvert",
+  "theme": "gaz",
+  "type": "savoir-faire",
+  "titre": "Ai-je le droit de rouler avec le gaz ouvert ?",
+  "mots": [
+   "rouler gaz ouvert",
+   "fermer le gaz en roulant",
+   "chauffage en roulant",
+   "frigo au gaz en roulant",
+   "gaz ouvert route",
+   "bouteille ouverte en roulant",
+   "capteur de choc",
+   "crash sensor",
+   "détecteur de choc gaz",
+   "faut il fermer les bouteilles",
+   "rouler avec le truma",
+   "secumotion",
+   "monocontrol"
+  ],
+  "reponse": "En France, oui, mais seulement si le véhicule date de 2007 ou après ET s’il a un détendeur avec capteur de choc et un tuyau qui se coupe s’il est arraché. Sinon, fermez la bouteille avant de démarrer.",
+  "verifier": [
+   {
+    "quoi": "La date de première mise en circulation",
+    "comment": "Case B de la carte grise.",
+    "si": "Avant le 1er janvier 2007 : gaz fermé en roulant, même avec un capteur de choc."
+   },
+   {
+    "quoi": "Le détendeur",
+    "comment": "Cherchez dans le coffre un détendeur avec un gros bouton de réarmement (souvent jaune) et la mention « capteur de choc » dans sa notice.",
+    "si": "Absent : gaz fermé en roulant."
+   },
+   {
+    "quoi": "Le tuyau",
+    "comment": "Regardez s’il a un bouton de sécurité près de la bouteille.",
+    "si": "Absent : le capteur ne suffit pas, faites poser le bon tuyau."
+   }
+  ],
+  "etapes": [
+   "Avant une station-service, un ferry, un tunnel réglementé : coupez les appareils à flamme et fermez.",
+   "Gaz coupé tout seul après un choc : arrêtez-vous, vérifiez qu’il n’y a pas d’odeur, puis pressez fort le bouton du détendeur en le tournant un peu vers la droite pendant 5 secondes."
+  ],
+  "solutions": [
+   {
+    "nom": "Fermer la bouteille et refroidir le frigo avant de partir",
+    "pour": "Tous les véhicules",
+    "plus": "Gratuit et sûr",
+    "moins": "Pas de chauffage au gaz en roulant",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Chauffage de cabine du véhicule et frigo sur le 12 V",
+    "pour": "Route de jour",
+    "plus": "Rien à acheter",
+    "moins": "Le frigo garde le froid, il n’en fabrique guère",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Détendeur avec capteur de choc et tuyau de sécurité",
+    "pour": "Véhicule de 2007 ou après, voyages d’hiver",
+    "plus": "Chauffe et refroidit en route",
+    "moins": "Pose et contrôle",
+    "budget": "environ 120 à 220 € avant pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Chauffage au gazole",
+    "pour": "Beaucoup de route l’hiver",
+    "plus": "Pas de gaz ouvert",
+    "moins": "Travaux",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Le capteur coupe le gaz à environ 4 fois la force de la pesanteur, à 1 près"
+  ],
+  "attention": "Ce détendeur ne rend pas le gaz permis partout : à la pompe à essence et sur un ferry, toute flamme doit être éteinte.",
+  "astuce": "Certains frigos en automatique passent au gaz 15 minutes après l’arrêt du moteur : à la station-service, éteignez-les à la main.",
+  "voir": [
+   "gaz-coupe-apres-choc",
+   "g_truma",
+   "gaz-tunnel-manche",
+   "gaz-ferry",
+   "frigo-en-roulant",
+   "p_duocontrol"
+  ],
+  "sources": [
+   {
+    "url": "https://www.mon-camping-car.com/f-19738-notice_technique.pdf",
+    "titre": "Notice du détendeur à capteur de choc MonoControl CS (Truma)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/kuehlschrank-wohnmobil-gas-waehrend-fahrt/",
+    "titre": "promobil : frigo au gaz en roulant",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/truma-lance-un-nouveau-detendeur-a-capteur-de-choc-pour-bouteilles-de-gaz/",
+    "titre": "Camping-car.com : détendeur à capteur de choc pour bouteilles de gaz",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/equipements-gaz/detendeurs-et-predetendeurs-gaz/detendeur-gaz-caramatic-driveone-gok-vertical-3847.html",
+    "titre": "Fiche d’un détendeur avec capteur de choc (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/24684-truma-monocontrol-duocontrol-cs-gasfilter-nouveaux-detendeurs-et-filtre-a-gaz-truma-pour-camping-cars/",
+    "titre": "Camping-car.com : détendeurs simple et double, filtre à gaz",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-coupe-apres-choc",
+  "theme": "gaz",
+  "type": "panne",
+  "titre": "Le gaz s’est coupé tout seul après un trou ou un choc sur la route",
+  "mots": [
+   "gaz coupé en roulant",
+   "plus de gaz après un dos d’âne",
+   "nid de poule gaz",
+   "détendeur déclenché",
+   "bouton jaune détendeur",
+   "réarmer le détendeur",
+   "gaz coupé après manoeuvre",
+   "capteur de choc déclenché",
+   "chauffage s’arrête en roulant",
+   "plus rien au gaz après la route"
+  ],
+  "reponse": "Le détendeur à capteur de choc a fait son travail : une bille a bougé et a fermé le gaz. S’il n’y a pas d’odeur ni de dégât, on le réarme à la main en 5 secondes.",
+  "verifier": [
+   {
+    "quoi": "L’odeur",
+    "comment": "Ouvrez le coffre, sentez.",
+    "si": "Odeur de gaz : fermez la bouteille, aérez, atelier. Ne réarmez pas."
+   },
+   {
+    "quoi": "Les bouteilles",
+    "comment": "Regardez si elles sont toujours debout, sanglées, et si le tuyau n’est pas tendu.",
+    "si": "Bouteille couchée ou tuyau tiré : ne réarmez pas, faites contrôler."
+   },
+   {
+    "quoi": "Le bouton",
+    "comment": "Regardez le détendeur : son témoin est rouge ou son bouton est sorti.",
+    "si": "C’est bien lui qui a coupé."
+   }
+  ],
+  "etapes": [
+   "Garez-vous à plat, coupez les appareils à gaz.",
+   "Pressez fort le bouton du détendeur et tournez-le un peu vers la droite, tenez 5 secondes.",
+   "Pressez aussi le bouton de sécurité du tuyau, environ 5 secondes.",
+   "Allumez un feu de la plaque pour vérifier que le gaz revient.",
+   "Contrôlez les raccords avec l’aérosol détecteur de fuites."
+  ],
+  "solutions": [
+   {
+    "nom": "Réarmer soi-même",
+    "pour": "Choc léger, aucune odeur",
+    "plus": "Immédiat",
+    "moins": "À refaire à chaque gros choc",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Contrôle ou remplacement du détendeur",
+    "pour": "Il coupe sans raison ou ne se réarme pas",
+    "plus": "Sûr",
+    "moins": "Rendez-vous",
+    "budget": "environ 120 € la pièce avant pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Après un accident, même sans odeur, faites contrôler toute l’installation avant de rouvrir le gaz.",
+  "astuce": "",
+  "voir": [
+   "nogas",
+   "gaz-rouler-ouvert",
+   "p_duocontrol",
+   "gaz-odeur"
+  ],
+  "sources": [
+   {
+    "url": "https://www.mon-camping-car.com/f-19738-notice_technique.pdf",
+    "titre": "Notice du détendeur à capteur de choc MonoControl CS (Truma)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/heizung-im-wohnmobil-oder-wohnwagen-bleibt-kalt-die-haeufigsten-ursachen-und-was-du-sofort-tun-kannst-424155/",
+    "titre": "CamperStyle : chauffage froid, les causes les plus fréquentes",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/equipements-gaz/detendeurs-et-predetendeurs-gaz/detendeur-gaz-caramatic-driveone-gok-vertical-3847.html",
+    "titre": "Fiche d’un détendeur avec capteur de choc (magasin d’accessoires)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-tunnel-manche",
+  "theme": "gaz",
+  "type": "savoir-faire",
+  "titre": "Tunnel sous la Manche : puis-je passer avec mes bouteilles de gaz ?",
+  "mots": [
+   "tunnel sous la manche gaz",
+   "eurotunnel gaz",
+   "leshuttle gaz",
+   "shuttle camping car gpl",
+   "angleterre gaz",
+   "bouteilles tunnel",
+   "tunnel gpl",
+   "passer en angleterre avec du gaz",
+   "47 kg de gaz",
+   "gaz eurotunnel"
+  ],
+  "reponse": "Oui, avec 47 kg de gaz au plus dans une bouteille, ou 50 kg en tout si vous en avez plusieurs. Un véhicule dont le MOTEUR roule au GPL est refusé.",
+  "verifier": [
+   {
+    "quoi": "Le total de gaz",
+    "comment": "Additionnez les kilos écrits sur les bouteilles, même vides : une vide compte comme pleine.",
+    "si": "Deux bouteilles de 13 kg : 26 kg, c’est bon."
+   },
+   {
+    "quoi": "Le réservoir fixe de la cellule",
+    "comment": "Lisez la jauge.",
+    "si": "Il doit être rempli à 80 % au plus et ne pas dépasser 47 kg."
+   },
+   {
+    "quoi": "Le moteur",
+    "comment": "Carburant sur la carte grise (case P.3).",
+    "si": "GPL ou gaz naturel : prenez un ferry qui l’accepte, en le déclarant."
+   }
+  ],
+  "etapes": [
+   "Déclarez le gaz à la réservation ou à l’enregistrement.",
+   "Fermez toutes les bouteilles, éteignez frigo, chauffage et plaque.",
+   "Préparez l’accès au coffre : un agent peut contrôler."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "47 kg pour une bouteille ; 50 kg par véhicule pour plusieurs"
+  ],
+  "attention": "",
+  "astuce": "Refroidissez bien le frigo sur le 12 V ou sur secteur avant : la traversée est courte, il tiendra porte fermée.",
+  "voir": [
+   "gaz-ferry",
+   "x_ferry",
+   "gaz-rouler-ouvert",
+   "frigo-ferry"
+  ],
+  "sources": [
+   {
+    "url": "https://www.leshuttle.com/fr-fr/legales/transport-de-marchandises-dangereuses",
+    "titre": "LeShuttle : transport de marchandises dangereuses",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.leshuttle.com/fr-fr/support/articles/gaz-utilise-pour-les-services-domestiques-7666882261521",
+    "titre": "LeShuttle : gaz utilisé pour les services domestiques",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.leshuttle.com/fr-fr/voyager-avec-nous/voyager-avec-differents-vehicules/camping-cars-et-attelages",
+    "titre": "LeShuttle : camping-cars et attelages",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-ferry",
+  "theme": "gaz",
+  "type": "savoir-faire",
+  "titre": "Ferry : combien de bouteilles de gaz, et que faut-il fermer ?",
+  "mots": [
+   "bouteille gaz ferry",
+   "ferry Corse gaz",
+   "ferry Sardaigne gaz",
+   "ferry Maroc gaz",
+   "bateau gaz camping car",
+   "bouteilles interdites ferry",
+   "corsica ferries gaz",
+   "gaz sur le bateau",
+   "botijas ferry",
+   "combien de bouteille de gaz dans le bateau",
+   "arrêté gaz ferry"
+  ],
+  "reponse": "En camping-car, trois bouteilles au plus et 47 kg en tout, fermées, frigo au gaz éteint. La règle vient d’un arrêté français de 2016 : imprimez-le, il sert au port.",
+  "verifier": [
+   {
+    "quoi": "Le total",
+    "comment": "Additionnez les kilos de vos bouteilles.",
+    "si": "Deux de 13 kg : 26 kg, permis. Quatre petites : non, trois au plus."
+   },
+   {
+    "quoi": "La compagnie",
+    "comment": "Lisez ses conditions sur les matières dangereuses.",
+    "si": "Elle peut être plus stricte : demandez une réponse écrite."
+   },
+   {
+    "quoi": "Le moteur",
+    "comment": "Roule-t-il au GPL ?",
+    "si": "À déclarer : certaines compagnies demandent un réservoir à moitié plein au plus."
+   }
+  ],
+  "etapes": [
+   "Avant d’embarquer : fermez les bouteilles, éteignez frigo, chauffage, plaque.",
+   "Montez avec vous les médicaments : le garage reste fermé pendant la traversée.",
+   "À la sortie : rouvrez, contrôlez l’odeur, rallumez le frigo."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "3 bouteilles, 47 kg au total pour un camping-car (arrêté du 20 décembre 2016)",
+   "Un jerrican homologué de 5 litres au plus"
+  ],
+  "attention": "",
+  "astuce": "Congelez des pains de glace la veille et groupez les aliments : le frigo éteint tient mieux.",
+  "voir": [
+   "x_ferry",
+   "frigo-ferry",
+   "gaz-tunnel-manche",
+   "gaz-maroc"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/tourisme/balades-et-voyages/21365-ferries-bouteilles-de-gaz-et-camping-cars-la-loi-a-tranche/",
+    "titre": "Camping-car.com : ferries, bouteilles de gaz, la loi a tranché",
+    "langue": "fr"
+   },
+   {
+    "url": "https://fr.netferry.com/blog/comment-prendre-le-ferry-en-camping-car-ou-a-moto",
+    "titre": "Netferry : prendre le ferry en camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-parking-souterrain",
+  "theme": "gaz",
+  "type": "savoir-faire",
+  "titre": "Puis-je entrer dans un parking souterrain avec du gaz à bord ?",
+  "mots": [
+   "parking souterrain gaz",
+   "parking couvert camping car",
+   "gpl parking souterrain",
+   "bouteilles gaz parking",
+   "parking sous terre",
+   "garage souterrain gpl",
+   "parking interdit gpl",
+   "fourgon parking couvert gaz"
+  ],
+  "reponse": "Nous n’avons trouvé aucun texte national sur les bouteilles de la cellule : c’est le règlement du parking qui décide. Lisez le panneau à l’entrée. Et la hauteur bloque presque toujours un camping-car avant le gaz.",
+  "verifier": [
+   {
+    "quoi": "La hauteur",
+    "comment": "Comparez la barre d’entrée à votre hauteur réelle, avec antenne et lanterneau.",
+    "si": "Moins de 10 cm de marge : n’entrez pas."
+   },
+   {
+    "quoi": "Le panneau",
+    "comment": "Cherchez « GPL interdit », « gaz interdit » ou « matières dangereuses ».",
+    "si": "Interdit : garez-vous dehors."
+   },
+   {
+    "quoi": "Le moteur",
+    "comment": "Roule-t-il au GPL ?",
+    "si": "Les véhicules au GPL munis d’une soupape de sécurité sont admis en général ; l’exploitant peut quand même refuser."
+   }
+  ],
+  "etapes": [
+   "Fermez les bouteilles et éteignez toute flamme avant d’entrer.",
+   "En cas de doute, demandez à l’accueil."
+  ],
+  "solutions": [
+   {
+    "nom": "Parking extérieur ou parking relais",
+    "pour": "La ville en camping-car",
+    "plus": "Pas de limite de hauteur ni de gaz",
+    "moins": "Un trajet en transport en commun",
+    "budget": "souvent gratuit ou peu cher",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "N’y dormez pas et ne cuisinez jamais dedans : l’air ne se renouvelle pas assez.",
+  "astuce": "",
+  "voir": [
+   "gaz-rouler-ouvert",
+   "p_stockage",
+   "ville-stationner"
+  ],
+  "sources": [
+   {
+    "url": "https://services.totalenergies.fr/faq/q/acces-parkings-souterrains-interdit-vehicules-gpl",
+    "titre": "TotalEnergies : véhicules GPL et parkings souterrains",
+    "langue": "fr"
+   },
+   {
+    "url": "https://aida.ineris.fr/node/28869",
+    "titre": "INERIS : texte sur les parcs de stationnement couverts",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "gaz-bouteille-legere",
+  "theme": "gaz",
+  "type": "manque",
+  "titre": "Ma bouteille de gaz est trop lourde : existe-t-il plus léger ?",
+  "mots": [
+   "bouteille légère",
+   "bouteille composite",
+   "bouteille alu",
+   "bouteille plastique gaz",
+   "13 kg trop lourd",
+   "mal au dos bouteille de gaz",
+   "bouteille transparente",
+   "bouteille calypso",
+   "viseo",
+   "petite bouteille cube",
+   "elfi",
+   "twiny",
+   "gagner du poids gaz",
+   "bouteille aluminium 11 kg",
+   "quelle bouteille rentre dans mon coffre"
+  ],
+  "reponse": "Oui : une bouteille en matière composite de 10 kg pèse environ 15 kg pleine, contre 25 kg pour une 13 kg en acier. Les petites bouteilles de 5 ou 6 kg pèsent environ 13 kg.",
+  "verifier": [
+   {
+    "quoi": "Le coffre",
+    "comment": "Mesurez hauteur, largeur et porte.",
+    "si": "Un « cube » de 5 à 6 kg fait environ 31 cm de côté. Une composite est large : essayez avant de payer."
+   },
+   {
+    "quoi": "Le gaz disponible",
+    "comment": "Demandez : butane ou propane ?",
+    "si": "La composite n’existe souvent qu’en butane : mauvais choix pour l’hiver."
+   },
+   {
+    "quoi": "Votre froid",
+    "comment": "Chauffez-vous quand il gèle ?",
+    "si": "Oui : restez à l’acier. La matière composite laisse moins bien entrer la chaleur et donne moins de gaz par grand froid."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Petite bouteille de 5 à 6 kg",
+    "pour": "Fourgon, dos fragile",
+    "plus": "Légère, se range partout",
+    "moins": "Plus chère au kilo",
+    "budget": "24 à 26 € la recharge",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Bouteille composite de 10 kg",
+    "pour": "Trois saisons",
+    "plus": "On voit le niveau, ne rouille pas",
+    "moins": "Souvent en butane seulement",
+    "budget": "35 à 37 € la recharge",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Bouteille en aluminium de 11 kg",
+    "pour": "Voyages en Allemagne et au Nord",
+    "plus": "Environ 6 kg de moins que l’acier",
+    "moins": "Pas d’échange en France",
+    "budget": "environ 369 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Réservoir GPL fixe",
+    "pour": "Ne plus jamais porter",
+    "plus": "Plein à la pompe",
+    "moins": "Prix",
+    "budget": "dès 679 € avant pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "13 kg acier : environ 25 kg pleine",
+   "10 kg composite : environ 15 kg pleine",
+   "5 kg : 12,8 kg pleine"
+  ],
+  "attention": "",
+  "astuce": "Faites poser par le magasin une petite tablette coulissante dans le coffre : la bouteille sort sans se pencher.",
+  "voir": [
+   "p_gaz",
+   "gaz-prix",
+   "gaz-gpl-choisir",
+   "gaz-coffre-regles"
+  ],
+  "sources": [
+   {
+    "url": "https://vancore.fr/blog/conseils/quel-gaz-utiliser-en-van-amenage",
+    "titre": "VanCore : quel gaz utiliser",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/28572-la-bouteille-elfi-5-kg-dantargaz-fait-peau-neuve/",
+    "titre": "Camping-car.com : petite bouteille de 5 kg",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.castorama.fr/bouteille-de-gaz-twiny-butane-6kg-primagaz/3760073960317_CAFR.prd",
+    "titre": "Fiche d’une bouteille de butane de 6 kg",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/bouteilles-de-propane-legeres-alugas-11-kg/328953",
+    "titre": "Forum Routard : bouteilles de propane légères",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/wohnmobil-gasflaschen-ratgeber/",
+    "titre": "promobil : guide des bouteilles de gaz",
+    "langue": "de"
+   },
+   {
+    "url": "https://engineeringtoolbox.com/propane-butane-mix-d_1043.html",
+    "titre": "Engineering ToolBox : pression du propane, du butane et des mélanges",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "gaz-economiser",
+  "theme": "gaz",
+  "type": "savoir-faire",
+  "titre": "Comment consommer moins de gaz ?",
+  "mots": [
+   "économiser le gaz",
+   "consommer moins de gaz",
+   "gaz trop cher",
+   "faire durer la bouteille",
+   "moins de chauffage",
+   "autonomie gaz",
+   "ma bouteille part vite",
+   "astuces gaz",
+   "baisser consommation gaz",
+   "tenir plus longtemps"
+  ],
+  "reponse": "Le chauffage prend plus des trois quarts du gaz l’hiver : c’est là qu’on gagne. L’été, c’est le frigo. La cuisine compte peu.",
+  "verifier": [
+   {
+    "quoi": "Où part votre gaz",
+    "comment": "Hiver : notez la température de consigne et l’état des volets. Été : regardez si le frigo est au gaz.",
+    "si": "Un petit changement sur ce poste vaut mieux que dix gestes en cuisine."
+   }
+  ],
+  "etapes": [
+   "Baissez de 2 °C la nuit et ajoutez une couette.",
+   "Posez les volets isolants dès le coucher du soleil, sans oublier la cabine.",
+   "Aérez 5 minutes en grand, 2 à 4 fois par jour, plutôt qu’une fenêtre entrouverte tout le jour.",
+   "Couvrez les casseroles, prenez l’autocuiseur.",
+   "Au camping, passez frigo et chauffe-eau sur la prise.",
+   "Frigo : à l’ombre, à plat, porte ouverte le moins possible."
+  ],
+  "solutions": [
+   {
+    "nom": "Volets isolants pour la cabine et les fenêtres",
+    "pour": "L’hiver et l’été",
+    "plus": "Moins de froid, moins de buée",
+    "moins": "À ranger",
+    "budget": "selon le véhicule",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Autocuiseur",
+    "pour": "Plats longs",
+    "plus": "Moins de gaz et de vapeur",
+    "moins": "Un peu lourd",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Frigo à compresseur et panneau solaire",
+    "pour": "L’été sans branchement",
+    "plus": "Plus de gaz pour le frigo",
+    "moins": "Batterie à prévoir",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Chauffage au gazole",
+    "pour": "Hivers longs",
+    "plus": "Garde le gaz pour la cuisine",
+    "moins": "0,1 à 0,5 litre par heure, travaux",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Chauffage : 150 à 500 g par heure",
+   "Frigo : 270 à 520 g par jour",
+   "Un repas : environ 50 à 150 g"
+  ],
+  "attention": "Ne bouchez jamais une grille d’aération pour garder la chaleur : c’est elle qui évite l’intoxication.",
+  "astuce": "",
+  "voir": [
+   "p_gaz",
+   "p_froid",
+   "gaz-duree-bouteille",
+   "cuisine-autocuiseur",
+   "cuisine-aerer"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/gasverbrauch-im-reisemobil/",
+    "titre": "promobil : la consommation de gaz en camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://camperstyle.de/11-kg-gasflasche-im-wohnmobil-wie-lange-reicht-sie-wirklich-mit-kostenlosem-verbrauchsrechner-423990/",
+    "titre": "CamperStyle : combien de temps dure une bouteille de 11 kg",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/chauffer-son-camping-car.php",
+    "titre": "TCS : chauffer son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/gas-oder-strom-im-wohnmobil-was-spart-mehr-geld-und-schont-die-umwelt/",
+    "titre": "promobil : gaz ou électricité en camping-car",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-odeur",
+  "theme": "gaz",
+  "type": "savoir-faire",
+  "titre": "Ça sent le gaz : quels sont les bons gestes, dans l’ordre ?",
+  "mots": [
+   "odeur de gaz",
+   "ça sent le gaz",
+   "ça pue le gaz",
+   "fuite de gaz",
+   "fuite gaz camping car",
+   "coffre gaz odeur",
+   "odeur œuf pourri",
+   "ça sent quand j’ouvre la soute",
+   "alarme gaz sonne",
+   "que faire fuite gaz",
+   "gaz qui fuit",
+   "peur d’explosion"
+  ],
+  "reponse": "Pas de flamme, pas d’interrupteur, tout le monde dehors, bouteille fermée, porte ouverte. Ensuite seulement on cherche, et jamais avec un briquet.",
+  "verifier": [
+   {
+    "quoi": "L’odeur juste après un changement de bouteille",
+    "comment": "Un petit souffle au dévissage est normal.",
+    "si": "Elle part en une minute : pas de fuite."
+   },
+   {
+    "quoi": "L’odeur en fin de bouteille",
+    "comment": "Le produit qui donne l’odeur se concentre au fond.",
+    "si": "Changez la bouteille et contrôlez les raccords."
+   },
+   {
+    "quoi": "La fuite",
+    "comment": "Aérosol détecteur sur chaque raccord du coffre, bouteille ouverte.",
+    "si": "Bulles : fuite. Pas de bulle au coffre mais odeur dedans : atelier sans rouvrir le gaz."
+   }
+  ],
+  "etapes": [
+   "Éteignez les flammes sans toucher aux interrupteurs, au téléphone ni au contact.",
+   "Faites sortir tout le monde, laissez la porte et les fenêtres ouvertes.",
+   "Fermez le robinet de la bouteille, dans le coffre.",
+   "Attendez que l’odeur ait disparu. Le gaz est plus lourd que l’air : aérez en bas, au sol.",
+   "Odeur forte ou qui reste : éloignez-vous et appelez le 18 ou le 112.",
+   "Odeur partie : remplacez ou resserrez le raccord de la bouteille, ouvrez, contrôlez à l’aérosol détecteur de fuites.",
+   "Des bulles, ou l’odeur revient : bouteille fermée jusqu’à l’atelier."
+  ],
+  "solutions": [
+   {
+    "nom": "Aérosol détecteur de fuites",
+    "pour": "À bord en permanence",
+    "plus": "Trouve la fuite sans danger",
+    "moins": "",
+    "budget": "quelques euros",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Détecteur de gaz fixé en bas de la cellule",
+    "pour": "Dormir tranquille",
+    "plus": "Sonne avant que vous ne sentiez",
+    "moins": "Se remplace à la date du fabricant",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Recherche de fuite et réparation",
+    "pour": "Bulles ou odeur qui revient",
+    "plus": "La seule réparation permise",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne cherchez jamais une fuite avec une flamme. Ne réparez pas un tuyau de gaz : il se remplace.",
+  "astuce": "",
+  "voir": [
+   "gasodor",
+   "gasalarm",
+   "p_detecteur",
+   "gaz-changer-bouteille",
+   "gaz-controle"
+  ],
+  "sources": [
+   {
+    "url": "https://services.totalenergies.fr/particuliers/conseils/energies-habitat/gaz/comment-reagir-fuite-de-gaz",
+    "titre": "TotalEnergies : comment réagir à une fuite de gaz",
+    "langue": "fr"
+   },
+   {
+    "url": "https://helpcenter.hymer.com/hc/fr-be/article_attachments/26537866619549",
+    "titre": "Mode d’emploi d’un camping-car Hymer (2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/f-19738-notice_technique.pdf",
+    "titre": "Notice du détendeur à capteur de choc MonoControl CS (Truma)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://vancore.fr/blog/conseils/quel-gaz-utiliser-en-van-amenage",
+    "titre": "VanCore : quel gaz utiliser",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-controle",
+  "theme": "gaz",
+  "type": "admin",
+  "titre": "Mon installation de gaz doit-elle être contrôlée, et par qui ?",
+  "mots": [
+   "contrôle gaz",
+   "contrôle gaz obligatoire",
+   "certificat gaz",
+   "contrôle étanchéité gaz",
+   "qualigaz",
+   "vérifier installation gaz",
+   "vieux camping car gaz",
+   "test de pression gaz",
+   "tous les combien contrôler le gaz",
+   "révision gaz",
+   "faire contrôler le gaz",
+   "attestation gaz",
+   "refaire installation gaz"
+  ],
+  "reponse": "En France, nous n’avons trouvé aucune obligation de contrôle régulier pour un particulier. Mais les fabricants conseillent un contrôle tous les deux ans, et il est indispensable après une modification, un choc ou l’achat d’un vieux véhicule.",
+  "verifier": [
+   {
+    "quoi": "Les dates",
+    "comment": "Tuyau et détendeur, dans le coffre.",
+    "si": "Périmés : à remplacer avant tout."
+   },
+   {
+    "quoi": "La flamme",
+    "comment": "Regardez la plaque allumée.",
+    "si": "Bleue et stable : bien. Jaune, molle ou qui noircit : atelier."
+   },
+   {
+    "quoi": "L’étanchéité en 2 minutes",
+    "comment": "Bouteille ouverte, appareils fermés, aérosol sur les raccords visibles.",
+    "si": "Pas de bulle : rassurant, mais cela ne remplace pas l’essai de pression de l’atelier."
+   },
+   {
+    "quoi": "Les papiers",
+    "comment": "Cherchez le certificat du constructeur ou de l’installateur.",
+    "si": "Absent sur un fourgon aménagé : demandez-le au vendeur avant d’acheter."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Contrôle d’étanchéité et réglage par l’atelier",
+    "pour": "Tous les 2 ans, ou à l’achat",
+    "plus": "Trouve les petites fuites et les mauvais réglages",
+    "moins": "Payant",
+    "budget": "à demander sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Contrôle par un organisme agréé",
+    "pour": "Aménagement fait par un particulier",
+    "plus": "Donne le document demandé",
+    "moins": "Rendez-vous à prendre tôt",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Allemagne : tous les 2 ans, obligatoire",
+   "Suisse : tous les 3 ans",
+   "Appareils : entretien tous les ans selon les fabricants"
+  ],
+  "attention": "",
+  "astuce": "Après un hiver au garage (environ 10 mois sans servir), faites vérifier le gaz avant le grand départ.",
+  "voir": [
+   "attestation-gaz",
+   "ct-gaz-cellule",
+   "verifier-occasion",
+   "gaz-g607",
+   "gaz-dates-tuyau-detendeur",
+   "p_flammejaune"
+  ],
+  "sources": [
+   {
+    "url": "https://aida.ineris.fr/reglementation/arrete-070602-relatif-a-prevention-risques-dincendie-dexplosion-dasphyxie-vehicules",
+    "titre": "Arrêté du 7 juin 2002 : gaz dans les véhicules aménagés (INERIS)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/controle-des-installations-de-gaz-reglementation-pour-les-campeurs-en-suisse.php",
+    "titre": "TCS : contrôle des installations de gaz en Suisse",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.adac.de/news/gaspruefung-camper-wohnwagen/",
+    "titre": "ADAC : le contrôle gaz obligatoire en Allemagne",
+    "langue": "de"
+   },
+   {
+    "url": "https://helpcenter.hymer.com/hc/fr-be/article_attachments/26537866619549",
+    "titre": "Mode d’emploi d’un camping-car Hymer (2024)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "gaz-g607",
+  "theme": "gaz",
+  "type": "admin",
+  "titre": "J’achète un camping-car allemand : c’est quoi, le contrôle gaz G607 ?",
+  "mots": [
+   "G607",
+   "Gasprüfung",
+   "carnet jaune gaz",
+   "plaquette gaz allemagne",
+   "contrôle gaz allemand",
+   "camping car allemand gaz",
+   "vignette gaz",
+   "gasprüfung wohnmobil",
+   "tüv gaz",
+   "contrôle gaz Allemagne obligatoire"
+  ],
+  "reponse": "C’est le contrôle du gaz allemand, à refaire tous les deux ans, noté dans un carnet jaune et par une pastille à l’arrière. Il est redevenu obligatoire le 19 juin 2025 pour les véhicules immatriculés là-bas. En France, il n’est pas demandé, mais c’est une très bonne preuve d’entretien.",
+  "verifier": [
+   {
+    "quoi": "Le carnet jaune",
+    "comment": "Demandez-le au vendeur et lisez la dernière date.",
+    "si": "Moins de 2 ans : bon signe. Absent ou ancien : demandez un contrôle avant la vente."
+   },
+   {
+    "quoi": "Les pièces de plus de 10 ans",
+    "comment": "Lisez l’année du détendeur et des tuyaux.",
+    "si": "Plus de 10 ans : ils doivent être changés, à déduire du prix."
+   }
+  ],
+  "etapes": [
+   "Demandez au vendeur de faire le contrôle avant de vous remettre les clés.",
+   "Il faut une bouteille pleine branchée et une batterie chargée.",
+   "Rapportez le carnet en France : il aide pour l’assurance et la revente."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Prix : 40 à 80 €, 20 à 45 minutes",
+   "Amende en Allemagne : 15 à 60 € selon le retard"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "acheter-etranger",
+   "verifier-occasion",
+   "gaz-controle",
+   "gaz-dates-tuyau-detendeur"
+  ],
+  "sources": [
+   {
+    "url": "https://www.adac.de/news/gaspruefung-camper-wohnwagen/",
+    "titre": "ADAC : le contrôle gaz obligatoire en Allemagne",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.gok-blog.de/gaspruefung-wohnmobil-fristen-pruefung-austausch/",
+    "titre": "GOK (fabricant de détendeurs) : contrôle gaz, délais et pièces à changer",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-tout-electrique",
+  "theme": "gaz",
+  "type": "projet",
+  "titre": "Peut-on supprimer le gaz et tout faire à l’électricité ?",
+  "mots": [
+   "camping car sans gaz",
+   "tout électrique",
+   "vivre sans gaz",
+   "supprimer le gaz",
+   "van sans gaz",
+   "cuisiner sans gaz",
+   "full électrique",
+   "stop au gaz",
+   "sin gas",
+   "camper senza gas",
+   "plus de bouteille de gaz",
+   "chauffage sans gaz"
+  ],
+  "reponse": "Oui, avec un chauffage au gazole, un frigo à compresseur, une plaque à induction et une grosse batterie au lithium. Ce qui bloque, c’est le chauffage et l’eau chaude : aucune batterie ne chauffe un camping-car tout un hiver.",
+  "verifier": [
+   {
+    "quoi": "Où vous dormez",
+    "comment": "Comptez vos nuits branchées et vos nuits libres.",
+    "si": "Surtout au camping : une plaque portable et un petit radiateur suffisent, gardez le gaz en secours. Surtout libre : il faut toute l’installation."
+   },
+   {
+    "quoi": "Votre consommation de cuisson",
+    "comment": "Une cuisson : 375 à 625 Wh, soit 33 à 55 Ah en 12 V.",
+    "si": "Trois cuissons par jour demandent à elles seules plus de 100 Ah."
+   },
+   {
+    "quoi": "Votre soleil",
+    "comment": "L’hiver, un panneau donne très peu.",
+    "si": "Sans route ni borne, la batterie ne suivra pas."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Garder une petite bouteille pour la cuisine et passer le reste au 12 V et au gazole",
+    "pour": "Le meilleur compromis",
+    "plus": "Une bouteille dure des mois",
+    "moins": "Il reste du gaz à bord",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Plaque à induction portable au camping",
+    "pour": "Essayer sans travaux",
+    "plus": "Petit prix",
+    "moins": "Seulement branché",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Installation complète : lithium, booster, gros convertisseur, induction, frigo à compresseur, chauffage au gazole",
+    "pour": "Fourgon neuf ou grosse rénovation",
+    "plus": "Plus de contrôle gaz, plus de bouteille",
+    "moins": "Plusieurs milliers d’euros, du poids",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Plaque à 2 300 W : environ 200 ampères demandés à la batterie",
+   "Chauffage au gazole : 0,1 à 0,5 litre par heure"
+  ],
+  "attention": "Une batterie au lithium se pose avec un booster et des chargeurs prévus pour elle, par un atelier.",
+  "astuce": "",
+  "voir": [
+   "p_induction",
+   "h_lith",
+   "h_solaire",
+   "p_convertisseur",
+   "cuisine-induction",
+   "frigo-remplacer"
+  ],
+  "sources": [
+   {
+    "url": "https://www.h2r-equipements.com/1898-plaque-de-cuisson-induction-camping-car-van",
+    "titre": "Plaques à induction pour camping-car (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/gas-oder-strom-im-wohnmobil-was-spart-mehr-geld-und-schont-die-umwelt/",
+    "titre": "promobil : gaz ou électricité en camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/comment-etre-en-autonomie-complete-sans-gaz-en-camping-car/226830",
+    "titre": "Forum Routard : autonomie complète sans gaz",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/camping-autonome.php",
+    "titre": "TCS : camping autonome",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
  }
 ]

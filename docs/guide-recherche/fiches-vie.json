@@ -1030,7 +1030,8 @@
   "attention": "Videz l’eau de lavage dans le réservoir d’eaux grises, jamais au sol.",
   "astuce": "",
   "voir": [
-   "secher-linge",
+   "linge-mouille",
+   "eau-machine-a-laver",
    "p_eau",
    "eau-combien-par-jour",
    "p_stockage"
@@ -1050,7 +1051,7 @@
   "confiance": "élevée"
  },
  {
-  "id": "secher-linge",
+  "id": "linge-mouille",
   "theme": "vie",
   "type": "savoir-faire",
   "titre": "Où faire sécher le linge et les affaires mouillées ?",
@@ -1127,6 +1128,7 @@
   "astuce": "",
   "voir": [
    "laver-linge",
+   "secher-linge",
    "p_buee",
    "p_humide",
    "p_tapis"
@@ -3408,5 +3410,1769 @@
    }
   ],
   "confiance": "faible"
+ },
+ {
+  "id": "dechets-tri",
+  "theme": "vie",
+  "type": "savoir-faire",
+  "titre": "Où jeter mes poubelles et comment trier en voyage ?",
+  "mots": [
+   "poubelle camping-car",
+   "pas de poubelle sur l’aire",
+   "tri en voyage",
+   "déchets van",
+   "ordures ménagères aire",
+   "où jeter les ordures",
+   "verre et plastique",
+   "amende poubelle",
+   "sac poubelle qui pue",
+   "poubelle pleine",
+   "déchetterie en voyage"
+  ],
+  "reponse": "Jetez dans un point de collecte ouvert à tous, jamais dans la nature ni au pied d’un conteneur plein. Sans poubelle sur l’aire, gardez vos sacs jusqu’à la prochaine commune : l’amende commence à 135 € pour un abandon.",
+  "verifier": [
+   {
+    "quoi": "Le panneau de la commune",
+    "comment": "Regardez les horaires, les couleurs et si un badge est demandé.",
+    "si": "Badge exigé : ce conteneur est réservé aux habitants, cherchez-en un autre."
+   },
+   {
+    "quoi": "L’aire",
+    "comment": "Y a-t-il encore des poubelles ?",
+    "si": "Certaines communes les ont retirées ou font payer l’ouverture (exemple : 5,88 € à Périgueux)."
+   }
+  ],
+  "etapes": [
+   "Enlevez les emballages au magasin.",
+   "À bord : un sac pour le tri, un pour le reste, un pour le verre.",
+   "Videz souvent, avant que cela sente.",
+   "Piles, ampoules, huile, gaz : en magasin ou en déchetterie, jamais à la poubelle."
+  ],
+  "solutions": [
+   {
+    "nom": "Poubelle de porte fermée ou petit bac avec couvercle",
+    "pour": "Tous",
+    "plus": "Pas d’odeur, ne se renverse pas",
+    "moins": "Petit volume",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Sac étanche accroché à l’extérieur, rangé en roulant",
+    "pour": "Longs séjours sans collecte",
+    "plus": "Libère la cellule",
+    "moins": "À rentrer avant de rouler, et jamais dehors sur une place publique",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Recharges et grands formats",
+    "pour": "Familles",
+    "plus": "Beaucoup moins de déchets",
+    "moins": "Place de rangement",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Mauvais tri, mauvais bac ou mauvais horaire : 68 €, 45 € si vous payez vite, 180 € si vous tardez.",
+   "Abandon de déchets : 135 €, jusqu’à 750 € devant le juge."
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "savoir-vivre",
+   "ecologie",
+   "borne-services"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36492/1?idFicheParent=F31963",
+    "titre": "Amende pour abandon de déchets",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18955",
+    "titre": "Déchets : amendes plus élevées depuis le 5 juin 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/tourisme/actus-des-aires/30791-a-perigueux-les-utilisateurs-de-camping-cars-sont-obliges-de-payer-pour-jeter-leurs-dechets/",
+    "titre": "Périgueux : payer pour jeter ses déchets",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "ecologie",
+  "theme": "vie",
+  "type": "savoir-faire",
+  "titre": "Voyager en camping-car en polluant moins",
+  "mots": [
+   "écologie camping-car",
+   "voyage écologique",
+   "polluer moins",
+   "empreinte carbone camping-car",
+   "produits non polluants",
+   "camping-car vert",
+   "respecter la nature",
+   "est-ce écologique le camping-car"
+  ],
+  "reponse": "Ce qui compte le plus, dans l’ordre : rouler moins et moins vite, ne rien vider dans la nature, puis produire un peu d’électricité au soleil. Les petits gadgets « verts » viennent loin derrière.",
+  "verifier": [],
+  "etapes": [
+   "Restez plus longtemps à chaque étape.",
+   "Roulez autour de 80 à 100 km/h quand la route le permet.",
+   "Videz eaux grises et cassette seulement sur une borne.",
+   "Choisissez des produits de toilettes et de vaisselle prévus pour camping-car, compatibles avec les stations d’épuration.",
+   "Achetez près de l’endroit où vous dormez.",
+   "Restez sur les chemins et les places prévues."
+  ],
+  "solutions": [
+   {
+    "nom": "Panneau solaire",
+    "pour": "Séjours sans branchement",
+    "plus": "Silencieux, plus besoin de moteur ou de borne",
+    "moins": "Peu efficace l’hiver",
+    "budget": "voir « Solaire »",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Vélo ou bus pour visiter",
+    "pour": "Villes, sites",
+    "plus": "Moins de petits trajets",
+    "moins": "Vol, poids",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Vider ses eaux dans un fossé ou un caniveau est interdit, même « juste la vaisselle ».",
+  "astuce": "",
+  "voir": [
+   "dechets-tri",
+   "eau-savon-nature",
+   "eau-grises-loi",
+   "carburant-moins",
+   "h_solaire"
+  ],
+  "sources": [
+   {
+    "url": "https://www.automobile-club.org/assets/doc/Fiches_FFCC.pdf",
+    "titre": "Conseils de bonne conduite FFCC / Automobile Club",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/28686-10-conseils-pour-consommer-moins-de-carburant/",
+    "titre": "10 conseils pour consommer moins de carburant",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/25701-les-regles-dor-du-civisme-en-camping-car/",
+    "titre": "Les règles d’or du civisme en camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "faire-courses",
+  "theme": "vie",
+  "type": "savoir-faire",
+  "titre": "Où faire les courses et comment stocker à bord ?",
+  "mots": [
+   "courses camping-car",
+   "supermarché parking hauteur",
+   "stocker la nourriture",
+   "petit frigo courses",
+   "manger local",
+   "marché en voyage",
+   "provision pour le voyage",
+   "garde-manger camping-car",
+   "repas en voyage"
+  ],
+  "reponse": "Faites de petites courses tous les deux ou trois jours, en milieu de journée, dans un magasin avec un grand parking sans barre de hauteur. Un frigo trop plein refroidit mal et tout le reste pèse.",
+  "verifier": [
+   {
+    "quoi": "La barre de hauteur",
+    "comment": "Regardez l’entrée avant de vous engager ; le parking des livraisons ou de la station est souvent libre.",
+    "si": "Si vous êtes engagé : reculez avec quelqu’un dehors, n’avancez pas."
+   },
+   {
+    "quoi": "Le froid",
+    "comment": "Mettez un thermomètre dans le frigo.",
+    "si": "Au-dessus de 5 °C : moins de choses dedans, et voyez la fiche du frigo."
+   }
+  ],
+  "etapes": [
+   "Écrivez trois repas simples d’avance.",
+   "Prenez des emballages mous et légers plutôt que du verre.",
+   "Rangez le lourd en bas, calé.",
+   "Gardez deux repas de secours qui ne demandent ni frigo ni cuisson.",
+   "Achetez une chose chez un commerçant du village où vous dormez."
+  ],
+  "solutions": [
+   {
+    "nom": "Boîtes rectangulaires empilables",
+    "pour": "Tous",
+    "plus": "Rien ne roule, moins de déchets",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Glacière en appoint",
+    "pour": "Été, famille",
+    "plus": "Soulage le frigo",
+    "moins": "Consomme : choisissez une glacière à compresseur",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Retrait de courses commandées",
+    "pour": "Grande ville, enfants",
+    "plus": "Pas de panier inutile",
+    "moins": "Hauteur du quai de retrait à vérifier",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "p_frigochaud",
+   "p_glaciere",
+   "barre-hauteur",
+   "supermarche-dormir",
+   "depenser-moins"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/27906-cuisiner-de-bons-plats-dans-son-camping-car/",
+    "titre": "Cuisiner de bons plats dans son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/25701-les-regles-dor-du-civisme-en-camping-car/",
+    "titre": "Les règles d’or du civisme en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.practicalmotorhome.com/advice/diamond-dave-on-motorhome-fridge-malfunctions",
+    "titre": "Frigo de camping-car pas assez froid",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "pluie-ennui",
+  "theme": "vie",
+  "type": "vie",
+  "titre": "Il pleut depuis des jours : que faire dans le camping-car ?",
+  "mots": [
+   "il pleut camping-car",
+   "s’ennuyer camping-car",
+   "occupation pluie",
+   "jeux en camping-car",
+   "journée de pluie enfants",
+   "enfermés à cause de la pluie",
+   "mauvais temps vacances",
+   "que faire quand il pleut",
+   "moral bas pluie",
+   "occuper les soirées"
+  ],
+  "reponse": "Regardez la météo à 100 km et bougez : c’est l’avantage du camping-car. Si vous restez, alternez une sortie courte, une activité à table et un vrai moment calme, et aérez, sinon tout devient humide.",
+  "verifier": [],
+  "etapes": [
+   "Garez-vous sur du dur, jamais dans l’herbe ni près d’une rivière.",
+   "Sortez une fois par jour quand même, avec de bons vêtements.",
+   "Prévoyez un lieu couvert par jour : musée, piscine, bains, cinéma, bibliothèque.",
+   "À bord : cuisine longue, jeux, lecture, tri des photos.",
+   "Aérez dix minutes après la douche et la cuisine."
+  ],
+  "solutions": [
+   {
+    "nom": "Boîte « jours de pluie » (cartes, jeu de société compact, livres, film téléchargé)",
+    "pour": "Tous",
+    "plus": "Prête d’avance",
+    "moins": "Un peu de place",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Auvent ou store avec parois",
+    "pour": "Camping plusieurs jours",
+    "plus": "Une pièce de plus, les chaussures dehors",
+    "moins": "À replier dès que le vent se lève",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Tapis d’entrée absorbant et bac à chaussures",
+    "pour": "Chiens, enfants",
+    "plus": "Sol propre",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Alerte pluie ou orage : quittez les bords de rivière et les fonds de vallée sans attendre.",
+  "astuce": "",
+  "voir": [
+   "linge-mouille",
+   "p_buee",
+   "p_humide",
+   "enlise",
+   "occuper-enfants",
+   "p_auvent"
+  ],
+  "sources": [
+   {
+    "url": "https://www.bymycar.fr/webzine/que-faire-en-van-quand-il-pleut/",
+    "titre": "Que faire en van quand il pleut ?",
+    "langue": "fr"
+   },
+   {
+    "url": "https://ulys.com/blog/jeux-faire-en-voiture-18-idees-pour-occuper-tous-les-trajets/",
+    "titre": "18 jeux pour les trajets",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "clubs-rencontres",
+  "theme": "vie",
+  "type": "vie",
+  "titre": "Rejoindre un club ou rencontrer d’autres camping-caristes",
+  "mots": [
+   "club camping-car",
+   "association camping-cariste",
+   "rencontrer des camping-caristes",
+   "sorties en groupe",
+   "rallye camping-car",
+   "voyage organisé camping-car",
+   "fédération camping-car",
+   "adhérer à un club",
+   "rassemblement camping-car"
+  ],
+  "reponse": "Un club vaut la cotisation si vous aimez partir en groupe ou si vous dormez souvent en camping (réductions). Participez à une sortie en invité avant d’adhérer : l’ambiance change beaucoup d’un club à l’autre.",
+  "verifier": [
+   {
+    "quoi": "Ce que vous cherchez",
+    "comment": "Sorties, réductions, conseils techniques, voyages lointains ?",
+    "si": "Pour les seules réductions, comptez vos nuits de camping de l’année passée."
+   },
+   {
+    "quoi": "Le club près de chez vous",
+    "comment": "Demandez le calendrier des sorties et l’âge moyen.",
+    "si": "Deux sorties par an ne remplacent pas un groupe actif."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Fédération nationale avec clubs locaux",
+    "pour": "Sorties près de chez soi",
+    "plus": "Entraide, assurance parfois proposée, téléconsultation",
+    "moins": "Cotisation",
+    "budget": "27 à 40 € par an",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Club d’une marque",
+    "pour": "Questions techniques sur son modèle",
+    "plus": "Conseils très précis",
+    "moins": "Réservé à la marque",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Voyage accompagné",
+    "pour": "Maroc, grand Nord, premiers longs voyages",
+    "plus": "Guide, assistance, compagnie",
+    "moins": "Prix, rythme imposé",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Exemples de cotisations 2026 : 38 € par famille et 27,20 € pour une personne seule dans une fédération ; 40 € la première année puis 35 € dans une autre (32 clubs) ; 38 € dans une troisième."
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "solitude-voyage",
+   "rouler-a-plusieurs",
+   "voyager-seul"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/30782-faut-il-adherer-a-une-federation-ou-a-un-club-de-camping-car/",
+    "titre": "Faut-il adhérer à une fédération ou à un club ?",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/partir-a-plusieurs-camping-cars-en-france/250790",
+    "titre": "Forum : partir à plusieurs camping-cars",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "rouler-a-plusieurs",
+  "theme": "vie",
+  "type": "savoir-faire",
+  "titre": "Partir à deux camping-cars ou plus : comment s’organiser ?",
+  "mots": [
+   "convoi camping-car",
+   "rouler à deux véhicules",
+   "partir à plusieurs camping-cars",
+   "se suivre en camping-car",
+   "talkie walkie voyage",
+   "perdre l’autre véhicule",
+   "voyager entre amis chacun son camping-car"
+  ],
+  "reponse": "Ne vous suivez pas : donnez-vous un point de rendez-vous et roulez chacun à votre rythme. C’est plus sûr, moins fatigant, et cela évite de bloquer la route et les petites aires.",
+  "verifier": [
+   {
+    "quoi": "L’aire du soir",
+    "comment": "Comptez les places avant d’arriver à plusieurs.",
+    "si": "Petite aire communale : partagez-vous sur deux lieux."
+   }
+  ],
+  "etapes": [
+   "Chaque matin : une étape, une heure, une place de secours.",
+   "Laissez assez d’espace pour qu’une voiture puisse se rabattre entre vous.",
+   "Celui qui connaît le moins la route part en premier.",
+   "Prévoyez une caisse commune ou notez les dépenses dès le début.",
+   "Parlez avant le départ : budget, réveil, chiens, enfants, visites.",
+   "Gardez une demi-journée séparée tous les deux jours."
+  ],
+  "solutions": [
+   {
+    "nom": "Téléphone mains libres du passager",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "Pas de réseau partout",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Talkies-walkies",
+    "pour": "Montagne, étranger, manœuvres",
+    "plus": "Marchent sans réseau",
+    "moins": "Portée réelle courte : faites un essai avant",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Partage de position entre téléphones",
+    "pour": "Se retrouver",
+    "plus": "Précis",
+    "moins": "Consomme un peu de données",
+    "budget": "0 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Au volant, ni téléphone en main ni talkie en main : c’est le passager qui parle.",
+  "astuce": "",
+  "voir": [
+   "amis-a-bord",
+   "telephone-volant",
+   "savoir-vivre",
+   "clubs-rencontres"
+  ],
+  "sources": [
+   {
+    "url": "https://www.automobile-club.org/assets/doc/MCF_FFCC_REGLES_SECURITE_2024_compressed.pdf",
+    "titre": "Règles de sécurité FFCC 2024",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/25701-les-regles-dor-du-civisme-en-camping-car/",
+    "titre": "Les règles d’or du civisme en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/partir-a-plusieurs-camping-cars-en-france/250790",
+    "titre": "Forum : partir à plusieurs camping-cars",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "peur-de-conduire",
+  "theme": "vie",
+  "type": "vie",
+  "titre": "J’ai peur de conduire le camping-car",
+  "mots": [
+   "peur de conduire camping-car",
+   "trop gros pour moi",
+   "stress au volant camping-car",
+   "ma femme n’ose pas conduire",
+   "conduire un grand véhicule",
+   "peur des ronds-points",
+   "peur de reculer",
+   "stage de conduite camping-car",
+   "peur de croiser un camion",
+   "pas à l’aise au volant"
+  ],
+  "reponse": "C’est très courant et cela passe en quelques heures bien choisies : d’abord un parking vide, puis une route calme, puis la ville. Si cela ne suffit pas, un stage avec un moniteur règle presque toujours le problème.",
+  "verifier": [
+   {
+    "quoi": "Ce qui fait peur",
+    "comment": "Largeur, longueur, descente, ville, marche arrière ?",
+    "si": "Travaillez une seule chose à la fois."
+   },
+   {
+    "quoi": "La largeur",
+    "comment": "Regardez loin devant et vérifiez la ligne dans le rétroviseur.",
+    "si": "La ligne reste visible : vous êtes à votre place."
+   }
+  ],
+  "etapes": [
+   "Réglez siège et rétroviseurs à l’arrêt, vingt minutes s’il le faut.",
+   "Sur un parking vide : posez deux repères au sol et apprenez où passent les roues arrière.",
+   "Essayez un freinage appuyé, pour sentir la distance.",
+   "Faites dix marches arrière avec quelqu’un dehors.",
+   "Dimanche matin : une route large, trente minutes, sans enfants.",
+   "Augmentez un peu à chaque sortie, et changez de conducteur toutes les deux heures."
+  ],
+  "solutions": [
+   {
+    "nom": "Séance avec un moniteur d’auto-école sur votre véhicule",
+    "pour": "Peur de la ville ou de la marche arrière",
+    "plus": "Rassure vite, à votre rythme",
+    "moins": "Toutes les auto-écoles ne l’acceptent pas",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Stage de conduite de camping-car (clubs, automobile clubs)",
+    "pour": "Débuter ou reprendre",
+    "plus": "Exercices sur piste et sur route",
+    "moins": "Peu de dates",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Caméra de recul et capteurs",
+    "pour": "Marche arrière",
+    "plus": "Voir derrière",
+    "moins": "Ne montre pas le haut",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Véhicule plus petit ou boîte automatique",
+    "pour": "Peur qui reste",
+    "plus": "Confort chaque jour",
+    "moins": "Prix",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Laissez passer ceux qui vous suivent dès qu’un endroit sûr le permet : la pression retombe tout de suite.",
+  "astuce": "",
+  "voir": [
+   "p_manoeuvre",
+   "p_camera",
+   "p_radar",
+   "x_descente",
+   "premier-week-end",
+   "senior-conduire"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/21712-stages-de-conduite-vl-et-pl-avec-la-ffcc/",
+    "titre": "Stages de conduite avec la FFCC",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/les-10-principales-erreurs-de-d-butants-chez-les-conducteurs-de-camping-car.php",
+    "titre": "Les 10 erreurs de débutants",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/debuter-en-camping-car-nos-10-conseils-pour-reussir-son-premier-voyage",
+    "titre": "Débuter en camping-car : 10 conseils",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "menage-bord",
+  "theme": "vie",
+  "type": "savoir-faire",
+  "titre": "Le ménage à bord : sable, poils, poussière partout",
+  "mots": [
+   "nettoyer intérieur camping-car",
+   "aspirateur camping-car",
+   "aspirateur 12v",
+   "sable partout",
+   "poils de chien",
+   "balai camping-car",
+   "désordre camping-car",
+   "trop de bazar",
+   "ménage petit espace",
+   "ranger tous les jours"
+  ],
+  "reponse": "Arrêtez la saleté à la porte : tapis dehors, chaussures dans un bac, chien essuyé. Ensuite cinq minutes par jour suffisent, avec un petit balai ou un aspirateur à main.",
+  "verifier": [],
+  "etapes": [
+   "Chaque matin : lit, vaisselle, sol, dans cet ordre.",
+   "Une chose sortie, une chose rangée.",
+   "Une fois par semaine : grille de ventilation, joints du frigo, douche.",
+   "Deux fois par an : videz un placard après l’autre et retirez ce qui n’a pas servi."
+  ],
+  "solutions": [
+   {
+    "nom": "Balai et pelle à manche court",
+    "pour": "Tous",
+    "plus": "Aucune énergie",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Aspirateur à main 12 V avec fil",
+    "pour": "Chien, enfants, plage",
+    "plus": "Rien à recharger",
+    "moins": "Longueur du fil, puissance limitée",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Aspirateur à batterie",
+    "pour": "Déjà la même batterie d’outils",
+    "plus": "Puissant",
+    "moins": "Recharge en 230 V : prévoyez-la au camping ou avec un convertisseur",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Tapis amovibles et housses lavables",
+    "pour": "Tissus clairs",
+    "plus": "Se lavent en machine",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Sur les vitres en plastique, seulement un produit prévu pour elles : les nettoyants à vitres ordinaires les abîment.",
+  "astuce": "",
+  "voir": [
+   "p_tapis",
+   "p_lavage",
+   "p_rangement",
+   "laver-linge",
+   "p_chien"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/vos-suggestions-daspirateur-a-main-pour-mon-camping-car/267808",
+    "titre": "Forum : quel aspirateur en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/amenagement-camping-car-pour-chien",
+    "titre": "Aménager le camping-car pour un chien",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "vivre-pendant-reparation",
+  "theme": "vie",
+  "type": "vie",
+  "titre": "Mon camping-car est au garage : où je dors ?",
+  "mots": [
+   "camping-car immobilisé",
+   "dormir pendant une réparation",
+   "réparation longue et j’habite dedans",
+   "plus de maison pendant la réparation",
+   "panne loin de chez moi",
+   "hébergement panne",
+   "hôtel assistance",
+   "attendre une pièce",
+   "panne et vivre dedans"
+  ],
+  "reponse": "Appelez d’abord votre assistance, avant le garage : beaucoup de contrats prennent en charge un hébergement ou le retour, mais seulement si l’accord est donné avant. Demandez ensuite à l’atelier si vous pouvez dormir dans le véhicule sur son parking.",
+  "verifier": [
+   {
+    "quoi": "Votre contrat",
+    "comment": "Cherchez « immobilisation », « hébergement », « nombre de nuits ».",
+    "si": "Rien n’est écrit : prévoyez une réserve d’argent."
+   },
+   {
+    "quoi": "Le véhicule roule-t-il encore ?",
+    "comment": "Demandez si l’on peut repartir et revenir quand la pièce est là.",
+    "si": "Souvent possible pour une panne de confort (frigo, chauffage)."
+   }
+  ],
+  "etapes": [
+   "Appelez l’assistance : numéro de dossier, ce qui est payé, combien de nuits.",
+   "Demandez au garage : délai par écrit, pièce disponible, réparation provisoire possible.",
+   "Demandez à dormir sur place, avec une prise si possible.",
+   "Si cela dure : camping avec mobil-home, location, proche.",
+   "Gardez toutes les factures.",
+   "Sortez médicaments, papiers, ordinateur et objets de valeur du véhicule."
+  ],
+  "solutions": [
+   {
+    "nom": "Dormir sur le parking de l’atelier",
+    "pour": "Réparation courte",
+    "plus": "Gratuit, chez soi",
+    "moins": "Accord nécessaire ; pas pendant des travaux sur le gaz ou l’électricité",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Mobil-home ou chambre en camping",
+    "pour": "Une à trois semaines",
+    "plus": "Moins cher que l’hôtel",
+    "moins": "Fermé l’hiver à certains endroits",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Réparer en plusieurs fois",
+    "pour": "Vie à l’année",
+    "plus": "On garde sa maison",
+    "moins": "Plus de rendez-vous",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Dans un contrat d’assistance lu en exemple, le véhicule n’est rapatrié de l’étranger que s’il est immobilisé plus de 5 jours, et l’assistance cesse après 90 jours de voyage d’affilée."
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "assistance",
+   "reparation-qui-traine",
+   "facture-atelier",
+   "assurance-annee"
+  ],
+  "sources": [
+   {
+    "url": "https://community.goodsam.com/discussions/fulltimerversforum-board/repairs---what-do-full-timers-do/2851774/replies/2851788",
+    "titre": "Forum : où vivre pendant une réparation",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.amv.fr/docs/Docs/DG_CAMPINGCARAssistance_EA.pdf",
+    "titre": "Exemple de contrat d’assistance camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/un-camping-car-pour-y-vivre-a-lannee-en-tant-quetudiant-salarie/218564",
+    "titre": "Forum : vivre en camping-car en étant étudiant salarié",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "grand-voyage-preparer",
+  "theme": "vie",
+  "type": "projet",
+  "titre": "Je prépare un grand voyage de plusieurs mois",
+  "mots": [
+   "préparer un long voyage",
+   "partir 6 mois en camping-car",
+   "tour d’Europe",
+   "année sabbatique camping-car",
+   "tour du monde camping-car",
+   "que préparer avant de partir longtemps",
+   "partir un an",
+   "grand départ"
+  ],
+  "reponse": "Commencez six mois avant par ce qui a des délais : santé et vaccins, papiers, animaux, école des enfants, contrat d’assistance. Le matériel vient après, et la liste de vêtements en dernier.",
+  "verifier": [
+   {
+    "quoi": "La durée de l’assistance",
+    "comment": "Cherchez « durée maximale du déplacement » dans le contrat.",
+    "si": "Souvent 90 jours d’affilée : demandez une extension."
+   },
+   {
+    "quoi": "Le poids",
+    "comment": "Pesez-vous chargé, pleins faits, tous à bord.",
+    "si": "Trop lourd : enlevez avant de partir, pas en route."
+   }
+  ],
+  "etapes": [
+   "6 mois avant : passeports, instruction en famille si besoin (demande du 1er mars au 31 mai), vaccins, vaccin et analyse contre la rage pour l’animal si vous sortez de l’Europe.",
+   "3 mois avant : révision complète, pneus, étanchéité, pièces d’usure.",
+   "2 mois avant : assurance et assistance pour tous les pays et toute la durée, permis international si demandé.",
+   "1 mois avant : ordonnances pour toute la durée, carte européenne d’assurance maladie, dentiste.",
+   "15 jours avant : week-end d’essai, tout chargé, puis pesée.",
+   "Avant de partir : copies des papiers en ligne et chez un proche, courrier, maison."
+  ],
+  "solutions": [
+   {
+    "nom": "Assurance voyage santé et rapatriement",
+    "pour": "Hors d’Europe",
+    "plus": "Couvre ce que la Sécurité sociale ne couvre pas",
+    "moins": "Lire les exclusions",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Pièces d’usure à bord (courroie, filtres, fusibles, ampoules, joints)",
+    "pour": "Pays lointains",
+    "plus": "Évite d’attendre une semaine",
+    "moins": "Poids ; demandez la liste à votre garage",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "assistance",
+   "assurance-hors-europe",
+   "traitement-long-voyage",
+   "vaccins-voyage",
+   "chien-papiers",
+   "ecole-a-bord",
+   "maison-vide"
+  ],
+  "sources": [
+   {
+    "url": "https://www.amv.fr/docs/Docs/DG_CAMPINGCARAssistance_EA.pdf",
+    "titre": "Exemple de contrat d’assistance camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F23429",
+    "titre": "Instruction en famille",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21374",
+    "titre": "Voyager à l’étranger avec son animal",
+    "langue": "fr"
+   },
+   {
+    "url": "https://europa.eu/youreurope/citizens/health/prescription-medicine-abroad/prescriptions/index_fr.htm",
+    "titre": "Faire valoir une ordonnance dans un autre pays de l’UE",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.narbonneaccessoires.fr/content_files/pdf/check-list/checklist_depart.pdf",
+    "titre": "Liste de contrôle avant le départ",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "meubles-souvenirs",
+  "theme": "vie",
+  "type": "projet",
+  "titre": "Que faire de mes meubles et de mes souvenirs avant de partir à l’année ?",
+  "mots": [
+   "garde-meuble camping-car",
+   "vider sa maison",
+   "se séparer de ses affaires",
+   "où stocker mes affaires",
+   "tout vendre avant de partir",
+   "trier ses souvenirs",
+   "garage pour stocker",
+   "box de stockage"
+  ],
+  "reponse": "Gardez seulement ce que vous ne pourriez pas racheter : papiers, photos, quelques objets. Pour le reste, faites le calcul : un box loué plusieurs années coûte souvent plus que les meubles qu’il contient.",
+  "verifier": [],
+  "etapes": [
+   "Faites quatre tas : à bord, à garder, à donner ou vendre, à jeter.",
+   "Numérisez papiers et photos, avec une copie chez un proche.",
+   "Ce que vous hésitez à garder : un carton daté, chez un proche, un an.",
+   "Commencez quatre mois avant : vendre prend du temps.",
+   "À bord, pesez ce que vous chargez."
+  ],
+  "solutions": [
+   {
+    "nom": "Pièce ou grenier chez un proche",
+    "pour": "Peu de volume",
+    "plus": "Gratuit",
+    "moins": "Accord clair sur la durée",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Box de stockage",
+    "pour": "Retour prévu dans l’année",
+    "plus": "Accès facile, sec",
+    "moins": "Le loyer s’accumule",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Louer son logement meublé",
+    "pour": "Propriétaires",
+    "plus": "Les meubles travaillent pour vous",
+    "moins": "Usure, état des lieux",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "Donnez les objets de famille de votre vivant et racontez leur histoire : c’est souvent plus facile que de les stocker.",
+  "voir": [
+   "se-lancer-annee",
+   "revenir-maison",
+   "peser-camping-car"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/tout-quitter-pour-vivre-en-camping-car",
+    "titre": "Vivre à l’année en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.rvtravel.com/full-time-rving-mistakes-change-1125/",
+    "titre": "Huit ans à temps plein : ce qu’ils changeraient",
+    "langue": "en"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "taille-pour-vivre",
+  "theme": "vie",
+  "type": "projet",
+  "titre": "Quel camping-car choisir pour y vivre toute l’année ?",
+  "mots": [
+   "camping-car pour vivre à l’année",
+   "quel van pour habiter",
+   "fourgon ou intégral pour vivre",
+   "double plancher",
+   "camping-car pour l’hiver",
+   "quelle taille pour vivre à deux",
+   "trop grand trop petit",
+   "van l’hiver"
+  ],
+  "reponse": "Choisissez le plus petit dans lequel vous supportez trois jours de pluie. L’erreur la plus citée par ceux qui vivent ainsi depuis longtemps est d’avoir pris trop grand : moins d’endroits où aller. Vérifiez ensuite l’hiver (réservoirs protégés du gel) et la charge utile.",
+  "verifier": [
+   {
+    "quoi": "La charge utile",
+    "comment": "Poids maximal autorisé moins poids à vide réel, pesé.",
+    "si": "À deux, à l’année : moins de 400 kg, c’est très juste."
+   },
+   {
+    "quoi": "L’hiver",
+    "comment": "Réservoirs et vannes sont-ils dans le volume chauffé ?",
+    "si": "Sous le plancher sans protection : ils gèlent."
+   },
+   {
+    "quoi": "Trois jours de pluie",
+    "comment": "Louez le même modèle et restez à l’intérieur.",
+    "si": "Où pose-t-on les manteaux, les chaussures, l’ordinateur ? La réponse décide."
+   },
+   {
+    "quoi": "Le permis",
+    "comment": "Au-dessus de 3,5 t, regardez votre permis.",
+    "si": "Permis B seul : restez à 3,5 t ou voyez la fiche permis."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Fourgon d’environ 6 m",
+    "pour": "Seul ou à deux, beaucoup de villes",
+    "plus": "Se gare presque partout",
+    "moins": "Petite douche, froid par les parois",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Profilé ou intégral de 6 à 7 m",
+    "pour": "À deux, hivers doux",
+    "plus": "Vrai lit, vraie douche",
+    "moins": "Barres de hauteur, places plus rares",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Intégral à double plancher",
+    "pour": "Vrais hivers",
+    "plus": "Réservoirs au chaud, grande soute",
+    "moins": "Lourd, cher, souvent plus de 3,5 t",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "choisir-type",
+   "charge-utile-achat",
+   "permis-b-35",
+   "lit-trop-court",
+   "louer-pour-essayer",
+   "hiver-a-bord"
+  ],
+  "sources": [
+   {
+    "url": "https://www.rvtravel.com/full-time-rving-mistakes-change-1125/",
+    "titre": "Huit ans à temps plein : ce qu’ils changeraient",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/quel-camping-car-acheter-pour-y-vivre-a-lannee/271396",
+    "titre": "Forum : quel camping-car pour y vivre à l’année",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/kaufberatung/diese-5-problemzonen-sollten-grosse-menschen-im-wohnmobil-kennen/",
+    "titre": "Grandes tailles : 5 points à vérifier",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "arreter-camping-car",
+  "theme": "famille",
+  "type": "vie",
+  "titre": "Faut-il arrêter le camping-car, le garder ou passer plus petit ?",
+  "mots": [
+   "arrêter le camping-car",
+   "trop vieux pour le camping-car",
+   "vendre son camping-car à la retraite",
+   "ça devient trop dur",
+   "je ne m’en sers plus",
+   "garder ou vendre",
+   "passer au fourgon",
+   "âge pour arrêter",
+   "dernière saison",
+   "arrêter le camping car",
+   "trop vieux pour conduire",
+   "revendre camping car",
+   "camping à l’année",
+   "fin du camping car"
+  ],
+  "reponse": "Comptez vos nuits de l’an passé et ce qui vous fatigue. Souvent, ce n’est pas le voyage qui est devenu trop dur mais une chose précise (marche haute, nuit, longueur, vidange) que l’on peut changer.",
+  "verifier": [
+   {
+    "quoi": "Le coût par nuit",
+    "comment": "Frais fixes de l’année ÷ nombre de nuits.",
+    "si": "Moins de quatre semaines par an : louer peut revenir moins cher."
+   },
+   {
+    "quoi": "Ce qui bloque",
+    "comment": "Conduite, montée, lit, vidange, moral ?",
+    "si": "Si une seule chose revient, cherchez à la régler avant de vendre."
+   },
+   {
+    "quoi": "La santé",
+    "comment": "Parlez de la conduite avec le médecin.",
+    "si": "Il peut dire oui, oui avec des limites, ou non."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Véhicule plus petit, boîte automatique",
+    "pour": "La taille fait peur",
+    "plus": "On garde la liberté",
+    "moins": "Moins de place",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Emplacement à l’année ou location sur place",
+    "pour": "La route fatigue",
+    "plus": "Plus de conduite, amis sur place",
+    "moins": "Toujours le même endroit",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Louer deux ou trois semaines par an",
+    "pour": "Peu de voyages",
+    "plus": "Plus de frais fixes",
+    "moins": "Moins spontané",
+    "budget": "en moyenne 110 € par jour",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Vendre au printemps, dossier d’entretien complet",
+    "pour": "La décision est prise",
+    "plus": "Meilleure période, acheteurs rassurés",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Frais fixes estimés par an, hors carburant, nuits et crédit : van 2 200 à 3 500 €, fourgon 3 500 à 5 500 €, profilé ou intégral 5 500 à 8 000 €."
+  ],
+  "attention": "",
+  "astuce": "Faites une dernière sortie choisie, avec vos proches, avant de rendre les clés.",
+  "voir": [
+   "vendre-camping-car",
+   "senior-conduire",
+   "senior-confort"
+  ],
+  "sources": [
+   {
+    "url": "https://motorhomefun.co.uk/forum/threads/time-to-sell-what-would-make-you-give-up-your-van.299024",
+    "titre": "Forum : quand arrêter le camping-car ?",
+    "langue": "en"
+   },
+   {
+    "url": "https://motorhomefun.co.uk/forum/threads/motorhoming-is-over-for-us.310926",
+    "titre": "Forum : le camping-car, c’est fini pour nous",
+    "langue": "en"
+   },
+   {
+    "url": "https://blog.ypocamp.fr/combien-coute-un-camping-car-a-lannee-calcul-complet-2026",
+    "titre": "Combien coûte un camping-car à l’année (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://generationvoyage.fr/louer-camping-car/",
+    "titre": "Louer un camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "hiver-a-bord",
+  "theme": "vie",
+  "type": "savoir-faire",
+  "titre": "Vivre dans le camping-car l’hiver : comment tenir ?",
+  "mots": [
+   "vivre en camping-car l’hiver",
+   "habiter dans son van en hiver",
+   "froid la nuit camping-car",
+   "chauffage toute la nuit",
+   "hiver vanlife",
+   "passer l’hiver dans le camping-car",
+   "combien de gaz par semaine",
+   "condensation hiver"
+  ],
+  "reponse": "Le plus simple est un emplacement avec électricité : le chauffage ventilé, la batterie et l’eau en dépendent. Sans branchement, le gaz et la batterie se vident en quelques jours. Aérez tous les jours, même quand il gèle.",
+  "verifier": [
+   {
+    "quoi": "Le gaz",
+    "comment": "Notez le jour où vous ouvrez chaque bouteille.",
+    "si": "En dessous de zéro, une bouteille peut durer moins d’une semaine : prenez du propane, le butane ne donne plus rien au froid."
+   },
+   {
+    "quoi": "La batterie au matin",
+    "comment": "Regardez la charge avant et après une nuit de chauffage.",
+    "si": "Elle ne remonte pas dans la journée : il faut une borne, les panneaux ne suffisent pas l’hiver."
+   },
+   {
+    "quoi": "L’eau",
+    "comment": "Le réservoir d’eaux grises est-il protégé ?",
+    "si": "Sinon, laissez la vanne ouverte seulement là où c’est permis, avec un récipient."
+   }
+  ],
+  "etapes": [
+   "Isolez la cabine : occultant isolant sur le pare-brise et les vitres, rideau derrière les sièges.",
+   "Laissez un chauffage doux jour et nuit plutôt que de grands coups.",
+   "Fermez les stores dès la nuit.",
+   "Aérez dix minutes matin et soir.",
+   "Gardez les bouches et cheminées dégagées de la neige.",
+   "Prenez les longues douches au camping ou à la piscine."
+  ],
+  "solutions": [
+   {
+    "nom": "Occultant isolant de cabine, extérieur de préférence",
+    "pour": "Tous",
+    "plus": "Le meilleur gain pour le prix",
+    "moins": "À ranger mouillé",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Camping ouvert l’hiver, au mois",
+    "pour": "Travail, longue saison",
+    "plus": "Électricité, sanitaires chauds",
+    "moins": "Prix de l’électricité souvent au compteur",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Isolation et protection des réservoirs",
+    "pour": "Plusieurs hivers",
+    "plus": "Plus d’eau gelée",
+    "moins": "Travaux",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Jamais de réchaud, de barbecue ni de plaque pour se chauffer. Un détecteur de monoxyde de carbone est indispensable.",
+  "astuce": "",
+  "voir": [
+   "p_froid",
+   "eau-empecher-gel",
+   "p_buee",
+   "intoxication-co",
+   "saisonnier",
+   "p_gaz",
+   "winter"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/un-camping-car-pour-y-vivre-a-lannee-en-tant-quetudiant-salarie/218564",
+    "titre": "Forum : vivre en camping-car en étant étudiant salarié",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.karavaanarit.fi/etuteltan-puheet/matkailuautot/matkailuauto-ty-k-yt-ss/",
+    "titre": "Forum : vivre et travailler l’hiver en camping-car",
+    "langue": "fi"
+   },
+   {
+    "url": "https://www.lefrugalisme.com/vivre-en-camping-car-a-l-annee/",
+    "titre": "Vivre en camping-car à l’année : budget 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.santepubliquefrance.fr/sites/default/files/rdd/document/cp_monoxyde_de_carbone_2025.pdf",
+    "titre": "Intoxications au monoxyde de carbone (Santé publique France)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "respect-habitants",
+  "theme": "vie",
+  "type": "savoir-faire",
+  "titre": "Comment être bien reçu par les habitants, en France et ailleurs ?",
+  "mots": [
+   "mal vu en camping-car",
+   "les habitants se plaignent",
+   "camping-cars envahissent",
+   "respect des locaux",
+   "hiverner au Maroc respect",
+   "image des camping-caristes",
+   "accueil des camping-cars",
+   "camping sauvage critiqué",
+   "rejet des camping-cars"
+  ],
+  "reponse": "Trois gestes changent l’accueil : ne pas s’installer à plusieurs au même endroit, dépenser un peu sur place, et partir sans laisser de trace. À l’étranger, demandez avant de vous poser sur un terrain, même s’il semble vide.",
+  "verifier": [
+   {
+    "quoi": "Un habitant vient vous parler",
+    "comment": "Écoutez, excusez-vous, proposez de bouger.",
+    "si": "C’est souvent la seule chose demandée."
+   }
+  ],
+  "etapes": [
+   "Dites bonjour et demandez si votre place gêne.",
+   "Restez une nuit, pas dix, hors des lieux prévus.",
+   "Ne bouchez pas une vue, un commerce ou une maison.",
+   "Achetez pain, essence ou repas dans le village.",
+   "Demandez avant de photographier quelqu’un.",
+   "Pas de cadeaux distribués aux enfants : voyez l’école ou une association."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Au Maroc, des habitants de Tafraout ont dénoncé le camping sauvage : déchets, terrains agricoles abîmés. La commune a ouvert une station de vidange au centre de la ville."
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "savoir-vivre",
+   "dechets-tri",
+   "stationner-ou-camper",
+   "terrain-prive"
+  ],
+  "sources": [
+   {
+    "url": "https://www.bladi.net/maroc-abus-touristes-caravanes-camping-cars-denonces,112786.html",
+    "titre": "Maroc : le camping sauvage dénoncé par des habitants",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/tourisme/balades-et-voyages/29386-temoignages-de-camping-caristes-tres-presents-au-maroc/",
+    "titre": "Témoignages de camping-caristes au Maroc",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/25701-les-regles-dor-du-civisme-en-camping-car/",
+    "titre": "Les règles d’or du civisme en camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "equipement-debutant",
+  "theme": "vie",
+  "type": "savoir-faire",
+  "titre": "Que faut-il acheter au début, et que peut-on attendre ?",
+  "mots": [
+   "équipement de base camping-car",
+   "premiers achats",
+   "accessoires indispensables",
+   "liste matériel débutant",
+   "que faut-il acheter en premier",
+   "kit de départ camping-car",
+   "accessoires inutiles",
+   "par quoi commencer"
+  ],
+  "reponse": "Achetez d’abord ce qui sert à chaque arrêt : cales, câble électrique, tuyau et raccords, produit de toilettes, gants. Attendez deux voyages pour tout le reste : panneau solaire, climatisation, télé, porte-vélos.",
+  "verifier": [
+   {
+    "quoi": "Avant chaque achat",
+    "comment": "Demandez-vous : combien de fois m’a-t-il manqué ? combien pèse-t-il ? où le ranger ?",
+    "si": "Une réponse manque : attendez."
+   }
+  ],
+  "etapes": [
+   "Jour 1 : câble avec les bonnes prises, cales de niveau, tuyau alimentaire et raccords, produit et papier pour les toilettes, gants, lampe.",
+   "Avant de rouler loin : triangle, gilets, ampoules et fusibles, trousse de secours, extincteur, détecteur de monoxyde et de gaz.",
+   "Après deux voyages : ce qui vous a vraiment manqué, noté chaque soir."
+  ],
+  "solutions": [
+   {
+    "nom": "Kit d’arrivée (cales, câble, tuyau, raccords)",
+    "pour": "Tous",
+    "plus": "Sert à chaque étape",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Détecteur de gaz et de monoxyde",
+    "pour": "Tous",
+    "plus": "Sauve des vies",
+    "moins": "À remplacer à la date écrite dessus",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Panneau solaire, deuxième batterie, climatisation",
+    "pour": "Après deux voyages",
+    "plus": "Bien choisis selon votre usage",
+    "moins": "Chers et lourds s’ils ne servent pas",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "premier-week-end",
+   "borne-services",
+   "p_niveau",
+   "p_detecteur",
+   "p_poids"
+  ],
+  "sources": [
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/conseils-bien-voyager/preparer-voyage-camping-car",
+    "titre": "Préparer son voyage en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.narbonneaccessoires.fr/content_files/pdf/check-list/checklist_depart.pdf",
+    "titre": "Liste de contrôle avant le départ",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/debuter-en-camping-car-nos-10-conseils-pour-reussir-son-premier-voyage",
+    "titre": "Débuter en camping-car : 10 conseils",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "regretter-achat",
+  "theme": "vie",
+  "type": "vie",
+  "titre": "Je regrette mon camping-car : je me suis trompé de modèle",
+  "mots": [
+   "regret achat camping-car",
+   "mauvais choix de camping-car",
+   "je me suis trompé",
+   "camping-car trop petit",
+   "camping-car trop grand",
+   "changer de camping-car",
+   "déçu de mon camping-car",
+   "pas adapté"
+  ],
+  "reponse": "Attendez au moins trois voyages avant de décider : beaucoup de gênes viennent de l’organisation et se règlent pour peu. Si la gêne tient à la taille, au lit ou au nombre de places, mieux vaut changer tôt que d’équiper un modèle qui ne va pas.",
+  "verifier": [
+   {
+    "quoi": "Notez les gênes",
+    "comment": "Une liste chaque soir, pendant trois voyages.",
+    "si": "Celle qui revient partout est la vraie."
+   },
+   {
+    "quoi": "Peut-on la corriger ?",
+    "comment": "Rangement, matelas, niveau, bruit, lumière : oui. Longueur, implantation, places, poids : non.",
+    "si": "Non : préparez une vente au printemps."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Corriger la gêne principale",
+    "pour": "Rangement, sommeil, bruit",
+    "plus": "Bien moins cher que changer",
+    "moins": "Ne dépensez pas avant d’avoir tranché",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Louer le modèle qui vous tente",
+    "pour": "Avant de racheter",
+    "plus": "Évite la deuxième erreur",
+    "moins": "Une semaine de location",
+    "budget": "en moyenne 110 € par jour",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Échanger ou revendre",
+    "pour": "La gêne vient du véhicule",
+    "plus": "Repart sur de bonnes bases",
+    "moins": "Perte de valeur, forte la première année",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "louer-pour-essayer",
+   "vendre-camping-car",
+   "taille-pour-vivre",
+   "charge-utile-achat",
+   "garantie-conformite"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/prix-de-la-location-dun-camping-car/",
+    "titre": "Prix de la location d’un camping-car (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.rvtravel.com/full-time-rving-mistakes-change-1125/",
+    "titre": "Huit ans à temps plein : ce qu’ils changeraient",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.promobil.de/kaufberatung/diese-5-problemzonen-sollten-grosse-menschen-im-wohnmobil-kennen/",
+    "titre": "Grandes tailles : 5 points à vérifier",
+    "langue": "de"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "loger-jeune",
+  "theme": "vie",
+  "type": "projet",
+  "titre": "Étudiant ou jeune salarié : vivre dans un fourgon pour éviter un loyer ?",
+  "mots": [
+   "étudiant en van",
+   "vivre en camion pour bosser",
+   "loger dans son fourgon",
+   "pas les moyens de payer un loyer",
+   "dormir dans mon camion et travailler",
+   "appart trop cher van",
+   "apprenti camping-car",
+   "logement étudiant fourgon"
+  ],
+  "reponse": "Possible, mais moins économique qu’on le croit : crédit, assurance, gaz et place au mois rattrapent vite un petit loyer. Ce qui décide, c’est une place fixe avec électricité et un vrai chauffage pour l’hiver.",
+  "verifier": [
+   {
+    "quoi": "Le total par mois",
+    "comment": "Crédit + assurance + entretien + gaz + place + laverie + douche.",
+    "si": "Comparez avec une chambre, aides au logement comprises."
+   },
+   {
+    "quoi": "La place",
+    "comment": "Camping au mois, terrain d’un particulier avec son accord écrit, parking d’un proche.",
+    "si": "Pas de place fixe : prévoyez de bouger sans cesse, avec le travail le lendemain."
+   },
+   {
+    "quoi": "L’hiver",
+    "comment": "Vous êtes absent toute la journée : le chauffage doit quand même tourner.",
+    "si": "Sinon les tuyaux gèlent."
+   }
+  ],
+  "etapes": [
+   "Demandez d’abord les aides pour un logement classique : service social de l’école, Action Logement.",
+   "Faites deux semaines d’essai en novembre, pas en juillet.",
+   "Réglez l’adresse, l’assurance déclarée en usage permanent et le courrier.",
+   "Gardez de quoi payer un mois de chambre en cas de panne."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Un exemple chiffré sur un forum : crédit 300 €, entretien 100 €, assurance 50 € et laverie 20 € par mois, avant le gaz, le carburant et la place.",
+   "Au froid, un habitué compte moins de 7 jours par bouteille de gaz et moins de 3 jours de batterie sans recharge."
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "hiver-a-bord",
+   "domiciliation",
+   "stationner-jardin",
+   "assurance-annee",
+   "budget-annee",
+   "eau-sans-douche"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/un-camping-car-pour-y-vivre-a-lannee-en-tant-quetudiant-salarie/218564",
+    "titre": "Forum : vivre en camping-car en étant étudiant salarié",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.francetravail.fr/region/auvergne-rhone-alpes/candidat/opportunites-demploi/emploi-saisonnier/se-deplacer-se-loger-quand-on-es.html",
+    "titre": "Saisonniers : se déplacer, se loger",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17317",
+    "titre": "Domiciliation des personnes sans domicile stable",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "intimite-bord",
+  "theme": "vie",
+  "type": "manque",
+  "titre": "On voit tout de l’extérieur : comment avoir un peu d’intimité ?",
+  "mots": [
+   "intimité en van",
+   "rideaux van",
+   "se changer dans le van",
+   "on voit dedans la nuit",
+   "vis à vis",
+   "film sans tain",
+   "pas d’intimité",
+   "faire l’amour en van",
+   "toilettes sans porte",
+   "gêne d’aller aux toilettes à deux"
+  ],
+  "reponse": "La nuit, une lumière allumée derrière un store fin montre tout : fermez occultants et rideau de cabine avant d’allumer. Pour les toilettes et la douche, convenez simplement que l’autre sort ou met de la musique.",
+  "verifier": [
+   {
+    "quoi": "Faites le test",
+    "comment": "Un soir, l’un dedans avec la lumière, l’autre dehors.",
+    "si": "Vous verrez tout de suite quelle fenêtre fermer."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Garer la porte et la baie côté haie ou mur",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "Pas toujours possible",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Rideau ou occultant isolant de cabine",
+    "pour": "Pare-brise et vitres avant",
+    "plus": "Coupe aussi le froid et la lumière",
+    "moins": "À ranger",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Rideau de séparation entre lit et coin jour",
+    "pour": "Enfants, horaires différents",
+    "plus": "Léger, pas cher",
+    "moins": "N’arrête pas le bruit",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Ventilation de la salle d’eau",
+    "pour": "Odeurs, gêne",
+    "plus": "Marche en deux minutes",
+    "moins": "Consomme peu, à poser proprement",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Sur les vitres avant, pas de film foncé : la loi demande qu’elles restent claires.",
+  "astuce": "",
+  "voir": [
+   "p_rideaux",
+   "p_storeplisse",
+   "dormir-lumiere",
+   "vie-couple"
+  ],
+  "sources": [
+   {
+    "url": "https://www.rvtravel.com/couples-avoid-arguments-living-tight-space-2798/",
+    "titre": "Éviter les disputes dans un petit espace",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/guter-schlaf-im-wohnmobil-erfahrungen-und-tipps/",
+    "titre": "Bien dormir en camping-car : conseils de lecteurs",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/31363-van-et-camping-car-ces-accessoires-pourraient-bien-revolutionner-vos-nuits/",
+    "titre": "Accessoires pour mieux dormir",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "lien-famille",
+  "theme": "vie",
+  "type": "vie",
+  "titre": "Garder le lien avec la famille quand on voyage longtemps",
+  "mots": [
+   "petits-enfants loin",
+   "garder contact",
+   "famille qui ne comprend pas",
+   "absence longue",
+   "Noël en camping-car",
+   "réveillon camping-car",
+   "enfants inquiets",
+   "mes enfants s’inquiètent",
+   "parents âgés pendant le voyage",
+   "rater les anniversaires"
+  ],
+  "reponse": "Donnez des dates, pas des promesses : un appel fixe chaque semaine, et deux ou trois retours écrits au calendrier avant de partir. C’est l’imprévu qui inquiète vos proches, plus que la distance.",
+  "verifier": [],
+  "etapes": [
+   "Fixez un jour et une heure d’appel.",
+   "Partagez votre position avec une personne de confiance.",
+   "Inscrivez les anniversaires et les retours avant l’itinéraire.",
+   "Invitez-les à vous rejoindre quelques jours dans un camping avec un mobil-home à côté.",
+   "Pour un parent âgé : une personne sur place et un délai de retour réaliste."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Un couple de retraités partis à l’année dit voir ses petits-enfants environ deux fois par mois et que c’est l’un des plus grands manques."
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "solitude-voyage",
+   "petits-enfants",
+   "p_internet"
+  ],
+  "sources": [
+   {
+    "url": "https://www.letribunaldunet.fr/voyage/retraites-vivre-en-van-renoncements-temoignages.html",
+    "titre": "Retraités en van : ce à quoi ils ont renoncé",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/touren/solo-im-camper-unterwegs-so-ueberwinden-sie-diese-7-aengste-sorgen/",
+    "titre": "Seul en camping-car : 7 peurs et leurs solutions",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "maison-vide",
+  "theme": "vie",
+  "type": "savoir-faire",
+  "titre": "Partir longtemps : comment protéger ma maison vide ?",
+  "mots": [
+   "maison vide pendant le voyage",
+   "cambriolage absence",
+   "opération tranquillité vacances",
+   "assurance maison inoccupée",
+   "couper l’eau en partant",
+   "garder la maison",
+   "absence plusieurs mois",
+   "courrier qui déborde"
+  ],
+  "reponse": "Prévenez la police ou la gendarmerie : la surveillance pendant l’absence est gratuite. Et lisez votre contrat d’assurance : au-delà d’un certain nombre de jours sans personne, le vol peut ne plus être couvert.",
+  "verifier": [
+   {
+    "quoi": "Votre contrat",
+    "comment": "Cherchez « inoccupation » ou « inhabitation ».",
+    "si": "Vous dépassez le nombre de jours : demandez une extension par écrit."
+   }
+  ],
+  "etapes": [
+   "Demandez l’opération tranquillité vacances, en ligne ou au commissariat ou à la gendarmerie, quelques jours avant.",
+   "Relisez la ligne « inoccupation » de votre assurance et prévenez l’assureur.",
+   "Coupez l’eau et le gaz, débranchez les appareils, laissez un chauffage minimum l’hiver.",
+   "Confiez une clé et le courrier à un voisin.",
+   "Ne dites pas votre absence sur les réseaux.",
+   "Laissez un numéro où vous joindre et un proche qui peut agir."
+  ],
+  "solutions": [
+   {
+    "nom": "Voisin ou proche qui passe chaque semaine",
+    "pour": "Tous",
+    "plus": "Voit une fuite tout de suite",
+    "moins": "À remercier",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Gardien à domicile",
+    "pour": "Longue absence, animaux, plantes",
+    "plus": "Maison habitée",
+    "moins": "Confiance, contrat",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Alarme et prises avec minuterie",
+    "pour": "Maison isolée",
+    "plus": "Dissuade",
+    "moins": "Demande courant et réseau",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "grand-voyage-preparer",
+   "courrier-voyage",
+   "chien-gardiennage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34634",
+    "titre": "Opération tranquillité vacances",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
  }
 ]

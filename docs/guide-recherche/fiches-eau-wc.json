@@ -6662,7 +6662,7 @@
   "chiffres": [
    "Nettoyage complet : deux à trois fois par an"
   ],
-  "attention": "Pas d'eau de Javel : elle abîme les joints et dégage un gaz dangereux avec l'urine.",
+  "attention": "Pas d'eau de Javel : elle abîme les joints et dégage un gaz dangereux au contact de l'urine ou d'un autre produit.",
   "astuce": "",
   "voir": [
    "wc-joints",
@@ -6737,7 +6737,7 @@
    {
     "quoi": "Sent-on dehors ?",
     "comment": "Passez près de la porte extérieure.",
-    "si": "Filtre à charbon saturé : remplacez-le, une fois par an environ."
+    "si": "Filtre à charbon saturé : remplacez-le, à la durée indiquée par le fabricant."
    }
   ],
   "etapes": [
@@ -6892,6 +6892,965 @@
    {
     "url": "https://www.mon-camping-car.com/joint-de-lame-pour-cassette-thetford-thetford.html",
     "titre": "Joint à lèvres de cassette",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "wc-tartre",
+  "theme": "wc",
+  "type": "savoir-faire",
+  "titre": "Comment enlever le tartre jaune et bien nettoyer la cassette ?",
+  "mots": [
+   "tartre urine cassette",
+   "calcaire wc camping-car",
+   "cassette encrassée",
+   "dépôt jaune",
+   "nettoyer la cassette à fond",
+   "nettoyant cassette",
+   "Urinstein",
+   "détartrer wc",
+   "voyant plein bloqué",
+   "cassette sale"
+  ],
+  "reponse": "Deux à trois fois par an, faites agir un nettoyant prévu pour cassette de toilettes : environ 200 ml avec 5 litres d'eau tiède pour un produit courant, seize heures de pose, puis vidange et rinçage.",
+  "verifier": [
+   {
+    "quoi": "Est-ce du tartre ?",
+    "comment": "Regardez dans la cassette à la lampe : une croûte jaune ou grise et dure.",
+    "si": "Oui : c'est elle qui retient l'odeur et bloque le flotteur du voyant."
+   },
+   {
+    "quoi": "Le voyant ment-il ?",
+    "comment": "Regardez-le juste après une vidange.",
+    "si": "Reste rouge : le flotteur est collé par le dépôt."
+   }
+  ],
+  "etapes": [
+   "Videz et rincez deux fois.",
+   "Versez le nettoyant à la dose du flacon, puis de l'eau tiède.",
+   "Fermez, remuez doucement, sans secouer fort : le flotteur est fragile.",
+   "Laissez agir une nuit, si possible en roulant.",
+   "Videz à la bouche des toilettes, rincez deux fois.",
+   "Lubrifiez le joint et remettez la dose de produit."
+  ],
+  "solutions": [
+   {
+    "nom": "Nettoyant pour réservoir de toilettes",
+    "pour": "Entretien normal",
+    "plus": "Fait pour ces plastiques et ces joints",
+    "moins": "À laisser une nuit",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Produit contre le tartre d'urine",
+    "pour": "Croûte ancienne",
+    "plus": "Plus fort",
+    "moins": "À refaire plusieurs fois",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Kit cassette, lunette et abattant neufs",
+    "pour": "Dépôt impossible à enlever, plastique usé",
+    "plus": "Toilettes comme neuves",
+    "moins": "Prix",
+    "budget": "environ 126 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "200 ml de produit, 5 l d'eau tiède, 16 heures, 2 à 3 fois par an"
+  ],
+  "attention": "Pas de détartrant de maison ni de Javel : joints abîmés et gaz dangereux si les produits se mélangent.",
+  "astuce": "",
+  "voir": [
+   "wc-odeur-cassette",
+   "wc-joints",
+   "p_cassette",
+   "wc-jauni"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/25852-thetford-duo-tank-cleaner-concentrated-pour-nettoyer-les-reserves-deaux-sales-de-camping-cars/",
+    "titre": "Nettoyant pour réservoirs d'eaux sales et cassette",
+    "langue": "fr"
+   },
+   {
+    "url": "https://blog.ypocamp.fr/les-differents-types-de-toilettes-camping-car-fourgon-van",
+    "titre": "Les types de toilettes et leur entretien",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/content/32-entretien-wc-chimiques-camping-car",
+    "titre": "Entretien des WC chimiques de camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/wc-sanitaire/wc-chimique-a-cassettes-et-sog/cassette-wc-thetford-c250-c260-4787.html",
+    "titre": "Kit de rénovation avec cassette à roulettes",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "wc-jauni",
+  "theme": "wc",
+  "type": "manque",
+  "titre": "Ma cuvette de WC, mon bac de douche ou mes plastiques ont jauni",
+  "mots": [
+   "plastique jauni",
+   "cuvette jaune",
+   "bac de douche jaune",
+   "blanchir plastique camping-car",
+   "déjaunir wc",
+   "traces jaunes toilettes",
+   "jaunissement douche"
+  ],
+  "reponse": "Il y a deux cas : un dépôt, qui part avec un nettoyant adapté, ou un plastique vieilli par le soleil, qui ne redeviendra pas blanc. Essayez sur un petit coin avant de dépenser plus.",
+  "verifier": [
+   {
+    "quoi": "Est-ce un dépôt ?",
+    "comment": "Passez l'ongle ou une éponge humide sur la tache.",
+    "si": "Rugueux ou la couleur part un peu : tartre ou savon, un nettoyant suffit."
+   },
+   {
+    "quoi": "Le jaune est-il plus fort côté fenêtre ?",
+    "comment": "Comparez une zone toujours couverte.",
+    "si": "Oui : le plastique a vieilli. Aucun produit ne le rendra neuf."
+   }
+  ],
+  "etapes": [
+   "Nettoyez à l'éponge douce, jamais à la poudre à récurer ni au tampon vert.",
+   "Appliquez un nettoyant pour plastiques de camping-car, laissez agir selon l'étiquette, rincez.",
+   "Pour la cuvette, prenez un nettoyant prévu pour toilettes de camping-car.",
+   "Gardez le store de la salle de bain fermé à l'arrêt."
+  ],
+  "solutions": [
+   {
+    "nom": "Nettoyant pour plastiques de camping-car",
+    "pour": "Dépôt, voile gris ou jaune",
+    "plus": "N'attaque pas la surface",
+    "moins": "Sans effet sur un plastique vieilli",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Lunette, abattant et cassette neufs",
+    "pour": "Toilettes jaunies",
+    "plus": "Change tout sans démonter la cuvette",
+    "moins": "",
+    "budget": "environ 126 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Caillebotis de douche",
+    "pour": "Bac marqué mais sain",
+    "plus": "Cache et protège le bac",
+    "moins": "À sécher après la douche",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Rénovation ou bac neuf",
+    "pour": "Bac fendu ou très marqué",
+    "plus": "Durable et étanche",
+    "moins": "Prix",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Un bac fendu laisse passer l'eau dans le plancher : faites-le réparer sans attendre.",
+  "astuce": "",
+  "voir": [
+   "p_bacdouche",
+   "wc-tartre",
+   "wc-renover",
+   "p_portedouche"
+  ],
+  "sources": [
+   {
+    "url": "https://blog.ypocamp.fr/les-differents-types-de-toilettes-camping-car-fourgon-van",
+    "titre": "Les types de toilettes et leur entretien",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/27514-entretien-de-votre-camping-car-les-incontournables-produits-thetford/",
+    "titre": "Produits pour réservoirs d'eaux usées",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/wc-sanitaire/wc-chimique-a-cassettes-et-sog/cassette-wc-thetford-c250-c260-4787.html",
+    "titre": "Kit de rénovation avec cassette à roulettes",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "wc-deuxieme-cassette",
+  "theme": "wc",
+  "type": "projet",
+  "titre": "Une seule cassette ne nous suffit pas : faut-il en acheter une deuxième ?",
+  "mots": [
+   "deuxième cassette",
+   "cassette de secours",
+   "cassette pleine en deux jours",
+   "seconde cassette wc",
+   "on est quatre cassette pleine",
+   "cassette de rechange",
+   "autonomie wc"
+  ],
+  "reponse": "Oui, c'est la solution la plus simple pour une famille ou l'hiver : même modèle, avec roulettes, rangée dans une soute aérée. Elle double l'autonomie pour le prix de quelques nuits de camping.",
+  "verifier": [
+   {
+    "quoi": "Combien de jours tenez-vous ?",
+    "comment": "Comptez de la vidange au voyant rouge.",
+    "si": "À deux : 2 à 4 jours. À quatre : souvent un jour ou deux."
+   },
+   {
+    "quoi": "Quel est le modèle ?",
+    "comment": "Lisez l'étiquette sur la cassette ou dans son compartiment.",
+    "si": "La cassette doit être du même modèle : la forme et le côté de sortie changent."
+   },
+   {
+    "quoi": "Avez-vous la place ?",
+    "comment": "Mesurez la soute, prévoyez une caisse étanche.",
+    "si": "Pas de place : essayez d'abord les solutions gratuites."
+   }
+  ],
+  "etapes": [
+   "Gratuit : servez-vous des toilettes des aires, des cafés et des campings quand vous y êtes.",
+   "Gratuit : appuyez moins longtemps sur la chasse, elle remplit la moitié de la cassette.",
+   "Transportez toujours la deuxième cassette fermée, debout et attachée."
+  ],
+  "solutions": [
+   {
+    "nom": "Moins de chasse et toilettes publiques",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "Demande de l'organisation",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Deuxième cassette du même modèle",
+    "pour": "Famille, hiver, voyage lointain",
+    "plus": "Échange en deux minutes",
+    "moins": "Place et poids quand elle est pleine",
+    "budget": "environ 126 € en kit",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Urinoir à part ou séparateur",
+    "pour": "À deux et plus",
+    "plus": "L'urine remplit l'essentiel de la cassette",
+    "moins": "À vider chaque jour",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Réservoir fixe avec broyeur",
+    "pour": "Grand véhicule",
+    "plus": "73 litres, plusieurs semaines",
+    "moins": "Prix, poids, borne adaptée",
+    "budget": "environ 1 200 € et la pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Un adulte fait 1 à 1,5 litre d'urine par jour, plus 1 à 2 litres par chasse"
+  ],
+  "attention": "",
+  "astuce": "Une serrure sur la porte de la cassette évite les mauvaises surprises au gardiennage.",
+  "voir": [
+   "wc-vider-cassette",
+   "p_cassette",
+   "wc-seches-choisir",
+   "wc-broyeur",
+   "eau-tenir-longtemps"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/wc-sanitaire/wc-chimique-a-cassettes-et-sog/cassette-wc-thetford-c250-c260-4787.html",
+    "titre": "Kit de rénovation avec cassette à roulettes",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/camping-wc-basiswissen-18-fakten-campingklo-kassettentoilette/",
+    "titre": "18 faits sur les toilettes à cassette (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://openvan.camp/fr/news/lifestyle/camper-toilet-guide-types-technologies-costs",
+    "titre": "Toilettes de camping-car : types, technologies, coûts",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/systeme-broyeur-popochino-pour-wc-c250-c260-reservoir-73l-thetford.html",
+    "titre": "Système broyeur avec réservoir de 73 l",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "wc-seches-choisir",
+  "theme": "wc",
+  "type": "projet",
+  "titre": "Toilettes sèches ou à séparation : est-ce mieux qu'une cassette ?",
+  "mots": [
+   "toilettes sèches camping-car",
+   "toilette à séparation",
+   "passer aux toilettes sèches",
+   "wc sans eau",
+   "toilette compost van",
+   "Trenntoilette",
+   "composting toilet",
+   "quelle toilette sèche choisir",
+   "remplacer cassette par toilette sèche",
+   "autonomie wc"
+  ],
+  "reponse": "Oui si vous dormez souvent loin des bornes : pas d'eau, pas de produit, moins d'odeur, et les solides tiennent une à deux semaines à deux. Non si vous allez surtout au camping, ou si s'asseoir pour chaque pipi vous gêne.",
+  "verifier": [
+   {
+    "quoi": "Tout le monde accepte-t-il de s'asseoir ?",
+    "comment": "Parlez-en avant d'acheter : l'urine doit aller à l'avant.",
+    "si": "Un refus : la séparation ne marchera pas, gardez la cassette."
+   },
+   {
+    "quoi": "Où viderez-vous l'urine ?",
+    "comment": "Tous les 1 à 3 jours selon le bac.",
+    "si": "Vous croisez des toilettes chaque jour : parfait. Sinon, prenez un deuxième bidon."
+   },
+   {
+    "quoi": "Avez-vous la place ?",
+    "comment": "Mesurez largeur, hauteur et espace pour sortir les bacs par le haut.",
+    "si": "Trop juste : regardez les petits modèles portables."
+   }
+  ],
+  "etapes": [
+   "Louez ou empruntez un petit modèle un week-end.",
+   "Choisissez la taille des bacs selon le nombre de personnes.",
+   "Prévoyez une ventilation vers l'extérieur si vous vivez dedans l'été."
+  ],
+  "solutions": [
+   {
+    "nom": "Petit modèle portable",
+    "pour": "Van, essai, usage rare",
+    "plus": "Léger, sans pose",
+    "moins": "2 à 3 jours à deux",
+    "budget": "environ 300 à 500 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Modèle fixe avec ventilateur",
+    "pour": "Couple, longs voyages",
+    "plus": "Environ 2 semaines pour les solides, 3 jours pour l'urine",
+    "moins": "Pose et sortie d'air",
+    "budget": "environ 500 à 1 500 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Kit qui utilise la trappe de la cassette",
+    "pour": "Garder la porte extérieure",
+    "plus": "Vidage par dehors",
+    "moins": "Selon le modèle de toilettes",
+    "budget": "dès 1 100 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Garder la cassette et ajouter un ventilateur",
+    "pour": "Surtout au camping",
+    "plus": "Moins cher, on ne change pas d'habitude",
+    "moins": "Toujours besoin d'une borne",
+    "budget": "environ 95 à 180 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Bac de 8 à 10 litres d'urine : 30 à 50 usages. Bac de 15 à 20 litres de solides : 30 à 40 usages"
+  ],
+  "attention": "",
+  "astuce": "Achat inutile si vos étapes ont toutes une borne et des sanitaires.",
+  "voir": [
+   "wc-seches-vider",
+   "wc-seches-installer",
+   "wc-seches-odeur",
+   "p_wcseches",
+   "wc-sachets",
+   "wc-sans-produit"
+  ],
+  "sources": [
+   {
+    "url": "https://openvan.camp/fr/news/lifestyle/camper-toilet-guide-types-technologies-costs",
+    "titre": "Toilettes de camping-car : types, technologies, coûts",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.alpacacamping.de/content/trenntoilette/",
+    "titre": "Guide des toilettes à séparation",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/ratgeber-einbau-trenntoilette-wohnmobil-umruestung/",
+    "titre": "Poser des toilettes à séparation (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/ratgeber/trenntoiletten-im-wohnmobil-die-umweltbewusste-alternative-kassetten-klos/",
+    "titre": "Toilettes à séparation en camping-car (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.novo-monde.com/trelino-toilettes-seches-portables-a-separation/",
+    "titre": "Retour d'expérience : toilettes sèches portables à séparation",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/content/118-guide-toilettes-seches-camping-car-van-amenage",
+    "titre": "Guide des toilettes sèches en camping-car et van",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "wc-seches-vider",
+  "theme": "wc",
+  "type": "admin",
+  "titre": "Où ai-je le droit de vider des toilettes sèches ?",
+  "mots": [
+   "vider toilettes sèches",
+   "sac toilettes sèches poubelle",
+   "loi toilettes sèches",
+   "urine toilettes sèches où",
+   "composter ses excréments",
+   "enterrer excréments",
+   "déchets toilettes sèches ordures ménagères"
+  ],
+  "reponse": "L'urine va dans des toilettes ou à la borne des cassettes. Les solides, bien fermés dans un sac solide, vont aux ordures ménagères là où la commune le permet. Ne les enterrez pas et ne les mettez pas dans un compost de camping.",
+  "verifier": [
+   {
+    "quoi": "Que dit la commune ou le camping ?",
+    "comment": "Demandez à l'accueil ou à la mairie : « Puis-je jeter un sac fermé de toilettes sèches ? ».",
+    "si": "Non : videz les solides dans des toilettes, sans le sac ni trop de litière."
+   },
+   {
+    "quoi": "Le sac est-il bien fermé ?",
+    "comment": "Doublez-le et retournez-le une seconde.",
+    "si": "Il fuit : remettez un second sac."
+   }
+  ],
+  "etapes": [
+   "Urine : videz tous les 1 à 3 jours, rincez le bidon à l'eau.",
+   "Solides : ajoutez de la litière sèche, fermez, doublez le sac.",
+   "Jetez dans un conteneur d'ordures, jamais dans une poubelle de plage ou le tri.",
+   "À la maison, le compost demande une vraie installation de toilettes sèches et beaucoup de temps."
+  ],
+  "solutions": [
+   {
+    "nom": "Sacs compostables solides",
+    "pour": "Bac à solides",
+    "plus": "Pratiques, propres",
+    "moins": "Compostable ne veut pas dire « à enterrer »",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Borne de cassette ou toilettes publiques",
+    "pour": "Urine",
+    "plus": "Autorisé et simple",
+    "moins": "",
+    "budget": "gratuit ou quelques euros",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Aucun texte français précis ne parle des toilettes sèches des véhicules : suivez la règle de la commune. Dans la nature, l'abandon de déchets est puni.",
+  "astuce": "",
+  "voir": [
+   "wc-seches-choisir",
+   "wc-dehors-loi",
+   "wc-seches-odeur"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/31375-toilettes-seches-a-separation-thetford-un-atout-majeur-pour-lautonomie/",
+    "titre": "Toilettes sèches à séparation et autonomie",
+    "langue": "fr"
+   },
+   {
+    "url": "https://reseaucompost.org/sites/default/files/2022-10/FICHE-16_compressed.pdf",
+    "titre": "Toilettes sèches et compostage (Réseau Compost)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE248.pdf",
+    "titre": "Réponse ministérielle sur les toilettes sèches (Assemblée nationale)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.alpacacamping.de/content/trenntoilette/",
+    "titre": "Guide des toilettes à séparation",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36492/0?idFicheParent=F31963",
+    "titre": "Abandon de déchets : les amendes (Service-Public)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "wc-seches-installer",
+  "theme": "wc",
+  "type": "projet",
+  "titre": "Remplacer ma cassette par des toilettes à séparation : comment et à quel prix ?",
+  "mots": [
+   "installer toilettes sèches",
+   "remplacer wc cassette",
+   "poser toilette à séparation",
+   "kit transformation cassette",
+   "ventilation toilettes sèches",
+   "coût installation wc sec",
+   "Umrüstung Trenntoilette"
+  ],
+  "reponse": "Comptez une journée de travail et environ 1 000 à 1 800 € avec la ventilation et la pose. Les kits qui se glissent dans la trappe de la cassette évitent de démonter la cuvette et permettent de revenir en arrière.",
+  "verifier": [
+   {
+    "quoi": "Que faut-il démonter ?",
+    "comment": "Regardez si la cuvette est vissée au sol ou intégrée au meuble.",
+    "si": "Intégrée : un kit pour la trappe existante est plus simple."
+   },
+   {
+    "quoi": "Où sortira l'air ?",
+    "comment": "Cherchez un passage court vers le plancher ou la paroi.",
+    "si": "Aucun passage : choisissez un modèle avec filtre ou sans ventilateur."
+   },
+   {
+    "quoi": "La chasse d'eau et la prise électrique restent-elles ?",
+    "comment": "Repérez l'arrivée d'eau et les fils.",
+    "si": "Il faut boucher l'eau proprement et isoler les fils."
+   }
+  ],
+  "etapes": [
+   "Mesurez l'emplacement et la hauteur d'assise.",
+   "Commandez le modèle et le ventilateur ensemble.",
+   "Faites déposer l'ancienne cuvette et boucher l'arrivée d'eau.",
+   "Faites poser la sortie d'air avec un joint d'étanchéité.",
+   "Gardez les anciennes toilettes pour la revente du véhicule."
+  ],
+  "solutions": [
+   {
+    "nom": "Modèle portable posé et sanglé",
+    "pour": "Petit budget",
+    "plus": "Rien à percer",
+    "moins": "Moins de capacité",
+    "budget": "environ 300 à 500 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Kit pour la trappe de la cassette",
+    "pour": "Garder l'origine",
+    "plus": "Réversible",
+    "moins": "Modèles précis seulement",
+    "budget": "dès 1 100 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Toilette fixe avec ventilateur",
+    "pour": "Longs voyages",
+    "plus": "Confort et autonomie",
+    "moins": "Perçage, pose",
+    "budget": "environ 850 € + 160 € de ventilation + 750 € de pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Exemple mesuré par un magazine allemand : environ 1 760 € au total. Bacs : 12 l de solides (2 semaines à deux) et 9,9 l d'urine (3 jours)"
+  ],
+  "attention": "Tout trou dans la carrosserie ou le plancher se fait étanche : une infiltration coûte bien plus cher que les toilettes.",
+  "astuce": "",
+  "voir": [
+   "wc-seches-choisir",
+   "p_wcseches",
+   "wc-seches-odeur",
+   "wc-seches-vider"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/werkstatt/ratgeber-einbau-trenntoilette-wohnmobil-umruestung/",
+    "titre": "Poser des toilettes à séparation (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/ratgeber/trenntoiletten-im-wohnmobil-die-umweltbewusste-alternative-kassetten-klos/",
+    "titre": "Toilettes à séparation en camping-car (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.alpacacamping.de/content/trenntoilette/",
+    "titre": "Guide des toilettes à séparation",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "wc-seches-odeur",
+  "theme": "wc",
+  "type": "panne",
+  "titre": "Mes toilettes sèches sentent mauvais ou attirent les moucherons",
+  "mots": [
+   "toilettes sèches odeur",
+   "moucherons toilettes sèches",
+   "toilette à séparation sent l'urine",
+   "litière toilettes sèches",
+   "sciure ou coco",
+   "urine dans les solides",
+   "insectes wc sec"
+  ],
+  "reponse": "Presque toujours, de l'urine est tombée dans les solides, ou le bidon d'urine est trop vieux. Videz l'urine chaque jour ou deux, remettez de la litière sèche et rincez la partie avant.",
+  "verifier": [
+   {
+    "quoi": "Le fond des solides est-il mouillé ?",
+    "comment": "Regardez à la lampe avec des gants.",
+    "si": "Mouillé : ajoutez de la litière et revoyez la position assise."
+   },
+   {
+    "quoi": "L'odeur vient-elle du bidon ?",
+    "comment": "Ouvrez-le dehors et sentez.",
+    "si": "Forte odeur piquante : videz plus souvent et nettoyez avec un produit contre le tartre d'urine."
+   },
+   {
+    "quoi": "Le ventilateur tourne-t-il ?",
+    "comment": "Tenez un papier fin devant la sortie.",
+    "si": "Rien ne bouge : contrôlez son fusible et la grille, une moustiquaire bouchée suffit."
+   }
+  ],
+  "etapes": [
+   "Mettez une couche de litière au fond avant le premier usage.",
+   "Couvrez après chaque passage si votre modèle le demande.",
+   "Videz l'urine tous les 1 à 3 jours, chaque jour s'il fait chaud.",
+   "Changez le sac dès que des moucherons apparaissent.",
+   "Mettez une moustiquaire fine sur la sortie d'air."
+  ],
+  "solutions": [
+   {
+    "nom": "Litière de coco ou copeaux secs",
+    "pour": "Tous",
+    "plus": "Absorbe l'humidité et l'odeur",
+    "moins": "À garder au sec",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Ventilateur 12 V sur la sortie",
+    "pour": "Usage tous les jours",
+    "plus": "Sèche les solides",
+    "moins": "0,5 à 1 W en permanence",
+    "budget": "environ 160 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Nettoyant contre le tartre d'urine",
+    "pour": "Bidon qui sent encore vide",
+    "plus": "Enlève la croûte",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "En cas de diarrhée, ajoutez beaucoup de litière et videz dans la journée.",
+  "astuce": "",
+  "voir": [
+   "wc-seches-choisir",
+   "wc-seches-vider",
+   "wc-ventilation",
+   "wc-malade",
+   "p_wcseches"
+  ],
+  "sources": [
+   {
+    "url": "https://www.alpacacamping.de/content/trenntoilette/",
+    "titre": "Guide des toilettes à séparation",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.novo-monde.com/trelino-toilettes-seches-portables-a-separation/",
+    "titre": "Retour d'expérience : toilettes sèches portables à séparation",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/ratgeber-einbau-trenntoilette-wohnmobil-umruestung/",
+    "titre": "Poser des toilettes à séparation (promobil)",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "wc-sachets",
+  "theme": "wc",
+  "type": "projet",
+  "titre": "Toilettes à sachets ou qui brûlent les déchets : pour qui ?",
+  "mots": [
+   "toilette à sachet",
+   "toilette qui emballe",
+   "wc sans eau sachet",
+   "toilette incinération",
+   "toilette qui brûle",
+   "sac wc camping",
+   "dry toilet bags",
+   "toilette sans vidange"
+  ],
+  "reponse": "Un modèle qui soude chaque usage dans un sachet plaît à ceux qui refusent toute vidange : ni eau ni odeur. Mais il coûte cher à l'achat et à chaque passage, et chaque sachet va à la poubelle.",
+  "verifier": [
+   {
+    "quoi": "Combien d'usages par semaine ?",
+    "comment": "Comptez ceux qui ne se font pas dans des toilettes publiques.",
+    "si": "Peu : le prix par passage est supportable. Toute l'année à deux : la note monte vite."
+   },
+   {
+    "quoi": "Avez-vous du courant ?",
+    "comment": "Lisez la notice : la soudure demande du 12 V.",
+    "si": "Très peu de courant, mais sans batterie elle ne marche pas."
+   },
+   {
+    "quoi": "Qui jettera les sachets ?",
+    "comment": "Regardez s'il y a des poubelles sur votre route.",
+    "si": "En pleine nature, il faut les garder à bord, bien fermés."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Seau à couvercle et sachets avec poudre absorbante",
+    "pour": "Dépannage, van",
+    "plus": "Peu cher, aucune pose",
+    "moins": "Un sachet par usage",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Toilette à sachets soudés",
+    "pour": "Confort sans vidange",
+    "plus": "Aucun contact, aucune eau",
+    "moins": "Rouleaux à racheter, modèles à plus de 1 000 €",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Toilette à incinération au gaz",
+    "pour": "Grand véhicule, régions isolées",
+    "plus": "Il ne reste que des cendres",
+    "moins": "140 à 180 g de gaz par usage, conduit de fumée",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Environ 15 usages par cartouche ou 40 par rouleau selon le modèle"
+  ],
+  "attention": "Une toilette au gaz se pose et se contrôle en atelier.",
+  "astuce": "",
+  "voir": [
+   "wc-seches-choisir",
+   "wc-petit-van",
+   "wc-deuxieme-cassette"
+  ],
+  "sources": [
+   {
+    "url": "https://openvan.camp/fr/news/lifestyle/camper-toilet-guide-types-technologies-costs",
+    "titre": "Toilettes de camping-car : types, technologies, coûts",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/ratgeber/trenntoiletten-im-wohnmobil-die-umweltbewusste-alternative-kassetten-klos/",
+    "titre": "Toilettes à séparation en camping-car (promobil)",
+    "langue": "de"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "wc-broyeur",
+  "theme": "wc",
+  "type": "projet",
+  "titre": "Installer un broyeur ou un réservoir fixe pour les toilettes",
+  "mots": [
+   "wc broyeur",
+   "réservoir eaux noires",
+   "toilette marine",
+   "broyeur cassette",
+   "gros réservoir wc",
+   "macerator",
+   "wc comme à la maison",
+   "cuvette porcelaine"
+  ],
+  "reponse": "Utile dans un grand véhicule qui voyage des semaines : un réservoir de 73 litres remplace trois ou quatre cassettes. En échange, il faut du papier qui se défait vite, beaucoup de place et une vidange par tuyau.",
+  "verifier": [
+   {
+    "quoi": "Combien de kilos vous reste-t-il ?",
+    "comment": "Pesez le véhicule.",
+    "si": "73 litres pleins font 73 kg de plus."
+   },
+   {
+    "quoi": "Trouverez-vous où vider ?",
+    "comment": "Regardez les aires de votre région.",
+    "si": "Certaines bornes n'acceptent que les cassettes."
+   }
+  ],
+  "etapes": [
+   "Vérifiez le modèle de vos toilettes.",
+   "Demandez un devis pour le réservoir, le tuyau et l'électricité.",
+   "Prévoyez l'isolation du réservoir s'il est dehors."
+  ],
+  "solutions": [
+   {
+    "nom": "Deuxième cassette",
+    "pour": "La plupart des gens",
+    "plus": "Simple, dix fois moins cher",
+    "moins": "Vidage manuel",
+    "budget": "environ 126 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Broyeur avec réservoir de 73 l sur toilettes existantes",
+    "pour": "Longs séjours",
+    "plus": "Garde votre cuvette",
+    "moins": "Pose, poids",
+    "budget": "environ 1 200 € et la pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Cuvette à broyeur 12 V",
+    "pour": "Grand véhicule, aménagement neuf",
+    "plus": "Confort de la maison",
+    "moins": "Réservoir à prévoir",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Lingettes, serviettes et papier ordinaire bloquent le broyeur.",
+  "astuce": "",
+  "voir": [
+   "x_broyeur",
+   "x_noires_vidange",
+   "x_noires_odeur",
+   "wc-deuxieme-cassette",
+   "wc-papier"
+  ],
+  "sources": [
+   {
+    "url": "https://www.mon-camping-car.com/systeme-broyeur-popochino-pour-wc-c250-c260-reservoir-73l-thetford.html",
+    "titre": "Système broyeur avec réservoir de 73 l",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-toilettes-broyeur.html",
+    "titre": "Toilettes à broyeur : guide et prix",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/content/31-wc-camping-car-fonctionnement",
+    "titre": "Fonctionnement des WC de camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "wc-papier",
+  "theme": "wc",
+  "type": "savoir-faire",
+  "titre": "Quel papier toilette utiliser, et que faire des lingettes ?",
+  "mots": [
+   "papier toilette camping-car",
+   "papier wc qui se dissout",
+   "lingettes toilettes",
+   "papier normal cassette",
+   "wc bouché papier",
+   "papier spécial wc chimique",
+   "toilet paper motorhome"
+  ],
+  "reponse": "Prenez un papier qui se défait vite dans l'eau : le papier épais de la maison reste entier et bouche le bec au moment de vider. Les lingettes, même vendues comme « jetables aux toilettes », vont à la poubelle.",
+  "verifier": [
+   {
+    "quoi": "Votre papier convient-il ?",
+    "comment": "Mettez deux feuilles dans un verre d'eau, attendez dix minutes et remuez.",
+    "si": "Il part en flocons : bon. Il reste entier : gardez-le pour les mouchoirs."
+   },
+   {
+    "quoi": "La cassette se vide-t-elle mal ?",
+    "comment": "Remuez avec 5 litres d'eau, attendez une heure, videz.",
+    "si": "Toujours bloquée : produit pour réservoir de toilettes et une nuit d'attente."
+   }
+  ],
+  "etapes": [
+   "Utilisez peu de feuilles.",
+   "Mettez toujours un fond d'eau dans la cassette.",
+   "Gardez une petite poubelle fermée à côté pour tout le reste."
+  ],
+  "solutions": [
+   {
+    "nom": "Papier fait pour toilettes de camping-car",
+    "pour": "Tous",
+    "plus": "Se défait très vite",
+    "moins": "Un peu plus cher",
+    "budget": "environ 6 € les 4 à 6 rouleaux",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Papier fin de supermarché testé au verre d'eau",
+    "pour": "Budget serré",
+    "plus": "Moins cher",
+    "moins": "À tester à chaque marque",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Papier jeté dans un petit sac fermé",
+    "pour": "Toilettes à séparation ou cassette petite",
+    "plus": "La cassette tient plus longtemps",
+    "moins": "Sac à jeter chaque jour",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Prix relevés : 5,50 € les 4 rouleaux, 5,68 € les 6, 7,99 € les 12"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "h_wc",
+   "wc-premiere-fois",
+   "wc-vider-cassette",
+   "x_wc_gicle"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/25391-thetford-aqua-soft-le-papier-toilette-ultra-doux-en-camping-car/",
+    "titre": "Papier toilette pour camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-papier-wc-1.html",
+    "titre": "Papier WC pour camping-car : guide et prix",
+    "langue": "fr"
+   },
+   {
+    "url": "https://blog.ypocamp.fr/les-differents-types-de-toilettes-camping-car-fourgon-van",
+    "titre": "Les types de toilettes et leur entretien",
     "langue": "fr"
    }
   ],
