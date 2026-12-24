@@ -3916,5 +3916,1985 @@
    }
   ],
   "confiance": "moyenne"
+ },
+ {
+  "id": "recharger-en-roulant",
+  "theme": "energie",
+  "type": "panne",
+  "titre": "Même en roulant longtemps, ma batterie cellule n'est jamais pleine",
+  "mots": [
+   "batterie cellule ne charge pas en roulant",
+   "alternateur ne charge pas la cellule",
+   "euro 6 alternateur",
+   "alternateur intelligent",
+   "combien de temps rouler pour recharger",
+   "rouler ne recharge pas",
+   "batterie pas chargée après 4 heures de route",
+   "moteur tournant ne charge pas la batterie auxiliaire",
+   "coupleur séparateur hs"
+  ],
+  "reponse": "Sur les véhicules récents (Euro 6), l'alternateur baisse sa tension dès que la batterie du moteur est pleine : la batterie cellule ne reçoit presque plus rien. Un booster de charge règle cela. Sur un véhicule plus ancien, cherchez plutôt un fusible ou le coupleur.",
+  "verifier": [
+   {
+    "quoi": "La tension en route",
+    "comment": "Moteur tournant, tout éteint, lisez ou mesurez la batterie cellule. Refaites la mesure après 30 minutes de route.",
+    "si": "14 V ou plus : elle charge. 12,5 à 13,2 V : elle ne reçoit presque rien."
+   },
+   {
+    "quoi": "L'année",
+    "comment": "Cherchez « Euro 6 » dans les papiers du véhicule (case V.9 de la carte grise).",
+    "si": "Euro 6 sans booster : c'est la cause la plus probable."
+   },
+   {
+    "quoi": "Le frigo",
+    "comment": "Frigo à gaz sur 12 V : il prend 10 à 14 A en roulant.",
+    "si": "Coupez-le pendant un trajet : si la batterie monte mieux, il prenait tout."
+   },
+   {
+    "quoi": "La borne",
+    "comment": "Branchez à la borne 24 h.",
+    "si": "Elle se remplit : la batterie va bien, c'est la liaison avec le moteur."
+   }
+  ],
+  "etapes": [
+   "Contrôlez les gros fusibles près des deux batteries, moteur arrêté, clé retirée.",
+   "Ne comptez pas sur le ralenti : l'alternateur tourne trop lentement, charge peu et chauffe.",
+   "Complétez par une nuit à la borne tous les quelques jours : la fin de charge est lente."
+  ],
+  "solutions": [
+   {
+    "nom": "Fusible de liaison neuf, même calibre",
+    "pour": "Fusible fondu",
+    "plus": "Quelques euros",
+    "moins": "S'il refond, atelier",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Coupleur-séparateur neuf",
+    "pour": "Véhicule avant Euro 6, batterie au plomb",
+    "plus": "Simple",
+    "moins": "Ne suffit pas pour un alternateur intelligent ni une lithium",
+    "budget": "38 à 135 €, hors pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Booster de charge",
+    "pour": "Euro 6, lithium, trajets courts",
+    "plus": "Vraie charge complète, quel que soit l'alternateur",
+    "moins": "",
+    "budget": "109 à 360 €, plus 200 à 350 € de pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Sans booster : souvent 5 à 10 A en route. Avec un booster de 25 A : environ 300 Wh par heure"
+  ],
+  "attention": "",
+  "astuce": "Deux heures de route avec un booster de 25 A rendent environ 600 Wh : une journée de couple.",
+  "voir": [
+   "booster-choisir",
+   "mesurer-alternateur",
+   "fusible-demarrage",
+   "nocharge",
+   "h_bat"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/werkstatt/lade-booster-bordbatterie-wohnmobil/",
+    "titre": "Boosters de charge pour batterie de bord",
+    "langue": "de"
+   },
+   {
+    "url": "https://camperstyle.de/lexikon/ladebooster/",
+    "titre": "Le booster de charge",
+    "langue": "de"
+   },
+   {
+    "url": "https://espritcampingcar.com/booster-dc-dc-camping-car-guide/",
+    "titre": "Le booster DC-DC : dimensionner et poser",
+    "langue": "fr"
+   },
+   {
+    "url": "https://blog.piecesetpneus.com/?p=157399",
+    "titre": "Coupleur-séparateur ou chargeur DC/DC",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.victronenergy.com/upload/documents/Datasheet-Inverter-VE.Direct-250W-1600W-230V-FR.pdf",
+    "titre": "Fiche technique fabricant : convertisseurs 250 à 1 600 VA",
+    "langue": "fr"
+   },
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Fabricant : notice de grand frigo à absorption",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "booster-choisir",
+  "theme": "energie",
+  "type": "projet",
+  "titre": "Faut-il un booster de charge, et lequel ?",
+  "mots": [
+   "booster dc dc",
+   "chargeur dc-dc",
+   "booster 30a ou 50a",
+   "b2b",
+   "booster camping car prix",
+   "installer un booster",
+   "booster euro 6",
+   "booster lithium",
+   "ampérage booster"
+  ],
+  "reponse": "Oui si votre véhicule est Euro 6, si vous avez du lithium ou si vous roulez peu entre deux arrêts. Taille : environ 15 à 25 % de la capacité de la batterie, soit 20 à 25 A pour 100 Ah, 30 à 40 A pour 200 Ah.",
+  "verifier": [
+   {
+    "quoi": "La batterie",
+    "comment": "Lisez sa capacité et son type.",
+    "si": "Le courant du booster ne doit pas dépasser ce que la batterie accepte."
+   },
+   {
+    "quoi": "Ce qui existe",
+    "comment": "Regardez si un booster est déjà posé d'origine.",
+    "si": "Beaucoup de véhicules récents en ont un : il manque parfois seulement le bon réglage."
+   },
+   {
+    "quoi": "L'alternateur",
+    "comment": "Demandez sa puissance à l'atelier.",
+    "si": "Un booster de 50 A sur un petit alternateur le fatigue au ralenti."
+   }
+  ],
+  "etapes": [
+   "Faites poser près de la batterie cellule, câbles de 16 à 25 mm² selon la puissance, un fusible à chaque bout.",
+   "Vérifiez que le booster ne démarre que moteur tournant : sinon il vide la batterie moteur.",
+   "Faites régler le type de batterie, puis contrôlez la tension en roulant."
+  ],
+  "solutions": [
+   {
+    "nom": "Booster de 20 à 25 A",
+    "pour": "100 Ah",
+    "plus": "Suffit à la plupart",
+    "moins": "",
+    "budget": "109 à 220 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Booster de 30 à 50 A",
+    "pour": "200 Ah et plus",
+    "plus": "Recharge vite sur de courts trajets",
+    "moins": "Gros câbles",
+    "budget": "159 à 360 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Booster avec entrée solaire",
+    "pour": "Pas encore de solaire",
+    "plus": "Un seul appareil, pas de conflit entre soleil et moteur",
+    "moins": "Puissance de panneau limitée",
+    "budget": "environ 200 à 350 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Pose : 2 à 3 heures, environ 200 à 350 €"
+  ],
+  "attention": "Au-dessus de 25 A, ou au moindre doute sur le véhicule, c'est un travail d'atelier.",
+  "astuce": "",
+  "voir": [
+   "recharger-en-roulant",
+   "passer-au-lithium",
+   "lithium-alternateur",
+   "booster-et-solaire",
+   "p_booster"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/werkstatt/lade-booster-bordbatterie-wohnmobil/",
+    "titre": "Boosters de charge pour batterie de bord",
+    "langue": "de"
+   },
+   {
+    "url": "https://camperstyle.de/lexikon/ladebooster/",
+    "titre": "Le booster de charge",
+    "langue": "de"
+   },
+   {
+    "url": "https://espritcampingcar.com/booster-dc-dc-camping-car-guide/",
+    "titre": "Le booster DC-DC : dimensionner et poser",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/chargeur-dcdc-booster-pour-camping-car/29604-em-boost-20-mppt.html",
+    "titre": "Fiche produit : booster avec entrée solaire",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-chargeur-booster-1.html",
+    "titre": "Prix relevés : boosters de charge",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.victronenergy.com/blog/2019/10/07/careful-alternator-charging-lithium/",
+    "titre": "Recharger une batterie lithium avec un alternateur",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "booster-et-solaire",
+  "theme": "energie",
+  "type": "panne",
+  "titre": "Mon booster et mon panneau solaire se gênent",
+  "mots": [
+   "solaire et booster en même temps",
+   "le solaire coupe le booster",
+   "booster s'arrête quand il y a du soleil",
+   "deux chargeurs en même temps",
+   "charge alternateur et solaire"
+  ],
+  "reponse": "Chaque chargeur regarde la même batterie. Si le soleil fait monter la tension, le booster croit la batterie pleine et ralentit, ou l'inverse. Le plus souvent, ce n'est pas une panne : l'essentiel est que la batterie arrive pleine.",
+  "verifier": [
+   {
+    "quoi": "Un par un",
+    "comment": "Notez les ampères en roulant avec le panneau couvert, puis découvert.",
+    "si": "Les deux marchent seuls : ils ne sont pas en panne, ils se partagent le travail."
+   },
+   {
+    "quoi": "Les réglages",
+    "comment": "Même type de batterie sur le booster et le régulateur ?",
+    "si": "Réglages différents : l'un s'arrête trop tôt. Mettez les mêmes."
+   },
+   {
+    "quoi": "Le résultat",
+    "comment": "Le niveau à l'arrivée.",
+    "si": "Batterie pleine : rien à faire."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Accorder les deux réglages",
+    "pour": "En premier",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Booster avec entrée solaire",
+    "pour": "Les deux se bloquent vraiment",
+    "plus": "Un seul appareil gère les deux sources",
+    "moins": "",
+    "budget": "environ 200 à 350 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "booster-choisir",
+   "solaire-charge-en-pause",
+   "regulateur-solaire"
+  ],
+  "sources": [
+   {
+    "url": "https://camperstyle.de/lexikon/ladebooster/",
+    "titre": "Le booster de charge",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/chargeur-dcdc-booster-pour-camping-car/29604-em-boost-20-mppt.html",
+    "titre": "Fiche produit : booster avec entrée solaire",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/lade-booster-bordbatterie-wohnmobil/",
+    "titre": "Boosters de charge pour batterie de bord",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "fusible-demarrage",
+  "theme": "energie",
+  "type": "panne",
+  "titre": "Le gros fusible saute quand je démarre après avoir vidé la batterie cellule",
+  "mots": [
+   "fusible jumbo",
+   "fusible 40a grille",
+   "fusible batterie moteur grillé",
+   "porte fusible fondu",
+   "batterie cellule vide plus de charge en roulant",
+   "fusible liaison batteries",
+   "fusible 50 ampères saute"
+  ],
+  "reponse": "Une batterie cellule très vide avale beaucoup de courant dès que le moteur tourne : le gros fusible de liaison fond. Ensuite, elle ne se recharge plus en roulant. Rechargez d'abord à la borne, puis changez le fusible.",
+  "verifier": [
+   {
+    "quoi": "Le fusible",
+    "comment": "Moteur arrêté, clé retirée, cherchez les gros fusibles près de chaque batterie.",
+    "si": "Fondu ou noirci : c'est lui. Porte-fusible fondu ou brun : la pièce est à changer aussi."
+   },
+   {
+    "quoi": "La batterie",
+    "comment": "Mesurez la batterie cellule.",
+    "si": "Sous 11 V : ne démarrez pas pour la recharger, passez par le 230 V."
+   }
+  ],
+  "etapes": [
+   "Rechargez la batterie cellule à la borne pendant 24 h.",
+   "Remplacez le fusible par le même calibre, jamais plus fort.",
+   "Moteur tournant, vérifiez que la tension cellule monte au-dessus de 13,5 V."
+  ],
+  "solutions": [
+   {
+    "nom": "Fusible de rechange à bord",
+    "pour": "Avant chaque voyage",
+    "plus": "Dépannage en deux minutes",
+    "moins": "Prendre le bon format et le bon calibre",
+    "budget": "quelques euros",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Porte-fusible et câble refaits",
+    "pour": "Plastique fondu",
+    "plus": "",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Booster de charge",
+    "pour": "Cela arrive souvent",
+    "plus": "Limite le courant : le fusible ne saute plus",
+    "moins": "",
+    "budget": "109 à 220 €, hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Un fusible plus fort laisse chauffer le câble sous le plancher : risque de feu.",
+  "astuce": "",
+  "voir": [
+   "recharger-en-roulant",
+   "fusible-trouver",
+   "boitier-electrique-chauffe",
+   "burn"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/bordtechnik-einmaleins-einsteiger-tipps-fuer-den-campingurlaub/",
+    "titre": "Technique de bord pour débutants",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/changer-un-fusible-dans-un-camping-car",
+    "titre": "Changer un fusible dans un camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://espritcampingcar.com/booster-dc-dc-camping-car-guide/",
+    "titre": "Le booster DC-DC : dimensionner et poser",
+    "langue": "fr"
+   },
+   {
+    "url": "https://blog.piecesetpneus.com/?p=157399",
+    "titre": "Coupleur-séparateur ou chargeur DC/DC",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "fusible-trouver",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Où sont les fusibles, et comment en changer un ?",
+  "mots": [
+   "boite à fusibles",
+   "où sont les fusibles cellule",
+   "fusible grillé",
+   "fusible 12v",
+   "quel fusible pour la pompe",
+   "fusible qui grille de temps en temps",
+   "tester un fusible",
+   "fusible de rechange",
+   "couleur des fusibles"
+  ],
+  "reponse": "Il y a trois endroits : sur ou près du bloc électrique de la cellule (sous un siège, dans une penderie, une soute), près de chaque batterie pour les gros, et sous le tableau de bord pour la partie véhicule. On remplace toujours par le même calibre.",
+  "verifier": [
+   {
+    "quoi": "Le bon fusible",
+    "comment": "Regardez le schéma sur le couvercle du bloc ou dans la notice.",
+    "si": "Pompe, éclairage, frigo et chauffage ont chacun le leur."
+   },
+   {
+    "quoi": "À l'œil",
+    "comment": "Tirez-le avec la petite pince et regardez le fil au milieu.",
+    "si": "Fil coupé ou noirci : grillé."
+   },
+   {
+    "quoi": "Au multimètre",
+    "comment": "Fusible sorti, position « bip », une pointe sur chaque patte.",
+    "si": "Pas de bip : grillé."
+   }
+  ],
+  "etapes": [
+   "Coupez le bouton général 12 V et débranchez la borne.",
+   "Sortez le fusible, notez sa couleur et son chiffre.",
+   "Mettez un fusible du même chiffre et du même format.",
+   "Rallumez. S'il saute aussitôt, arrêtez : il y a un court-circuit, c'est pour l'atelier."
+  ],
+  "solutions": [
+   {
+    "nom": "Boîte de fusibles assortis et pince",
+    "pour": "À garder à bord",
+    "plus": "Évite de perdre une soirée",
+    "moins": "",
+    "budget": "quelques euros",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Recherche de panne",
+    "pour": "Un fusible qui grille de temps en temps",
+    "plus": "Un fil frotte ou un appareil force",
+    "moins": "Notez quand cela arrive : route, pluie, pompe",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Couleurs habituelles : 3 A violet, 5 A beige, 10 A rouge, 20 A jaune, 30 A vert"
+  ],
+  "attention": "Jamais de fusible plus fort, ni de fil, ni de papier métallique : le câble prendrait feu à sa place.",
+  "astuce": "Prenez en photo le couvercle du bloc électrique : vous l'aurez dans le téléphone le jour de la panne.",
+  "voir": [
+   "no12v",
+   "burn",
+   "fusible-demarrage",
+   "lire-tableau-commande"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/changer-un-fusible-dans-un-camping-car",
+    "titre": "Changer un fusible dans un camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://faq.carado.com/hc/da/article_attachments/27606915685149",
+    "titre": "Manuel d'utilisation constructeur (camping-cars, édition française)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/booster-de-charge-mbb-50-amp-eza.html",
+    "titre": "Fiche produit : booster de charge 50 A",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "centrale-introuvable",
+  "theme": "energie",
+  "type": "panne",
+  "titre": "Mon bloc électrique ou mon tableau est en panne et la pièce n'existe plus",
+  "mots": [
+   "centrale électrique ancienne",
+   "tableau de commande mort",
+   "pièce introuvable camping car ancien",
+   "réparer carte électronique",
+   "ne266 en panne",
+   "elektroblock hs",
+   "tableau de commande bloqué",
+   "écran éteint cellule",
+   "tablette de commande qui affiche n'importe quoi",
+   "tablette qui vide la batterie",
+   "réinitialiser tableau de commande"
+  ],
+  "reponse": "Avant de le condamner, réinitialisez-le : beaucoup de tableaux se bloquent après une batterie très basse. Sinon, des ateliers d'électronique réparent les cartes de camping-car, ce qui coûte souvent moins qu'un bloc neuf.",
+  "verifier": [
+   {
+    "quoi": "L'alimentation",
+    "comment": "Mesurez la batterie cellule et regardez les deux gros fusibles du bloc.",
+    "si": "Moins de 11 V ou fusible fondu : le tableau n'est pas en cause."
+   },
+   {
+    "quoi": "Le redémarrage",
+    "comment": "Tout éteint, borne débranchée, panneau couvert : coupez la batterie avec le coupe-batterie, attendez quelques minutes, remettez.",
+    "si": "L'écran repart : c'était un blocage."
+   },
+   {
+    "quoi": "Le câble du tableau",
+    "comment": "Regardez s'il est bien enfoncé des deux côtés.",
+    "si": "Un connecteur sorti éteint tout l'écran."
+   }
+  ],
+  "etapes": [
+   "Notez la marque, le modèle et les chiffres au dos ou sur le côté du bloc, et prenez des photos des prises avant tout démontage par l'atelier."
+  ],
+  "solutions": [
+   {
+    "nom": "Redémarrage",
+    "pour": "Blocage après batterie vide",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Réparation de la carte par un atelier d'électronique",
+    "pour": "Pièce introuvable ou chère",
+    "plus": "Garde le câblage d'origine",
+    "moins": "Quelques jours sans électricité, transport en plus",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Pièce d'occasion chez un démolisseur de camping-cars",
+    "pour": "Vieux modèle",
+    "plus": "Moins cher",
+    "moins": "Même numéro exact, sans garantie longue",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Bloc actuel posé à la place",
+    "pour": "Plus rien d'autre",
+    "plus": "Prêt pour le lithium et le solaire",
+    "moins": "Câblage à refaire",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Un bloc électrique contient du 230 V : ne l'ouvrez pas.",
+  "astuce": "",
+  "voir": [
+   "lire-tableau-commande",
+   "no12v",
+   "fusible-trouver"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/panne-de-panneau-de-controle-ne266-d/286624",
+    "titre": "Discussion : tableau de commande ancien en panne",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/surchauffe-ebox-reich-sur-burstner/270183",
+    "titre": "Discussion : boîtier électrique qui surchauffe",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.repturn.com/en/manufacturer/nordelettronica-en/",
+    "titre": "Atelier de réparation de tableaux et blocs électriques de camping-car",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.prestigeautoconcept.fr/tableau-de-commande-cellule-camping-car-adria/",
+    "titre": "Tableau de commande cellule : pannes et réinitialisation",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "batterie-moteur-vide",
+  "theme": "energie",
+  "type": "panne",
+  "titre": "La batterie du moteur se vide à l'arrêt",
+  "mots": [
+   "batterie porteur vide",
+   "batterie démarrage à plat",
+   "voyant batterie moteur rouge",
+   "batterie moteur déchargée après un mois",
+   "consommation parasite",
+   "batterie moteur se vide toute seule",
+   "camping car ne démarre plus après hiver",
+   "b1 faible",
+   "maintenir la batterie moteur"
+  ],
+  "reponse": "Un véhicule récent consomme un peu en permanence : alarme, clés, calculateurs, traceur. En quelques semaines d'arrêt, le moteur peut ne plus démarrer. Il faut l'entretenir, ou trouver un courant anormal.",
+  "verifier": [
+   {
+    "quoi": "La tension",
+    "comment": "Le lendemain d'un trajet, véhicule fermé.",
+    "si": "12,6 V : bonne. 12,2 V : à recharger. 11,8 V : vide ou fatiguée."
+   },
+   {
+    "quoi": "Moteur en marche",
+    "comment": "Mesurez de nouveau.",
+    "si": "13,8 à 14,8 V : l'alternateur charge. Plus bas : atelier."
+   },
+   {
+    "quoi": "Ce qui est ajouté",
+    "comment": "Traceur, alarme, autoradio, caméra, prise USB branchés sur cette batterie ?",
+    "si": "Débranchez-les un par un entre deux arrêts d'une semaine."
+   },
+   {
+    "quoi": "Le voyant du tableau",
+    "comment": "Rouge alors que la batterie est bonne ?",
+    "si": "Fusible de mesure ou fil du tableau : l'atelier le trouve vite."
+   }
+  ],
+  "etapes": [
+   "Pour une longue immobilisation, contrôlez-la chaque mois et rechargez-la dès qu'elle passe sous 12,5 V.",
+   "Ne la débranchez pas sur un véhicule récent sans lire la notice : messages d'erreur possibles."
+  ],
+  "solutions": [
+   {
+    "nom": "Roulez une bonne heure",
+    "pour": "Tous les mois",
+    "plus": "Gratuit, et bon pour tout le véhicule",
+    "moins": "Dix minutes ne suffisent pas",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Chargeur d'entretien",
+    "pour": "Prise de courant à portée",
+    "plus": "La batterie dure plus longtemps",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Régulateur solaire à double sortie",
+    "pour": "Véhicule dehors",
+    "plus": "Entretient les deux batteries",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Recherche du courant anormal",
+    "pour": "Vide en moins de deux semaines",
+    "plus": "",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Batterie neuve",
+    "pour": "Plus de 5 ans et tension basse",
+    "plus": "",
+    "moins": "Même type que l'origine, surtout avec arrêt automatique du moteur",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Courant normal à l'arrêt : 20 à 50 mA. Au-dessus de 100 mA : à faire contrôler",
+   "50 mA pendant 30 jours : 36 Ah de perdus"
+  ],
+  "attention": "",
+  "astuce": "À la borne, beaucoup de camping-cars entretiennent aussi la batterie moteur, mais pas tous : vérifiez que sa tension monte quand vous êtes branché.",
+  "voir": [
+   "start",
+   "p_batmoteur",
+   "x_batmot230",
+   "hivernage-batteries",
+   "coupe-batterie"
+  ],
+  "sources": [
+   {
+    "url": "https://blog.piecesetpneus.com/?p=160348",
+    "titre": "Mesurer une fuite de courant sur la batterie moteur",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/voyant-batterie-moteur-rouge-sur-tableau-de-commande/379727",
+    "titre": "Discussion : voyant batterie moteur rouge",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camper.help/winter-checkliste/",
+    "titre": "Liste de contrôle pour l'hiver",
+    "langue": "de"
+   },
+   {
+    "url": "https://faq.carado.com/hc/da/article_attachments/27606915685149",
+    "titre": "Manuel d'utilisation constructeur (camping-cars, édition française)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/securite-caravane/protection-antivol/alarmes-thitronik/tracker-gps-pro-finder-thitronik-10042.html",
+    "titre": "Fiche produit : traceur GPS",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/kaufberatung/solaranlage-wohnmobil-strom-energie-autarkie/",
+    "titre": "Guide d'achat solaire pour camping-car",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "pile-combustible",
+  "theme": "energie",
+  "type": "projet",
+  "titre": "La pile à combustible vaut-elle son prix ?",
+  "mots": [
+   "pile à combustible camping car",
+   "efoy",
+   "méthanol camping car",
+   "générateur silencieux",
+   "électricité l'hiver sans soleil",
+   "pile methanol avis"
+  ],
+  "reponse": "Seulement si vous passez de longues périodes d'hiver loin des bornes. Elle recharge toute seule, sans bruit, de jour comme de nuit, mais elle coûte plus que tout le reste réuni et boit du méthanol.",
+  "verifier": [
+   {
+    "quoi": "Vos nuits d'hiver sans borne",
+    "comment": "Comptez-les.",
+    "si": "Moins de 30 par an : des nuits au camping reviennent bien moins cher."
+   },
+   {
+    "quoi": "Ce que vous avez déjà",
+    "comment": "Booster et solaire sont-ils posés ?",
+    "si": "Commencez par eux, bien moins chers."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Quelques nuits au camping l'hiver",
+    "pour": "Usage occasionnel",
+    "plus": "Aucun achat",
+    "moins": "",
+    "budget": "prix des nuits",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Booster et batterie lithium",
+    "pour": "Vous roulez tous les 2 ou 3 jours",
+    "plus": "Couvre la plupart des hivers",
+    "moins": "",
+    "budget": "environ 1 000 à 1 900 € posé",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Pile de 80 Ah par jour",
+    "pour": "Couple, hiver au même endroit",
+    "plus": "Environ 960 Wh par jour par tous les temps",
+    "moins": "Bidons à acheter et à ranger",
+    "budget": "environ 3 100 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Pile de 150 Ah par jour",
+    "pour": "Télétravail, frigo électrique l'hiver",
+    "plus": "Environ 1 800 Wh par jour",
+    "moins": "",
+    "budget": "environ 5 100 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Bidon de 10 litres : 65 à 69 €, soit environ 11 000 Wh",
+   "Marche entre -20 et +40 °C"
+  ],
+  "attention": "Le méthanol est toxique et inflammable : seulement les bidons du fabricant, bouchés, arrimés, hors de portée des enfants.",
+  "astuce": "",
+  "voir": [
+   "h_efoy",
+   "solaire-hiver",
+   "sans-se-brancher-hiver",
+   "g_efoy"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29573-20-ans-de-solutions-energetiques-autonomes-pour-les-camping-cars-avec-efoy/",
+    "titre": "Pile à combustible : modèles, prix et consommation",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/19072-efoy-efoy-150.html",
+    "titre": "Fiche produit : pile à combustible",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/camping-autonome.php",
+    "titre": "TCS : rendre son camping-car autonome",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "eolienne",
+  "theme": "energie",
+  "type": "projet",
+  "titre": "Une petite éolienne sur mon camping-car, bonne idée ?",
+  "mots": [
+   "éolienne camping car",
+   "éolienne portable",
+   "recharger avec le vent",
+   "mat éolienne van"
+  ],
+  "reponse": "Rarement. Il faut un mât, un endroit très venté et la sortir à chaque arrêt. Le même argent mis dans un panneau solaire ou un booster donne beaucoup plus de courant.",
+  "verifier": [
+   {
+    "quoi": "Le vent chez vous",
+    "comment": "Dormez-vous surtout en bord de mer ouvert ou en Écosse, à l'année ?",
+    "si": "Non : passez votre chemin."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Panneau solaire en plus",
+    "pour": "Presque tout le monde",
+    "plus": "Rien à sortir ni à surveiller",
+    "moins": "Faible en hiver",
+    "budget": "163 à 450 € le kit",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Booster de charge",
+    "pour": "L'hiver",
+    "plus": "Marche par tous les temps, dès qu'on roule",
+    "moins": "",
+    "budget": "109 à 360 €, hors pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Petite éolienne démontable",
+    "pour": "Longs séjours sur une côte ventée",
+    "plus": "Tourne aussi la nuit",
+    "moins": "Mât, bruit, voisins, règlement du lieu",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Une éolienne de 300 W doit tourner 4 heures à plein régime pour remettre 100 Ah"
+  ],
+  "attention": "Un mât qui tombe blesse : rentrez-la dès que le vent forcit.",
+  "astuce": "",
+  "voir": [
+   "solaire-combien-watts",
+   "solaire-hiver",
+   "booster-choisir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/28649-les-generateurs-2-5-lenergie-eolienne/",
+    "titre": "L'énergie éolienne à bord",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "station-ou-installation",
+  "theme": "energie",
+  "type": "projet",
+  "titre": "Station d'énergie portable ou vraie installation ?",
+  "mots": [
+   "station électrique portable",
+   "batterie nomade",
+   "power station",
+   "générateur solaire",
+   "station énergie camping car",
+   "batterie portable 1000w",
+   "groupe électrogène silencieux batterie",
+   "station pour van location"
+  ],
+  "reponse": "La station portable est parfaite pour un van loué, un usage occasionnel ou un seul appareil gourmand. Pour un usage régulier, une installation fixe se recharge toute seule en roulant et au soleil, et peut grandir avec vos besoins.",
+  "verifier": [
+   {
+    "quoi": "Combien de nuits par an ?",
+    "comment": "Comptez celles sans borne.",
+    "si": "Moins de 20 : station. Plus : installation fixe."
+   },
+   {
+    "quoi": "Est-ce votre véhicule ?",
+    "comment": "Location, prêt, vente prochaine ?",
+    "si": "Station : elle repart avec vous."
+   },
+   {
+    "quoi": "Pour quel appareil ?",
+    "comment": "Lisez ses watts et multipliez par les heures.",
+    "si": "Une station de 300 Wh fait une nuit d'appareil d'apnée, pas une journée de frigo et de café."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Station d'environ 300 Wh",
+    "pour": "Téléphones, ordinateur, petite télé",
+    "plus": "Rien à poser, se recharge à la maison",
+    "moins": "Vite vide",
+    "budget": "230 à 349 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Station d'environ 1 000 Wh",
+    "pour": "Café, vélo électrique, télétravail d'une journée",
+    "plus": "Prises 230 V intégrées",
+    "moins": "Lourde, à caler pour rouler",
+    "budget": "899 à 1 199 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Lithium 100 Ah, booster et convertisseur",
+    "pour": "Usage régulier",
+    "plus": "960 Wh utilisables, recharge en roulant et au soleil sans y penser",
+    "moins": "Pose à payer",
+    "budget": "environ 560 à 1 330 €, hors chargeur et pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Chargeur rapide sur alternateur pour station",
+    "pour": "Station déjà achetée",
+    "plus": "La remplit en route bien plus vite que l'allume-cigare",
+    "moins": "À poser",
+    "budget": "environ 249 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Poids d'une station : 10 à 25 kg selon la capacité"
+  ],
+  "attention": "Une station se cale au sol pour rouler et ne reste pas en plein soleil derrière le pare-brise.",
+  "astuce": "Par l'allume-cigare, une station se charge à 100 ou 120 W au mieux : 8 à 10 heures de route pour 1 000 Wh.",
+  "voir": [
+   "p_station",
+   "passer-au-lithium",
+   "convertisseur-choisir",
+   "bilan-consommation"
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecoflow.com/fr/blog/batterie-nomade-pour-van",
+    "titre": "Batterie nomade ou installation fixe",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/28652-les-generateurs-5-5-les-batteries-portables/",
+    "titre": "Les batteries portables",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/high-tech-electricite/source-d-energie/stations-electriques-portables/",
+    "titre": "Prix relevés : stations d'énergie",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-batterie-lithium-1.html",
+    "titre": "Prix relevés : batteries lithium",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-chargeur-booster-1.html",
+    "titre": "Prix relevés : boosters de charge",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-convertisseurs-pur-sinus-1.html",
+    "titre": "Prix relevés : convertisseurs pur sinus",
+    "langue": "fr"
+   },
+   {
+    "url": "https://explorer-monde.fr/technique/quel-convertisseur-12v-220v-pour-recharger-un-velo-electrique/",
+    "titre": "Convertisseur pour recharger un vélo électrique",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "convertisseur-choisir",
+  "theme": "energie",
+  "type": "projet",
+  "titre": "Je veux du 230 V sans être branché : quel convertisseur ?",
+  "mots": [
+   "convertisseur 1500w ou 2000w",
+   "pur sinus ou quasi sinus",
+   "transformer 12v en 220",
+   "avoir du 220 sans borne",
+   "onduleur camping car",
+   "convertisseur 12v 220v",
+   "quel convertisseur choisir",
+   "convertisseur bipe et s'arrête",
+   "convertisseur se met en sécurité"
+  ],
+  "reponse": "Un convertisseur change le 12 V de la batterie en 230 V. Prenez toujours un « pur sinus », un peu plus puissant que l'appareil. Mais c'est la batterie qui décide : 1 000 W, c'est plus de 90 ampères tirés d'un coup.",
+  "verifier": [
+   {
+    "quoi": "L'appareil",
+    "comment": "Lisez les watts sur l'étiquette sous l'appareil.",
+    "si": "Ajoutez une marge : pour 1 500 W, prenez au moins 1 700 à 2 000 W."
+   },
+   {
+    "quoi": "La batterie",
+    "comment": "Watts ÷ 11 = ampères demandés.",
+    "si": "100 Ah en AGM : évitez plus de 300 à 500 W. Au-delà, lithium qui accepte ce courant."
+   },
+   {
+    "quoi": "Existe-t-il en 12 V ?",
+    "comment": "Télé, ordinateur, téléphone, glacière, ventilateur.",
+    "si": "Oui : achetez l'adaptateur 12 V, vous perdez moins et ne posez rien."
+   }
+  ],
+  "etapes": [
+   "Installez-le tout près de la batterie, avec des câbles courts et épais et un fusible adapté.",
+   "Éteignez-le dès que vous avez fini : allumé à vide, il prend 5 à 18 W, soit jusqu'à 400 Wh par jour.",
+   "Ne branchez jamais sa sortie dans une prise du véhicule : la borne et lui se rencontreraient. Pour alimenter toutes les prises, il faut un inverseur posé par l'atelier."
+  ],
+  "solutions": [
+   {
+    "nom": "Adaptateurs 12 V",
+    "pour": "Ordinateur, télé, téléphone, appareil d'apnée",
+    "plus": "Le moins de pertes",
+    "moins": "",
+    "budget": "19 à 100 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Convertisseur pur sinus de 300 à 500 W",
+    "pour": "Chargeurs, vélo électrique, petit mixeur",
+    "plus": "Se contente d'une bonne AGM",
+    "moins": "",
+    "budget": "environ 100 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "1 000 à 1 500 W",
+    "pour": "Petite cafetière, sèche-cheveux de voyage",
+    "plus": "",
+    "moins": "Lithium 100 Ah, gros câbles",
+    "budget": "135 à 310 €, hors pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "2 000 à 3 000 W",
+    "pour": "Micro-ondes, capsules, induction, clim",
+    "plus": "Presque comme à la maison",
+    "moins": "Lithium de 200 Ah ou plus",
+    "budget": "249 à 520 €, hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "10 minutes à 1 000 W prennent environ 190 Wh, soit 16 Ah"
+  ],
+  "attention": "Le 230 V d'un convertisseur électrocute comme celui d'une prise de maison.",
+  "astuce": "S'il bipe et s'arrête, la batterie est trop basse, trop petite ou les câbles trop fins : ce n'est presque jamais le convertisseur.",
+  "voir": [
+   "p_convertisseur",
+   "x_conv_prises",
+   "cafe-sans-branchement",
+   "prises-230-partout",
+   "passer-au-lithium"
+  ],
+  "sources": [
+   {
+    "url": "https://elektronik-zeit.de/wohnmobil/wechselrichter/",
+    "titre": "Convertisseur en camping-car : puissances des appareils",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/technikratgeber/wechselrichter,-laderegler-und-ladebooster-im-wohnmobil-einfach-erklaert/",
+    "titre": "Convertisseur, régulateur et booster expliqués",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.victronenergy.com/media/pg/Inverter_Smart/fr/technical-specifications.html",
+    "titre": "Fiche technique fabricant : convertisseurs 1 600 à 5 000 VA",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-convertisseurs-pur-sinus-1.html",
+    "titre": "Prix relevés : convertisseurs pur sinus",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/klimaanlage-im-wohnmobil-autark-betreiben-so-geht-s/",
+    "titre": "Faire tourner la clim sans branchement",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.victronenergy.com/media/pg/The_Wiring_Unlimited_book/fr/dc-wiring.html",
+    "titre": "Câblage en courant continu",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "prises-230-partout",
+  "theme": "energie",
+  "type": "projet",
+  "titre": "Je veux le 230 V dans toutes mes prises, branché ou non",
+  "mots": [
+   "prises qui marchent sans être branché",
+   "combiné convertisseur chargeur",
+   "inverseur de source",
+   "basculer borne batterie",
+   "relais priorité secteur",
+   "convertisseur relié aux prises d'origine"
+  ],
+  "reponse": "C'est possible avec un inverseur automatique ou un appareil qui fait chargeur et convertisseur à la fois : branché, la borne alimente les prises ; débranché, la batterie prend le relais. C'est un montage d'atelier, sans exception.",
+  "verifier": [
+   {
+    "quoi": "Vos appareils",
+    "comment": "Listez ceux qui restent branchés : frigo en 230 V, chauffe-eau, chargeur.",
+    "si": "Ils ne doivent pas marcher sur la batterie : l'atelier les met à part, sinon ils la vident en une heure."
+   },
+   {
+    "quoi": "La batterie",
+    "comment": "Au moins 100 Ah en lithium.",
+    "si": "En dessous, une simple prise dédiée suffit."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Une prise dédiée près du convertisseur",
+    "pour": "Un seul gros appareil",
+    "plus": "Simple, sans risque de mélange",
+    "moins": "Une seule prise",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Inverseur automatique avec convertisseur existant",
+    "pour": "Toutes les prises",
+    "plus": "Bascule toute seule, la borne d'abord",
+    "moins": "",
+    "budget": "environ 80 € l'inverseur, hors pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Combiné chargeur et convertisseur",
+    "pour": "Installation neuve, lithium",
+    "plus": "Un seul boîtier, bascule immédiate",
+    "moins": "Prix, poids",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Relier soi-même un convertisseur aux prises du véhicule peut envoyer du courant dans la fiche extérieure : danger de mort.",
+  "astuce": "",
+  "voir": [
+   "convertisseur-choisir",
+   "x_combine_borne",
+   "x_conv_prises",
+   "terre-differentiel"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/zubehoer/klimaanlage-im-wohnmobil-autark-betreiben-so-geht-s/",
+    "titre": "Faire tourner la clim sans branchement",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.lucampers.com/protection-contre-les-surtensions.html",
+    "titre": "Prix relevés : protections contre les surtensions",
+    "langue": "fr"
+   },
+   {
+    "url": "https://elektronik-zeit.de/wohnmobil/wechselrichter/",
+    "titre": "Convertisseur en camping-car : puissances des appareils",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.victronenergy.com/media/pg/Inverter_Smart/fr/technical-specifications.html",
+    "titre": "Fiche technique fabricant : convertisseurs 1 600 à 5 000 VA",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "cafe-sans-branchement",
+  "theme": "energie",
+  "type": "projet",
+  "titre": "Je veux mon café du matin sans être branché",
+  "mots": [
+   "machine à café camping car",
+   "nespresso en camping car",
+   "senseo sur batterie",
+   "cafetière 12v",
+   "dosettes sans 220",
+   "expresso camping",
+   "machine à café qui fait couper le convertisseur",
+   "bouilloire sans branchement"
+  ],
+  "reponse": "La cafetière italienne sur le gaz coûte 15 € et zéro watt. Votre machine à capsules peut marcher sur batterie : elle consomme peu au total, mais tire plus de 100 ampères d'un coup. Il lui faut un gros convertisseur et une batterie lithium.",
+  "verifier": [
+   {
+    "quoi": "Les watts de la machine",
+    "comment": "Étiquette dessous : 1 000 à 1 400 W le plus souvent.",
+    "si": "Convertisseur pur sinus de 1 500 à 2 000 W."
+   },
+   {
+    "quoi": "Votre batterie",
+    "comment": "AGM ou lithium ? Combien d'Ah ?",
+    "si": "Une seule AGM : elle s'écroule, le convertisseur coupe."
+   }
+  ],
+  "etapes": [
+   "Faites chauffer la machine moteur éteint, frigo et chauffage électriques coupés.",
+   "Coupez le convertisseur dès le café servi."
+  ],
+  "solutions": [
+   {
+    "nom": "Cafetière italienne au gaz",
+    "pour": "Tout le monde",
+    "plus": "Aucun watt",
+    "moins": "",
+    "budget": "14 à 25 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Expresso portable 12 V",
+    "pour": "Un ou deux cafés",
+    "plus": "80 W seulement, une prise suffit",
+    "moins": "Une tasse à la fois, plusieurs minutes",
+    "budget": "environ 62 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Cafetière 12 V",
+    "pour": "Café filtre",
+    "plus": "",
+    "moins": "170 W : prise solide, lente",
+    "budget": "environ 19 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Votre machine sur convertisseur",
+    "pour": "Vous avez déjà du lithium",
+    "plus": "Le café de la maison",
+    "moins": "",
+    "budget": "135 à 520 € le convertisseur, hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Deux cafés à capsules : environ 60 à 130 Wh, soit 5 à 11 Ah"
+  ],
+  "attention": "",
+  "astuce": "Au camping en 6 A, éteignez le chauffe-eau électrique avant de lancer la machine.",
+  "voir": [
+   "convertisseur-choisir",
+   "passer-au-lithium",
+   "borne-amperes",
+   "p_appareils"
+  ],
+  "sources": [
+   {
+    "url": "https://www.mon-camping-car.com/cafetiere-12-v-6-tasses-mestic.html",
+    "titre": "Fiche produit : cafetière 12 V",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/27158-machine-incasa-expresso-pour-se-preparer-un-bon-cafe-a-bord-de-son-camping-car/",
+    "titre": "Machine à expresso 12 V portable",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-interieur/art-de-la-table/the-ou-cafe/bouilloire-electrique-230v-1000w-1l-mestic-11190.html",
+    "titre": "Fiche produit : bouilloire 1 000 W",
+    "langue": "fr"
+   },
+   {
+    "url": "https://elektronik-zeit.de/wohnmobil/wechselrichter/",
+    "titre": "Convertisseur en camping-car : puissances des appareils",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/technikratgeber/wechselrichter,-laderegler-und-ladebooster-im-wohnmobil-einfach-erklaert/",
+    "titre": "Convertisseur, régulateur et booster expliqués",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/conversion-electrique-camping-car/350475",
+    "titre": "Discussion : cafetière de maison sans être branché",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "seche-cheveux",
+  "theme": "energie",
+  "type": "projet",
+  "titre": "Se sécher les cheveux sans être branché",
+  "mots": [
+   "sèche cheveux camping car",
+   "fohn 12v",
+   "seche cheveux 12 volts",
+   "seche cheveux sur convertisseur",
+   "brushing en camping car"
+  ],
+  "reponse": "Un sèche-cheveux de maison demande jusqu'à 2 200 W : trop pour une installation courante. Un modèle de voyage de 1 000 W passe sur un convertisseur de 1 500 W avec du lithium, ou à la borne en 6 A.",
+  "verifier": [
+   {
+    "quoi": "La puissance",
+    "comment": "Lisez l'étiquette, et la puissance en position basse.",
+    "si": "1 000 W ou moins : possible sur batterie lithium."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Le sécher aux sanitaires ou à la borne",
+    "pour": "Au camping",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Modèle de voyage de 1 000 W",
+    "pour": "Borne de 6 A, ou convertisseur déjà posé",
+    "plus": "Passe presque partout",
+    "moins": "Plus long",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Modèle sans fil rechargeable",
+    "pour": "Peu de cheveux, van",
+    "plus": "Se recharge au soleil",
+    "moins": "Environ 300 W, donc doux",
+    "budget": "plus de 100 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Modèle 12 V",
+    "pour": "Dépannage, chauffer une mèche",
+    "plus": "Prise allume-cigare",
+    "moins": "120 à 170 W : ne sèche presque pas",
+    "budget": "20 à 30 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "10 minutes à 1 000 W : environ 190 Wh, 16 Ah"
+  ],
+  "attention": "Jamais dans la douche ni les mains mouillées, même sur convertisseur.",
+  "astuce": "",
+  "voir": [
+   "convertisseur-choisir",
+   "borne-amperes"
+  ],
+  "sources": [
+   {
+    "url": "https://www.pincamp.de/magazin/ratgeber/tipps-tricks/foen-im-wohnmobil",
+    "titre": "Sèche-cheveux en camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://elektronik-zeit.de/wohnmobil/wechselrichter/",
+    "titre": "Convertisseur en camping-car : puissances des appareils",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-convertisseurs-pur-sinus-1.html",
+    "titre": "Prix relevés : convertisseurs pur sinus",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "micro-ondes-batterie",
+  "theme": "energie",
+  "type": "projet",
+  "titre": "Mon micro-ondes peut-il marcher sur la batterie ?",
+  "mots": [
+   "micro onde sans branchement",
+   "micro ondes 12v",
+   "micro onde sur convertisseur",
+   "micro ondes van",
+   "micro ondes 800w convertisseur"
+  ],
+  "reponse": "Oui avec du lithium et un convertisseur pur sinus d'environ 2 000 W. Attention : « 800 W » est la puissance de cuisson, l'appareil en prend 1 200 à 1 500. Pour réchauffer 5 minutes, il consomme peu.",
+  "verifier": [
+   {
+    "quoi": "Les vrais watts",
+    "comment": "Lisez la puissance absorbée au dos, pas celle de la porte.",
+    "si": "1 300 W : convertisseur de 1 800 à 2 000 W."
+   },
+   {
+    "quoi": "La batterie",
+    "comment": "Capacité et courant maximal acceptés.",
+    "si": "Moins de 150 Ah en lithium : risque de coupure."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Réchauffer au gaz",
+    "pour": "Une poêle et un couvercle",
+    "plus": "Aucun achat",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Petit micro-ondes 12 V",
+    "pour": "Van, chauffeur",
+    "plus": "Sans convertisseur",
+    "moins": "55 A : branché directement à la batterie avec fusible, plat plus long à chauffer",
+    "budget": "environ 394 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Micro-ondes 230 V et convertisseur de 2 000 W",
+    "pour": "Lithium de 150 à 200 Ah déjà posé",
+    "plus": "Comme à la maison",
+    "moins": "",
+    "budget": "249 à 520 € le convertisseur, hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "5 minutes : environ 120 Wh, soit 10 Ah"
+  ],
+  "attention": "",
+  "astuce": "Sur une borne de 6 A, coupez tout le reste avant de le lancer.",
+  "voir": [
+   "convertisseur-choisir",
+   "x_microondes",
+   "passer-au-lithium",
+   "borne-amperes"
+  ],
+  "sources": [
+   {
+    "url": "https://elektronik-zeit.de/wohnmobil/wechselrichter/",
+    "titre": "Convertisseur en camping-car : puissances des appareils",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/micro-ondes-camping-car-caravane-et-van/399-camp4-micro-ondes-portatif-12230-v.html",
+    "titre": "Fiche produit : micro-ondes 12 V et 230 V",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/technikratgeber/wechselrichter,-laderegler-und-ladebooster-im-wohnmobil-einfach-erklaert/",
+    "titre": "Convertisseur, régulateur et booster expliqués",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-convertisseurs-pur-sinus-1.html",
+    "titre": "Prix relevés : convertisseurs pur sinus",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "clim-batterie",
+  "theme": "energie",
+  "type": "projet",
+  "titre": "Faire tourner la clim sans être branché",
+  "mots": [
+   "clim sur batterie",
+   "climatiseur 12v",
+   "clim de toit sur convertisseur",
+   "clim la nuit sans 220",
+   "climatisation autonome",
+   "combien de batterie pour la clim"
+  ],
+  "reponse": "C'est possible mais cher : une clim de toit prend 500 à 800 W pendant des heures. Il faut environ 300 Ah de lithium et un convertisseur puissant pour 4 à 6 heures. Pour dormir au frais, un ventilateur et l'ombre règlent souvent le problème.",
+  "verifier": [
+   {
+    "quoi": "La clim",
+    "comment": "Lisez watts et courant de démarrage dans la notice.",
+    "si": "La pointe au démarrage dépasse plusieurs fois le chiffre affiché : c'est elle qui fait couper."
+   },
+   {
+    "quoi": "Le but",
+    "comment": "Refroidir une cellule brûlante l'après-midi, ou dormir la nuit ?",
+    "si": "La nuit : une clim 12 V suffit. L'après-midi : la borne."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Ombre, rideaux isolants, aération la nuit",
+    "pour": "Tout le monde",
+    "plus": "Presque gratuit",
+    "moins": "",
+    "budget": "0 à 150 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Ventilateur 12 V et lanterneau motorisé",
+    "pour": "Nuits chaudes",
+    "plus": "6 à 36 W : une AGM suffit",
+    "moins": "Ne refroidit pas l'air",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Nuit au camping en 6 ou 10 A",
+    "pour": "Canicule",
+    "plus": "La clim de toit marche normalement",
+    "moins": "",
+    "budget": "prix de la nuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Clim 12 V à compresseur",
+    "pour": "Dormir sans borne",
+    "plus": "10 à 30 A, sans convertisseur",
+    "moins": "Batterie de 200 Ah au moins pour une nuit",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Clim de toit, 300 Ah en lithium, gros convertisseur",
+    "pour": "Gros budget",
+    "plus": "4 à 6 h 30 de froid",
+    "moins": "Recharge longue : solaire et booster aussi",
+    "budget": "plus de 1 500 € de matériel, hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "42 à 67 Ah par heure sur la batterie pour une clim de toit",
+   "400 W de panneaux ajoutent 2 à 3 heures en plein été"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "h_clim",
+   "convertisseur-choisir",
+   "x_picclim",
+   "borne-amperes"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/zubehoer/klimaanlage-im-wohnmobil-autark-betreiben-so-geht-s/",
+    "titre": "Faire tourner la clim sans branchement",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29490-selection-de-climatiseurs-et-rafraichisseurs-pour-camping-cars/",
+    "titre": "Sélection de climatiseurs et rafraîchisseurs",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.dometic.com/fr-ch/produit/dometic-coolair-rtx-2000-12v-9620001310",
+    "titre": "Fabricant : climatiseur 12 V",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/climatisation-pour-camping-car/13255-truma-aventa-comfort.html",
+    "titre": "Fiche produit : climatiseur de toit 230 V",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-interieur/equipement-cabine-cellule/equipement-pour-la-cabine/ventilateur-12v-oscillant-noir-5462.html",
+    "titre": "Fiche produit : ventilateur 12 V oscillant",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-batterie-lithium-1.html",
+    "titre": "Prix relevés : batteries lithium",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "induction-batterie",
+  "theme": "energie",
+  "type": "projet",
+  "titre": "Cuisiner à l'induction sans être branché",
+  "mots": [
+   "plaque induction camping car",
+   "induction sur batterie",
+   "cuisiner électrique van",
+   "plaque induction convertisseur",
+   "remplacer gaz par induction"
+  ],
+  "reponse": "Possible seulement avec une grosse installation : au moins 200 Ah en lithium, un convertisseur de 2 000 à 3 000 W et de quoi recharger 1 000 Wh par jour. Au camping en revanche, une plaque réglée bas passe sur 6 ou 10 A.",
+  "verifier": [
+   {
+    "quoi": "La puissance réglable",
+    "comment": "Votre plaque descend-elle à 1 000 W ?",
+    "si": "Oui : elle passe à la borne en 6 A et sur un convertisseur de 1 500 W."
+   },
+   {
+    "quoi": "Votre recharge",
+    "comment": "Pouvez-vous remettre 1 000 Wh chaque jour ?",
+    "si": "Non : gardez le gaz comme cuisson principale."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Garder le gaz",
+    "pour": "Presque tout le monde",
+    "plus": "Aucun courant",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Plaque à induction portable à la borne",
+    "pour": "Au camping",
+    "plus": "Économise le gaz",
+    "moins": "Rien sans borne",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Lithium de 200 à 300 Ah et convertisseur de 3 000 W",
+    "pour": "Vivre sans gaz",
+    "plus": "",
+    "moins": "Lourd en budget",
+    "budget": "plus de 1 000 € de matériel, hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Une demi-heure de cuisson : environ 1 000 Wh pris sur la batterie à pleine puissance"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "p_induction",
+   "sans-gaz-tout-electrique",
+   "convertisseur-choisir",
+   "borne-amperes"
+  ],
+  "sources": [
+   {
+    "url": "https://www.dometic.com/en/product/dometic-cvi1350-9600050570",
+    "titre": "Fabricant : plaque à induction 2 300 W",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-batterie-lithium-1.html",
+    "titre": "Prix relevés : batteries lithium",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-convertisseurs-pur-sinus-1.html",
+    "titre": "Prix relevés : convertisseurs pur sinus",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/technikratgeber/wechselrichter,-laderegler-und-ladebooster-im-wohnmobil-einfach-erklaert/",
+    "titre": "Convertisseur, régulateur et booster expliqués",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "sans-gaz-tout-electrique",
+  "theme": "energie",
+  "type": "projet",
+  "titre": "Vivre sans gaz, tout à l'électrique : est-ce possible ?",
+  "mots": [
+   "camping car sans gaz",
+   "tout électrique",
+   "supprimer le gaz",
+   "chauffage gasoil et induction",
+   "plus de bouteille de gaz",
+   "van sans gaz"
+  ],
+  "reponse": "Oui, avec trois changements : chauffage et eau chaude au gazole, frigo à compresseur, plaque à induction ou réchaud au gazole. Comptez environ 1 500 à 2 500 Wh par jour : c'est plusieurs fois les besoins d'un camping-car au gaz.",
+  "verifier": [
+   {
+    "quoi": "Le bilan",
+    "comment": "Frigo 270 à 560 Wh, chauffage gazole 260 à 400 Wh, cuisson 500 à 1 000 Wh, le reste 300 à 500 Wh.",
+    "si": "Additionnez : c'est ce qu'il faut remettre chaque jour."
+   },
+   {
+    "quoi": "La recharge en hiver",
+    "comment": "Que donnez-vous à la batterie en décembre ?",
+    "si": "Sans route ni borne régulière, cela ne tient pas."
+   },
+   {
+    "quoi": "Neuf ou à transformer ?",
+    "comment": "Transformer un véhicule au gaz coûte cher.",
+    "si": "Le plus simple est de l'acheter ainsi."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Garder une seule petite bouteille pour cuisiner",
+    "pour": "Le plus raisonnable",
+    "plus": "Une bouteille dure des mois",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Chauffage au gazole seulement",
+    "pour": "Hiver, étranger",
+    "plus": "Plus de bouteille à trouver en route",
+    "moins": "Bruit, consommation électrique la nuit",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Tout électrique avec 300 Ah en lithium, solaire et booster",
+    "pour": "Projet complet",
+    "plus": "Aucun gaz à bord",
+    "moins": "Budget de plusieurs milliers d'euros",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Une installation de gaz inutilisée doit être mise hors service par un professionnel.",
+  "astuce": "",
+  "voir": [
+   "induction-batterie",
+   "chauffage-vide-batterie",
+   "passer-au-lithium",
+   "bilan-consommation"
+  ],
+  "sources": [
+   {
+    "url": "https://camperstyle.de/autark-campen-so-planst-du-strom-gas-und-wasser-richtig-mit-3-rechnern-424094/",
+    "titre": "Vivre sans branchement : électricité, gaz, eau",
+    "langue": "de"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0510/2800/0922/files/Air-heaters-flyer-rev.5.pdf",
+    "titre": "Fabricant : chauffages au gazole 2 et 4 kW",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.dometic.com/en/product/dometic-cvi1350-9600050570",
+    "titre": "Fabricant : plaque à induction 2 300 W",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.dometic.com/fr-ch/produit/dometic-coolair-rtx-2000-12v-9620001310",
+    "titre": "Fabricant : climatiseur 12 V",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.lesmanalas.com/camping-car/autonomie/electricite-en-camping-car-notre-autonomie-apres-plusieurs-annees-de-voyage/",
+    "titre": "Électricité en camping-car : retour d'expérience de plusieurs années",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/frigo-a-absorption-ou-a-compression-lequel-choisir-pour-son-camping-car/",
+    "titre": "Frigo à absorption ou à compression ?",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "velo-electrique",
+  "theme": "energie",
+  "type": "projet",
+  "titre": "Recharger mes vélos électriques sans aller au camping",
+  "mots": [
+   "recharger vae en camping car",
+   "charger batterie vélo électrique",
+   "chargeur 12v pour vélo",
+   "batterie de vélo sur convertisseur",
+   "recharger vélo électrique en roulant",
+   "trottinette électrique camping car"
+  ],
+  "reponse": "Oui. Une batterie de vélo de 500 Wh prend environ 600 Wh à votre batterie, soit 50 Ah. Le mieux est de la recharger pendant la route ou au milieu de la journée quand le soleil donne, avec un convertisseur pur sinus de 300 à 500 W.",
+  "verifier": [
+   {
+    "quoi": "Le chargeur",
+    "comment": "Lisez les watts : 80 à 250 W.",
+    "si": "Convertisseur d'au moins 300 W, 500 W pour un chargeur rapide."
+   },
+   {
+    "quoi": "La réserve",
+    "comment": "Votre batterie peut-elle donner 50 Ah par vélo ?",
+    "si": "Une seule AGM de 100 Ah : un vélo, et plus rien pour la soirée."
+   }
+  ],
+  "etapes": [
+   "Branchez le vélo à midi ou en roulant, pas le soir.",
+   "Un seul vélo à la fois.",
+   "Rechargez à 80 % si cela suffit pour la sortie du lendemain."
+  ],
+  "solutions": [
+   {
+    "nom": "Recharger pendant une nuit au camping",
+    "pour": "Une fois par semaine",
+    "plus": "Aucun achat",
+    "moins": "",
+    "budget": "prix de la nuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Convertisseur pur sinus de 300 à 500 W",
+    "pour": "Chargeur d'origine",
+    "plus": "Marche avec tous les vélos",
+    "moins": "Pertes d'environ 10 %",
+    "budget": "environ 100 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Chargeur 12 V direct pour vélo",
+    "pour": "Pas de convertisseur",
+    "plus": "Moins de pertes",
+    "moins": "Doit correspondre exactement à la marque et à la tension",
+    "budget": "environ 99 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Plus de solaire et de lithium",
+    "pour": "Deux vélos, tous les jours",
+    "plus": "",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Une charge complète dure 3 à 6 heures",
+   "Une prise allume-cigare ne donne que 120 W environ"
+  ],
+  "attention": "Chargez sous surveillance, sur une surface qui ne brûle pas, jamais devant la porte ni en dormant. Jamais une batterie tombée ou abîmée.",
+  "astuce": "",
+  "voir": [
+   "h_vae",
+   "convertisseur-choisir",
+   "bilan-consommation"
+  ],
+  "sources": [
+   {
+    "url": "https://explorer-monde.fr/technique/quel-convertisseur-12v-220v-pour-recharger-un-velo-electrique/",
+    "titre": "Convertisseur pour recharger un vélo électrique",
+    "langue": "fr"
+   },
+   {
+    "url": "https://solardeal.fr/blogs/guide-solaire-autonomie/recharger-un-velo-electrique-avec-un-convertisseur-12v-220v",
+    "titre": "Recharger un vélo électrique avec un convertisseur",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/23511-chargeur-12v-de-batteries-vae-pour-les-camping-cars/",
+    "titre": "Chargeur 12 V pour vélo électrique",
+    "langue": "fr"
+   },
+   {
+    "url": "https://elektronik-zeit.de/wohnmobil/wechselrichter/",
+    "titre": "Convertisseur en camping-car : puissances des appareils",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.economie.gouv.fr/dgccrf/actualites-dgccrf/les-neuf-regles-dor-de-la-securite-des-batteries-au-lithium",
+    "titre": "Les neuf règles d'or de la sécurité des batteries au lithium",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "cpap",
+  "theme": "energie",
+  "type": "projet",
+  "titre": "Dormir avec un appareil contre l'apnée du sommeil (PPC) sans borne",
+  "mots": [
+   "cpap",
+   "ppc camping car",
+   "appareil apnée du sommeil batterie",
+   "machine respirer la nuit",
+   "appareil respiratoire sur batterie",
+   "cpap 12v",
+   "humidificateur ppc"
+  ],
+  "reponse": "Sans humidificateur chauffant, l'appareil prend 20 à 30 W : une nuit coûte 160 à 240 Wh, ce qu'une AGM de 100 Ah donne sans peine. Avec le chauffage de l'eau et du tuyau, c'est le double.",
+  "verifier": [
+   {
+    "quoi": "Votre appareil",
+    "comment": "Lisez le bloc d'alimentation : 12 V ou 24 V, et les watts.",
+    "si": "Le fabricant vend un adaptateur 12 V pour la plupart des modèles."
+   },
+   {
+    "quoi": "L'essai à la maison",
+    "comment": "Une nuit complète dans le véhicule, débranché, avant de partir.",
+    "si": "Mesurez la batterie le matin : elle doit rester au-dessus de 12,2 V."
+   }
+  ],
+  "etapes": [
+   "Demandez à votre médecin ou au prestataire si vous pouvez couper l'humidificateur ou le remplacer par un filtre humidificateur.",
+   "Utilisez l'adaptateur 12 V d'origine plutôt qu'un convertisseur."
+  ],
+  "solutions": [
+   {
+    "nom": "Adaptateur 12 V du fabricant",
+    "pour": "Tout le monde",
+    "plus": "Le moins de pertes",
+    "moins": "À demander au prestataire",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Convertisseur pur sinus de 300 W",
+    "pour": "Pas d'adaptateur 12 V",
+    "plus": "",
+    "moins": "Éteint tout si la batterie faiblit",
+    "budget": "environ 100 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Batterie de secours",
+    "pour": "Sécurité",
+    "plus": "Finit la nuit si le véhicule lâche",
+    "moins": "",
+    "budget": "230 à 349 € pour environ 300 Wh",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Avec humidificateur et tuyau chauffants : 400 à 520 Wh par nuit, 35 à 43 Ah"
+  ],
+  "attention": "Ne changez aucun réglage médical sans l'accord de votre prestataire ou du médecin.",
+  "astuce": "Prévoyez une nuit d'avance : ne partez pas pour deux nuits avec une batterie qui en tient deux tout juste.",
+  "voir": [
+   "voyage-sante",
+   "convertisseur-choisir",
+   "combien-de-jours",
+   "station-ou-installation"
+  ],
+  "sources": [
+   {
+    "url": "https://www.sleepbackuplab.com/blog/cpap-power-consumption-watts",
+    "titre": "Consommation des appareils contre l'apnée du sommeil",
+    "langue": "en"
+   },
+   {
+    "url": "https://elektronik-zeit.de/wohnmobil/wechselrichter/",
+    "titre": "Convertisseur en camping-car : puissances des appareils",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-convertisseurs-pur-sinus-1.html",
+    "titre": "Prix relevés : convertisseurs pur sinus",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.ecoflow.com/fr/blog/batterie-nomade-pour-van",
+    "titre": "Batterie nomade ou installation fixe",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
  }
 ]

@@ -5696,7 +5696,7 @@
    }
   ],
   "chiffres": [],
-  "attention": "On ne traverse JAMAIS une route inondée : trente centimètres d’eau suffisent à emporter une voiture.",
+  "attention": "On ne traverse JAMAIS une route inondée, même lentement, même si une voiture vient de passer.",
   "astuce": "",
   "voir": [
    "vent-nuit",
@@ -6130,5 +6130,1947 @@
    }
   ],
   "confiance": "élevée"
+ },
+ {
+  "id": "cap-nord-ete",
+  "theme": "voyage",
+  "type": "projet",
+  "titre": "Aller au cap Nord en été : comment préparer le véhicule et la route ?",
+  "mots": [
+   "cap nord",
+   "nordkapp",
+   "norvège été",
+   "soleil de minuit",
+   "scandinavie",
+   "lofoten",
+   "fjords",
+   "combien de temps cap nord",
+   "moustiques laponie",
+   "budget norvège",
+   "bout du monde"
+  ],
+  "reponse": "Comptez 5 à 6 semaines aller-retour depuis la France, entre fin mai et fin août. Le véhicule n’a rien de spécial à recevoir : bons pneus, propane, moustiquaires, stores bien noirs. Le vrai sujet, c’est la distance et le prix de la vie.",
+  "verifier": [
+   {
+    "quoi": "Les jours",
+    "comment": "Kilomètres aller-retour ÷ 200, plus un jour de repos sur quatre.",
+    "si": "Moins de 4 semaines : arrêtez-vous aux Lofoten ou descendez par la Finlande."
+   },
+   {
+    "quoi": "Le gaz",
+    "comment": "Combien de semaines tient une bouteille ? Les bouteilles françaises ne s’échangent pas là-bas.",
+    "si": "Deux bouteilles de propane pleines, ou un réservoir rechargeable."
+   },
+   {
+    "quoi": "Les longueurs",
+    "comment": "Moins de 6 m, ou plus, porte-vélos compris ?",
+    "si": "Au-dessus de 6 m, certains bacs coûtent le double."
+   }
+  ],
+  "etapes": [
+   "Montez par la Suède (rapide), descendez par la côte norvégienne (belle), ou l’inverse.",
+   "Créez un compte de péage norvégien avec la plaque avant de partir.",
+   "Faites de grosses courses avant la Norvège.",
+   "Au plateau du cap Nord, vérifiez le jour même les places et la durée autorisée : les règles ont changé plusieurs fois depuis l’incendie de 2025.",
+   "Roulez doucement : rennes et moutons sur la route, à toute heure."
+  ],
+  "solutions": [
+   {
+    "nom": "Occultants complets",
+    "pour": "Nuits sans nuit",
+    "plus": "On dort",
+    "moins": "À poser chaque soir",
+    "budget": "50 à 150 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Moustiquaires en bon état et répulsif",
+    "pour": "Juin et juillet",
+    "plus": "Indispensable en Laponie",
+    "moins": "",
+    "budget": "20 à 100 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Adaptateurs de gaz scandinaves",
+    "pour": "Plus de 4 semaines",
+    "plus": "Dépannage sur place",
+    "moins": "Bouteille locale à acheter",
+    "budget": "Environ 25 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Soleil de minuit au cap : 14 mai au 29 juillet",
+   "Malmö – cap Nord : environ 2 400 km l’aller",
+   "Campings norvégiens : 350 à 550 couronnes ; aires : 100 à 250"
+  ],
+  "attention": "Le tunnel du cap descend à 212 m sous la mer, avec 9 à 10 % de pente : frein moteur, pas de frein continu.",
+  "astuce": "",
+  "voir": [
+   "norvege",
+   "suede",
+   "finlande",
+   "km-par-jour",
+   "p_moustiques",
+   "panneau-porte-velos",
+   "laponie-hiver"
+  ],
+  "sources": [
+   {
+    "url": "https://www.pincamp.de/magazin/inspiration/routen-touren/routen-zum-nordkap-der-weg-an-die-spitze-europas",
+    "titre": "PiNCAMP — Les routes vers le cap Nord",
+    "langue": "de"
+   },
+   {
+    "url": "https://loudavymkrokem.cz/fr/norvege-camping-car/",
+    "titre": "Loudavým krokem — La Norvège en camping-car : prix et règles",
+    "langue": "fr"
+   },
+   {
+    "url": "https://power.larc.nasa.gov/",
+    "titre": "NASA POWER — Températures et soleil moyens (fichier climat-et-soleil.json du guide)",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "laponie-hiver",
+  "theme": "voyage",
+  "type": "projet",
+  "titre": "Laponie et aurores boréales en hiver : mon camping-car peut-il le faire ?",
+  "mots": [
+   "laponie hiver",
+   "aurores boréales",
+   "cap nord hiver",
+   "pôle nord",
+   "grand froid",
+   "moins 30",
+   "eau qui gèle",
+   "résistance réservoir",
+   "kiruna",
+   "rovaniemi",
+   "hiver scandinavie",
+   "camping-car -20",
+   "gazole qui gèle"
+  ],
+  "reponse": "Oui, avec un véhicule bien isolé et préparé, de fin février à mars : plus de lumière, froid un peu moins dur. Il faut réchauffer l’eau propre ET l’eau grise, rouler au propane, avec du gazole de grand froid et de vrais pneus d’hiver.",
+  "verifier": [
+   {
+    "quoi": "Les réservoirs",
+    "comment": "Dans le chauffage, ou dehors sous le plancher ?",
+    "si": "Dehors : résistance chauffante et vannes isolées, ou vivre avec des bidons à l’intérieur."
+   },
+   {
+    "quoi": "Le chauffage",
+    "comment": "Tient-il 20 °C dedans par -10 °C pendant une nuit, en station de ski ?",
+    "si": "Non : isolez ou renoncez au grand Nord."
+   },
+   {
+    "quoi": "Le courant",
+    "comment": "Résistances, ventilateur, chauffage : combien d’ampères-heures par nuit ?",
+    "si": "Le panneau solaire ne donne rien en janvier : prise 230 V ou longues heures de route."
+   },
+   {
+    "quoi": "La batterie lithium",
+    "comment": "A-t-elle un chauffage intégré ?",
+    "si": "Une lithium ordinaire ne se recharge pas sous 0 °C."
+   }
+  ],
+  "etapes": [
+   "Essai obligatoire : un week-end à -10 °C en montagne.",
+   "Propane seulement : le butane ne sort plus dès 0 °C.",
+   "Remplissez le gazole SUR PLACE en montant : il est prévu pour le froid du pays.",
+   "Pneus d’hiver nordiques ; cloutés montés là-bas si la glace dure. Chaînes en plus.",
+   "Dormez en camping ouvert l’hiver, branché. Réservez.",
+   "À bord : couvertures, thermos, pelle, lampe, câbles, nourriture pour deux jours.",
+   "AURORES : ciel dégagé, loin des villes, à l’intérieur des terres, en soirée et la nuit."
+  ],
+  "solutions": [
+   {
+    "nom": "Résistance de réservoir 12 V",
+    "pour": "Réservoirs sous le plancher",
+    "plus": "Empêche le gel en roulant et la nuit",
+    "moins": "Consomme beaucoup la nuit",
+    "budget": "Selon la puissance",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Housse isolante extérieure de cabine",
+    "pour": "Tous",
+    "plus": "Le plus grand gain de chaleur",
+    "moins": "Longue à poser gelée",
+    "budget": "150 à 350 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Vivre sans eau dans les tuyaux",
+    "pour": "Petit budget",
+    "plus": "Aucun risque de gel",
+    "moins": "Bidons, camping pour la douche",
+    "budget": "0 à 50 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Louer sur place un véhicule d’hiver",
+    "pour": "Une ou deux semaines",
+    "plus": "Déjà équipé",
+    "moins": "Cher",
+    "budget": "Selon le loueur",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Moyenne de janvier : -13 °C à Rovaniemi et Kiruna ; records sous -32 °C",
+   "Récit lu : à -25 °C le gaz gèle dans la conduite, à -40 °C le moteur ne démarre plus",
+   "Nuit polaire au cap Nord : du 18 novembre au 23 janvier environ"
+  ],
+  "attention": "Panne la nuit par -20 °C : restez dans le véhicule, appelez le 112, ne partez pas à pied.",
+  "astuce": "La côte norvégienne est bien plus douce que l’intérieur : -3 °C de moyenne au cap Nord contre -13 °C à Kiruna.",
+  "voir": [
+   "finlande",
+   "norvege",
+   "suede",
+   "eau-resistance-choisir",
+   "eau-isoler-reservoir",
+   "eau-hiver-sans-eau",
+   "p_froid",
+   "gazole-hiver",
+   "winter",
+   "c_tank_gel"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tour/nordcap-campingbus-reise-hund-camping-eis-schnee-polarlichter-norden-skandinavien/",
+    "titre": "promobil — Le cap Nord en hiver, récit (2019)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.pincamp.de/magazin/inspiration/camper-stories/skandinavien-winter-wonderland",
+    "titre": "PiNCAMP — La Scandinavie en hiver en véhicule aménagé",
+    "langue": "de"
+   },
+   {
+    "url": "https://power.larc.nasa.gov/",
+    "titre": "NASA POWER — Températures et soleil moyens (fichier climat-et-soleil.json du guide)",
+    "langue": "en"
+   },
+   {
+    "url": "https://prix-carburant.eu/article/gazole-hiver-paraffinage-tlf-grand-froid",
+    "titre": "Prix-carburant.eu — Gazole d’hiver et paraffine (28/09/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "ecosse-voyage",
+  "theme": "voyage",
+  "type": "projet",
+  "titre": "L’Écosse en camping-car : préparation et pièges",
+  "mots": [
+   "écosse",
+   "highlands",
+   "nc500",
+   "north coast 500",
+   "île de skye",
+   "midges",
+   "single track",
+   "edimbourg",
+   "où dormir en écosse",
+   "grande-bretagne camping-car"
+  ],
+  "reponse": "Mai, juin ou septembre, 2 à 3 semaines sur place. Prenez un véhicule étroit : beaucoup de routes n’ont qu’une voie. Et des moustiquaires très fines : les « midges » passent à travers les autres.",
+  "verifier": [
+   {
+    "quoi": "La largeur",
+    "comment": "Plus de 2,30 m avec les rétroviseurs ?",
+    "si": "Évitez les cols et les petites routes de la côte ouest."
+   },
+   {
+    "quoi": "Les papiers",
+    "comment": "Passeport et autorisation ETA pour chacun.",
+    "si": "Sans eux, pas d’embarquement."
+   },
+   {
+    "quoi": "Le chien",
+    "comment": "Vermifuge entre 24 heures et 5 jours avant l’arrivée ?",
+    "si": "Sinon refus ou quarantaine."
+   }
+  ],
+  "etapes": [
+   "Choisissez entre Calais et une longue route, ou un ferry de nuit vers le nord de l’Angleterre.",
+   "Dormez en camping ou sur les parkings officiels du conseil des Highlands : tout reste dans le véhicule, eaux usées aux points prévus.",
+   "Laissez les places de croisement libres.",
+   "Payez par carte partout, sans conversion en euros."
+  ],
+  "solutions": [
+   {
+    "nom": "Moustiquaires à maille fine et vêtements longs",
+    "pour": "Juin à août",
+    "plus": "Seule vraie protection contre les midges",
+    "moins": "Moins d’air",
+    "budget": "20 à 80 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Parkings de nuit du conseil des Highlands",
+    "pour": "Une nuit",
+    "plus": "Simples, légaux",
+    "moins": "22 h à 8 h, pas de retour avant 72 h, sans réservation",
+    "budget": "Selon le parking",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Température moyenne de juillet : 14 °C à Édimbourg, 13 °C à Inverness"
+  ],
+  "attention": "",
+  "astuce": "Tour de France 2027 : départ en Écosse, à Édimbourg. Campings et ferries pleins à cette période.",
+  "voir": [
+   "royaume-uni",
+   "conduire-a-gauche",
+   "tunnel-manche",
+   "p_moustiques",
+   "chien-voyage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.highland.gov.uk/tourism-visitor-attractions/highland-campervan-motorhome-scheme/4",
+    "titre": "Conseil des Highlands — Parkings de nuit pour camping-cars (12/2026)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18860",
+    "titre": "Service-Public.fr — Royaume-Uni : prix de l’autorisation ETA",
+    "langue": "fr"
+   },
+   {
+    "url": "https://power.larc.nasa.gov/",
+    "titre": "NASA POWER — Températures et soleil moyens (fichier climat-et-soleil.json du guide)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.gov.uk/bring-pet-to-great-britain",
+    "titre": "GOV.UK — Entrer en Grande-Bretagne avec un chien",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "irlande-voyage",
+  "theme": "voyage",
+  "type": "projet",
+  "titre": "L’Irlande en camping-car : préparation et pièges",
+  "mots": [
+   "irlande",
+   "wild atlantic way",
+   "connemara",
+   "galway",
+   "kerry",
+   "ferry irlande",
+   "cherbourg dublin",
+   "irlande camping-car",
+   "dublin péage"
+  ],
+  "reponse": "De mai à septembre, deux à trois semaines. Le ferry direct depuis la France évite de traverser l’Angleterre, et l’autorisation britannique. Prévoyez la pluie, le vent, et des nuits en camping : beaucoup de communes interdisent la nuit sur leurs parkings.",
+  "verifier": [
+   {
+    "quoi": "Le ferry",
+    "comment": "Direct depuis Cherbourg ou Roscoff, ou par la Grande-Bretagne ?",
+    "si": "Direct : cabine, mais pas d’ETA ni de péages anglais."
+   },
+   {
+    "quoi": "Le chien",
+    "comment": "Vermifuge fait et noté ?",
+    "si": "Obligatoire aussi depuis la France."
+   },
+   {
+    "quoi": "La hauteur et la largeur",
+    "comment": "Haies et murs au ras de la route.",
+    "si": "Restez sur les routes nationales avec un intégral."
+   }
+  ],
+  "etapes": [
+   "Réservez la traversée d’été tôt.",
+   "Ne laissez rien de visible sur les parkings de sites : les vols y sont signalés.",
+   "Payez en ligne le péage de Dublin (M50) avant 20 h le lendemain.",
+   "Emportez vestes de pluie, tapis, et de quoi sécher."
+  ],
+  "solutions": [
+   {
+    "nom": "Ferry direct",
+    "pour": "Chien, familles",
+    "plus": "Simple",
+    "moins": "Plus long, cabine",
+    "budget": "Selon la date",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Par la Grande-Bretagne",
+    "pour": "Visiter les deux",
+    "plus": "Traversées courtes",
+    "moins": "Deux ferries, ETA, gauche plus longtemps",
+    "budget": "Selon la date",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Juillet : 15 °C de moyenne à Dublin"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "irlande",
+   "conduire-a-gauche",
+   "ferry-animaux",
+   "ferry-reserver",
+   "p_humide"
+  ],
+  "sources": [
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/irlande/conseils-aux-voyageurs-informations-utiles",
+    "titre": "France Diplomatie — Irlande, informations utiles",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/irlande/conseils-aux-voyageurs-securite",
+    "titre": "France Diplomatie — Irlande, sécurité",
+    "langue": "fr"
+   },
+   {
+    "url": "https://power.larc.nasa.gov/",
+    "titre": "NASA POWER — Températures et soleil moyens (fichier climat-et-soleil.json du guide)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21374?lang=fr",
+    "titre": "Service-Public.fr — Voyager avec un chien, un chat ou un furet",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "islande-voyage",
+  "theme": "voyage",
+  "type": "projet",
+  "titre": "Aller en Islande avec son propre camping-car",
+  "mots": [
+   "islande",
+   "norröna",
+   "ferry islande",
+   "hirtshals",
+   "féroé",
+   "route 1",
+   "f-roads",
+   "vent islande",
+   "volcan",
+   "islande camping-car",
+   "smyril"
+  ],
+  "reponse": "C’est possible par un seul ferry, depuis Hirtshals au Danemark, entre mi-juin et début septembre. Comptez 3 semaines au moins avec les traversées. Moins longtemps, louer sur place coûte souvent moins cher et fatigue moins.",
+  "verifier": [
+   {
+    "quoi": "Le total",
+    "comment": "Ferry aller-retour, route jusqu’au Danemark, taxe au kilomètre, campings.",
+    "si": "Comparez avec avion et location."
+   },
+   {
+    "quoi": "Le véhicule",
+    "comment": "Haut et léger ?",
+    "si": "Le vent renverse des véhicules hauts : suivez les alertes couleur."
+   },
+   {
+    "quoi": "Le gaz",
+    "comment": "Assez pour tout le séjour ?",
+    "si": "Pas de GPL sur l’île, bouteilles à autre raccord."
+   }
+  ],
+  "etapes": [
+   "Réservez le ferry des mois à l’avance : prix qui montent avec le remplissage.",
+   "Déclarez les kilomètres pour la taxe en arrivant et en partant.",
+   "Dormez chaque nuit en camping : la nuit hors camping est interdite sans accord du propriétaire.",
+   "Restez sur la route 1 et les routes goudronnées. Les pistes « F » et les gués sont interdits de fait à un camping-car.",
+   "Ouvrez la porte d’une main, l’autre dessus : le vent l’arrache."
+  ],
+  "solutions": [
+   {
+    "nom": "Son véhicule par ferry",
+    "pour": "4 semaines et plus",
+    "plus": "Chez soi",
+    "moins": "Cher et long",
+    "budget": "Exemple lu : dès 2 342 € l’aller-retour pour deux et un véhicule de 7 m",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Location sur place",
+    "pour": "1 à 3 semaines",
+    "plus": "Pas de bateau",
+    "moins": "Prix d’été",
+    "budget": "Selon la saison",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Juillet : 11 °C de moyenne à Reykjavik"
+  ],
+  "attention": "Aucun animal de compagnie en vacances : quarantaine obligatoire.",
+  "astuce": "",
+  "voir": [
+   "islande",
+   "ferry-reserver",
+   "vent-nuit",
+   "meteo-route"
+  ],
+  "sources": [
+   {
+    "url": "https://ust.is/english/visiting-iceland/travel-information/where-can-you-camp",
+    "titre": "Agence islandaise de l’environnement — Où peut-on camper ?",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.smyrilline.com/iceland-by-camper/",
+    "titre": "Smyril Line — L’Islande avec son camping-car",
+    "langue": "en"
+   },
+   {
+    "url": "https://power.larc.nasa.gov/",
+    "titre": "NASA POWER — Températures et soleil moyens (fichier climat-et-soleil.json du guide)",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "tour-europe",
+  "theme": "voyage",
+  "type": "projet",
+  "titre": "Faire un tour d’Europe en camping-car",
+  "mots": [
+   "tour d’europe",
+   "europe en camping-car",
+   "combien de pays",
+   "trois mois europe",
+   "six mois europe",
+   "itinéraire europe",
+   "schengen 90 jours",
+   "road trip europe"
+  ],
+  "reponse": "Suivez la température, pas la carte : le Nord de juin à août, le Sud d’octobre à avril, le milieu au printemps et à l’automne. Trois mois donnent 6 à 8 pays sans courir.",
+  "verifier": [
+   {
+    "quoi": "Les pays hors Union",
+    "comment": "Lesquels demandent passeport, carte d’assurance, visa ?",
+    "si": "Notez-les : ils décident de vos papiers."
+   },
+   {
+    "quoi": "Les animaux",
+    "comment": "Rage, puce, vermifuge pour les pays du Nord.",
+    "si": "À faire avant de partir."
+   },
+   {
+    "quoi": "Le gaz",
+    "comment": "Les bouteilles changent de pays en pays.",
+    "si": "Partez avec deux bouteilles, un jeu d’adaptateurs, ou un réservoir rechargeable."
+   }
+  ],
+  "etapes": [
+   "Tracez une boucle de 150 km par jour de moyenne.",
+   "Regroupez les pays à vignette et achetez au fur et à mesure.",
+   "Prévoyez une pause d’une semaine par mois : laverie, atelier, repos.",
+   "Revenez en France pour un contrôle technique ou un rendez-vous de santé si besoin."
+  ],
+  "solutions": [
+   {
+    "nom": "Boucle Nord d’été",
+    "pour": "Juin à août",
+    "plus": "Frais, longues journées",
+    "moins": "Cher",
+    "budget": "Le plus élevé des trois",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Boucle Sud d’hiver",
+    "pour": "Octobre à avril",
+    "plus": "Moins cher, solaire efficace",
+    "moins": "Pluies possibles",
+    "budget": "Variable",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Boucle centrale",
+    "pour": "Avril-juin, septembre-octobre",
+    "plus": "Villes, montagne, vin",
+    "moins": "Nuits fraîches",
+    "budget": "Variable",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Exemple d’un an (France, Portugal, Espagne, Norvège) : 24 025 £ pour deux, tout compris (mise à jour 2027)"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "saison-destination",
+   "preparer-grand-voyage",
+   "peages-etranger",
+   "voyage-un-an",
+   "zfe-europe"
+  ],
+  "sources": [
+   {
+    "url": "https://thegapdecaders.com/cost-of-touring-europe-in-a-motorhome/",
+    "titre": "The Gap Decaders — Budget réel d’un an en Europe (mis à jour pour 2027)",
+    "langue": "en"
+   },
+   {
+    "url": "https://power.larc.nasa.gov/",
+    "titre": "NASA POWER — Températures et soleil moyens (fichier climat-et-soleil.json du guide)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.tcs.ch/assets/docs/tcs-camping-insider/camping-checklisten/check-list-preparation-voyage-de-longue-duree.pdf",
+    "titre": "TCS — Liste de préparation d’un voyage de longue durée",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "balkans",
+  "theme": "voyage",
+  "type": "projet",
+  "titre": "Les Balkans en camping-car : Albanie, Monténégro, Bosnie, Serbie, Macédoine",
+  "mots": [
+   "balkans",
+   "albanie",
+   "monténégro",
+   "bosnie",
+   "kosovo",
+   "serbie",
+   "macédoine",
+   "routes balkans",
+   "assurance albanie",
+   "frontière balkans",
+   "croatie",
+   "dormir en albanie"
+  ],
+  "reponse": "Mai, juin ou septembre, avec un véhicule pas trop grand. Vérifiez deux choses avant tout : l’assurance de chaque pays et la durée des frontières, qui peut prendre des heures l’été.",
+  "verifier": [
+   {
+    "quoi": "L’assurance",
+    "comment": "Codes AL, MNE, BIH, SRB, MK sur votre carte ?",
+    "si": "Un pays absent ou rayé : assurance à la frontière."
+   },
+   {
+    "quoi": "Le téléphone",
+    "comment": "Ces pays sont hors Union.",
+    "si": "L’internet peut coûter très cher : prenez une carte locale ou électronique."
+   },
+   {
+    "quoi": "Les routes",
+    "comment": "50 à 60 km/h de moyenne hors autoroute.",
+    "si": "Divisez vos étapes par deux."
+   }
+  ],
+  "etapes": [
+   "Passez les frontières avant 7 h du matin.",
+   "Ne roulez pas la nuit : animaux, piétons, trous.",
+   "Gardez des espèces de chaque pays et changez en banque.",
+   "Demandez toujours l’accord du propriétaire pour dormir.",
+   "Restez sur les chemins tracés en Bosnie : il reste des mines."
+  ],
+  "solutions": [
+   {
+    "nom": "Véhicule de moins de 6,50 m",
+    "pour": "Montagne, vieux villages",
+    "plus": "Passe partout",
+    "moins": "Moins de place",
+    "budget": "—",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Bouteilles pleines ou GPL",
+    "pour": "Tout le voyage",
+    "plus": "GPL courant",
+    "moins": "Raccord à prévoir",
+    "budget": "Une vingtaine d’euros l’adaptateur",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "Moins de kilomètres, plus de jours : un mois pour trois pays, c’est déjà bien rempli.",
+  "voir": [
+   "albanie",
+   "montenegro",
+   "bosnie-herzegovine",
+   "serbie",
+   "macedoine-du-nord",
+   "croatie",
+   "assurance-hors-europe",
+   "grece"
+  ],
+  "sources": [
+   {
+    "url": "https://voyages.ideoz.fr/europe/balkans/road-trip-en-fourgon-amenage-erreurs-a-eviter/",
+    "titre": "IDEOZ Voyages — Balkans en fourgon : 10 erreurs à éviter",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/albanie/conseils-aux-voyageurs-entree-sejour",
+    "titre": "France Diplomatie — Albanie, entrée et séjour",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2694",
+    "titre": "Service-Public.fr — Attestation d’assurance du véhicule",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "turquie-voyage",
+  "theme": "voyage",
+  "type": "projet",
+  "titre": "Aller en Turquie en camping-car",
+  "mots": [
+   "turquie",
+   "cappadoce",
+   "istanbul camping-car",
+   "hgs",
+   "assurance turquie",
+   "frontière turque",
+   "anatolie",
+   "ephèse",
+   "combien de temps turquie"
+  ],
+  "reponse": "Deux mois au moins depuis la France, au printemps ou à l’automne. Il faut une assurance qui couvre TOUTE la Turquie, y compris la partie asiatique, un véhicule à votre nom, et la vignette électronique de péage.",
+  "verifier": [
+   {
+    "quoi": "La carte d’assurance",
+    "comment": "« TR » présent, et l’Asie incluse ?",
+    "si": "Demandez-le par écrit à l’assureur."
+   },
+   {
+    "quoi": "Les papiers",
+    "comment": "Pièce d’identité valable au moins 150 jours après l’entrée.",
+    "si": "Séjour : 90 jours sur 180."
+   },
+   {
+    "quoi": "Le chien",
+    "comment": "Pour revenir dans l’Union, il faut une prise de sang contre la rage faite à l’avance.",
+    "si": "Voyez le vétérinaire 6 mois avant."
+   }
+  ],
+  "etapes": [
+   "Le véhicule est enregistré à votre nom : vous ne pouvez pas repartir sans lui.",
+   "Achetez la vignette de péage à l’entrée, au bureau de poste ou en station.",
+   "Dormez en camping ou avec accord : les interdictions locales se multiplient sur les côtes.",
+   "Rentrez par la Bulgarie ou par la Grèce, frigo sans viande ni lait."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Avril : 12 °C de moyenne à Istanbul ; octobre : 17 °C"
+  ],
+  "attention": "Accident : ne bougez pas le véhicule avant l’arrivée de la police.",
+  "astuce": "",
+  "voir": [
+   "turquie",
+   "bulgarie",
+   "grece",
+   "balkans",
+   "assurance-hors-europe",
+   "chien-voyage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/turquie/conseils-aux-voyageurs-entree-sejour",
+    "titre": "France Diplomatie — Turquie, entrée et séjour",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/informations-touristiques/infos-destinations/turquie.php",
+    "titre": "TCS — Turquie : infos pour voyager",
+    "langue": "fr"
+   },
+   {
+    "url": "https://power.larc.nasa.gov/",
+    "titre": "NASA POWER — Températures et soleil moyens (fichier climat-et-soleil.json du guide)",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gazole-hiver",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Le gazole peut-il geler ? Que faire avant un voyage au froid ?",
+  "mots": [
+   "gazole qui gèle",
+   "paraffine",
+   "gazole grand froid",
+   "moteur ne démarre plus froid",
+   "filtre à gazole bouché",
+   "additif gazole",
+   "gasoil hiver",
+   "plein avant la montagne",
+   "b7",
+   "chauffage gazole gelé"
+  ],
+  "reponse": "Le gazole d’été se fige vers 0 °C, celui d’hiver vers -15 °C, le « grand froid » vers -20 °C. Faites le plein dans la région froide, pas dans la plaine, et arrivez en station avec un réservoir presque vide.",
+  "verifier": [
+   {
+    "quoi": "La date de votre plein",
+    "comment": "Avant novembre ?",
+    "si": "Vous avez peut-être encore du gazole d’été."
+   },
+   {
+    "quoi": "La température prévue",
+    "comment": "Sous -10 °C ?",
+    "si": "Gazole de grand froid, réservoir plein pour la nuit."
+   },
+   {
+    "quoi": "Le symptôme",
+    "comment": "Moteur qui démarre puis s’étouffe, ou chauffage au gazole qui s’arrête ?",
+    "si": "Filtre bouché par la paraffine : ne forcez pas le démarreur."
+   }
+  ],
+  "etapes": [
+   "Roulez jusqu’à presque vider le plein de plaine, puis remplissez en montagne.",
+   "Mettez l’additif AVANT le froid : il ne dégèle rien.",
+   "Figé : véhicule au chaud ou au soleil, puis atelier si cela ne repart pas."
+  ],
+  "solutions": [
+   {
+    "nom": "Gazole « grand froid »",
+    "pour": "Montagne, Scandinavie",
+    "plus": "Le plus simple",
+    "moins": "Pas dans toutes les stations",
+    "budget": "Quelques centimes de plus au litre",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Additif antigel pour gazole",
+    "pour": "Plein déjà fait",
+    "plus": "Gagne quelques degrés",
+    "moins": "À verser avant le gel",
+    "budget": "10 à 20 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Gazole d’hiver du 1er novembre au 31 mars ; en 2026, celui d’été était toléré jusqu’au 15 novembre"
+  ],
+  "attention": "Jamais d’essence dans le gazole, et jamais de flamme pour dégeler.",
+  "astuce": "",
+  "voir": [
+   "start",
+   "heater",
+   "laponie-hiver",
+   "station-ski"
+  ],
+  "sources": [
+   {
+    "url": "https://prix-carburant.eu/article/gazole-hiver-paraffinage-tlf-grand-froid",
+    "titre": "Prix-carburant.eu — Gazole d’hiver et paraffine (28/09/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "station-ski",
+  "theme": "voyage",
+  "type": "projet",
+  "titre": "Dormir en station de ski avec son camping-car",
+  "mots": [
+   "station de ski",
+   "ski camping-car",
+   "caravaneige",
+   "neige",
+   "loi montagne",
+   "chaînes",
+   "pneus neige",
+   "dormir au ski",
+   "aire de ski",
+   "hiver montagne",
+   "-10 la nuit"
+  ],
+  "reponse": "Plus de 50 stations ont une aire ou un caravaneige : réservez 2 à 3 mois avant pour les vacances. Il faut du propane, une prise si possible, des pneus d’hiver ou des chaînes, et de quoi garder l’eau au chaud.",
+  "verifier": [
+   {
+    "quoi": "Les pneus",
+    "comment": "Montagne à trois pics avec flocon (3PMSF) sur les quatre ?",
+    "si": "Sinon chaînes ou chaussettes à bord, essayées à la maison."
+   },
+   {
+    "quoi": "Le gaz",
+    "comment": "Propane ?",
+    "si": "Le butane s’arrête dès 0 °C. Comptez bien plus de gaz qu’en été."
+   },
+   {
+    "quoi": "Le réservoir d’eaux grises",
+    "comment": "Chauffé ou isolé ?",
+    "si": "Non : laissez-le ouvert au-dessus d’un seau vidé à la borne, jamais au sol."
+   }
+  ],
+  "etapes": [
+   "Plein de gazole d’hiver en bas de la montagne ou en station.",
+   "Posez les roues sur des planches et levez les essuie-glaces.",
+   "Frein à main desserré, vitesse engagée, cales : les freins gèlent.",
+   "Passez le câble au-dessus de la neige.",
+   "Chaque matin : dégagez la cheminée du chauffage, l’aération et la neige du toit.",
+   "Le jour du départ : chauffez, dégelez les vannes, partez à la mi-journée."
+  ],
+  "solutions": [
+   {
+    "nom": "Caravaneige avec prise",
+    "pour": "Semaine, famille",
+    "plus": "Sanitaires, courant",
+    "moins": "À réserver tôt",
+    "budget": "Selon la station",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Aire de station",
+    "pour": "Nuit ou week-end",
+    "plus": "Moins cher, près des pistes",
+    "moins": "Peu de prises",
+    "budget": "Selon la station",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Village en bas et navette",
+    "pour": "Vacances scolaires pleines",
+    "plus": "Plus doux la nuit",
+    "moins": "Trajet chaque jour",
+    "budget": "0 à 15 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Pneus d’hiver ou chaînes : du 1er novembre au 31 mars, dans 34 départements, camping-cars compris"
+  ],
+  "attention": "Aération du chauffage bouchée par la neige : risque d’intoxication au monoxyde de carbone. Un détecteur de monoxyde de carbone à bord est indispensable.",
+  "astuce": "",
+  "voir": [
+   "p_froid",
+   "winter",
+   "c_tank_gel",
+   "eau-grises-gelent",
+   "gazole-hiver",
+   "p_detecteur",
+   "montagne-stationner"
+  ],
+  "sources": [
+   {
+    "url": "https://www.alti-mag.com/alti-guide/comment-monter-en-station-de-ski-en-van-et-camping-car",
+    "titre": "Alti-mag — Monter en station de ski en van et camping-car (12/11/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A14389?lang=en",
+    "titre": "Service-Public.fr — Loi Montagne : équipements d’hiver obligatoires",
+    "langue": "fr"
+   },
+   {
+    "url": "https://prix-carburant.eu/article/gazole-hiver-paraffinage-tlf-grand-froid",
+    "titre": "Prix-carburant.eu — Gazole d’hiver et paraffine (28/09/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "hiver-au-soleil",
+  "theme": "voyage",
+  "type": "projet",
+  "titre": "Passer l’hiver au soleil : Espagne, Portugal ou Maroc ?",
+  "mots": [
+   "hiver au soleil",
+   "hivernants",
+   "hivernage espagne",
+   "passer l’hiver au chaud",
+   "andalousie hiver",
+   "algarve",
+   "benidorm",
+   "camping au mois",
+   "retraités au soleil",
+   "janvier au chaud",
+   "snowbirds"
+  ],
+  "reponse": "Portugal du Sud et Andalousie pour la simplicité, Maroc pour la chaleur. Réservez dès l’automne si vous voulez rester au même endroit : les campings du Sud sont souvent pleins en janvier. Emportez quand même un chauffage : les nuits sont fraîches.",
+  "verifier": [
+   {
+    "quoi": "La durée",
+    "comment": "Un mois au même endroit, ou en itinérance ?",
+    "si": "Un mois et plus : demandez toujours le tarif longue durée."
+   },
+   {
+    "quoi": "Le courant",
+    "comment": "Compris, au forfait, ou au compteur ?",
+    "si": "Au compteur, un chauffage électrique double la note."
+   },
+   {
+    "quoi": "L’assurance",
+    "comment": "Durée maximale à l’étranger : 60, 90, 180 jours ?",
+    "si": "Dépassée : plus d’assistance. Demandez une extension écrite."
+   },
+   {
+    "quoi": "Les médicaments",
+    "comment": "Combien de mois d’avance ?",
+    "si": "Voyez médecin et pharmacien avant de partir."
+   }
+  ],
+  "etapes": [
+   "Partez en octobre ou novembre, avant les grands froids sur la route.",
+   "Notez les règles : au Portugal, 48 heures au plus par commune hors lieux autorisés ; en Espagne, rien ne doit dépasser du véhicule.",
+   "Gardez deux bouteilles de gaz et un adaptateur local.",
+   "Prévenez banque, mairie, voisin ; faites suivre le courrier.",
+   "Évitez les lits de rivière à sec : les pluies d’hiver les remplissent en une heure."
+  ],
+  "solutions": [
+   {
+    "nom": "Camping au mois, Espagne",
+    "pour": "Long séjour, sanitaires",
+    "plus": "Calme, vie sociale",
+    "moins": "Réserver tôt",
+    "budget": "Exemples lus : 17 à 25 € par jour selon la durée",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Aires privées",
+    "pour": "Itinérance",
+    "plus": "Moins cher",
+    "moins": "Moins de services",
+    "budget": "12 à 24 € la nuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Maroc",
+    "pour": "Envie de chaleur",
+    "plus": "14 °C de moyenne en janvier à Agadir",
+    "moins": "Ferry, papiers, séjour limité",
+    "budget": "100 à 150 dirhams la nuit",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Moyennes de janvier : Dakhla 18 °C, Agadir 14, Faro 13, Séville 9, Almería 8",
+   "Panneau de 100 W à plat en janvier : environ 190 Wh par jour à Séville, 290 à Agadir"
+  ],
+  "attention": "Au-delà de 6 mois hors de France dans l’année, parlez-en à votre caisse d’assurance maladie.",
+  "astuce": "",
+  "voir": [
+   "espagne",
+   "portugal",
+   "maroc",
+   "secu-nomade",
+   "assurance-hors-europe",
+   "douane-medicaments",
+   "maroc-desert"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/touren/mit-dem-wohnmobil-im-winter-nach-spanien-langzeitcamping-mit-hohen-rabatten/",
+    "titre": "promobil — L’hiver en Espagne : campings et prix longue durée",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/touren/ueberwintern-im-sueden-tipps-fuer-suedspanien-und-marokko/",
+    "titre": "promobil — Passer l’hiver en Espagne du Sud et au Maroc",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/reglementation/espagne-et-portugal-ou-dormir-en-camping-car-cet-hiver-ce-que-dit-la-loi/",
+    "titre": "Camping-Car Magazine — Espagne et Portugal : où dormir cet hiver, ce que dit la loi (09/12/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://power.larc.nasa.gov/",
+    "titre": "NASA POWER — Températures et soleil moyens (fichier climat-et-soleil.json du guide)",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "maroc-desert",
+  "theme": "voyage",
+  "type": "projet",
+  "titre": "Partir au Maroc et approcher le désert en camping-car",
+  "mots": [
+   "maroc",
+   "désert",
+   "merzouga",
+   "atlas",
+   "tanger",
+   "algésiras",
+   "dakhla",
+   "sable",
+   "dunes",
+   "gorges du dadès",
+   "faux guides",
+   "gaz maroc",
+   "douane marocaine",
+   "agadir"
+  ],
+  "reponse": "D’octobre à avril, 3 semaines au moins. Tout le tour se fait sur le goudron, dunes de Merzouga comprises : ne quittez pas la route avec un camping-car. Papiers du véhicule, bouteilles pleines et pneus en bon état sont les trois points à préparer.",
+  "verifier": [
+   {
+    "quoi": "L’assurance",
+    "comment": "« MA » non rayé sur la carte internationale ?",
+    "si": "Rayé : assurance à la frontière, plus chère et plus limitée."
+   },
+   {
+    "quoi": "Le véhicule",
+    "comment": "À votre nom, ou autorisation du propriétaire ?",
+    "si": "Il est enregistré à l’entrée : vous ne pouvez pas ressortir sans lui."
+   },
+   {
+    "quoi": "La clairance et les pneus",
+    "comment": "Roue de secours, pression, compresseur ?",
+    "si": "Pas de roue de secours : ajoutez-la pour ce voyage."
+   }
+  ],
+  "etapes": [
+   "Préparez photocopies du passeport et une fiche avec vos renseignements : on vous les demande souvent.",
+   "Gardez le papier de douane du véhicule jusqu’à la sortie.",
+   "Laissez le drone à la maison.",
+   "Faites le plein avant chaque longue étape au sud.",
+   "Dormez en camping ou parking gardé, jamais dans un lit de rivière.",
+   "Roulez de jour.",
+   "Au retour, videz le frigo de viande et de lait, et inspectez le véhicule."
+  ],
+  "solutions": [
+   {
+    "nom": "Campings et parkings gardés",
+    "pour": "Tous",
+    "plus": "Sûrs, pas chers",
+    "moins": "Pleins en hiver sur la côte",
+    "budget": "100 à 150 dirhams (9 à 14 €)",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Sortie en 4x4 avec un guide local",
+    "pour": "Voir les dunes",
+    "plus": "Vous ne vous ensablez pas",
+    "moins": "À négocier avant",
+    "budget": "Selon la durée",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Filtre à poussière et joints de porte neufs",
+    "pour": "Sud",
+    "plus": "Moins de sable dedans",
+    "moins": "",
+    "budget": "20 à 80 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Janvier : 14 °C de moyenne à Agadir, 9 °C à Merzouga avec des nuits sous zéro",
+   "Juillet : 34 °C de moyenne à Merzouga"
+  ],
+  "attention": "Le ministère français déconseille les nuits isolées, au bord d’une route ou sur une plage.",
+  "astuce": "",
+  "voir": [
+   "maroc",
+   "faux-guides",
+   "laisser-vehicule-etranger",
+   "ferry-reserver",
+   "drone",
+   "mauritanie-senegal"
+  ],
+  "sources": [
+   {
+    "url": "https://diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-entree-sejour",
+    "titre": "France Diplomatie — Maroc, entrée et séjour",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-securite",
+    "titre": "France Diplomatie — Maroc, sécurité",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/tourisme/balades-et-voyages/28317-retourner-au-maroc-en-camping-car/",
+    "titre": "Camping-Car Magazine — Le Maroc en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://power.larc.nasa.gov/",
+    "titre": "NASA POWER — Températures et soleil moyens (fichier climat-et-soleil.json du guide)",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "mauritanie-senegal",
+  "theme": "voyage",
+  "type": "projet",
+  "titre": "Descendre en Mauritanie et au Sénégal en camping-car",
+  "mots": [
+   "mauritanie",
+   "sénégal",
+   "afrique de l’ouest",
+   "nouadhibou",
+   "rosso",
+   "diama",
+   "visa mauritanie",
+   "dakar camping-car",
+   "sahara occidental",
+   "convoi",
+   "no man’s land"
+  ],
+  "reponse": "C’est un voyage engagé, de novembre à février, à préparer 6 mois avant. Lisez d’abord la carte des zones interdites du ministère : elle change. Voyagez à deux véhicules, de jour, sur le goudron de la côte.",
+  "verifier": [
+   {
+    "quoi": "La sécurité",
+    "comment": "Carte à jour sur « Conseils aux voyageurs ».",
+    "si": "Rouge : n’y allez pas. Votre assurance ne vous suivra pas non plus."
+   },
+   {
+    "quoi": "Le visa mauritanien",
+    "comment": "Demande en ligne avant, puis paiement à la frontière.",
+    "si": "Sans demande en ligne : pas d’entrée."
+   },
+   {
+    "quoi": "Le papier du véhicule",
+    "comment": "Carnet de passage en douane, ou caution et permis sur place ?",
+    "si": "Demandez à un club automobile deux mois avant."
+   },
+   {
+    "quoi": "Les vaccins",
+    "comment": "Fièvre jaune et traitement contre le paludisme : voyez un centre de vaccination.",
+    "si": "Compter plusieurs semaines."
+   }
+  ],
+  "etapes": [
+   "Dormez près de la frontière la veille et passez le matin : poste ouvert de 8 h à 18 h.",
+   "Entre les deux postes, restez sur la piste : les bords sont minés.",
+   "Entrez au Sénégal par Diama plutôt que Rosso, sauf d’août à novembre où la piste est impraticable.",
+   "Gardez eau, vivres et carburant pour plusieurs jours.",
+   "Aucun alcool en Mauritanie."
+  ],
+  "solutions": [
+   {
+    "nom": "Convoi de deux véhicules et plus",
+    "pour": "Mauritanie",
+    "plus": "Dépannage, moral",
+    "moins": "S’accorder à plusieurs",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Facilitateur à la frontière",
+    "pour": "Première fois",
+    "plus": "Gain de temps",
+    "moins": "Prix fixé AVANT",
+    "budget": "10 à 20 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Visa mauritanien : 55 € pour 30 jours (2026)",
+   "Sénégal, importation du véhicule : 6 mois au plus"
+  ],
+  "attention": "Paludisme : une fièvre pendant le voyage ou dans les mois qui suivent est une urgence.",
+  "astuce": "",
+  "voir": [
+   "mauritanie-sahara-occidental",
+   "maroc-desert",
+   "sante-voyage",
+   "tour-du-monde"
+  ],
+  "sources": [
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/mauritanie/conseils-aux-voyageurs-entree-sejour",
+    "titre": "France Diplomatie — Mauritanie, entrée et séjour",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/mauritanie/conseils-aux-voyageurs-securite",
+    "titre": "France Diplomatie — Mauritanie, sécurité",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/mauritanie/conseils-aux-voyageurs-sante",
+    "titre": "France Diplomatie — Mauritanie, santé",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.au-senegal.com/venir-au-senegal-par-la-route,3495.html",
+    "titre": "Au-senegal.com — Venir au Sénégal par la route",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/senegal/conseils-aux-voyageurs-entree-sejour",
+    "titre": "France Diplomatie — Sénégal, entrée et séjour",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "tunisie-voyage",
+  "theme": "voyage",
+  "type": "projet",
+  "titre": "La Tunisie en camping-car : possible, et comment ?",
+  "mots": [
+   "tunisie",
+   "tunis ferry",
+   "djerba",
+   "marseille tunis",
+   "sahara tunisien",
+   "camping tunisie"
+  ],
+  "reponse": "Oui, au printemps ou à l’automne, en restant sur le nord, la côte et les oasis autorisées. Dormez en camping, dans un hôtel qui accepte ou un parking gardé : le camping sauvage peut vous faire expulser.",
+  "verifier": [
+   {
+    "quoi": "La carte des zones",
+    "comment": "Sud proche de la Libye et de l’Algérie, montagnes de l’ouest.",
+    "si": "Interdit par le ministère : n’y allez pas."
+   },
+   {
+    "quoi": "L’assurance",
+    "comment": "« TN » présent sur la carte ?",
+    "si": "Sinon assurance à la frontière."
+   },
+   {
+    "quoi": "L’argent",
+    "comment": "Déclarez l’argent liquide à l’entrée.",
+    "si": "Sans déclaration, difficile de le ressortir."
+   }
+  ],
+  "etapes": [
+   "Réservez le bateau tôt depuis Marseille ou Gênes.",
+   "Gardez les papiers de douane du véhicule.",
+   "Ne roulez pas la nuit.",
+   "Partez avec le gaz plein."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Avril : 16 °C de moyenne à Tunis ; octobre : 21 °C"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "tunisie",
+   "ferry-reserver",
+   "assurance-hors-europe"
+  ],
+  "sources": [
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/conseils-aux-voyageurs-entree-sejour",
+    "titre": "France Diplomatie — Tunisie, entrée et séjour",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/conseils-aux-voyageurs-securite",
+    "titre": "France Diplomatie — Tunisie, sécurité",
+    "langue": "fr"
+   },
+   {
+    "url": "https://power.larc.nasa.gov/",
+    "titre": "NASA POWER — Températures et soleil moyens (fichier climat-et-soleil.json du guide)",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "italie-sud-sicile",
+  "theme": "voyage",
+  "type": "projet",
+  "titre": "Italie du Sud et Sicile en camping-car",
+  "mots": [
+   "italie du sud",
+   "sicile",
+   "pouilles",
+   "calabre",
+   "messine",
+   "ztl",
+   "amalfi",
+   "naples",
+   "palerme",
+   "etna",
+   "matera",
+   "bari",
+   "amende centre historique"
+  ],
+  "reponse": "De mars à juin ou en octobre. Le vrai danger n’est pas la conduite, c’est la zone « ZTL » : le centre des villes est fermé et une caméra envoie l’amende chez vous. Garez-vous dehors et entrez à pied.",
+  "verifier": [
+   {
+    "quoi": "Le panneau",
+    "comment": "Rond rouge et blanc, « Zona Traffico Limitato », avec horaires.",
+    "si": "Allumé ou « attivo » : n’entrez pas, même pour suivre le GPS."
+   },
+   {
+    "quoi": "La route côtière d’Amalfi",
+    "comment": "Interdite aux camping-cars.",
+    "si": "Garez-vous à Salerne et prenez le bateau ou le bus."
+   },
+   {
+    "quoi": "La nuit",
+    "comment": "Aire gardée ou camping ?",
+    "si": "Près de Naples et des sites connus, ne laissez pas le véhicule sans surveillance."
+   }
+  ],
+  "etapes": [
+   "Traversée de Messine : pas de réservation d’heure, un départ toutes les 40 minutes au moins.",
+   "Descendez par l’A2, gratuite entre Salerne et Reggio.",
+   "Pour les petites îles, vérifiez l’interdiction de véhicules en été.",
+   "Eau et vidange : faites-les dès qu’une aire est ouverte."
+  ],
+  "solutions": [
+   {
+    "nom": "Aires gardées",
+    "pour": "Villes, sites",
+    "plus": "Véhicule surveillé",
+    "moins": "À trouver ouvertes hors saison",
+    "budget": "Souvent 15 à 25 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Agritourisme et réseaux de fermes",
+    "pour": "Campagne",
+    "plus": "Calme, bons produits",
+    "moins": "Abonnement",
+    "budget": "39,90 € par an pour un réseau lu",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Messine, camping-car (12/2026) : 62,20 € l’aller, 106,70 € l’aller-retour sous 90 jours",
+   "Palerme : 15 °C de moyenne en avril, 20 °C en octobre"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "italie",
+   "sicile",
+   "amende-etranger",
+   "panneau-porte-velos",
+   "p_vol"
+  ],
+  "sources": [
+   {
+    "url": "https://www.carontetourist.it/en/strait-messina/rates-camper",
+    "titre": "Caronte & Tourist — Prix camping-car, détroit de Messine (12/2026)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/maut-vignette/italien/",
+    "titre": "ADAC — Italie : péages et zones à accès limité (ZTL)",
+    "langue": "de"
+   },
+   {
+    "url": "https://power.larc.nasa.gov/",
+    "titre": "NASA POWER — Températures et soleil moyens (fichier climat-et-soleil.json du guide)",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "grece-voyage",
+  "theme": "voyage",
+  "type": "projet",
+  "titre": "La Grèce en camping-car : par où passer, où dormir ?",
+  "mots": [
+   "grèce",
+   "péloponnèse",
+   "igoumenitsa",
+   "patras",
+   "crète",
+   "athènes",
+   "ferry grèce",
+   "camping sauvage grèce",
+   "300 euros amende grèce",
+   "météores"
+  ],
+  "reponse": "Au printemps ou en septembre-octobre, 4 semaines au moins. Deux chemins : ferry depuis Ancône, Bari ou Venise, ou route par les Balkans. La nuit sur les plages, en forêt et près des ruines est interdite, et les amendes sont fortes.",
+  "verifier": [
+   {
+    "quoi": "Le temps et l’argent",
+    "comment": "Ferry avec cabine, ou 2 000 km de route et les frontières ?",
+    "si": "À deux avec du temps : la route est un voyage. Pressé : le bateau."
+   },
+   {
+    "quoi": "La règle de nuit",
+    "comment": "Elle a changé en 2025 puis en 2026.",
+    "si": "Lisez la fiche du pays juste avant de partir."
+   },
+   {
+    "quoi": "La longueur",
+    "comment": "7,50 m ou moins ?",
+    "si": "Au-dessus, le temps de stationnement en ville est limité."
+   }
+  ],
+  "etapes": [
+   "Réservez la cabine : on ne dort plus dans le véhicule à bord.",
+   "Rien dehors : ni chaise ni store hors des campings.",
+   "Dans l’eau et l’ombre avant midi en été, véhicule aéré.",
+   "Au retour, fouillez garage et soutes avant le port."
+  ],
+  "solutions": [
+   {
+    "nom": "Campings",
+    "pour": "Mer, douche",
+    "plus": "Ombre, sûr",
+    "moins": "Fermés en partie l’hiver",
+    "budget": "Selon la saison",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Particulier ou taverne qui invite",
+    "pour": "Hors saison",
+    "plus": "Accueil",
+    "moins": "Accord clair, un seul véhicule",
+    "budget": "Un repas",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Amende annoncée : 300 € et plus",
+   "Athènes : 15 °C de moyenne en avril, 28 °C en juillet"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "grece",
+   "ferry-dormir-a-bord",
+   "balkans",
+   "canicule-voyage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tovima.com/travel/greece-bans-free-camper-vehicle-stays-under-new-traffic-code/amp/",
+    "titre": "To Vima — Grèce : la loi de 2025 sur les camping-cars",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.go-ferry.com/travel-hub/camping-on-board-greece",
+    "titre": "Go-Ferry — La fin du camping à bord vers la Grèce",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.superfast.com/SuperFastFerries/media/Root/Brochures/SUPERFAST-FERRIES-2026-FR.pdf",
+    "titre": "Superfast Ferries — Brochure 2026 Italie-Grèce",
+    "langue": "fr"
+   },
+   {
+    "url": "https://power.larc.nasa.gov/",
+    "titre": "NASA POWER — Températures et soleil moyens (fichier climat-et-soleil.json du guide)",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "corse-voyage",
+  "theme": "voyage",
+  "type": "projet",
+  "titre": "La Corse en camping-car : bateau, routes, nuits",
+  "mots": [
+   "corse",
+   "bastia",
+   "ajaccio",
+   "bonifacio",
+   "calvi",
+   "route étroite corse",
+   "ferry corse",
+   "dormir en corse",
+   "camping corse",
+   "calanches de piana",
+   "cap corse"
+  ],
+  "reponse": "Mai, juin ou septembre. Chaque nuit se passe en camping ou sur une aire prévue : ailleurs, c’est interdit de 22 h à 6 h et contrôlé. Avec un véhicule de plus de 7 m, évitez la côte ouest et le cap Corse.",
+  "verifier": [
+   {
+    "quoi": "La longueur et la largeur",
+    "comment": "Moins de 6,50 m et de 2,20 m ?",
+    "si": "Au-dessus : restez sur les grandes routes et prenez le bus, le scooter ou le bateau pour le reste."
+   },
+   {
+    "quoi": "Le bateau",
+    "comment": "Hauteur exacte et porte-vélos déclarés ?",
+    "si": "C’est la taille qui fait le prix."
+   },
+   {
+    "quoi": "Les réservations",
+    "comment": "Juillet-août : campings réservés ?",
+    "si": "Non : n’y allez pas à l’improviste."
+   }
+  ],
+  "etapes": [
+   "Comparez Marseille, Toulon, Nice, Livourne et Savone.",
+   "Descendez en deuxième vitesse, laissez passer aux élargissements.",
+   "Klaxonnez avant les virages sans vue.",
+   "Aucun feu ni barbecue près de la végétation.",
+   "Jamais de nuit au bord d’un torrent."
+  ],
+  "solutions": [
+   {
+    "nom": "Camping fixe et scooter",
+    "pour": "Grand véhicule",
+    "plus": "On voit tout",
+    "moins": "Porte-moto, poids",
+    "budget": "Selon l’équipement",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Petit fourgon",
+    "pour": "Tour complet",
+    "plus": "Passe partout",
+    "moins": "Moins de confort",
+    "budget": "—",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Nuit hors des lieux prévus : 135 à 1 500 € (annonce de 2023)",
+   "Ajaccio : 14 °C de moyenne en avril, 25 °C en août"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "corse",
+   "ferry-reserver",
+   "p_scooter",
+   "incendie-inondation"
+  ],
+  "sources": [
+   {
+    "url": "https://www.corsenetinfos.corsica/La-Corse-lutte-contre-les-dangers-du-camping-sauvage_a72485.html",
+    "titre": "Corse Net Infos — Camping sauvage : règles et amendes (18/07/2023)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.lameridionale.fr/sites/default/files/media/document/2026-06/260611_Meridionale-grille_tarifaire-Corse.pdf",
+    "titre": "La Méridionale — Grille de prix Corse (06/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://power.larc.nasa.gov/",
+    "titre": "NASA POWER — Températures et soleil moyens (fichier climat-et-soleil.json du guide)",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "alpes-ete",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Les cols et la montagne l’été : ménager les freins et le moteur",
+  "mots": [
+   "alpes",
+   "cols",
+   "montagne été",
+   "freins qui chauffent",
+   "odeur de brûlé descente",
+   "frein moteur",
+   "moteur qui chauffe en côte",
+   "route des grandes alpes",
+   "pyrénées",
+   "galibier",
+   "virages en épingle"
+  ],
+  "reponse": "Descendez dans la vitesse qui vous a servi à monter. Freinez fort et court, jamais du bout du pied en continu. Une odeur de brûlé : arrêtez-vous 20 minutes, sans frein à main serré.",
+  "verifier": [
+   {
+    "quoi": "La pédale",
+    "comment": "Devient-elle longue ou molle ?",
+    "si": "Freins trop chauds : vitesse inférieure, arrêt dès que possible, atelier ensuite."
+   },
+   {
+    "quoi": "La température du moteur",
+    "comment": "Monte-t-elle en côte ?",
+    "si": "Coupez la clim, montez le chauffage, ralentissez, arrêtez-vous moteur tournant au ralenti."
+   },
+   {
+    "quoi": "Le col",
+    "comment": "Ouvert ? Limite de longueur, de poids, de largeur ?",
+    "si": "Vérifiez le matin même : la neige peut fermer un col en juin et en octobre."
+   }
+  ],
+  "etapes": [
+   "Partez tôt : moins de cars, moins de chaleur, moins d’orages.",
+   "Boîte automatique : passez en manuel dans les descentes.",
+   "Serrez à droite et laissez passer derrière vous.",
+   "Klaxon avant les virages sans vue.",
+   "Arrivé en haut : une pause, le moteur respire."
+  ],
+  "solutions": [
+   {
+    "nom": "Plaquettes et liquide de frein neufs",
+    "pour": "Avant un été de montagne",
+    "plus": "Freinage sûr",
+    "moins": "Rendez-vous un mois avant",
+    "budget": "Sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Contrôle du circuit de refroidissement",
+    "pour": "Véhicule de plus de 5 ans",
+    "plus": "Évite la surchauffe",
+    "moins": "",
+    "budget": "Sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Liquide de frein : à changer environ tous les 2 ans",
+   "Juillet à Chamonix : 13 °C de moyenne"
+  ],
+  "attention": "Ne versez jamais d’eau sur des freins brûlants et n’ouvrez jamais un vase d’expansion chaud.",
+  "astuce": "",
+  "voir": [
+   "montagne-stationner",
+   "dash",
+   "suisse",
+   "autriche",
+   "p_gps"
+  ],
+  "sources": [
+   {
+    "url": "https://www.campercontact.com/fr/blog/la-conduite-de-camping-car-dans-les-montagnes",
+    "titre": "Campercontact — Conduire un camping-car en montagne",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/canicule-et-camping-car-les-7-verifications-a-faire-avant-de-prendre-la-route/",
+    "titre": "Camping-Car Magazine — Canicule : 7 vérifications avant la route",
+    "langue": "fr"
+   },
+   {
+    "url": "https://power.larc.nasa.gov/",
+    "titre": "NASA POWER — Températures et soleil moyens (fichier climat-et-soleil.json du guide)",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "canicule-voyage",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Canicule : comment supporter la chaleur dans le camping-car ?",
+  "mots": [
+   "canicule",
+   "trop chaud",
+   "dormir par forte chaleur",
+   "clim camping-car",
+   "40 degrés",
+   "coup de chaleur",
+   "four",
+   "ventilateur",
+   "rafraîchir la cellule",
+   "nuit étouffante"
+  ],
+  "reponse": "Montez en altitude : 1 000 mètres plus haut, il fait 6 à 7 degrés de moins. Sinon, ombre l’après-midi, stores fermés du côté du soleil, tout ouvert la nuit. Une clim de toit demande une vraie prise.",
+  "verifier": [
+   {
+    "quoi": "L’orientation",
+    "comment": "Où sera le soleil à 16 h ?",
+    "si": "Placez le grand pare-brise à l’opposé."
+   },
+   {
+    "quoi": "Dedans et dehors",
+    "comment": "Deux thermomètres.",
+    "si": "Plus chaud dehors : fermez tout. Plus chaud dedans : ouvrez en bas et en haut."
+   },
+   {
+    "quoi": "Vos passagers",
+    "comment": "Peau chaude et sèche, confusion, fièvre, vertiges ?",
+    "si": "Urgence : appelez le 15 ou le 112, mouillez et ventilez en attendant."
+   }
+  ],
+  "etapes": [
+   "Buvez sans attendre la soif, pas d’alcool.",
+   "Roulez avant 11 h, pause longue, puis après 18 h.",
+   "Aidez le frigo : ombre de son côté, porte peu ouverte, ventilateur de grille.",
+   "Pression des pneus à froid, le matin.",
+   "Passez l’après-midi en lieu frais : bibliothèque, magasin, baignade."
+  ],
+  "solutions": [
+   {
+    "nom": "Volets isolants extérieurs de cabine",
+    "pour": "Tous",
+    "plus": "Coupe le soleil avant la vitre",
+    "moins": "À ranger",
+    "budget": "50 à 200 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Ventilateur de lanterneau",
+    "pour": "Sans prise",
+    "plus": "Peu de courant, vraie différence la nuit",
+    "moins": "Ne refroidit pas l’air",
+    "budget": "100 à 350 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Climatisation de toit",
+    "pour": "Campings branchés",
+    "plus": "Vrai froid",
+    "moins": "Hauteur, poids, 230 V",
+    "budget": "1 000 à 2 500 € posée",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Changer d’altitude",
+    "pour": "Tous",
+    "plus": "Gratuit et sûr",
+    "moins": "Déplacer le véhicule",
+    "budget": "0 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Une place à l’ombre : 5 à 10 °C de moins à l’intérieur"
+  ],
+  "attention": "Jamais un enfant, une personne fragile ou un animal seul dans un véhicule fermé, même dix minutes.",
+  "astuce": "",
+  "voir": [
+   "chaud",
+   "p_chaleur",
+   "p_ombre",
+   "p_frigochaud",
+   "h_air",
+   "p_chien",
+   "camping-electricite"
+  ],
+  "sources": [
+   {
+    "url": "https://www.sante.fr/fortes-chaleurs-et-canicule-se-proteger-et-proteger-ses-proches",
+    "titre": "Santé.fr — Fortes chaleurs et canicule : se protéger",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A14978?lang=fr",
+    "titre": "Service-Public.fr — Canicule : les bons gestes",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/31493-dans-votre-camping-car-comment-garder-la-tete-froide-quand-il-fait-trop-chaud/",
+    "titre": "Camping-Car Magazine — Garder la tête froide quand il fait trop chaud",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/canicule-et-camping-car-les-7-verifications-a-faire-avant-de-prendre-la-route/",
+    "titre": "Camping-Car Magazine — Canicule : 7 vérifications avant la route",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "bord-de-mer-voyage",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Vacances au bord de la mer : protéger le véhicule et bien dormir",
+  "mots": [
+   "mer",
+   "plage",
+   "sel",
+   "corrosion",
+   "sable partout",
+   "vent marin",
+   "côte atlantique",
+   "bretagne",
+   "méditerranée",
+   "rouille",
+   "marée",
+   "douche de plage"
+  ],
+  "reponse": "Dormez un peu en retrait : le front de mer est le plus venteux, le plus interdit et le plus salé. Rincez le véhicule à l’eau claire après le séjour, dessous compris, et gardez le sable dehors.",
+  "verifier": [
+   {
+    "quoi": "La marée et le sol",
+    "comment": "Parking submersible, sable mou ?",
+    "si": "Lisez le panneau, ne descendez jamais sur l’estran."
+   },
+   {
+    "quoi": "Le vent",
+    "comment": "Store dehors ?",
+    "si": "Rentrez-le dès que vous partez marcher."
+   },
+   {
+    "quoi": "La règle",
+    "comment": "Zone littorale, arrêté d’été ?",
+    "si": "Souvent interdit la nuit de mai à septembre."
+   }
+  ],
+  "etapes": [
+   "Arrivez avant 11 h ou après 18 h en été.",
+   "Tapis brosse dehors, bac d’eau pour les pieds, douchette.",
+   "Fermez les grilles et lanterneaux côté vent.",
+   "Rinçage : charnières, serrures, porte-vélos, prises, dessous."
+  ],
+  "solutions": [
+   {
+    "nom": "Douchette extérieure",
+    "pour": "Familles, chien",
+    "plus": "Sable dehors",
+    "moins": "Consomme de l’eau",
+    "budget": "30 à 120 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Tapis de sol ajouré",
+    "pour": "Camping",
+    "plus": "Moins de sable",
+    "moins": "À sécher",
+    "budget": "20 à 80 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Produit de protection des chromes et serrures",
+    "pour": "Séjours longs",
+    "plus": "Évite la corrosion",
+    "moins": "À renouveler",
+    "budget": "10 à 20 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "bord-de-mer-stationner",
+   "p_douchette",
+   "p_tapis",
+   "p_ventstore",
+   "p_lavage"
+  ],
+  "sources": [
+   {
+    "url": "https://roadsurfer.com/fr/blog/camping-conseils/camping-orage/",
+    "titre": "Roadsurfer — Orage et tempête en véhicule aménagé",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/27034-tregastel-le-parking-du-super-u-cree-des-tensions/",
+    "titre": "Camping-Car Magazine — Le parking du supermarché de Trégastel crée des tensions",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.banquedesterritoires.fr/le-camping-car-un-tourisme-decale-en-croissance-et-qui-penche-louest",
+    "titre": "Banque des Territoires — Le camping-car, un tourisme décalé (10/06/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
  }
 ]

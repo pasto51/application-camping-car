@@ -256,9 +256,9 @@
    {
     "nom": "Pèse-personne ou peson",
     "pour": "Vérifier avant de partir",
-    "plus": "Ne coûte presque rien, marche avec toutes les bouteilles",
+    "plus": "Marche avec toutes les bouteilles",
     "moins": "Il faut débrancher la bouteille",
-    "budget": "0 à 20 €",
+    "budget": "0 € si vous en avez un",
     "qui": "soi-même"
    },
    {
@@ -378,7 +378,7 @@
     "pour": "À chaque changement",
     "plus": "Voit la plus petite fuite sans danger",
     "moins": "À garder à bord",
-    "budget": "quelques euros",
+    "budget": "environ 5 € (12/2026)",
     "qui": "magasin"
    },
    {
@@ -386,7 +386,7 @@
     "pour": "Les mains fragiles",
     "plus": "Serre sans abîmer",
     "moins": "Ne pas forcer avec",
-    "budget": "quelques euros",
+    "budget": "",
     "qui": "magasin"
    },
    {
@@ -435,6 +435,11 @@
     "url": "https://camperstyle.de/heizung-im-wohnmobil-oder-wohnwagen-bleibt-kalt-die-haeufigsten-ursachen-und-was-du-sofort-tun-kannst-424155/",
     "titre": "CamperStyle : chauffage froid, les causes les plus fréquentes",
     "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/equipements-gaz/accessoires-gaz-et-filtres/spray-detecteur-de-fuite-400-ml-5063.html",
+    "titre": "Aérosol détecteur de fuites de gaz (magasin d’accessoires)",
+    "langue": "fr"
    }
   ],
   "confiance": "élevée"
@@ -1686,7 +1691,7 @@
     "pour": "À chaque plein",
     "plus": "Évite la brûlure par le froid",
     "moins": "À garder près de la trappe",
-    "budget": "quelques euros",
+    "budget": "",
     "qui": "magasin"
    },
    {
@@ -2491,7 +2496,7 @@
     "pour": "La ville en camping-car",
     "plus": "Pas de limite de hauteur ni de gaz",
     "moins": "Un trajet en transport en commun",
-    "budget": "souvent gratuit ou peu cher",
+    "budget": "",
     "qui": "soi-même"
    }
   ],
@@ -2791,7 +2796,7 @@
     "pour": "À bord en permanence",
     "plus": "Trouve la fuite sans danger",
     "moins": "",
-    "budget": "quelques euros",
+    "budget": "environ 5 € (12/2026)",
     "qui": "magasin"
    },
    {
@@ -2799,7 +2804,7 @@
     "pour": "Dormir tranquille",
     "plus": "Sonne avant que vous ne sentiez",
     "moins": "Se remplace à la date du fabricant",
-    "budget": "",
+    "budget": "28 à 60 € (12/2026)",
     "qui": "magasin"
    },
    {
@@ -2840,6 +2845,16 @@
    {
     "url": "https://vancore.fr/blog/conseils/quel-gaz-utiliser-en-van-amenage",
     "titre": "VanCore : quel gaz utiliser",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/equipements-gaz/accessoires-gaz-et-filtres/spray-detecteur-de-fuite-400-ml-5063.html",
+    "titre": "Aérosol détecteur de fuites de gaz (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/securite-caravane/protection-antivol/alarmes-et-detecteurs-gaz/",
+    "titre": "Alarmes et détecteurs de gaz (magasin d’accessoires)",
     "langue": "fr"
    }
   ],
@@ -3679,7 +3694,7 @@
     "pour": "La bouteille bouge",
     "plus": "Serre vite et bien",
     "moins": "À contrôler avant chaque départ",
-    "budget": "quelques euros",
+    "budget": "",
     "qui": "magasin"
    },
    {
@@ -4253,5 +4268,1920 @@
    }
   ],
   "confiance": "élevée"
+ },
+ {
+  "id": "cuisine-petit-espace",
+  "theme": "cuisson",
+  "type": "savoir-faire",
+  "titre": "Comment cuisiner dans un mètre carré, avec deux feux ?",
+  "mots": [
+   "cuisiner dans 1 m²",
+   "petite cuisine",
+   "cuisiner avec deux feux",
+   "un seul feu",
+   "cuisine fourgon",
+   "cuisine van",
+   "pas de place pour cuisiner",
+   "cuisiner simple",
+   "cuisiner en camping car",
+   "harta de latas",
+   "cuisiner avec peu de matériel",
+   "organisation cuisine camping car"
+  ],
+  "reponse": "Un plat, une casserole, tout préparé avant d’allumer. On coupe dehors ou sur la table, on cuit en deux fois, et la première casserole finit au chaud pendant que la seconde cuit.",
+  "verifier": [
+   {
+    "quoi": "Votre place libre",
+    "comment": "Posez une planche sur l’évier ou sur un feu éteint et froid.",
+    "si": "Vous gagnez un vrai plan de travail sans rien acheter."
+   },
+   {
+    "quoi": "Vos casseroles",
+    "comment": "Essayez-les ensemble sur les feux.",
+    "si": "Elles se touchent ou débordent : prenez plus petit, avec un manche qui s’enlève."
+   }
+  ],
+  "etapes": [
+   "Sortez tout, coupez tout, puis allumez.",
+   "Commencez par ce qui cuit longtemps (riz, pommes de terre).",
+   "Retirez du feu, gardez le couvercle, emballez dans une serviette : la cuisson continue.",
+   "Cuisez la sauce ou la viande sur le feu libre.",
+   "Lavez au fur et à mesure avec l’eau de cuisson encore chaude."
+  ],
+  "solutions": [
+   {
+    "nom": "Planche ajustée à l’évier",
+    "pour": "Tous",
+    "plus": "Double le plan de travail",
+    "moins": "À caler en roulant",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Casseroles empilables à manche amovible",
+    "pour": "Petits placards",
+    "plus": "Trois casseroles dans la place d’une",
+    "moins": "Manche propre à chaque marque",
+    "budget": "environ 69 € les 5 pièces (12/2026)",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Autocuiseur",
+    "pour": "Plats longs",
+    "plus": "Moins de gaz et de vapeur",
+    "moins": "Un peu lourd",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Table pliante et réchaud dehors",
+    "pour": "Aux beaux jours",
+    "plus": "Ni odeur ni vapeur dedans",
+    "moins": "Selon la météo et le lieu",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "Cuisez toujours le double de riz ou de pâtes : le reste, au frigo dans l’heure, fait la salade du lendemain.",
+  "voir": [
+   "cuisine-plan-travail",
+   "cuisine-ustensiles",
+   "cuisine-repas-idees",
+   "cuisine-peu-eau",
+   "p_rangement"
+  ],
+  "sources": [
+   {
+    "url": "https://www.campercontact.com/fr/blog/cuisiner-en-camping-car-essentiel",
+    "titre": "Campercontact : l’essentiel pour cuisiner en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.meilleurduchef.com/fr/dossier/5-ustensiles-de-cuisine-indispensables-pour-cuisiner-en-camping-car.html",
+    "titre": "Meilleur du Chef : 5 ustensiles pour cuisiner en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://conseilsport.decathlon.fr/cuisiner-en-camping-nos-astuces-pour-y-arriver-facilement",
+    "titre": "Decathlon : cuisiner en camping, nos astuces",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/gasverbrauch-im-reisemobil/",
+    "titre": "promobil : la consommation de gaz en camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/batterie-de-cuisine-5-pieces-elite-l-camp4.html",
+    "titre": "Batterie de cuisine empilable 5 pièces (magasin d’accessoires)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "cuisine-choisir-four",
+  "theme": "cuisson",
+  "type": "projet",
+  "titre": "Je n’ai pas de four : que choisir ?",
+  "mots": [
+   "pas de four",
+   "four camping car",
+   "omnia",
+   "four de camping",
+   "mini four",
+   "quel four choisir",
+   "airfryer ou four",
+   "faire un gratin",
+   "cuire une pizza",
+   "gâteau en camping car",
+   "installer un four",
+   "four électrique 220",
+   "four gaz encastrable",
+   "oven camper",
+   "ajouter un four"
+  ],
+  "reponse": "Le moins cher et le plus simple est le four à poser sur le feu, une sorte de moule en couronne avec couvercle. Le four à gaz encastré cuit mieux mais prend de la place. Le four électrique ne vaut la peine que branché.",
+  "verifier": [
+   {
+    "quoi": "Où vous dormez",
+    "comment": "Au camping branché, ou libre ?",
+    "si": "Branché : four électrique ou airfryer. Libre : four à poser ou four à gaz."
+   },
+   {
+    "quoi": "Votre plaque",
+    "comment": "Gaz ou induction ?",
+    "si": "Le four à poser marche sur le gaz, pas sur l’induction sans plaque spéciale."
+   },
+   {
+    "quoi": "Votre fréquence",
+    "comment": "Combien de fois par mois ?",
+    "si": "Une fois par semaine ou moins : ne perdez pas un placard pour un four encastré."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Four à poser sur le feu",
+    "pour": "Tous, petit budget",
+    "plus": "Gratin, pain, gâteau ; se range partout",
+    "moins": "Cuit moins le dessus",
+    "budget": "40 à 80 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Airfryer ou mini-four 230 V",
+    "pour": "Camping",
+    "plus": "Rapide, doré",
+    "moins": "800 à 1 800 W ; la borne doit suivre",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Four à gaz encastré",
+    "pour": "Cuisine tous les jours, sans branchement",
+    "plus": "Vrai four, gril sur certains",
+    "moins": "18 kg et un placard en moins, pose gaz",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Four à poser : mêmes temps qu’un four de maison, à feu doux",
+   "Four à gaz de 25 litres : 18,6 kg"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "p_four",
+   "cuisine-four-a-poser",
+   "cuisine-airfryer",
+   "cuisine-four-brule",
+   "cuisine-supprimer-four"
+  ],
+  "sources": [
+   {
+    "url": "https://omniasweden.com/wp-content/uploads/2025/04/Manual_Omnia_Classic_2_3_L_FR.pdf",
+    "titre": "Mode d’emploi du four Omnia",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-interieur/art-de-la-table/four-omnia/four-pour-gaziniere-omnia-6841.html",
+    "titre": "Four à poser sur la plaque (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/367-four-gaz-pour-camping-car",
+    "titre": "Fours à gaz pour camping-car (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.dometic.com/fr-fr/produit/dometic-ovn-0250-9103303725",
+    "titre": "Fiche d’un four à gaz de 25 litres",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.ankersolix.com/fr/blogs/station-electrique-portable/consommation-electrique-airfryer",
+    "titre": "Consommation électrique d’un airfryer",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/26072-four-a-bord-dun-camping-car-les-usagers-donnent-leur-avis/",
+    "titre": "Camping-car.com : un four à bord, l’avis des usagers",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "cuisine-four-a-poser",
+  "theme": "cuisson",
+  "type": "savoir-faire",
+  "titre": "Comment réussir avec un four à poser sur le feu ?",
+  "mots": [
+   "four omnia",
+   "recette omnia",
+   "four sur plaque",
+   "mon gâteau brûle dessous",
+   "four à poser",
+   "pain omnia",
+   "gratin omnia",
+   "pizza sans four",
+   "couronne four gaz",
+   "four sur réchaud",
+   "omnia brûle",
+   "omnia induction"
+  ],
+  "reponse": "Feu doux, moule bien graissé, rempli à moitié : c’est tout le secret. Les temps sont ceux d’un four de maison.",
+  "verifier": [
+   {
+    "quoi": "Le dessous brûle",
+    "comment": "Regardez la flamme : dépasse-t-elle le milieu ?",
+    "si": "Trop forte : baissez. Le feu doit rester petit du début à la fin."
+   },
+   {
+    "quoi": "Le dessus reste pâle",
+    "comment": "C’est normal, la chaleur vient d’en bas.",
+    "si": "Laissez 5 minutes de plus à feu très doux, ou mettez le fromage à mi-cuisson."
+   }
+  ],
+  "etapes": [
+   "Chauffez le socle seul 2 à 3 minutes.",
+   "Graissez le moule et mettez de la chapelure, ou posez le moule en silicone.",
+   "Remplissez à moitié pour ce qui lève, jamais à moins de 2,5 cm du bord.",
+   "Couvrez, trous du couvercle libres, feu doux.",
+   "Prenez des maniques : tout est brûlant."
+  ],
+  "solutions": [
+   {
+    "nom": "Moule en silicone adapté",
+    "pour": "Tout ce qui colle",
+    "plus": "Se lave vite, rien n’attache",
+    "moins": "À acheter en plus",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Petite grille pour réchauffer",
+    "pour": "Pain, viennoiseries",
+    "plus": "Croustillant le matin",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Pas de plat très acide (tomate, citron) directement dans le moule en aluminium : mettez le moule en silicone. Ne le posez pas sur l’induction.",
+  "astuce": "",
+  "voir": [
+   "cuisine-choisir-four",
+   "cuisine-pain-griller",
+   "p_four"
+  ],
+  "sources": [
+   {
+    "url": "https://omniasweden.com/wp-content/uploads/2025/04/Manual_Omnia_Classic_2_3_L_FR.pdf",
+    "titre": "Mode d’emploi du four Omnia",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-interieur/art-de-la-table/four-omnia/four-pour-gaziniere-omnia-6841.html",
+    "titre": "Four à poser sur la plaque (magasin d’accessoires)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "cuisine-four-brule",
+  "theme": "cuisson",
+  "type": "panne",
+  "titre": "Mon four à gaz brûle le dessous et laisse le dessus cru",
+  "mots": [
+   "four gaz brûle dessous",
+   "four camping car trop chaud",
+   "four chauffe mal",
+   "température four",
+   "gâteau brûlé four camping car",
+   "four thetford brûle",
+   "pizza brûlée dessous",
+   "four inégal",
+   "régler four gaz",
+   "oven burns bottom"
+  ],
+  "reponse": "C’est le défaut de presque tous les petits fours à gaz : la flamme est juste dessous. Une pierre à pizza posée en bas et un thermomètre de four règlent l’essentiel.",
+  "verifier": [
+   {
+    "quoi": "La vraie température",
+    "comment": "Mettez un thermomètre de four au milieu, attendez 20 minutes.",
+    "si": "Un écart de 6 à 22 °C avec le bouton est courant : notez-le."
+   },
+   {
+    "quoi": "Le véhicule est-il à plat ?",
+    "comment": "Posez un petit niveau sur la grille.",
+    "si": "Penché : la pâte coule d’un côté et cuit mal. Calez."
+   },
+   {
+    "quoi": "La flamme",
+    "comment": "Regardez-la par le bas.",
+    "si": "Bleue et régulière : bien. Jaune ou par endroits seulement : atelier."
+   }
+  ],
+  "etapes": [
+   "Préchauffez 15 à 20 minutes.",
+   "Placez le plat sur la grille du milieu.",
+   "Prenez un plat plus petit que la grille : l’air chaud doit monter autour.",
+   "Tournez le plat à mi-cuisson."
+  ],
+  "solutions": [
+   {
+    "nom": "Thermomètre de four",
+    "pour": "À faire en premier",
+    "plus": "On sait enfin la température",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Pierre à pizza à la bonne taille, posée sous la grille",
+    "pour": "Dessous brûlé",
+    "plus": "Répartit la chaleur",
+    "moins": "Lourde, à caler en roulant",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Réglage du four",
+    "pour": "Flamme jaune ou très inégale",
+    "plus": "Règle la cause",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ouvrez le lanterneau pendant la cuisson. Ne bouchez jamais les fentes du four.",
+  "astuce": "",
+  "voir": [
+   "p_four",
+   "p_flammejaune",
+   "cuisine-choisir-four"
+  ],
+  "sources": [
+   {
+    "url": "https://www.rvtravel.com/tips-tricks-rv-oven-2735/",
+    "titre": "RVtravel : réussir la cuisson dans un four de camping-car",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/26072-four-a-bord-dun-camping-car-les-usagers-donnent-leur-avis/",
+    "titre": "Camping-car.com : un four à bord, l’avis des usagers",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/four-camping-car/12051",
+    "titre": "Forum Routard : four de camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "cuisine-supprimer-four",
+  "theme": "cuisson",
+  "type": "projet",
+  "titre": "Je n’utilise jamais mon four : puis-je l’enlever pour gagner un placard ?",
+  "mots": [
+   "supprimer le four",
+   "enlever le four",
+   "remplacer four par placard",
+   "boucher la vanne du four",
+   "démonter four à gaz",
+   "four jamais utilisé",
+   "gagner de la place cuisine",
+   "condamner le four"
+  ],
+  "reponse": "Oui, et vous gagnez un grand tiroir et environ 20 kg. Mais l’arrivée de gaz doit être bouchée par un professionnel : ce n’est pas une opération à faire soi-même.",
+  "verifier": [
+   {
+    "quoi": "Son utilité",
+    "comment": "Notez combien de fois vous l’avez allumé cette année.",
+    "si": "Moins de 5 fois : un four à poser fera l’affaire."
+   },
+   {
+    "quoi": "La revente",
+    "comment": "Demandez-vous qui rachètera.",
+    "si": "Gardez le four à la maison : vous pourrez le faire remettre."
+   }
+  ],
+  "etapes": [
+   "Prenez rendez-vous pour déposer le four et poser un bouchon sur l’arrivée de gaz.",
+   "Demandez un contrôle d’étanchéité et une facture.",
+   "Faites poser une façade ou des tiroirs à la place."
+  ],
+  "solutions": [
+   {
+    "nom": "Utiliser le four comme rangement en roulant",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "À vider avant de l’allumer",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Dépose, bouchon et contrôle gaz",
+    "pour": "Four inutile",
+    "plus": "Un vrai placard et du poids en moins",
+    "moins": "Certificat à garder",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Fermer le petit robinet du four ne suffit pas quand l’appareil est retiré : il faut un bouchon.",
+  "astuce": "",
+  "voir": [
+   "gaz-controle",
+   "cuisine-choisir-four",
+   "p_rangement",
+   "attestation-gaz"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/supprimer-le-four-a-gaz-de-mon-camping-car/288436",
+    "titre": "Forum Routard : supprimer le four à gaz",
+    "langue": "fr"
+   },
+   {
+    "url": "https://aida.ineris.fr/reglementation/arrete-070602-relatif-a-prevention-risques-dincendie-dexplosion-dasphyxie-vehicules",
+    "titre": "Arrêté du 7 juin 2002 : gaz dans les véhicules aménagés (INERIS)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.dometic.com/fr-fr/produit/dometic-ovn-0250-9103303725",
+    "titre": "Fiche d’un four à gaz de 25 litres",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "cuisine-airfryer",
+  "theme": "cuisson",
+  "type": "savoir-faire",
+  "titre": "Puis-je utiliser un airfryer en camping-car ?",
+  "mots": [
+   "airfryer camping car",
+   "friteuse sans huile van",
+   "air fryer",
+   "airfryer batterie",
+   "airfryer convertisseur",
+   "airfryer au camping",
+   "airfryer disjoncte",
+   "frites camping car",
+   "combien consomme un airfryer"
+  ],
+  "reponse": "Oui, très bien au camping. Choisissez un petit modèle de 2 à 3 litres : au-delà de 1 400 W, une borne de 6 A coupe. Sur batterie, chaque cuisson prend environ 45 Ah.",
+  "verifier": [
+   {
+    "quoi": "La borne",
+    "comment": "Demandez l’ampérage : 6 A donnent 1 400 W, 10 A donnent 2 300 W.",
+    "si": "Plus que cela, tout compris : elle disjoncte."
+   },
+   {
+    "quoi": "La puissance de l’appareil",
+    "comment": "Lisez l’étiquette dessous.",
+    "si": "800 à 1 400 W : passe sur 6 A si tout le reste est éteint."
+   },
+   {
+    "quoi": "Votre batterie",
+    "comment": "Lithium de 150 Ah ou plus, et convertisseur de 2 000 W ?",
+    "si": "Oui : une cuisson de temps en temps. Non : seulement branché."
+   }
+  ],
+  "etapes": [
+   "Éteignez chauffe-eau électrique et chauffage avant de lancer.",
+   "Posez-le loin d’un rideau, sous le lanterneau ouvert.",
+   "Attendez qu’il soit froid pour le ranger, calé."
+  ],
+  "solutions": [
+   {
+    "nom": "Airfryer de 2 à 3 litres",
+    "pour": "Une ou deux personnes, au camping",
+    "plus": "Rapide, pas de friture ni d’odeur",
+    "moins": "Prend un placard",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Four à poser sur le feu",
+    "pour": "Sans branchement",
+    "plus": "Pas de courant",
+    "moins": "Plus lent, moins doré",
+    "budget": "40 à 80 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "1 500 W pendant 20 minutes = 0,5 kWh",
+   "2 à 3 litres : 800 à 1 400 W ; 4 à 6 litres : 1 400 à 1 800 W"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "p_convertisseur",
+   "cuisine-borne-disjoncte",
+   "cuisine-choisir-four",
+   "p_appareils"
+  ],
+  "sources": [
+   {
+    "url": "https://www.ankersolix.com/fr/blogs/station-electrique-portable/consommation-electrique-airfryer",
+    "titre": "Consommation électrique d’un airfryer",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/1898-plaque-de-cuisson-induction-camping-car-van",
+    "titre": "Plaques à induction pour camping-car (magasin d’accessoires)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "cuisine-induction",
+  "theme": "cuisson",
+  "type": "projet",
+  "titre": "Plaque à induction : que faut-il pour cuisiner sans gaz ?",
+  "mots": [
+   "plaque induction camping car",
+   "induction sur batterie",
+   "induction 1000w",
+   "induction lithium",
+   "plaque électrique au camping",
+   "plaque 12v",
+   "induction disjoncte",
+   "remplacer gazinière par induction",
+   "inductie camper",
+   "induktion wohnmobil",
+   "plaque hybride",
+   "cuisiner électrique"
+  ],
+  "reponse": "Au camping, une plaque portable suffit. Sans branchement, il faut une grosse batterie au lithium, un convertisseur plus puissant que la plaque et de quoi recharger chaque jour.",
+  "verifier": [
+   {
+    "quoi": "Vos casseroles",
+    "comment": "Collez un aimant sous le fond.",
+    "si": "Il tient : elles marchent. Sinon, à remplacer."
+   },
+   {
+    "quoi": "La borne",
+    "comment": "6 A = 1 400 W, 10 A = 2 300 W en tout.",
+    "si": "Prenez une plaque réglable et baissez-la."
+   },
+   {
+    "quoi": "Votre batterie",
+    "comment": "Lisez sa capacité et son type.",
+    "si": "AGM ou gel : non, l’appel de courant est trop fort. Lithium de 200 Ah et plus : possible."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Plaque portable réglable",
+    "pour": "Au camping, garder son gaz",
+    "plus": "Petit prix, sans travaux",
+    "moins": "Seulement branché",
+    "budget": "50 à 60 € (12/2026)",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Plaque hybride gaz et induction",
+    "pour": "Moitié camping, moitié libre",
+    "plus": "Le meilleur des deux",
+    "moins": "Contrôle gaz toujours nécessaire",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Induction encastrée, lithium, booster et convertisseur pur sinus",
+    "pour": "Vivre sans gaz",
+    "plus": "Plus de bouteille, moins de vapeur",
+    "moins": "Plusieurs milliers d’euros",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "30 minutes à 1 500 W : 750 Wh, environ 60 à 65 Ah",
+   "2 300 W : environ 200 ampères en 12 V",
+   "Rendement : environ 90 % contre 40 % pour le gaz (selon un vendeur)"
+  ],
+  "attention": "Une plaque dite « 12 V » n’existe pas en usage courant : c’est toujours une plaque 230 V derrière un convertisseur. Le câblage se fait à l’atelier.",
+  "astuce": "",
+  "voir": [
+   "p_induction",
+   "p_convertisseur",
+   "h_lith",
+   "gaz-tout-electrique",
+   "cuisine-borne-disjoncte"
+  ],
+  "sources": [
+   {
+    "url": "https://www.h2r-equipements.com/1898-plaque-de-cuisson-induction-camping-car-van",
+    "titre": "Plaques à induction pour camping-car (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/29354-dometic-cvi1525.html",
+    "titre": "Fiche d’une plaque à induction 2 feux",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-plaque-de-cuisson-a-induction.html",
+    "titre": "Plaques à induction (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/mini-four-et-batterie-lithium/325792",
+    "titre": "Forum Routard : mini-four et batterie lithium",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/cuisson/rechauds-electrique/hot-point-induction-brunner-10580.html",
+    "titre": "Plaque à induction portable réglable (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/rechaud-fixe-combine-pour-bateau/34119-mestic-plaque-de-cuisson-induction-mic-120.html",
+    "titre": "Plaque à induction portable 2 000 W (magasin d’accessoires)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "cuisine-microondes",
+  "theme": "cuisson",
+  "type": "savoir-faire",
+  "titre": "Micro-ondes en camping-car : quand est-ce que ça marche ?",
+  "mots": [
+   "micro onde camping car",
+   "micro ondes sur batterie",
+   "micro onde convertisseur",
+   "micro ondes 700w",
+   "micro onde 12v",
+   "installer micro onde",
+   "réchauffer sans 220",
+   "micro onde groupe",
+   "ajouter un micro ondes",
+   "puissance micro ondes"
+  ],
+  "reponse": "Branché au camping, sans problème. Sur batterie, il demande bien plus que la puissance écrite sur la façade, surtout au démarrage : un « 700 W » peut refuser de chauffer même avec un convertisseur de 1 500 W.",
+  "verifier": [
+   {
+    "quoi": "La vraie puissance",
+    "comment": "Lisez l’étiquette derrière : « puissance absorbée ».",
+    "si": "C’est ce chiffre qui compte, pas les 700 W de façade."
+   },
+   {
+    "quoi": "Le convertisseur",
+    "comment": "Lisez sa puissance en continu et le mot « pur sinus ».",
+    "si": "Trop petit ou pas pur sinus : le plateau tourne et rien ne chauffe."
+   },
+   {
+    "quoi": "Le temps",
+    "comment": "Une batterie de 200 Ah tient au plus 1 h 30 à 2 h de micro-ondes, selon un fabricant de convertisseurs.",
+    "si": "Réchauffer un plat de temps en temps : acceptable. Cuire tous les jours : non."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Réchauffer à la poêle ou au bain-marie",
+    "pour": "Sans branchement",
+    "plus": "Gratuit",
+    "moins": "Une casserole à laver",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Micro-ondes compact, seulement au camping",
+    "pour": "Vacances en camping",
+    "plus": "Simple",
+    "moins": "Prend un placard, à fixer",
+    "budget": "environ 100 € (12/2026)",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Micro-ondes avec convertisseur et lithium",
+    "pour": "Vie à l’année",
+    "plus": "Partout",
+    "moins": "Cher pour ce que c’est",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Il doit être fixé et son plateau en verre retiré avant de rouler.",
+  "astuce": "",
+  "voir": [
+   "x_microondes",
+   "p_convertisseur",
+   "p_appareils",
+   "cuisine-borne-disjoncte"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/micro-onde/242944",
+    "titre": "Forum Routard : micro-ondes en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://planet.gys.fr/pdf/spdoc/fr/convertisseurs_brochure_web.pdf",
+    "titre": "GYS : guide des convertisseurs 12 V / 230 V",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/cuisson/four/four-micro-onde-mestic-mm-120-20l-11910.html",
+    "titre": "Micro-ondes de camping 700 W (magasin d’accessoires)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "cuisine-cafe",
+  "theme": "cuisson",
+  "type": "savoir-faire",
+  "titre": "Comment faire un bon café en camping-car ?",
+  "mots": [
+   "café camping car",
+   "cafetière camping car",
+   "machine à café 12v",
+   "senseo camping car",
+   "nespresso camping car",
+   "cafetière italienne",
+   "machine à dosette convertisseur",
+   "café sans électricité",
+   "cafetière à piston",
+   "ranger machine à café",
+   "dolce gusto van",
+   "expresso camping car"
+  ],
+  "reponse": "La cafetière italienne sur le gaz reste la meilleure réponse : pas de courant, pas de place, 5 minutes. La machine à dosettes demande un gros convertisseur ou une borne.",
+  "verifier": [
+   {
+    "quoi": "Votre plaque",
+    "comment": "Le fond de la cafetière tient-il sur la grille ?",
+    "si": "Trop petit : ajoutez une petite grille de réduction."
+   },
+   {
+    "quoi": "Votre machine à dosettes",
+    "comment": "Lisez sa puissance dessous.",
+    "si": "1 000 à 1 600 W : au camping seulement, ou avec un gros convertisseur."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Cafetière italienne",
+    "pour": "Tous",
+    "plus": "Robuste, bon café",
+    "moins": "Pas sur l’induction si elle est en aluminium",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Cafetière à pression manuelle ou à piston",
+    "pour": "Une ou deux tasses",
+    "plus": "Aucun courant, se range partout",
+    "moins": "Un peu de geste",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Petite machine à expresso portable",
+    "pour": "Amateurs d’expresso",
+    "plus": "Bon café, peu de place",
+    "moins": "Lente",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Machine à dosettes",
+    "pour": "Au camping",
+    "plus": "Rapide",
+    "moins": "1 000 à 1 600 W, place, dosettes à jeter",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Café filtre électrique : 800 à 1 200 W",
+   "Machine à dosettes : 1 000 à 1 600 W"
+  ],
+  "attention": "",
+  "astuce": "Faites le double le matin et gardez-le dans une bouteille isotherme : un seul feu allumé dans la journée.",
+  "voir": [
+   "p_appareils",
+   "p_convertisseur",
+   "cuisine-electro-ranger",
+   "cuisine-borne-disjoncte"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/cafetiere-pour-camping-car/9112",
+    "titre": "Forum Routard : cafetière pour camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://graindexpert.fr/blog/machine-cafe-camping",
+    "titre": "Machine à café en camping : comparatif",
+    "langue": "fr"
+   },
+   {
+    "url": "https://zelpio.com/fr/blog/best-coffee-machines-caravan-motorhome/",
+    "titre": "Machines à café pour caravane et camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://planet.gys.fr/pdf/spdoc/fr/convertisseurs_brochure_web.pdf",
+    "titre": "GYS : guide des convertisseurs 12 V / 230 V",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.campercontact.com/fr/blog/cuisiner-en-camping-car-essentiel",
+    "titre": "Campercontact : l’essentiel pour cuisiner en camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "cuisine-borne-disjoncte",
+  "theme": "cuisson",
+  "type": "panne",
+  "titre": "La borne du camping saute dès que je cuisine",
+  "mots": [
+   "disjoncteur camping saute",
+   "borne disjoncte",
+   "6 ampères camping",
+   "plaque électrique fait sauter",
+   "bouilloire disjoncte",
+   "pas assez d’ampères",
+   "cuisine électrique camping",
+   "borne 10a",
+   "ça saute quand je cuisine",
+   "combien de watts au camping"
+  ],
+  "reponse": "Vous demandez plus que la borne ne donne : 6 A font 1 400 W, 10 A font 2 300 W, tout compris. Éteignez le chauffe-eau et le chauffage avant d’allumer la plaque.",
+  "verifier": [
+   {
+    "quoi": "L’ampérage",
+    "comment": "Lisez l’étiquette de la borne ou demandez à l’accueil.",
+    "si": "6 A : un seul appareil de cuisson. 10 A : un gros et un petit. 16 A : confortable."
+   },
+   {
+    "quoi": "Ce qui tourne déjà",
+    "comment": "Frigo 170 à 250 W, chauffe-eau, chauffage, chargeur.",
+    "si": "Additionnez : le total doit rester sous la limite."
+   },
+   {
+    "quoi": "Un seul appareil fait sauter",
+    "comment": "Branchez-le seul.",
+    "si": "Il fait sauter même seul : l’appareil ou sa rallonge est en défaut, ne l’utilisez plus."
+   }
+  ],
+  "etapes": [
+   "Éteignez tout, faites remettre la borne en route.",
+   "Passez le frigo au gaz le temps du repas.",
+   "Rallumez un appareil à la fois."
+  ],
+  "solutions": [
+   {
+    "nom": "Plaque à puissance réglable",
+    "pour": "6 A",
+    "plus": "Se cale sur 1 000 W",
+    "moins": "Plus lent",
+    "budget": "50 à 60 € (12/2026)",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Bouilloire de faible puissance (environ 1 000 W)",
+    "pour": "6 A",
+    "plus": "Ne fait plus sauter",
+    "moins": "Un peu plus longue",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Emplacement en 10 ou 16 A",
+    "pour": "Cuisine et chauffage électriques",
+    "plus": "Confort",
+    "moins": "Plus cher à la nuit",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Watts = ampères × 230"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "cuisine-induction",
+   "cuisine-airfryer",
+   "frigo-tension-camping",
+   "p_appareils"
+  ],
+  "sources": [
+   {
+    "url": "https://www.h2r-equipements.com/1898-plaque-de-cuisson-induction-camping-car-van",
+    "titre": "Plaques à induction pour camping-car (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.ankersolix.com/fr/blogs/station-electrique-portable/consommation-electrique-airfryer",
+    "titre": "Consommation électrique d’un airfryer",
+    "langue": "fr"
+   },
+   {
+    "url": "https://dometic.com/externalassets/dometic-rmd-8501_9105706499_54250.pdf",
+    "titre": "Notice des réfrigérateurs Dometic RMD",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/cuisson/rechauds-electrique/hot-point-induction-brunner-10580.html",
+    "titre": "Plaque à induction portable réglable (magasin d’accessoires)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "cuisine-odeurs",
+  "theme": "cuisson",
+  "type": "manque",
+  "titre": "Les odeurs de cuisine restent dans les coussins et les draps",
+  "mots": [
+   "odeur de cuisine",
+   "odeur de friture",
+   "ça sent le poisson",
+   "hotte camping car",
+   "graisse au plafond",
+   "odeur dans les coussins",
+   "odeur rideaux",
+   "pas de hotte",
+   "ça sent la friture",
+   "olor a comida",
+   "odori di cucina",
+   "odeur de graillon",
+   "hotte 12v"
+  ],
+  "reponse": "L’odeur part avec la vapeur : il faut la faire sortir AVANT qu’elle se pose. Lanterneau ouvert au-dessus, fenêtre entrouverte plus bas, couvercle sur la poêle. Et le poisson, dehors.",
+  "verifier": [
+   {
+    "quoi": "Le courant d’air",
+    "comment": "Ouvrez le lanterneau et la fenêtre du côté opposé, approchez une feuille légère.",
+    "si": "Elle est attirée vers le toit : la vapeur sortira. Sinon, ouvrez un peu plus."
+   },
+   {
+    "quoi": "La hotte",
+    "comment": "Rejette-t-elle l’air dehors, ou le filtre-t-elle seulement ?",
+    "si": "Avec sortie : la meilleure. Filtre à charbon : à changer régulièrement, sinon elle ne sert à rien."
+   }
+  ],
+  "etapes": [
+   "Fermez la porte ou le rideau de la chambre avant d’allumer.",
+   "Couvrez la poêle, évitez la friture dedans.",
+   "Laissez aérer 10 minutes après la cuisson.",
+   "Lavez les housses et passez un désodorisant textile prévu pour les véhicules de loisirs."
+  ],
+  "solutions": [
+   {
+    "nom": "Aérer et couvrir",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "Fait froid l’hiver",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Plaque ou réchaud dehors",
+    "pour": "Grillades, poisson, friture",
+    "plus": "Rien ne rentre",
+    "moins": "Selon la météo et le lieu",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Lanterneau avec ventilateur",
+    "pour": "Cuisine tous les jours",
+    "plus": "Aspire odeurs, vapeur et chaleur",
+    "moins": "Consomme un peu, pose au toit",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Hotte 12 V avec sortie extérieure",
+    "pour": "Grande cellule",
+    "plus": "La plus efficace",
+    "moins": "Percer la paroi",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "p_odeurs",
+   "x_hotte",
+   "cuisine-buee",
+   "cuisine-aerer",
+   "cuisine-dehors-regles"
+  ],
+  "sources": [
+   {
+    "url": "https://www.h2r-equipements.com/747-hotte-camping-car",
+    "titre": "Hottes pour camping-car (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.lamaisonsaintgobain.fr/cuisines/conseils/penser-sa-cuisine/ventilation-et-cuisine-comment-eviter-les-odeurs-de-cuisine",
+    "titre": "La Maison Saint-Gobain : éviter les odeurs de cuisine",
+    "langue": "fr"
+   },
+   {
+    "url": "https://conseilsport.decathlon.fr/comment-cuisiner-en-camping-ou-en-van",
+    "titre": "Decathlon : comment cuisiner en camping ou en van",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "cuisine-feu-securite",
+  "theme": "cuisson",
+  "type": "savoir-faire",
+  "titre": "Le feu prend dans ma poêle : que faire ? Et comment l’éviter ?",
+  "mots": [
+   "feu de cuisine",
+   "feu d’huile",
+   "poêle en feu",
+   "huile qui prend feu",
+   "extincteur camping car",
+   "extincteur obligatoire",
+   "couverture anti feu",
+   "incendie camping car",
+   "sécurité cuisine",
+   "feu de friteuse",
+   "quel extincteur",
+   "rideau qui brûle"
+  ],
+  "reponse": "Coupez le gaz, posez un couvercle, ne bougez plus la poêle. Jamais d’eau sur de l’huile en feu. Si les flammes touchent un meuble ou un rideau, tout le monde sort et on appelle le 18 ou le 112.",
+  "verifier": [
+   {
+    "quoi": "L’extincteur",
+    "comment": "Regardez l’aiguille et la date.",
+    "si": "Aiguille dans le vert et date bonne : à garder près de la porte, pas au fond. Sinon, à remplacer."
+   },
+   {
+    "quoi": "La couverture anti-feu",
+    "comment": "Où est-elle ?",
+    "si": "À portée de main de la cuisine, mais pas au-dessus du feu."
+   },
+   {
+    "quoi": "Autour de la plaque",
+    "comment": "Rideau, torchon, papier à moins de 50 cm ?",
+    "si": "À déplacer ou attacher avant d’allumer."
+   }
+  ],
+  "etapes": [
+   "Fermez le bouton du feu si vous pouvez l’atteindre sans vous brûler.",
+   "Glissez un couvercle ou une couverture anti-feu sur la poêle, du bord vers le fond.",
+   "Laissez couvert jusqu’à refroidissement complet, 15 minutes au moins.",
+   "Le feu gagne : sortez tous, fermez la porte derrière vous, éloignez-vous des bouteilles de gaz, appelez.",
+   "Dites aux pompiers qu’il y a du gaz à bord et où il se trouve."
+  ],
+  "solutions": [
+   {
+    "nom": "Couverture anti-feu",
+    "pour": "Tous",
+    "plus": "Simple, ne salit pas, idéale pour une poêle",
+    "moins": "Une seule utilisation",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Extincteur à poudre ABC de 1 kg",
+    "pour": "Tous",
+    "plus": "Éteint aussi un départ de feu électrique ou de tissu",
+    "moins": "Salit beaucoup",
+    "budget": "environ 23 € (12/2026)",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Détecteur de fumée",
+    "pour": "Tous",
+    "plus": "Réveille la nuit",
+    "moins": "Sonne parfois en cuisinant",
+    "budget": "environ 16 € (12/2026)",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Extincteur : pas obligatoire en France dans un camping-car, mais des assureurs le demandent (1 kg au moins)"
+  ],
+  "attention": "Ne cuisinez jamais en roulant et ne laissez jamais une poêle sans surveillance. Ne transportez pas dehors une poêle en feu.",
+  "astuce": "",
+  "voir": [
+   "assurance-contenu",
+   "x_co_alarme",
+   "cuisine-couvercle-verre",
+   "cuisine-aerer"
+  ],
+  "sources": [
+   {
+    "url": "https://www.quebec.ca/securite-situations-urgence/securite-incendie/prevenir-incendie/cuisine",
+    "titre": "Gouvernement du Québec : prévenir l’incendie dans la cuisine",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.quechoisir.org/conseils-logement-bien-reagir-en-cas-d-incendie-n50848/",
+    "titre": "Que Choisir : bien réagir en cas d’incendie",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/reglementation/un-extincteur-bientot-obligatoire-dans-les-voitures-la-question-se-pose-aussi-pour-les-camping-cars/",
+    "titre": "Camping-car.com : l’extincteur est-il obligatoire ?",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/securite-caravane/securite-routiere/extincteurs-et-premiers-secours/extincteur-1-kg-type-abc-3686.html",
+    "titre": "Extincteur 1 kg pour camping-car (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/securite-caravane/protection-antivol/alarmes-et-detecteurs-gaz/",
+    "titre": "Alarmes et détecteurs de gaz (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://docs.campingcar-infos.com/docs/Roller-Team/RollerTeam%202025%20ManuelUtilisation.pdf",
+    "titre": "Manuel d’utilisation Roller Team 2025",
+    "langue": "fr"
+   },
+   {
+    "url": "https://helpcenter.hymer.com/hc/fr-be/article_attachments/26537866619549",
+    "titre": "Mode d’emploi d’un camping-car Hymer (2024)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "cuisine-aerer",
+  "theme": "cuisson",
+  "type": "savoir-faire",
+  "titre": "Dois-je ouvrir une fenêtre quand je cuisine au gaz ?",
+  "mots": [
+   "ouvrir fenêtre cuisine gaz",
+   "monoxyde de carbone",
+   "aération cuisine gaz",
+   "CO camping car",
+   "intoxication gaz",
+   "grille d’aération bouchée",
+   "boucher les aérations",
+   "mal de tête camping car",
+   "cuisiner fenêtre fermée",
+   "aérer en cuisinant",
+   "détecteur monoxyde"
+  ],
+  "reponse": "Oui, toujours : lanterneau ou fenêtre ouverts, même l’hiver, même 5 minutes. Une flamme mange l’air et peut produire du monoxyde de carbone, un gaz qu’on ne sent pas et qui tue.",
+  "verifier": [
+   {
+    "quoi": "Les grilles fixes",
+    "comment": "Repérez celle du sol et celle du toit.",
+    "si": "Libres : bien. Bouchées par un objet, de la neige ou du tissu : dégagez avant d’allumer."
+   },
+   {
+    "quoi": "La flamme",
+    "comment": "Regardez sa couleur.",
+    "si": "Bleue : bien. Jaune ou orange : elle brûle mal, éteignez et faites régler."
+   },
+   {
+    "quoi": "Votre corps",
+    "comment": "Mal de tête, envie de vomir, fatigue chez plusieurs personnes ?",
+    "si": "Sortez tous, tout de suite, puis appelez le 15, le 18 ou le 112."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Ouvrir le lanterneau à chaque cuisson",
+    "pour": "Tous",
+    "plus": "Gratuit, sort aussi la vapeur",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Détecteur de monoxyde de carbone",
+    "pour": "Tous les véhicules avec gaz, gazole ou poêle",
+    "plus": "La seule façon d’être prévenu",
+    "moins": "À remplacer à sa date",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Réglage de la plaque",
+    "pour": "Flamme jaune",
+    "plus": "Règle la cause",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Environ 3 000 personnes intoxiquées et une centaine de morts par an en France, toutes causes"
+  ],
+  "attention": "Ne vous chauffez jamais avec la plaque ou le four, et n’apportez jamais de braises à l’intérieur.",
+  "astuce": "",
+  "voir": [
+   "x_co_alarme",
+   "p_flammejaune",
+   "cuisine-braises-auvent",
+   "cuisine-buee",
+   "p_detecteur"
+  ],
+  "sources": [
+   {
+    "url": "https://sante.gouv.fr/intoxications-par-le-monoxyde-de-carbone-adopter-les-bons-gestes-peut-sauver-des-vies",
+    "titre": "Ministère de la Santé : monoxyde de carbone, les bons gestes",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.sante.fr/node/16319289",
+    "titre": "Santé.fr : monoxyde de carbone",
+    "langue": "fr"
+   },
+   {
+    "url": "https://helpcenter.hymer.com/hc/fr-be/article_attachments/26537866619549",
+    "titre": "Mode d’emploi d’un camping-car Hymer (2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/securite-caravane/protection-antivol/alarmes-et-detecteurs-gaz/detecteur-monoxyde-de-carbone-12718.html",
+    "titre": "Détecteur de monoxyde de carbone (magasin d’accessoires)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "cuisine-se-chauffer-plaque",
+  "theme": "cuisson",
+  "type": "savoir-faire",
+  "titre": "Puis-je me chauffer avec la plaque de cuisson ou le four ?",
+  "mots": [
+   "se chauffer avec la gazinière",
+   "chauffer avec le four",
+   "chauffage en panne gazinière",
+   "plaque pour chauffer",
+   "pot en terre cuite chauffage",
+   "réchaud pour se chauffer",
+   "plus de chauffage",
+   "se réchauffer avec le gaz",
+   "chauffage bougie"
+  ],
+  "reponse": "Non, jamais, même une heure et même fenêtre entrouverte. C’est interdit par les fabricants : la flamme consomme l’air et peut produire du monoxyde de carbone pendant votre sommeil.",
+  "verifier": [],
+  "etapes": [
+   "Chauffage en panne ce soir : allez au camping et branchez un petit chauffage électrique.",
+   "Pas de camping : roulez avec le chauffage de la cabine, puis duvet, bonnet et bouillotte.",
+   "Froid sévère ou enfant à bord : dormez à l’hôtel ou chez quelqu’un."
+  ],
+  "solutions": [
+   {
+    "nom": "Chauffage électrique d’appoint",
+    "pour": "Au camping",
+    "plus": "Sans danger de gaz",
+    "moins": "Il faut une borne",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Duvet chaud et bouillotte",
+    "pour": "Une nuit",
+    "plus": "Pas de courant",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Réparation du chauffage",
+    "pour": "La vraie solution",
+    "plus": "",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Le « truc » du pot de terre posé sur un feu ou des bougies ne chauffe pas mieux et ajoute le risque d’incendie.",
+  "astuce": "",
+  "voir": [
+   "p_froid",
+   "g_truma",
+   "x_co_alarme",
+   "cuisine-aerer"
+  ],
+  "sources": [
+   {
+    "url": "https://helpcenter.hymer.com/hc/fr-be/article_attachments/26537866619549",
+    "titre": "Mode d’emploi d’un camping-car Hymer (2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://sante.gouv.fr/intoxications-par-le-monoxyde-de-carbone-adopter-les-bons-gestes-peut-sauver-des-vies",
+    "titre": "Ministère de la Santé : monoxyde de carbone, les bons gestes",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.sante.fr/node/16319289",
+    "titre": "Santé.fr : monoxyde de carbone",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "cuisine-dehors-regles",
+  "theme": "cuisson",
+  "type": "savoir-faire",
+  "titre": "Où ai-je le droit de cuisiner dehors ou de faire un barbecue ?",
+  "mots": [
+   "barbecue camping",
+   "barbecue aire camping car",
+   "barbecue sur parking",
+   "cuisiner dehors",
+   "feu interdit",
+   "barbecue interdit",
+   "plancha sur une aire",
+   "feu de camp",
+   "brasero camping",
+   "amende barbecue",
+   "barbecue forêt",
+   "barbecue plage",
+   "réchaud dehors parking",
+   "grillen erlaubt"
+  ],
+  "reponse": "Au camping, oui avec un appareil à gaz si le règlement le dit ; les feux de bois et de charbon y sont souvent interdits, sauf coin prévu. L’été, dans et près des bois, c’est interdit presque partout dans les régions à risque. Sur un parking, sortir table et barbecue, c’est camper.",
+  "verifier": [
+   {
+    "quoi": "Le règlement du camping",
+    "comment": "Lisez l’affichage à l’accueil.",
+    "si": "« Feux ouverts interdits » : le charbon est exclu, le gaz ou l’électrique souvent admis, demandez."
+   },
+   {
+    "quoi": "L’arrêté du département",
+    "comment": "Cherchez « arrêté feu » et le nom du département, ou demandez à la mairie.",
+    "si": "Période rouge : aucune flamme dehors, même un réchaud à gaz."
+   },
+   {
+    "quoi": "La distance des arbres",
+    "comment": "Regardez à 200 mètres autour de vous.",
+    "si": "Bois, lande ou maquis : pas de feu."
+   }
+  ],
+  "etapes": [
+   "Table dégagée, sol nu, pas d’herbe sèche.",
+   "Loin de l’auvent, des grilles du frigo et des voisins.",
+   "Un seau d’eau ou un extincteur à côté.",
+   "Rien de chaud au moment de ranger."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "200 mètres des bois : distance de base donnée par les préfectures",
+   "Amende relevée dans l’Allier : 750 €"
+  ],
+  "attention": "Vent fort ou alerte incendie : on ne cuisine pas dehors, même au gaz.",
+  "astuce": "",
+  "voir": [
+   "p_dehors",
+   "stationner-ou-camper",
+   "foret-dormir",
+   "cuisine-barbecue-choisir",
+   "cuisine-braises-auvent"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15819?lang=fr",
+    "titre": "Service-Public : prévenir les feux de forêt (juin 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.loire.gouv.fr/contenu/telechargement/14815/110347/file/20240404_Plaquette_usage_du_feu.pdf",
+    "titre": "Préfecture de la Loire : usage du feu",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.herault.gouv.fr/index.php/contenu/telechargement/13963/89349/file/Arrete_17022014_terrains_de_campong.pdf",
+    "titre": "Arrêté du 17 février 2014 : règlement type des campings",
+    "langue": "fr"
+   },
+   {
+    "url": "https://info.fr/ardeche-periode-risque-incendie-etendue-15-juin-30/",
+    "titre": "Info.fr : risque incendie en Ardèche (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://info.fr/risque-incendie-vendee-acces-forets-interdit-25/",
+    "titre": "Info.fr : risque incendie en Vendée",
+    "langue": "fr"
+   },
+   {
+    "url": "https://info.fr/allier-arrete-prefectoral-feux-foret-interdictions-amendes/",
+    "titre": "Info.fr : arrêté préfectoral de l’Allier",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "cuisine-barbecue-choisir",
+  "theme": "cuisson",
+  "type": "projet",
+  "titre": "Quel barbecue, plancha ou réchaud emporter ?",
+  "mots": [
+   "quel barbecue camping car",
+   "plancha camping car",
+   "cadac",
+   "barbecue gaz portable",
+   "barbecue pliable",
+   "barbecue électrique camping",
+   "réchaud ou plancha",
+   "griglia da campeggio",
+   "barbacoa sin humo",
+   "churrasco",
+   "petite plancha gaz",
+   "barbecue sans fumée"
+  ],
+  "reponse": "Le gaz est le plus accepté et le plus facile à ranger propre. L’électrique est parfait au camping. Le charbon est souvent interdit, salit et reste chaud des heures.",
+  "verifier": [
+   {
+    "quoi": "Le gaz",
+    "comment": "Lisez la plaque : 30 mbar ou cartouche ?",
+    "si": "30 mbar : se branche sur une prise de gaz extérieure ou une bouteille avec détendeur. Cartouche : rien à poser."
+   },
+   {
+    "quoi": "La place",
+    "comment": "Mesurez la soute.",
+    "si": "Un modèle de 30 cm de diamètre tient dans un seau de rangement."
+   },
+   {
+    "quoi": "Le nombre",
+    "comment": "Combien êtes-vous ?",
+    "si": "Deux : 30 cm. Quatre et plus : 40 cm et plus."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Barbecue à gaz compact, plusieurs plaques",
+    "pour": "Deux personnes",
+    "plus": "Grille, plancha et casserole en un",
+    "moins": "Petite surface",
+    "budget": "environ 160 € (12/2026)",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Barbecue ou plancha à gaz sur pieds",
+    "pour": "Famille",
+    "plus": "Grande surface, couvercle",
+    "moins": "Encombrant",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Plancha électrique",
+    "pour": "Camping branché",
+    "plus": "Pas de flamme, souvent admise",
+    "moins": "La borne doit suivre",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Réchaud à cartouche",
+    "pour": "Dépannage, café dehors",
+    "plus": "Petit prix, minuscule",
+    "moins": "Cartouches chères, faible au froid",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Petit modèle : 1,8 kW, environ 120 g de gaz par heure",
+   "Grand modèle : jusqu’à 380 g par heure"
+  ],
+  "attention": "",
+  "astuce": "Prenez une plaque lisse : la graisse ne tombe pas dans la flamme, donc peu de fumée pour les voisins.",
+  "voir": [
+   "p_dehors",
+   "gaz-prise-exterieure",
+   "cuisine-dehors-regles",
+   "cuisine-rechaud-cartouche"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/camping-stores/cuisson-exterieur/gamme-cadac/barbecue-cadac-safari-chef-30-lp-12518.html",
+    "titre": "Barbecue à gaz portable 30 mbar (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/camping-stores/cuisson-exterieur/gamme-cadac/barbecue-a-gaz-cadac-carri-chef-40-11200.html",
+    "titre": "Barbecue à gaz sur pieds (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/gasverbrauch-im-reisemobil/",
+    "titre": "promobil : la consommation de gaz en camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.herault.gouv.fr/index.php/contenu/telechargement/13963/89349/file/Arrete_17022014_terrains_de_campong.pdf",
+    "titre": "Arrêté du 17 février 2014 : règlement type des campings",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "cuisine-braises-auvent",
+  "theme": "cuisson",
+  "type": "savoir-faire",
+  "titre": "Barbecue ou brasero sous l’auvent : quel danger ?",
+  "mots": [
+   "barbecue sous auvent",
+   "brasero sous auvent",
+   "charbon de bois tente",
+   "brasero pour se chauffer",
+   "barbecue à l’intérieur",
+   "barbecue dans la soute",
+   "braises camping car",
+   "monoxyde barbecue",
+   "barbecue éteint à l’intérieur",
+   "poele à bois auvent"
+  ],
+  "reponse": "Danger mortel. Des braises, même sans flamme et même « presque éteintes », fabriquent du monoxyde de carbone, qu’on ne sent pas. Un auvent fermé suffit à intoxiquer une famille.",
+  "verifier": [],
+  "etapes": [
+   "Barbecue et brasero : toujours en plein air, à plusieurs mètres de l’auvent et du véhicule.",
+   "Ne rentrez jamais des braises pour chauffer, ni dans l’auvent, ni dans la soute.",
+   "Laissez refroidir une nuit entière avant de ranger.",
+   "Mal de tête ou nausée : sortez tous, appelez le 15, le 18 ou le 112."
+  ],
+  "solutions": [
+   {
+    "nom": "Chauffage électrique",
+    "pour": "Auvent branché",
+    "plus": "Pas de fumée ni de monoxyde",
+    "moins": "Consomme beaucoup",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Barbecue à gaz, dehors",
+    "pour": "Grillades",
+    "plus": "S’éteint d’un geste",
+    "moins": "",
+    "budget": "environ 160 € (12/2026)",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Détecteur de monoxyde de carbone",
+    "pour": "À bord, toute l’année",
+    "plus": "Prévient à temps",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "x_co_alarme",
+   "cuisine-aerer",
+   "cuisine-dehors-regles",
+   "p_detecteur"
+  ],
+  "sources": [
+   {
+    "url": "https://sante.gouv.fr/intoxications-par-le-monoxyde-de-carbone-adopter-les-bons-gestes-peut-sauver-des-vies",
+    "titre": "Ministère de la Santé : monoxyde de carbone, les bons gestes",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.sante.fr/node/16319289",
+    "titre": "Santé.fr : monoxyde de carbone",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/camping-stores/cuisson-exterieur/gamme-cadac/barbecue-cadac-safari-chef-30-lp-12518.html",
+    "titre": "Barbecue à gaz portable 30 mbar (magasin d’accessoires)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "cuisine-rechaud-cartouche",
+  "theme": "cuisson",
+  "type": "savoir-faire",
+  "titre": "Réchaud à cartouche : quelle cartouche, et pourquoi il ne marche plus au froid ?",
+  "mots": [
+   "réchaud cartouche",
+   "adaptateur cartouche à vis",
+   "cartouche en417",
+   "cartouche camping gaz",
+   "réchaud portable",
+   "réchaud ne marche plus quand il gèle",
+   "cartouche butane froid",
+   "cartouche à clipser",
+   "réchaud camping hiver",
+   "quelle cartouche pour réchaud",
+   "raccord cartouche",
+   "cartouche percée"
+  ],
+  "reponse": "Il existe trois familles : cartouche à vis, cartouche à clipser, cartouche longue des réchauds en valise. Elles ne se remplacent pas entre elles sans l’adaptateur prévu. Au froid, prenez un mélange « hiver » avec du propane.",
+  "verifier": [
+   {
+    "quoi": "Votre réchaud",
+    "comment": "Regardez son raccord : pas de vis, crochet ou logement pour une cartouche longue.",
+    "si": "Achetez seulement ce type, avec la mention EN 417."
+   },
+   {
+    "quoi": "Le froid",
+    "comment": "Il marche l’été mais s’éteint près de 0 °C.",
+    "si": "C’est le butane. Prenez une cartouche avec propane ou gardez-la au chaud dans votre poche avant de cuisiner."
+   },
+   {
+    "quoi": "Le voyage",
+    "comment": "Quel type trouve-t-on sur place ?",
+    "si": "La cartouche à vis est la plus répandue dans le monde."
+   }
+  ],
+  "etapes": [
+   "Changez la cartouche dehors, loin de toute flamme.",
+   "Vérifiez que le joint est en place.",
+   "Cuisinez dehors ou fenêtres grandes ouvertes.",
+   "Rangez cartouche et réchaud séparés, à l’ombre."
+  ],
+  "solutions": [
+   {
+    "nom": "Cartouche « quatre saisons »",
+    "pour": "Automne, hiver",
+    "plus": "Marche mieux au froid",
+    "moins": "Plus chère",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Adaptateur prévu par un fabricant de matériel",
+    "pour": "Autre type de cartouche en voyage",
+    "plus": "Dépanne",
+    "moins": "À vérifier au détecteur de fuites",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne remplissez jamais une cartouche vide : c’est écrit dessus, et elle peut éclater. Ne posez pas une grande plaque ou un grand plat qui couvre la cartouche : elle chaufferait.",
+  "astuce": "",
+  "voir": [
+   "p_dehors",
+   "gaz-butane-ou-propane",
+   "cuisine-aerer",
+   "cuisine-barbecue-choisir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/camping-car-adaptateur-cartouche-de-gaz-a-vis/321982",
+    "titre": "Forum Routard : adaptateur pour cartouche de gaz à vis",
+    "langue": "fr"
+   },
+   {
+    "url": "https://engineeringtoolbox.com/propane-butane-mix-d_1043.html",
+    "titre": "Engineering ToolBox : pression du propane, du butane et des mélanges",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/camping-stores/cuisson-exterieur/gamme-cadac/barbecue-cadac-safari-chef-30-lp-12518.html",
+    "titre": "Barbecue à gaz portable 30 mbar (magasin d’accessoires)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "cuisine-four-pizza",
+  "theme": "cuisson",
+  "type": "projet",
+  "titre": "Puis-je emporter un four à pizza ?",
+  "mots": [
+   "four à pizza camping car",
+   "ooni",
+   "pizza dehors",
+   "four à pizza portable",
+   "pizza camping",
+   "four pizza gaz",
+   "four à pizza bois",
+   "soirée pizza",
+   "pierre à pizza"
+  ],
+  "reponse": "Oui, en version gaz, posé sur une table et sur un emplacement où la flamme est permise. Il se range en soute une fois froid. À bois ou à granulés, il suit les mêmes interdictions que le barbecue.",
+  "verifier": [
+   {
+    "quoi": "Le poids et la taille",
+    "comment": "Pesez-le et mesurez la soute.",
+    "si": "Comptez aussi la bouteille ou le tuyau."
+   },
+   {
+    "quoi": "Le lieu",
+    "comment": "Lisez le règlement et l’arrêté feu.",
+    "si": "Interdit : le four à poser sur la plaque fait une pizza correcte."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Four à poser sur la plaque",
+    "pour": "Pizza de temps en temps",
+    "plus": "Aucune place en plus",
+    "moins": "Pâte moins croustillante",
+    "budget": "40 à 80 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Pierre à pizza dans le four du véhicule",
+    "pour": "Vous avez déjà un four",
+    "plus": "Bonne pâte",
+    "moins": "Préchauffage long",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Four à pizza à gaz",
+    "pour": "Amateurs, au camping",
+    "plus": "Vraie pizza en quelques minutes",
+    "moins": "Encombrant, cher",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Posez-le sur une table solide, loin de l’auvent, avec de l’eau à côté.",
+  "astuce": "",
+  "voir": [
+   "cuisine-dehors-regles",
+   "cuisine-choisir-four",
+   "gaz-prise-exterieure"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/four-a-pizza-dans-son-camping-car/297137",
+    "titre": "Forum Routard : four à pizza et camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://omniasweden.com/wp-content/uploads/2025/04/Manual_Omnia_Classic_2_3_L_FR.pdf",
+    "titre": "Mode d’emploi du four Omnia",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-interieur/art-de-la-table/four-omnia/four-pour-gaziniere-omnia-6841.html",
+    "titre": "Four à poser sur la plaque (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.rvtravel.com/tips-tricks-rv-oven-2735/",
+    "titre": "RVtravel : réussir la cuisson dans un four de camping-car",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15819?lang=fr",
+    "titre": "Service-Public : prévenir les feux de forêt (juin 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "cuisine-canicule",
+  "theme": "cuisson",
+  "type": "savoir-faire",
+  "titre": "Comment cuisiner en pleine chaleur sans transformer la cellule en four ?",
+  "mots": [
+   "cuisiner quand il fait chaud",
+   "cuisine canicule",
+   "repas froids",
+   "plaque chauffe la cellule",
+   "trop chaud pour cuisiner",
+   "repas été camping car",
+   "salade camping car",
+   "cuisiner dehors l’été",
+   "il fait 40 degrés dedans"
+  ],
+  "reponse": "On cuit tôt le matin, dehors si c’est permis, et on mange froid le soir. Une seule cuisson de riz, de pâtes ou d’œufs fait deux repas.",
+  "verifier": [],
+  "etapes": [
+   "Cuisez à la fraîche, avant 9 heures.",
+   "Refroidissez vite et mettez au frigo dans les 2 heures.",
+   "Le soir : salade, sandwich, melon, conserves de poisson.",
+   "Sortez la plancha ou le réchaud au lieu d’allumer la plaque."
+  ],
+  "solutions": [
+   {
+    "nom": "Réchaud ou plancha dehors",
+    "pour": "Tout l’été",
+    "plus": "Zéro chaleur dedans",
+    "moins": "Selon les règles du lieu",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Bouilloire ou plaque électrique au camping",
+    "pour": "Branché",
+    "plus": "Moins de chaleur perdue que le gaz",
+    "moins": "La borne doit suivre",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Lanterneau avec ventilateur",
+    "pour": "Tous",
+    "plus": "Sort la chaleur",
+    "moins": "Pose",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Le frigo souffre en même temps que vous : n’y mettez rien de tiède et ouvrez-le peu.",
+  "astuce": "",
+  "voir": [
+   "p_chaleur",
+   "frigo-ete",
+   "cuisine-dehors-regles",
+   "cuisine-sans-frigo"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/31493-dans-votre-camping-car-comment-garder-la-tete-froide-quand-il-fait-trop-chaud/",
+    "titre": "Camping-car.com : garder la tête froide quand il fait trop chaud",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.pourquoidocteur.fr/Articles/Question-d-actu/33336-Comment-s-alimenter-vacances-itinerantes",
+    "titre": "Pourquoi Docteur : bien s’alimenter pendant des vacances itinérantes",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.sante.fr/comment-garantir-lhygiene-des-aliments-dans-son-refrigerateur",
+    "titre": "Santé.fr : l’hygiène des aliments au réfrigérateur",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15819?lang=fr",
+    "titre": "Service-Public : prévenir les feux de forêt (juin 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
  }
 ]

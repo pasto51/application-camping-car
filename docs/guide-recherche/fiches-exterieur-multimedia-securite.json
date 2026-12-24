@@ -1370,7 +1370,8 @@
   "voir": [
    "securite-dormir-aire-autoroute",
    "securite-on-frappe-la-nuit",
-   "securite-crue-inondation"
+   "securite-crue-inondation",
+   "multimedia-applis-aires"
   ],
   "sources": [
    {
@@ -1613,7 +1614,9 @@
   "astuce": "",
   "voir": [
    "securite-on-frappe-la-nuit",
-   "securite-ou-dormir"
+   "securite-ou-dormir",
+   "multimedia-balise-satellite",
+   "multimedia-sans-reseau"
   ],
   "sources": [
    {
@@ -1744,7 +1747,8 @@
   "astuce": "Gardez deux constats amiables, dont un en anglais, dans la boîte à gants.",
   "voir": [
    "securite-faux-pneu-creve",
-   "securite-faux-policiers"
+   "securite-faux-policiers",
+   "multimedia-dashcam"
   ],
   "sources": [
    {
@@ -5469,7 +5473,8 @@
   "astuce": "",
   "voir": [
    "p_galerie",
-   "exterieur-velos-loi"
+   "exterieur-velos-loi",
+   "multimedia-gps-gabarit"
   ],
   "sources": [
    {
@@ -5967,7 +5972,7 @@
     "pour": "une télé qui a une prise HDMI",
     "plus": "le moins cher",
     "moins": "demande internet",
-    "budget": "quelques dizaines d’euros",
+    "budget": "petit budget",
     "qui": "soi-même"
    },
    {
@@ -6221,7 +6226,7 @@
     "pour": "bon forfait, surtout en France",
     "plus": "rien sur le toit",
     "moins": "gigas et réseau nécessaires",
-    "budget": "0 € à quelques dizaines d’euros",
+    "budget": "0 € si la télé est connectée",
     "qui": "soi-même"
    }
   ],
@@ -6302,7 +6307,7 @@
   "etapes": [
    "Branchez la clé sur la prise HDMI et son alimentation.",
    "Allumez le partage de connexion du téléphone, ou le routeur.",
-   "Connectez la clé à ce réseau, avec le même téléphone pour la réglage.",
+   "Connectez la clé à ce réseau, en suivant l’écran de la télé.",
    "Avant le départ, téléchargez films et séries dans l’application."
   ],
   "solutions": [
@@ -6327,7 +6332,7 @@
     "pour": "télé non connectée avec HDMI",
     "plus": "toutes les applications sur la télé",
     "moins": "demande internet en permanence",
-    "budget": "quelques dizaines d’euros",
+    "budget": "petit budget",
     "qui": "magasin"
    },
    {
@@ -6541,7 +6546,7 @@
   "chiffres": [
    "Un exemple donné par l’Union européenne : un abonnement de musique payé en Belgique marche en Espagne, sans payer plus."
   ],
-  "attention": "Un VPN peut être interdit par les conditions du service ou par la loi de certains pays : ne le voyez pas comme une solution garantie.",
+  "attention": "Un VPN n’est pas une solution garantie : lisez les conditions du service avant d’en payer un.",
   "astuce": "",
   "voir": [
    "p_tele",
@@ -6715,7 +6720,9 @@
    "p_internet",
    "p_routeur",
    "p_starlink",
-   "multimedia-itinerance-europe"
+   "multimedia-itinerance-europe",
+   "multimedia-hors-europe-telephone",
+   "multimedia-starlink"
   ],
   "sources": [
    {
@@ -6870,8 +6877,8 @@
    },
    {
     "quoi": "La durée",
-    "comment": "Vous passez plus de 4 mois surtout à l’étranger ?",
-    "si": "L’opérateur peut vous écrire puis facturer un supplément."
+    "comment": "Sur 4 mois, êtes-vous plus souvent à l’étranger qu’en France, avec l’essentiel de votre consommation là-bas ?",
+    "si": "L’opérateur peut vous écrire, puis facturer un supplément."
    }
   ],
   "etapes": [
@@ -6913,7 +6920,8 @@
   "astuce": "",
   "voir": [
    "p_internet",
-   "p_routeur"
+   "p_routeur",
+   "multimedia-hors-europe-telephone"
   ],
   "sources": [
    {
@@ -6928,5 +6936,1031 @@
    }
   ],
   "confiance": "élevée"
+ },
+ {
+  "id": "multimedia-hors-europe-telephone",
+  "theme": "multimedia",
+  "type": "savoir-faire",
+  "titre": "Maroc, Suisse, Royaume-Uni, Turquie : téléphone et internet sans grosse facture",
+  "mots": [
+   "carte sim maroc",
+   "esim turquie",
+   "facture téléphone énorme",
+   "roaming suisse",
+   "andorre facture",
+   "albanie internet",
+   "4g maroc",
+   "internet désert maroc",
+   "sim locale",
+   "esim voyage",
+   "hors forfait étranger",
+   "carte prépayée étranger",
+   "téléphone bloqué étranger",
+   "royaume-uni forfait"
+  ],
+  "reponse": "Hors de la zone européenne, coupez les données à l’étranger avant la frontière et prenez une carte SIM ou une eSIM locale. Pour un séjour de plus de quelques jours, c’est presque toujours moins cher que votre forfait.",
+  "verifier": [
+   {
+    "quoi": "Votre contrat",
+    "comment": "Cherchez le pays dans les tarifs de votre opérateur.",
+    "si": "Certains forfaits incluent la Suisse, le Royaume-Uni ou d’autres pays : alors rien à acheter."
+   },
+   {
+    "quoi": "Le téléphone",
+    "comment": "Il doit être débloqué, et accepter l’eSIM si vous voulez cette solution.",
+    "si": "Pas d’eSIM : prenez une carte classique sur place."
+   },
+   {
+    "quoi": "Près d’une frontière",
+    "comment": "Le téléphone peut accrocher le réseau du pays voisin.",
+    "si": "Coupez les « données à l’étranger » dans les réglages."
+   }
+  ],
+  "etapes": [
+   "La veille : téléchargez cartes, traductions et films.",
+   "À la frontière : coupez les données à l’étranger, gardez les SMS.",
+   "Achetez la carte dans une boutique d’opérateur, avec votre passeport, et faites-la activer devant vous.",
+   "Prévoyez le volume : cartes et messages, puis vidéos en plus."
+  ],
+  "solutions": [
+   {
+    "nom": "eSIM achetée avant de partir",
+    "pour": "courts séjours, plusieurs pays",
+    "plus": "prête à l’arrivée, on garde son numéro",
+    "moins": "souvent sans appels",
+    "budget": "selon pays et volume",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Carte SIM locale",
+    "pour": "hivernage, gros usage",
+    "plus": "beaucoup de gigas pour peu cher",
+    "moins": "passeport demandé, boutique à trouver",
+    "budget": "au Maroc : carte 20 à 25 dirhams, forfaits de 50 à 150 dirhams",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Option de votre opérateur",
+    "pour": "deux ou trois jours, urgence",
+    "plus": "rien à changer",
+    "moins": "chère",
+    "budget": "selon opérateur",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Votre opérateur doit bloquer internet à 60 € par défaut, partout dans le monde, et vous prévenir à 80 % de ce plafond.",
+   "Deux semaines au Maroc : 5 à 10 Go pour les cartes et les messages, 15 à 20 Go avec des vidéos."
+  ],
+  "attention": "Le plafond de 60 € concerne internet, pas les appels : un long appel peut coûter cher.",
+  "astuce": "",
+  "voir": [
+   "p_internet",
+   "p_routeur",
+   "multimedia-itinerance-europe",
+   "multimedia-cartes-hors-ligne"
+  ],
+  "sources": [
+   {
+    "url": "https://www.arcep.fr/demarches-et-services/litinerance-internationale-hors-union-europeenne.html",
+    "titre": "Arcep : son forfait hors d’Europe",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.arcep.fr/demarches-et-services/litinerance-roaming-en-europe-au-sein-de-lespace-economique-europeen.html",
+    "titre": "Arcep : son forfait mobile en Europe",
+    "langue": "fr"
+   },
+   {
+    "url": "https://mybestsim.com/acheter-carte-carte-sim-au-maroc-ou-esim",
+    "titre": "MyBestSim : carte SIM ou eSIM au Maroc",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.airalo.com/fr/blog/carte-sim-et-forfait-mobile-maroc-guide-complet-pour-votre-voyage",
+    "titre": "Airalo : quel volume prévoir au Maroc",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "multimedia-starlink",
+  "theme": "multimedia",
+  "type": "projet",
+  "titre": "Internet par satellite (Starlink) en camping-car : est-ce utile ?",
+  "mots": [
+   "starlink camping car",
+   "starlink mini",
+   "starlink consommation",
+   "starlink prix",
+   "abonnement starlink nomade",
+   "starlink 12v",
+   "starlink maroc",
+   "internet satellite",
+   "starlink en roulant",
+   "starlink sous les arbres",
+   "starlink pause",
+   "starlink 30 jours",
+   "starlink étranger",
+   "antenne starlink toit"
+  ],
+  "reponse": "C’est utile si vous travaillez à bord ou si vous dormez souvent là où il n’y a aucun réseau. Pour la télé et les messages en Europe de l’Ouest, un bon forfait 4G suffit et coûte bien moins cher.",
+  "verifier": [
+   {
+    "quoi": "Avez-vous vraiment besoin ?",
+    "comment": "Comptez les nuits de l’an dernier sans réseau.",
+    "si": "Quelques nuits : gardez la 4G."
+   },
+   {
+    "quoi": "Le courant",
+    "comment": "25 à 35 W en marche pour le petit modèle, soit 600 à 840 Wh par jour s’il reste allumé.",
+    "si": "Pas de lithium ou peu de solaire : allumez-le seulement quand vous en avez besoin."
+   },
+   {
+    "quoi": "Le ciel",
+    "comment": "Il faut un ciel bien dégagé.",
+    "si": "Vous aimez dormir sous les arbres : ce n’est pas pour vous."
+   },
+   {
+    "quoi": "Le pays",
+    "comment": "Regardez la carte officielle du service pour chaque pays du voyage.",
+    "si": "Pays non ouvert : ne comptez pas dessus."
+   }
+  ],
+  "etapes": [
+   "Essayez d’abord avec le petit kit posé dehors ou derrière une vitre de toit, sans rien percer.",
+   "Profitez de la période d’essai de 30 jours pour décider.",
+   "Passez l’abonnement en veille entre deux voyages."
+  ],
+  "solutions": [
+   {
+    "nom": "Forfait 4G ou 5G avec routeur",
+    "pour": "la plupart des voyages",
+    "plus": "moins cher, peu de courant",
+    "moins": "rien sans réseau",
+    "budget": "selon forfait",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Petit kit satellite nomade",
+    "pour": "travail, coins isolés",
+    "plus": "petit, léger, alimentation en 12 V possible",
+    "moins": "abonnement mensuel, courant",
+    "budget": "kit 199 à 239 €, 45 € par mois pour 100 Go ou 95 € illimité",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Kit fixé sur le toit",
+    "pour": "gros voyageurs",
+    "plus": "prêt en arrivant",
+    "moins": "percer, poids, ombre sur les panneaux",
+    "budget": "kit + pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Au repos, le petit kit prend encore 5 à 10 W ; le modèle standard 50 à 75 W en marche.",
+   "Après 100 Go, internet continue mais lentement.",
+   "Depuis 2026, 30 jours d’affilée au plus hors du pays ou de la région du compte."
+  ],
+  "attention": "Les prix et les règles par pays changent souvent : vérifiez-les sur le site officiel le jour de l’achat.",
+  "astuce": "Éteignez-le la nuit : c’est ce qui économise le plus la batterie.",
+  "voir": [
+   "p_starlink",
+   "p_internet",
+   "multimedia-internet-choisir"
+  ],
+  "sources": [
+   {
+    "url": "https://dupple.com/learn/starlink-avis",
+    "titre": "Dupple : Starlink, offres et prix (déc. 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.drohnen.de/93009/test-starlink-mini-x-fr/",
+    "titre": "Drohnen.de : essai du petit kit satellite",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.yacht.de/fr/equipement/electronique/communication-elon-musk-n-a-pas-de-coeur-pour-les-plaisanciers-starlink-supprime-global-roam/",
+    "titre": "Yacht : la règle des 30 jours hors de son pays (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://bluettipower.com/blogs/knowledge/starlink-mini-power-consumption",
+    "titre": "Bluetti : consommation du Starlink Mini",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.drohnen.de/93017/carte-disponibilite-starlink-fr/",
+    "titre": "Drohnen.de : pays où Starlink est ouvert (oct. 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "multimedia-gps-gabarit",
+  "theme": "multimedia",
+  "type": "projet",
+  "titre": "Quel GPS pour ne pas finir sous un pont trop bas ?",
+  "mots": [
+   "gps camping car",
+   "gps poids lourd",
+   "google maps gabarit",
+   "waze camping car",
+   "hauteur pont",
+   "pont trop bas",
+   "rue trop étroite",
+   "gps qui m’envoie n’importe où",
+   "application gps",
+   "gps garmin camper",
+   "entrer la hauteur",
+   "itinéraire pour gros véhicule",
+   "coincé dans un village",
+   "carplay gps"
+  ],
+  "reponse": "Google Maps et Waze ne connaissent pas la hauteur de votre véhicule. Prenez une application ou un GPS où vous entrez hauteur, largeur, longueur et poids. Mais le panneau au bord de la route a toujours le dernier mot.",
+  "verifier": [
+   {
+    "quoi": "Vos dimensions",
+    "comment": "Mesurez la hauteur avec tout ce qui dépasse : clim, antenne, coffre, vélos.",
+    "si": "Ajoutez une marge et notez le chiffre près du volant."
+   },
+   {
+    "quoi": "Votre GPS actuel",
+    "comment": "Cherchez « camping-car » ou « profil du véhicule » dans les réglages.",
+    "si": "S’il existe, remplissez-le : rien à acheter."
+   },
+   {
+    "quoi": "La mise à jour",
+    "comment": "Regardez la date de la carte.",
+    "si": "Plus de deux ans : mettez à jour avant d’accuser l’appareil."
+   }
+  ],
+  "etapes": [
+   "Entrez vos dimensions et votre poids réel.",
+   "La veille, regardez les derniers kilomètres en vue satellite.",
+   "En ville inconnue, visez un parking à l’entrée plutôt que le centre.",
+   "Doute devant un pont ou une rue : arrêtez-vous, feux de détresse, et faites demi-tour tant que c’est possible."
+  ],
+  "solutions": [
+   {
+    "nom": "Carte gratuite des passages bas",
+    "pour": "vérifier un trajet",
+    "plus": "gratuit",
+    "moins": "pas de guidage",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Application avec gabarit",
+    "pour": "téléphone ou écran CarPlay / Android Auto",
+    "plus": "s’affiche sur l’écran du véhicule, à jour",
+    "moins": "abonnement",
+    "budget": "2,99 à 4,99 € par mois, 25 à 40 € par an, essai de 7 jours",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "GPS spécial camping-car",
+    "pour": "sans écran, ou voyages loin du réseau",
+    "plus": "marche sans téléphone",
+    "moins": "prix, un appareil de plus",
+    "budget": "autour de 560 € avec caméra",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Une application française recense 51 700 passages bas."
+  ],
+  "attention": "Aucun GPS ne connaît tous les ponts ni les travaux du jour : roulez avec vos yeux, pas avec la voix.",
+  "astuce": "",
+  "voir": [
+   "h_gps",
+   "p_gps",
+   "multimedia-cartes-hors-ligne",
+   "multimedia-autoradio",
+   "exterieur-coffre-toit"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/31543-gabary-le-gps-camping-car-francais-debarque-sur-carplay-et-android-auto/",
+    "titre": "Camping-Car Magazine : une application GPS au gabarit du véhicule",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/poidz-un-gps-gratuit-qui-tient-compte-du-gabarit-du-camping-car/",
+    "titre": "Camping-Car Magazine : carte gratuite des passages bas",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/high-tech-electricite/produits-multimedia/",
+    "titre": "Prix relevés : routeurs, antennes, écrans, GPS (déc. 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "multimedia-applis-aires",
+  "theme": "multimedia",
+  "type": "savoir-faire",
+  "titre": "Quelle application pour trouver où dormir, l’eau et les vidanges ?",
+  "mots": [
+   "application aires",
+   "appli camping car",
+   "park4night",
+   "campercontact",
+   "caramaps",
+   "trouver une aire",
+   "où dormir application",
+   "réserver une aire",
+   "applis utiles",
+   "application gratuite aires",
+   "application bivouac",
+   "trouver de l’eau",
+   "france passion",
+   "appli parking nuit"
+  ],
+  "reponse": "Installez deux applications : une grande avec les avis des voyageurs, et une seconde pour comparer. Les avis récents valent mieux que la note : lisez les trois derniers avant d’y aller.",
+  "verifier": [
+   {
+    "quoi": "L’avis",
+    "comment": "Regardez la date des derniers commentaires.",
+    "si": "Rien depuis un an, ou « interdit maintenant » : cherchez ailleurs."
+   },
+   {
+    "quoi": "Le panneau",
+    "comment": "À l’arrivée, lisez les panneaux.",
+    "si": "Une interdiction affichée l’emporte toujours sur l’application."
+   },
+   {
+    "quoi": "Le réseau",
+    "comment": "L’application marche-t-elle sans connexion ?",
+    "si": "C’est souvent une option payante : à prendre pour un voyage loin des villes."
+   }
+  ],
+  "etapes": [
+   "Enregistrez toujours deux ou trois lieux de secours pour le soir.",
+   "Arrivez de jour, avant 18 h en saison.",
+   "Remerciez les lieux gratuits : ne publiez pas un endroit fragile, et laissez-le propre."
+  ],
+  "solutions": [
+   {
+    "nom": "Application d’avis entre voyageurs",
+    "pour": "trouver partout en Europe",
+    "plus": "la plus grande liste",
+    "moins": "qualité inégale, lieux trop connus",
+    "budget": "gratuite ; option sans connexion vers 1,79 € par mois ou 9,99 € par an",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Application d’aires et de campings réservables",
+    "pour": "haute saison, tranquillité",
+    "plus": "on sait qu’on a une place",
+    "moins": "payant à la nuit",
+    "budget": "gratuite, nuit payante",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Réseau d’accueil chez les producteurs",
+    "pour": "nuits calmes à la campagne",
+    "plus": "plus de 2 000 hôtes en France",
+    "moins": "adhésion annuelle, pas de services",
+    "budget": "adhésion",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Application d’eau potable",
+    "pour": "remplir et se baigner",
+    "plus": "gratuite, qualité de l’eau",
+    "moins": "surtout la France",
+    "budget": "0 €",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Dans un sondage de lecteurs, Park4night arrive loin devant les autres applications."
+  ],
+  "attention": "Une application ne donne pas le droit de dormir quelque part. En cas de doute, demandez à la mairie ou à l’office de tourisme.",
+  "astuce": "",
+  "voir": [
+   "securite-ou-dormir",
+   "multimedia-cartes-hors-ligne",
+   "multimedia-gps-gabarit"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/31254-les-applications-preferees-des-camping-caristes-pour-voyager-et-stationner/",
+    "titre": "Camping-Car Magazine : les applications préférées des lecteurs",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/top-applications-pour-vos-voyages-en-camping-car",
+    "titre": "Wikicampers : les applications utiles en voyage",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "multimedia-cartes-hors-ligne",
+  "theme": "multimedia",
+  "type": "savoir-faire",
+  "titre": "Garder les cartes et les adresses quand il n’y a plus de réseau",
+  "mots": [
+   "carte hors ligne",
+   "gps sans internet",
+   "maps sans réseau",
+   "télécharger une carte",
+   "plus de réseau en montagne",
+   "cartes maroc",
+   "carte papier",
+   "application sans connexion",
+   "google maps hors ligne",
+   "perdu sans réseau"
+  ],
+  "reponse": "Téléchargez les cartes de la région avant de partir, sur un bon Wi-Fi. La position GPS du téléphone marche sans réseau : c’est seulement la carte qui manque.",
+  "verifier": [
+   {
+    "quoi": "Essai simple",
+    "comment": "Mettez le téléphone en mode avion et ouvrez votre application.",
+    "si": "La carte s’affiche : vous êtes prêt. Écran vide : il faut la télécharger."
+   },
+   {
+    "quoi": "La place",
+    "comment": "Regardez la mémoire libre.",
+    "si": "Presque pleine : effacez des vidéos ou téléchargez région par région."
+   }
+  ],
+  "etapes": [
+   "Téléchargez les pays du voyage dans l’application de cartes.",
+   "Enregistrez aussi les étapes, les stations de gaz et un hôpital.",
+   "Gardez une carte papier de la région : elle ne tombe jamais en panne.",
+   "Refaites le téléchargement avant chaque grand départ."
+  ],
+  "solutions": [
+   {
+    "nom": "Application de cartes gratuite avec téléchargement",
+    "pour": "tous les voyages",
+    "plus": "gratuit, marche sans réseau",
+    "moins": "pas de hauteur du véhicule",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Application d’aires avec option hors connexion",
+    "pour": "bivouac, étranger",
+    "plus": "avis et lieux sans réseau",
+    "moins": "petit abonnement",
+    "budget": "environ 10 € par an",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "GPS dédié",
+    "pour": "conducteur qui n’aime pas le téléphone",
+    "plus": "cartes dans l’appareil",
+    "moins": "prix",
+    "budget": "autour de 560 € avec caméra",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Carte routière papier",
+    "pour": "secours et préparation",
+    "plus": "vue d’ensemble",
+    "moins": "pas de position",
+    "budget": "petit budget",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne touchez pas au téléphone en conduisant : c’est le passager qui cherche, ou vous vous arrêtez.",
+  "astuce": "",
+  "voir": [
+   "h_gps",
+   "p_gps",
+   "multimedia-gps-gabarit",
+   "multimedia-sans-reseau",
+   "multimedia-applis-aires"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/top-applications-pour-vos-voyages-en-camping-car",
+    "titre": "Wikicampers : les applications utiles en voyage",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/31254-les-applications-preferees-des-camping-caristes-pour-voyager-et-stationner/",
+    "titre": "Camping-Car Magazine : les applications préférées des lecteurs",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/high-tech-electricite/produits-multimedia/",
+    "titre": "Prix relevés : routeurs, antennes, écrans, GPS (déc. 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "multimedia-camera-recul",
+  "theme": "multimedia",
+  "type": "projet",
+  "titre": "Quelle caméra de recul poser, et la vue à 360° vaut-elle le prix ?",
+  "mots": [
+   "caméra de recul camping car",
+   "caméra sans fil",
+   "caméra 360",
+   "radar de recul",
+   "écran rétro",
+   "voir derrière",
+   "angle mort",
+   "double caméra",
+   "rétroviseur caméra",
+   "surveiller les vélos en roulant",
+   "caméra porte-vélos",
+   "recul difficile",
+   "prix caméra de recul"
+  ],
+  "reponse": "Une caméra simple à l’arrière évite déjà la plupart des accrochages. Prenez une double optique si vous voulez aussi surveiller les vélos en roulant. La vue à 360° est un confort cher.",
+  "verifier": [
+   {
+    "quoi": "Ce que vous avez déjà",
+    "comment": "Votre autoradio ou votre GPS a-t-il une entrée caméra ?",
+    "si": "Oui : achetez la caméra seule, pas un kit avec écran."
+   },
+   {
+    "quoi": "La hauteur",
+    "comment": "Regardez où passerait la caméra et si les vélos la cacheraient.",
+    "si": "Vélos devant l’optique : double caméra ou pose plus haute."
+   },
+   {
+    "quoi": "Le câble",
+    "comment": "Y a-t-il déjà un passage de câble vers l’avant ?",
+    "si": "Sinon une version sans fil évite de démonter les habillages."
+   }
+  ],
+  "etapes": [
+   "Testez l’image de nuit et sous la pluie avant de valider la pose.",
+   "Faites les premiers essais sur un parking vide, avec un repère au sol.",
+   "Même avec une caméra, faites descendre votre passager : la caméra ne voit pas les branches."
+  ],
+  "solutions": [
+   {
+    "nom": "Radars de recul",
+    "pour": "petit budget",
+    "plus": "bip simple",
+    "moins": "ne montrent rien, gênés par le porte-vélos",
+    "budget": "46 à 104 €",
+    "qui": "magasin|atelier"
+   },
+   {
+    "nom": "Caméra sans fil",
+    "pour": "fourgon, pose facile",
+    "plus": "peu de câbles",
+    "moins": "image parfois coupée, batterie à recharger sur certains modèles",
+    "budget": "à partir de 89 €, 180 € pour un bon modèle",
+    "qui": "soi-même|magasin"
+   },
+   {
+    "nom": "Caméra filaire (simple ou double)",
+    "pour": "usage régulier",
+    "plus": "image stable, vision de nuit",
+    "moins": "câble à passer",
+    "budget": "109 à 299 €, écran en plus",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Système à 360°",
+    "pour": "très longs véhicules, villes",
+    "plus": "vue du dessus",
+    "moins": "très cher, réglage",
+    "budget": "1 599 à 1 999 € hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Le perçage de la face arrière doit être étanché avec un mastic pour véhicule de loisirs : confiez-le si vous hésitez.",
+  "astuce": "Rien à acheter pour ce soir ? Ouvrez les deux vitres avant, coupez la radio et placez votre passager à l’arrière, toujours visible dans le même rétroviseur.",
+  "voir": [
+   "p_camera",
+   "p_radar",
+   "p_manoeuvre",
+   "multimedia-autoradio",
+   "multimedia-dashcam"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29458-12-cameras-de-recul-pour-rouler-plus-sur-en-camping-car/",
+    "titre": "Camping-Car Magazine : 12 caméras de recul",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/31322-camping-car-ces-nouvelles-cameras-de-recul-osram-vont-securiser-toutes-vos-manoeuvres/",
+    "titre": "Camping-Car Magazine : nouvelles caméras de recul",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/securite-caravane/",
+    "titre": "Prix relevés : caméras, radars, dashcams (déc. 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "multimedia-dashcam",
+  "theme": "multimedia",
+  "type": "admin",
+  "titre": "Une caméra sur le pare-brise : est-ce permis en France et à l’étranger ?",
+  "mots": [
+   "dashcam camping car",
+   "caméra embarquée",
+   "dashcam légal",
+   "dashcam portugal",
+   "dashcam suisse",
+   "dashcam autriche",
+   "caméra pare-brise",
+   "filmer la route",
+   "preuve accident",
+   "caméra anti arnaque",
+   "amende dashcam",
+   "dashcam espagne",
+   "enregistrer la route"
+  ],
+  "reponse": "En France, aucune loi ne l’autorise ni ne l’interdit : elle est tolérée pour un usage privé, sans publier les images. Au Portugal, en Autriche, au Luxembourg et en Suisse, démontez-la avant la frontière.",
+  "verifier": [
+   {
+    "quoi": "Votre itinéraire",
+    "comment": "Listez tous les pays traversés, même pour une heure.",
+    "si": "Un seul pays strict : enlevez la caméra et rangez-la, ou laissez-la à la maison."
+   },
+   {
+    "quoi": "Le réglage",
+    "comment": "Choisissez l’enregistrement en boucle ou seulement en cas de choc.",
+    "si": "C’est la forme la mieux acceptée."
+   }
+  ],
+  "etapes": [
+   "Fixez-la sans gêner la vue du conducteur.",
+   "Après un accident, gardez la vidéo et donnez-la à votre assureur ou à la police.",
+   "Ne mettez jamais en ligne des visages ou des plaques."
+  ],
+  "solutions": [
+   {
+    "nom": "Pas de caméra, un bon constat",
+    "pour": "voyages dans plusieurs pays",
+    "plus": "aucun risque",
+    "moins": "votre parole contre l’autre",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Dashcam simple",
+    "pour": "France et pays tolérants",
+    "plus": "garde une trace",
+    "moins": "à démonter selon les pays",
+    "budget": "50 à 170 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Dashcam avec vue arrière",
+    "pour": "grands véhicules",
+    "plus": "devant et derrière",
+    "moins": "câble à passer",
+    "budget": "selon le modèle",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Portugal : une caméra prête à filmer peut être sanctionnée même éteinte.",
+   "Autriche : amende possible jusqu’à environ 10 000 € selon la presse spécialisée ; en pratique bien moins pour une première fois."
+  ],
+  "attention": "Les règles changent : revérifiez avant chaque voyage, sur le site d’un club automobile.",
+  "astuce": "",
+  "voir": [
+   "multimedia-camera-recul",
+   "securite-coup-du-retro",
+   "securite-faux-pneu-creve"
+  ],
+  "sources": [
+   {
+    "url": "https://www.village-justice.com/articles/dashcam-cameras-embarquees-reglementation-sur-protection-des-donnees,33195.html",
+    "titre": "Village de la Justice : ce que dit la loi française",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.motorcycles.news/dashcam-im-ausland-2026/",
+    "titre": "Motorcycles.news : dashcam pays par pays (2026)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.oeamtc.at/dashcams",
+    "titre": "ÖAMTC : dashcam en Autriche",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/dashcam/",
+    "titre": "ADAC : dashcam, la loi",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "multimedia-autoradio",
+  "theme": "multimedia",
+  "type": "projet",
+  "titre": "Changer l’autoradio pour un grand écran avec CarPlay ou Android Auto",
+  "mots": [
+   "autoradio ducato",
+   "carplay camping car",
+   "android auto",
+   "poste radio",
+   "autoradio 2 din",
+   "écran tactile",
+   "autoradio gps caméra",
+   "station multimédia",
+   "changer le poste",
+   "radio dab",
+   "bluetooth camping car",
+   "commande au volant",
+   "écran portable carplay"
+  ],
+  "reponse": "Si votre poste marche encore, un écran posé sur le tableau de bord peut suffire. Pour le remplacer, choisissez un modèle prévu pour votre porteur et son année : c’est ce qui garde les commandes au volant.",
+  "verifier": [
+   {
+    "quoi": "Votre véhicule",
+    "comment": "Notez le porteur et l’année du châssis, pas celle de la cellule.",
+    "si": "Le cadre et l’adaptateur ne sont pas les mêmes selon la génération."
+   },
+   {
+    "quoi": "Ce que vous voulez garder",
+    "comment": "Commandes au volant, caméra de recul, radio numérique ?",
+    "si": "Faites confirmer chaque point par écrit : c’est parfois une option à payer."
+   },
+   {
+    "quoi": "Votre téléphone",
+    "comment": "iPhone : CarPlay. Autre : Android Auto. Avec ou sans fil ?",
+    "si": "Vérifiez la compatibilité avant l’achat."
+   }
+  ],
+  "etapes": [
+   "Demandez un prix « tout compris » : écran, cadre, adaptateurs, pose.",
+   "Faites tester la caméra, le son et les commandes avant de payer.",
+   "Rangez l’ancien poste : il servira à la revente."
+  ],
+  "solutions": [
+   {
+    "nom": "Support et câble pour le téléphone",
+    "pour": "petit budget",
+    "plus": "presque gratuit",
+    "moins": "petit écran",
+    "budget": "petit budget",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Écran prévu pour le porteur",
+    "pour": "la plupart des besoins",
+    "plus": "téléphone, caméra, radio numérique",
+    "moins": "pose soignée nécessaire",
+    "budget": "499 € environ avec caméra",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Station avec GPS camping-car",
+    "pour": "gros rouleurs",
+    "plus": "GPS au gabarit intégré, grand écran",
+    "moins": "prix",
+    "budget": "929 à 1 199 €, pose en plus",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "La pose touche au faisceau du véhicule et parfois à l’airbag ou aux aides à la conduite : confiez-la à un professionnel.",
+  "astuce": "Une application GPS au gabarit s’affiche sur CarPlay et Android Auto : inutile de payer un GPS intégré si vous avez déjà l’écran.",
+  "voir": [
+   "p_carplay",
+   "p_autoradio",
+   "x_dab",
+   "p_camera",
+   "multimedia-gps-gabarit"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/high-tech-electricite/produits-multimedia/gps-autoradio/station-multimedia-pack-grundig-gx-3920-pour-ducato-+-camera-13178.html",
+    "titre": "Fiche d’un écran avec caméra pour Ducato (déc. 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/24949-autoradio-gps-dynavin-n7-dcx-pour-fiat-ducato/",
+    "titre": "Camping-Car Magazine : un autoradio GPS pour Ducato",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/high-tech-electricite/produits-multimedia/",
+    "titre": "Prix relevés : routeurs, antennes, écrans, GPS (déc. 2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/31543-gabary-le-gps-camping-car-francais-debarque-sur-carplay-et-android-auto/",
+    "titre": "Camping-Car Magazine : une application GPS au gabarit du véhicule",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "multimedia-sans-reseau",
+  "theme": "multimedia",
+  "type": "savoir-faire",
+  "titre": "Aucun réseau et j’ai besoin d’aide : comment appeler les secours ?",
+  "mots": [
+   "pas de réseau urgence",
+   "appeler sans réseau",
+   "112 sans réseau",
+   "sos satellite",
+   "iphone satellite",
+   "pixel satellite",
+   "perdu en montagne",
+   "accident sans téléphone",
+   "prévenir les secours",
+   "zone blanche",
+   "panne sans réseau",
+   "malentendant urgence"
+  ],
+  "reponse": "Composez quand même le 112 : votre téléphone peut passer par le réseau d’un autre opérateur. Si rien ne passe, certains téléphones récents envoient un SOS par satellite, dehors et à ciel ouvert.",
+  "verifier": [
+   {
+    "quoi": "Le 112",
+    "comment": "Appelez, même si l’écran affiche « aucun service ».",
+    "si": "Ça ne passe pas : montez sur un point haut ou longez la route, et réessayez."
+   },
+   {
+    "quoi": "Votre téléphone",
+    "comment": "iPhone 14 ou plus récent, Pixel 9 ou plus récent (sauf 9a) ?",
+    "si": "Le SOS par satellite s’affiche après l’échec de l’appel. Suivez l’écran et visez le ciel."
+   }
+  ],
+  "etapes": [
+   "Notez l’endroit : borne kilométrique, nom du lieu, position affichée par la carte.",
+   "Dites où, quoi, combien de personnes, et ne raccrochez pas le premier.",
+   "Laissez une personne près du véhicule si vous partez chercher du réseau.",
+   "Avant un voyage isolé : dites à un proche où vous dormez et quand vous rappellerez."
+  ],
+  "solutions": [
+   {
+    "nom": "112 par un autre réseau",
+    "pour": "toujours en premier",
+    "plus": "gratuit, partout en Europe",
+    "moins": "il faut au moins un réseau, même d’un autre opérateur",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "SOS satellite du téléphone",
+    "pour": "si votre téléphone l’a déjà",
+    "plus": "rien à acheter",
+    "moins": "dehors, ciel dégagé, pays couverts seulement",
+    "budget": "gratuit deux ans chez Apple",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Balise ou messager satellite",
+    "pour": "déserts, grand Nord, montagne",
+    "plus": "fait pour ça",
+    "moins": "prix",
+    "budget": "voir la fiche balise",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "114 par SMS : pour les personnes sourdes ou qui ne peuvent pas parler, en France."
+  ],
+  "attention": "Entraînez-vous à la démonstration du SOS satellite avant de partir, jamais avec un vrai appel.",
+  "astuce": "",
+  "voir": [
+   "p_internet",
+   "multimedia-balise-satellite",
+   "multimedia-cartes-hors-ligne",
+   "securite-voyager-seule"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
+    "titre": "Service-Public : 15, 17, 18, 112 et 114",
+    "langue": "fr"
+   },
+   {
+    "url": "https://support.apple.com/fr-fr/101573",
+    "titre": "Apple : SOS par satellite, pays et conditions",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/sos-satellite-randonnee/",
+    "titre": "Syskb : téléphones avec SOS satellite en France (sept. 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "multimedia-balise-satellite",
+  "theme": "multimedia",
+  "type": "projet",
+  "titre": "Balise ou messager satellite : en ai-je besoin pour un grand voyage ?",
+  "mots": [
+   "balise satellite",
+   "balise de détresse",
+   "messager satellite",
+   "inreach",
+   "téléphone satellite",
+   "plb",
+   "désert maroc sécurité",
+   "laponie seule",
+   "rassurer la famille",
+   "suivre mon trajet",
+   "sos sans réseau",
+   "abonnement balise"
+  ],
+  "reponse": "Pas pour l’Europe habituelle. Oui si vous roulez longtemps sans réseau : pistes du sud marocain, grand Nord, montagne à pied. Une balise de détresse n’a pas d’abonnement ; un messager en a un, mais il permet d’écrire.",
+  "verifier": [
+   {
+    "quoi": "Votre téléphone",
+    "comment": "A-t-il déjà le SOS par satellite, et vos pays sont-ils couverts ?",
+    "si": "Oui partout : pas besoin d’autre chose pour l’urgence."
+   },
+   {
+    "quoi": "Votre besoin",
+    "comment": "Seulement appeler les secours, ou aussi rassurer la famille et décrire une panne ?",
+    "si": "Seulement les secours : balise. Écrire : messager."
+   }
+  ],
+  "etapes": [
+   "Enregistrez la balise ou le compte à votre nom, avec un proche à prévenir.",
+   "Faites un test comme le dit la notice, dehors.",
+   "Gardez l’appareil sur vous en randonnée, pas dans le véhicule.",
+   "Vérifiez que le pays autorise les appareils par satellite."
+  ],
+  "solutions": [
+   {
+    "nom": "SOS du téléphone",
+    "pour": "Europe, voyages ordinaires",
+    "plus": "déjà dans la poche",
+    "moins": "pays couverts seulement",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Balise de détresse 406 MHz",
+    "pour": "vie en danger, partout dans le monde",
+    "plus": "service gratuit, sans abonnement",
+    "moins": "un seul bouton, pas de message",
+    "budget": "prix selon le modèle",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Messager par satellite",
+    "pour": "longs voyages isolés",
+    "plus": "messages, position, SOS suivi jour et nuit",
+    "moins": "abonnement mensuel",
+    "budget": "environ 500 € pour un modèle récent, plus l’abonnement",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "L’usage des balises 406 MHz est gratuit : c’est un principe du programme international."
+  ],
+  "attention": "La balise de détresse, c’est pour une vie en danger, pas pour une panne : une fausse alerte mobilise de vrais secours.",
+  "astuce": "",
+  "voir": [
+   "multimedia-sans-reseau",
+   "securite-voyager-seule",
+   "multimedia-hors-europe-telephone"
+  ],
+  "sources": [
+   {
+    "url": "https://cnes.fr/projets/cospas-sarsat/en-details",
+    "titre": "CNES : les balises de détresse 406 MHz",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.garmin.com/fr-FR/newsroom/?p=2861",
+    "titre": "Un fabricant : messager par satellite (prix de lancement)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://support.apple.com/fr-fr/101573",
+    "titre": "Apple : SOS par satellite, pays et conditions",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/sos-satellite-randonnee/",
+    "titre": "Syskb : téléphones avec SOS satellite en France (sept. 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
  }
 ]

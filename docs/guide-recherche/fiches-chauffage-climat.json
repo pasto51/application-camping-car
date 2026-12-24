@@ -1,9 +1,9 @@
 [
  {
-  "id": "laponie-hiver",
+  "id": "grand-froid-preparer",
   "theme": "climat",
   "type": "projet",
-  "titre": "Je pars au cap Nord ou en Laponie en hiver avec mon camping-car",
+  "titre": "Je pars au cap Nord ou en Laponie en hiver : comment préparer mon camping-car ?",
   "mots": [
    "cap nord en hiver",
    "cap nord hiver camping-car",
@@ -145,12 +145,13 @@
   "attention": "Une cheminée ou une aération bouchée par la neige peut vous intoxiquer au monoxyde de carbone pendant votre sommeil. Partez avec un détecteur de monoxyde de carbone qui marche, et contrôlez dehors avant chaque nuit. Ne vous chauffez jamais avec les feux ou un barbecue.",
   "astuce": "La côte norvégienne est nettement plus douce que l'intérieur de la Laponie : parfait pour un premier hiver. Et prévenez les campings avant d'arriver : ouvert ne veut pas dire déneigé.",
   "voir": [
+   "laponie-hiver",
    "eau-resistance-choisir",
    "eau-hiver-sans-eau",
-   "propane-hiver",
+   "gaz-butane-ou-propane",
    "gaz-combien-hiver",
    "lithium-froid",
-   "courant-hiver",
+   "solaire-hiver",
    "gazole-grand-froid",
    "prechauffage-moteur",
    "stationner-gel",
@@ -239,9 +240,9 @@
     "langue": "fr"
    },
    {
-    "url": "https://www.taloustaito.fi/vapaalla/2026/auton-esilammitys-pakkasella--tiedatko-suositusajat/",
-    "titre": "Préchauffer le moteur : les durées conseillées",
-    "langue": "fi"
+    "url": "https://www.op-media.fi/en/heating-your-car-at-subzero-temperatures/",
+    "titre": "Préchauffer sa voiture par temps de gel (assureur finlandais)",
+    "langue": "en"
    },
    {
     "url": "https://www.promobil.de/touren/nordcap-campingbus-reise-hund-camping-eis-schnee-polarlichter-norden-skandinavien/",
@@ -369,7 +370,7 @@
   "voir": [
    "gaz-combien-hiver",
    "couper-chauffage-absence",
-   "linge-humide",
+   "linge-mouille",
    "stationner-gel",
    "neige-toit",
    "cheminee-neige",
@@ -623,7 +624,7 @@
   "astuce": "",
   "voir": [
    "eau-resistance-choisir",
-   "laponie-hiver",
+   "grand-froid-preparer",
    "cabine-froide",
    "c_tank_gel",
    "p_froid"
@@ -648,113 +649,6 @@
     "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/preparatifs/camper-resistant-pour-hiver.php",
     "titre": "TCS : un véhicule résistant pour l’hiver",
     "langue": "fr"
-   }
-  ],
-  "confiance": "élevée"
- },
- {
-  "id": "propane-hiver",
-  "theme": "chauffage",
-  "type": "savoir-faire",
-  "titre": "Butane, propane ou GPL : que mettre en hiver ?",
-  "mots": [
-   "butane ou propane",
-   "gaz qui gèle",
-   "bouteille gelée",
-   "plus de gaz quand il gèle",
-   "bouteille pleine mais pas de gaz",
-   "butane hiver",
-   "propane hiver",
-   "GPL hiver",
-   "gpl mélange",
-   "détendeur gelé",
-   "détendeur givré",
-   "gaz été gaz hiver",
-   "quel gaz pour le froid",
-   "campingaz hiver"
-  ],
-  "reponse": "En hiver, du propane, toujours. Le butane ne se transforme plus en gaz vers 0 °C : la bouteille est pleine, mais rien ne sort. Le GPL des stations est un mélange qui change selon la saison et le pays.",
-  "verifier": [
-   {
-    "quoi": "Le gaz de la bouteille",
-    "comment": "Lisez l'étiquette : butane ou propane.",
-    "si": "Butane : gardez-le pour l'été."
-   },
-   {
-    "quoi": "Un blocage par grand froid",
-    "comment": "Bouteille lourde, aucune flamme à la cuisinière, coffre à gaz sous 0 °C.",
-    "si": "Butane : c'est normal. Propane : regardez le détendeur, il est peut-être givré."
-   },
-   {
-    "quoi": "Le détendeur",
-    "comment": "Regardez sans démonter : y a-t-il du givre ou de la glace ?",
-    "si": "Oui : fermez la bouteille et laissez dégeler, sans flamme ni eau chaude. L'atelier peut poser un détendeur réchauffé."
-   }
-  ],
-  "etapes": [],
-  "solutions": [
-   {
-    "nom": "Bouteille de propane en échange",
-    "pour": "Tout le monde en hiver",
-    "plus": "Marche jusque vers -42 °C",
-    "moins": "Raccord à vérifier",
-    "budget": "",
-    "qui": "magasin"
-   },
-   {
-    "nom": "Petit réchauffeur 12 V de détendeur",
-    "pour": "Séjours sous 0 °C",
-    "plus": "Évite le givre dans le détendeur",
-    "moins": "Doit être prévu pour votre détendeur",
-    "budget": "",
-    "qui": "atelier"
-   },
-   {
-    "nom": "Inverseur automatique",
-    "pour": "Deux bouteilles",
-    "plus": "Pas de coupure la nuit",
-    "moins": "Pose et contrôle par un professionnel",
-    "budget": "",
-    "qui": "atelier"
-   },
-   {
-    "nom": "GPL rempli sur place, dans le pays froid",
-    "pour": "Réservoir ou bouteilles rechargeables homologués",
-    "plus": "Mélange d'hiver plus riche en propane",
-    "moins": "Pas de GPL en Finlande ; un plein d'été contient surtout du butane",
-    "budget": "",
-    "qui": "soi-même"
-   }
-  ],
-  "chiffres": [
-   "Le butane cesse de donner du gaz vers -0,5 °C, le propane vers -42 °C.",
-   "GPL en Allemagne : environ 40 % de propane en été, 60 à 95 % en hiver."
-  ],
-  "attention": "Ne couvrez pas les bouteilles : elles prennent leur chaleur dans l'air qui les entoure, et l'aération du coffre doit rester libre. Jamais de chauffage dans le coffre à gaz.",
-  "astuce": "",
-  "voir": [
-   "gaz-combien-hiver",
-   "chauffage-panne-nuit",
-   "h_gaz",
-   "nogas",
-   "p_gazetranger",
-   "p_duocontrol"
-  ],
-  "sources": [
-   {
-    "url": "https://camperstyle.de/11-kg-gasflasche-im-wohnmobil-wie-lange-reicht-sie-wirklich-mit-kostenlosem-verbrauchsrechner-423990/",
-    "titre": "Combien de temps dure une bouteille de gaz de 11 kg",
-    "langue": "de"
-   },
-   {
-    "url": "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/talvivinkkien-muistilista/",
-    "titre": "Aide-mémoire d’hiver des caravaniers finlandais",
-    "langue": "fi"
-   },
-   {
-    "url": "https://www.promobil.de/tipps/wohnmobil-tipps-tricks-wintercamping/",
-    "titre": "Liste pour le camping d’hiver",
-    "langue": "de"
    }
   ],
   "confiance": "élevée"
@@ -849,7 +743,7 @@
   "astuce": "Par gel, le brûleur marche 50 à 70 % du temps ; en automne, 20 à 40 %. Multipliez la consommation maximale de votre notice par ce chiffre.",
   "voir": [
    "p_gaz",
-   "propane-hiver",
+   "gaz-butane-ou-propane",
    "chauffer-pas-cher",
    "temperature-nuit",
    "choisir-chauffage",
@@ -1920,7 +1814,7 @@
    "condensation-matin",
    "chauffage-a-distance",
    "eau-vanne-antigel-chauffe-eau",
-   "laponie-hiver",
+   "grand-froid-preparer",
    "winter"
   ],
   "sources": [
@@ -2122,6 +2016,11 @@
     "langue": "fr"
    },
    {
+    "url": "https://www.mon-camping-car.com/f-12177-notice_technique.pdf",
+    "titre": "Notice d’un chauffage au gaz à air pulsé (fabricant)",
+    "langue": "fr"
+   },
+   {
     "url": "https://www.promobil.de/tipps/heizung-wohnmobil-reichtig-heizen-tipps-truma-combi-alde-compact-eberspaecher-webasto/",
     "titre": "Les systèmes de chauffage et leur bon usage",
     "langue": "de"
@@ -2209,7 +2108,7 @@
    "g_trumad",
    "g_web",
    "fraicheur-altitude",
-   "laponie-hiver"
+   "grand-froid-preparer"
   ],
   "sources": [
    {
@@ -2655,7 +2554,7 @@
    "chauffage-securite-co",
    "heater",
    "h_trumacodes",
-   "laponie-hiver",
+   "grand-froid-preparer",
    "ski-montagne"
   ],
   "sources": [
@@ -2960,7 +2859,7 @@
   "voir": [
    "heater",
    "batdrain",
-   "propane-hiver",
+   "gaz-butane-ou-propane",
    "g_web",
    "g_trumad",
    "chauffage-panne-nuit",
@@ -3314,8 +3213,8 @@
    },
    {
     "quoi": "L'odeur de poussière",
-    "comment": "Au premier allumage, disparaît en une heure fenêtres ouvertes.",
-    "si": "Normal. Aspirez les bouches et la reprise d'air."
+    "comment": "Au premier allumage de la saison ou d'un appareil neuf, avec parfois une légère fumée.",
+    "si": "Normal : aérez et laissez chauffer. Aspirez les bouches et la reprise d'air."
    },
    {
     "quoi": "L'odeur de plastique chaud",
@@ -3360,6 +3259,11 @@
    "taste"
   ],
   "sources": [
+   {
+    "url": "https://www.mon-camping-car.com/f-12177-notice_technique.pdf",
+    "titre": "Notice d’un chauffage au gaz à air pulsé (fabricant)",
+    "langue": "fr"
+   },
    {
     "url": "https://camperstyle.de/heizung-im-wohnmobil-oder-wohnwagen-bleibt-kalt-die-haeufigsten-ursachen-und-was-du-sofort-tun-kannst-424155/",
     "titre": "Le chauffage reste froid : causes les plus fréquentes",
@@ -3451,7 +3355,7 @@
   "voir": [
    "p_alde",
    "air-ou-eau",
-   "laponie-hiver"
+   "grand-froid-preparer"
   ],
   "sources": [
    {
@@ -3660,7 +3564,7 @@
   "astuce": "",
   "voir": [
    "pieds-froids",
-   "courant-hiver",
+   "solaire-hiver",
    "no230",
    "bilan-consommation"
   ],
@@ -3990,7 +3894,7 @@
   "astuce": "",
   "voir": [
    "cabine-froide",
-   "laponie-hiver",
+   "grand-froid-preparer",
    "ajouter-chauffage-gazole",
    "eau-hiver-sans-eau",
    "toit-relevable-hiver",
@@ -4181,7 +4085,7 @@
    "chauffage-coupe-nuit",
    "batdrain",
    "lithium-froid",
-   "courant-hiver",
+   "solaire-hiver",
    "mesurer-batterie",
    "batterie-vide-matin"
   ],
@@ -4203,112 +4107,6 @@
    }
   ],
   "confiance": "moyenne"
- },
- {
-  "id": "courant-hiver",
-  "theme": "climat",
-  "type": "manque",
-  "titre": "En hiver, mon panneau solaire ne donne plus rien : comment avoir du courant ?",
-  "mots": [
-   "solaire hiver",
-   "panneau solaire ne charge pas en hiver",
-   "zéro solaire",
-   "autonomie électrique hiver",
-   "plus de batterie l'hiver",
-   "pas de soleil",
-   "batterie vide en deux jours hiver",
-   "panneau couvert de neige",
-   "recharger en hiver",
-   "charger en roulant l'hiver"
-  ],
-  "reponse": "Ce n'est pas une panne : en décembre, un panneau à plat donne quatre à cinq fois moins qu'en juillet dans les Alpes, et rien du tout en Laponie. L'hiver, le courant vient de la route et de la prise, pas du toit.",
-  "verifier": [
-   {
-    "quoi": "La neige sur le panneau",
-    "comment": "Regardez le toit.",
-    "si": "Couvert, même en partie : production nulle. Dégagez à la brosse souple, sans gratter."
-   },
-   {
-    "quoi": "Ce que donne le panneau",
-    "comment": "À midi, soleil dégagé, multimètre sur 20 V continu aux bornes de la batterie, puis panneau caché.",
-    "si": "La tension monte avec le soleil : il marche, il est seulement petit pour la saison."
-   },
-   {
-    "quoi": "Vos besoins",
-    "comment": "Additionnez chauffage (10 à 15 Ah par nuit), lumière, pompe, télé, frigo.",
-    "si": "Plus de 40 Ah par jour : la route ou une prise tous les deux jours."
-   }
-  ],
-  "etapes": [
-   "Alternez deux nuits en nature et une nuit branchée.",
-   "Roulez au moins une à deux heures entre deux bivouacs, avec un chargeur en roulant adapté.",
-   "Passez le frigo au gaz s'il le permet : c'est le premier consommateur d'un modèle à compression."
-  ],
-  "solutions": [
-   {
-    "nom": "Nuits branchées régulières",
-    "pour": "Tous",
-    "plus": "Rien à acheter",
-    "moins": "",
-    "budget": "",
-    "qui": "soi-même"
-   },
-   {
-    "nom": "Booster de charge en roulant (DC-DC)",
-    "pour": "Véhicule récent ou batterie lithium",
-    "plus": "Recharge vraiment la batterie pendant le trajet",
-    "moins": "Inutile si vous ne roulez pas",
-    "budget": "sur devis",
-    "qui": "atelier"
-   },
-   {
-    "nom": "Panneau portable orienté vers le soleil",
-    "pour": "Alpes, Espagne, soleil bas",
-    "plus": "Meilleur angle qu'un panneau à plat",
-    "moins": "À surveiller, inutile sans soleil",
-    "budget": "",
-    "qui": "magasin"
-   },
-   {
-    "nom": "Plus de panneaux sur le toit",
-    "pour": "Usage surtout l'été",
-    "plus": "",
-    "moins": "Ne sert presque à rien en décembre",
-    "budget": "",
-    "qui": "atelier"
-   }
-  ],
-  "chiffres": [
-   "Panneau de 100 W à plat, en décembre : environ 100 Wh par jour à Chamonix, 175 Wh à Séville, 250 Wh à Marrakech, 0 à Tromsø. En juillet à Chamonix : environ 470 Wh."
-  ],
-  "attention": "",
-  "astuce": "",
-  "voir": [
-   "h_solaire",
-   "lithium-froid",
-   "chauffage-batterie-nuit",
-   "laponie-hiver",
-   "p_autonomie",
-   "mesurer-panneau"
-  ],
-  "sources": [
-   {
-    "url": "https://power.larc.nasa.gov/",
-    "titre": "NASA POWER : soleil et températures moyens par ville",
-    "langue": "en"
-   },
-   {
-    "url": "https://www.promobil.de/tipps/heizung-wohnmobil-reichtig-heizen-tipps-truma-combi-alde-compact-eberspaecher-webasto/",
-    "titre": "Les systèmes de chauffage et leur bon usage",
-    "langue": "de"
-   },
-   {
-    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/chauffer-son-camping-car.php",
-    "titre": "TCS : chauffer son camping-car",
-    "langue": "fr"
-   }
-  ],
-  "confiance": "élevée"
  },
  {
   "id": "gazole-grand-froid",
@@ -4398,7 +4196,7 @@
   "voir": [
    "x_gazolefige",
    "prechauffage-moteur",
-   "laponie-hiver",
+   "grand-froid-preparer",
    "chauffage-coupe-nuit",
    "p_adblue"
   ],
@@ -4490,23 +4288,28 @@
    }
   ],
   "chiffres": [
-   "Résistance 230 V : 30 à 60 min de 0 à -5 °C, 1 à 2 h de -5 à -10 °C, 2 à 3 h au-dessous.",
-   "Préchauffeur à carburant : 10 à 15 min, 15 à 20 min, 20 à 30 min.",
+   "Résistance 230 V : une demi-heure à une heure vers 0 °C, 1 à 2 h à -10 °C, 2 à 3 h à -20 °C. Suivez d'abord la notice.",
+   "Préchauffeur à carburant : une demi-heure suffit, même par très grand froid, et prend environ 0,3 l.",
    "L'intérêt commence dès +5 °C."
   ],
-  "attention": "Câble prévu pour l'extérieur et en bon état seulement : un câble abîmé dans la neige est dangereux. Ne laissez jamais un petit chauffage d'habitacle posé au pied des sièges.",
+  "attention": "Câble prévu pour l'extérieur et en bon état seulement, et jamais laissé branché toute la nuit pour rien.",
   "astuce": "",
   "voir": [
    "gazole-grand-froid",
-   "laponie-hiver",
+   "grand-froid-preparer",
    "x_gazolefige",
    "stationner-gel"
   ],
   "sources": [
    {
-    "url": "https://www.taloustaito.fi/vapaalla/2026/auton-esilammitys-pakkasella--tiedatko-suositusajat/",
-    "titre": "Préchauffer le moteur : les durées conseillées",
-    "langue": "fi"
+    "url": "https://www.op-media.fi/en/heating-your-car-at-subzero-temperatures/",
+    "titre": "Préchauffer sa voiture par temps de gel (assureur finlandais)",
+    "langue": "en"
+   },
+   {
+    "url": "https://hurbra.se/hur-lange-ska-motorvarmaren-vara-pa/",
+    "titre": "Combien de temps brancher le chauffage moteur",
+    "langue": "sv"
    },
    {
     "url": "https://www.promobil.de/touren/nordcap-campingbus-reise-hund-camping-eis-schnee-polarlichter-norden-skandinavien/",
@@ -4720,6 +4523,197 @@
   "confiance": "moyenne"
  },
  {
+  "id": "porte-gelee",
+  "theme": "climat",
+  "type": "panne",
+  "titre": "Ma porte ou mes fenêtres sont bloquées par la glace, et il y a du givre dedans",
+  "mots": [
+   "porte cellule gelée",
+   "givre à l'intérieur",
+   "glace sur les vitres dedans",
+   "porte bloquée par le gel",
+   "fenêtre collée par le gel",
+   "serrure gelée",
+   "givre sur la porte",
+   "glace dans la cellule",
+   "marchepied gelé",
+   "baie gelée"
+  ],
+  "reponse": "Ne tirez pas : le joint se déchire et le plastique casse. Chauffez de l'intérieur, attendez que la glace lâche, puis séchez. Le givre dedans, c'est la vapeur de la nuit : aérez davantage.",
+  "verifier": [
+   {
+    "quoi": "D'où vient la glace",
+    "comment": "Regardez en haut de la porte.",
+    "si": "De l'eau a coulé du toit puis gelé : dégagez la neige du toit et du haut de porte chaque soir. Givre seulement dedans : humidité intérieure."
+   },
+   {
+    "quoi": "Une autre sortie",
+    "comment": "Essayez les portes de cabine.",
+    "si": "Ouvertes : sortez par là, sans forcer la porte bloquée."
+   }
+  ],
+  "etapes": [
+   "Montez le chauffage, rideaux et placards ouverts.",
+   "Brossez la neige entre la porte et son cadre avant de refermer.",
+   "Gardez le dégivrant à serrure sur vous, pas dans la boîte à gants.",
+   "Porte dégelée : séchez le joint, puis passez un produit pour joints en caoutchouc.",
+   "Dégagez la neige du marchepied électrique avant de le rentrer."
+  ],
+  "solutions": [
+   {
+    "nom": "Produit d'entretien des joints et dégivrant de serrure",
+    "pour": "Avant l'hiver",
+    "plus": "Évite le blocage",
+    "moins": "À repasser",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Gouttière au-dessus de la porte ou entre store et paroi",
+    "pour": "Eau qui coule du toit",
+    "plus": "L'eau part sur le côté",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Joint de porte neuf",
+    "pour": "Joint écrasé, courant d'air",
+    "plus": "Moins de givre et moins de froid",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Pas d'eau bouillante sur une vitre, une serrure ou une porte : le plastique se fend, et l'eau regèle.",
+  "astuce": "",
+  "voir": [
+   "x_gelcabine",
+   "condensation-matin",
+   "neige-toit",
+   "stationner-gel",
+   "aerer-gel"
+  ],
+  "sources": [
+   {
+    "url": "https://www.husvagnochcamping.se/artiklar/tips-och-rad/20240206/vintercamping-undvik-kallras/",
+    "titre": "Éviter la glace aux portes et fenêtres",
+    "langue": "sv"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/kondenswasser-beim-wintercamping-lueften-allein-reicht-nicht/",
+    "titre": "Condensation en hiver : aérer ne suffit pas",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/7-winterpannen-im-wohnmobil-vermeiden-sie-diese-kleinen-fehler/",
+    "titre": "7 pannes d’hiver et comment les éviter",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/liikkeelle-talvella/",
+    "titre": "Partir en hiver (caravaniers finlandais)",
+    "langue": "fi"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "neige-toit",
+  "theme": "climat",
+  "type": "savoir-faire",
+  "titre": "Il y a de la neige sur mon toit : faut-il l'enlever ?",
+  "mots": [
+   "neige sur le toit",
+   "poids de la neige",
+   "déneiger camping-car",
+   "toit chargé de neige",
+   "panneau solaire sous la neige",
+   "glace sur le toit",
+   "plaque de glace qui tombe",
+   "combien supporte le toit",
+   "rouler avec de la neige sur le toit",
+   "enlever la neige"
+  ],
+  "reponse": "Quelques centimètres de poudreuse ne risquent rien et gardent même la chaleur. Enlevez la neige mouillée ou épaisse, et toujours tout avant de rouler : une plaque de glace qui s'envole peut provoquer un accident grave derrière vous.",
+  "verifier": [
+   {
+    "quoi": "Le type de neige",
+    "comment": "Prenez-en une poignée.",
+    "si": "Légère : attendez. Lourde et collante, ou glace dessous : à enlever."
+   },
+   {
+    "quoi": "La cheminée, les aérations, les lanterneaux",
+    "comment": "Regardez s'ils dépassent.",
+    "si": "Recouverts : dégagez avant d'allumer le chauffage."
+   },
+   {
+    "quoi": "Le poids",
+    "comment": "Comptez l'épaisseur en centimètres.",
+    "si": "5 cm de glace : 45 kg par m². Un toit supporte en général 75 à 150 kg en tout."
+   }
+  ],
+  "etapes": [
+   "Restez au sol ou sur une échelle stable, tenue par quelqu'un : ne montez pas sur un toit glissant.",
+   "Poussez avec une brosse souple à long manche, sans gratter la glace collée.",
+   "Contournez les lanterneaux et le panneau solaire.",
+   "Chauffez la cellule : la dernière couche se décolle.",
+   "Regardez les plafonds pendant la fonte : elle révèle les joints fatigués."
+  ],
+  "solutions": [
+   {
+    "nom": "Brosse télescopique à poils souples",
+    "pour": "Tous",
+    "plus": "Travail depuis le sol",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Petite échelle stable",
+    "pour": "Capucine et intégral",
+    "plus": "Atteindre le milieu du toit",
+    "moins": "À poser sur sol dégagé",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Un camping-car chauffé fait fondre le dessous, qui regèle : la neige légère peut devenir une plaque de glace. Vérifiez chaque matin.",
+  "astuce": "",
+  "voir": [
+   "cheminee-neige",
+   "ski-montagne",
+   "lant",
+   "stationner-gel",
+   "solaire-hiver"
+  ],
+  "sources": [
+   {
+    "url": "https://www.autobild.de/artikel/schnee-chaos-gefahr-fuer-camper-dachlast-bei-wohnmobilen-28491377.html",
+    "titre": "Neige sur le toit : quelle charge ?",
+    "langue": "de"
+   },
+   {
+    "url": "https://campingsverige.se/vintercamping",
+    "titre": "Camping d’hiver en Suède",
+    "langue": "sv"
+   },
+   {
+    "url": "https://www.karavaanarit.fi/karavaanarin-tietopankki/vaunut-ja-autot/liikkeelle-talvella/",
+    "titre": "Partir en hiver (caravaniers finlandais)",
+    "langue": "fi"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/ratgeber/tests/caravantest/",
+    "titre": "ADAC : test de véhicules de loisirs en hiver",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
   "id": "condensation-matin",
   "theme": "climat",
   "type": "savoir-faire",
@@ -4884,7 +4878,7 @@
    {
     "quoi": "Dans les coins",
     "comment": "Glissez-le une nuit sous le matelas ou au fond d'un placard bas.",
-    "si": "20 % de plus que dans la pièce : c'est là que ça moisira."
+    "si": "Nettement plus que dans la pièce : c'est là que la moisissure commencera."
    }
   ],
   "etapes": [],
@@ -5024,7 +5018,7 @@
     "nom": "Déshumidificateur 230 V",
     "pour": "Garage fermé, séchage après une fuite",
     "plus": "12 à 25 litres par jour annoncés, dans de bonnes conditions",
-    "moins": "Bruit, place, vide la cellule de sa chaleur s'il aspire l'air du dehors",
+    "moins": "Bruit, place, prise 230 V nécessaire",
     "budget": "environ 150 à 320 €",
     "qui": "magasin"
    },
@@ -5040,7 +5034,7 @@
   "chiffres": [
    "Absorbeur : 10 à 15 ml par jour. Couple qui dort : environ 700 ml par nuit."
   ],
-  "attention": "Un absorbeur se vide et se place à plat, hors de portée des enfants et des animaux : son liquide est corrosif et irritant.",
+  "attention": "Un absorbeur se pose à plat, hors de portée des enfants et des animaux : le produit irrite fortement les yeux.",
   "astuce": "",
   "voir": [
    "condensation-matin",
@@ -5096,7 +5090,7 @@
    {
     "quoi": "Que ça marche",
     "comment": "Lisez l'hygromètre avant, puis 20 minutes après.",
-    "si": "Il a perdu 10 points ou plus : bonne aération."
+    "si": "Il a nettement baissé : bonne aération. Il n'a pas bougé : ouvrez plus grand, en face à face."
    },
    {
     "quoi": "Les fermetures",
@@ -5164,108 +5158,6 @@
    }
   ],
   "confiance": "élevée"
- },
- {
-  "id": "linge-humide",
-  "theme": "climat",
-  "type": "vie",
-  "titre": "Où faire sécher les vêtements mouillés et le linge dans un camping-car ?",
-  "mots": [
-   "linge qui sèche",
-   "sécher le linge camping-car",
-   "vêtements mouillés",
-   "combinaison de ski mouillée",
-   "chaussures mouillées",
-   "étendre le linge dedans",
-   "linge humide",
-   "sécher les serviettes",
-   "sèche-linge camping",
-   "il pleut linge van",
-   "odeur de linge humide"
-  ],
-  "reponse": "Dehors, sous l'auvent, dans la soute ventilée ou au sèche-linge du camping : tout sauf la cellule fermée. Un kilo de linge essoré rend un demi-litre d'eau, soit presque autant que votre nuit à deux.",
-  "verifier": [
-   {
-    "quoi": "L'humidité",
-    "comment": "Hygromètre, une heure après avoir étendu.",
-    "si": "Au-dessus de 70 % : sortez le linge ou ouvrez et chauffez plus."
-   },
-   {
-    "quoi": "La salle d'eau",
-    "comment": "Son lanterneau s'ouvre-t-il ? Y a-t-il une bouche de chauffage ?",
-    "si": "Oui aux deux : c'est le meilleur séchoir, porte fermée."
-   }
-  ],
-  "etapes": [
-   "Essorez au maximum : c'est de l'eau en moins à évaporer.",
-   "Suspendez dans la douche, porte fermée, lanterneau ouvert, chauffage en marche.",
-   "Petites quantités, une à la fois.",
-   "Jamais devant une bouche d'air chaud ni sur l'appareil."
-  ],
-  "solutions": [
-   {
-    "nom": "Sèche-linge ou salle de séchage du camping",
-    "pour": "Ski, pluie durable",
-    "plus": "Sec en une heure",
-    "moins": "Payant",
-    "budget": "",
-    "qui": "soi-même"
-   },
-   {
-    "nom": "Auvent ou séchoir de fenêtre extérieur",
-    "pour": "Beau temps ou froid sec",
-    "plus": "Gratuit",
-    "moins": "Interdit sur certains stationnements",
-    "budget": "",
-    "qui": "magasin"
-   },
-   {
-    "nom": "Barre de penderie dans la douche",
-    "pour": "Tous",
-    "plus": "Place perdue bien utilisée",
-    "moins": "",
-    "budget": "",
-    "qui": "magasin"
-   },
-   {
-    "nom": "Sèche-chaussures 12 V ou 230 V",
-    "pour": "Ski",
-    "plus": "Chaussures sèches au matin",
-    "moins": "Un peu de courant",
-    "budget": "",
-    "qui": "magasin"
-   }
-  ],
-  "chiffres": [
-   "1 kg de linge sec, essoré : environ 530 g d'eau à évaporer. Une machine de 8 kg : 3,6 à 4,3 l."
-  ],
-  "attention": "Rien ne doit couvrir une sortie d'air chaud ou un radiateur : l'appareil se met en sécurité, et le tissu peut brûler.",
-  "astuce": "",
-  "voir": [
-   "condensation-matin",
-   "taux-humidite",
-   "ski-montagne",
-   "aerer-gel",
-   "humid"
-  ],
-  "sources": [
-   {
-    "url": "https://labomaison.com/maison/deshumidificateur-air/linge-sechage-interieur-humidite/",
-    "titre": "L’eau du linge qui sèche à l’intérieur",
-    "langue": "fr"
-   },
-   {
-    "url": "https://www.promobil.de/tipps/tipps-und-tricks-zum-heizen-und-lueften-wohlfuehlklima",
-    "titre": "Bien chauffer et bien aérer",
-    "langue": "de"
-   },
-   {
-    "url": "https://www.promobil.de/tipps/wohnmobil-tipps-tricks-wintercamping/",
-    "titre": "Liste pour le camping d’hiver",
-    "langue": "de"
-   }
-  ],
-  "confiance": "moyenne"
  },
  {
   "id": "moisissure-taches",
@@ -5591,6 +5483,967 @@
    {
     "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/que-faire-quand-le-fourgon-ou-la-caravane-surchauffent.php",
     "titre": "TCS : quand le véhicule surchauffe",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "canicule",
+  "theme": "climat",
+  "type": "savoir-faire",
+  "titre": "Il fait plus de 35 °C : comment rendre le camping-car vivable ?",
+  "mots": [
+   "canicule",
+   "canicule camping-car",
+   "il fait 40 dans le van",
+   "four sur roues",
+   "on crève de chaud",
+   "trop chaud dans le camping-car",
+   "étuve",
+   "comment garder le frais",
+   "rafraîchir le camping-car",
+   "garder le frais sans clim",
+   "frais sans clim",
+   "35 degrés",
+   "sauna",
+   "ola de calor camper",
+   "Hitze im Wohnmobil",
+   "verano autocaravana"
+  ],
+  "reponse": "Empêchez le soleil d'entrer, plutôt que de chasser la chaleur ensuite : vraie ombre, isolant à l'extérieur, tout fermé aux heures chaudes, tout ouvert la nuit. Si la nuit reste au-dessus de 25 °C, le meilleur équipement, c'est la clé de contact : changez d'endroit.",
+  "verifier": [
+   {
+    "quoi": "La température de la nuit prochaine",
+    "comment": "Regardez la minimale prévue, pas la maximale.",
+    "si": "Sous 20 °C : une bonne aération suffit. 20 à 24 °C : ombre et courant d'air. 25 °C et plus : montez en altitude, ou prenez une place branchée avec climatisation."
+   },
+   {
+    "quoi": "La place",
+    "comment": "Regardez où sera l'ombre à 16 h, et touchez le sol.",
+    "si": "Bitume brûlant ou ombre d'un seul arbre maigre : cherchez mieux."
+   },
+   {
+    "quoi": "Dedans et dehors",
+    "comment": "Un thermomètre à l'intérieur, un dehors.",
+    "si": "Plus chaud dehors : fermez tout. Plus chaud dedans : ouvrez tout."
+   }
+  ],
+  "etapes": [
+   "Matin : aérez à fond, puis fermez dès que l'air du dehors est plus chaud.",
+   "Journée : isolant extérieur sur le pare-brise, store sorti du côté du soleil, stores intérieurs baissés aux deux tiers.",
+   "Cuisinez dehors, évitez le four et l'eau bouillante.",
+   "Soir : ouvrez en face à face et par le haut dès que l'extérieur est plus frais.",
+   "Rangez au frais médicaments, piles et bombes sous pression.",
+   "Arrivez à l'étape après le coucher du soleil, ou passez l'après-midi dans un lieu climatisé."
+  ],
+  "solutions": [
+   {
+    "nom": "Changer de place ou d'altitude",
+    "pour": "Tous",
+    "plus": "Gratuit, le plus efficace",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Isolant extérieur de cabine",
+    "pour": "Tous",
+    "plus": "Sert aussi l'hiver",
+    "moins": "Se voit de dehors",
+    "budget": "environ 220 à 540 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Ventilateur 12 V",
+    "pour": "La nuit",
+    "plus": "Très peu de courant, soulage vraiment",
+    "moins": "Ne baisse pas la température",
+    "budget": "environ 19 à 80 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Lanterneau ventilé",
+    "pour": "Tous",
+    "plus": "Vide l'air chaud du plafond",
+    "moins": "Jamais plus frais que dehors",
+    "budget": "environ 250 à 550 €, hors pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Climatisation",
+    "pour": "Places branchées, personne fragile, animal",
+    "plus": "La seule qui refroidit vraiment",
+    "moins": "Poids, prix, 230 V",
+    "budget": "environ 1 600 à 3 150 €, hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Une vraie ombre : 5 à 10 °C de moins.",
+   "Un véhicule au soleil dépasse vite 35 à 40 °C dedans."
+  ],
+  "attention": "Personnes âgées, bébés, malades et animaux ne restent pas dans un véhicule chaud, même une minute, même fenêtres ouvertes. Canicule info service : 0 800 06 66 66. Malaise : 15 ou 112.",
+  "astuce": "",
+  "voir": [
+   "p_chaleur",
+   "dormir-30-degres",
+   "se-garer-frais",
+   "fraicheur-altitude",
+   "isolant-interieur-exterieur",
+   "choisir-clim",
+   "chaleur-malaise",
+   "chaleur-batterie",
+   "frigo-canicule"
+  ],
+  "sources": [
+   {
+    "url": "https://www.espaciofurgo.com/dormir-camper-ola-calor-40-grados-verano/",
+    "titre": "Dormir en fourgon par 40 °C sans erreur dangereuse",
+    "langue": "es"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/31493-dans-votre-camping-car-comment-garder-la-tete-froide-quand-il-fait-trop-chaud/",
+    "titre": "Garder la tête froide quand il fait trop chaud",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/5-smarte-tricks-gegen-die-hitze-im-camper-und-warum-ihr-kuehlschrank-jetzt-streikt/",
+    "titre": "5 gestes contre la chaleur",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/was-wirklich-gegen-hitze-im-camper-hilft-sonnenschutz-isoliermatten-fuers-wohnmobil/",
+    "titre": "Ce qui aide vraiment contre la chaleur",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.caravanascruz.es/en/blog/102-operacion-calor-como-mantener-tu-autocaravana-fresca-este",
+    "titre": "Garder son camping-car frais l’été (concessionnaire espagnol)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.sante.fr/fortes-chaleurs-et-canicule-se-proteger-et-proteger-ses-proches",
+    "titre": "Santé.fr : fortes chaleurs et canicule",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.caradisiac.com/canicule-et-vanlife-pourquoi-la-climatisation-est-une-utopie-a-moins-de-s-installer-dans-un-camping-222316.htm",
+    "titre": "Canicule et van : la climatisation en autonomie",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/29490-selection-de-climatiseurs-et-rafraichisseurs-pour-camping-cars/",
+    "titre": "Sélection de climatiseurs et rafraîchisseurs (prix)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://mon-camping-car.com/categorie-ventilateur-1.html",
+    "titre": "Ventilateurs de camping-car : prix",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "dormir-30-degres",
+  "theme": "climat",
+  "type": "vie",
+  "titre": "Impossible de dormir, il fait 30 °C dans le camping-car",
+  "mots": [
+   "dormir quand il fait chaud",
+   "on étouffe la nuit",
+   "30 degrés la nuit",
+   "trop chaud pour dormir",
+   "nuit tropicale",
+   "dormir canicule",
+   "matelas chaud",
+   "transpirer la nuit",
+   "ventilateur la nuit",
+   "dormir par 40 degrés",
+   "35 degrés la nuit",
+   "dormir sans clim"
+  ],
+  "reponse": "Créez un vrai courant d'air : une ouverture basse du côté frais, une haute du côté chaud, un petit ventilateur sur le corps. S'il fait encore plus de 28 °C dehors au coucher, déplacez-vous : aucun accessoire sans prise ne vous fera descendre sous la température du dehors.",
+  "verifier": [
+   {
+    "quoi": "L'air bouge-t-il ?",
+    "comment": "Tenez une feuille légère devant la baie basse.",
+    "si": "Elle ne bouge pas : il manque la deuxième ouverture, à l'opposé et plus haut."
+   },
+   {
+    "quoi": "Le matelas",
+    "comment": "Posez la main dessus au coucher.",
+    "si": "Brûlant : il a pris la chaleur du jour. Relevez-le, aérez, et fermez les stores plus tôt demain."
+   }
+  ],
+  "etapes": [
+   "Ouvrez tout deux heures avant le coucher, moustiquaires fermées.",
+   "Dormez dans le lit le plus bas : l'air chaud est au plafond.",
+   "Coupez ce qui chauffe : convertisseur, chargeurs, télé, chauffe-eau.",
+   "Buvez, et prenez une douche tiède, pas froide, un moment avant de vous coucher.",
+   "Drap de coton seul."
+  ],
+  "solutions": [
+   {
+    "nom": "Petit ventilateur 12 V ou à batterie orientable",
+    "pour": "Tous",
+    "plus": "Près du lit, 1 A ou moins, silencieux",
+    "moins": "Inutile au-dessus de 35 à 40 °C",
+    "budget": "environ 19 à 80 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Lanterneau ventilé en extraction",
+    "pour": "Tous les étés",
+    "plus": "Aspire l'air chaud du plafond",
+    "moins": "Un peu de bruit",
+    "budget": "environ 250 à 550 €, hors pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Sous-matelas aéré ou drap respirant",
+    "pour": "Matelas en mousse qui tient chaud",
+    "plus": "Dos moins moite",
+    "moins": "",
+    "budget": "environ 45 à 77 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Climatisation sur place branchée",
+    "pour": "Canicule",
+    "plus": "Dormir vraiment",
+    "moins": "Bruit pour vous et les voisins",
+    "budget": "environ 1 600 à 3 150 €, hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Le corps dort bien entre 18 et 21 °C.",
+   "Nuit au-dessus de 25 °C : pénible. Au-dessus de 28 °C : changez de lieu."
+  ],
+  "attention": "Vertiges, nausée, propos confus, peau brûlante et sèche : ce n'est plus de l'inconfort, appelez le 15 ou le 112.",
+  "astuce": "",
+  "voir": [
+   "courant-d-air",
+   "capucine-etuve",
+   "fraicheur-altitude",
+   "fenetres-ouvertes-nuit",
+   "ventilateur-toit",
+   "chaleur-malaise",
+   "p_lit"
+  ],
+  "sources": [
+   {
+    "url": "https://www.espaciofurgo.com/dormir-camper-ola-calor-40-grados-verano/",
+    "titre": "Dormir en fourgon par 40 °C sans erreur dangereuse",
+    "langue": "es"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/que-faire-quand-le-fourgon-ou-la-caravane-surchauffent.php",
+    "titre": "TCS : quand le véhicule surchauffe",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wandering-bird.com/?p=20140",
+    "titre": "21 gestes pour garder son van au frais",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.who.int/ar/news-room/fact-sheets/detail/climate-change-heat-and-health",
+    "titre": "OMS : chaleur et santé",
+    "langue": "ar"
+   },
+   {
+    "url": "https://www.sante.fr/fortes-chaleurs-et-canicule-se-proteger-et-proteger-ses-proches",
+    "titre": "Santé.fr : fortes chaleurs et canicule",
+    "langue": "fr"
+   },
+   {
+    "url": "https://mon-camping-car.com/categorie-ventilateur-1.html",
+    "titre": "Ventilateurs de camping-car : prix",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "courant-d-air",
+  "theme": "climat",
+  "type": "savoir-faire",
+  "titre": "Comment faire circuler l'air : quelles fenêtres ouvrir ?",
+  "mots": [
+   "courant d'air",
+   "effet cheminée",
+   "quelles fenêtres ouvrir",
+   "ventiler sans clim",
+   "air ne circule pas",
+   "pas un souffle d'air",
+   "faire circuler l'air",
+   "ventilation naturelle",
+   "ventilateur dans quel sens",
+   "extraction ou insufflation",
+   "Durchzug"
+  ],
+  "reponse": "Il faut une entrée basse à l'ombre et une sortie haute : une seule fenêtre ouverte ne ventile presque rien. L'air chaud sort par le lanterneau et tire l'air plus frais par le bas.",
+  "verifier": [
+   {
+    "quoi": "L'entrée d'air",
+    "comment": "Choisissez la baie ou la porte du côté ombre et de l'herbe.",
+    "si": "Côté bitume ou soleil : vous faites entrer de l'air brûlant."
+   },
+   {
+    "quoi": "Le sens du ventilateur de toit",
+    "comment": "Approchez une feuille légère.",
+    "si": "Elle est aspirée : extraction, le bon réglage dans la plupart des cas."
+   },
+   {
+    "quoi": "Les obstacles",
+    "comment": "Rideaux, moustiquaires poussiéreuses, stores.",
+    "si": "Moustiquaire encrassée : dépoussiérez-la, l'air passe mieux."
+   }
+  ],
+  "etapes": [
+   "Ouvrez la baie basse côté ombre.",
+   "Ouvrez le lanterneau le plus éloigné.",
+   "Fermez les autres ouvertures : le courant d'air sera plus fort sur le lit.",
+   "Ventilateur de toit en extraction, ou petit ventilateur posé près de la baie basse.",
+   "Dès que l'air du dehors est plus chaud que dedans, refermez."
+  ],
+  "solutions": [
+   {
+    "nom": "Deux ouvertures opposées",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Lanterneau ventilé",
+    "pour": "Pas de vent",
+    "plus": "Fabrique le courant d'air",
+    "moins": "",
+    "budget": "environ 250 à 550 €, hors pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Moustiquaire de porte",
+    "pour": "Été, bord d'eau",
+    "plus": "Permet d'ouvrir la porte",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Essai : cellule à 35 °C, 20 °C dehors. Le ventilateur de toit fait gagner 5 °C en 10 minutes, puis plus grand-chose."
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "dormir-30-degres",
+   "ventilateur-toit",
+   "fenetres-ouvertes-nuit",
+   "se-garer-frais",
+   "chaud"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wandering-bird.com/?p=20140",
+    "titre": "21 gestes pour garder son van au frais",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.caravanascruz.es/en/blog/102-operacion-calor-como-mantener-tu-autocaravana-fresca-este",
+    "titre": "Garder son camping-car frais l’été (concessionnaire espagnol)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/kuehlen-im-wohnmobil-luefter-klimaanlage/",
+    "titre": "Essai : ventilateur de toit contre climatisation",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.espaciofurgo.com/dormir-camper-ola-calor-40-grados-verano/",
+    "titre": "Dormir en fourgon par 40 °C sans erreur dangereuse",
+    "langue": "es"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/5-smarte-tricks-gegen-die-hitze-im-camper-und-warum-ihr-kuehlschrank-jetzt-streikt/",
+    "titre": "5 gestes contre la chaleur",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "se-garer-frais",
+  "theme": "climat",
+  "type": "savoir-faire",
+  "titre": "Où et dans quel sens me garer quand il fait très chaud ?",
+  "mots": [
+   "sens de stationnement",
+   "orientation camping-car soleil",
+   "où se garer canicule",
+   "garer à l'ombre",
+   "soleil sur le pare-brise",
+   "face au sud",
+   "quel côté au soleil",
+   "ombre l'après-midi",
+   "herbe ou bitume",
+   "frigo au soleil",
+   "se garer en été",
+   "orientación autocaravana"
+  ],
+  "reponse": "Cherchez l'ombre de l'après-midi, sur l'herbe plutôt que sur le bitume. Sans ombre, tournez le plus petit côté vers le soleil de l'après-midi, donc l'arrière vers l'ouest, et gardez les grilles du frigo à l'ombre.",
+  "verifier": [
+   {
+    "quoi": "La course du soleil",
+    "comment": "Ouvrez la boussole du téléphone : le soleil chauffe au sud à midi, à l'ouest de 15 h à 20 h.",
+    "si": "Une ombre à midi ne vaut rien si l'ouest est dégagé."
+   },
+   {
+    "quoi": "Le côté du frigo",
+    "comment": "Repérez ses deux grilles, sur un côté du véhicule.",
+    "si": "Vers le nord ou à l'ombre : le frigo tiendra. En plein ouest : il peinera."
+   },
+   {
+    "quoi": "Le vent",
+    "comment": "Regardez les feuilles ou une manche à air.",
+    "si": "Un peu de brise : présentez-lui la porte ou la grande baie, pas l'arrière fermé."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Choisir l'heure et la place",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Store et toile d'ombrage de côté",
+    "pour": "Séjour en camping",
+    "plus": "Ombre la paroi",
+    "moins": "À rentrer dès que le vent se lève",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Isolant extérieur de pare-brise",
+    "pour": "Cabine au soleil",
+    "plus": "Bloque la plus grande vitre",
+    "moins": "",
+    "budget": "environ 220 à 540 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Vraie ombre : 5 à 10 °C de moins.",
+   "Le bitume rend sa chaleur toute la nuit."
+  ],
+  "attention": "Sous un arbre isolé, partez si l'orage ou le vent arrive : branches et foudre.",
+  "astuce": "",
+  "voir": [
+   "canicule",
+   "fraicheur-altitude",
+   "p_ombre",
+   "frigo-canicule",
+   "securite-orage-foudre",
+   "isolant-interieur-exterieur"
+  ],
+  "sources": [
+   {
+    "url": "https://www.caravanascruz.es/en/blog/102-operacion-calor-como-mantener-tu-autocaravana-fresca-este",
+    "titre": "Garder son camping-car frais l’été (concessionnaire espagnol)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/5-smarte-tricks-gegen-die-hitze-im-camper-und-warum-ihr-kuehlschrank-jetzt-streikt/",
+    "titre": "5 gestes contre la chaleur",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/31493-dans-votre-camping-car-comment-garder-la-tete-froide-quand-il-fait-trop-chaud/",
+    "titre": "Garder la tête froide quand il fait trop chaud",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.espaciofurgo.com/dormir-camper-ola-calor-40-grados-verano/",
+    "titre": "Dormir en fourgon par 40 °C sans erreur dangereuse",
+    "langue": "es"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "fraicheur-altitude",
+  "theme": "climat",
+  "type": "projet",
+  "titre": "Fuir la chaleur : à quelle altitude dormir pour avoir frais ?",
+  "mots": [
+   "altitude fraîcheur",
+   "dormir en altitude",
+   "fuir la canicule",
+   "où avoir frais l'été",
+   "bivouac montagne été",
+   "combien de degrés par 100 mètres",
+   "monter en altitude chaleur",
+   "col pour dormir",
+   "nuits fraîches",
+   "où aller canicule camping-car"
+  ],
+  "reponse": "Montez : on perd environ 1 °C tous les 150 mètres. Entre 1 000 et 1 600 mètres, les nuits tournent souvent autour de 15 °C quand la ville reste à 25 °C. C'est la climatisation la moins chère de toutes.",
+  "verifier": [
+   {
+    "quoi": "Le gain attendu",
+    "comment": "Altitude visée moins altitude actuelle, divisée par 150.",
+    "si": "De 200 à 1 400 m : environ 8 °C de moins."
+   },
+   {
+    "quoi": "La météo de montagne",
+    "comment": "Regardez le bulletin de la vallée et du massif, pas de la ville.",
+    "si": "Orages l'après-midi : descendez des crêtes, évitez le bord des torrents."
+   },
+   {
+    "quoi": "Le droit de dormir là",
+    "comment": "Panneaux, parc, réserve.",
+    "si": "Interdit en cœur de parc le plus souvent : visez un village ou un camping d'altitude."
+   }
+  ],
+  "etapes": [
+   "Montez tôt le matin ou en soirée : le moteur souffre moins.",
+   "Prévoyez une couette : l'écart avec la journée surprend.",
+   "Vérifiez freins et liquide avant les cols.",
+   "Au-dessus de 1 500 m, testez le chauffage gazole en mode altitude avant la nuit."
+  ],
+  "solutions": [
+   {
+    "nom": "Camping ou aire d'altitude",
+    "pour": "Tous",
+    "plus": "Frais, peu de moustiques",
+    "moins": "Route de montagne, places comptées",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Forêt, gorges, bord de lac",
+    "pour": "Pas de relief proche",
+    "plus": "Quelques degrés de gagnés",
+    "moins": "Humide la nuit, moustiques",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "1 °C de moins tous les 150 m environ.",
+   "1 000 m : environ 5 à 7 °C de moins que la plaine."
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "canicule",
+   "montagne-stationner",
+   "parc-naturel",
+   "x_surchauffe",
+   "x_descente",
+   "chauffage-altitude"
+  ],
+  "sources": [
+   {
+    "url": "https://www.alti-mag.com/alti-guide/bons-plans/ou-trouver-la-fraicheur-pendant-la-canicule",
+    "titre": "Où trouver la fraîcheur pendant la canicule",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.espaciofurgo.com/dormir-camper-ola-calor-40-grados-verano/",
+    "titre": "Dormir en fourgon par 40 °C sans erreur dangereuse",
+    "langue": "es"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "capucine-etuve",
+  "theme": "climat",
+  "type": "manque",
+  "titre": "La capucine ou le lit de pavillon est une étuve la nuit",
+  "mots": [
+   "capucine trop chaude",
+   "lit de pavillon chaud",
+   "lit du haut étouffant",
+   "chaud dans la capucine",
+   "dormir en haut chaleur",
+   "enfants ont chaud capucine",
+   "lit cabine chaleur",
+   "aérer la capucine",
+   "lit superposé chaud"
+  ],
+  "reponse": "L'air chaud monte et s'y enferme. Échangez les lits pendant les nuits chaudes, ou amenez de l'air juste à cet endroit : une ouverture en haut, un petit ventilateur, et le soleil arrêté sur la casquette dès midi.",
+  "verifier": [
+   {
+    "quoi": "L'écart",
+    "comment": "Un thermomètre en haut, un en bas, au coucher.",
+    "si": "5 °C et plus : descendez pour la nuit."
+   },
+   {
+    "quoi": "Les ouvertures",
+    "comment": "Y a-t-il une petite baie ou un lanterneau au-dessus ?",
+    "si": "Oui : ouvrez-les et fermez les ouvertures proches en bas, pour forcer l'air à passer par là."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Dormir en bas les nuits chaudes",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "Moins de place",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Petit ventilateur 12 V ou à batterie à pince",
+    "pour": "Capucine et pavillon",
+    "plus": "Air sur le corps, moins de 1 A",
+    "moins": "",
+    "budget": "environ 19 à 50 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Isolant extérieur qui couvre la casquette",
+    "pour": "Plein soleil",
+    "plus": "La paroi chauffe moins",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Lanterneau ou baie ajoutés",
+    "pour": "Capucine sans ouverture",
+    "plus": "Vraie solution",
+    "moins": "Découpe du toit, étanchéité",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Un bébé ne dort jamais dans une capucine ou un lit de pavillon : chute et chaleur.",
+  "astuce": "",
+  "voir": [
+   "dormir-30-degres",
+   "courant-d-air",
+   "enfants-chaleur",
+   "ventilateur-toit"
+  ],
+  "sources": [
+   {
+    "url": "https://www.espaciofurgo.com/dormir-camper-ola-calor-40-grados-verano/",
+    "titre": "Dormir en fourgon par 40 °C sans erreur dangereuse",
+    "langue": "es"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/kuehlen-im-wohnmobil-luefter-klimaanlage/",
+    "titre": "Essai : ventilateur de toit contre climatisation",
+    "langue": "de"
+   },
+   {
+    "url": "https://mon-camping-car.com/categorie-ventilateur-1.html",
+    "titre": "Ventilateurs de camping-car : prix",
+    "langue": "fr"
+   },
+   {
+    "url": "https://sante.fr/comment-proteger-votre-sante-et-celle-de-vos-enfants-en-cas-de-fortes-chaleurs",
+    "titre": "Santé.fr : protéger vos enfants de la chaleur",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "fenetres-ouvertes-nuit",
+  "theme": "climat",
+  "type": "vie",
+  "titre": "Peut-on dormir ou s'absenter avec les fenêtres et le lanterneau ouverts ?",
+  "mots": [
+   "dormir fenêtres ouvertes",
+   "lanterneau ouvert la nuit",
+   "lanterneau ouvert en partant",
+   "aérer sans se faire voler",
+   "lanterneau ouvert pluie",
+   "peur de dormir ouvert",
+   "fenêtre entrouverte vol",
+   "grille de fenêtre",
+   "aérer en sécurité",
+   "laisser ouvert en absence"
+  ],
+  "reponse": "La nuit, oui, en gardant fermées les ouvertures à portée de main côté rue, et ouverts les lanterneaux et les baies hautes. En votre absence, lanterneau en position d'aération seulement : un orage ou un voleur va plus vite que vous.",
+  "verifier": [
+   {
+    "quoi": "Ce qui se passe dehors",
+    "comment": "Lieu passant, parking de ville, bord d'autoroute ?",
+    "si": "Oui : lanterneaux seulement, et changez de place si la chaleur est trop forte."
+   },
+   {
+    "quoi": "Les crans des baies",
+    "comment": "Essayez la position d'aération verrouillée.",
+    "si": "Elle laisse passer un peu d'air et la baie reste verrouillée : c'est la bonne position de nuit."
+   },
+   {
+    "quoi": "La pluie et le vent",
+    "comment": "Regardez la prévision de la nuit.",
+    "si": "Rafales ou orage : lanterneaux au cran le plus bas."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Cran d'aération des baies et des lanterneaux",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "Peu d'air",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Lanterneau ventilé avec capot de pluie",
+    "pour": "Absences, animaux, temps instable",
+    "plus": "Aère même quand il pleut, selon modèle",
+    "moins": "",
+    "budget": "environ 250 à 550 €, hors pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Verrous de porte supplémentaires",
+    "pour": "Porte laissée en cran",
+    "plus": "",
+    "moins": "Ouverture rapide de l'intérieur indispensable",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Gardez toujours une sortie facile de l'intérieur, sans clé à chercher. Avant de rouler, faites le tour : lanterneaux et baies verrouillés.",
+  "astuce": "",
+  "voir": [
+   "p_vol",
+   "courant-d-air",
+   "lant",
+   "dormir-30-degres",
+   "parking-nuit"
+  ],
+  "sources": [
+   {
+    "url": "https://www.espaciofurgo.com/dormir-camper-ola-calor-40-grados-verano/",
+    "titre": "Dormir en fourgon par 40 °C sans erreur dangereuse",
+    "langue": "es"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/lanterneau-mini-heki-air-40-x-40-blanc-creme-avec-aeration-permanente-pour-toit-de-25-a-50-mm-camping-car-fourgon-van-caravane-dometic.html",
+    "titre": "Lanterneau à aération permanente : consignes d’usage",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wandering-bird.com/?p=20140",
+    "titre": "21 gestes pour garder son van au frais",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "ventilateur-toit",
+  "theme": "climat",
+  "type": "projet",
+  "titre": "Je veux un ventilateur de toit : lequel choisir et que peut-il faire ?",
+  "mots": [
+   "ventilateur de toit",
+   "maxxfan",
+   "turbo vent",
+   "lanterneau ventilé",
+   "extracteur d'air",
+   "aérateur 12v",
+   "ventilateur silencieux",
+   "ventilateur lanterneau bruyant",
+   "ventilateur qui fait de la lumière",
+   "roof fan",
+   "Dachlüfter",
+   "ventilateur toit consommation",
+   "remplacer lanterneau par ventilateur"
+  ],
+  "reponse": "C'est le meilleur achat contre la chaleur sans prise : il vide l'air chaud du plafond en quelques minutes, pour presque pas de courant. Mais il ne fait jamais plus frais que dehors. Regardez le bruit à petite vitesse avant la puissance.",
+  "verifier": [
+   {
+    "quoi": "Le trou de toit",
+    "comment": "Mesurez l'ouverture de votre lanterneau.",
+    "si": "40 × 40 cm : remplacement direct dans la plupart des cas."
+   },
+   {
+    "quoi": "L'épaisseur du toit",
+    "comment": "Mesurez-la dans l'ouverture.",
+    "si": "Notez-la : les cadres sont prévus pour une plage précise."
+   },
+   {
+    "quoi": "Le bruit et la lumière",
+    "comment": "Au magasin, écoutez-le à la vitesse la plus basse. Regardez si un voyant reste allumé la nuit.",
+    "si": "Il gêne déjà au magasin : il gênera au lit."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Petit ventilateur orientable",
+    "pour": "Budget serré",
+    "plus": "Rien à percer",
+    "moins": "N'extrait pas l'air",
+    "budget": "environ 19 à 80 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Petit aérateur de toit avec extraction",
+    "pour": "Salle d'eau",
+    "plus": "Peu cher",
+    "moins": "Faible débit",
+    "budget": "environ 65 €, hors pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Lanterneau avec ventilateur intégré",
+    "pour": "Remplacer un 40 × 40",
+    "plus": "Plusieurs vitesses, aspire ou souffle",
+    "moins": "0,15 à 3 A selon la vitesse",
+    "budget": "environ 250 à 400 €, hors pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Ventilateur de toit à capot de pluie et thermostat",
+    "pour": "Animaux, absences, voyages longs",
+    "plus": "Marche même sous la pluie",
+    "moins": "Plus haut sur le toit",
+    "budget": "environ 550 €, hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Petite vitesse : 0,15 à 0,3 A, soit 1 à 3 Ah par nuit. Pleine vitesse : 2,5 à 3 A.",
+   "Essai : 5 °C de moins en 10 minutes quand il fait 20 °C dehors et 35 °C dedans."
+  ],
+  "attention": "Ventilateur en extraction et chauffage au gaz ou cuisinière allumés : ouvrez une entrée d'air, sinon il peut aspirer les fumées.",
+  "astuce": "",
+  "voir": [
+   "p_ventiltoit",
+   "courant-d-air",
+   "choisir-clim",
+   "chaud",
+   "condensation-matin",
+   "lant"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/zubehoer/kuehlen-im-wohnmobil-luefter-klimaanlage/",
+    "titre": "Essai : ventilateur de toit contre climatisation",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/equipement-exterieur/ouvertures-portes/lanterneaux/lanterneau-thule-vent-40-blanc-avec-ventilateur-12v-7084.html",
+    "titre": "Lanterneau avec ventilateur 12 V : consommation et prix",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/lanterneau-camping-car-et-fourgon/637-fiamma-turbo-vent.html",
+    "titre": "Lanterneau ventilé : consommation",
+    "langue": "fr"
+   },
+   {
+    "url": "https://mon-camping-car.com/categorie-ventilateur-1.html",
+    "titre": "Ventilateurs de camping-car : prix",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/5-smarte-tricks-gegen-die-hitze-im-camper-und-warum-ihr-kuehlschrank-jetzt-streikt/",
+    "titre": "5 gestes contre la chaleur",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "ventilateur-inutile",
+  "theme": "climat",
+  "type": "savoir-faire",
+  "titre": "À partir de quelle température un ventilateur ne sert plus à rien ?",
+  "mots": [
+   "ventilateur inutile",
+   "ventilateur 40 degrés",
+   "ventilateur dangereux chaleur",
+   "ventilateur brasse de l'air chaud",
+   "ventilateur canicule",
+   "air chaud ventilateur",
+   "ventilateur 35 degrés"
+  ],
+  "reponse": "Vers 35 °C, il souffle de l'air plus chaud que votre peau. Au-dessus de 40 °C, l'Organisation mondiale de la santé demande de l'arrêter : il vous réchauffe. En dessous, il soulage vraiment, surtout peau humide.",
+  "verifier": [
+   {
+    "quoi": "La température là où vous êtes",
+    "comment": "Thermomètre à l'ombre, à hauteur du lit.",
+    "si": "Sous 35 °C : allumez. 35 à 40 °C : seulement en vous mouillant la peau et en buvant. Au-dessus de 40 °C : éteignez et partez vers un lieu frais."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Ventilateur et brumisateur d'eau",
+    "pour": "Moins de 35 à 40 °C",
+    "plus": "Très peu de courant",
+    "moins": "Eau et linge à surveiller",
+    "budget": "environ 19 à 80 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Lieu climatisé quelques heures",
+    "pour": "Plus de 40 °C",
+    "plus": "Le corps récupère",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Climatisation",
+    "pour": "Place branchée",
+    "plus": "",
+    "moins": "",
+    "budget": "environ 1 600 à 3 150 €, hors pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Climatiseur réglé à 27 °C plus ventilateur : on ressent 4 °C de moins, pour moins de courant."
+  ],
+  "attention": "Les personnes âgées sentent mal la chaleur et la soif : ne vous fiez pas à « ça va ».",
+  "astuce": "",
+  "voir": [
+   "canicule",
+   "chaleur-malaise",
+   "choisir-clim",
+   "chaud"
+  ],
+  "sources": [
+   {
+    "url": "https://www.who.int/ar/news-room/fact-sheets/detail/climate-change-heat-and-health",
+    "titre": "OMS : chaleur et santé",
+    "langue": "ar"
+   },
+   {
+    "url": "https://www.futura-sciences.com/planete/questions-reponses/canicule-partir-temperature-precise-ventilateur-devient-il-totalement-inutile-et-meme-dangereux-chez-vous-25815/",
+    "titre": "Canicule : quand le ventilateur devient inutile",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.sante.fr/fortes-chaleurs-et-canicule-se-proteger-et-proteger-ses-proches",
+    "titre": "Santé.fr : fortes chaleurs et canicule",
     "langue": "fr"
    }
   ],

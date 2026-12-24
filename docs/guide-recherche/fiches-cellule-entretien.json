@@ -1015,7 +1015,7 @@
   "attention": "Si le dôme s'envole, arrêtez-vous en sécurité et prévenez les secours : il peut blesser quelqu'un derrière vous.",
   "astuce": "Collez une petite étiquette « lanterneaux ? » près du contact.",
   "voir": [
-   "checklist-depart",
+   "oubli-depart",
    "lant",
    "p_sifflement",
    "p_ventiltoit"
@@ -2124,183 +2124,6 @@
    }
   ],
   "confiance": "moyenne"
- },
- {
-  "id": "porte-gelee",
-  "theme": "cellule",
-  "type": "panne",
-  "titre": "La porte, le portillon ou la serrure sont gelés",
-  "mots": [
-   "porte gelée",
-   "serrure gelée",
-   "porte collée par le gel",
-   "soute gelée",
-   "portillon coincé glace",
-   "dégivrer serrure",
-   "porte bloquée le matin"
-  ],
-  "reponse": "Ne tirez pas : le joint se déchire et la poignée casse. Appuyez fort tout autour pour casser la glace, puis utilisez un dégivrant de serrure.",
-  "verifier": [
-   {
-    "quoi": "Ce qui bloque",
-    "comment": "La clé tourne-t-elle ?",
-    "si": "Non : serrure gelée. Oui, mais la porte colle : joint gelé."
-   },
-   {
-    "quoi": "Une autre entrée",
-    "comment": "Essayez les portes de cabine.",
-    "si": "On peut souvent pousser la porte de cellule de l'intérieur, où il fait plus chaud."
-   }
-  ],
-  "etapes": [
-   "Poussez la porte avec la paume, sur tout le tour.",
-   "Dégivrant dans la serrure, attendez, tournez sans forcer.",
-   "Une fois ouverte, séchez le joint et passez un soin caoutchouc."
-  ],
-  "solutions": [
-   {
-    "nom": "Dégivrant de serrure",
-    "pour": "Serrure gelée",
-    "plus": "Agit vite",
-    "moins": "Ne pas en mettre sur les baies acryliques",
-    "budget": "à voir en magasin",
-    "qui": "magasin"
-   },
-   {
-    "nom": "Soin pour joints",
-    "pour": "Prévention",
-    "plus": "Le joint ne colle plus",
-    "moins": "À refaire avant l'hiver",
-    "budget": "à partir de 5 €",
-    "qui": "magasin"
-   },
-   {
-    "nom": "Lubrifiant sec pour serrure",
-    "pour": "Prévention",
-    "plus": "Chasse l'humidité",
-    "moins": "",
-    "budget": "à voir en magasin",
-    "qui": "magasin"
-   }
-  ],
-  "chiffres": [],
-  "attention": "Jamais d'eau chaude : elle regèle plus fort et peut fendre une baie.",
-  "astuce": "Gardez le dégivrant dans votre poche, pas dans le camping-car.",
-  "voir": [
-   "joints-caoutchouc",
-   "x_gelcabine",
-   "x_neige",
-   "p_serrure"
-  ],
-  "sources": [
-   {
-    "url": "https://camper.help/gummidichtung-an-tueren-fenstern-und-luken-richtig-pflegen/",
-    "titre": "Camper.help — Entretenir les joints caoutchouc sans fendre les baies",
-    "langue": "de"
-   },
-   {
-    "url": "https://camper.help/winter-checkliste/",
-    "titre": "Camper.help — Liste d'hivernage et de camping d'hiver",
-    "langue": "de"
-   }
-  ],
-  "confiance": "moyenne"
- },
- {
-  "id": "neige-toit",
-  "theme": "cellule",
-  "type": "savoir-faire",
-  "titre": "Faut-il enlever la neige et la glace du toit ?",
-  "mots": [
-   "neige sur le toit",
-   "poids de la neige",
-   "déneiger camping-car",
-   "glace toit",
-   "plaque de glace",
-   "balai neige",
-   "toit enneigé",
-   "surcharge neige"
-  ],
-  "reponse": "Quelques centimètres de poudreuse ne risquent rien. Enlevez-la si elle est épaisse, mouillée ou si vous chauffez, et toujours avant de rouler.",
-  "verifier": [
-   {
-    "quoi": "L'épaisseur et le type",
-    "comment": "Prenez une poignée de neige.",
-    "si": "Légère : pas pressé. Lourde et collante : dégagez vite."
-   },
-   {
-    "quoi": "Le chauffage",
-    "comment": "Chauffez-vous à bord ?",
-    "si": "La neige fond dessous puis regèle en plaque lourde : dégagez souvent."
-   },
-   {
-    "quoi": "Les sorties",
-    "comment": "Regardez cheminée de chauffage, aérations de toit et grilles du frigo.",
-    "si": "Bouchées : dégagez immédiatement, c'est une question d'air et de gaz brûlés."
-   }
-  ],
-  "etapes": [
-   "Échelle stable, chaussures antidérapantes, quelqu'un au sol.",
-   "Poussez la neige avec un balai à poils doux et long manche, sans gratter.",
-   "Laissez une fine couche plutôt que de racler le toit ou un panneau.",
-   "Dégagez doucement les lanterneaux, sans les ouvrir s'ils sont gelés."
-  ],
-  "solutions": [
-   {
-    "nom": "Balai souple télescopique",
-    "pour": "Séjour à la neige",
-    "plus": "Depuis l'échelle, sans monter",
-    "moins": "Encombrant",
-    "budget": "20 à 35 €",
-    "qui": "magasin"
-   },
-   {
-    "nom": "Rallonge de cheminée d'hiver",
-    "pour": "Chauffage à sortie de toit",
-    "plus": "L'évacuation reste au-dessus de la neige",
-    "moins": "À retirer pour rouler",
-    "budget": "à voir en magasin",
-    "qui": "magasin"
-   },
-   {
-    "nom": "Hangar ou carport",
-    "pour": "Stationnement d'hiver en montagne",
-    "plus": "Plus rien à déneiger",
-    "moins": "Prix",
-    "budget": "voir stockage",
-    "qui": "soi-même"
-   }
-  ],
-  "chiffres": [
-   "Charge de toit courante d'un camping-car : 75 à 150 kg au total",
-   "5 cm de glace pèsent environ 45 kg par m²"
-  ],
-  "attention": "Une plaque de glace qui s'envole peut tuer un motard : ne démarrez jamais avec un toit gelé. Neige sur les évacuations : risque d'intoxication, le détecteur de monoxyde doit être en marche.",
-  "astuce": "Garez l'avant un peu plus haut : l'eau de fonte s'écoule au lieu de geler autour des lanterneaux.",
-  "voir": [
-   "x_neige",
-   "toit-marcher",
-   "p_detecteur",
-   "vehicule-hiver"
-  ],
-  "sources": [
-   {
-    "url": "https://www.autobild.de/artikel/schnee-chaos-gefahr-fuer-camper-dachlast-bei-wohnmobilen-28491377.html",
-    "titre": "Auto Bild / ADAC — Neige et charge de toit d'un camping-car",
-    "langue": "de"
-   },
-   {
-    "url": "https://www.dometic.com/externalassets/dometic-midi-heki-s_54808.pdf",
-    "titre": "Notice de fabricant — Lanterneau : montage et consignes de sécurité",
-    "langue": "fr"
-   },
-   {
-    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/lavage-et-produits-d-entretien/",
-    "titre": "Camping-car Plus — Produits de lavage et d'entretien : prix relevés en décembre 2026",
-    "langue": "fr"
-   }
-  ],
-  "confiance": "élevée"
  },
  {
   "id": "vehicule-hiver",
@@ -4091,7 +3914,7 @@
    "amende lavage",
    "aire de lavage"
   ],
-  "reponse": "Pas sur la voie publique : les eaux sales ne doivent pas couler dans la rue, l'amende est de 68 €. Allez dans une station avec box haut, ou une station pour poids lourds.",
+  "reponse": "Pas sur la voie publique : les eaux sales ne doivent pas couler dans la rue, et l'amende peut atteindre 450 €. Allez dans une station avec box haut, ou une station pour poids lourds.",
   "verifier": [
    {
     "quoi": "La hauteur",
@@ -4145,7 +3968,8 @@
    }
   ],
   "chiffres": [
-   "Amende forfaitaire : 68 €, jusqu'à 450 € au maximum"
+   "Amende : jusqu'à 450 €",
+   "Lavage à haute pression en station : 50 à 60 litres d'eau"
   ],
   "attention": "",
   "astuce": "",
@@ -4156,13 +3980,13 @@
   ],
   "sources": [
    {
-    "url": "https://www.largus.fr/actualite-automobile/peut-on-laver-sa-voiture-devant-chez-soi-ou-dans-la-rue-10637411.html",
-    "titre": "L'argus — Peut-on laver son véhicule dans la rue ?",
+    "url": "https://www.matmut.fr/assurance/auto/conseils/laver-voiture-domicile-est-ce-autorise",
+    "titre": "Matmut — Laver son véhicule chez soi : interdit ou non ?",
     "langue": "fr"
    },
    {
-    "url": "https://www.kaercher.com/fr/services/services-home-garden/informations-generales/astuces-pour-garder-sa-maison-propre/nettoyer-son-camping-car.html",
-    "titre": "Kärcher — Comment nettoyer son camping-car",
+    "url": "https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE8364.pdf",
+    "titre": "Assemblée nationale — Lavage des véhicules et sécheresse, réponse du ministre",
     "langue": "fr"
    }
   ],
@@ -5739,112 +5563,6 @@
   "confiance": "élevée"
  },
  {
-  "id": "hivernage-batteries",
-  "theme": "entretien",
-  "type": "savoir-faire",
-  "titre": "Que faire des batteries pendant l'hiver ?",
-  "mots": [
-   "batterie hivernage",
-   "batterie vide au printemps",
-   "débrancher batterie",
-   "laisser branché",
-   "chargeur de maintien",
-   "batterie lithium hiver",
-   "coupe-circuit",
-   "batterie à plat après hiver",
-   "décharge"
-  ],
-  "reponse": "Plomb, AGM ou gel : pleines avant l'arrêt, puis rechargées une fois par mois. Lithium : vers 80 %, coupée, sans charge en dessous de 0 °C.",
-  "verifier": [
-   {
-    "quoi": "Le type",
-    "comment": "Lisez l'étiquette de la batterie de cellule.",
-    "si": "« LiFePO4 » ou « lithium » : règle à part."
-   },
-   {
-    "quoi": "Ce qui consomme encore",
-    "comment": "Coupez tout, puis regardez l'ampèremètre du tableau.",
-    "si": "Il n'indique pas zéro : alarme, traceur ou marche électrique tirent du courant."
-   },
-   {
-    "quoi": "La tension",
-    "comment": "Multimètre sur 20 V continu, rouge sur le plus, noir sur le moins, au repos depuis 2 heures.",
-    "si": "Environ 12,7 V : pleine. Vers 12,2 V : à moitié, rechargez une batterie au plomb."
-   }
-  ],
-  "etapes": [
-   "Moteur : ne la débranchez pas sans lire la notice du porteur, certains réglages se perdent.",
-   "Cellule : utilisez le coupe-circuit s'il existe.",
-   "Branchez 48 à 72 heures une fois par mois, si vous avez une prise.",
-   "Vérifiez que la neige ne couvre pas le panneau solaire."
-  ],
-  "solutions": [
-   {
-    "nom": "Recharge mensuelle au secteur",
-    "pour": "Prise à proximité",
-    "plus": "Gratuit",
-    "moins": "Y penser",
-    "budget": "0 €",
-    "qui": "soi-même"
-   },
-   {
-    "nom": "Petit chargeur de maintien",
-    "pour": "Batterie moteur, garage avec prise",
-    "plus": "Automatique",
-    "moins": "Modèle adapté au type de batterie",
-    "budget": "à voir en magasin",
-    "qui": "magasin"
-   },
-   {
-    "nom": "Panneau solaire avec régulateur double sortie",
-    "pour": "Dehors, au soleil",
-    "plus": "Garde les deux batteries",
-    "moins": "Inutile sous un hangar",
-    "budget": "sur devis",
-    "qui": "atelier"
-   },
-   {
-    "nom": "Contrôle de batterie",
-    "pour": "Plus de cinq ans",
-    "plus": "Évite la panne d'avril",
-    "moins": "",
-    "budget": "souvent rapide en magasin",
-    "qui": "magasin"
-   }
-  ],
-  "chiffres": [
-   "Une batterie lithium perd environ 2 à 3 % par mois",
-   "Une batterie au plomb de 5 à 6 ans sous 12 V au repos est à remplacer"
-  ],
-  "attention": "Sous 0 °C, une batterie lithium ne doit pas être chargée, sauf modèle chauffé. Ôtez bagues et montre avant de toucher aux bornes.",
-  "astuce": "",
-  "voir": [
-   "h_bat",
-   "h_lith",
-   "p_batmoteur",
-   "mesurer-batterie",
-   "x_espbatterie"
-  ],
-  "sources": [
-   {
-    "url": "https://camper.help/winter-checkliste/",
-    "titre": "Camper.help — Liste d'hivernage et de camping d'hiver",
-    "langue": "de"
-   },
-   {
-    "url": "https://www.matmut.fr/assurance/camping-car/conseils/comment-entretenir-camping-car",
-    "titre": "Matmut — Comment entretenir son camping-car",
-    "langue": "fr"
-   },
-   {
-    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/preparatifs/sortie-d-hivernage-du-camping-car.php",
-    "titre": "TCS — La sortie d'hivernage",
-    "langue": "fr"
-   }
-  ],
-  "confiance": "élevée"
- },
- {
   "id": "humidite-hivernage",
   "theme": "entretien",
   "type": "savoir-faire",
@@ -6008,7 +5726,7 @@
     "pour": "Branché, une nuit ou deux",
     "plus": "Garde hors gel",
     "moins": "Ne pas laisser sans surveillance",
-    "budget": "18 à 55 €",
+    "budget": "20 à 55 €",
     "qui": "magasin"
    },
    {
@@ -6146,7 +5864,7 @@
    "eau-remise-en-route",
    "controle-technique",
    "hivernage-batteries",
-   "checklist-depart",
+   "oubli-depart",
    "x_pneuage"
   ],
   "sources": [
@@ -7399,7 +7117,7 @@
     "pour": "Circuit d'eau à pompe immergée",
     "plus": "Dépanne en dix minutes",
     "moins": "Prendre le même diamètre de tuyau",
-    "budget": "33 € relevés",
+    "budget": "15 à 60 €",
     "qui": "magasin"
    },
    {
@@ -7432,11 +7150,2765 @@
     "langue": "fr"
    },
    {
+    "url": "https://syskb.com/eau-van-reservoir-pompe-filtration/",
+    "titre": "SysKB — L'eau dans un van : réservoir, pompe, filtre",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "rouler-peu",
+  "theme": "entretien",
+  "type": "savoir-faire",
+  "titre": "Mon camping-car roule très peu : est-ce mauvais pour lui ?",
+  "mots": [
+   "rouler peu",
+   "peu de kilomètres",
+   "un an sans rouler",
+   "laisser dormir",
+   "faire tourner le moteur",
+   "faire tourner sur place",
+   "immobile longtemps",
+   "vieillit sans rouler",
+   "camping-car qui dort"
+  ],
+  "reponse": "Oui, il vieillit même à l'arrêt : batteries, pneus, freins, joints, eau. Une vraie sortie d'une demi-heure par mois fait plus de bien que dix minutes de moteur sur place.",
+  "verifier": [
+   {
+    "quoi": "L'entretien",
+    "comment": "Regardez la date de la dernière vidange, pas seulement les kilomètres.",
+    "si": "Échéance dépassée en temps : à faire quand même."
+   },
+   {
+    "quoi": "Les pneus",
+    "comment": "Âge et marques plates.",
+    "si": "Vibration après un long arrêt : voyez la fiche sur les pneus à plat."
+   },
+   {
+    "quoi": "Les appareils",
+    "comment": "Quand le chauffage, le frigo et la pompe ont-ils marché ?",
+    "si": "Plus de trois mois : faites-les tourner un quart d'heure."
+   }
+  ],
+  "etapes": [
+   "Une sortie par mois, moteur bien chaud, avec quelques freinages francs sur route vide.",
+   "Pendant ce temps : pompe, chauffage, frigo, store et lanterneaux en marche une fois.",
+   "Réservoir de gazole plutôt plein avant un long arrêt.",
+   "Regardez dessous au retour : fuite, bruit, odeur."
+  ],
+  "solutions": [
+   {
+    "nom": "Une sortie par mois",
+    "pour": "Tout le monde",
+    "plus": "Gratuit ou presque, on voit les pannes tôt",
+    "moins": "Prendre le temps",
+    "budget": "le prix du carburant",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Le prêter ou le louer",
+    "pour": "Véhicule qui dort toute l'année",
+    "plus": "Il roule et rapporte",
+    "moins": "Usure, assurance à vérifier",
+    "budget": "à calculer",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Batterie de cellule : une recharge complète par mois",
+   "Faire bouger le véhicule au moins une fois par mois"
+  ],
+  "attention": "Ne faites jamais tourner le moteur dans un garage fermé : gaz mortels.",
+  "astuce": "",
+  "voir": [
+   "immobilisation-hiver",
+   "pneus-plats-hivernage",
+   "louer-son-camping-car",
+   "hivernage-batteries"
+  ],
+  "sources": [
+   {
+    "url": "https://www.matmut.fr/assurance/camping-car/conseils/comment-entretenir-camping-car",
+    "titre": "Matmut — Comment entretenir son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/nos-conseils-pour-hiverner-son-camping-car",
+    "titre": "Wikicampers — Hiverner son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://blog.piecesetpneus.com/?p=163347",
+    "titre": "Pièces et Pneus — Entretien du porteur d'un camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "carnet-factures",
+  "theme": "entretien",
+  "type": "savoir-faire",
+  "titre": "Quels papiers et factures garder, et comment tenir un carnet ?",
+  "mots": [
+   "carnet d'entretien",
+   "garder les factures",
+   "preuve entretien",
+   "historique",
+   "classeur",
+   "papiers du camping-car",
+   "dossier revente",
+   "carnet perdu",
+   "justificatif garantie"
+  ],
+  "reponse": "Tout ce qui prouve un entretien vaut de l'argent : pour la garantie, l'assurance et la revente. Un dossier papier à la maison, des photos dans le téléphone, une ligne par intervention.",
+  "verifier": [
+   {
+    "quoi": "La garantie",
+    "comment": "Cherchez le carnet de contrôle d'étanchéité et son tampon.",
+    "si": "Il manque un tampon : demandez une attestation à l'atelier."
+   },
+   {
+    "quoi": "Les accessoires",
+    "comment": "Avez-vous la facture de chaque ajout ?",
+    "si": "Sans facture, l'assurance rembourse mal : photographiez l'objet posé."
+   },
+   {
+    "quoi": "Les dates",
+    "comment": "Notez le prochain rendez-vous de chaque ligne.",
+    "si": "Mettez un rappel dans le téléphone."
+   }
+  ],
+  "etapes": [
+   "Une page : date, kilomètres, travail fait, qui, prix, prochaine échéance.",
+   "Une pochette par sujet : porteur, cellule, gaz, accessoires, assurance.",
+   "Photo de chaque facture le jour même.",
+   "Photos des étiquettes d'appareils : modèle et numéro de série.",
+   "À bord : copies seulement."
+  ],
+  "solutions": [
+   {
+    "nom": "Pochettes et téléphone",
+    "pour": "Tout le monde",
+    "plus": "Gratuit",
+    "moins": "Y penser",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Rapport écrit demandé à l'atelier",
+    "pour": "Chaque révision",
+    "plus": "Une vraie preuve",
+    "moins": "À demander avant de payer",
+    "budget": "0 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "La garantie d'étanchéité tombe souvent si un contrôle annuel n'a pas été fait à temps"
+  ],
+  "attention": "",
+  "astuce": "À la revente, un dossier complet rassure plus qu'une longue annonce.",
+  "voir": [
+   "garantie-etancheite",
+   "facture-atelier",
+   "assurance-contenu",
+   "vendre-camping-car",
+   "notices-perdues"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/tendances/28371-bien-comprendre-la-garantie-etancheite-de-son-camping-car/",
+    "titre": "Camping-car.com — Bien comprendre la garantie étanchéité (2023)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/dichtigkeitspruefung-am-reisemobil-die-erfahrungen-unserer-leser/",
+    "titre": "Promobil — Contrôle d'étanchéité : l'expérience des lecteurs",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "notices-perdues",
+  "theme": "entretien",
+  "type": "savoir-faire",
+  "titre": "J'ai perdu les notices de mon camping-car",
+  "mots": [
+   "notice perdue",
+   "mode d'emploi",
+   "manuel",
+   "notice en français",
+   "pas de notice",
+   "camping-car d'occasion sans notice",
+   "schéma",
+   "comment ça marche",
+   "carnet de bord perdu"
+  ],
+  "reponse": "Chaque appareil a sa notice chez son fabricant, gratuite en ligne. Il vous faut la marque et le modèle : ils sont sur la plaque de l'appareil.",
+  "verifier": [
+   {
+    "quoi": "La plaque",
+    "comment": "Photographiez l'étiquette du chauffage, du frigo, des toilettes, de la centrale électrique.",
+    "si": "Étiquette cachée : regardez dans la porte, la trappe extérieure ou sur le côté."
+   },
+   {
+    "quoi": "Le véhicule",
+    "comment": "Cherchez marque, modèle et année du camping-car.",
+    "si": "Le constructeur a souvent la notice générale de l'année."
+   },
+   {
+    "quoi": "Le porteur",
+    "comment": "Fiat, Ford, Citroën… : c'est une notice à part.",
+    "si": "Demandez-la au réseau du porteur."
+   }
+  ],
+  "etapes": [
+   "Ouvrez la rubrique « Notices » du guide.",
+   "Sinon, cherchez sur le site du fabricant, avec le modèle exact.",
+   "Enregistrez les fichiers dans le téléphone, pour les lire sans réseau."
+  ],
+  "solutions": [
+   {
+    "nom": "Notice en ligne du fabricant",
+    "pour": "Presque tous les appareils",
+    "plus": "Gratuit",
+    "moins": "Bien prendre le bon modèle",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Demande au concessionnaire de la marque",
+    "pour": "Notice générale, schémas",
+    "plus": "Fiable",
+    "moins": "Délai",
+    "budget": "souvent gratuit",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Pas de notice, pas de réglage au hasard sur un appareil à gaz : demandez une démonstration.",
+  "astuce": "",
+  "voir": [
+   "carnet-factures",
+   "prise-en-main",
+   "piece-introuvable"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/26572-vos-accessoires-indispensables-en-camping-car/",
+    "titre": "Camping-car.com — Les accessoires indispensables des lecteurs",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wandering-bird.com/?p=19824",
+    "titre": "Wandering Bird — La révision de la cellule expliquée",
+    "langue": "en"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "aeration-obligatoire",
+  "theme": "cellule",
+  "type": "savoir-faire",
+  "titre": "À quoi servent les grilles d'aération, et ai-je le droit de les boucher ?",
+  "mots": [
+   "grille d'aération",
+   "trou dans le plancher",
+   "courant d'air",
+   "boucher les aérations",
+   "trou dans le toit",
+   "aération basse",
+   "aération haute",
+   "grille ouverte en hiver",
+   "ventilation obligatoire",
+   "grille sol"
+  ],
+  "reponse": "Non, jamais. Une aération basse laisse sortir le gaz, plus lourd que l'air ; une haute laisse entrer l'air que vous respirez. Leur taille est fixée par une norme.",
+  "verifier": [
+   {
+    "quoi": "En haut",
+    "comment": "Lanterneau avec fente toujours ouverte, ou grille de toit.",
+    "si": "Fente bouchée ou lanterneau remplacé par un modèle fermé : à corriger."
+   },
+   {
+    "quoi": "En bas",
+    "comment": "Grille au plancher, près de la porte ou du coffre à gaz.",
+    "si": "Boue, tapis ou carton dessus : dégagez."
+   },
+   {
+    "quoi": "Le coffre à gaz",
+    "comment": "Trou ou grille en bas, vers l'extérieur.",
+    "si": "Il ne doit jamais communiquer avec l'habitacle."
+   }
+  ],
+  "etapes": [
+   "Passez la main : vous devez sentir de l'air.",
+   "Nettoyez les grilles deux fois par an.",
+   "Trop froid ? Déplacez le lit ou posez un déflecteur prévu pour, sans fermer."
+  ],
+  "solutions": [
+   {
+    "nom": "Nettoyage",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Déflecteur ou grille coupe-vent du commerce",
+    "pour": "Courant d'air gênant",
+    "plus": "Garde l'ouverture",
+    "moins": "Modèle adapté",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Contrôle gaz et ventilation",
+    "pour": "Après travaux, vieux véhicule",
+    "plus": "Certitude",
+    "moins": "",
+    "budget": "voir la fiche sur le contrôle",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Habitacle de moins de 10 m² : 100 cm² en haut, 15 cm² en bas",
+   "De 10 à 15 m² : 125 et 20 cm²",
+   "De 15 à 20 m² : 150 et 25 cm²",
+   "Plus de 20 m² : 200 et 30 cm²"
+  ],
+  "attention": "Un appareil à flamme sans arrivée d'air produit du monoxyde de carbone : invisible, sans odeur, mortel. Gardez un détecteur en état.",
+  "astuce": "",
+  "voir": [
+   "p_detecteur",
+   "securite-chauffage-hangar-aerations",
+   "p_buee",
+   "fourgon-gaz"
+  ],
+  "sources": [
+   {
+    "url": "https://www.h2r-equipements.com/img/cms/CHECKLIST%20-%20normes%20AFNOR%20VASP%20H2R%20Equipements.pdf",
+    "titre": "H2R Équipements — Liste de contrôle des normes pour fourgon aménagé",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/amenager-un-van",
+    "titre": "Wikicampers — Aménager un van : les solutions",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wandering-bird.com/?p=19824",
+    "titre": "Wandering Bird — La révision de la cellule expliquée",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "joint-cabine-cellule",
+  "theme": "cellule",
+  "type": "panne",
+  "titre": "Le joint entre la cabine et la cellule se décolle ou coule noir",
+  "mots": [
+   "joint cabine",
+   "joint capucine",
+   "joint porteur cellule",
+   "coulées noires",
+   "bavette",
+   "jonction cabine cellule",
+   "joint qui se décolle",
+   "eau aux pieds du passager",
+   "fuite avant"
+  ],
+  "reponse": "C'est l'endroit qui travaille le plus en roulant. Faites-le vérifier vite : l'eau qui entre là ressort souvent loin, dans le plafond ou au plancher de cabine.",
+  "verifier": [
+   {
+    "quoi": "Le joint",
+    "comment": "Suivez-le du doigt, des deux côtés, sans tirer.",
+    "si": "Il se soulève, craque ou laisse un vide : à reprendre."
+   },
+   {
+    "quoi": "La cabine",
+    "comment": "Touchez tapis et mousse aux pieds, côté passager et conducteur.",
+    "si": "Humide après la pluie : fuite active."
+   },
+   {
+    "quoi": "L'âge",
+    "comment": "Le véhicule a-t-il encore sa garantie d'étanchéité ?",
+    "si": "Oui : déclarez par écrit, photos à l'appui, et ne touchez à rien."
+   }
+  ],
+  "etapes": [
+   "Photographiez, avec la date.",
+   "Protégez de la pluie en garant l'avant à l'abri.",
+   "Demandez une reprise complète : dépose de l'ancien joint, nettoyage, neuf.",
+   "Recontrôlez après 1 000 km de route."
+  ],
+  "solutions": [
+   {
+    "nom": "Mise à l'abri en attendant",
+    "pour": "Quelques jours",
+    "plus": "Limite les dégâts",
+    "moins": "Ne répare pas",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Prise en charge en garantie",
+    "pour": "Véhicule récent",
+    "plus": "Gratuit",
+    "moins": "Délai parfois long",
+    "budget": "0 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Reprise du joint en atelier",
+    "pour": "Hors garantie",
+    "plus": "Durable",
+    "moins": "Quelques heures de travail",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne recouvrez pas l'ancien joint d'une couche de mastic : l'eau reste enfermée dessous et la garantie peut être refusée.",
+  "astuce": "",
+  "voir": [
+   "x_cabine_eau",
+   "infiltration-reperer",
+   "mastic-lequel",
+   "garantie-etancheite"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/joints-de-liaison-porteur-cellule-qui-se-decollent/325610",
+    "titre": "Forum Routard — Joint cabine-cellule qui se décolle",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/feuchtigkeit-wasserschaden-wohnmobil-wohnwagen-pruefen/",
+    "titre": "Promobil — Dégât des eaux : repérer et réparer",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.ecoflow.com/fr/blog/test-etancheite-camping-car",
+    "titre": "EcoFlow — Test d'étanchéité d'un camping-car : prix, méthode, seuils",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "toit-panoramique",
+  "theme": "cellule",
+  "type": "panne",
+  "titre": "Mon toit panoramique au-dessus de la cabine fuit ou siffle",
+  "mots": [
+   "skydome",
+   "skyroof",
+   "toit panoramique",
+   "casquette",
+   "fenêtre au dessus de la cabine",
+   "bruit de vent avant",
+   "fuite skydome",
+   "souffle en roulant",
+   "vitre avant toit"
+  ],
+  "reponse": "Le bruit vient d'abord d'une fermeture ou d'un joint : contrôlez que tout est bien verrouillé. L'eau, elle, vient du joint du cadre ou d'un joint voisin : à faire chercher, pas à recouvrir.",
+  "verifier": [
+   {
+    "quoi": "La fermeture",
+    "comment": "Verrouillez chaque poignée, puis poussez vers le haut.",
+    "si": "Ça bouge : réglage de fermeture à demander."
+   },
+   {
+    "quoi": "Le sifflement",
+    "comment": "Roulez à deux, à vitesse stable ; le passager approche l'oreille.",
+    "si": "Il change quand on appuie sur le cadre : joint ou réglage."
+   },
+   {
+    "quoi": "L'eau",
+    "comment": "Après la pluie, touchez le plafond autour, puis vers l'arrière.",
+    "si": "Attention : un lanterneau du salon peut couler jusque-là."
+   }
+  ],
+  "etapes": [
+   "Regardez le joint extérieur depuis une échelle : craquelé, soulevé ?",
+   "Notez la vitesse et le vent quand ça siffle.",
+   "Montrez tout à l'atelier avec photos."
+  ],
+  "solutions": [
+   {
+    "nom": "Réglage des fermetures",
+    "pour": "Sifflement",
+    "plus": "Rapide",
+    "moins": "",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Déflecteur de vent devant le cadre",
+    "pour": "Bruit seul, joint sain",
+    "plus": "Réduit le souffle",
+    "moins": "À coller, demander l'avis du vendeur",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Reprise du joint du cadre",
+    "pour": "Fuite",
+    "plus": "Règle la cause",
+    "moins": "Plusieurs essais parfois",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Encore sous garantie d'étanchéité ? Aucune intervention par vous-même.",
+  "astuce": "L'été, un volet isolant intérieur évite l'effet de serre ; l'hiver, il limite la buée.",
+  "voir": [
+   "lant",
+   "p_sifflement",
+   "infiltration-reperer",
+   "garantie-etancheite"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/infiltration-deau-partie-haute-de-lavant-du-camping-car-au-niveau-du-skydome-bavaria-profile-746-style/277353",
+    "titre": "Forum Routard — Infiltration au toit panoramique",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/bruit-avec-le-skydome-en-roulant/286321",
+    "titre": "Forum Routard — Bruit de vent au toit panoramique",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/feuchtigkeit-wasserschaden-wohnmobil-wohnwagen-pruefen/",
+    "titre": "Promobil — Dégât des eaux : repérer et réparer",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "plafond-taches",
+  "theme": "cellule",
+  "type": "panne",
+  "titre": "Mon plafond a des taches, des bulles ou se décolle",
+  "mots": [
+   "plafond taché",
+   "auréole plafond",
+   "plafond qui cloque",
+   "tissu plafond décollé",
+   "vinyle qui tombe",
+   "tache jaune",
+   "bulles plafond",
+   "plafond gondolé",
+   "plafond qui se décolle"
+  ],
+  "reponse": "Une tache au plafond est une fuite jusqu'à preuve du contraire. Cherchez l'eau d'abord, refaites la déco après.",
+  "verifier": [
+   {
+    "quoi": "Dur ou mou ?",
+    "comment": "Appuyez doucement au pouce.",
+    "si": "Mou : bois mouillé, atelier rapidement."
+   },
+   {
+    "quoi": "Une fuite ou de la buée ?",
+    "comment": "Entourez la tache au crayon et photographiez après la prochaine pluie.",
+    "si": "Elle grandit après la pluie : fuite. Seulement l'hiver, dans un coin froid : condensation."
+   },
+   {
+    "quoi": "Autour",
+    "comment": "Regardez lanterneau, antenne, panneau, galerie juste au-dessus.",
+    "si": "Tache à moins de deux mètres : suspect numéro un."
+   }
+  ],
+  "etapes": [
+   "Mesurez l'humidité, vous ou l'atelier.",
+   "Faites réparer la cause.",
+   "Laissez sécher plusieurs semaines, chauffage et aération.",
+   "Puis seulement : recollage ou nouvel habillage léger."
+  ],
+  "solutions": [
+   {
+    "nom": "Colle de contact pour revêtement",
+    "pour": "Tissu décollé, bois sec et dur",
+    "plus": "Pas cher",
+    "moins": "Ne règle pas une fuite",
+    "budget": "6 à 16 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Nouveau revêtement ou panneau léger",
+    "pour": "Taches anciennes, cause réparée",
+    "plus": "Plafond neuf",
+    "moins": "Poids à surveiller",
+    "budget": "sur devis ou selon surface",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Réparation de structure",
+    "pour": "Bois mou",
+    "plus": "Sauve la cellule",
+    "moins": "Coûteux",
+    "budget": "de quelques centaines d'euros à plusieurs milliers",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Bois mou au-dessus d'un lit pavillon ou d'un placard : videz le placard, ne dormez pas dessous.",
+  "astuce": "",
+  "voir": [
+   "infiltration-reperer",
+   "testeur-humidite",
+   "infiltration-prix",
+   "p_cloques"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/plafond-de-la-cellule-du-camping-car/397421",
+    "titre": "Forum Routard — Plafond de la cellule cloqué",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/feuchtigkeit-wasserschaden-wohnmobil-wohnwagen-pruefen/",
+    "titre": "Promobil — Dégât des eaux : repérer et réparer",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/quincaillerie/quincaillerie/mastics-et-colles/",
+    "titre": "Camping-car Plus — Mastics et colles : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "petit-trou",
+  "theme": "cellule",
+  "type": "savoir-faire",
+  "titre": "Reboucher un petit trou dans la carrosserie, le toit ou le plancher",
+  "mots": [
+   "trou de vis",
+   "reboucher un trou",
+   "trou après accessoire",
+   "ancien panneau solaire trou",
+   "antenne enlevée",
+   "boucher perçage",
+   "trou plancher",
+   "trou de cheville",
+   "ancienne fixation"
+  ],
+  "reponse": "Un trou de vis se rebouche au mastic d'étanchéité pour carrosserie, sur une surface sèche. Plus grand qu'une pièce de monnaie, ou autour de bois mou : atelier.",
+  "verifier": [
+   {
+    "quoi": "Le bois autour",
+    "comment": "Enfoncez doucement un tournevis fin dans le trou.",
+    "si": "Il s'enfonce ou ressort mouillé : ne rebouchez pas, l'eau serait enfermée."
+   },
+   {
+    "quoi": "La taille",
+    "comment": "Comparez à une pièce de 2 euros.",
+    "si": "Plus grand : plaque collée, posée proprement."
+   },
+   {
+    "quoi": "La garantie",
+    "comment": "Véhicule encore couvert ?",
+    "si": "Faites-le faire et noter par le réseau."
+   }
+  ],
+  "etapes": [
+   "Laissez sécher plusieurs jours, à l'abri.",
+   "Nettoyez et dégraissez avec le produit prévu.",
+   "Remplissez de mastic, sans bulle.",
+   "Couvrez d'une vis inox courte à rondelle étanche ou d'une petite plaque collée.",
+   "Contrôlez après la première grosse pluie."
+  ],
+  "solutions": [
+   {
+    "nom": "Mastic d'étanchéité pour véhicule",
+    "pour": "Trou de vis",
+    "plus": "Simple",
+    "moins": "Surface sèche obligatoire",
+    "budget": "6 à 16 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Pastille ou bande d'étanchéité spéciale véhicule",
+    "pour": "Dépannage propre, toit",
+    "plus": "Rapide",
+    "moins": "Moins discret",
+    "budget": "environ 18,50 € les 3 m",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Plaque posée en atelier",
+    "pour": "Grand trou, ancien lanterneau",
+    "plus": "Durable",
+    "moins": "Prix",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne percez et ne vissez jamais au hasard dans le plancher : câbles, tuyaux de gaz et d'eau passent dessous.",
+  "astuce": "Prenez un mastic qui supporte le soleil. Le silicone de salle de bains n'est pas fait pour ça.",
+  "voir": [
+   "mastic-lequel",
+   "percer-toit",
+   "infiltration-reperer"
+  ],
+  "sources": [
+   {
+    "url": "https://fra.sika.com/dam/dms/fr01/j/fr-depliant-ind-camping-caristes.pdf",
+    "titre": "Sika — Quel mastic pour quel usage en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/quincaillerie/quincaillerie/mastics-et-colles/",
+    "titre": "Camping-car Plus — Mastics et colles : prix relevés en décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/trou-dans-plancher-de-mon-camping-car/262719",
+    "titre": "Forum Routard — Trou dans le plancher",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "piece-introuvable",
+  "theme": "cellule",
+  "type": "panne",
+  "titre": "Une pièce de carrosserie ou de meuble est introuvable",
+  "mots": [
+   "pièce introuvable",
+   "pièces détachées",
+   "bas de caisse",
+   "enjoliveur",
+   "feu arrière",
+   "baie ancienne",
+   "marque disparue",
+   "casse camping-car",
+   "constructeur ne répond pas",
+   "porte de placard neuve",
+   "pièce ancienne"
+  ],
+  "reponse": "Beaucoup de pièces ne sont pas « du constructeur » : baie, serrure, feu, robinet ont leur propre fabricant, gravé dessus. Cherchez ce nom avant de désespérer.",
+  "verifier": [
+   {
+    "quoi": "La marque gravée",
+    "comment": "Retournez ou nettoyez la pièce, cherchez un nom et des chiffres.",
+    "si": "Trouvé : le magasin peut commander sans passer par le constructeur."
+   },
+   {
+    "quoi": "Le véhicule",
+    "comment": "Relevez modèle, année et numéro de série de la cellule.",
+    "si": "Indispensable pour toute demande."
+   },
+   {
+    "quoi": "Les mesures",
+    "comment": "Largeur, hauteur, épaisseur, entraxe, photo avec un mètre.",
+    "si": "Souvent, un modèle actuel se monte à la place."
+   }
+  ],
+  "etapes": [
+   "Demandez au concessionnaire de la marque, par écrit.",
+   "Relancez après deux semaines, demandez une date.",
+   "Essayez magasins d'accessoires, puis casses spécialisées en véhicules de loisirs.",
+   "En dernier : fabrication ou réparation de la pièce."
+  ],
+  "solutions": [
+   {
+    "nom": "Pièce compatible en magasin",
+    "pour": "Serrure, baie, feu, robinet",
+    "plus": "Vite trouvé",
+    "moins": "Mesurer juste",
+    "budget": "selon la pièce",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Pièce d'occasion en casse spécialisée",
+    "pour": "Bas de caisse, porte, capot",
+    "plus": "Teinte d'origine",
+    "moins": "Rares en France",
+    "budget": "à négocier",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Réparation ou copie en polyester",
+    "pour": "Grande pièce de carrosserie",
+    "plus": "Fait sur mesure",
+    "moins": "Peinture à reprendre",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "Dans une allée de camping, repérez un modèle identique au vôtre : son propriétaire a peut-être déjà cherché cette pièce.",
+  "voir": [
+   "baie-remplacer",
+   "reparation-qui-traine",
+   "polyester-fendu"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/pieces-detachees-pour-camping-car/199304",
+    "titre": "Forum Routard — Pièces détachées introuvables",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/vitre-de-rechange-pour-baie-s4-projetable-800-x-1000.html",
+    "titre": "Mon-camping-car.com — Vitre de rechange de baie",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/schloesser-beschlaege-und-scharniere-im-campingfahrzeug-formen-reparatur-ersatzteile-190438/",
+    "titre": "CamperStyle — Serrures, charnières et ferrures de meubles",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "sechage-colle",
+  "theme": "cellule",
+  "type": "savoir-faire",
+  "titre": "Peut-on coller ou refaire un joint quand il pleut ou qu'il fait froid ?",
+  "mots": [
+   "coller sous la pluie",
+   "mastic temps humide",
+   "temps de séchage",
+   "coller en hiver",
+   "combien de temps avant de rouler",
+   "joint pluie",
+   "colle froid",
+   "mastic qui ne sèche pas"
+  ],
+  "reponse": "Non sur une surface mouillée ou gelée : ça ne tiendra pas. L'air humide, lui, ne gêne pas ; il aide même ces mastics à durcir.",
+  "verifier": [
+   {
+    "quoi": "La surface",
+    "comment": "Passez un papier blanc.",
+    "si": "Il se mouille : séchez et attendez."
+   },
+   {
+    "quoi": "La température",
+    "comment": "Lisez la plage écrite sur la cartouche.",
+    "si": "En dessous : garage, abri, ou reporter."
+   },
+   {
+    "quoi": "Le temps devant vous",
+    "comment": "Temps de peau et temps complet sont deux choses.",
+    "si": "La peau est sèche en une heure environ, le cœur demande des jours."
+   }
+  ],
+  "etapes": [
+   "Travaillez sous un abri ou par deux jours de temps sec.",
+   "Dégraissez, appliquez le primaire demandé, respectez son temps.",
+   "Posez sans écraser tout le mastic.",
+   "Attendez le temps indiqué avant de rouler ou de laver à pression."
+  ],
+  "solutions": [
+   {
+    "nom": "Attendre une fenêtre de beau temps",
+    "pour": "La plupart des cas",
+    "plus": "Joint durable",
+    "moins": "Patience",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Bande d'étanchéité spéciale véhicule",
+    "pour": "Fuite avant un départ",
+    "plus": "Se pose sur surface sèche en quelques minutes",
+    "moins": "Provisoire",
+    "budget": "environ 18,50 € les 3 m",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Pose en atelier chauffé",
+    "pour": "Hiver, toit entier",
+    "plus": "Conditions idéales",
+    "moins": "Prix",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Panneau solaire, antenne ou coffre collé : ne roulez pas avant la fin du durcissement complet. Un objet qui s'envole peut tuer.",
+  "astuce": "",
+  "voir": [
+   "mastic-lequel",
+   "coller-sans-percer",
+   "lanterneau-refuit"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/appliquer-sika-522-ou-552-sous-une-pluie-fine/423505",
+    "titre": "Forum Routard — Coller sous la pluie fine",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/content/24-installer-remplacer-un-lanterneau-de-camping-car",
+    "titre": "H2R Équipements — Installer ou remplacer un lanterneau",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/quincaillerie/quincaillerie/mastics-et-colles/",
+    "titre": "Camping-car Plus — Mastics et colles : prix relevés en décembre 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "fourgon-etapes",
+  "theme": "amenagement",
+  "type": "projet",
+  "titre": "Aménager un fourgon soi-même : par où commencer ?",
+  "mots": [
+   "aménager un fourgon",
+   "aménager un van",
+   "van diy",
+   "transformer un utilitaire",
+   "étapes aménagement",
+   "dans quel ordre",
+   "fourgon maison",
+   "par quoi commencer",
+   "faire son van",
+   "van aménagé soi-même",
+   "self build",
+   "conversion van",
+   "camper maison"
+  ],
+  "reponse": "Commencez par le papier, pas par la scie : votre usage, un plan coté, le poids de chaque chose et les règles d'homologation. Ensuite l'ordre est toujours le même : tôle saine, ouvertures, isolation, câbles, meubles, contrôle.",
+  "verifier": [
+   {
+    "quoi": "Votre voyage type",
+    "comment": "Combien de personnes attachées, combien de lits, quelle saison ?",
+    "si": "Plus de deux personnes ou l'hiver : cela change le fourgon à acheter."
+   },
+   {
+    "quoi": "Le plan en vrai",
+    "comment": "Tracez-le au sol, à taille réelle, avec du carton pour les meubles.",
+    "si": "Vous vous cognez : corrigez maintenant, c'est gratuit."
+   },
+   {
+    "quoi": "Fixe ou démontable",
+    "comment": "Voulez-vous une carte grise de camping-car ?",
+    "si": "Meubles fixes, lit, cuisine : homologation. Kit démontable : pas de changement."
+   },
+   {
+    "quoi": "Le poids",
+    "comment": "Faites peser le fourgon vide.",
+    "si": "PTAC moins poids pesé : ce reste doit loger travaux, passagers, eau et bagages. Trop juste : changez de base."
+   }
+  ],
+  "etapes": [
+   "1. Louez un modèle proche une semaine, puis dessinez.",
+   "2. Lisez la liste des pièces du dossier d'homologation avant d'acheter quoi que ce soit.",
+   "3. Achetez un fourgon sain ; prévenez l'assureur des travaux.",
+   "4. Videz, nettoyez, traitez la rouille.",
+   "5. Posez fenêtres, lanterneau et aérations.",
+   "6. Tirez gaines et câbles, posez l'isolant.",
+   "7. Plancher, parois, plafond.",
+   "8. Meubles et lit, fixés à la structure.",
+   "9. Eau, électricité ; gaz et 230 V par un professionnel.",
+   "10. Essai de quinze jours, pesée, contrôle, dossier."
+  ],
+  "solutions": [
+   {
+    "nom": "Kit démontable",
+    "pour": "Essayer sans se tromper",
+    "plus": "Rapide, réversible",
+    "moins": "Confort simple",
+    "budget": "environ 850 à 4 600 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Tout faire soi-même",
+    "pour": "Temps, outils, local",
+    "plus": "Sur mesure, moins cher",
+    "moins": "Plusieurs mois",
+    "budget": "3 000 à 12 000 € d'aménagement",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Faire soi-même, sauf gaz, 230 V et découpes",
+    "pour": "Le meilleur équilibre",
+    "plus": "Sûr et homologable",
+    "moins": "Coordonner les rendez-vous",
+    "budget": "entre les deux",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Aménageur professionnel",
+    "pour": "Peu de temps",
+    "plus": "Homologation comprise le plus souvent",
+    "moins": "Prix, délai",
+    "budget": "15 000 à 35 000 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Le fourgon de base n'est pas compris dans ces prix"
+  ],
+  "attention": "Un accident avec un aménagement non déclaré peut laisser les dégâts à votre charge.",
+  "astuce": "Photographiez chaque paroi avant de la refermer, avec un mètre dans le champ : câbles, tuyaux, renforts. Cela sert dix ans plus tard et au dossier.",
+  "voir": [
+   "fourgon-choisir",
+   "fourgon-cout",
+   "fourgon-erreurs",
+   "fourgon-isolation",
+   "fourgon-dossier",
+   "kit-amovible-choisir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.l-itineraire.com/camping-car/amenagement-van-guide",
+    "titre": "L'Itinéraire — Aménager un van : budget et étapes (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/amenager-un-van",
+    "titre": "Wikicampers — Aménager un van : les solutions",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/selbstausbau-wohnmobil/",
+    "titre": "Promobil — Aménager soi-même : tous les conseils",
+    "langue": "de"
+   },
+   {
+    "url": "https://syskb.com/homologation-vasp-van-amenage/",
+    "titre": "SysKB — Homologation VASP : la liste de 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "fourgon-choisir",
+  "theme": "amenagement",
+  "type": "projet",
+  "titre": "Quel fourgon acheter pour l'aménager ?",
+  "mots": [
+   "quel fourgon choisir",
+   "l2h2",
+   "l3h2",
+   "l1h1",
+   "ducato ou master",
+   "base fourgon",
+   "utilitaire occasion",
+   "longueur fourgon",
+   "hauteur fourgon",
+   "quel utilitaire",
+   "fourgon tôlé",
+   "achat base van"
+  ],
+  "reponse": "Pour deux, une longueur L2 et une hauteur H2 : on se tient debout et on se gare presque partout. Un vrai lit fixe avec soute demande une L3. Achetez l'état et l'historique, pas la marque.",
+  "verifier": [
+   {
+    "quoi": "Tenir debout",
+    "comment": "Entrez, sans chaussures, et retirez l'épaisseur du plancher, de l'isolant et du plafond.",
+    "si": "Votre tête touche : hauteur au-dessus."
+   },
+   {
+    "quoi": "Dormir en travers",
+    "comment": "Mesurez la largeur intérieure à hauteur du lit, isolant compris.",
+    "si": "Moins que votre taille plus 10 cm : lit dans la longueur, donc plus long."
+   },
+   {
+    "quoi": "La rouille",
+    "comment": "Bas de caisse, passages de roues, plancher sous le bois, dessous de portes.",
+    "si": "Rouille qui perce : passez votre chemin."
+   },
+   {
+    "quoi": "Le poids permis",
+    "comment": "PTAC sur la carte grise, moins le poids pesé.",
+    "si": "Visez 3,5 t de PTAC maximum avec un permis B, et le plus de marge possible."
+   },
+   {
+    "quoi": "Les sièges",
+    "comment": "Combien de places sur la carte grise ?",
+    "si": "Ajouter une place ensuite est long et cher : achetez-la d'origine."
+   }
+  ],
+  "etapes": [
+   "Demandez factures et contrôle technique.",
+   "Soulevez le plancher en bois, regardez la tôle.",
+   "Essai à froid : fumée, embrayage, boîte, bruit de roues.",
+   "Vérifiez normes antipollution et zones à faibles émissions de votre région.",
+   "Faites voir le dessous sur un pont."
+  ],
+  "solutions": [
+   {
+    "nom": "Fourgon de 8 à 12 ans",
+    "pour": "Budget serré",
+    "plus": "Moins cher",
+    "moins": "Rouille, embrayage, zones réglementées",
+    "budget": "12 000 à 25 000 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Fourgon de moins de 6 ans",
+    "pour": "Longs voyages",
+    "plus": "Fiable, revente",
+    "moins": "Prix",
+    "budget": "25 000 à 45 000 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Van déjà aménagé d'occasion",
+    "pour": "Pas envie de bricoler",
+    "plus": "On part tout de suite",
+    "moins": "Contrôler la qualité",
+    "budget": "selon le marché",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Prix de 2026, d'après un guide en ligne"
+  ],
+  "attention": "",
+  "astuce": "Un ancien véhicule de livraison urbaine a souvent un embrayage et des portes fatigués ; un ancien véhicule d'artisan est souvent mieux suivi mais plus chargé.",
+  "voir": [
+   "fourgon-etapes",
+   "rouille-fourgon",
+   "verifier-occasion",
+   "fourgon-poids",
+   "critair-zfe"
+  ],
+  "sources": [
+   {
+    "url": "https://www.l-itineraire.com/camping-car/amenagement-van-guide",
+    "titre": "L'Itinéraire — Aménager un van : budget et étapes (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/amenager-un-van",
+    "titre": "Wikicampers — Aménager un van : les solutions",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/selbstausbau-wohnmobil/",
+    "titre": "Promobil — Aménager soi-même : tous les conseils",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "fourgon-cout",
+  "theme": "amenagement",
+  "type": "projet",
+  "titre": "Combien coûte l'aménagement d'un fourgon ?",
+  "mots": [
+   "prix aménagement van",
+   "budget fourgon",
+   "combien coûte un van aménagé",
+   "devis aménagement",
+   "coût van diy",
+   "prix aménageur",
+   "moins de 5000 euros",
+   "budget van",
+   "prix isolation van"
+  ],
+  "reponse": "Comptez 3 000 à 12 000 € en le faisant vous-même, 15 000 à 35 000 € chez un professionnel, sans le fourgon. Un site qui a fait la moyenne donne environ 9 000 €.",
+  "verifier": [
+   {
+    "quoi": "Vos incontournables",
+    "comment": "Classez : dormir, manger, se chauffer, se laver.",
+    "si": "Les deux premiers suffisent pour partir ; le reste vient après."
+   },
+   {
+    "quoi": "Les coûts oubliés",
+    "comment": "Outils, visserie, colles, essence, erreurs, homologation, carte grise.",
+    "si": "Gardez une marge."
+   },
+   {
+    "quoi": "Le total réel",
+    "comment": "Fourgon + aménagement + papiers.",
+    "si": "Comparez avec un van aménagé d'occasion avant de signer."
+   }
+  ],
+  "etapes": [
+   "Faites un tableau : objet, prix, poids, date d'achat.",
+   "Dépensez d'abord sur ce qui ne se change plus : ouvertures, isolation, câbles.",
+   "Achetez batterie, frigo et chauffage en dernier : vos besoins seront plus clairs."
+  ],
+  "solutions": [
+   {
+    "nom": "Version simple : lit, coffres, cuisine posée",
+    "pour": "Week-ends",
+    "plus": "Partir vite",
+    "moins": "Peu d'autonomie",
+    "budget": "à partir de 3 000 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Version complète faite soi-même",
+    "pour": "Vacances toute l'année",
+    "plus": "Sur mesure",
+    "moins": "Des mois de travail",
+    "budget": "environ 9 000 €, jusqu'à 12 000 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Aménageur",
+    "pour": "Clé en main",
+    "plus": "Garantie, homologation",
+    "moins": "Prix, attente",
+    "budget": "15 000 à 35 000 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Isolation : 600 à 1 800 € soi-même, 2 000 à 4 500 € par un pro",
+   "Électricité : 900 à 3 500 €, ou 2 500 à 7 000 €",
+   "Eau : 250 à 1 500 €, ou 1 500 à 4 000 €",
+   "Meubles : 700 à 3 000 €, ou 4 000 à 12 000 €",
+   "Chauffage : 200 à 1 500 €, ou 1 500 à 4 000 €",
+   "Homologation : 450 à 800 €"
+  ],
+  "attention": "",
+  "astuce": "Gardez toutes les factures : elles servent au dossier, à l'assurance et à la revente.",
+  "voir": [
+   "fourgon-etapes",
+   "fourgon-dossier",
+   "financement",
+   "kit-amovible-choisir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.l-itineraire.com/camping-car/amenagement-van-guide",
+    "titre": "L'Itinéraire — Aménager un van : budget et étapes (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/quel-prix-pour-l-amenagement-d-un-van",
+    "titre": "Wikicampers — Quel prix pour aménager un van ?",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.matmut.fr/assurance/auto/conseils/van-fourgon-amenagement-legislation",
+    "titre": "Matmut — Van et fourgon aménagés : la loi",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/homologuer-un-vehicule-amenage/",
+    "titre": "Wikicampers — Homologuer un véhicule aménagé",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "fourgon-erreurs",
+  "theme": "amenagement",
+  "type": "projet",
+  "titre": "Les erreurs qui coûtent cher quand on aménage un fourgon",
+  "mots": [
+   "erreurs aménagement",
+   "à éviter",
+   "regrets van",
+   "je recommence tout",
+   "van raté",
+   "conseils fourgon",
+   "pièges aménagement",
+   "erreur débutant van",
+   "refait deux fois"
+  ],
+  "reponse": "Les trois plus citées : penser à l'homologation après coup, mal étancher les découpes, bricoler l'électricité. Les trois plus lourdes ensuite : trop de poids, pas assez d'air, meubles mal fixés.",
+  "verifier": [
+   {
+    "quoi": "Les papiers",
+    "comment": "Avez-vous lu la liste des pièces demandées avant d'acheter ?",
+    "si": "Non : une fenêtre ou un siège sans marquage peut faire refuser le dossier."
+   },
+   {
+    "quoi": "L'eau",
+    "comment": "Arrosez chaque ouverture au jet dix minutes, quelqu'un dedans.",
+    "si": "Une goutte : reprenez avant de poser l'isolant."
+   },
+   {
+    "quoi": "L'air",
+    "comment": "Aération haute et basse prévues sur le plan ?",
+    "si": "Sinon : buée, moisi, et danger avec une flamme."
+   },
+   {
+    "quoi": "Le freinage d'urgence",
+    "comment": "Imaginez chaque objet lancé vers l'avant.",
+    "si": "Rien ne doit être posé sans fixation."
+   }
+  ],
+  "etapes": [
+   "Homologation : la liste avant le premier achat.",
+   "Rouille traitée avant l'isolant, jamais après.",
+   "Un fusible par circuit, un autre tout près de la batterie.",
+   "Pas de vis dans un renfort, un montant ou un longeron sans avis du constructeur.",
+   "Accès gardé à chaque raccord, chaque fusible, chaque pompe.",
+   "Poids noté à chaque étape.",
+   "Un essai de deux semaines avant les finitions."
+  ],
+  "solutions": [
+   {
+    "nom": "Faire relire son plan par un aménageur ou l'organisme de contrôle",
+    "pour": "Avant de découper",
+    "plus": "Évite de recommencer",
+    "moins": "À payer parfois",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Sous-traiter gaz, 230 V et découpes",
+    "pour": "Peu d'expérience",
+    "plus": "Sécurité, attestations",
+    "moins": "Prix",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Un meuble mal fixé ou une plaque de gaz mal ventilée tue. Pas d'essai « juste pour un week-end » sans détecteur de monoxyde et sans extincteur.",
+  "astuce": "Commencez modeste : un projet simple et fini sert plus qu'un grand projet abandonné.",
+  "voir": [
+   "fourgon-etapes",
+   "fourgon-dossier",
+   "fourgon-ouvertures",
+   "fourgon-electricite",
+   "aeration-obligatoire"
+  ],
+  "sources": [
+   {
+    "url": "https://www.neozone.org/lifestyle/vanlife-les-3-erreurs-que-tout-le-monde-fait-quand-on-veut-amenager-son-van-soi-meme/",
+    "titre": "NeozOne — Les 3 erreurs de l'aménagement maison",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/homologation-vasp-van-amenage/",
+    "titre": "SysKB — Homologation VASP : la liste de 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/img/cms/CHECKLIST%20-%20normes%20AFNOR%20VASP%20H2R%20Equipements.pdf",
+    "titre": "H2R Équipements — Liste de contrôle des normes pour fourgon aménagé",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/isoler-fourgon-vapeur-epaisseur/",
+    "titre": "SysKB — Isoler un fourgon : vapeur d'eau, condensation, épaisseurs",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "fourgon-isolation",
+  "theme": "amenagement",
+  "type": "projet",
+  "titre": "Comment bien isoler mon fourgon ?",
+  "mots": [
+   "isoler un fourgon",
+   "isolation van",
+   "quel isolant",
+   "armaflex",
+   "liège",
+   "laine de verre van",
+   "polystyrène",
+   "épaisseur isolant",
+   "isoler le plafond",
+   "isoler le plancher",
+   "passages de roue",
+   "pont thermique",
+   "isolation tôle"
+  ],
+  "reponse": "Deux à quatre centimètres de mousse souple à cellules fermées, collée directement sur la tôle, sans vide derrière : c'est le choix le plus sûr. Au sol, une plaque rigide. Et surtout, une aération, car aucun isolant n'enlève la vapeur.",
+  "verifier": [
+   {
+    "quoi": "La tôle",
+    "comment": "Sèche, dégraissée, sans rouille ?",
+    "si": "Traitez d'abord : tout ce que vous couvrez disparaît pour des années."
+   },
+   {
+    "quoi": "La place",
+    "comment": "Mesurez entre les renforts et la hauteur qui reste.",
+    "si": "Peu de hauteur : 2 cm au plafond valent mieux que rien."
+   },
+   {
+    "quoi": "Les ponts",
+    "comment": "Montants, renforts, portes, passages de roues.",
+    "si": "Ce sont eux qui ruissellent : couvrez-les d'une fine couche."
+   },
+   {
+    "quoi": "Les vitres",
+    "comment": "Elles laissent partir beaucoup de chaleur la nuit.",
+    "si": "Prévoyez des volets isolants dès le budget."
+   }
+  ],
+  "etapes": [
+   "Coupez l'isolant un rien plus grand, collez-le en pressant du centre vers les bords.",
+   "Remplissez le creux des renforts sans boucher les trous d'écoulement du bas.",
+   "Ne vissez pas à travers l'isolant de part en part : chaque vis devient froide.",
+   "Au sol : plaque rigide, puis plancher.",
+   "Laissez dégagés serrures, mécanismes de porte et câbles d'origine."
+  ],
+  "solutions": [
+   {
+    "nom": "Mousse souple à cellules fermées",
+    "pour": "Parois, plafond, formes compliquées",
+    "plus": "N'absorbe pas l'eau, se colle",
+    "moins": "Prix au mètre",
+    "budget": "600 à 1 800 € pour un fourgon entier",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Panneau rigide à cellules fermées",
+    "pour": "Plancher, grandes surfaces planes",
+    "plus": "Léger, porte la charge",
+    "moins": "Ne suit pas les courbes",
+    "budget": "moins cher au mètre",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Liège",
+    "pour": "Ponts, finition agréable",
+    "plus": "Naturel",
+    "moins": "Lourd : trois fois le poids de la plaque rigide",
+    "budget": "selon l'épaisseur",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Laine de bois",
+    "pour": "Parois, avec membrane parfaite",
+    "plus": "Naturel",
+    "moins": "Craint l'humidité, pose délicate",
+    "budget": "selon l'épaisseur",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Isolation par un professionnel",
+    "pour": "Peu de temps",
+    "plus": "Homogène",
+    "moins": "Prix",
+    "budget": "2 000 à 4 500 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Épaisseur pour la même isolation : mousse 33 mm, plaque rigide 36 mm, laine de bois 38 mm, liège 40 mm",
+   "À 20 °C et 60 % d'humidité, toute surface à moins de 12 °C ruisselle"
+  ],
+  "attention": "Laine de verre et laine de roche : mauvais choix, elles se tassent et gardent l'eau contre la tôle. Colle de contact : grand air et aucun point chaud. Demandez un isolant classé pour sa tenue au feu.",
+  "astuce": "Collez une journée douce et sèche : la température minimale est écrite sur la colle.",
+  "voir": [
+   "fourgon-condensation",
+   "rideaux-isolants",
+   "fourgon-hiver",
+   "rouille-fourgon"
+  ],
+  "sources": [
+   {
+    "url": "https://syskb.com/isoler-fourgon-vapeur-epaisseur/",
+    "titre": "SysKB — Isoler un fourgon : vapeur d'eau, condensation, épaisseurs",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/content/48-armaflex-ou-liege-lequel-choisir-quelle-epaisseur-d-armaflex",
+    "titre": "H2R Équipements — Mousse ou liège, quelle épaisseur",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.l-itineraire.com/camping-car/amenagement-van-guide",
+    "titre": "L'Itinéraire — Aménager un van : budget et étapes (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/amenager-un-van",
+    "titre": "Wikicampers — Aménager un van : les solutions",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "fourgon-condensation",
+  "theme": "amenagement",
+  "type": "panne",
+  "titre": "Mon fourgon aménagé moisit ou rouille derrière l'isolant",
+  "mots": [
+   "condensation fourgon",
+   "rouille derrière isolant",
+   "moisissure van",
+   "ça goutte le matin",
+   "pare-vapeur",
+   "toit qui goutte",
+   "eau derrière les panneaux",
+   "vapeur d'eau",
+   "van humide",
+   "isolant mouillé"
+  ],
+  "reponse": "Chaque dormeur rejette environ 240 g d'eau par nuit. Si elle atteint la tôle froide derrière l'isolant, elle y reste. Il faut l'évacuer dehors : aérer en haut et en bas, même en hiver.",
+  "verifier": [
+   {
+    "quoi": "Où ça coule ?",
+    "comment": "Démontez un petit panneau, touchez la tôle et l'isolant.",
+    "si": "Mousse collée et sèche : l'eau vient d'ailleurs. Vide derrière ou laine mouillée : pose à revoir."
+   },
+   {
+    "quoi": "Pluie ou vapeur ?",
+    "comment": "Notez le temps qu'il a fait.",
+    "si": "Mouillé seulement après la pluie : cherchez une ouverture qui fuit."
+   },
+   {
+    "quoi": "L'air",
+    "comment": "Laissez le lanterneau entrouvert deux nuits de suite.",
+    "si": "Nette amélioration : c'était l'aération."
+   }
+  ],
+  "etapes": [
+   "Aérez en grand cinq minutes, matin et soir.",
+   "Séchez : chauffage et fenêtre entrouverte.",
+   "Retirez l'isolant détrempé, traitez la rouille.",
+   "Reposez une mousse à cellules fermées, collée partout."
+  ],
+  "solutions": [
+   {
+    "nom": "Aérer et essuyer",
+    "pour": "Tout de suite",
+    "plus": "Gratuit",
+    "moins": "À faire chaque jour",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Ventilateur ou extracteur de toit",
+    "pour": "Hiver, deux personnes ou plus",
+    "plus": "Évacue l'eau en continu",
+    "moins": "Un trou dans le toit",
+    "budget": "150 à 600 € d'après un guide",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Refaire la zone touchée",
+    "pour": "Rouille, moisi",
+    "plus": "Règle la cause",
+    "moins": "Démontage",
+    "budget": "selon la surface",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Chauffage à évacuation extérieure",
+    "pour": "Voyages d'hiver",
+    "plus": "Air sec",
+    "moins": "Prix, pose",
+    "budget": "200 à 4 000 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Un adulte endormi : environ 30 g de vapeur par heure"
+  ],
+  "attention": "Un réchaud ou un chauffage à flamme sans évacuation ajoute de l'eau et du monoxyde de carbone : jamais pour se chauffer.",
+  "astuce": "",
+  "voir": [
+   "fourgon-isolation",
+   "p_buee",
+   "rouille-fourgon",
+   "aeration-obligatoire"
+  ],
+  "sources": [
+   {
+    "url": "https://syskb.com/isoler-fourgon-vapeur-epaisseur/",
+    "titre": "SysKB — Isoler un fourgon : vapeur d'eau, condensation, épaisseurs",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.l-itineraire.com/camping-car/amenagement-van-guide",
+    "titre": "L'Itinéraire — Aménager un van : budget et étapes (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://vansite.eu/fr/blog/camper-ausbau-rost-richtig-entfernen",
+    "titre": "VanSite — Enlever et traiter la rouille d'un fourgon",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "fourgon-meubles",
+  "theme": "amenagement",
+  "type": "projet",
+  "titre": "Fabriquer des meubles légers et solides pour mon fourgon",
+  "mots": [
+   "meubles van",
+   "contreplaqué peuplier",
+   "bois léger",
+   "fixer les meubles",
+   "meuble fourgon",
+   "profilé aluminium",
+   "panneau léger",
+   "charnières",
+   "coins arrondis",
+   "fixer le lit",
+   "équerres",
+   "écrou à sertir"
+  ],
+  "reponse": "Du contreplaqué de peuplier, vissé et collé, fixé à la structure du fourgon et jamais seulement à l'habillage. Tous les angles arrondis, une fermeture à verrou sur chaque porte.",
+  "verifier": [
+   {
+    "quoi": "Le poids",
+    "comment": "Pesez un panneau avant d'acheter le reste.",
+    "si": "Un panneau de 2,44 × 1,22 m en 15 mm pèse environ 24,5 kg : passez en 10 mm dès que possible."
+   },
+   {
+    "quoi": "La fixation",
+    "comment": "Poussez le meuble de toutes vos forces dans les quatre sens.",
+    "si": "Il bouge : ajoutez des points, en bas ET en haut."
+   },
+   {
+    "quoi": "La roue de secours et les trappes",
+    "comment": "Tout reste-t-il accessible ?",
+    "si": "Sinon, prévoyez une découpe."
+   }
+  ],
+  "etapes": [
+   "Fabriquez un gabarit en carton : les parois ne sont jamais droites.",
+   "Montants de 15 mm, portes et fonds plus fins.",
+   "Équerres métalliques et colle, vis adaptées à l'épaisseur.",
+   "Fixez dans les renforts, avec écrous prévus pour la tôle.",
+   "Arrondissez toutes les arêtes.",
+   "Vernis ou huile, y compris sur les tranches."
+  ],
+  "solutions": [
+   {
+    "nom": "Contreplaqué de peuplier",
+    "pour": "La plupart des meubles",
+    "plus": "Léger, facile",
+    "moins": "Craint l'eau sans finition",
+    "budget": "selon l'épaisseur",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Profilés aluminium et panneaux fins",
+    "pour": "Lit, rangement démontable",
+    "plus": "Solide, réglable",
+    "moins": "Plus cher",
+    "budget": "à comparer",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Modules prêts à poser",
+    "pour": "Pas d'atelier",
+    "plus": "Rapide",
+    "moins": "Moins sur mesure",
+    "budget": "selon le module",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Menuisier ou aménageur",
+    "pour": "Belle finition",
+    "plus": "Durable",
+    "moins": "Prix",
+    "budget": "4 000 à 12 000 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Jusqu'à 30 % de poids gagné avec un contreplaqué léger",
+   "Arêtes : rayon de 3,2 mm au moins, pour l'homologation",
+   "Lit : 1,80 m × 0,55 m au minimum par personne, pour l'homologation"
+  ],
+  "attention": "Percez avec une butée : derrière la tôle passent câbles, tuyaux de frein et réservoir. Meubles interdits dans la zone des airbags et devant l'issue de secours.",
+  "astuce": "",
+  "voir": [
+   "fourgon-poids",
+   "meuble-vis-arrachee",
+   "silence-en-roulant",
+   "fourgon-dossier"
+  ],
+  "sources": [
+   {
+    "url": "https://articonnex.com/cdn/shop/files/Fiche_Technique_Contreplaque_Peuplier_Brut_15mm_-_6020.pdf",
+    "titre": "Fiche technique — Contreplaqué peuplier 15 mm (poids)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://blog.piecesetpneus.com/?p=172652",
+    "titre": "Pièces et Pneus — Fourgon aménagé : réduire le poids",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/img/cms/CHECKLIST%20-%20normes%20AFNOR%20VASP%20H2R%20Equipements.pdf",
+    "titre": "H2R Équipements — Liste de contrôle des normes pour fourgon aménagé",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.l-itineraire.com/camping-car/amenagement-van-guide",
+    "titre": "L'Itinéraire — Aménager un van : budget et étapes (2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "fourgon-ouvertures",
+  "theme": "amenagement",
+  "type": "projet",
+  "titre": "Poser une fenêtre ou un lanterneau dans mon fourgon",
+  "mots": [
+   "poser une fenêtre",
+   "poser un lanterneau",
+   "découper la tôle",
+   "peur de percer",
+   "percer le toit du fourgon",
+   "baie van",
+   "hublot",
+   "couper la carrosserie",
+   "installer une baie",
+   "étanchéité fenêtre"
+  ],
+  "reponse": "C'est faisable, mais on ne recommence pas un trou. Demandez d'abord par écrit au constructeur si la découpe est permise, puis choisissez une fenêtre portant son marquage d'homologation.",
+  "verifier": [
+   {
+    "quoi": "L'autorisation",
+    "comment": "Écrivez au constructeur du fourgon avec un croquis coté.",
+    "si": "Pas d'accord écrit : le dossier d'homologation peut être refusé."
+   },
+   {
+    "quoi": "Le marquage",
+    "comment": "Cherchez la lettre E dans un cercle gravée sur la vitre.",
+    "si": "Absente : n'achetez pas, seuls les très petits vitrages (moins de 200 cm²) sont dispensés."
+   },
+   {
+    "quoi": "Derrière",
+    "comment": "Regardez câbles, renforts, rail de porte, placards à venir.",
+    "si": "Un renfort sur le tracé : déplacez l'ouverture, on ne le coupe pas."
+   },
+   {
+    "quoi": "L'épaisseur",
+    "comment": "Tôle + isolant + habillage.",
+    "si": "Prenez un modèle prévu pour cette épaisseur, ou un cadre de compensation."
+   }
+  ],
+  "etapes": [
+   "Gabarit en carton, posé dedans puis dehors ; mesurez trois fois.",
+   "Protégez la peinture autour.",
+   "Un trou dans chaque angle, puis scie sauteuse, lame métal ; jamais de meuleuse, elle brûle la protection.",
+   "Ramassez tous les copeaux : ils rouillent.",
+   "Antirouille sur la tranche seulement.",
+   "Dégraissez, primaire si demandé, joint adapté, serrage progressif.",
+   "Jet d'eau dix minutes avant d'isoler autour."
+  ],
+  "solutions": [
+   {
+    "nom": "Le faire soi-même, à deux",
+    "pour": "Bricoleur équipé, fourgon hors garantie",
+    "plus": "Économie",
+    "moins": "Une erreur coûte cher",
+    "budget": "fenêtre ou lanterneau 40 × 40 : 70 à 170 €, joints en plus",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Découpe et pose en atelier",
+    "pour": "Véhicule récent, première fois",
+    "plus": "Garantie d'étanchéité",
+    "moins": "Prix",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Temps de séchage : celui écrit sur la cartouche, avant toute route"
+  ],
+  "attention": "Lunettes et gants. Batterie débranchée, garnitures démontées : une lame dans un faisceau peut mettre le feu.",
+  "astuce": "Placez le lanterneau avec une aération permanente : il servira aussi d'aération haute obligatoire.",
+  "voir": [
+   "fourgon-dossier",
+   "mastic-lequel",
+   "percer-toit",
+   "lanterneau-refuit"
+  ],
+  "sources": [
+   {
+    "url": "https://www.h2r-equipements.com/content/24-installer-remplacer-un-lanterneau-de-camping-car",
+    "titre": "H2R Équipements — Installer ou remplacer un lanterneau",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/homologation-vasp-van-amenage/",
+    "titre": "SysKB — Homologation VASP : la liste de 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.dometic.com/externalassets/dometic-midi-heki-s_54808.pdf",
+    "titre": "Notice de fabricant — Lanterneau : montage et consignes de sécurité",
+    "langue": "fr"
+   },
+   {
+    "url": "https://fra.sika.com/dam/dms/fr01/j/fr-depliant-ind-camping-caristes.pdf",
+    "titre": "Sika — Quel mastic pour quel usage en camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "fourgon-electricite",
+  "theme": "amenagement",
+  "type": "projet",
+  "titre": "L'électricité de mon fourgon : quel schéma, quelle batterie, quels câbles ?",
+  "mots": [
+   "schéma électrique van",
+   "batterie auxiliaire",
+   "tableau 12v",
+   "section de câble",
+   "booster",
+   "coupleur séparateur",
+   "fusible",
+   "plan électrique fourgon",
+   "panneau solaire van",
+   "combien d'ampères",
+   "brancher une deuxième batterie",
+   "installation 12 v"
+  ],
+  "reponse": "Une chaîne simple : batterie, gros fusible tout près, tableau, puis un petit fusible par appareil. Pour recharger : le moteur par un booster, le soleil par un régulateur, la prise par un chargeur.",
+  "verifier": [
+   {
+    "quoi": "Vos besoins",
+    "comment": "Pour chaque appareil : watts × heures par jour. Additionnez.",
+    "si": "Frigo, lumières et téléphones à deux : souvent un pack de 100 Ah en lithium pour un week-end."
+   },
+   {
+    "quoi": "Le type de batterie",
+    "comment": "Lithium ou plomb ?",
+    "si": "Lithium : booster obligatoire, chargeur et régulateur compatibles. Plomb : prévoyez le double de capacité."
+   },
+   {
+    "quoi": "Les câbles",
+    "comment": "Ampères et longueur aller-retour.",
+    "si": "Trop fin : il chauffe et l'appareil faiblit. Prenez la taille indiquée dans la notice, ou au-dessus."
+   },
+   {
+    "quoi": "Le 230 V",
+    "comment": "Voulez-vous une prise de camping ?",
+    "si": "Travail d'électricien : protection différentielle, terre, séparation d'avec le 12 V."
+   }
+  ],
+  "etapes": [
+   "Dessinez : ce qui charge à gauche, la batterie au milieu, ce qui consomme à droite.",
+   "Batterie sanglée, bornes couvertes, accessible.",
+   "Fusible principal au plus près du « plus ».",
+   "Un fusible par circuit, à la taille du câble, pas de l'appareil.",
+   "Câble souple, sous gaine, passe-fil dans chaque trou de tôle.",
+   "Étiquettes aux deux bouts, photo du tableau.",
+   "Mesurez chaque départ au multimètre avant de brancher les appareils."
+  ],
+  "solutions": [
+   {
+    "nom": "Station d'énergie portable",
+    "pour": "Week-ends, aménagement démontable",
+    "plus": "Rien à câbler",
+    "moins": "Capacité limitée, se recharge moins bien en roulant",
+    "budget": "selon la capacité",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Kit 12 V complet du commerce",
+    "pour": "Bricoleur soigneux",
+    "plus": "Éléments compatibles",
+    "moins": "Pose à faire vérifier",
+    "budget": "900 à 3 500 € l'ensemble",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Pose par un professionnel",
+    "pour": "Lithium, 230 V, chauffage",
+    "plus": "Sécurité, attestation",
+    "moins": "Prix",
+    "budget": "2 500 à 7 000 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Week-end : 100 Ah lithium et 100 à 135 W de solaire",
+   "Trois jours : 150 Ah et 200 W",
+   "Quatre jours et plus : 200 Ah et 300 à 400 W",
+   "Télétravail : 50 à 100 Ah de plus",
+   "Booster de 30 A : 100 Ah rechargés en 3 à 4 heures de route"
+  ],
+  "attention": "Un fusible trop fort ou un câble trop fin peut mettre le feu. Le booster et tout le 230 V se posent en atelier.",
+  "astuce": "Les appareils qui marchent en roulant (frigo, régulateur) doivent porter un marquage : photographiez-le, le dossier le demande.",
+  "voir": [
+   "bilan-consommation",
+   "lithium-alternateur",
+   "choisir-batterie",
+   "fourgon-dossier",
+   "bases-electricite"
+  ],
+  "sources": [
+   {
+    "url": "https://www.ecoflow.com/fr/blog/kit-electrique-pour-fourgon-amenage",
+    "titre": "EcoFlow — Kit électrique pour fourgon aménagé",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.victronenergy.com/media/pg/The_Wiring_Unlimited_book/fr/dc-wiring.html",
+    "titre": "Fabricant — Guide du câblage 12 V : câbles et fusibles",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/img/cms/CHECKLIST%20-%20normes%20AFNOR%20VASP%20H2R%20Equipements.pdf",
+    "titre": "H2R Équipements — Liste de contrôle des normes pour fourgon aménagé",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.l-itineraire.com/camping-car/amenagement-van-guide",
+    "titre": "L'Itinéraire — Aménager un van : budget et étapes (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/homologation-vasp-van-amenage/",
+    "titre": "SysKB — Homologation VASP : la liste de 2026",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "fourgon-gaz",
+  "theme": "amenagement",
+  "type": "projet",
+  "titre": "Installer le gaz dans un fourgon aménagé : que dit la règle ?",
+  "mots": [
+   "gaz dans un van",
+   "coffre à gaz",
+   "plaque gaz fourgon",
+   "bouteille de gaz van",
+   "installer réchaud",
+   "qualigaz",
+   "norme gaz van",
+   "ventilation gaz",
+   "réchaud camping dans le van"
+  ],
+  "reponse": "Le gaz fixe se fait installer et contrôler. Il faut un coffre fermé côté habitacle et ouvert vers l'extérieur en bas, une bouteille fixée, une plaque avec sécurité, deux aérations et un certificat.",
+  "verifier": [
+   {
+    "quoi": "En avez-vous besoin ?",
+    "comment": "Cuisine seulement, ou chauffage et eau chaude aussi ?",
+    "si": "Cuisine deux week-ends par mois : une solution portable, utilisée dehors, suffit."
+   },
+   {
+    "quoi": "La place du coffre",
+    "comment": "Peut-il s'ouvrir ou se vider vers l'extérieur ?",
+    "si": "Sinon : autre énergie."
+   },
+   {
+    "quoi": "Le tuyau",
+    "comment": "Longueur, date imprimée, passage visible ?",
+    "si": "Le remplacement et le raccordement se font par un professionnel."
+   }
+  ],
+  "etapes": [
+   "Montrez le plan à l'organisme de contrôle avant les travaux.",
+   "Faites poser coffre, tuyaux et appareils par un professionnel.",
+   "Demandez l'attestation et gardez les notices.",
+   "Posez détecteurs de gaz (en bas) et de monoxyde (à hauteur indiquée)."
+  ],
+  "solutions": [
+   {
+    "nom": "Réchaud portable utilisé dehors, sous auvent ouvert",
+    "pour": "Petits budgets",
+    "plus": "Aucun travail",
+    "moins": "Dépend de la météo",
+    "budget": "à voir en magasin",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Plaque électrique avec grosse batterie",
+    "pour": "Pas de gaz du tout",
+    "plus": "Pas de certificat gaz",
+    "moins": "Forte consommation, lithium",
+    "budget": "inclus dans le budget électrique",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Installation gaz fixe",
+    "pour": "Voyages longs",
+    "plus": "Autonomie de cuisson et de chauffage",
+    "moins": "Certificat, contrôles",
+    "budget": "certificat : 300 à 360 €, pose en plus",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Coffre : ouverture basse de 100 cm² au moins vers l'extérieur",
+   "Bouteille tenue en deux points",
+   "Pression : 30 mbar",
+   "Tuyau rigide fixé tous les 50 cm"
+  ],
+  "attention": "On ne raccorde pas le gaz soi-même. Jamais de réchaud ou de barbecue pour se chauffer, jamais de cuisson portes et aérations fermées : le monoxyde de carbone tue pendant le sommeil.",
+  "astuce": "",
+  "voir": [
+   "aeration-obligatoire",
+   "ct-gaz-cellule",
+   "attestation-gaz",
+   "gaz-butane-ou-propane"
+  ],
+  "sources": [
+   {
+    "url": "https://www.h2r-equipements.com/img/cms/CHECKLIST%20-%20normes%20AFNOR%20VASP%20H2R%20Equipements.pdf",
+    "titre": "H2R Équipements — Liste de contrôle des normes pour fourgon aménagé",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/homologation-vasp-van-amenage/",
+    "titre": "SysKB — Homologation VASP : la liste de 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/homologuer-un-vehicule-amenage/",
+    "titre": "Wikicampers — Homologuer un véhicule aménagé",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "fourgon-eau",
+  "theme": "amenagement",
+  "type": "projet",
+  "titre": "L'eau dans mon fourgon : réservoir, pompe, évier",
+  "mots": [
+   "eau dans un van",
+   "réservoir fourgon",
+   "pompe 12v",
+   "jerrican évier",
+   "circuit d'eau van",
+   "évier fourgon",
+   "douche van",
+   "eaux grises van",
+   "installer un réservoir",
+   "pompe immergée"
+  ],
+  "reponse": "Le plus simple marche très bien : un jerrican alimentaire, une pompe immergée, un évier, un bidon d'eaux usées. Passez au réservoir fixe si vous partez plus de deux ou trois jours.",
+  "verifier": [
+   {
+    "quoi": "Combien de litres",
+    "comment": "8 à 12 L par personne et par jour sans douche, 20 à 25 L avec.",
+    "si": "Un couple, trois jours sans douche : environ 80 L avec la marge."
+   },
+   {
+    "quoi": "Combien de robinets",
+    "comment": "Un seul, ou évier + douche ?",
+    "si": "Un seul : pompe immergée. Plusieurs : pompe à pression."
+   },
+   {
+    "quoi": "L'hiver",
+    "comment": "Le réservoir sera-t-il dans la partie chauffée ?",
+    "si": "Dessous, à l'air : il gèlera."
+   }
+  ],
+  "etapes": [
+   "Réservoir alimentaire opaque, le plus bas possible, entre les deux essieux.",
+   "Sanglez-le pour un freinage d'urgence, plein.",
+   "Bouchon de nettoyage assez large pour la main.",
+   "Filtre avant la pompe, fusible, plots anti-bruit.",
+   "Vidange au point le plus bas.",
+   "Test d'une heure sous pression avant de fermer les meubles."
+  ],
+  "solutions": [
+   {
+    "nom": "Jerrican et pompe immergée",
+    "pour": "Week-ends",
+    "plus": "Moins de 100 €, se démonte l'hiver",
+    "moins": "À porter",
+    "budget": "pompe 15 à 60 €, jerrican environ 17 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Réservoir fixe et pompe à pression",
+    "pour": "Voyages",
+    "plus": "Confort de la maison",
+    "moins": "Poids, gel, place",
+    "budget": "250 à 1 500 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Circuit complet posé",
+    "pour": "Douche, eau chaude",
+    "plus": "Garanti",
+    "moins": "Prix",
+    "budget": "1 500 à 4 000 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "1 litre = 1 kg",
+   "Pompe à pression : 7 à 15 L par minute, 1,2 à 2,8 bars, 3 à 6 A"
+  ],
+  "attention": "Réservoir plein mal fixé : 80 kg lancés vers l'avant. Une pompe à pression ne tourne jamais à sec longtemps.",
+  "astuce": "",
+  "voir": [
+   "eau-choisir-pompe",
+   "eau-combien-par-jour",
+   "eau-vase-expansion",
+   "eau-isoler-reservoir",
+   "fourgon-poids"
+  ],
+  "sources": [
+   {
+    "url": "https://syskb.com/eau-van-reservoir-pompe-filtration/",
+    "titre": "SysKB — L'eau dans un van : réservoir, pompe, filtre",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.l-itineraire.com/camping-car/amenagement-van-guide",
+    "titre": "L'Itinéraire — Aménager un van : budget et étapes (2026)",
+    "langue": "fr"
+   },
+   {
     "url": "https://www.camping-car-plus.com/equipement-exterieur/isolation-hivernage/equipement-special-hiver/",
     "titre": "Camping-car Plus — Équipement spécial hiver : prix relevés en décembre 2026",
     "langue": "fr"
    }
   ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "fourgon-poids",
+  "theme": "amenagement",
+  "type": "projet",
+  "titre": "Combien va peser mon aménagement, et comment rester sous 3,5 t ?",
+  "mots": [
+   "poids aménagement van",
+   "3500 kg van",
+   "fourgon trop lourd",
+   "charge utile fourgon",
+   "alléger le fourgon",
+   "peser le van",
+   "répartition des charges",
+   "essieu arrière surchargé"
+  ],
+  "reponse": "Pesez le fourgon vide, notez chaque objet ajouté, et pesez de nouveau à mi-chantier. Le meuble est le poste le plus lourd ; l'eau vient juste derrière.",
+  "verifier": [
+   {
+    "quoi": "La marge",
+    "comment": "PTAC de la carte grise moins poids pesé.",
+    "si": "Retirez encore passagers, bagages, vélos, eau : ce qui reste est votre budget de poids."
+   },
+   {
+    "quoi": "Les essieux",
+    "comment": "Pesez aussi l'avant et l'arrière séparément.",
+    "si": "L'arrière est souvent le premier à dépasser : avancez batteries et eau."
+   },
+   {
+    "quoi": "Gauche et droite",
+    "comment": "Cuisine, frigo et réservoir du même côté ?",
+    "si": "Répartissez, sinon le fourgon penche et tire."
+   }
+  ],
+  "etapes": [
+   "Tenez un tableau : objet, kilos, emplacement.",
+   "Lourd en bas et entre les essieux ; léger en haut.",
+   "Panneaux fins, profilés aluminium, lattes ajourées.",
+   "Pesée finale, pleins faits : elle est demandée pour l'homologation."
+  ],
+  "solutions": [
+   {
+    "nom": "Matériaux légers",
+    "pour": "Avant d'acheter",
+    "plus": "Rien à refaire",
+    "moins": "Un peu plus cher",
+    "budget": "jusqu'à 30 % de poids en moins sur le mobilier",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Moins d'eau au départ",
+    "pour": "Tout de suite",
+    "plus": "Gratuit : 60 L de moins, 60 kg de moins",
+    "moins": "Remplir plus souvent",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Batterie au lithium à la place du plomb",
+    "pour": "Longs voyages",
+    "plus": "Environ 13 kg de moins pour 100 Ah",
+    "moins": "Prix, booster à poser",
+    "budget": "voir la fiche lithium",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Augmentation du PTAC",
+    "pour": "Dernier recours",
+    "plus": "Plus de marge",
+    "moins": "Permis, démarches",
+    "budget": "voir la fiche dédiée",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Exemple lu : Ducato 3,5 t aménagé, pesé 2 880 kg pleins faits, trois places",
+   "Isolant : 10 m² en 3 cm pèsent une dizaine de kilos en plaque rigide, environ trois fois plus en liège"
+  ],
+  "attention": "En surcharge, le freinage s'allonge, les pneus chauffent, et vous êtes en infraction même avec le bon permis.",
+  "astuce": "",
+  "voir": [
+   "poids-accessoires",
+   "peser-camping-car",
+   "augmenter-ptac",
+   "fourgon-meubles"
+  ],
+  "sources": [
+   {
+    "url": "https://syskb.com/homologation-vasp-van-amenage/",
+    "titre": "SysKB — Homologation VASP : la liste de 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://blog.piecesetpneus.com/?p=172652",
+    "titre": "Pièces et Pneus — Fourgon aménagé : réduire le poids",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/isoler-fourgon-vapeur-epaisseur/",
+    "titre": "SysKB — Isoler un fourgon : vapeur d'eau, condensation, épaisseurs",
+    "langue": "fr"
+   },
+   {
+    "url": "https://ahorn-camp.de/wp-content/uploads/2024/04/Preisliste_Zubehoer_2024_Womo_V5.pdf",
+    "titre": "Constructeur — Tarif 2024 des accessoires, avec leur poids",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "fourgon-dossier",
+  "theme": "amenagement",
+  "type": "admin",
+  "titre": "Homologuer mon fourgon aménagé : préparer le dossier sans se faire refuser",
+  "mots": [
+   "dossier vasp",
+   "homologation van 2026",
+   "octave2",
+   "rti",
+   "dreal dossier",
+   "16 pièces",
+   "vasp caravane",
+   "passer en vasp",
+   "pesée homologation",
+   "dossier refusé",
+   "plaque barré rouge",
+   "visite dreal"
+  ],
+  "reponse": "Seize pièces depuis mars 2026, dont un plan coté, une pesée et un certificat gaz et aération. Commencez à les réunir avant les travaux : plusieurs sont impossibles à obtenir après.",
+  "verifier": [
+   {
+    "quoi": "Êtes-vous concerné ?",
+    "comment": "Sièges et table, lit, cuisine, rangements : les quatre sont là et fixés ?",
+    "si": "Oui : homologation. Une simple couchette : le véhicule reste un fourgon."
+   },
+   {
+    "quoi": "Sièges ajoutés ?",
+    "comment": "Une place de plus que sur la carte grise.",
+    "si": "Rapports d'essais obligatoires : achetez un ensemble homologué, posé et attesté."
+   },
+   {
+    "quoi": "Tôle découpée ?",
+    "comment": "Toit ou côté coupé.",
+    "si": "Accord écrit du constructeur indispensable."
+   },
+   {
+    "quoi": "Appareils qui marchent en roulant",
+    "comment": "Frigo, régulateur, chauffage.",
+    "si": "Photo du marquage, ou certificat du fabricant."
+   }
+  ],
+  "etapes": [
+   "Demandez l'avis écrit de la DREAL avec votre plan.",
+   "Gardez toutes les notices et certificats.",
+   "Signez l'attestation de travaux, photos à l'appui.",
+   "Pesez : véhicule vide, sans personne, pleins de carburant, d'eau et de gaz faits ; total, puis chaque essieu.",
+   "Remplissez le tableur officiel de répartition des charges.",
+   "Déposez en ligne (Octave2) ou selon les règles de votre région, une pièce par fichier.",
+   "Présentez le véhicule propre, avec les originaux.",
+   "Demandez la nouvelle carte grise dans le mois."
+  ],
+  "solutions": [
+   {
+    "nom": "Dossier fait soi-même",
+    "pour": "Patience, scanner",
+    "plus": "Le moins cher",
+    "moins": "Allers-retours possibles",
+    "budget": "450 à 800 € au total selon les sources",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Aménageur qui homologue",
+    "pour": "Travaux confiés à un professionnel",
+    "plus": "Compris dans la prestation",
+    "moins": "Prix",
+    "budget": "compris dans le devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Redevance : 86,90 €",
+   "Certificat gaz et aération : 300 à 360 € (exemples)",
+   "Notice du constructeur : 175 € (exemple)",
+   "Carte grise : à partir de 13,76 € selon la région",
+   "Délais observés : 6 à 93 jours"
+  ],
+  "attention": "Sans homologation, un aménagement fixe complet expose à une amende de 135 € (750 € au plus), à un refus au contrôle technique et à une contestation de l'assurance.",
+  "astuce": "Une déchetterie ou une coopérative agricole peut peser le véhicule : exigez un bulletin daté, tamponné et signé.",
+  "voir": [
+   "homologuer-fourgon",
+   "attestation-gaz",
+   "ct-fourgon-refuse",
+   "fourgon-poids",
+   "fourgon-assurance-travaux"
+  ],
+  "sources": [
+   {
+    "url": "https://syskb.com/homologation-vasp-van-amenage/",
+    "titre": "SysKB — Homologation VASP : la liste de 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.ecologie.gouv.fr/politiques-publiques/deroulement-dune-reception-unitaire-vehicule",
+    "titre": "Ministère de la Transition écologique — Déroulement d'une réception unitaire",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.pays-de-la-loire.developpement-durable.gouv.fr/IMG/pdf/fiche_constitutive_dossier_van_amenage.pdf",
+    "titre": "DREAL Pays de la Loire — Pièces du dossier van aménagé",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/homologuer-un-vehicule-amenage/",
+    "titre": "Wikicampers — Homologuer un véhicule aménagé",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.matmut.fr/assurance/auto/conseils/van-fourgon-amenagement-legislation",
+    "titre": "Matmut — Van et fourgon aménagés : la loi",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "fourgon-assurance-travaux",
+  "theme": "amenagement",
+  "type": "admin",
+  "titre": "Mon fourgon est en travaux : comment l'assurer ?",
+  "mots": [
+   "assurer van en travaux",
+   "assurance fourgon aménagé",
+   "prévenir l'assurance",
+   "utilitaire en camping-car assurance",
+   "van non homologué assurance",
+   "valeur aménagement",
+   "assurance pendant l'aménagement"
+  ],
+  "reponse": "Prévenez l'assureur avant le premier trou, par écrit. Pendant les travaux il reste assuré comme fourgon ; l'aménagement n'est couvert que si vous l'avez déclaré avec sa valeur.",
+  "verifier": [
+   {
+    "quoi": "Le contrat actuel",
+    "comment": "Usage déclaré : privé, professionnel, transport ?",
+    "si": "Un usage faux peut faire refuser un sinistre."
+   },
+   {
+    "quoi": "Le vol et l'incendie",
+    "comment": "Le matériel dans le fourgon est-il couvert ?",
+    "si": "Souvent non pendant le chantier : demandez une réponse écrite."
+   },
+   {
+    "quoi": "Après l'homologation",
+    "comment": "La carte grise dit « VASP caravane ».",
+    "si": "Changez pour un vrai contrat camping-car, avec factures et photos."
+   }
+  ],
+  "etapes": [
+   "Courriel : travaux prévus, durée, valeur estimée.",
+   "Gardez factures et photos dans le téléphone et ailleurs.",
+   "À la fin : nouvelle carte grise, nouvelle valeur, nouveau contrat."
+  ],
+  "solutions": [
+   {
+    "nom": "Avenant au contrat du fourgon",
+    "pour": "Pendant le chantier",
+    "plus": "Rapide",
+    "moins": "Couverture limitée",
+    "budget": "selon l'assureur",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Contrat camping-car",
+    "pour": "Après la carte grise",
+    "plus": "Assistance, contenu, équipements",
+    "moins": "Exige l'homologation",
+    "budget": "selon l'assureur",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Un incendie part souvent d'une installation provisoire : débranchez la batterie chaque soir de chantier.",
+  "astuce": "Demandez une assistance qui remorque un véhicule de votre hauteur et de votre poids.",
+  "voir": [
+   "assurance-choisir",
+   "assurance-contenu",
+   "fourgon-dossier"
+  ],
+  "sources": [
+   {
+    "url": "https://www.nkc.nl/veelgestelde-vragen-camperverzekering",
+    "titre": "NKC — Assurer un fourgon en cours d'aménagement (Pays-Bas)",
+    "langue": "nl"
+   },
+   {
+    "url": "https://www.matmut.fr/assurance/auto/conseils/van-fourgon-amenagement-legislation",
+    "titre": "Matmut — Van et fourgon aménagés : la loi",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/homologation-vasp-van-amenage/",
+    "titre": "SysKB — Homologation VASP : la liste de 2026",
+    "langue": "fr"
+   }
+  ],
   "confiance": "moyenne"
+ },
+ {
+  "id": "kit-amovible-choisir",
+  "theme": "amenagement",
+  "type": "projet",
+  "titre": "Kit démontable ou vrai aménagement : que choisir ?",
+  "mots": [
+   "kit amovible",
+   "kit van",
+   "box camping",
+   "module amovible",
+   "dormir dans sa voiture",
+   "aménager un ludospace",
+   "berlingo camping",
+   "kangoo camping",
+   "van polyvalent",
+   "malle camping",
+   "kit lit cuisine",
+   "aménagement réversible"
+  ],
+  "reponse": "Un kit suffit pour les week-ends et les beaux jours, dans un véhicule qui sert aussi la semaine. Pour l'hiver, la douche ou plusieurs mois, il faut un vrai aménagement isolé.",
+  "verifier": [
+   {
+    "quoi": "Vos sorties",
+    "comment": "Combien de nuits par an ?",
+    "si": "Moins de vingt : le kit, ou la location."
+   },
+   {
+    "quoi": "Le véhicule",
+    "comment": "Largeur et longueur, sièges rabattus.",
+    "si": "Allongez-vous dedans avant d'acheter."
+   },
+   {
+    "quoi": "Le retrait",
+    "comment": "Se démonte-t-il vite, sans outil compliqué ?",
+    "si": "Il doit rester un chargement : démontable en deux heures au plus, selon un assureur."
+   },
+   {
+    "quoi": "L'attache",
+    "comment": "Points d'ancrage d'origine utilisés ?",
+    "si": "Un caisson de 80 kg non attaché est un projectile."
+   }
+  ],
+  "etapes": [
+   "Essayez en location ou chez un propriétaire.",
+   "Pesez kit + passagers + bagages.",
+   "Prévoyez de l'air la nuit : fenêtre entrouverte avec moustiquaire ou déflecteur.",
+   "Ajoutez rideaux isolants et petite station d'énergie."
+  ],
+  "solutions": [
+   {
+    "nom": "Lit pliant ou malle simple",
+    "pour": "Voiture, ludospace",
+    "plus": "Se range dans un garage",
+    "moins": "Peu de rangement",
+    "budget": "850 à 2 000 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Kit complet lit, cuisine, tiroirs",
+    "pour": "Petit utilitaire, van",
+    "plus": "Prêt en une demi-heure",
+    "moins": "Pas de chauffage",
+    "budget": "2 000 à 4 600 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Kit sur mesure",
+    "pour": "Usage régulier",
+    "plus": "Adapté à vous",
+    "moins": "Prix",
+    "budget": "jusqu'à 7 000 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Aménagement fixe homologué",
+    "pour": "Longs voyages, hiver",
+    "plus": "Confort, assurance camping-car",
+    "moins": "Démarches",
+    "budget": "voir le coût d'un aménagement",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Prix vus fin 2026 : à partir de 848 €, 999 €, 1 285 € selon les fabricants"
+  ],
+  "attention": "Ne cuisinez pas portes fermées et ne voyagez jamais allongé sur le kit : seules les places avec ceinture comptent.",
+  "astuce": "Une largeur standard se revend et se remonte dans un autre véhicule.",
+  "voir": [
+   "amenagement-amovible",
+   "fourgon-etapes",
+   "louer-pour-essayer",
+   "taille-pour-vivre"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/amenagements-amovibles-vans-fourgons",
+    "titre": "Wikicampers — Les kits d'aménagement amovibles",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/5-questions-a-se-poser-pour-choisir-sa-box-amovible",
+    "titre": "Wikicampers — 5 questions pour choisir sa box amovible",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.lebonroadtrip.fr/article/kit-amenagement-van-amovible-comparatif",
+    "titre": "Le Bon Road Trip — Comparatif des kits amovibles",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/31497-simple-vans-reimagine-son-kit-camping-car-pour-petits-utilitaires/",
+    "titre": "Camping-car.com — Un kit pour petits utilitaires",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.matmut.fr/assurance/auto/conseils/van-fourgon-amenagement-legislation",
+    "titre": "Matmut — Van et fourgon aménagés : la loi",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "ambulance-camion-militaire",
+  "theme": "amenagement",
+  "type": "projet",
+  "titre": "Transformer une ambulance, un camion militaire ou un bus",
+  "mots": [
+   "ambulance aménagée",
+   "camion militaire",
+   "vieux bus",
+   "camion de pompiers",
+   "vsav",
+   "véhicule réformé",
+   "transformer un poids lourd",
+   "fourgon ambulance",
+   "bibliobus",
+   "expédition"
+  ],
+  "reponse": "Bonne base, bas prix, grosses démarches : la carte grise doit changer d'usage. Vérifiez trois choses avant d'enchérir : le permis qu'il faut, les pièces disponibles, l'homologation possible.",
+  "verifier": [
+   {
+    "quoi": "Le permis",
+    "comment": "PTAC sur la carte grise.",
+    "si": "Plus de 3,5 t : le permis B ne suffit pas, sauf cas prévus."
+   },
+   {
+    "quoi": "La carte grise",
+    "comment": "Case J.3 : « AMBULANCE » ou autre.",
+    "si": "Il faudra passer en « CARAVANE » par la DREAL."
+   },
+   {
+    "quoi": "Les pièces",
+    "comment": "Appelez un garage avec le type exact du moteur.",
+    "si": "Six mois d'attente pour une pompe : laissez tomber."
+   },
+   {
+    "quoi": "Les équipements à déposer",
+    "comment": "Gyrophares, sirène, marquages.",
+    "si": "À retirer avant la carte grise."
+   }
+  ],
+  "etapes": [
+   "Demandez à la DREAL ce qu'elle exige pour ce modèle.",
+   "Regardez hauteur, poids, consommation et zones interdites.",
+   "Prévoyez freins, pneus, durites : l'arrêt long les a fatigués.",
+   "Puis suivez les étapes d'un fourgon."
+  ],
+  "solutions": [
+   {
+    "nom": "Ambulance ou fourgon médical de 3,5 t au plus",
+    "pour": "Permis B, bonne hauteur",
+    "plus": "Déjà isolée, fenêtres, électricité",
+    "moins": "Beaucoup de kilomètres au ralenti",
+    "budget": "enchères",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Poids lourd ou bus",
+    "pour": "Permis lourd, projet de vie",
+    "plus": "Place, solidité",
+    "moins": "Entretien, péages, interdictions",
+    "budget": "enchères, travaux importants",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Aménageur habitué à ces véhicules",
+    "pour": "Dossier compliqué",
+    "plus": "Expérience de l'homologation",
+    "moins": "Prix",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Nouvelle carte grise : un mois après l'homologation"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "fourgon-dossier",
+   "permis-b-35",
+   "fourgon-etapes",
+   "pl-35t"
+  ],
+  "sources": [
+   {
+    "url": "https://www.cartegrise.com/lexique-immatriculation/ambulance",
+    "titre": "Cartegrise.com — Le cas d'une ambulance",
+    "langue": "fr"
+   },
+   {
+    "url": "https://syskb.com/homologation-vasp-van-amenage/",
+    "titre": "SysKB — Homologation VASP : la liste de 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/homologuer-un-vehicule-amenage/",
+    "titre": "Wikicampers — Homologuer un véhicule aménagé",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "van-amateur-occasion",
+  "theme": "amenagement",
+  "type": "projet",
+  "titre": "Acheter un van aménagé par un particulier : comment juger la qualité ?",
+  "mots": [
+   "van aménagé occasion",
+   "fourgon fait maison",
+   "van d'amateur",
+   "acheter van diy",
+   "aménagement bricolé",
+   "van non homologué à vendre",
+   "contrôler un van aménagé",
+   "van fait maison"
+  ],
+  "reponse": "Regardez la carte grise d'abord, les câbles ensuite, les jolis coussins en dernier. Un travail propre se voit derrière les panneaux, sous les sièges et dans le coffre à gaz.",
+  "verifier": [
+   {
+    "quoi": "Les papiers",
+    "comment": "Carte grise « VASP caravane », attestation gaz, factures, photos du chantier.",
+    "si": "Il manque tout : vous rachetez aussi les démarches et le risque."
+   },
+   {
+    "quoi": "L'électricité",
+    "comment": "Ouvrez le tableau : fusibles, étiquettes, câbles gainés et attachés ?",
+    "si": "Dominos, fils nus, pas de fusible près de la batterie : à refaire."
+   },
+   {
+    "quoi": "Le gaz",
+    "comment": "Coffre fermé côté habitacle, sortie vers l'extérieur, tuyau à jour ?",
+    "si": "Sinon n'allumez rien."
+   },
+   {
+    "quoi": "Les sièges",
+    "comment": "Regardez dessous comment ils tiennent.",
+    "si": "Banquette vissée dans du bois : personne ne doit y voyager."
+   },
+   {
+    "quoi": "Dessous",
+    "comment": "Sur un pont, dans un garage de confiance.",
+    "si": "Rouille, tuyaux pendants, trous non protégés : négociez ou partez."
+   }
+  ],
+  "etapes": [
+   "Demandez les photos du chantier, parois ouvertes.",
+   "Mesurez l'humidité autour des fenêtres et du lanterneau.",
+   "Pesez-le ou demandez le bulletin.",
+   "Faites confirmer par votre assureur qu'il l'accepte."
+  ],
+  "solutions": [
+   {
+    "nom": "Contrôle avant achat par un garage et un spécialiste cellule",
+    "pour": "Toujours",
+    "plus": "Évite le pire",
+    "moins": "À payer",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Remise aux normes électricité et gaz",
+    "pour": "Bon véhicule, installation douteuse",
+    "plus": "On garde le reste",
+    "moins": "Démontage",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Pas de détecteur de monoxyde, pas d'aération : ne dormez pas dedans avant d'y avoir remédié.",
+  "astuce": "Un vendeur fier de son travail ouvre toutes les trappes sans qu'on le demande.",
+  "voir": [
+   "verifier-occasion",
+   "fourgon-dossier",
+   "ct-gaz-cellule",
+   "infiltration-reperer"
+  ],
+  "sources": [
+   {
+    "url": "https://practicalmotorhome.com/advice/the-pros-and-cons-of-self-build-campervans",
+    "titre": "Practical Motorhome — Acheter un van aménagé par un particulier",
+    "langue": "en"
+   },
+   {
+    "url": "https://syskb.com/homologation-vasp-van-amenage/",
+    "titre": "SysKB — Homologation VASP : la liste de 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/img/cms/CHECKLIST%20-%20normes%20AFNOR%20VASP%20H2R%20Equipements.pdf",
+    "titre": "H2R Équipements — Liste de contrôle des normes pour fourgon aménagé",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
  }
 ]
