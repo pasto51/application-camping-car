@@ -5305,5 +5305,830 @@
    }
   ],
   "confiance": "moyenne"
+ },
+ {
+  "id": "km-par-jour",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Combien de kilomètres par jour en camping-car ?",
+  "mots": [
+   "km par jour",
+   "kilomètres par jour",
+   "étape",
+   "temps de route",
+   "fatigue au volant",
+   "combien de temps pour descendre",
+   "vitesse moyenne",
+   "trop de route",
+   "durée trajet"
+  ],
+  "reponse": "Comptez 150 à 200 km par jour en voyage, 100 à 150 les premiers jours, 400 à 500 km au plus un jour de trajet. Une heure de GPS en vaut souvent une et quart : on roule moins vite, on s’arrête et l’on cherche sa place.",
+  "verifier": [
+   {
+    "quoi": "Le type de route",
+    "comment": "Autoroute, nationale, montagne ou petite route ?",
+    "si": "Comptez environ 80 km par heure sur autoroute, 50 à 60 sur nationale, 30 à 40 en montagne."
+   },
+   {
+    "quoi": "Le nombre de conducteurs",
+    "comment": "Un seul ?",
+    "si": "Pas plus de 4 heures de volant par jour sur un long voyage."
+   },
+   {
+    "quoi": "L’heure d’arrivée",
+    "comment": "Avant 16 h ?",
+    "si": "Sinon raccourcissez l’étape : on trouve une bonne place de jour."
+   }
+  ],
+  "etapes": [
+   "Divisez le total par 200, puis ajoutez un jour de repos sur quatre.",
+   "Pause toutes les 2 heures, dix minutes dehors.",
+   "Restez deux nuits là où vous êtes bien.",
+   "Si vous êtes en retard sur le plan, supprimez une étape, ne rallongez pas la journée."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Débutant : 100 à 150 km par jour",
+   "Exemple cap Nord : 2 400 km depuis Malmö, en 12 étapes de 200 à 300 km"
+  ],
+  "attention": "Paupières lourdes, bâillements : arrêtez-vous et dormez 20 minutes. Ouvrir la vitre ne sert à rien.",
+  "astuce": "",
+  "voir": [
+   "itineraire",
+   "trois-semaines",
+   "budget-route",
+   "autoroute-dormir"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/debuter-en-camping-car-nos-10-conseils-pour-reussir-son-premier-voyage",
+    "titre": "Wikicampers — Débuter en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/conseils/securite/camping-cars-reussir-votre-pause-sur-autoroute/",
+    "titre": "Vinci Autoroutes — Camping-cars : réussir sa pause",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.pincamp.de/magazin/inspiration/routen-touren/routen-zum-nordkap-der-weg-an-die-spitze-europas",
+    "titre": "PiNCAMP — Les routes vers le cap Nord",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "itineraire",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Comment préparer un itinéraire de camping-car ?",
+  "mots": [
+   "itinéraire",
+   "tracer sa route",
+   "planifier voyage",
+   "gps camping-car",
+   "organiser étapes",
+   "road trip",
+   "roadbook",
+   "carte routière",
+   "trop de visites",
+   "quel circuit"
+  ],
+  "reponse": "Choisissez cinq ou six lieux qui vous font envie, reliez-les, puis coupez en étapes de 200 km. Laissez un tiers des jours vides : ce sont souvent les meilleurs.",
+  "verifier": [
+   {
+    "quoi": "Le total",
+    "comment": "Kilomètres ÷ jours.",
+    "si": "Plus de 150 en moyenne : enlevez un lieu."
+   },
+   {
+    "quoi": "Le gabarit",
+    "comment": "GPS réglé sur hauteur, largeur, longueur, poids, avec porte-vélos ?",
+    "si": "Non : ne le croyez pas dans les villages et en montagne."
+   },
+   {
+    "quoi": "Les points obligés",
+    "comment": "Eau, vidange, courses, laverie, gaz.",
+    "si": "Un « jour services » tous les 3 ou 4 jours évite le stress."
+   }
+  ],
+  "etapes": [
+   "Écrivez d’abord les dates fixes : ferry, rendez-vous, retour.",
+   "Placez les grandes villes un dimanche ou en semaine tôt, jamais un vendredi soir.",
+   "Notez trois nuits possibles par étape.",
+   "Regardez les cols, tunnels et routes interdites aux véhicules larges ou longs.",
+   "Chargez les cartes hors ligne et gardez une carte papier."
+  ],
+  "solutions": [
+   {
+    "nom": "GPS avec gabarit",
+    "pour": "Véhicule haut, long ou lourd",
+    "plus": "Évite ponts et ruelles",
+    "moins": "Mises à jour",
+    "budget": "150 à 500 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Appli de cartes hors ligne",
+    "pour": "Montagne, étranger",
+    "plus": "Gratuite ou presque",
+    "moins": "Pas de gabarit",
+    "budget": "0 à 20 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Carte papier",
+    "pour": "Tous",
+    "plus": "Vue d’ensemble, sans batterie",
+    "moins": "Encombrante",
+    "budget": "Une dizaine d’euros",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Un GPS de voiture propose des raccourcis où l’on ne peut ni passer ni reculer. Dans le doute, gardez la grande route.",
+  "astuce": "",
+  "voir": [
+   "km-par-jour",
+   "p_gps",
+   "applis-stationnement",
+   "reserver-ou-non",
+   "meteo-route"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/les-10-principales-erreurs-de-d-butants-chez-les-conducteurs-de-camping-car.php",
+    "titre": "TCS — Les 10 erreurs des débutants",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/debuter-en-camping-car-nos-10-conseils-pour-reussir-son-premier-voyage",
+    "titre": "Wikicampers — Débuter en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.pincamp.de/magazin/inspiration/routen-touren/routen-zum-nordkap-der-weg-an-die-spitze-europas",
+    "titre": "PiNCAMP — Les routes vers le cap Nord",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "saison-destination",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Où partir selon le mois ?",
+  "mots": [
+   "où partir en janvier",
+   "où partir en mars",
+   "quelle saison",
+   "meilleure période",
+   "où faire beau",
+   "destination hiver",
+   "destination printemps",
+   "climat",
+   "température moyenne",
+   "quand partir"
+  ],
+  "reponse": "Hiver : Andalousie, Algarve, Maroc, Sicile. Printemps et automne : Grèce, Italie, Corse, Espagne, Balkans. Été : Bretagne, Alpes, Écosse, Irlande, Scandinavie. Évitez le Sud en juillet-août et le Nord après la mi-septembre.",
+  "verifier": [
+   {
+    "quoi": "La température moyenne du mois",
+    "comment": "Regardez le tableau « saisons par destination ».",
+    "si": "15 à 22 °C : idéal. Sous 5 °C : chauffage toute la nuit. Au-dessus de 26 °C : nuits dures sans clim."
+   },
+   {
+    "quoi": "Le soleil",
+    "comment": "Colonne « Wh par jour pour 100 W de panneau ».",
+    "si": "Moins de 100 Wh : le solaire ne suffit pas, prévoyez la recharge en roulant ou une borne."
+   },
+   {
+    "quoi": "La foule",
+    "comment": "Vacances scolaires du pays visité ?",
+    "si": "Réservez ou décalez d’une semaine."
+   }
+  ],
+  "etapes": [
+   "Choisissez le mois avant le pays.",
+   "Descendez à l’automne, remontez au printemps : vous suivez les 15-20 °C.",
+   "Regardez aussi les records : un mois doux peut avoir une nuit à -5 °C."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Janvier : 14 °C de moyenne à Agadir, 13 °C à Faro, 9 °C à Séville, 3 °C à Paris, -13 °C à Rovaniemi",
+   "Juillet : 29 °C à Séville, 28 °C à Athènes, 17 °C à Brest, 14 °C à Édimbourg, 11 °C au cap Nord"
+  ],
+  "attention": "",
+  "astuce": "Panneau de 100 W à plat en décembre : environ 170 Wh par jour à Faro, 60 à Paris, presque rien à Tromsø.",
+  "voir": [
+   "hiver-au-soleil",
+   "cap-nord-ete",
+   "canicule-voyage",
+   "trois-semaines"
+  ],
+  "sources": [
+   {
+    "url": "https://power.larc.nasa.gov/",
+    "titre": "NASA POWER — Températures et soleil moyens (fichier climat-et-soleil.json du guide)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.banquedesterritoires.fr/le-camping-car-un-tourisme-decale-en-croissance-et-qui-penche-louest",
+    "titre": "Banque des Territoires — Le camping-car, un tourisme décalé (10/06/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "reserver-ou-non",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Faut-il réserver ses nuits à l’avance ?",
+  "mots": [
+   "réserver ou pas",
+   "partir sans réserver",
+   "à l’aventure",
+   "réserver camping été",
+   "haute saison réservation",
+   "improviser",
+   "liberté camping-car"
+  ],
+  "reponse": "Hors juillet-août et hors grands événements, non : improvisez. Réservez en août au bord de la mer, au ski, dans les pays où la nuit hors camping est interdite, et pour les soirs d’arrivée de ferry.",
+  "verifier": [
+   {
+    "quoi": "Le pays",
+    "comment": "La nuit hors camping est-elle interdite ?",
+    "si": "Oui (Corse, Croatie, Islande, une partie du littoral) : réservez en saison."
+   },
+   {
+    "quoi": "La date",
+    "comment": "Vacances, pont, festival, course cycliste ?",
+    "si": "Tout se remplit 20 à 30 km autour."
+   },
+   {
+    "quoi": "Votre gabarit",
+    "comment": "Plus de 7,50 m ?",
+    "si": "Peu de places adaptées : un appel suffit souvent."
+   }
+  ],
+  "etapes": [
+   "Réservez la première et la dernière nuit, plus les soirs de ferry.",
+   "Pour le reste, gardez trois adresses par étape.",
+   "Appelez le matin même : on vous garde souvent une place.",
+   "Demandez l’annulation gratuite."
+  ],
+  "solutions": [
+   {
+    "nom": "Improviser",
+    "pour": "Mai, juin, septembre, octobre",
+    "plus": "Liberté",
+    "moins": "Parfois un détour",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Aires qui se réservent en ligne",
+    "pour": "Été, arrivée tardive",
+    "plus": "Place garantie",
+    "moins": "Option payante",
+    "budget": "29 € par an, plus la nuit",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Camping réservé",
+    "pour": "Août, ski, famille",
+    "plus": "Sûr",
+    "moins": "Dates figées",
+    "budget": "Arrhes de 20 à 30 %",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "complet-ete",
+   "camping-reservation",
+   "station-ski",
+   "corse",
+   "islande"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/le-reseau-des-aires-de-camping-car-park",
+    "titre": "Wikicampers — Le réseau Camping-Car Park (26/10/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.campingfrance.com/vos-vacances-en-camping/au-moment-de-la-reservation/20237-caution-acomptes-arrhes-ce-qu-il-faut-savoir-quand-on-reserve-dans-un-camping",
+    "titre": "CampingFrance — Arrhes, acompte et caution",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.banquedesterritoires.fr/le-camping-car-un-tourisme-decale-en-croissance-et-qui-penche-louest",
+    "titre": "Banque des Territoires — Le camping-car, un tourisme décalé (10/06/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "meteo-route",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Quelle météo regarder avant de prendre la route ?",
+  "mots": [
+   "météo camping-car",
+   "vigilance",
+   "vent sur la route",
+   "rafales",
+   "verglas",
+   "appli météo",
+   "alerte météo",
+   "pluie inondation",
+   "neige annoncée",
+   "vent de travers",
+   "conduire par grand vent"
+  ],
+  "reponse": "Regardez trois choses : la carte de vigilance officielle, les RAFALES de vent, et la température la plus basse de la nuit. En orange, on évite de rouler ; en rouge, on ne bouge pas, sauf danger sur place.",
+  "verifier": [
+   {
+    "quoi": "La vigilance",
+    "comment": "Carte officielle deux fois par jour (vers 6 h et 16 h).",
+    "si": "Orange vent, crues, neige : changez de plan, pas de route."
+   },
+   {
+    "quoi": "Les rafales",
+    "comment": "Pas la moyenne.",
+    "si": "Dès 70 à 80 km/h, un véhicule haut se déporte : ralentissez ou attendez."
+   },
+   {
+    "quoi": "La nuit",
+    "comment": "Température minimale au lieu exact et à l’altitude.",
+    "si": "Sous 0 °C : protégez l’eau. Sous -10 °C : gazole d’hiver et propane obligatoires."
+   }
+  ],
+  "etapes": [
+   "Chargez l’appli officielle du pays où vous êtes.",
+   "Activez les alertes par téléphone.",
+   "Évitez ponts, viaducs et crêtes les jours de vent.",
+   "Ne vous garez jamais dans un creux, un lit de rivière ou sous un barrage avant un orage."
+  ],
+  "solutions": [
+   {
+    "nom": "Appli officielle du pays",
+    "pour": "Tous",
+    "plus": "Gratuite, alertes",
+    "moins": "Une par pays",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Petite station avec capteur extérieur",
+    "pour": "Hiver",
+    "plus": "Température réelle dehors",
+    "moins": "Une pile à changer",
+    "budget": "20 à 60 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "On ne traverse JAMAIS une route inondée : trente centimètres d’eau suffisent à emporter une voiture.",
+  "astuce": "",
+  "voir": [
+   "vent-nuit",
+   "gazole-hiver",
+   "station-ski",
+   "incendie-inondation"
+  ],
+  "sources": [
+   {
+    "url": "https://vigilance.meteofrance.fr/fr",
+    "titre": "Météo-France — Carte de vigilance",
+    "langue": "fr"
+   },
+   {
+    "url": "https://roadsurfer.com/fr/blog/camping-conseils/camping-orage/",
+    "titre": "Roadsurfer — Orage et tempête en véhicule aménagé",
+    "langue": "fr"
+   },
+   {
+    "url": "https://prix-carburant.eu/article/gazole-hiver-paraffinage-tlf-grand-froid",
+    "titre": "Prix-carburant.eu — Gazole d’hiver et paraffine (28/09/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "premiere-sortie",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Première sortie en camping-car : comment bien commencer ?",
+  "mots": [
+   "première sortie",
+   "débutant",
+   "premier week-end",
+   "premier voyage camping-car",
+   "jamais conduit",
+   "peur de conduire",
+   "prise en main",
+   "apprendre à conduire un camping-car",
+   "erreurs débutant"
+  ],
+  "reponse": "Partez deux nuits, à moins de 100 km, dans un camping, hors saison. Vous apprenez l’eau, le gaz, le courant et les manœuvres sans pression, avec quelqu’un à côté pour aider.",
+  "verifier": [
+   {
+    "quoi": "Le gabarit",
+    "comment": "Écrivez hauteur, largeur, longueur, poids sur le pare-soleil.",
+    "si": "Vous ne les savez pas par cœur sous un pont."
+   },
+   {
+    "quoi": "La conduite",
+    "comment": "Une heure sur un parking vide : freinage, marche arrière, virage serré.",
+    "si": "L’arrière balaie large : regardez-le dans le rétroviseur."
+   },
+   {
+    "quoi": "Le chargement",
+    "comment": "Lourd en bas et entre les essieux, léger en haut.",
+    "si": "Quelque chose bouge au premier freinage : rangez mieux."
+   }
+  ],
+  "etapes": [
+   "Faites chaque geste une fois chez vous : plein d’eau, cassette, gaz, branchement.",
+   "Partez le matin, arrivez à midi.",
+   "Filmez les explications du vendeur ou du loueur.",
+   "Notez ce qui manque : achetez APRÈS la première sortie, pas avant.",
+   "Deuxième sortie : une aire. Troisième : une ferme ou un parking autorisé."
+  ],
+  "solutions": [
+   {
+    "nom": "Caméra de recul",
+    "pour": "Tous",
+    "plus": "Voit l’arrière et les poteaux",
+    "moins": "À poser",
+    "budget": "100 à 400 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Stage de conduite",
+    "pour": "Peur du gabarit",
+    "plus": "Confiance rapide",
+    "moins": "À trouver près de chez vous",
+    "budget": "Selon l’école",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Les premiers jours : 100 à 150 km au plus"
+  ],
+  "attention": "Le réservoir d’eau n’a pas besoin d’être plein pour rouler : la moitié suffit souvent.",
+  "astuce": "",
+  "voir": [
+   "oubli-depart",
+   "p_manoeuvre",
+   "borne-services",
+   "trop-de-bagages",
+   "louer-camping-car"
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikicampers.fr/blog/debuter-en-camping-car-nos-10-conseils-pour-reussir-son-premier-voyage",
+    "titre": "Wikicampers — Débuter en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/les-10-principales-erreurs-de-d-butants-chez-les-conducteurs-de-camping-car.php",
+    "titre": "TCS — Les 10 erreurs des débutants",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "trop-de-bagages",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Trop de bagages : que faut-il vraiment emporter ?",
+  "mots": [
+   "trop chargé",
+   "liste d’affaires",
+   "quoi emporter",
+   "équipement indispensable",
+   "valises",
+   "poids bagages",
+   "liste camping-car",
+   "accessoires utiles",
+   "minimalisme",
+   "ranger"
+  ],
+  "reponse": "Emportez la moitié des vêtements et tout le matériel de service. Ce qui n’a pas servi pendant deux voyages reste à la maison, sauf la sécurité.",
+  "verifier": [
+   {
+    "quoi": "Le poids",
+    "comment": "Pesez le véhicule plein : eau, gazole, passagers, vélos.",
+    "si": "Proche du maximum : enlevez avant d’acheter un accessoire de plus."
+   },
+   {
+    "quoi": "Les objets en double",
+    "comment": "Casseroles, chaises, livres, câbles.",
+    "si": "Un seul de chaque."
+   },
+   {
+    "quoi": "Le garage arrière",
+    "comment": "Combien pèse ce qui est derrière l’essieu ?",
+    "si": "Trop lourd derrière : la direction devient légère et les roues avant patinent."
+   }
+  ],
+  "etapes": [
+   "À AVOIR : tuyau alimentaire et raccords, rallonge et adaptateur, cales, gants, clé de gaz, lampe, bidon, trousse, outils, plaques, fusibles.",
+   "VÊTEMENTS : 5 jours, une couche chaude, une de pluie, laverie en route.",
+   "CUISINE : deux casseroles, une poêle, vaisselle incassable.",
+   "Dans des caisses souples, par usage, pas par personne."
+  ],
+  "solutions": [
+   {
+    "nom": "Pesée publique",
+    "pour": "Avant un grand voyage",
+    "plus": "Le seul vrai chiffre",
+    "moins": "Se déplacer",
+    "budget": "Quelques euros",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Vaisselle et matériel légers",
+    "pour": "Limite de poids",
+    "plus": "Quelques kilos gagnés",
+    "moins": "Achat",
+    "budget": "20 à 100 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Un litre d’eau = 1 kg : un réservoir de 100 litres plein pèse autant qu’un passager de plus"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "p_poids",
+   "peser-camping-car",
+   "surcharge-amende",
+   "p_rangement",
+   "vehicule-grand-depart"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/les-10-principales-erreurs-de-d-butants-chez-les-conducteurs-de-camping-car.php",
+    "titre": "TCS — Les 10 erreurs des débutants",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/debuter-en-camping-car-nos-10-conseils-pour-reussir-son-premier-voyage",
+    "titre": "Wikicampers — Débuter en camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "conduire-a-gauche",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Conduire à gauche avec un camping-car français",
+  "mots": [
+   "rouler à gauche",
+   "angleterre conduite",
+   "écosse route",
+   "irlande à gauche",
+   "rond-point à l’envers",
+   "single track",
+   "route à une voie",
+   "passing place",
+   "chypre",
+   "malte",
+   "volant à gauche"
+  ],
+  "reponse": "On s’habitue en une heure. Les moments dangereux sont le départ du matin, la sortie d’un parking vide et le premier rond-point, que l’on prend dans le sens des aiguilles d’une montre.",
+  "verifier": [
+   {
+    "quoi": "Vos angles morts",
+    "comment": "Volant à gauche, vous voyez mal à droite pour doubler.",
+    "si": "Demandez au passager, ou ne doublez pas."
+   },
+   {
+    "quoi": "La hauteur en pieds",
+    "comment": "3 mètres = 9 pieds 10 pouces.",
+    "si": "Collez-la sur le pare-soleil avant le bateau."
+   },
+   {
+    "quoi": "Les vitesses",
+    "comment": "Les panneaux sont en miles : 30 mph = 48 km/h, 60 mph = 97 km/h.",
+    "si": "Réglez le GPS en miles."
+   }
+  ],
+  "etapes": [
+   "Collez une flèche « gauche » sur le tableau de bord.",
+   "Sortez du ferry en suivant le véhicule de devant.",
+   "Réglez ou masquez les phares selon la notice pour ne pas éblouir.",
+   "Route à une voie : laissez passer dans les élargissements, à gauche ; ne vous y garez jamais."
+  ],
+  "solutions": [
+   {
+    "nom": "Rétroviseurs d’angle mort",
+    "pour": "Tous",
+    "plus": "On voit mieux à droite",
+    "moins": "Petits",
+    "budget": "10 à 25 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Adaptateurs de phares",
+    "pour": "Séjour au Royaume-Uni ou en Irlande",
+    "plus": "Évite d’éblouir",
+    "moins": "À poser selon la notice",
+    "budget": "10 à 20 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Piéton : regardez d’abord à DROITE avant de traverser.",
+  "astuce": "",
+  "voir": [
+   "royaume-uni",
+   "irlande",
+   "ecosse-voyage",
+   "irlande-voyage",
+   "tunnel-manche"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34112?lang=fr",
+    "titre": "Service-Public.fr — Voyager au Royaume-Uni",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.highland.gov.uk/tourism-visitor-attractions/highland-campervan-motorhome-scheme/4",
+    "titre": "Conseil des Highlands — Parkings de nuit pour camping-cars (12/2026)",
+    "langue": "en"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "retour-voyage",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Que faire en rentrant de voyage ?",
+  "mots": [
+   "retour de vacances",
+   "vider le camping-car",
+   "nettoyer après voyage",
+   "rentrer chez soi",
+   "odeur au retour",
+   "entretien après voyage",
+   "ranger le camping-car",
+   "fin de saison"
+  ],
+  "reponse": "Videz, ouvrez, séchez, notez. Une demi-journée le jour du retour évite les odeurs, la moisissure et une batterie morte au voyage suivant.",
+  "verifier": [
+   {
+    "quoi": "L’eau",
+    "comment": "Propre, grise, cassette, chauffe-eau.",
+    "si": "Arrêt de plus d’une semaine : tout vider et laisser les robinets ouverts."
+   },
+   {
+    "quoi": "Les batteries",
+    "comment": "Mesurez ou lisez le tableau le lendemain.",
+    "si": "Baisse rapide sans rien d’allumé : un appareil consomme, cherchez-le."
+   },
+   {
+    "quoi": "Le dessous et le toit",
+    "comment": "Sel, boue, branches, joints.",
+    "si": "Bord de mer ou routes salées : rinçage à l’eau claire, dessous compris."
+   }
+  ],
+  "etapes": [
+   "Videz et nettoyez le frigo, laissez-le entrouvert.",
+   "Rincez les cuves avec un produit du commerce.",
+   "Coupez le gaz, puis la batterie si le véhicule dort dehors sans soleil.",
+   "Aérez une journée, coussins levés.",
+   "Écrivez tout de suite les pannes et les manques : rendez-vous d’atelier avant la prochaine saison.",
+   "Vérifiez relevés de péage et de carte pendant deux mois."
+  ],
+  "solutions": [
+   {
+    "nom": "Coffret d’entretien des réservoirs",
+    "pour": "Chaque fin de voyage",
+    "plus": "Pas d’odeur",
+    "moins": "À bien rincer",
+    "budget": "10 à 25 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Absorbeur d’humidité",
+    "pour": "Véhicule fermé longtemps",
+    "plus": "Évite la moisissure",
+    "moins": "À surveiller",
+    "budget": "10 à 20 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "Retour d’un pays hors Union : gardez les tickets, la douane peut contrôler loin de la frontière.",
+  "voir": [
+   "gardiennage",
+   "p_stockage",
+   "p_lavage",
+   "p_humide",
+   "eau-hivernage-circuit",
+   "winter"
+  ],
+  "sources": [
+   {
+    "url": "https://www.matmut.fr/assurance/camping-car/conseils/comment-entretenir-camping-car",
+    "titre": "Matmut — Entretenir son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/assets/docs/tcs-camping-insider/camping-checklisten/check-list-preparation-voyage-de-longue-duree.pdf",
+    "titre": "TCS — Liste de préparation d’un voyage de longue durée",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "panneau-porte-velos",
+  "theme": "voyage",
+  "type": "admin",
+  "titre": "Panneau rouge et blanc sur le porte-vélos : dans quels pays ?",
+  "mots": [
+   "panneau porte-vélos",
+   "v20",
+   "panneau 50x50",
+   "panneau espagne",
+   "panneau italie",
+   "charge qui dépasse",
+   "vélos à l’arrière obligatoire",
+   "amende porte-vélos",
+   "panneau rayé"
+  ],
+  "reponse": "Obligatoire en Espagne et en Italie dès que quelque chose dépasse à l’arrière ; à mettre aussi au Portugal. En Italie, une rumeur de 2026 disait le contraire : c’est faux, l’obligation reste. Les deux modèles sont différents.",
+  "verifier": [
+   {
+    "quoi": "Le pays",
+    "comment": "Italie : tôle de métal, 50 × 50 cm, cinq bandes rouges. Espagne : 50 × 50 cm réfléchissant, trois bandes.",
+    "si": "Un panneau à deux faces, une par pays, règle tout."
+   },
+   {
+    "quoi": "La pose",
+    "comment": "Au bout de ce qui dépasse, bien droit, visible de derrière.",
+    "si": "Caché par un vélo ou penché : il ne compte pas."
+   }
+  ],
+  "etapes": [
+   "Fixez-le avec des sangles, pas des ficelles qui battent.",
+   "Vérifiez que feux et plaque restent visibles.",
+   "Porte-vélos vide mais ouvert : laissez le panneau."
+  ],
+  "solutions": [
+   {
+    "nom": "Panneau à deux faces Espagne-Italie en aluminium",
+    "pour": "Voyage dans le Sud",
+    "plus": "Un seul panneau",
+    "moins": "Poids léger mais à bien fixer",
+    "budget": "20 à 50 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Italie : 87 € d’amende au moins (05/2026)"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "espagne",
+   "italie",
+   "portugal",
+   "h_portevelos",
+   "velo-voyage"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/panneaux-d-avertissement-pour-depassement-en-longueur.php",
+    "titre": "TCS — Panneaux pour charge qui dépasse, pays par pays",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tour-magazin.de/fr/tours/italie/transport-de-velos-en-italie-le-panneau-d-avertissement-sur-le-porte-velos-reste-obligatoire/",
+    "titre": "TOUR Magazin — Italie : le panneau reste obligatoire (26/05/2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
  }
 ]

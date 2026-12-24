@@ -3706,8 +3706,7 @@
    "gasodor",
    "gaz-controle",
    "homologuer-fourgon",
-   "gaz-bouteille-legere",
-   "x_amenagement"
+   "gaz-bouteille-legere"
   ],
   "sources": [
    {
@@ -3748,7 +3747,7 @@
    "bouteille gpl chariot",
    "quelle bouteille ne pas prendre"
   ],
-  "reponse": "Non. La bouteille de chariot envoie du gaz liquide, votre installation veut du gaz sous forme d’air. Branchée sur un camping-car, elle abîme le détendeur et peut faire une grande flamme : n’en prenez jamais.",
+  "reponse": "Non. La bouteille de chariot envoie du gaz liquide, votre installation ne supporte que le gaz pris en haut de la bouteille. Branchée sur un camping-car, elle abîme le détendeur et peut faire une grande flamme : n’en prenez jamais.",
   "verifier": [
    {
     "quoi": "L’étiquette",
@@ -3784,6 +3783,473 @@
     "url": "https://www.auto.cz/jaky-plyn-do-obytnaku-propan-butan-vitezi-v-lete-cisty-propan-v-zime-161567",
     "titre": "Auto.cz : quel gaz pour un camping-car",
     "langue": "cs"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-prise-exterieure",
+  "theme": "gaz",
+  "type": "manque",
+  "titre": "Je veux brancher ma plancha ou mon barbecue sur le gaz du camping-car",
+  "mots": [
+   "prise gaz extérieure",
+   "brancher plancha au camping car",
+   "barbecue gaz camping car",
+   "raccord plancha 30 mbar",
+   "prise de gaz dehors",
+   "cuisiner dehors gaz",
+   "brancher réchaud dehors",
+   "tuyau plancha",
+   "prise truma",
+   "raccord rapide gaz",
+   "mon barbecue n’a pas de prise"
+  ],
+  "reponse": "Faites poser une prise de gaz extérieure par l’atelier : on y clipse le tuyau du barbecue, sans bouteille à sortir. Vérifiez seulement que l’appareil est prévu pour 30 mbar.",
+  "verifier": [
+   {
+    "quoi": "La pression de votre barbecue",
+    "comment": "Lisez sa plaque : 30 mbar (ou 28-30/37) ou « cartouche ».",
+    "si": "30 mbar : compatible. Modèle à cartouche ou 50 mbar : non, ne le branchez pas."
+   },
+   {
+    "quoi": "La longueur",
+    "comment": "Mesurez de la prise à la table.",
+    "si": "Le barbecue doit être loin de l’auvent et des grilles du frigo : 3 ou 5 mètres de tuyau."
+   },
+   {
+    "quoi": "Une prise déjà là ?",
+    "comment": "Cherchez une petite trappe avec un pictogramme de flamme.",
+    "si": "Présente : il ne manque que le tuyau et un robinet ouvert au tableau des gaz."
+   }
+  ],
+  "etapes": [
+   "Branchez le tuyau, puis ouvrez le robinet.",
+   "Contrôlez à l’aérosol détecteur de fuites.",
+   "Un seul appareil à la fois.",
+   "Après usage : fermez le robinet, débranchez, refermez la trappe."
+  ],
+  "solutions": [
+   {
+    "nom": "Barbecue à cartouche",
+    "pour": "Quelques grillades par an",
+    "plus": "Aucun travaux",
+    "moins": "Cartouches chères, faible au froid",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Petite bouteille et détendeur pour le barbecue",
+    "pour": "Camping fixe",
+    "plus": "Indépendant du véhicule",
+    "moins": "Une bouteille de plus à attacher",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Prise extérieure posée par un professionnel",
+    "pour": "On cuisine souvent dehors",
+    "plus": "Rapide, rien à sortir",
+    "moins": "Travaux de gaz et certificat",
+    "budget": "environ 78 à 83 € la prise, plus la pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Un petit barbecue de 1,8 kW brûle environ 120 g de gaz par heure"
+  ],
+  "attention": "Cette prise sert seulement à prendre du gaz. N’y branchez jamais une bouteille pour alimenter ou remplir le véhicule.",
+  "astuce": "",
+  "voir": [
+   "p_dehors",
+   "gaz-controle",
+   "cuisine-barbecue-choisir",
+   "cuisine-dehors-regles"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/equipements-gaz/accessoires-gaz-et-filtres/prise-exterieure-de-gaz-noire-truma-10135.html",
+    "titre": "Prise extérieure de gaz 30 mbar (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mecatechnic.com/fr-FR/p/prise-exterieure-gaz-blanche-truma_CB10078",
+    "titre": "Prise de gaz encastrable (magasin de pièces)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/equipements-gaz/tuyaux-gaz-et-lyres/lyre-a-gaz-raccord-rapide-3-5m-cadac-12537.html",
+    "titre": "Tuyau de gaz à raccord rapide 3 ou 5 m (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/camping-stores/cuisson-exterieur/gamme-cadac/barbecue-cadac-safari-chef-30-lp-12518.html",
+    "titre": "Barbecue à gaz portable 30 mbar (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://helpcenter.hymer.com/hc/fr-be/article_attachments/26537866619549",
+    "titre": "Mode d’emploi d’un camping-car Hymer (2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://aida.ineris.fr/reglementation/arrete-070602-relatif-a-prevention-risques-dincendie-dexplosion-dasphyxie-vehicules",
+    "titre": "Arrêté du 7 juin 2002 : gaz dans les véhicules aménagés (INERIS)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-stocker",
+  "theme": "gaz",
+  "type": "savoir-faire",
+  "titre": "Où ranger mes bouteilles de gaz quand je ne voyage pas ?",
+  "mots": [
+   "stocker bouteille de gaz",
+   "bouteille gaz garage",
+   "bouteille de gaz à la maison",
+   "bouteille gaz cave",
+   "hivernage bouteille gaz",
+   "ranger le gaz l’hiver",
+   "bouteille dehors l’hiver",
+   "laisser le gaz dans le camping car",
+   "propane dans la maison",
+   "bouteille vide où la mettre"
+  ],
+  "reponse": "Le propane reste dehors, debout, à l’ombre et à l’air. Le butane peut entrer dans la maison si la bouteille fait moins de 16 kg, jamais à la cave. Dans le camping-car à l’arrêt : bouteilles fermées, dans leur coffre.",
+  "verifier": [
+   {
+    "quoi": "Le gaz",
+    "comment": "Lisez l’étiquette.",
+    "si": "Propane de plus de 3 kg : dehors. Butane de moins de 16 kg : dehors ou dans une pièce aérée, jamais en sous-sol."
+   },
+   {
+    "quoi": "Le lieu",
+    "comment": "Regardez s’il y a une bouche d’égout, un soupirail ou une chaudière tout près.",
+    "si": "Oui : choisissez un autre endroit, le gaz s’y accumulerait."
+   }
+  ],
+  "etapes": [
+   "Fermez, dévissez, remettez le bouchon.",
+   "Rangez debout, même vide, et calez-la.",
+   "Au printemps : regardez la date du tuyau, branchez, contrôlez les raccords."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Propane : dehors au-dessus de 3 kg",
+   "Butane : moins de 16 kg dans le logement (arrêté du 23 février 2018, selon un assureur)"
+  ],
+  "attention": "Une bouteille « vide » contient encore du gaz : mêmes règles que pour une pleine.",
+  "astuce": "",
+  "voir": [
+   "p_stockage",
+   "gaz-coffre-soleil",
+   "gaz-consigne",
+   "gaz-controle"
+  ],
+  "sources": [
+   {
+    "url": "https://www.generali.fr/actu/bouteille-gaz-interdit-maison/",
+    "titre": "Generali : stocker une bouteille de gaz à la maison (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.coolblue.be/fr/conseils/stocker-bouteille-gaz.html",
+    "titre": "Coolblue : où stocker une bouteille de gaz",
+    "langue": "fr"
+   },
+   {
+    "url": "https://feuxdeforet.fr/prevention/fiches/securiser-gaz-produits/",
+    "titre": "Feux de forêt : sécuriser ses bouteilles de gaz",
+    "langue": "fr"
+   },
+   {
+    "url": "https://helpcenter.hymer.com/hc/fr-be/article_attachments/26537866619549",
+    "titre": "Mode d’emploi d’un camping-car Hymer (2024)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-fermer-quand",
+  "theme": "gaz",
+  "type": "savoir-faire",
+  "titre": "Faut-il fermer le gaz la nuit, en partant ou au garage ?",
+  "mots": [
+   "fermer le gaz la nuit",
+   "laisser le gaz ouvert",
+   "dormir avec le gaz ouvert",
+   "couper le gaz en partant",
+   "gaz fermé en roulant",
+   "robinet de gaz",
+   "vannes de gaz",
+   "petits robinets cuisine",
+   "faut il fermer la bouteille",
+   "gaz ouvert absence"
+  ],
+  "reponse": "La nuit, laissez ouvert seulement si le chauffage ou le frigo en a besoin. Pour rouler, partir la journée ou hiverner : fermez la bouteille. Et fermez toujours le petit robinet des appareils que vous n’utilisez pas.",
+  "verifier": [
+   {
+    "quoi": "Les petits robinets",
+    "comment": "Ils sont souvent sous la plaque ou dans un placard, un par appareil.",
+    "si": "Poignée dans le sens du tuyau : ouvert. En travers : fermé."
+   },
+   {
+    "quoi": "L’appareil qui tourne",
+    "comment": "Chauffage ou frigo au gaz ?",
+    "si": "Aucun : fermez la bouteille, vous dormirez mieux."
+   }
+  ],
+  "etapes": [
+   "Avant de rouler : bouteille fermée, sauf véhicule équipé et autorisé.",
+   "Avant la nuit : robinet de la plaque fermé.",
+   "Avant une station-service, un ferry : tout éteint.",
+   "Avant l’hivernage : bouteille fermée et débranchée."
+  ],
+  "solutions": [
+   {
+    "nom": "Prendre l’habitude des petits robinets",
+    "pour": "Tous",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Détecteur de gaz et détecteur de monoxyde",
+    "pour": "Dormir avec le chauffage au gaz",
+    "plus": "Réveillent à temps",
+    "moins": "À remplacer à leur date",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "gaz-rouler-ouvert",
+   "p_detecteur",
+   "gaz-debutant",
+   "gaz-ferry"
+  ],
+  "sources": [
+   {
+    "url": "https://helpcenter.hymer.com/hc/fr-be/article_attachments/26537866619549",
+    "titre": "Mode d’emploi d’un camping-car Hymer (2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/f-19738-notice_technique.pdf",
+    "titre": "Notice du détendeur à capteur de choc MonoControl CS (Truma)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://vancore.fr/blog/conseils/quel-gaz-utiliser-en-van-amenage",
+    "titre": "VanCore : quel gaz utiliser",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-debutant",
+  "theme": "gaz",
+  "type": "savoir-faire",
+  "titre": "J’ai peur du gaz : comment ça marche, sans danger ?",
+  "mots": [
+   "peur du gaz",
+   "gaz pour débutant",
+   "comment marche le gaz camping car",
+   "premier camping car gaz",
+   "sécurité gaz",
+   "mode d’emploi gaz",
+   "c’est dangereux le gaz",
+   "première fois gaz",
+   "allumer le gaz",
+   "ouvrir le gaz",
+   "gaz expliqué"
+  ],
+  "reponse": "La bouteille envoie le gaz au détendeur, qui baisse la pression, puis à un petit robinet par appareil. Chaque appareil coupe tout seul si sa flamme s’éteint. Avec des pièces à la date et un détecteur qui marche, le risque est faible.",
+  "verifier": [
+   {
+    "quoi": "Le tuyau et le détendeur",
+    "comment": "Lisez leurs dates.",
+    "si": "Dans les dates : bien. Dépassées : à changer avant de partir."
+   },
+   {
+    "quoi": "La sécurité de la plaque",
+    "comment": "Allumez un feu, soufflez-le, écoutez.",
+    "si": "Un clic en moins d’une minute : elle coupe bien le gaz. Rien : n’utilisez plus ce feu, atelier."
+   },
+   {
+    "quoi": "Les aérations",
+    "comment": "Repérez la grille au sol et celle du toit.",
+    "si": "Libres : bien. Ne les bouchez jamais, même l’hiver."
+   },
+   {
+    "quoi": "Les détecteurs",
+    "comment": "Appuyez sur « test ».",
+    "si": "Il sonne : bien. Sinon, à remplacer."
+   }
+  ],
+  "etapes": [
+   "Ouvrez la bouteille.",
+   "Ouvrez le petit robinet de l’appareil voulu.",
+   "Allumez, attendez quelques secondes que l’air sorte du tuyau.",
+   "Quand vous partez : fermez tout."
+  ],
+  "solutions": [
+   {
+    "nom": "Prise en main au magasin",
+    "pour": "Le premier jour",
+    "plus": "On vous montre chaque robinet",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Détecteur de gaz et de monoxyde",
+    "pour": "Tous les véhicules avec gaz",
+    "plus": "Alerte avant le danger",
+    "moins": "À remplacer à leur date",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Contrôle gaz complet",
+    "pour": "Véhicule d’occasion",
+    "plus": "On repart de zéro",
+    "moins": "Payant",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Trois interdits : boucher une grille, se chauffer avec la plaque, chercher une fuite avec une flamme.",
+  "astuce": "",
+  "voir": [
+   "gaz-changer-bouteille",
+   "gaz-odeur",
+   "p_detecteur",
+   "x_co_alarme",
+   "cuisine-aerer"
+  ],
+  "sources": [
+   {
+    "url": "https://helpcenter.hymer.com/hc/fr-be/article_attachments/26537866619549",
+    "titre": "Mode d’emploi d’un camping-car Hymer (2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/f-19738-notice_technique.pdf",
+    "titre": "Notice du détendeur à capteur de choc MonoControl CS (Truma)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://sante.gouv.fr/intoxications-par-le-monoxyde-de-carbone-adopter-les-bons-gestes-peut-sauver-des-vies",
+    "titre": "Ministère de la Santé : monoxyde de carbone, les bons gestes",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-ski-preparer",
+  "theme": "gaz",
+  "type": "projet",
+  "titre": "Combien de gaz emporter pour une semaine au ski ?",
+  "mots": [
+   "gaz pour le ski",
+   "combien de bouteilles pour une semaine au ski",
+   "gaz montagne",
+   "hiver camping car gaz",
+   "propane ski",
+   "autonomie chauffage montagne",
+   "station de ski gaz",
+   "vacances de février gaz",
+   "consommation gaz hiver"
+  ],
+  "reponse": "Comptez 3 kg par jour quand il gèle, donc environ 21 kg pour 7 jours : deux bouteilles de 13 kg de propane. Par −5 °C et moins, prévoyez un échange en cours de semaine.",
+  "verifier": [
+   {
+    "quoi": "Le nombre de nuits",
+    "comment": "Multipliez par 3 kg (4 à 6 kg si votre véhicule est peu isolé).",
+    "si": "Le résultat dépasse votre stock : repérez un point de vente dans la vallée."
+   },
+   {
+    "quoi": "La prise du terrain",
+    "comment": "Demandez l’ampérage.",
+    "si": "10 A ou plus : un chauffage électrique d’appoint économise beaucoup de gaz."
+   }
+  ],
+  "etapes": [
+   "Une semaine avant : pesez les bouteilles, vérifiez les dates du tuyau.",
+   "Prenez du propane, pas du butane.",
+   "Notez deux points de vente, avec leurs horaires du dimanche.",
+   "Sur place : dégagez chaque matin la neige de la cheminée du chauffage, des grilles et du toit."
+  ],
+  "solutions": [
+   {
+    "nom": "Deux bouteilles pleines de propane",
+    "pour": "Une semaine",
+    "plus": "Simple",
+    "moins": "Environ 50 kg",
+    "budget": "70 à 95 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Place avec branchement électrique",
+    "pour": "Famille, gros froid",
+    "plus": "Moins de gaz, frigo sur la prise",
+    "moins": "Plus cher, à réserver",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Bascule automatique entre deux bouteilles",
+    "pour": "Tous les hivers",
+    "plus": "Pas de panne de nuit",
+    "moins": "Pose",
+    "budget": "environ 220 € avant pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "11 kg : 3 à 5 jours en hiver",
+   "Trois semaines d’hiver : environ 65 kg"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "gaz-duree-bouteille",
+   "p_froid",
+   "gaz-bascule-automatique",
+   "frigo-neige",
+   "gaz-detendeur-givre"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/gasverbrauch-im-reisemobil/",
+    "titre": "promobil : la consommation de gaz en camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://camperstyle.de/11-kg-gasflasche-im-wohnmobil-wie-lange-reicht-sie-wirklich-mit-kostenlosem-verbrauchsrechner-423990/",
+    "titre": "CamperStyle : combien de temps dure une bouteille de 11 kg",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/chauffer-son-camping-car.php",
+    "titre": "TCS : chauffer son camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/werkstatt/8-tipps-fuers-wintercamping-mit-dem-wohnmobil-fit-in-den-winter/",
+    "titre": "promobil : 8 conseils pour l’hiver",
+    "langue": "de"
    }
   ],
   "confiance": "élevée"
