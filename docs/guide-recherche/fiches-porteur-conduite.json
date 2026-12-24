@@ -1,0 +1,1303 @@
+[
+ {
+  "id": "panne-autoroute",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Je tombe en panne sur l'autoroute : qui appeler et combien ça coûte ?",
+  "mots": [
+   "panne autoroute",
+   "en rade sur l'autoroute",
+   "dépanneuse autoroute",
+   "borne orange",
+   "remorquage autoroute prix",
+   "bande d'arrêt d'urgence",
+   "assistance interdite autoroute",
+   "tarif dépannage autoroute",
+   "tomber en panne sur la voie rapide",
+   "je suis en panne que faire"
+  ],
+  "reponse": "Mettez-vous à l'abri derrière la glissière, puis appelez depuis une borne orange (ou le 112). En France, seul un dépanneur agréé a le droit de venir sur l'autoroute : votre assistance vous rembourse ensuite, elle ne vient pas. Jusqu'à 3,5 tonnes, le prix est fixé par l'État ; au-dessus, il est libre.",
+  "verifier": [
+   {
+    "quoi": "Le poids maximum écrit sur la carte grise",
+    "comment": "Regardez la case F.2 (PTAC).",
+    "si": "3 500 kg ou moins : tarif fixé. Plus de 3 500 kg : prix libre, demandez le montant avant de faire partir la dépanneuse."
+   },
+   {
+    "quoi": "L'endroit exact",
+    "comment": "Lisez le numéro sur la borne ou le petit panneau kilométrique, et notez le sens de circulation.",
+    "si": "Avec la borne orange, votre position est connue tout de suite."
+   }
+  ],
+  "etapes": [
+   "Feux de détresse, puis arrêtez-vous le plus à droite possible sur la bande d'arrêt d'urgence, mieux encore sur une aire si le véhicule roule encore.",
+   "Enfilez les gilets avant de sortir. Tout le monde sort côté droit, y compris les enfants ; les animaux restent tenus.",
+   "Passez derrière la glissière de sécurité et éloignez-vous du véhicule.",
+   "Appelez depuis la borne orange, ou le 112. Dites tout de suite : camping-car, longueur, hauteur, poids maximum.",
+   "Demandez le prix et la destination avant le remorquage : aire, atelier du dépanneur ou lieu choisi près de la sortie.",
+   "Gardez la facture et prévenez votre assistance : elle rembourse souvent tout ou partie, et prend le relais après la sortie de l'autoroute."
+  ],
+  "solutions": [
+   {
+    "nom": "Dépanneur agréé de l'autoroute",
+    "pour": "Obligatoire sur autoroute et route express",
+    "plus": "Prix connu jusqu'à 3,5 t, arrivée visée en 30 minutes (60 au-dessus de 3,5 t chez un exploitant)",
+    "moins": "À payer sur place, puis à se faire rembourser",
+    "budget": "151 € sur place ; 186,72 € avec remorquage entre 1,8 et 3,5 t ; + 50 % soir, nuit, week-end et jours fériés",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Contrat d'assistance avec prise en charge du camping-car",
+    "pour": "À vérifier avant de partir",
+    "plus": "Rembourse l'autoroute et organise la suite : garage, hôtel, retour",
+    "moins": "Plafond souvent proche de 300 € sur autoroute",
+    "budget": "Compris dans l'assurance ou en option",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Tarif 2026, soir, nuit, week-end et jours fériés : 226,50 € sur place, 280,08 € avec remorquage (1,8 à 3,5 t).",
+   "Le remorquage au tarif fixé va jusqu'à l'aire, l'atelier du dépanneur, ou un lieu à moins de 5 km de la sortie. Plus loin, le prix est libre.",
+   "Tarif 2026 : 151 € pour un dépannage sur place (30 minutes de réparation comprises).",
+   "Tarif 2026 : 186,72 € pour remorquer un véhicule de plus de 1,8 t et de moins de 3,5 t.",
+   "La majoration de 50 % s'applique entre 18 h et 8 h, le week-end et les jours fériés."
+  ],
+  "attention": "Ne réparez rien et n'attendez jamais dans le véhicule sur la bande d'arrêt d'urgence. Le triangle ne se pose pas si sa mise en place vous met en danger.",
+  "astuce": "Collez près du volant une fiche avec longueur, hauteur, poids maximum et numéro d'assistance.",
+  "voir": [
+   "panne-route",
+   "remorquage-camping-car",
+   "panne-etranger",
+   "start"
+  ],
+  "sources": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15073?lang=fr",
+    "titre": "Service Public : tarifs de dépannage sur autoroute 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/conseils/autoroute-mode-demploi/depannage-autoroute/",
+    "titre": "VINCI Autoroutes : dépannage sur autoroute",
+    "langue": "fr"
+   },
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.justice.fr/fiche/depannage-autoroute-regles-tarifs",
+    "titre": "Justice.fr : dépannage sur autoroute, règles et tarifs",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/frankreichs-autobahnen-kein-adac-schutz-bei-pannen/",
+    "titre": "promobil : panne sur autoroute française, règles pour les camping-cars",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "panne-route",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Je suis en panne sur la route : les gestes dans l'ordre",
+  "mots": [
+   "en panne au bord de la route",
+   "en rade",
+   "triangle",
+   "gilet jaune",
+   "feux de détresse",
+   "camping-car immobilisé",
+   "que faire en cas de panne",
+   "voyant rouge je m'arrête",
+   "dépannage camping-car",
+   "ça marche plus",
+   "panne de moteur"
+  ],
+  "reponse": "Mettez d'abord les personnes à l'abri, signalez le véhicule, puis cherchez la panne. Le gilet se met avant de sortir, le triangle se pose si le véhicule gêne. Un voyant rouge ou un bruit qui touche les freins ou la direction : on ne repart pas.",
+  "verifier": [
+   {
+    "quoi": "La couleur du voyant",
+    "comment": "Regardez le tableau de bord sans couper tout de suite le contact.",
+    "si": "Rouge : arrêt immédiat, moteur coupé. Orange : vous pouvez souvent rouler doucement jusqu'à un garage. Le détail est dans la liste des voyants."
+   },
+   {
+    "quoi": "Les causes toutes bêtes",
+    "comment": "Jauge de gazole, levier de vitesses au point mort ou sur P, clé bien reconnue, coupe-batterie resté ouvert.",
+    "si": "Une de ces causes trouvée : vous repartez sans dépanneur."
+   },
+   {
+    "quoi": "Sous le véhicule",
+    "comment": "Regardez, sans vous glisser dessous, s'il coule un liquide.",
+    "si": "Flaque colorée ou odeur de gazole : ne redémarrez pas."
+   },
+   {
+    "quoi": "La batterie du moteur",
+    "comment": "Tournez la clé : écoutez.",
+    "si": "Un clac-clac rapide ou plus rien : batterie à plat, voyez la fiche des câbles."
+   }
+  ],
+  "etapes": [
+   "Feux de détresse, arrêt le plus loin possible de la chaussée, frein à main serré.",
+   "Gilet pour tous, sortie du côté opposé à la circulation, passagers à l'écart.",
+   "Triangle bien avant le véhicule s'il gêne, surtout près d'un virage ou d'un sommet de côte.",
+   "Fermez le gaz si le véhicule est penché ou accidenté.",
+   "Faites les quatre vérifications ci-dessus.",
+   "Appelez l'assistance avec : adresse ou position du téléphone, longueur, hauteur, poids, panne décrite en une phrase, nombre de personnes et animaux."
+  ],
+  "solutions": [
+   {
+    "nom": "Booster de démarrage portable",
+    "pour": "Batterie du moteur à plat",
+    "plus": "Repartir seul, sans autre véhicule",
+    "moins": "À recharger tous les 3 à 6 mois",
+    "budget": "60 à 290 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Contrat d'assistance qui prend le poids et la taille de votre véhicule",
+    "pour": "Tous les cas",
+    "plus": "Dépannage, hôtel, retour",
+    "moins": "Limites de longueur et de poids à lire",
+    "budget": "Compris ou en option",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Gilet à portée de main et triangle à bord sont obligatoires en France ; ne pas les utiliser quand il le faut coûte une amende de 4e classe."
+  ],
+  "attention": "Odeur de gazole, fumée ou odeur de brûlé : éloignez tout le monde et appelez le 112 ou le 18.",
+  "astuce": "Rangez gilets, lampe frontale et triangle en cabine, pas dans la soute du côté de la route.",
+  "voir": [
+   "panne-autoroute",
+   "remorquage-camping-car",
+   "demarrer-cables",
+   "dash",
+   "start",
+   "p_modedegrade",
+   "x_panneseche"
+  ],
+  "sources": [
+   {
+    "url": "https://codes.droit.org/PDF/Code%20de%20la%20route.pdf",
+    "titre": "Code de la route, édition du 22 décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15073?lang=fr",
+    "titre": "Service Public : tarifs de dépannage sur autoroute 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.amv.fr/docs/Docs/DG_CAMPINGCARAssistance_EA.pdf",
+    "titre": "Exemple de contrat d'assistance camping-car (AMV / Europ Assistance)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "remorquage-camping-car",
+  "theme": "porteur",
+  "type": "manque",
+  "titre": "L'assistance peut-elle vraiment remorquer mon camping-car ?",
+  "mots": [
+   "assistance camping-car",
+   "assistance refuse",
+   "trop long pour la dépanneuse",
+   "trop lourd",
+   "plateau trop petit",
+   "remorquer camping-car",
+   "remorquage plus de 3,5 t",
+   "assistance 0 km",
+   "garantie dépannage poids longueur",
+   "dépanneuse poids lourd",
+   "l'assurance veut pas venir"
+  ],
+  "reponse": "Pas toujours. Beaucoup de contrats s'arrêtent à 3,5 tonnes, et certains fixent une longueur, une hauteur ou une somme maximum. Lisez trois lignes de votre contrat avant de partir : poids, dimensions, plafond de remorquage.",
+  "verifier": [
+   {
+    "quoi": "Le poids accepté",
+    "comment": "Cherchez « PTAC » ou « 3,5 tonnes » dans les conditions d'assistance.",
+    "si": "Limite à 3,5 t et votre carte grise dit plus : vous n'êtes pas couvert, demandez une extension écrite."
+   },
+   {
+    "quoi": "Les dimensions acceptées",
+    "comment": "Cherchez longueur, largeur, hauteur. Comparez avec le véhicule mesuré avec porte-vélos, antenne et climatiseur.",
+    "si": "Un seul chiffre dépassé peut suffire à un refus."
+   },
+   {
+    "quoi": "Le plafond et la distance",
+    "comment": "Cherchez le montant maximum et le rayon de remorquage.",
+    "si": "Exemple lu : 50 km et 250 € (300 € sur voie de l'État). Au-delà, vous payez."
+   },
+   {
+    "quoi": "Les cas exclus",
+    "comment": "Cherchez crevaison, erreur de carburant, panne sèche, gazole figé, enlisement.",
+    "si": "Enlisement ou crevaison absents : c'est le cas le plus fréquent en camping-car, demandez une réponse écrite."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Relire et compléter le contrat actuel",
+    "pour": "Tout le monde",
+    "plus": "Souvent gratuit ou peu cher",
+    "moins": "Il faut une réponse écrite avec vos dimensions",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Assistance prévue pour les camping-cars",
+    "pour": "Plus de 3,5 t, plus de 7 m, longs voyages",
+    "plus": "Limites plus hautes, retour des passagers et du véhicule",
+    "moins": "À comparer : franchise en kilomètres, pays couverts",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Dépanneur poids lourd payé directement",
+    "pour": "Contrat insuffisant",
+    "plus": "Matériel adapté",
+    "moins": "Prix libre : devis avant d'intervenir",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Exemple d'un club autrichien : camping-cars acceptés jusqu'à 7,5 t, 7,50 m de long et 3,50 m de haut.",
+   "Exemple d'un contrat français : véhicules jusqu'à 3,5 t seulement, remorquage pris en charge jusqu'à 250 €."
+  ],
+  "attention": "Ne vous faites pas tirer par un autre véhicule avec une corde : sans moteur, freins et direction deviennent très durs. La notice Fiat interdit les câbles souples et demande de ne pas lancer le moteur pendant le remorquage.",
+  "astuce": "Demandez au dépanneur d'attacher le camping-car par les roues ou les points prévus, et de contrôler le porte-à-faux arrière sur la rampe du plateau.",
+  "voir": [
+   "panne-autoroute",
+   "panne-etranger",
+   "porte-a-faux"
+  ],
+  "sources": [
+   {
+    "url": "https://www.amv.fr/docs/Docs/DG_CAMPINGCARAssistance_EA.pdf",
+    "titre": "Exemple de contrat d'assistance camping-car (AMV / Europ Assistance)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.oeamtc.at/schutzbrief_info/58/",
+    "titre": "ÖAMTC : limites de la protection dépannage",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.vinci-autoroutes.com/fr/conseils/autoroute-mode-demploi/depannage-autoroute/",
+    "titre": "VINCI Autoroutes : dépannage sur autoroute",
+    "langue": "fr"
+   },
+   {
+    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
+    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "panne-etranger",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Je tombe en panne à l'étranger : comment ne pas me faire avoir ?",
+  "mots": [
+   "panne à l'étranger",
+   "garage étranger",
+   "panne espagne",
+   "panne italie",
+   "panne portugal",
+   "rapatriement camping-car",
+   "devis garage étranger",
+   "arnaque garage",
+   "panne maroc",
+   "mon camion est en rade à l'étranger"
+  ],
+  "reponse": "Appelez votre assistance avant le garage : si vous faites réparer ou remorquer sans son accord, elle peut refuser de payer. Demandez un devis écrit et signez-le seulement après l'avoir compris : dans tous les pays, un devis signé vous engage.",
+  "verifier": [],
+  "etapes": [
+   "En danger ou blessé : 112, partout en Europe.",
+   "Appelez le numéro d'assistance de votre assurance et notez le numéro de dossier.",
+   "Sans assistance : dépanneur local, prix demandé avant le remorquage. Il ne sera pas remboursé.",
+   "Au garage : devis écrit avec pièces, main-d'œuvre et délai. Beaucoup de garages européens n'en font pas si vous ne le demandez pas.",
+   "Gardez une photo du compteur, du tableau de bord et de l'état du véhicule au dépôt.",
+   "À la fin : facture complète avec nom et adresse du garage, travaux, pièces remplacées et somme payée.",
+   "Un souci après la réparation : signalez-le tout de suite et par écrit ; au Portugal et en Espagne, le garage doit vous donner une fiche de réclamation."
+  ],
+  "solutions": [
+   {
+    "nom": "Assistance valable dans les pays traversés",
+    "pour": "Avant de partir",
+    "plus": "Remorquage, hôtel, retour",
+    "moins": "Vérifier la liste des pays et la durée maximum du voyage",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Garage du réseau de la marque du porteur",
+    "pour": "Panne moteur, véhicule sous garantie",
+    "plus": "Outils, pièces et garantie reconnus en Europe",
+    "moins": "Délais en été",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Centre européen des consommateurs",
+    "pour": "Litige avec un garage de l'Union européenne",
+    "plus": "Aide gratuite et en français",
+    "moins": "Il faut les papiers écrits",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "En Italie, si vous renoncez après un devis, le garage peut facturer environ 10 % du montant annoncé."
+  ],
+  "attention": "Le véhicule n'est en général rapatrié que si la réparation sur place n'est pas possible : prévoyez papiers, médicaments et argent pour quelques jours.",
+  "astuce": "Traduisez la panne avant l'appel : « ne démarre pas », « perd du liquide », « voyant rouge » suffisent.",
+  "voir": [
+   "panne-route",
+   "remorquage-camping-car",
+   "conduire-etranger-papiers"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/30813-panne-de-camping-car-a-letranger-les-erreurs-a-eviter-absolument/",
+    "titre": "Camping-car.com : panne à l'étranger, erreurs à éviter (d'après le Centre européen des consommateurs)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.amv.fr/docs/Docs/DG_CAMPINGCARAssistance_EA.pdf",
+    "titre": "Exemple de contrat d'assistance camping-car (AMV / Europ Assistance)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "demarrer-cables",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Ma batterie moteur est à plat : comment démarrer avec des câbles ou un booster ?",
+  "mots": [
+   "batterie moteur à plat",
+   "batterie à plat",
+   "câbles de démarrage",
+   "pinces croco",
+   "booster",
+   "démarrer avec une autre voiture",
+   "clac clac",
+   "ça démarre plus",
+   "rien au démarreur",
+   "batterie morte",
+   "démarreur portable",
+   "ponter les batteries",
+   "batterie du porteur"
+  ],
+  "reponse": "Rouge sur le plus, noir sur une masse métallique du moteur, jamais directement sur le moins de la batterie à plat. Sur beaucoup de fourgons, la batterie est sous le plancher de la cabine, mais une prise « plus » est prévue sous le capot, sous une petite trappe.",
+  "verifier": [
+   {
+    "quoi": "Est-ce bien la batterie ?",
+    "comment": "Multimètre sur 20 V continu, fil rouge sur le plus, fil noir sur le moins, véhicule arrêté depuis 2 heures.",
+    "si": "Plus de 12,7 V : pleine, la panne est ailleurs. 12,3 V : à moitié. Moins de 12,2 V : vide, à recharger tout de suite."
+   },
+   {
+    "quoi": "Le bruit à la clé",
+    "comment": "Tournez la clé et écoutez.",
+    "si": "Clac-clac rapide ou voyants qui faiblissent : batterie. Un seul clac fort avec de bons voyants : démarreur, atelier."
+   },
+   {
+    "quoi": "Le témoin de la clé",
+    "comment": "Regardez si le voyant antidémarrage reste allumé.",
+    "si": "Allumé : essayez l'autre clé, ce n'est pas la batterie."
+   }
+  ],
+  "etapes": [
+   "Coupez tout : contact, phares, ventilation. Les deux véhicules ne se touchent pas.",
+   "Ouvrez la trappe du pôle positif sous le capot (la notice du porteur montre où elle est).",
+   "Câble rouge : plus de la batterie à plat, puis plus de l'autre batterie.",
+   "Câble noir : moins de l'autre batterie, puis point de masse métallique de votre moteur, loin de la batterie.",
+   "Démarrez le véhicule qui aide, attendez quelques minutes, puis démarrez le vôtre.",
+   "Retirez les câbles dans l'ordre inverse, sans que les pinces se touchent.",
+   "Roulez au moins une heure, puis rechargez la batterie avec un chargeur : la route seule ne la remplit pas.",
+   "Après deux ou trois essais sans succès, arrêtez : ne videz pas l'autre batterie."
+  ],
+  "solutions": [
+   {
+    "nom": "Câbles de démarrage de forte section",
+    "pour": "Un autre véhicule est là",
+    "plus": "Pas cher, ne tombe jamais en panne",
+    "moins": "Il faut une autre batterie de taille proche",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Booster lithium portable",
+    "pour": "Voyager seul",
+    "plus": "Démarre sans autre véhicule",
+    "moins": "À garder chargé et à l'abri du gel ; viser au moins 1 000 A pour un diesel de 2,2 à 2,3 litres",
+    "budget": "60 à 290 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Chargeur de maintien branché en 230 V",
+    "pour": "Véhicule qui dort",
+    "plus": "Évite la panne et rallonge la vie de la batterie",
+    "moins": "Il faut une prise",
+    "budget": "à partir de 75 € environ",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Batterie moteur neuve",
+    "pour": "Batterie de plus de 5 ans, ou qui retombe après une charge complète",
+    "plus": "Règle le problème",
+    "moins": "Sur un véhicule avec arrêt automatique du moteur, il faut le bon type de batterie",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Batterie au repos : plus de 12,70 V = 100 %, 12,55 V = 75 %, 12,32 V = 50 %, 12,18 V = 25 %.",
+   "Moteur tournant, on doit lire entre 13,7 et 14,7 V : sinon l'alternateur ne charge pas."
+  ],
+  "attention": "La batterie dégage un gaz qui peut exploser : ni flamme, ni cigarette, ni étincelle à côté. Ne reliez jamais les deux pôles « moins » entre eux et ne démarrez jamais en poussant ou en tirant : le pot catalytique peut être détruit.",
+  "astuce": "La batterie de la cellule n'est pas une batterie de démarrage : ne branchez pas un booster sur une batterie cellule au lithium.",
+  "voir": [
+   "start",
+   "p_batmoteur",
+   "x_batmot230",
+   "x_espbatterie",
+   "immobilisation-hiver"
+  ],
+  "sources": [
+   {
+    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
+    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.futura-sciences.com/tech/comparatifs/meilleur-booster-de-batterie-comparatif",
+    "titre": "Futura : comparatif des boosters de démarrage",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.quechoisir.org/glossaire-batteries-de-voiture-glossaire-n15961/",
+    "titre": "Que Choisir : tension et charge d'une batterie de voiture",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.ad.fr/guides/guide-conseil/batterie-alternateur-demarreur/tension-batterie-voiture",
+    "titre": "AD : tension normale d'une batterie",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "changer-roue",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Changer une roue de camping-car : par quoi commencer ?",
+  "mots": [
+   "changer une roue",
+   "mettre la roue de secours",
+   "cric camping-car",
+   "cric trop faible",
+   "point de levage",
+   "démonter une roue",
+   "boulons de roue bloqués",
+   "clé en croix",
+   "où mettre le cric",
+   "roue de secours sous le véhicule",
+   "treuil roue de secours"
+  ],
+  "reponse": "Faites-le seulement sur un sol plat et dur, loin de la circulation, et si vous avez déjà essayé une fois. Sinon, appelez l'assistance : la roue est lourde, le véhicule aussi, et sur l'autoroute c'est interdit de fait.",
+  "verifier": [
+   {
+    "quoi": "La roue de secours existe-t-elle ?",
+    "comment": "Regardez sous l'arrière et dans les soutes. Beaucoup de véhicules récents n'ont qu'un kit.",
+    "si": "Pas de roue : voyez la fiche du kit anticrevaison."
+   },
+   {
+    "quoi": "Elle descend ?",
+    "comment": "À la maison, une fois par an, faites descendre le treuil avec la manivelle fournie.",
+    "si": "Bloquée ou rouillée : faites-la dégripper et graisser à l'atelier avant l'été."
+   },
+   {
+    "quoi": "Sa pression",
+    "comment": "Contrôlez-la en même temps que les autres, à la pression la plus forte des deux essieux.",
+    "si": "Une roue de secours dégonflée ne sert à rien."
+   }
+  ],
+  "etapes": [
+   "Sol plat et dur, frein à main serré, première vitesse ou P, cales sous la roue opposée, passagers dehors et à l'abri.",
+   "Desserrez les boulons d'un seul tour, roue encore au sol.",
+   "Placez le cric du véhicule sur le point de levage le plus proche de la roue (dessin dans la notice). Attention au marchepied.",
+   "Levez juste assez pour que la roue tourne.",
+   "Enlevez les boulons, changez la roue, faces d'appui propres et sèches.",
+   "Revissez à la main, baissez le véhicule, puis serrez en étoile, à la clé dynamométrique si possible.",
+   "Recontrôlez le serrage après 50 km."
+  ],
+  "solutions": [
+   {
+    "nom": "Assistance",
+    "pour": "Sur route fréquentée, sous la pluie, seul, véhicule lourd",
+    "plus": "Sans danger pour vous",
+    "moins": "Vérifier que la crevaison est couverte",
+    "budget": "Compris dans beaucoup de contrats",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Cric bouteille adapté au poids par essieu et clé dynamométrique",
+    "pour": "Ceux qui voyagent loin",
+    "plus": "Plus stable et moins fatigant que le cric d'origine",
+    "moins": "Lourd, à placer au bon endroit",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Tapis de sol et gants",
+    "pour": "Roue rangée sous le châssis",
+    "plus": "Moins de boue, moins de peine",
+    "moins": "",
+    "budget": "quelques euros",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Le resserrage après 50 km est demandé par les notices.",
+   "Le cric d'origine d'un fourgon pèse environ 4,5 kg et ne sert qu'à changer une roue."
+  ],
+  "attention": "Ne passez jamais une partie du corps sous un véhicule posé sur un cric. Ne graissez pas les boulons. N'utilisez pas les vérins de stabilisation pour lever la roue.",
+  "astuce": "Entraînez-vous une fois chez vous : vous saurez où est la clé, si le cric passe et si les boulons se desserrent.",
+  "voir": [
+   "crevaison-sans-roue",
+   "kit-anticrevaison",
+   "p_crevaison"
+  ],
+  "sources": [
+   {
+    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
+    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://docs.campingcar-infos.com/docs/Hobby/Hobby%202022%20ModeEmploi%20Vans%20Vantana.pdf",
+    "titre": "Mode d'emploi fourgons Hobby Vantana 2022",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/articles/Changer-une-roue-14.html",
+    "titre": "Camping-car Plus : changer une roue de camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "kit-anticrevaison",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Comment se servir du kit anticrevaison, et quand ne sert-il à rien ?",
+  "mots": [
+   "kit anti crevaison",
+   "bombe anti crevaison",
+   "fix and go",
+   "mousse pneu",
+   "liquide colmatant",
+   "clou dans le pneu",
+   "vis dans le pneu",
+   "réparer un pneu",
+   "compresseur 12v pneu",
+   "mèche pneu"
+  ],
+  "reponse": "Il bouche un petit trou dans la bande de roulement (4 mm au plus) pour aller au garage, à 80 km/h maximum. Il ne répare ni un flanc coupé, ni un pneu qui a roulé à plat. Ne retirez pas le clou.",
+  "verifier": [
+   {
+    "quoi": "Où est le trou ?",
+    "comment": "Regardez la bande qui touche la route puis les flancs.",
+    "si": "Bande de roulement, petit trou : le kit peut aller. Flanc, coupure, hernie : assistance."
+   },
+   {
+    "quoi": "Avez-vous roulé à plat ?",
+    "comment": "Touchez le flanc : trace noire, caoutchouc qui s'effrite, pli tout autour.",
+    "si": "Oui : le pneu est mort, même s'il se regonfle."
+   },
+   {
+    "quoi": "La date de la bouteille",
+    "comment": "Lisez-la sur le flacon.",
+    "si": "Dépassée : à remplacer, le produit sèche."
+   },
+   {
+    "quoi": "La force du compresseur",
+    "comment": "Lisez la pression maximum sur l'étiquette.",
+    "si": "Moins de 6 bars : il ne remettra pas un pneu à 5 ou 5,5 bars."
+   }
+  ],
+  "etapes": [
+   "Mettez-vous en sécurité, laissez le clou ou la vis en place.",
+   "Secouez la bouteille, vissez le tuyau sur la valve, branchez le compresseur 12 V, moteur tournant.",
+   "Gonflez jusqu'à la pression demandée. Si la pression ne monte pas, arrêtez : c'est l'assistance. Ne laissez pas tourner le compresseur plus de 20 minutes de suite, il surchauffe.",
+   "Collez l'étiquette « 80 km/h » près du volant et roulez quelques kilomètres pour répartir le produit.",
+   "Recontrôlez la pression. Elle a encore chuté : ne roulez plus.",
+   "Faites voir le pneu à un professionnel le jour même ou le lendemain."
+  ],
+  "solutions": [
+   {
+    "nom": "Kit anticrevaison grand format (700 ml), prévu pour utilitaire et camping-car",
+    "pour": "Petit trou",
+    "plus": "Repart sans dépanneur, léger",
+    "moins": "Ne marche pas sur le flanc ; pneu souvent perdu",
+    "budget": "environ 60 €, plus le compresseur",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Compresseur 12 V jusqu'à 8 ou 10 bars, avec manomètre",
+    "pour": "Tous les voyages",
+    "plus": "Sert aussi à remettre la bonne pression chaque mois",
+    "moins": "Lent sur un gros pneu",
+    "budget": "40 à 100 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Roue de secours transportée",
+    "pour": "Voyages loin des garages",
+    "plus": "Règle aussi les flancs déchirés",
+    "moins": "Environ 30 kg à compter dans la charge",
+    "budget": "sur devis",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Trou maximum réparable indiqué par deux constructeurs : 4 mm.",
+   "Le produit s'emploie entre − 20 °C et + 50 °C et porte une date limite.",
+   "Vitesse maximum après réparation : 80 km/h."
+  ],
+  "attention": "Une réparation au kit est provisoire. Le produit est irritant : gants, et rien dans les yeux. Prévenez le monteur qu'il y a du produit dans le pneu.",
+  "astuce": "Une petite bombe à 7 € pour voiture ne suffit pas sur un gros pneu : prenez un produit prévu pour utilitaire.",
+  "voir": [
+   "crevaison-sans-roue",
+   "changer-roue",
+   "p_crevaison",
+   "f_pneus_gonfle"
+  ],
+  "sources": [
+   {
+    "url": "https://docs.campingcar-infos.com/docs/Hobby/Hobby%202022%20ModeEmploi%20Vans%20Vantana.pdf",
+    "titre": "Mode d'emploi fourgons Hobby Vantana 2022",
+    "langue": "fr"
+   },
+   {
+    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
+    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/tests-conseils/conseils/pneus/crevaison.php",
+    "titre": "TCS : kits anticrevaison testés",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "crevaison-sans-roue",
+  "theme": "porteur",
+  "type": "manque",
+  "titre": "Je n'ai pas de roue de secours : est-ce grave, et que prévoir ?",
+  "mots": [
+   "pas de roue de secours",
+   "roue de secours camping-car",
+   "ajouter une roue de secours",
+   "berceau roue de secours",
+   "crevaison en vacances",
+   "pneu introuvable",
+   "faut-il une roue de secours",
+   "kit ou roue de secours"
+  ],
+  "reponse": "Pas pour des vacances en Europe, si vous avez un kit prévu pour utilitaire, un compresseur assez fort et une assistance qui dépanne votre poids. Pour les pistes, le grand Nord ou les pays peu équipés, emportez une vraie roue ou au moins un pneu de votre taille.",
+  "verifier": [
+   {
+    "quoi": "Ce que vous avez à bord",
+    "comment": "Cherchez sous l'arrière, dans la soute et sous le siège passager.",
+    "si": "Rien du tout : prenez au moins le kit et le compresseur avant de partir."
+   },
+   {
+    "quoi": "La taille exacte des pneus",
+    "comment": "Lisez le flanc : par exemple 225/75 R16 CP 118R.",
+    "si": "Photographiez-la : c'est la première question de l'assistance."
+   },
+   {
+    "quoi": "La place et la charge restante",
+    "comment": "Pesez le véhicule chargé.",
+    "si": "Moins de 50 kg de marge : la roue vous mettrait en surcharge, préférez le kit."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Kit pour utilitaire et compresseur puissant",
+    "pour": "Vacances en Europe",
+    "plus": "Léger, environ 3 kg",
+    "moins": "Inutile sur un flanc déchiré",
+    "budget": "100 à 160 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Assistance qui couvre la crevaison",
+    "pour": "Tous",
+    "plus": "Quelqu'un vient avec le matériel",
+    "moins": "Attente, pneu CP pas toujours en stock le week-end",
+    "budget": "Compris ou en option",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Roue complète dans la soute ou sous le châssis avec support homologué",
+    "pour": "Longs voyages, pistes",
+    "plus": "Vous repartez dans l'heure",
+    "moins": "Environ 30 kg, à placer si possible entre les essieux",
+    "budget": "sur devis",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Pneu seul, sans jante",
+    "pour": "Pays où votre taille est rare",
+    "plus": "Moins lourd",
+    "moins": "Il faut un monteur sur place",
+    "budget": "environ 200 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Une roue de secours pèse environ 30 kg : c'est ce que vous gagnez en charge sans elle."
+  ],
+  "attention": "Sur autoroute, ne changez jamais une roue vous-même : borne orange et derrière la glissière.",
+  "astuce": "Le pneu le plus vieux des quatre est souvent celui qui lâche : une date DOT à jour vaut mieux qu'une roue de secours de 12 ans.",
+  "voir": [
+   "kit-anticrevaison",
+   "changer-roue",
+   "pneus-age-dot",
+   "p_crevaison"
+  ],
+  "sources": [
+   {
+    "url": "https://docs.campingcar-infos.com/docs/Hobby/Hobby%202022%20ModeEmploi%20Vans%20Vantana.pdf",
+    "titre": "Mode d'emploi fourgons Hobby Vantana 2022",
+    "langue": "fr"
+   },
+   {
+    "url": "https://images.ace.de/dokumente/reise/infografik-womo-zuladung-mit-qa.pdf",
+    "titre": "ACE (automobile-club) : ce que pèsent les bagages et les options",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/tests-conseils/conseils/pneus/crevaison.php",
+    "titre": "TCS : crevaison, kits et roue de secours",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "pneus-cp",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Pneus CP, C ou été : lesquels mettre sur mon camping-car ?",
+  "mots": [
+   "pneus camping-car",
+   "pneu cp",
+   "pneu camping",
+   "différence cp et c",
+   "pneu camionnette",
+   "indice de charge",
+   "quel pneu acheter",
+   "112r",
+   "118r",
+   "changer les pneus",
+   "marque de pneu",
+   "pneu renforcé"
+  ],
+  "reponse": "Les pneus marqués CP sont faits pour les camping-cars : ils supportent une forte charge en permanence et de longs arrêts. Ils ne sont pas obligatoires ; des pneus C (camionnette) sont permis si la taille, l'indice de charge et l'indice de vitesse sont ceux de vos papiers.",
+  "verifier": [
+   {
+    "quoi": "La taille montée",
+    "comment": "Lisez le flanc : 225/75 R16 CP 118R, par exemple.",
+    "si": "CP = camping-car, C = camionnette, ni l'un ni l'autre = pneu de voiture : à faire changer."
+   },
+   {
+    "quoi": "L'indice de charge",
+    "comment": "C'est le nombre après la taille : 110 = 1 060 kg, 112 = 1 120 kg, 118 = 1 320 kg par pneu.",
+    "si": "Multipliez par deux et comparez avec le poids maximum de l'essieu (plaque du constructeur). Plus petit : pneus interdits pour vous."
+   },
+   {
+    "quoi": "La valve",
+    "comment": "Regardez si elle est en métal ou en caoutchouc.",
+    "si": "Au-dessus de 4,5 bars, il faut une valve métallique ou prévue pour la haute pression."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Pneu CP été",
+    "pour": "Climat doux, camping-car lourd de l'arrière",
+    "plus": "Meilleure tenue, accepte 0,75 bar de plus à l'arrière",
+    "moins": "Durcit sous 7 °C, peu d'adhérence sur la neige",
+    "budget": "environ 200 € pièce en 16 pouces",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Pneu CP ou C quatre saisons marqué montagne et flocon (3PMSF)",
+    "pour": "Rouler toute l'année, passer en montagne",
+    "plus": "Permis en zone montagne sans chaînes",
+    "moins": "Compromis entre été et hiver",
+    "budget": "200 à 225 € pièce en 16 pouces",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Pneu C hiver",
+    "pour": "Hivers longs, Nord de l'Europe",
+    "plus": "Adhérence sur la neige",
+    "moins": "À enlever l'été ; pression propre à un pneu C sur camping-car",
+    "budget": "sur devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Un pneu CP accepte 0,75 bar de plus qu'un pneu C en roue arrière simple, sans porter plus lourd."
+  ],
+  "attention": "Les deux pneus d'un même essieu doivent être identiques : même taille, même type, même pression.",
+  "astuce": "Faites monter les quatre valves neuves en même temps que les pneus : c'est la cause la plus bête d'une crevaison lente.",
+  "voir": [
+   "pression-pneus",
+   "pneus-4-saisons",
+   "pneus-age-dot",
+   "tyres"
+  ],
+  "sources": [
+   {
+    "url": "https://www.continental-tires.com/fr/fr/tire-knowledge/les-bons-pneus-pour-camping-car-securite/",
+    "titre": "Continental : pneus de camping-car, choix, marquage CP et pression",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.vroomly.com/blog/indice-de-charge-de-pneu-tout-ce-que-vous-devez-savoir/",
+    "titre": "Vroomly : tableau des indices de charge",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.matmut.fr/assurance/camping-car/conseils/regles-obligations-conduite-camping-car",
+    "titre": "Matmut : conduite en camping-car, les règles",
+    "langue": "fr"
+   },
+   {
+    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
+    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.allopneus.com/modele/pneu-auto/continental/camping-car/vancontact-camper/6e60dbc25c2ea9fd82aad26375aaa8ed",
+    "titre": "Allopneus : prix de pneus de camping-car (décembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "pression-pneus",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Quelle pression mettre dans les pneus de mon camping-car ?",
+  "mots": [
+   "pression pneus",
+   "gonfler pneus",
+   "5,5 bars",
+   "combien de bars",
+   "pression ducato",
+   "pression cp",
+   "pression avant arrière",
+   "pneu trop gonflé",
+   "ça tape sur les bosses",
+   "pression à froid",
+   "pression selon le poids",
+   "tableau de pression",
+   "bandenspanning"
+  ],
+  "reponse": "Partez toujours de l'étiquette du véhicule ou de la notice. Pour des pneus CP sur un fourgon de 3,5 t, c'est souvent 5 à 5,5 bars. Si vos essieux pesés sont bien plus légers que le maximum, le fabricant du pneu peut donner une pression plus basse, plus confortable.",
+  "verifier": [
+   {
+    "quoi": "Le type de pneu",
+    "comment": "Lisez CP ou C sur le flanc.",
+    "si": "La pression n'est pas la même : 5,5 bars pour un CP, 4 à 5 bars pour un C selon le modèle."
+   },
+   {
+    "quoi": "La pression, à froid",
+    "comment": "Le matin, avant de rouler, ou 2 heures après. Dévissez le bouchon, appuyez l'embout droit, lisez.",
+    "si": "Pneus chauds : 0,3 bar de plus est normal, ne dégonflez pas."
+   },
+   {
+    "quoi": "Le poids sur chaque essieu",
+    "comment": "Pesez le véhicule plein, passagers à bord.",
+    "si": "C'est ce poids, et non le poids total, qui permet de demander la bonne pression au fabricant du pneu."
+   },
+   {
+    "quoi": "L'usure",
+    "comment": "Regardez la bande de roulement.",
+    "si": "Usée au milieu : trop gonflé. Usée sur les deux bords : pas assez."
+   }
+  ],
+  "etapes": [
+   "Notez la pression de l'étiquette (porte conducteur, trappe à carburant ou notice).",
+   "Faites peser chaque essieu, chargé comme en vacances.",
+   "Demandez au fabricant de vos pneus, ou à un spécialiste, la pression pour ce poids. Ajoutez une marge de 0,2 à 0,3 bar, sans dépasser le maximum écrit sur le pneu.",
+   "Règle du calcul : à taille égale, la pression baisse un peu plus vite que la charge. Exemple d'un manufacturier pour du 225/75 R16 C : 4,75 bars pour 2 490 kg sur l'essieu, 3,5 bars pour 1 950 kg.",
+   "En cas de doute, gardez la pression de l'étiquette : trop gonflé est inconfortable, pas assez gonflé est dangereux."
+  ],
+  "solutions": [
+   {
+    "nom": "Station avec gonfleur pour utilitaires",
+    "pour": "Chaque mois",
+    "plus": "Gratuit ou presque",
+    "moins": "Beaucoup de gonfleurs s'arrêtent à 4 ou 5 bars",
+    "budget": "0 à 2 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Compresseur 12 V et manomètre à soi",
+    "pour": "Voyageurs réguliers",
+    "plus": "Mesure à froid, chez soi",
+    "moins": "Lent",
+    "budget": "40 à 100 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Capteurs de pression sur les valves",
+    "pour": "Ceux qui oublient de contrôler",
+    "plus": "Prévient pendant la route",
+    "moins": "Pile à changer, valve métallique nécessaire",
+    "budget": "à partir de 130 € environ",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Notice Fiat Ducato 2011 : 215/70 R15 CP = 5 bars avant, 5,5 arrière ; 225/75 R16 CP = 5,5 partout ; 225/75 R16 C sur camping-car = 5,2 partout.",
+   "Pneus C d'origine, même notice, 3 300 à 3 500 kg : 4,1 bars avant, 4,5 arrière.",
+   "Un pneu perd 0,1 à 0,3 bar par mois tout seul.",
+   "Avec des pneus neige, + 0,2 bar (notice Fiat)."
+  ],
+  "attention": "Un pneu trop peu gonflé chauffe et peut éclater. Ne descendez jamais sous la valeur du fabricant pour gagner en confort.",
+  "astuce": "Collez les deux valeurs sur le pare-soleil : plus de recherche à la station.",
+  "voir": [
+   "tyres",
+   "f_pneus_gonfle",
+   "p_tpms",
+   "peser-camping-car",
+   "pneus-cp"
+  ],
+  "sources": [
+   {
+    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
+    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://docs.campingcar-infos.com/docs/Hobby/Hobby%202022%20ModeEmploi%20Vans%20Vantana.pdf",
+    "titre": "Mode d'emploi fourgons Hobby Vantana 2022",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.continental-tires.com/fr/fr/tire-knowledge/les-bons-pneus-pour-camping-car-securite/",
+    "titre": "Continental : pneus de camping-car, choix, marquage CP et pression",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/weitere-ratgeber/optimaler-reifendruck-sicherheit-und-komfort-im-wohnmobil/",
+    "titre": "promobil : la bonne pression des pneus",
+    "langue": "de"
+   },
+   {
+    "url": "https://poesslforum.de/media/kunena/attachments/19643/ReifenluftdruckPossl.pdf",
+    "titre": "Relevé d'un propriétaire d'après le guide technique Continental 2020-2021",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "pneus-age-dot",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Comment lire l'âge de mes pneus, et quand les changer ?",
+  "mots": [
+   "âge des pneus",
+   "date pneu",
+   "dot pneu",
+   "code dot",
+   "pneu 6 ans",
+   "pneu 10 ans",
+   "pneu craquelé",
+   "lire la date sur un pneu",
+   "pneus vieux mais pas usés",
+   "durée de vie pneu",
+   "reifenalter"
+  ],
+  "reponse": "Cherchez « DOT » sur le flanc : les quatre derniers chiffres donnent la semaine et l'année (2721 = 27e semaine de 2021). Un constructeur de camping-cars demande de changer à 6 ans, le TCS (automobile-club suisse) à 8 ans, Michelin à 10 ans au plus tard, même s'il reste du dessin.",
+  "verifier": [
+   {
+    "quoi": "La date",
+    "comment": "Regardez les deux côtés du pneu : la date complète est parfois seulement à l'intérieur.",
+    "si": "Moins de 6 ans : contrôle visuel. À partir de 5 ans : à faire contrôler une fois par an. De 6 à 8 ans : à remplacer avant un grand voyage. Plus de 10 ans : ne roulez plus avec."
+   },
+   {
+    "quoi": "Les craquelures",
+    "comment": "Appuyez sur le flanc et regardez entre les sculptures.",
+    "si": "Fines lignes : à montrer. Fentes profondes, bosse, fil visible : ne roulez plus."
+   },
+   {
+    "quoi": "Le dessin",
+    "comment": "Glissez une jauge dans la rainure principale.",
+    "si": "1,6 mm : limite légale. Un constructeur conseille 3 mm l'été et 4 mm l'hiver."
+   },
+   {
+    "quoi": "La roue de secours",
+    "comment": "Même contrôle.",
+    "si": "Très vieille, elle ne sert qu'à aller au garage le plus proche."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Contrôle gratuit chez un spécialiste du pneu",
+    "pour": "Doute sur des craquelures",
+    "plus": "Avis extérieur",
+    "moins": "Demandez une réponse écrite",
+    "budget": "souvent gratuit",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Changer deux pneus à la fois, le même essieu",
+    "pour": "Usure inégale",
+    "plus": "Étale la dépense",
+    "moins": "Les deux pneus d'un essieu doivent être identiques",
+    "budget": "environ 400 € les deux en 16 pouces, sans le montage",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Changer les quatre",
+    "pour": "Même âge partout",
+    "plus": "Tranquille pour six ans",
+    "moins": "Dépense d'un coup",
+    "budget": "environ 800 à 900 € en 16 pouces, sans le montage",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "DOT 2721 = semaine 27, année 2021.",
+   "Limite légale : 1,6 mm ; conseil d'un constructeur : 3 mm en été, 4 mm en hiver."
+  ],
+  "attention": "Un pneu vieux peut éclater à pleine vitesse sans prévenir, surtout chargé et par forte chaleur.",
+  "astuce": "Au montage, lisez la date avant de payer : le TCS déconseille un pneu « neuf » fabriqué il y a plus de trois ans.",
+  "voir": [
+   "x_pneuage",
+   "pneu-eclate-chaleur",
+   "pneus-cp",
+   "tyres"
+  ],
+  "sources": [
+   {
+    "url": "https://docs.campingcar-infos.com/docs/Hobby/Hobby%202022%20ModeEmploi%20Vans%20Vantana.pdf",
+    "titre": "Mode d'emploi fourgons Hobby Vantana 2022",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/voyager-en-toute-securite/pneumatiques-des-caravanes-et-des-camping-cars.php",
+    "titre": "TCS : pneus des camping-cars, conseils d'un expert",
+    "langue": "fr"
+   },
+   {
+    "url": "https://africa.michelin.com/fr/auto/conseil/changer-pneus/combien-dure-un-pneu",
+    "titre": "Michelin : combien dure un pneu",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "courroie-distribution",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Faut-il changer la courroie de distribution si j'ai peu roulé ?",
+  "mots": [
+   "courroie de distribution",
+   "courroie crantée",
+   "distribution ducato",
+   "courroie 5 ans",
+   "kit distribution prix",
+   "moteur cassé courroie",
+   "courroie âge",
+   "30000 km et 8 ans",
+   "chaîne ou courroie"
+  ],
+  "reponse": "Oui : elle vieillit même à l'arrêt. Une notice Fiat Ducato (moteurs à courroie) la fait changer tous les 5 ans quel que soit le kilométrage, et tous les 4 ans en usage dur. Si elle casse, le moteur est détruit.",
+  "verifier": [
+   {
+    "quoi": "Courroie ou chaîne ?",
+    "comment": "Demandez au réseau de la marque avec le numéro du moteur ou de série.",
+    "si": "Chaîne : pas de changement prévu, on écoute les bruits. Courroie : elle a une date."
+   },
+   {
+    "quoi": "La date du dernier changement",
+    "comment": "Cherchez la facture, le carnet, ou l'étiquette collée sous le capot.",
+    "si": "Rien de sûr et véhicule d'occasion : considérez qu'elle est à faire."
+   },
+   {
+    "quoi": "La règle de votre moteur",
+    "comment": "Lisez le plan d'entretien : kilomètres ET années.",
+    "si": "C'est la première des deux limites atteinte qui compte."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Kit complet : courroie, galets et pompe à eau",
+    "pour": "Tous les moteurs à courroie",
+    "plus": "Tout est neuf, une seule main-d'œuvre",
+    "moins": "Demandez aussi le liquide de refroidissement neuf",
+    "budget": "600 à 1 000 € sur un Ducato 2.3",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Courroie d'accessoires en même temps",
+    "pour": "Même âge",
+    "plus": "Évite une panne d'alternateur ou de direction assistée",
+    "moins": "",
+    "budget": "à demander sur le devis",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Notice Fiat Ducato 2011 : 5 ans maximum, 4 ans en conditions rudes (froid, ville, ralenti, poussière).",
+   "Un réseau de garages indique 100 000 à 120 000 km ou 5 ans."
+  ],
+  "attention": "Ne démontez rien et ne laissez pas « tendre » une vieille courroie : elle se remplace.",
+  "astuce": "À l'achat d'un camping-car d'occasion, une distribution faite récemment avec facture vous évite 600 à 1 000 € de travaux : demandez-la.",
+  "voir": [
+   "entretien-peu-roule",
+   "choisir-garage"
+  ],
+  "sources": [
+   {
+    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
+    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.ad.fr/guides/guide-conseil/distribution/courroie-de-distribution-fiat-ducato-quand-la-changer-et-a-quel-prix",
+    "titre": "AD : courroie de distribution du Fiat Ducato, quand et à quel prix",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "immobilisation-hiver",
+  "theme": "porteur",
+  "type": "savoir-faire",
+  "titre": "Mon camping-car va rester plusieurs mois sans rouler : que faire pour le moteur, les pneus et les freins ?",
+  "mots": [
+   "hivernage moteur",
+   "camping-car à l'arrêt",
+   "stocker son camping-car",
+   "véhicule qui dort",
+   "immobilisation longue",
+   "pneus à plat hivernage",
+   "frein à main collé",
+   "batterie moteur hiver",
+   "mettre sur cales",
+   "faut-il faire tourner le moteur",
+   "remisage"
+  ],
+  "reponse": "Plein de gazole d'hiver, pneus gonflés de 0,5 bar en plus, frein à main desserré avec des cales, batterie débranchée ou en maintien. Le mieux reste de le sortir une fois par mois pour un vrai tour, moteur bien chaud.",
+  "verifier": [],
+  "etapes": [
+   "Dernier plein avec du gazole d'hiver (de mi-automne à la fin de l'hiver en France) : moins d'eau dans le réservoir et pas de gazole figé.",
+   "Lavez aussi le dessous s'il y a eu du sel ou du sable.",
+   "Garez sur un sol dur et plat, pas sur l'herbe : l'humidité attaque le dessous.",
+   "Gonflez à + 0,5 bar au-dessus de la pression normale.",
+   "Première vitesse ou P, cales sous les roues, frein à main desserré.",
+   "Batterie moteur : débranchez la cosse « moins », ou laissez un chargeur de maintien. Contrôlez-la chaque mois si elle reste branchée, tous les trois mois sinon.",
+   "Au moins, bougez le véhicule d'un quart de tour de roue une fois par mois, pour ne pas appuyer toujours au même endroit du pneu.",
+   "Avant le dernier stationnement, séchez les freins : roulez doucement en freinant légèrement.",
+   "Au retour : remettez la pression normale, essayez les freins doucement, regardez les niveaux et le dessous."
+  ],
+  "solutions": [
+   {
+    "nom": "Chargeur de maintien",
+    "pour": "Prise 230 V à proximité",
+    "plus": "Batterie toujours prête",
+    "moins": "",
+    "budget": "à partir de 75 € environ",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Cales de stockage arrondies pour pneus",
+    "pour": "Arrêt de plus de 2 mois",
+    "plus": "Moins de plats sur les pneus",
+    "moins": "Encombrant",
+    "budget": "16 à 43 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Petit panneau solaire avec régulateur pour la batterie moteur",
+    "pour": "Stationnement sans prise, au soleil",
+    "plus": "Autonome",
+    "moins": "Peu de courant en décembre",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Housse qui laisse passer l'air",
+    "pour": "Extérieur",
+    "plus": "Protège du soleil et des feuilles",
+    "moins": "Jamais de bâche plastique étanche",
+    "budget": "200 à 400 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Notice Fiat (arrêt de plus d'un mois) : + 0,5 bar, frein à main desserré, vitesse engagée, batterie contrôlée tous les 30 jours si elle reste branchée."
+  ],
+  "attention": "Écrivez « pneus à + 0,5 bar » et « frein desserré » sur un papier posé sur le volant.",
+  "astuce": "Un tour de 30 km une fois par mois, moteur chaud, vaut mieux que tout : freins, clim, pneus et batterie en profitent.",
+  "voir": [
+   "p_stockage",
+   "p_batmoteur",
+   "gazole-hiver",
+   "pneus-plats-hivernage",
+   "entretien-peu-roule"
+  ],
+  "sources": [
+   {
+    "url": "https://campingcar-bricoloisirs.net/telechargement/pdf/notice%20fiat%20ducato%202012.pdf",
+    "titre": "Notice d'entretien Fiat Ducato (édition 2011-2012)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/hivernage-de-votre-camping-car-ou-caravane.php",
+    "titre": "TCS : hivernage du camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/30138-pratique-15-etapes-cles-pour-bien-hiverner-son-camping-car/",
+    "titre": "Camping-car.com : 15 étapes pour hiverner",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ }
+]

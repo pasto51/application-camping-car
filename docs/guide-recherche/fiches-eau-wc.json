@@ -5123,7 +5123,7 @@
   "chiffres": [
    "Pression d'air : 1 bar au maximum"
   ],
-  "attention": "Les dégâts du gel sur un circuit mal vidé sont souvent refusés par la garantie et l'assurance : gardez une photo datée.",
+  "attention": "Demandez à votre assureur si les dégâts du gel sont couverts, et gardez une photo datée du circuit vidé.",
   "astuce": "Faites-le avant le premier gel, pas à Noël.",
   "voir": [
    "winter",
@@ -5880,5 +5880,1021 @@
    }
   ],
   "confiance": "faible"
+ },
+ {
+  "id": "wc-premiere-fois",
+  "theme": "wc",
+  "type": "savoir-faire",
+  "titre": "Comment marche une toilette à cassette, la toute première fois ?",
+  "mots": [
+   "comment utiliser les toilettes du camping-car",
+   "wc chimique mode d'emploi",
+   "première fois cassette",
+   "préparer la cassette",
+   "mettre le produit bleu",
+   "toilette cassette débutant",
+   "comment ça marche wc camping-car",
+   "trappe wc",
+   "Kassettentoilette Anleitung"
+  ],
+  "reponse": "C'est un petit réservoir sur roulettes, sous la cuvette. On y met du produit et un fond d'eau, on ouvre la trappe pour l'usage, on la referme, et on vide le réservoir à la borne tous les trois jours environ.",
+  "verifier": [
+   {
+    "quoi": "La cassette est-elle bien en place ?",
+    "comment": "Poussez-la jusqu'au clic par la porte extérieure.",
+    "si": "La trappe de la cuvette ne s'ouvre pas : la cassette n'est pas à fond, ou elle est pleine."
+   },
+   {
+    "quoi": "Y a-t-il de l'eau de chasse ?",
+    "comment": "Appuyez sur le bouton, pompe allumée.",
+    "si": "Rien ne coule : pompe éteinte, ou petit réservoir de chasse vide sur certains modèles."
+   },
+   {
+    "quoi": "Est-elle bientôt pleine ?",
+    "comment": "Regardez le voyant.",
+    "si": "Rouge : il reste environ 2 litres de place, videz dans la journée."
+   }
+  ],
+  "etapes": [
+   "Sortez la cassette, tournez le bec vers le haut et versez la dose de produit par le bec, jamais par la trappe.",
+   "Ajoutez 2 à 3 litres d'eau.",
+   "Remettez-la en place.",
+   "Avant usage, laissez un peu d'eau dans la cuvette.",
+   "Asseyez-vous, puis ouvrez la trappe, tirez la chasse et refermez.",
+   "Refermez toujours la trappe avant de rouler."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Un adulte fait 1 à 1,5 litre d'urine par jour",
+   "Une chasse prend 1 à 2 litres sur ces toilettes"
+  ],
+  "attention": "Pas de lingettes, même « jetables dans les toilettes » : elles bloquent la cassette.",
+  "astuce": "La dose est écrite sur le flacon : en mettre plus ne sent pas meilleur et coûte plus cher.",
+  "voir": [
+   "wc-vider-cassette",
+   "wc-produits",
+   "wc-papier",
+   "h_wc",
+   "p_cassette"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/camping-wc-basiswissen-18-fakten-campingklo-kassettentoilette/",
+    "titre": "18 faits sur les toilettes à cassette (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://blog.ypocamp.fr/les-differents-types-de-toilettes-camping-car-fourgon-van",
+    "titre": "Les types de toilettes et leur entretien",
+    "langue": "fr"
+   },
+   {
+    "url": "https://openvan.camp/fr/news/lifestyle/camper-toilet-guide-types-technologies-costs",
+    "titre": "Toilettes de camping-car : types, technologies, coûts",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/produits-wc/aqua-kem-blue-concentre-780-ml-7003.html",
+    "titre": "Produit bleu concentré : dosage et durée",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "wc-vider-cassette",
+  "theme": "wc",
+  "type": "savoir-faire",
+  "titre": "Où et comment vider la cassette sans éclabousser ?",
+  "mots": [
+   "vider la cassette",
+   "vidange wc chimique",
+   "où vider les toilettes",
+   "eaux noires",
+   "borne cassette",
+   "cassette qui éclabousse",
+   "vider les wc camping-car",
+   "Chemietoilette entleeren",
+   "vaciar wc quimico",
+   "black water",
+   "corvée wc"
+  ],
+  "reponse": "Dans la bouche prévue pour les toilettes, sur une aire de services ou au camping, tous les trois jours environ. Tournez le bec, appuyez sur le bouton d'air pendant que ça coule : sans air, ça glougloute et ça éclabousse.",
+  "verifier": [
+   {
+    "quoi": "Est-ce la bonne bouche ?",
+    "comment": "Cherchez une cassette dessinée, ou une plaque en métal avec un couvercle.",
+    "si": "Grille au sol : c'est pour les eaux grises. Ne videz jamais une cassette dedans."
+   },
+   {
+    "quoi": "Est-elle lourde ?",
+    "comment": "Soulevez-la légèrement.",
+    "si": "20 litres pèsent plus de 20 kg : utilisez les roulettes et la poignée."
+   },
+   {
+    "quoi": "Reste-t-il quelque chose au fond ?",
+    "comment": "Secouez doucement après avoir vidé.",
+    "si": "Ça bouge : ajoutez de l'eau et videz une deuxième fois."
+   }
+  ],
+  "etapes": [
+   "Mettez des gants jetables.",
+   "Fermez la trappe, sortez la cassette, roulez-la jusqu'à la bouche.",
+   "Tournez le bec, enlevez le bouchon, gardez-le en main.",
+   "Penchez, bec vers le bas, le pouce sur le bouton d'air.",
+   "Rincez avec le robinet de rinçage, fermez, remuez doucement, videz.",
+   "Rincez la bouche, remettez le produit et 2 à 3 litres d'eau.",
+   "Jetez les gants et lavez-vous les mains au savon."
+  ],
+  "solutions": [
+   {
+    "nom": "Borne d'une aire de services",
+    "pour": "Tous",
+    "plus": "Prévue pour cela",
+    "moins": "Parfois coupée l'hiver",
+    "budget": "gratuit ou quelques euros",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Camping",
+    "pour": "Quand la borne est en panne",
+    "plus": "Propre, avec eau",
+    "moins": "Il faut souvent payer le passage",
+    "budget": "quelques euros",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Vidage plus fréquent, à moitié pleine",
+    "pour": "Mal de dos, enfants",
+    "plus": "10 kg au lieu de 20",
+    "moins": "Plus d'arrêts",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Tous les 3 jours au plus, plus souvent l'été"
+  ],
+  "attention": "Jamais dans la nature, dans une grille de rue, dans une poubelle ni dans les toilettes d'un restaurant.",
+  "astuce": "Videz avant le petit déjeuner : personne à la borne et moins d'odeur.",
+  "voir": [
+   "wc-hygiene-vidange",
+   "wc-vider-maison",
+   "wc-vider-etranger",
+   "p_cassette",
+   "p_cassetterentre",
+   "wc-produits",
+   "x_wc_gicle"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/fonctionnement-des-toilettes-de-camping.php",
+    "titre": "Fonctionnement des toilettes de camping (TCS)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.adac.de/reise-freizeit/camping/campingtoilette-funktionsweise/",
+    "titre": "Toilettes de camping : fonctionnement et vidange (ADAC)",
+    "langue": "de"
+   },
+   {
+    "url": "https://blog.ypocamp.fr/les-differents-types-de-toilettes-camping-car-fourgon-van",
+    "titre": "Les types de toilettes et leur entretien",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/tourisme/actus-des-aires/25622-comment-bien-utiliser-une-aire-de-services-pour-camping-car/",
+    "titre": "Comment bien utiliser une aire de services pour camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/camping-wc-basiswissen-18-fakten-campingklo-kassettentoilette/",
+    "titre": "18 faits sur les toilettes à cassette (promobil)",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "wc-vider-maison",
+  "theme": "wc",
+  "type": "admin",
+  "titre": "Puis-je vider ma cassette dans mes toilettes, à la maison, ou dans une fosse septique ?",
+  "mots": [
+   "vider cassette chez moi",
+   "vider dans les toilettes de la maison",
+   "fosse septique produit bleu",
+   "tout à l'égout cassette",
+   "vider cassette fosse septique",
+   "wc du camping vider cassette",
+   "produit wc et fosse septique",
+   "Chemietoilette zuhause entleeren"
+  ],
+  "reponse": "Dans vos toilettes reliées au tout-à-l'égout, oui, doucement et en plusieurs fois. Dans une fosse septique, seulement si vous n'avez utilisé qu'un produit marqué « compatible fosse septique ».",
+  "verifier": [
+   {
+    "quoi": "À quoi sont reliées vos toilettes ?",
+    "comment": "Regardez votre facture d'eau : une ligne « assainissement collectif » veut dire tout-à-l'égout.",
+    "si": "Sinon, vous avez une fosse : vérifiez le produit."
+   },
+   {
+    "quoi": "Quel produit y a-t-il dans la cassette ?",
+    "comment": "Lisez l'étiquette et cherchez « fosse septique » ou la norme ISO 11734.",
+    "si": "Produit bleu classique : pas dans une fosse, il tue les bactéries qui la font marcher."
+   },
+   {
+    "quoi": "Est-ce chez vous ?",
+    "comment": "Chez un ami, dans un café, dans les toilettes d'un camping.",
+    "si": "Demandez toujours : dans les campings, c'est interdit, utilisez la bouche prévue."
+   }
+  ],
+  "etapes": [
+   "Attendez quelques heures après le dernier usage.",
+   "Versez lentement, en trois ou quatre fois, en tirant la chasse entre chaque.",
+   "Rincez la cassette au jet dehors, au-dessus d'un seau que vous videz aussi dans les toilettes.",
+   "Nettoyez la cuvette, le sol et vos mains."
+  ],
+  "solutions": [
+   {
+    "nom": "Produit vert ou sans formol",
+    "pour": "Maison avec fosse, petites aires",
+    "plus": "Accepté par les fosses selon sa norme",
+    "moins": "Agit un peu moins longtemps par temps chaud",
+    "budget": "environ 12 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Borne de votre commune",
+    "pour": "Près de chez vous",
+    "plus": "Aucun risque pour vos toilettes",
+    "moins": "À trouver",
+    "budget": "gratuit ou quelques euros",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Doute sur votre fosse : demandez au service d'assainissement de votre mairie avant de vider.",
+  "astuce": "",
+  "voir": [
+   "wc-vider-cassette",
+   "wc-produits",
+   "wc-sans-produit",
+   "p_cassette"
+  ],
+  "sources": [
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/hygiene-sanitaer/wo-und-wie-entleere-ich-die-chemietoilette/",
+    "titre": "Où et comment vider les toilettes chimiques",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.hsy.fi/en/waste-and-recycling/waste-guide/waste/cassette-of-chemical-toilet",
+    "titre": "Vider une cassette à la maison (service des eaux d'Helsinki)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.thetford.com/au/inspiration/how-to-use-aqua-kem-green-sachets/",
+    "titre": "Sachets verts et fosses septiques (fabricant)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/produits-wc/aqua-kem-green-concentre-0,75l-7557.html",
+    "titre": "Produit vert concentré : dosage",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/camping-wc-basiswissen-18-fakten-campingklo-kassettentoilette/",
+    "titre": "18 faits sur les toilettes à cassette (promobil)",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "wc-vider-etranger",
+  "theme": "wc",
+  "type": "vie",
+  "titre": "Où vider ma cassette à l'étranger ?",
+  "mots": [
+   "vider cassette Espagne",
+   "vider cassette Italie",
+   "vider cassette Maroc",
+   "vider cassette Norvège",
+   "vidange wc Allemagne",
+   "vidange wc Suède",
+   "automate vidange cassette",
+   "tømming toalett bobil",
+   "latrintömning",
+   "camper service cassetta",
+   "vaciado wc"
+  ],
+  "reponse": "En Europe, cherchez une station de vidange pour camping-car ou un camping de passage. Hors d'Europe, les points sont rares : au Maroc, on vide dans les évacuations prévues des campings, ou dans leurs toilettes si le gardien est d'accord.",
+  "verifier": [
+   {
+    "quoi": "Y a-t-il un panneau ?",
+    "comment": "Cherchez un camping-car, une cassette ou des lettres comme « WC » au-dessus d'une bouche.",
+    "si": "Panneau de stationnement seul : ce n'est pas un point de vidange."
+   },
+   {
+    "quoi": "La borne a-t-elle un appareil automatique ?",
+    "comment": "Dans certains pays, une machine payante vide et rince la cassette.",
+    "si": "Suivez l'écran et vérifiez que votre modèle de cassette est accepté."
+   }
+  ],
+  "etapes": [
+   "Repérez deux points de vidange par étape dans une application.",
+   "Videz avant un ferry, un dimanche ou une zone isolée.",
+   "Gardez un produit compatible fosse septique : beaucoup de petites stations en ont une.",
+   "Prenez une deuxième cassette pour les longs trajets."
+  ],
+  "solutions": [
+   {
+    "nom": "Station de vidange signalée",
+    "pour": "Europe",
+    "plus": "Souvent gratuite ou bon marché",
+    "moins": "À repérer",
+    "budget": "gratuit ou quelques euros",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Automate de vidange",
+    "pour": "Quelques aires d'Allemagne et d'ailleurs",
+    "plus": "Aucun contact",
+    "moins": "Payant, certains modèles seulement",
+    "budget": "quelques euros",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Camping",
+    "pour": "Partout",
+    "plus": "Toujours une solution",
+    "moins": "",
+    "budget": "",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [],
+  "attention": "En Espagne, aux Pays-Bas et en Allemagne, vider ailleurs que dans un point prévu est puni.",
+  "astuce": "La Norvège publie une liste des stations de vidange classées par région.",
+  "voir": [
+   "wc-vider-cassette",
+   "eau-grises-etranger",
+   "wc-deuxieme-cassette",
+   "p_cassette"
+  ],
+  "sources": [
+   {
+    "url": "https://www.fritz-berger.de/blog/hilfe-beratung/hygiene-sanitaer/wo-und-wie-entleere-ich-die-chemietoilette/",
+    "titre": "Où et comment vider les toilettes chimiques",
+    "langue": "de"
+   },
+   {
+    "url": "https://camper.help/camping-in-marokko/",
+    "titre": "Camping au Maroc : eau et vidange",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.motorpasion.com/furgonetas-y-caravanas/oficial-dgt-estrena-senal-s-128-para-campers-ignorarla-puede-suponer-multas-1-000-euros",
+    "titre": "Le panneau S-128 et les amendes en Espagne",
+    "langue": "es"
+   },
+   {
+    "url": "https://www.promobil.de/camping-regeln-wohnmobil-wohnwagen-verkehr-uebernachten-gesetze/",
+    "titre": "Règles du camping en Europe (promobil)",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "wc-hygiene-vidange",
+  "theme": "wc",
+  "type": "savoir-faire",
+  "titre": "Comment vider les toilettes sans attraper ni transmettre de microbes ?",
+  "mots": [
+   "hygiène cassette",
+   "gants vidange",
+   "se laver les mains après la cassette",
+   "microbes toilettes",
+   "projection dans les yeux",
+   "désinfecter après vidange",
+   "enceinte vider la cassette",
+   "dégoût vider les wc"
+  ],
+  "reponse": "Gants jetables, jamais le robinet d'eau potable, mains lavées au savon après. Le reste est du confort : ces trois gestes évitent presque tous les problèmes.",
+  "verifier": [
+   {
+    "quoi": "Avez-vous touché le robinet ou la poignée ?",
+    "comment": "Pensez à ce que vos gants ont touché.",
+    "si": "Rincez la poignée de la borne et essuyez-la pour le suivant."
+   },
+   {
+    "quoi": "Avez-vous une plaie ou une projection dans l'œil ?",
+    "comment": "Regardez vos mains.",
+    "si": "Rincez longtemps à l'eau claire et demandez conseil à un pharmacien ou à un médecin."
+   }
+  ],
+  "etapes": [
+   "Préparez avant : gants, produit, papier, savon.",
+   "Videz la cassette en premier, avec les gants.",
+   "Retirez les gants en les retournant et jetez-les à la poubelle.",
+   "Lavez-vous les mains à l'eau et au savon pendant 30 secondes.",
+   "Faites ensuite seulement le plein d'eau propre."
+  ],
+  "solutions": [
+   {
+    "nom": "Boîte de gants jetables près de la trappe",
+    "pour": "Tous",
+    "plus": "Quelques centimes par vidange",
+    "moins": "À la poubelle, jamais dans la cassette",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Gel pour les mains en complément",
+    "pour": "Borne sans savon",
+    "plus": "Rapide",
+    "moins": "Ne remplace pas l'eau et le savon sur des mains sales",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Poignée et roulettes, ou petit chariot",
+    "pour": "Dos fragile",
+    "plus": "On ne porte plus la cassette contre soi",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Gastro à bord : une seule personne vide, avec des gants, et on nettoie la cuvette et les poignées après chaque passage.",
+  "astuce": "",
+  "voir": [
+   "wc-vider-cassette",
+   "eau-robinet-borne-hygiene",
+   "wc-malade",
+   "wc-premiere-fois"
+  ],
+  "sources": [
+   {
+    "url": "https://www.adac.de/reise-freizeit/camping/campingtoilette-funktionsweise/",
+    "titre": "Toilettes de camping : fonctionnement et vidange (ADAC)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.santepubliquefrance.fr/gastro-enterites-aigues/la-maladie",
+    "titre": "Gastro-entérites aiguës (Santé publique France)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.scottishtourer.co.uk/blog/2013/07/23/motorhome-service-areas-in-europe",
+    "titre": "Les aires de services en Europe",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/fonctionnement-des-toilettes-de-camping.php",
+    "titre": "Fonctionnement des toilettes de camping (TCS)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "wc-produits",
+  "theme": "wc",
+  "type": "savoir-faire",
+  "titre": "Produit bleu, vert, rose, sachets : lequel choisir et combien en mettre ?",
+  "mots": [
+   "produit wc chimique",
+   "produit bleu",
+   "produit vert",
+   "produit rose chasse",
+   "dose produit cassette",
+   "sachets wc",
+   "pastilles wc",
+   "quel produit pour cassette",
+   "produit pour toilettes camping-car",
+   "dosage liquide bleu",
+   "Sanitärflüssigkeit"
+  ],
+  "reponse": "Le bleu va dans la cassette et tient 4 à 5 jours. Le vert fait le même travail, 3 à 4 jours, et peut aller dans une fosse septique. Le rose va dans l'eau de chasse, pas dans la cassette. Suivez la dose du flacon : souvent 60 à 75 ml pour 20 litres avec un produit concentré.",
+  "verifier": [
+   {
+    "quoi": "Où va le produit ?",
+    "comment": "Lisez le dessin sur le flacon : cassette ou réservoir de chasse.",
+    "si": "Certains véhicules prennent l'eau de chasse dans le réservoir d'eau propre : n'y mettez jamais de produit rose."
+   },
+   {
+    "quoi": "Est-il concentré ?",
+    "comment": "Regardez la dose sur l'étiquette.",
+    "si": "Concentré : 60 à 75 ml. Classique : 150 ml. Se tromper coûte deux fois plus cher."
+   },
+   {
+    "quoi": "Où viderez-vous ?",
+    "comment": "Fosse septique, petit camping, maison.",
+    "si": "Prenez un produit vert avec la mention fosse septique."
+   }
+  ],
+  "etapes": [
+   "Versez la dose par le bec.",
+   "Ajoutez 2 à 3 litres d'eau.",
+   "Recommencez après chaque vidange.",
+   "Par forte chaleur, videz plus tôt au lieu de doubler la dose."
+  ],
+  "solutions": [
+   {
+    "nom": "Bleu concentré",
+    "pour": "Été, longs intervalles",
+    "plus": "4 à 5 jours, puissant contre l'odeur",
+    "moins": "Interdit en fosse septique",
+    "budget": "environ 1 € la dose",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Vert concentré",
+    "pour": "Maison avec fosse, nature",
+    "plus": "Compatible fosse septique (norme ISO 11734)",
+    "moins": "3 à 4 jours",
+    "budget": "environ 1,25 € la dose",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Sachets",
+    "pour": "Ne pas mesurer, peu de place",
+    "plus": "Un sachet pour 20 litres",
+    "moins": "Plus cher à la dose",
+    "budget": "environ 1,30 € la dose",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Rose pour la chasse",
+    "pour": "Toilettes avec réservoir de chasse à part",
+    "plus": "Cuvette qui glisse, odeur agréable",
+    "moins": "Inutile sans ce réservoir",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Bleu concentré : 780 ml = 13 doses. Vert concentré : environ 10 doses, soit 40 jours"
+  ],
+  "attention": "Gardez ces produits hors de portée des enfants et ne les mélangez pas à un autre nettoyant.",
+  "astuce": "",
+  "voir": [
+   "wc-sans-produit",
+   "wc-vider-maison",
+   "wc-odeur-cassette",
+   "wc-nettoyer-cassette"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/produits-wc/aqua-kem-blue-concentre-780-ml-7003.html",
+    "titre": "Produit bleu concentré : dosage et durée",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/produits-wc/aqua-kem-green-concentre-0,75l-7557.html",
+    "titre": "Produit vert concentré : dosage",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.thetford.com/app/uploads/2024/07/Thetford_Overview_Toilet-Care-Products_2026_ES_LR.pdf",
+    "titre": "Produits d'entretien WC 2026 : doses et prix du fabricant",
+    "langue": "es"
+   },
+   {
+    "url": "https://www.thetford.com/en/inspiration/thetford-toilet-top-shape/",
+    "titre": "Garder ses toilettes en bon état (fabricant)",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/camping-wc-basiswissen-18-fakten-campingklo-kassettentoilette/",
+    "titre": "18 faits sur les toilettes à cassette (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.thetford.com/au/inspiration/how-to-use-aqua-kem-green-sachets/",
+    "titre": "Sachets verts et fosses septiques (fabricant)",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "wc-sans-produit",
+  "theme": "wc",
+  "type": "manque",
+  "titre": "Les produits pour WC coûtent trop cher : peut-on s'en passer ?",
+  "mots": [
+   "wc sans produit",
+   "produit bleu trop cher",
+   "alternative produit wc",
+   "wc sans chimie",
+   "écologique toilettes",
+   "économiser produit wc",
+   "remplacer le liquide bleu",
+   "sans produit chimique cassette"
+  ],
+  "reponse": "Oui, avec un ventilateur qui aspire l'air de la cassette, ou en vidant tous les un à deux jours. Avant d'investir, vérifiez votre dose : beaucoup de gens mettent deux fois trop de produit.",
+  "verifier": [
+   {
+    "quoi": "Combien mettez-vous ?",
+    "comment": "Mesurez une fois avec le bouchon doseur.",
+    "si": "Plus que l'étiquette : revenez à la dose, l'économie est immédiate."
+   },
+   {
+    "quoi": "Combien de jours gardez-vous la cassette ?",
+    "comment": "Comptez sur une semaine.",
+    "si": "Un à deux jours et temps frais : peu ou pas de produit suffit. Quatre jours en été : non."
+   },
+   {
+    "quoi": "Combien dépensez-vous par an ?",
+    "comment": "Comptez les flacons.",
+    "si": "Moins de 40 € : un ventilateur à 95 ou 180 € mettra des années à se payer, achetez-le pour l'odeur, pas pour l'argent."
+   }
+  ],
+  "etapes": [
+   "Respectez la dose.",
+   "Achetez en grand flacon ou en sachets par lot.",
+   "Videz plus souvent.",
+   "Mettez toujours 2 à 3 litres d'eau dans la cassette, même sans produit."
+  ],
+  "solutions": [
+   {
+    "nom": "Produit vert en grand flacon",
+    "pour": "Tous",
+    "plus": "Moins agressif",
+    "moins": "Reste un achat",
+    "budget": "environ 12 € pour 40 jours",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Ventilateur d'aspiration de la cassette",
+    "pour": "Usage fréquent, famille",
+    "plus": "Presque plus de produit, moins d'odeur dedans",
+    "moins": "Odeur légère dehors, filtre à changer",
+    "budget": "environ 95 à 180 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Toilettes à séparation",
+    "pour": "Long séjour, bivouac",
+    "plus": "Plus aucun produit ni chasse",
+    "moins": "Autre façon de vider",
+    "budget": "environ 500 à 1 500 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Ne remplacez pas le produit par des produits ménagers : ils attaquent les joints et peuvent dégager des gaz dangereux.",
+  "astuce": "",
+  "voir": [
+   "wc-ventilation",
+   "wc-produits",
+   "wc-seches-choisir",
+   "wc-odeur-cassette"
+  ],
+  "sources": [
+   {
+    "url": "https://blog.ypocamp.fr/les-differents-types-de-toilettes-camping-car-fourgon-van",
+    "titre": "Les types de toilettes et leur entretien",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/wc-sanitaire/wc-chimique-a-cassettes-et-sog/sog-pour-cassette-thetford-c250-c260-3579.html",
+    "titre": "Kit de ventilation de cassette",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/ventilateur-sog-ii-sur-porte.html",
+    "titre": "Ventilateur de cassette sur porte",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/camping-wc-basiswissen-18-fakten-campingklo-kassettentoilette/",
+    "titre": "18 faits sur les toilettes à cassette (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/produits-d-entretien/produits-wc/aqua-kem-green-concentre-0,75l-7557.html",
+    "titre": "Produit vert concentré : dosage",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "wc-odeur-cassette",
+  "theme": "wc",
+  "type": "panne",
+  "titre": "Ça sent mauvais dans les toilettes, même la trappe fermée",
+  "mots": [
+   "odeur wc camping-car",
+   "toilettes qui puent",
+   "mauvaise odeur cassette",
+   "odeur en été wc",
+   "ça sent l'urine",
+   "odeur salle de bain",
+   "odeur ammoniaque",
+   "Toilette stinkt",
+   "cassette pue"
+  ],
+  "reponse": "Videz, rincez deux fois et remettez la bonne dose de produit. Si l'odeur revient en un jour, le coupable est presque toujours caché : dépôt sous la lame de la trappe, joint sec ou aération de la cassette.",
+  "verifier": [
+   {
+    "quoi": "D'où vient l'odeur ?",
+    "comment": "Sentez la cuvette, puis la porte extérieure de la cassette, puis la bonde de douche.",
+    "si": "Douche : ce sont les eaux grises. Porte extérieure : cassette ou joint."
+   },
+   {
+    "quoi": "Le joint est-il propre et souple ?",
+    "comment": "Cassette sortie, ouvrez la lame et passez un doigt ganté sur le joint noir.",
+    "si": "Sec, fendu ou couvert d'un dépôt jaune : nettoyez, lubrifiez ou changez-le."
+   },
+   {
+    "quoi": "Combien de temps depuis la vidange ?",
+    "comment": "Comptez les jours et la chaleur.",
+    "si": "Plus de 3 jours l'été : c'est normal, videz plus tôt."
+   }
+  ],
+  "etapes": [
+   "Videz et rincez deux fois.",
+   "Ouvrez la lame et nettoyez dessous avec une brosse et un nettoyant pour cassette.",
+   "Faites agir un produit contre le tartre d'urine dans la cassette.",
+   "Lubrifiez le joint au silicone prévu pour cela.",
+   "Nettoyez aussi le compartiment et le plancher derrière la porte."
+  ],
+  "solutions": [
+   {
+    "nom": "Nettoyage de la lame et du joint",
+    "pour": "Tous",
+    "plus": "Gratuit ou presque, règle la plupart des cas",
+    "moins": "Travail peu agréable",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Joint de lame neuf",
+    "pour": "Joint de plus de 5 ans ou fendu",
+    "plus": "Étanchéité retrouvée",
+    "moins": "Prendre le bon modèle",
+    "budget": "environ 18 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Ventilateur d'aspiration",
+    "pour": "Odeur à chaque ouverture",
+    "plus": "L'air est aspiré vers l'extérieur",
+    "moins": "À poser",
+    "budget": "environ 95 à 180 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Cassette neuve",
+    "pour": "Plastique imprégné",
+    "plus": "Repart à zéro",
+    "moins": "",
+    "budget": "environ 126 € avec lunette et abattant",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Nettoyage complet : deux à trois fois par an"
+  ],
+  "attention": "Pas d'eau de Javel : elle abîme les joints et dégage un gaz dangereux avec l'urine.",
+  "astuce": "",
+  "voir": [
+   "wc-joints",
+   "wc-tartre",
+   "wc-ventilation",
+   "p_cassette",
+   "p_odeurdouche",
+   "wc-produits"
+  ],
+  "sources": [
+   {
+    "url": "https://camper.help/unangenehme-geruche-aus-der-toilettenkassetten-ursache-und-losungen/",
+    "titre": "Odeurs de cassette : causes et solutions",
+    "langue": "de"
+   },
+   {
+    "url": "https://blog.ypocamp.fr/les-differents-types-de-toilettes-camping-car-fourgon-van",
+    "titre": "Les types de toilettes et leur entretien",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/content/32-entretien-wc-chimiques-camping-car",
+    "titre": "Entretien des WC chimiques de camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/joint-de-lame-pour-cassette-thetford-thetford.html",
+    "titre": "Joint à lèvres de cassette",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/camping-wc-basiswissen-18-fakten-campingklo-kassettentoilette/",
+    "titre": "18 faits sur les toilettes à cassette (promobil)",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/wc-sanitaire/wc-chimique-a-cassettes-et-sog/cassette-wc-thetford-c250-c260-4787.html",
+    "titre": "Kit de rénovation avec cassette à roulettes",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "wc-ventilation",
+  "theme": "wc",
+  "type": "projet",
+  "titre": "Un ventilateur de cassette, est-ce que ça marche, et pourquoi le mien sent-il encore ?",
+  "mots": [
+   "sog",
+   "ventilation cassette",
+   "extracteur odeur wc",
+   "aération toilettes",
+   "ventilateur wc camping-car",
+   "filtre charbon wc",
+   "déçu par le ventilateur",
+   "kit ventilation wc",
+   "odeur dehors aération wc"
+  ],
+  "reponse": "Oui : un petit ventilateur aspire l'air de la cassette dès que la trappe s'ouvre, donc l'odeur ne monte plus. S'il déçoit, c'est le plus souvent un filtre à changer, une trappe ouverte trop tard ou un tuyau débranché.",
+  "verifier": [
+   {
+    "quoi": "Tourne-t-il ?",
+    "comment": "Ouvrez la trappe et posez la main sur la grille extérieure.",
+    "si": "Aucun souffle ni bruit : fusible, contact de la trappe ou ventilateur."
+   },
+   {
+    "quoi": "Aspire-t-il vraiment ?",
+    "comment": "Tenez une bande de papier léger au bord de la cuvette, trappe ouverte.",
+    "si": "Le papier est attiré vers le bas : c'est bon. Il ne bouge pas : tuyau pincé ou débranché."
+   },
+   {
+    "quoi": "Sent-on dehors ?",
+    "comment": "Passez près de la porte extérieure.",
+    "si": "Filtre à charbon saturé : remplacez-le, une fois par an environ."
+   }
+  ],
+  "etapes": [
+   "Ouvrez la trappe avant de vous asseoir : l'air doit déjà circuler.",
+   "Refermez-la dès que vous avez fini.",
+   "Fermez la fenêtre de la salle de bain : elle fait remonter l'air."
+  ],
+  "solutions": [
+   {
+    "nom": "Kit sur la porte de la cassette",
+    "pour": "Pose simple, pas de trou dans la caisse",
+    "plus": "Tout est dans la porte",
+    "moins": "Porte du bon modèle",
+    "budget": "environ 93 à 95 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Kit avec sortie sur le toit ou la paroi",
+    "pour": "Terrasse ou auvent près de la porte",
+    "plus": "L'odeur sort plus haut",
+    "moins": "Perçage",
+    "budget": "environ 179 €",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Vidange plus fréquente",
+    "pour": "Usage rare",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "gratuit",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Consommation : environ 0,5 W, seulement trappe ouverte"
+  ],
+  "attention": "Percez ou faites percer avec un joint adapté : une sortie mal posée laisse entrer la pluie.",
+  "astuce": "",
+  "voir": [
+   "wc-odeur-cassette",
+   "wc-sans-produit",
+   "wc-joints"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/wc-eau-entretien/wc-sanitaire/wc-chimique-a-cassettes-et-sog/sog-pour-cassette-thetford-c250-c260-3579.html",
+    "titre": "Kit de ventilation de cassette",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/ventilateur-sog-ii-sur-porte.html",
+    "titre": "Ventilateur de cassette sur porte",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camper.help/unangenehme-geruche-aus-der-toilettenkassetten-ursache-und-losungen/",
+    "titre": "Odeurs de cassette : causes et solutions",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "wc-joints",
+  "theme": "wc",
+  "type": "savoir-faire",
+  "titre": "La trappe des toilettes est dure ou fuit : entretenir les joints",
+  "mots": [
+   "joint cassette",
+   "trappe wc dure",
+   "lame wc bloquée",
+   "graisser joint wc",
+   "joint à lèvre",
+   "lubrifiant wc",
+   "eau de la cuvette qui descend",
+   "la cuvette ne garde pas l'eau",
+   "cassette qui goutte",
+   "vaseline joint"
+  ],
+  "reponse": "Nettoyez la lame, puis passez un lubrifiant au silicone fait pour les toilettes à cassette, deux à trois fois par an. Si la cuvette ne garde plus l'eau, changez le joint : quelques euros et dix minutes.",
+  "verifier": [
+   {
+    "quoi": "La cuvette garde-t-elle l'eau ?",
+    "comment": "Versez un verre d'eau et attendez dix minutes, trappe fermée.",
+    "si": "L'eau a disparu : le joint est usé ou sale."
+   },
+   {
+    "quoi": "Y a-t-il du sable ou du papier sur la lame ?",
+    "comment": "Regardez à la lampe, cassette sortie.",
+    "si": "Retirez-le : c'est souvent la seule cause."
+   },
+   {
+    "quoi": "La poignée force-t-elle ?",
+    "comment": "Ouvrez la lame à la main sur la cassette sortie.",
+    "si": "Elle glisse bien hors du véhicule : c'est l'alignement de la cassette, pas le joint."
+   }
+  ],
+  "etapes": [
+   "Videz et rincez la cassette.",
+   "Nettoyez la lame et le joint à l'eau tiède et à l'éponge douce.",
+   "Séchez.",
+   "Mettez un film fin de lubrifiant au silicone sur le joint et la lame.",
+   "Ouvrez et fermez cinq fois."
+  ],
+  "solutions": [
+   {
+    "nom": "Lubrifiant au silicone pour toilettes",
+    "pour": "Tous",
+    "plus": "Joint souple, trappe douce",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Joint à lèvre neuf",
+    "pour": "Fuite ou joint fendu",
+    "plus": "Se change à la main",
+    "moins": "Noter le modèle exact de la cassette",
+    "budget": "environ 18 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Cassette neuve",
+    "pour": "Lame rayée ou mécanisme cassé",
+    "plus": "Tout est neuf",
+    "moins": "",
+    "budget": "environ 126 € en kit",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Jamais de vaseline, d'huile de cuisine ni de graisse : le caoutchouc gonfle et colle.",
+  "astuce": "Joint de plus de cinq ans : changez-le avant le grand voyage.",
+  "voir": [
+   "h_wc",
+   "p_cassette",
+   "p_cassetterentre",
+   "wc-odeur-cassette",
+   "wc-tartre"
+  ],
+  "sources": [
+   {
+    "url": "https://blog.ypocamp.fr/les-differents-types-de-toilettes-camping-car-fourgon-van",
+    "titre": "Les types de toilettes et leur entretien",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/content/32-entretien-wc-chimiques-camping-car",
+    "titre": "Entretien des WC chimiques de camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/joint-de-lame-pour-cassette-thetford-thetford.html",
+    "titre": "Joint à lèvres de cassette",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
  }
 ]

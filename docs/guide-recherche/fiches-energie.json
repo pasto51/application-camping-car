@@ -1135,5 +1135,995 @@
    }
   ],
   "confiance": "élevée"
+ },
+ {
+  "id": "choisir-batterie",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Quelle batterie choisir pour la cellule : AGM, gel ou lithium ?",
+  "mots": [
+   "batterie gel ou lithium",
+   "agm ou gel",
+   "lithium ou agm",
+   "quelle batterie pour avoir de l'autonomie",
+   "batterie servitude laquelle prendre",
+   "batterie décharge lente",
+   "batterie plomb carbone",
+   "batterie auxiliaire camping car",
+   "batterie 100 ah",
+   "meilleure batterie cellule"
+  ],
+  "reponse": "Vous dormez surtout au camping : une AGM ou une gel du même type que l'ancienne suffit. Vous restez plusieurs jours sans borne, avec un frigo électrique ou de gros appareils : la lithium vaut son prix, à condition d'adapter la recharge.",
+  "verifier": [
+   {
+    "quoi": "Votre usage",
+    "comment": "Comptez vos nuits sans borne par an et votre consommation par jour.",
+    "si": "Moins de 300 Wh par jour et une borne tous les 2 jours : AGM ou gel."
+   },
+   {
+    "quoi": "La batterie actuelle",
+    "comment": "Lisez l'étiquette : type, Ah, dimensions, date.",
+    "si": "Remplacer par le même type évite tout réglage."
+   },
+   {
+    "quoi": "Le chargeur",
+    "comment": "Cherchez sur le bloc électrique la position gel / AGM / lithium.",
+    "si": "Pas de position lithium : le chargeur aussi sera à changer si vous passez au lithium."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "AGM",
+    "pour": "Usage courant, froid, appareils un peu puissants",
+    "plus": "Sans entretien, supporte bien le froid et les courants forts",
+    "moins": "Moitié utilisable, n'aime pas les fortes chaleurs",
+    "budget": "165 à 270 € pour 80 à 100 Ah",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Gel",
+    "pour": "Petits courants, longue durée, pays chauds",
+    "plus": "Accepte plus de décharges profondes que l'AGM",
+    "moins": "Charge lente, peu à l'aise avec une cafetière",
+    "budget": "175 à 300 € pour 100 Ah",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Plomb ouvert à décharge lente",
+    "pour": "Petit budget",
+    "plus": "La moins chère",
+    "moins": "Dégage un gaz explosif à la charge, bac ventilé obligatoire, eau à surveiller",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Lithium LiFePO4",
+    "pour": "Séjours longs, frigo électrique, café, télétravail",
+    "plus": "Au moins 80 % utilisable, deux fois plus légère, environ 3 000 recharges",
+    "moins": "Ne se charge pas sous 0 °C sauf modèle chauffant ; demande booster, chargeur et régulateur compatibles",
+    "budget": "320 à 800 € pour 100 Ah, hors pose et matériel",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Énergie utile de 100 Ah : 600 Wh en AGM ou gel, 960 Wh en lithium",
+   "Recharges possibles : AGM 400 à 1 500, gel 500 à 1 800 selon la profondeur, lithium environ 3 000"
+  ],
+  "attention": "Une batterie de démarrage de voiture ne convient pas à la cellule : elle meurt en quelques mois de décharges lentes.",
+  "astuce": "À usage égal, 100 Ah en lithium remplacent presque 200 Ah en AGM : comparez à énergie utile égale, pas à étiquette égale.",
+  "voir": [
+   "passer-au-lithium",
+   "ajouter-batterie",
+   "remplacer-batterie-cellule",
+   "combien-de-jours",
+   "h_bat",
+   "h_lith"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/zubehoer/basiswissen-bordbatterie-wohnmobil/",
+    "titre": "Les types de batteries de bord",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/test-wohnmobil-batterien-unterschied/",
+    "titre": "Batteries de camping-car : le test",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.victronenergy.com/upload/documents/Datasheet-GEL-and-AGM-Batteries-FR.pdf",
+    "titre": "Fiche technique fabricant : batteries gel et AGM",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/batterie-cellule-de-camping-car-agm-ou-gel-comment-bien-choisir/",
+    "titre": "Batterie cellule AGM ou gel : bien choisir",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-batterie-agm-1.html",
+    "titre": "Prix relevés : batteries AGM",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-batterie-gel-1.html",
+    "titre": "Prix relevés : batteries gel",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-batterie-lithium-1.html",
+    "titre": "Prix relevés : batteries lithium",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "passer-au-lithium",
+  "theme": "energie",
+  "type": "projet",
+  "titre": "Je veux passer au lithium : que faut-il changer ?",
+  "mots": [
+   "passer au lithium",
+   "remplacer agm par lithium",
+   "lifepo4 camping car",
+   "batterie lithium avis",
+   "est ce que je peux mettre du lithium à la place",
+   "chargeur lithium",
+   "kit lithium camping car",
+   "ca vaut le coup le lithium",
+   "prix passage lithium"
+  ],
+  "reponse": "On ne change pas que la batterie. Il faut un booster de charge pour la route, un chargeur 230 V et un régulateur solaire réglables sur lithium. Faites poser l'ensemble par un atelier ou un magasin spécialisé, avec facture.",
+  "verifier": [
+   {
+    "quoi": "Ce que vous avez déjà",
+    "comment": "Relevez le modèle du bloc électrique, du chargeur, du régulateur solaire et du booster.",
+    "si": "Position « lithium » ou « LiFePO4 » dans la notice : à garder. Sinon : à remplacer."
+   },
+   {
+    "quoi": "L'emplacement",
+    "comment": "Regardez où est la batterie : cellule chauffée ou soute froide ?",
+    "si": "Soute froide et voyages d'hiver : batterie chauffante ou autre emplacement."
+   },
+   {
+    "quoi": "Le besoin",
+    "comment": "Faites votre bilan par jour.",
+    "si": "Moins de 300 Wh par jour et des bornes souvent : gardez une AGM, l'argent sera mieux dans un panneau solaire."
+   }
+  ],
+  "etapes": [
+   "Faites votre bilan pour choisir la capacité : 100 Ah pour un couple sobre, 200 Ah avec un frigo électrique, 300 Ah avec télétravail ou gros appareils.",
+   "Faites contrôler chargeur, régulateur solaire et bloc électrique par l'atelier.",
+   "Faites poser le booster entre la batterie moteur et la batterie cellule.",
+   "Demandez un contrôleur avec shunt : les volts d'une lithium ne disent presque rien.",
+   "Gardez la facture et l'attestation de pose, puis prévenez votre assureur par écrit."
+  ],
+  "solutions": [
+   {
+    "nom": "Lithium 100 Ah avec booster de 20 à 25 A",
+    "pour": "Couple, frigo au gaz",
+    "plus": "Presque la réserve de deux AGM pour la moitié du poids",
+    "moins": "",
+    "budget": "430 à 1 020 €, hors chargeur et pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Lithium 200 Ah avec booster de 30 à 40 A",
+    "pour": "Frigo électrique, longs séjours",
+    "plus": "2 jours complets sans soleil",
+    "moins": "Prévoir du solaire pour la remplir",
+    "budget": "950 à 1 370 €, hors chargeur et pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Lithium chauffante",
+    "pour": "Ski, Scandinavie, batterie en soute",
+    "plus": "Se recharge même quand il gèle",
+    "moins": "Le réchauffage consomme un peu",
+    "budget": "530 à 640 € les 100 Ah",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Rester en AGM",
+    "pour": "Usage au camping, petit budget",
+    "plus": "Rien à modifier",
+    "moins": "Lourd, moitié utilisable",
+    "budget": "165 à 386 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Pose d'un booster par un professionnel : environ 200 à 350 €",
+   "Chargeur 230 V compatible : 100 à 200 €"
+  ],
+  "attention": "Ne reliez jamais une lithium directement à l'alternateur par un simple coupleur : elle prend tant de courant que l'alternateur peut surchauffer jusqu'à fumer.",
+  "astuce": "Demandez un devis qui liste chaque appareil : batterie, booster, chargeur, régulateur, fusibles, câbles, réglages. Un devis avec la batterie seule est incomplet.",
+  "voir": [
+   "booster-choisir",
+   "lithium-froid",
+   "lithium-assurance",
+   "lithium-alternateur",
+   "lithium-niveau-faux",
+   "h_lith"
+  ],
+  "sources": [
+   {
+    "url": "https://camperstyle.de/lexikon/ladebooster/",
+    "titre": "Le booster de charge",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.victronenergy.com/blog/2019/10/07/careful-alternator-charging-lithium/",
+    "titre": "Recharger une batterie lithium avec un alternateur",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.victronenergy.com/media/pg/Lithium_NG_battery_25,6_V/fr/operation.html",
+    "titre": "Notice fabricant : batterie lithium, fonctionnement",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/28501-une-batterie-lithium-quesaco/",
+    "titre": "Une batterie lithium, quésaco ?",
+    "langue": "fr"
+   },
+   {
+    "url": "https://espritcampingcar.com/booster-dc-dc-camping-car-guide/",
+    "titre": "Le booster DC-DC : dimensionner et poser",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-batterie-lithium-1.html",
+    "titre": "Prix relevés : batteries lithium",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/high-tech-electricite/source-d-energie/chargeurs-de-batteries/",
+    "titre": "Prix relevés : chargeurs de batteries",
+    "langue": "fr"
+   },
+   {
+    "url": "https://kohenavocats.fr/2026/11/22/batterie-lithium-camping-car-danger-incendie-assurance-recours-installateur/",
+    "titre": "Batterie lithium et assurance : analyse d'un avocat",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "lithium-alternateur",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Une batterie lithium peut-elle abîmer mon alternateur ?",
+  "mots": [
+   "cramer son alternateur",
+   "lithium alternateur chauffe",
+   "faut il un dc-dc",
+   "lithium sans booster",
+   "brancher lithium sur coupleur",
+   "alternateur qui fume"
+  ],
+  "reponse": "Oui, si elle est branchée directement. Une lithium vide accepte un courant énorme : l'alternateur tourne à fond, chauffe et peut griller. Un booster de charge limite ce courant et règle le problème.",
+  "verifier": [
+   {
+    "quoi": "Avez-vous un booster ?",
+    "comment": "Cherchez un boîtier entre les deux batteries, souvent près de la batterie cellule, ou lisez la facture de pose.",
+    "si": "Seulement un relais ou un coupleur : faites poser un booster avant de rouler longtemps."
+   },
+   {
+    "quoi": "Signes d'alerte",
+    "comment": "Odeur de chaud sous le capot, voyant batterie, courroie qui siffle après la pose d'une lithium.",
+    "si": "Arrêtez-vous, coupez la liaison entre les batteries si un interrupteur existe, et appelez l'atelier."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Booster de charge",
+    "pour": "Toute batterie lithium",
+    "plus": "Courant limité, bonne tension, batterie pleine à l'arrivée",
+    "moins": "",
+    "budget": "109 à 360 € selon la puissance",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Booster avec entrée solaire",
+    "pour": "Pas encore de panneau",
+    "plus": "Un seul boîtier pour la route et le soleil",
+    "moins": "Puissance solaire limitée par l'appareil",
+    "budget": "environ 200 à 350 €",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Un booster de 20 A suffit pour 100 Ah, 30 A pour 200 Ah"
+  ],
+  "attention": "Si la protection interne de la batterie coupe d'un coup pendant la charge, la pointe de tension peut aussi détruire l'alternateur et l'électronique.",
+  "astuce": "",
+  "voir": [
+   "booster-choisir",
+   "passer-au-lithium",
+   "recharger-en-roulant"
+  ],
+  "sources": [
+   {
+    "url": "https://www.victronenergy.com/blog/2019/10/07/careful-alternator-charging-lithium/",
+    "titre": "Recharger une batterie lithium avec un alternateur",
+    "langue": "en"
+   },
+   {
+    "url": "https://camperstyle.de/lexikon/ladebooster/",
+    "titre": "Le booster de charge",
+    "langue": "de"
+   },
+   {
+    "url": "https://espritcampingcar.com/booster-dc-dc-camping-car-guide/",
+    "titre": "Le booster DC-DC : dimensionner et poser",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/chargeur-dcdc-booster-pour-camping-car/29604-em-boost-20-mppt.html",
+    "titre": "Fiche produit : booster avec entrée solaire",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "lithium-froid",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Ma batterie lithium supporte-t-elle le gel ?",
+  "mots": [
+   "lithium et froid",
+   "charger lithium sous zéro",
+   "batterie lithium hiver",
+   "lithium ne charge plus quand il gèle",
+   "lithium par -20",
+   "bms coupe charge froid",
+   "lifepo4 hivernage",
+   "lithium en montagne",
+   "batterie chauffante",
+   "lithium 0 degré charge bloquée"
+  ],
+  "reponse": "Elle peut fournir du courant jusqu'à -20 °C, mais elle ne doit pas être rechargée sous 0 °C : cela la détruit. Une bonne batterie se protège seule en bloquant la charge. Ce n'est donc pas une panne.",
+  "verifier": [
+   {
+    "quoi": "La température de la batterie",
+    "comment": "Lisez-la dans l'application de la batterie, ou posez un thermomètre à côté.",
+    "si": "Sous 5 °C : charge ralentie ou bloquée. C'est la batterie qui compte, pas l'air du dehors."
+   },
+   {
+    "quoi": "L'emplacement",
+    "comment": "Sous un siège dans la cellule chauffée, ou dans une soute ?",
+    "si": "Dans la cellule chauffée, elle reste presque toujours utilisable. En soute, elle gèle en une nuit."
+   },
+   {
+    "quoi": "Après réchauffage",
+    "comment": "Chauffez la cellule quelques heures, puis rebranchez.",
+    "si": "La charge repart seule : tout va bien."
+   }
+  ],
+  "etapes": [
+   "Chauffez la cellule avant de brancher la borne ou de partir rouler.",
+   "Partez avec une batterie pleine : elle donnera du courant même si elle ne peut plus se recharger.",
+   "Pour un long hivernage, laissez-la entre 60 et 80 % et éteignez-la complètement."
+  ],
+  "solutions": [
+   {
+    "nom": "Réchauffer la cellule",
+    "pour": "Froid passager",
+    "plus": "Gratuit",
+    "moins": "Prend quelques heures",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Déplacer la batterie dans un espace chauffé",
+    "pour": "Batterie en soute",
+    "plus": "Règle le problème pour de bon",
+    "moins": "Câbles à refaire",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Batterie lithium chauffante",
+    "pour": "Ski, Laponie, hivers entiers",
+    "plus": "Se réchauffe seule avant de charger",
+    "moins": "Le réchauffage consomme",
+    "budget": "530 à 640 € les 100 Ah",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Rester en AGM",
+    "pour": "Grand froid et borne tous les jours",
+    "plus": "Se charge par temps de gel",
+    "moins": "Lourde, à garder bien chargée",
+    "budget": "165 à 386 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Capacité à 0 °C : environ 80 %. À -20 °C : environ la moitié"
+  ],
+  "attention": "Ne cherchez jamais à contourner la protection pour forcer la charge.",
+  "astuce": "",
+  "voir": [
+   "h_lith",
+   "batterie-gelee",
+   "hivernage-batteries",
+   "sans-se-brancher-hiver"
+  ],
+  "sources": [
+   {
+    "url": "https://www.victronenergy.com/media/pg/Lithium_NG_battery_25,6_V/fr/operation.html",
+    "titre": "Notice fabricant : batterie lithium, fonctionnement",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/muss-die-wohnmobil-batterie-im-winter-wirklich-raus-batterie-ratgeber-fuer-die-winterpause/",
+    "titre": "Faut-il sortir la batterie en hiver ?",
+    "langue": "de"
+   },
+   {
+    "url": "https://camper.help/winter-checkliste/",
+    "titre": "Liste de contrôle pour l'hiver",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-batterie-lithium-1.html",
+    "titre": "Prix relevés : batteries lithium",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "lithium-assurance",
+  "theme": "energie",
+  "type": "admin",
+  "titre": "Dois-je déclarer ma batterie lithium à mon assurance ?",
+  "mots": [
+   "assurance batterie lithium",
+   "déclarer lithium assureur",
+   "incendie batterie camping car",
+   "lithium pose soi-même assurance",
+   "attestation de pose lithium",
+   "expert incendie batterie"
+  ],
+  "reponse": "La loi vous oblige à signaler ce qui rend fausses vos réponses au questionnaire de départ, sous 15 jours et en recommandé. Dans le doute, écrivez : cela ne coûte qu'un timbre. Le plus important est une pose faite par un professionnel, avec facture.",
+  "verifier": [
+   {
+    "quoi": "Le questionnaire d'origine",
+    "comment": "Relisez les questions posées à la signature : équipements, modifications, valeur.",
+    "si": "Une réponse devient fausse avec la batterie : déclarez."
+   },
+   {
+    "quoi": "Votre formule",
+    "comment": "Cherchez « incendie » dans vos garanties.",
+    "si": "Au tiers simple sans incendie : rien n'est remboursé, lithium ou non."
+   },
+   {
+    "quoi": "Les exclusions",
+    "comment": "Cherchez « installation électrique », « modification », « accessoires ».",
+    "si": "Un plafond bas pour les accessoires : demandez une extension écrite."
+   }
+  ],
+  "etapes": [
+   "Faites poser par un professionnel et gardez facture, attestation et notices.",
+   "Écrivez à l'assureur : équipement, prix, date, nom du poseur. Demandez une réponse écrite.",
+   "Gardez des photos du montage."
+  ],
+  "solutions": [
+   {
+    "nom": "Déclaration écrite",
+    "pour": "Toute pose de lithium, de solaire ou de convertisseur",
+    "plus": "Évite une discussion après un sinistre",
+    "moins": "",
+    "budget": "prix d'un recommandé",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Pose et contrôle par un professionnel",
+    "pour": "Batterie posée par vous ou par l'ancien propriétaire",
+    "plus": "Une facture prouve le sérieux du montage",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Délai légal pour déclarer un changement : 15 jours (article L. 113-2 du code des assurances)"
+  ],
+  "attention": "Après un incendie, ne laissez pas détruire l'épave avant l'expertise : elle est la seule preuve contre le vendeur ou l'installateur.",
+  "astuce": "",
+  "voir": [
+   "passer-au-lithium",
+   "assurance-contenu",
+   "accident-sinistre",
+   "solaire-autorisation"
+  ],
+  "sources": [
+   {
+    "url": "https://kohenavocats.fr/2026/11/22/batterie-lithium-camping-car-danger-incendie-assurance-recours-installateur/",
+    "titre": "Batterie lithium et assurance : analyse d'un avocat",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.happyspace.fr/installer-un-panneau-solaire-sur-un-fourgon-ce-quil-faut-savoir-avant/",
+    "titre": "Installer un panneau solaire sur un fourgon : ce qu'il faut savoir",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "lithium-niveau-faux",
+  "theme": "energie",
+  "type": "panne",
+  "titre": "L'application de ma batterie lithium affiche un niveau faux",
+  "mots": [
+   "bms bluetooth pas précis",
+   "batterie indique 60 % puis coupe",
+   "contrôleur de batterie shunt",
+   "pourcentage batterie faux",
+   "lithium affiche 100 % et coupe",
+   "voltmètre lithium",
+   "moniteur de batterie"
+  ],
+  "reponse": "C'est courant : l'électronique interne compte mal les petits courants et dérive avec le temps. Une charge complète, menée jusqu'au bout, remet le compteur à zéro. Pour un vrai pourcentage, il faut un contrôleur avec shunt.",
+  "verifier": [
+   {
+    "quoi": "Une charge complète",
+    "comment": "Branchez à la borne jusqu'à ce que le chargeur passe en entretien et que l'appli affiche 100 %.",
+    "si": "Le niveau redevient crédible : c'était une dérive."
+   },
+   {
+    "quoi": "Les volts",
+    "comment": "Au repos, comparez : 13,4 V = presque pleine, 13,0 V = 20 à 30 %, 12,0 V = presque vide.",
+    "si": "Appli à 60 % et 12,5 V au repos : elle se trompe, rechargez."
+   },
+   {
+    "quoi": "Tout passe-t-il par l'appareil ?",
+    "comment": "Avec un shunt : aucun fil ne doit partir directement du moins de la batterie.",
+    "si": "Un appareil branché avant le shunt n'est pas compté."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Charge complète une fois par mois",
+    "pour": "Dérive légère",
+    "plus": "Gratuit",
+    "moins": "",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Contrôleur de batterie avec shunt",
+    "pour": "Longs séjours, plusieurs batteries",
+    "plus": "Compte chaque ampère qui entre et sort, mesure aussi solaire et booster",
+    "moins": "À raccorder au moins de la batterie",
+    "budget": "74 à 159 €",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Entre 90 et 20 % de charge, la tension d'une lithium ne bouge que de 0,4 V"
+  ],
+  "attention": "",
+  "astuce": "Renseignez la bonne capacité dans le contrôleur : c'est la première cause d'erreur après la pose.",
+  "voir": [
+   "mesurer-batterie",
+   "x_moniteur",
+   "h_lith",
+   "lire-tableau-commande"
+  ],
+  "sources": [
+   {
+    "url": "https://camper.help/campingequipment-fuer-marokko/",
+    "titre": "Équipement éprouvé sur un long voyage",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.ecoflow.com/de/blog/lifepo4-spannung-ladezustand-tabelle",
+    "titre": "Tension et charge d'une batterie LiFePO4",
+    "langue": "de"
+   },
+   {
+    "url": "https://footprinthero.com/lifepo4-battery-voltage-charts",
+    "titre": "Tables de tension des batteries LiFePO4",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/high-tech-electricite/source-d-energie/accessoires-batteries/smart-shunt-victron-500a-50mv-9731.html",
+    "titre": "Fiche produit : contrôleur de batterie avec shunt",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "ajouter-batterie",
+  "theme": "energie",
+  "type": "projet",
+  "titre": "Une seule batterie ne me suffit plus : en ajouter une deuxième ?",
+  "mots": [
+   "deuxième batterie",
+   "mettre 2 batteries",
+   "batterie en parallèle",
+   "doubler la batterie",
+   "coupler deux batteries",
+   "2eme batterie cellule",
+   "neuve et vieille ensemble",
+   "deux batteries de marque différente"
+  ],
+  "reponse": "Oui, si les deux sont identiques : même type, même capacité, même âge. Ajouter une neuve à côté d'une vieille ne sert à rien, la vieille tire l'autre vers le bas. Et si rien ne remplit mieux les batteries, une deuxième ne changera pas grand-chose.",
+  "verifier": [
+   {
+    "quoi": "La recharge d'abord",
+    "comment": "Votre batterie actuelle atteint-elle 12,7 V au repos après une charge ?",
+    "si": "Non : réparez la recharge ou ajoutez du solaire avant d'acheter une batterie."
+   },
+   {
+    "quoi": "L'âge",
+    "comment": "Regardez la date de l'actuelle.",
+    "si": "Plus d'un ou deux ans : changez les deux ensemble."
+   },
+   {
+    "quoi": "La place et le poids",
+    "comment": "Comptez 25 à 33 kg par batterie AGM ou gel de 90 à 110 Ah. Pesez le véhicule chargé.",
+    "si": "Charge utile déjà juste : une lithium pèse deux fois moins."
+   },
+   {
+    "quoi": "Le bac",
+    "comment": "Endroit ventilé, batterie sanglée, câbles courts.",
+    "si": "Sinon, l'atelier crée un support."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Panneau solaire en plus",
+    "pour": "Vous restez sur place au soleil",
+    "plus": "Remplit chaque jour, sans poids au sol",
+    "moins": "Faible en hiver",
+    "budget": "163 à 220 € pour 120 à 200 W",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Deux AGM ou gel identiques",
+    "pour": "Budget moyen, charge utile disponible",
+    "plus": "Double la réserve, rien d'autre à changer",
+    "moins": "50 à 60 kg à deux",
+    "budget": "330 à 600 € les deux",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Une seule plus grosse",
+    "pour": "Place en longueur",
+    "plus": "Un seul jeu de câbles",
+    "moins": "Lourde à porter",
+    "budget": "250 à 530 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Une lithium à la place",
+    "pour": "Charge utile juste, gros besoins",
+    "plus": "Même énergie que deux AGM pour la moitié du poids",
+    "moins": "Booster, chargeur et régulateur compatibles obligatoires",
+    "budget": "320 à 800 €, hors matériel et pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Deux batteries de 100 Ah en parallèle = 200 Ah, toujours en 12 V",
+   "Maximum conseillé : 3 ou 4 batteries en parallèle"
+  ],
+  "attention": "Ne mélangez jamais lithium et plomb, gel ou AGM. Un mauvais branchement en série donne 24 V et détruit les appareils.",
+  "astuce": "Le câble plus se prend sur une batterie et le câble moins sur l'autre : les deux travaillent alors autant. Vérifiez que l'installateur le fait.",
+  "voir": [
+   "une-ou-deux-batteries",
+   "batteries-tensions-differentes",
+   "passer-au-lithium",
+   "solaire-combien-watts"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/zubehoer/test-wohnmobil-batterien-unterschied/",
+    "titre": "Batteries de camping-car : le test",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.victronenergy.com/media/pg/The_Wiring_Unlimited_book/fr/battery-bank-wiring.html",
+    "titre": "Câblage d'un parc de batteries",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/camping-autonome.php",
+    "titre": "TCS : rendre son camping-car autonome",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.victronenergy.com/upload/documents/Datasheet-GEL-and-AGM-Batteries-FR.pdf",
+    "titre": "Fiche technique fabricant : batteries gel et AGM",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/27097-gerer-son-autonomie-electrique-en-camping-car/",
+    "titre": "Gérer son autonomie électrique",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-batterie-agm-1.html",
+    "titre": "Prix relevés : batteries AGM",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "une-ou-deux-batteries",
+  "theme": "energie",
+  "type": "projet",
+  "titre": "Une grosse batterie ou deux petites pour un long voyage ?",
+  "mots": [
+   "une 200 ah ou deux 100 ah",
+   "redondance batterie",
+   "batterie en panne à l'étranger",
+   "deux batteries lithium en parallèle",
+   "batterie grand voyage"
+  ],
+  "reponse": "Pour un long voyage loin des ateliers, deux batteries identiques sont plus sûres : si l'une meurt, on l'isole et on continue avec l'autre. Pour un usage en Europe, une seule est plus simple.",
+  "verifier": [
+   {
+    "quoi": "Où allez-vous ?",
+    "comment": "Regardez si votre type de batterie se trouve sur place.",
+    "si": "Dans beaucoup de pays lointains, on ne trouve que du plomb classique : une lithium en panne ne se remplace pas."
+   },
+   {
+    "quoi": "La place",
+    "comment": "Mesurez le bac.",
+    "si": "Deux petites se logent parfois mieux qu'une grande."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Une seule batterie",
+    "pour": "Europe, vacances",
+    "plus": "Moins de câbles, souvent un peu moins cher",
+    "moins": "Si elle lâche, plus rien",
+    "budget": "790 à 1 070 € en lithium 200 Ah",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Deux batteries identiques avec un coupe-batterie chacune",
+    "pour": "Maroc, traversées, hiver nordique",
+    "plus": "On peut isoler celle qui lâche",
+    "moins": "Même modèle et même achat, câbles de même longueur",
+    "budget": "640 à 1 600 € en lithium 2 × 100 Ah",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Les deux batteries doivent être du même modèle et achetées ensemble. Avant de les relier, elles doivent être chargées à fond toutes les deux.",
+  "astuce": "",
+  "voir": [
+   "ajouter-batterie",
+   "batteries-tensions-differentes",
+   "coupe-batterie"
+  ],
+  "sources": [
+   {
+    "url": "https://camper.help/campingequipment-fuer-marokko/",
+    "titre": "Équipement éprouvé sur un long voyage",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.victronenergy.com/media/pg/The_Wiring_Unlimited_book/fr/battery-bank-wiring.html",
+    "titre": "Câblage d'un parc de batteries",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-batterie-lithium-1.html",
+    "titre": "Prix relevés : batteries lithium",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "batteries-tensions-differentes",
+  "theme": "energie",
+  "type": "panne",
+  "titre": "Mes deux batteries de cellule n'ont pas la même tension",
+  "mots": [
+   "une batterie pleine et l'autre vide",
+   "deux batteries tension différente",
+   "une seule des deux charge",
+   "batterie 1 et 2 pas pareil",
+   "une batterie tire l'autre"
+  ],
+  "reponse": "Deux batteries reliées ensemble affichent forcément la même tension. Si elles diffèrent, elles ne sont plus reliées, ou l'une des deux est morte.",
+  "verifier": [
+   {
+    "quoi": "Séparer pour mesurer",
+    "comment": "Borne débranchée, tout éteint. Si un sélecteur ou un coupe-batterie existe, isolez-les et attendez 2 heures.",
+    "si": "L'une à 12,7 V, l'autre sous 11 V (parfois 9 V) : la seconde est morte."
+   },
+   {
+    "quoi": "Les fils entre les deux",
+    "comment": "Regardez les cosses et le fusible de liaison, sans rien toucher d'autre.",
+    "si": "Cosse desserrée, verdie ou fusible fondu : c'est la coupure."
+   },
+   {
+    "quoi": "La chaleur",
+    "comment": "Après une heure de charge, approchez la main sans toucher.",
+    "si": "Une seule est chaude : elle est en court-circuit interne. Coupez la charge."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Travailler sur la seule bonne batterie",
+    "pour": "En voyage",
+    "plus": "Permet de finir le séjour",
+    "moins": "Moitié de réserve",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Changer les deux ensemble",
+    "pour": "L'une est morte",
+    "plus": "La neuve ne sera pas usée par la vieille",
+    "moins": "",
+    "budget": "330 à 600 € les deux en AGM ou gel de 100 Ah",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Refaire la liaison",
+    "pour": "Cosses ou fusible en cause",
+    "plus": "Souvent rapide",
+    "moins": "",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Une batterie chaude, gonflée ou qui sent mauvais : débranchez la borne, aérez, éloignez-vous.",
+  "astuce": "",
+  "voir": [
+   "ajouter-batterie",
+   "odeur-chaleur-couper",
+   "p_batchauffe",
+   "batdrain"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/accessori/problema-scarica-anomala-batterie-cellula/274885",
+    "titre": "Discussion : deux batteries à tension différente",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.camperonline.it/forum/tecnica/accessori/occhio-alle-batterie/274475",
+    "titre": "Discussion : batterie chaude en charge",
+    "langue": "it"
+   },
+   {
+    "url": "https://www.victronenergy.com/media/pg/The_Wiring_Unlimited_book/fr/battery-bank-wiring.html",
+    "titre": "Câblage d'un parc de batteries",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/zubehoer/test-wohnmobil-batterien-unterschied/",
+    "titre": "Batteries de camping-car : le test",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "remplacer-batterie-cellule",
+  "theme": "energie",
+  "type": "savoir-faire",
+  "titre": "Comment remplacer moi-même la batterie de la cellule ?",
+  "mots": [
+   "changer batterie cellule",
+   "où est ma batterie auxiliaire",
+   "batterie sous le siège",
+   "dans quel ordre débrancher batterie",
+   "moins ou plus en premier",
+   "quelle est la batterie cellule",
+   "deux batteries sous le siège",
+   "démonter batterie"
+  ],
+  "reponse": "À l'identique (même type, même taille), c'est possible soi-même : on coupe toutes les arrivées de courant, on débranche le moins puis le plus, on rebranche le plus puis le moins. Sous un siège avant, laissez faire un professionnel.",
+  "verifier": [
+   {
+    "quoi": "Trouver la bonne batterie",
+    "comment": "Allumez une lampe de la cellule et regardez la notice. La batterie cellule porte souvent la mention décharge lente, AGM ou gel.",
+    "si": "Deux batteries sous le siège : l'une peut être celle du moteur, ou les deux. Ne débranchez rien au hasard."
+   },
+   {
+    "quoi": "Est-ce vraiment elle ?",
+    "comment": "Mesurez-la après une charge complète et 2 heures de repos.",
+    "si": "12,7 V et elle tient : elle n'est pas en cause."
+   }
+  ],
+  "etapes": [
+   "Prenez une photo des câbles et notez type, Ah, dimensions et côté du plus.",
+   "Débranchez la borne, coupez le moteur, masquez le panneau solaire ou retirez son fusible, coupez le bouton général.",
+   "Dévissez le moins d'abord, puis le plus. Isolez les bouts de câble.",
+   "Retirez les sangles. Une batterie pèse 25 à 33 kg : à deux si possible.",
+   "Posez la neuve dans le même sens, sanglez, remettez le tuyau d'évacuation des gaz s'il y en avait un.",
+   "Rebranchez le plus, puis le moins. Serrez sans forcer.",
+   "Vérifiez que le sélecteur du chargeur est sur le bon type, puis chargez 24 heures."
+  ],
+  "solutions": [
+   {
+    "nom": "Batterie identique",
+    "pour": "Même usage qu'avant",
+    "plus": "Aucun réglage",
+    "moins": "",
+    "budget": "165 à 530 € selon la taille",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Pose par le magasin",
+    "pour": "Batterie sous le siège, doute, dos fragile",
+    "plus": "Reprise de l'ancienne, réglage vérifié",
+    "moins": "",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Changement de type",
+    "pour": "Passage au gel, à l'AGM ou au lithium",
+    "plus": "Bon réglage de tous les chargeurs",
+    "moins": "Accord du constructeur à demander",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "Une clé qui touche le plus et la carrosserie fait un arc électrique. Outil isolé, pas de bijoux, pas de flamme. Un sélecteur mal réglé peut faire dégager à la batterie un gaz explosif.",
+  "astuce": "L'ancienne batterie se rapporte au vendeur ou à la déchetterie, jamais à la poubelle.",
+  "voir": [
+   "choisir-batterie",
+   "mesurer-batterie",
+   "passer-au-lithium",
+   "batterie-fin-de-vie"
+  ],
+  "sources": [
+   {
+    "url": "https://faq.carado.com/hc/da/article_attachments/27606915685149",
+    "titre": "Manuel d'utilisation constructeur (camping-cars, édition française)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.victronenergy.com/media/pg/The_Wiring_Unlimited_book/fr/battery-bank-wiring.html",
+    "titre": "Câblage d'un parc de batteries",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6120.pdf",
+    "titre": "INRS : charge des batteries au plomb, prévenir l'explosion",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-batterie-agm-1.html",
+    "titre": "Prix relevés : batteries AGM",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/categorie-batterie-gel-1.html",
+    "titre": "Prix relevés : batteries gel",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
  }
 ]

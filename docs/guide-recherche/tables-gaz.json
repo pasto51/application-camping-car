@@ -1035,22 +1035,32 @@
   "titre": "Frigo coupé : que garder, que jeter",
   "colonnes": [
    "Aliment",
-   "Moins de 6 heures, porte fermée",
+   "Moins de 4 heures, porte fermée",
    "Plus longtemps, ou au-dessus de 4 °C"
   ],
   "lignes": [
    [
-    "Viande, poisson, charcuterie, lait, œufs",
+    "Viande, poisson, volaille, charcuterie",
     "À garder",
     "À jeter"
    ],
    [
-    "Restes, riz et pâtes cuits, plats préparés",
+    "Lait, crème, fromage mou",
     "À garder",
     "À jeter"
    ],
    [
-    "Fromage dur, beurre, condiments",
+    "Restes, riz et pâtes cuits, plats préparés, sauces",
+    "À garder",
+    "À jeter"
+   ],
+   [
+    "Fromage dur, beurre, margarine",
+    "À garder",
+    "À garder"
+   ],
+   [
+    "Condiments, confiture, olives",
     "À garder",
     "À garder"
    ],
@@ -1067,14 +1077,24 @@
    [
     "Congélateur à moitié plein",
     "À garder",
-    "Tient environ 24 heures, moins pour un petit freezer de camping-car"
+    "Tient environ 24 heures"
+   ],
+   [
+    "Petit compartiment congélateur du frigo",
+    "À vérifier",
+    "Dégèle souvent en quelques heures"
    ]
   ],
-  "notes": "Dans le doute, jetez. L’odeur ne suffit pas à juger. Rappel : pas plus de 2 heures hors du froid pour un aliment frais.",
+  "notes": "Un frigo fermé et bien froid tient 4 à 6 heures. Dans le doute, jetez : l’odeur ne suffit pas à juger. Un aliment frais ne reste pas plus de 2 heures hors du froid. Recongelez seulement ce qui a encore le cœur dur.",
   "sources": [
    {
-    "url": "https://www.protegez-vous.ca/nouvelles/sante-et-alimentation/quoi-faire-avec-vos-aliments-refrigeres-en-cas-de-panne-d-electricite",
-    "titre": "Protégez-Vous : que garder et que jeter après une coupure",
+    "url": "https://www.quebec.ca/en/health/nutrition/food-safety-risk-prevention/food-safety/keep-throw-away-power-outage-flood",
+    "titre": "Gouvernement du Québec : aliments à garder ou à jeter après une coupure",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.energuide.be/fr/energie-chez-soi/installation-electrique/puis-je-encore-manger-le-contenu-de-mon-refrigerateur-et-de-mon-congelateur-apres-une-coupure-de-courant",
+    "titre": "Energuide : frigo et congélateur après une coupure",
     "langue": "fr"
    },
    {

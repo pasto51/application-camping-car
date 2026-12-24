@@ -1,0 +1,1214 @@
+[
+ {
+  "id": "gaz-butane-ou-propane",
+  "theme": "gaz",
+  "type": "savoir-faire",
+  "titre": "Butane ou propane : lequel prendre ?",
+  "mots": [
+   "butane ou propane",
+   "quel gaz pour l’hiver",
+   "quel gaz pour l’été",
+   "différence butane propane",
+   "le butane gèle",
+   "le gaz a gelé",
+   "bouteille bleue ou grise",
+   "gaz pour le chauffage",
+   "propan",
+   "buthane",
+   "quel gaz pour le ski",
+   "mélanger butane et propane",
+   "propane ou butane camping car"
+  ],
+  "reponse": "Prenez du propane : il marche toute l’année, jusque vers −42 °C. Le butane ne sort plus de la bouteille quand il fait 0 °C : gardez-le pour l’été.",
+  "verifier": [
+   {
+    "quoi": "La température prévue la nuit",
+    "comment": "Regardez la météo du lieu, pas celle de la maison.",
+    "si": "Moins de 5 °C : propane. Plus de 10 °C jour et nuit : les deux conviennent."
+   },
+   {
+    "quoi": "Votre détendeur (la pièce ronde après la bouteille)",
+    "comment": "Lisez la pression écrite dessus, puis celle écrite sur la plaque de vos appareils.",
+    "si": "30 mbar des deux côtés : butane, propane et GPL passent. Deux chiffres différents : atelier."
+   },
+   {
+    "quoi": "Le filetage de la bouteille",
+    "comment": "Comparez l’ancienne et la nouvelle bouteille avant de payer.",
+    "si": "Le raccord se visse à la main sans forcer : c’est le bon. Sinon, ce n’est pas la bonne bouteille ou il manque un raccord."
+   }
+  ],
+  "etapes": [
+   "Hiver, montagne, Nord : deux bouteilles de propane.",
+   "Été seulement : la moins chère des deux.",
+   "Pour changer de gaz, faites-vous rembourser la consigne de l’ancienne bouteille avec son bulletin, puis prenez l’autre."
+  ],
+  "solutions": [
+   {
+    "nom": "Bouteille de propane de 13 kg",
+    "pour": "Toute l’année",
+    "plus": "Marche par tous les temps en France",
+    "moins": "Lourde : environ 25 kg pleine",
+    "budget": "35 à 48 € la recharge (12/2026)",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Petite bouteille de propane de 5 kg",
+    "pour": "Fourgon ou petit coffre",
+    "plus": "Facile à porter",
+    "moins": "Plus chère au kilo",
+    "budget": "environ 26 € la recharge (12/2026)",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Réservoir GPL fixe",
+    "pour": "Gros rouleurs et hiver au chaud",
+    "plus": "On fait le plein à la pompe",
+    "moins": "Mélange de butane et de propane : attention au plein fait dans le Sud",
+    "budget": "dès 679 € avant pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Butane : plus de gaz vers −0,5 °C ; propane : vers −42 °C",
+   "À 10 °C : 0,5 bar dans une bouteille de butane, 5,4 bars dans une bouteille de propane",
+   "Même énergie dans un kilo : environ 12,9 kWh"
+  ],
+  "attention": "",
+  "astuce": "Bouteille de butane « vide » un matin de gel ? Elle n’est peut-être pas vide : attendez que la température remonte avant de la rendre.",
+  "voir": [
+   "p_gaz",
+   "nogas",
+   "gaz-duree-bouteille",
+   "gaz-detendeur-givre",
+   "gaz-gpl-sud-hiver"
+  ],
+  "sources": [
+   {
+    "url": "https://engineeringtoolbox.com/propane-butane-mix-d_1043.html",
+    "titre": "Engineering ToolBox : pression du propane, du butane et des mélanges",
+    "langue": "en"
+   },
+   {
+    "url": "https://camperstyle.de/11-kg-gasflasche-im-wohnmobil-wie-lange-reicht-sie-wirklich-mit-kostenlosem-verbrauchsrechner-423990/",
+    "titre": "CamperStyle : combien de temps dure une bouteille de 11 kg",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.neozone.org/lifestyle/quelques-conseils-pour-preparer-son-camping-car-et-passer-lhiver-sans-mauvaise-surprise/",
+    "titre": "Neozone : préparer son camping-car pour l’hiver",
+    "langue": "fr"
+   },
+   {
+    "url": "https://vancore.fr/blog/conseils/quel-gaz-utiliser-en-van-amenage",
+    "titre": "VanCore : quel gaz utiliser",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-duree-bouteille",
+  "theme": "gaz",
+  "type": "savoir-faire",
+  "titre": "Combien de temps dure une bouteille de gaz ?",
+  "mots": [
+   "combien de temps dure une bouteille",
+   "durée bouteille 13 kg",
+   "durée bouteille 6 kg",
+   "11 kg ça tient combien de jours",
+   "ma bouteille est vide en 2 jours",
+   "ma bouteille se vide trop vite",
+   "consommation gaz camping car",
+   "consommation gaz hiver",
+   "autonomie gaz",
+   "ça consomme combien",
+   "j’ai peur de manquer de gaz",
+   "gaz qui part trop vite"
+  ],
+  "reponse": "Une bouteille de 13 kg tient environ un mois l’été avec le frigo au gaz, une semaine en demi-saison et 4 jours quand il gèle. C’est le chauffage qui vide la bouteille, pas la cuisine.",
+  "verifier": [
+   {
+    "quoi": "Ce qui marche au gaz chez vous",
+    "comment": "Faites la liste : chauffage, eau chaude, frigo, cuisson.",
+    "si": "Chauffage allumé : 1,7 à 3 kg par jour. Frigo et cuisine seulement : environ 400 g par jour."
+   },
+   {
+    "quoi": "Votre vraie consommation",
+    "comment": "Notez la date sur votre carnet à chaque bouteille branchée.",
+    "si": "Après deux bouteilles, vous connaissez votre chiffre pour chaque saison."
+   },
+   {
+    "quoi": "Une perte de gaz",
+    "comment": "Fermez tout, puis contrôlez les raccords du coffre avec un aérosol détecteur de fuites.",
+    "si": "Des bulles : fermez la bouteille et passez à l’atelier."
+   }
+  ],
+  "etapes": [
+   "Prenez le poids de gaz de la bouteille (13, 11, 6 ou 5 kg).",
+   "Divisez par 0,4 l’été, 1,7 en demi-saison, 3 quand il gèle : vous avez le nombre de jours.",
+   "Partez toujours avec une deuxième bouteille pleine."
+  ],
+  "solutions": [
+   {
+    "nom": "Baisser le chauffage la nuit et poser les volets isolants",
+    "pour": "Consommer moins tout de suite",
+    "plus": "Peu ou pas de dépense",
+    "moins": "Moins de confort si le véhicule est mal isolé",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Balance ou jauge de niveau",
+    "pour": "Voir venir la panne",
+    "plus": "Plus de surprise",
+    "moins": "Il faut penser à la lire",
+    "budget": "environ 78 à 110 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Bascule automatique entre deux bouteilles",
+    "pour": "Chauffer la nuit l’esprit tranquille",
+    "plus": "La deuxième bouteille prend le relais",
+    "moins": "Demande un coffre à deux bouteilles",
+    "budget": "environ 220 € avant pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "13 kg : 32 jours l’été, 7 à 8 jours en demi-saison, 4 jours l’hiver",
+   "6 kg : 15 jours, 3 à 4 jours, 2 jours",
+   "Chauffage : 160 à 480 g par heure quand il tourne",
+   "Frigo : 270 à 520 g par jour"
+  ],
+  "attention": "Une bouteille de butane semble vide dès qu’il gèle : elle ne l’est peut-être pas.",
+  "astuce": "Au camping, faites marcher le frigo et le chauffe-eau sur la prise : la bouteille dure deux à trois fois plus.",
+  "voir": [
+   "p_gaz",
+   "h_gaz",
+   "gaz-economiser",
+   "gaz-niveau-restant",
+   "gaz-ski-preparer"
+  ],
+  "sources": [
+   {
+    "url": "https://www.promobil.de/tipps/gasverbrauch-im-reisemobil/",
+    "titre": "promobil : la consommation de gaz en camping-car",
+    "langue": "de"
+   },
+   {
+    "url": "https://camperstyle.de/11-kg-gasflasche-im-wohnmobil-wie-lange-reicht-sie-wirklich-mit-kostenlosem-verbrauchsrechner-423990/",
+    "titre": "CamperStyle : combien de temps dure une bouteille de 11 kg",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/camping-autonome.php",
+    "titre": "TCS : camping autonome",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.tcs.ch/fr/camping-voyages/camping-insider/conseils/equipement/chauffer-son-camping-car.php",
+    "titre": "TCS : chauffer son camping-car",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-niveau-restant",
+  "theme": "gaz",
+  "type": "manque",
+  "titre": "Comment savoir ce qu’il reste dans ma bouteille de gaz ?",
+  "mots": [
+   "combien il reste de gaz",
+   "niveau de gaz",
+   "jauge bouteille gaz",
+   "savoir si la bouteille est vide",
+   "peser la bouteille",
+   "testeur de gaz",
+   "contrôleur de gaz",
+   "bouteille bientôt vide",
+   "tomber en panne de gaz",
+   "jauge aimantée",
+   "indicateur niveau gaz",
+   "ma bouteille est elle vide",
+   "reste du gaz"
+  ],
+  "reponse": "Le moyen le plus sûr est de peser la bouteille : poids lu sur la balance moins le poids à vide écrit sur la bouteille égale le gaz qui reste. Pour ne plus y penser, il existe des balances et des jauges qui affichent le niveau sur le téléphone.",
+  "verifier": [
+   {
+    "quoi": "Le poids à vide",
+    "comment": "Cherchez le mot « tare » gravé ou imprimé sur la bouteille.",
+    "si": "C’est le poids de la bouteille sans gaz."
+   },
+   {
+    "quoi": "Le poids réel",
+    "comment": "Fermez et débranchez la bouteille, posez-la debout sur un pèse-personne.",
+    "si": "Poids lu moins tare : 6 kg de gaz veut dire environ deux jours de chauffage quand il gèle, deux semaines de cuisine et de frigo l’été."
+   },
+   {
+    "quoi": "La matière de la bouteille",
+    "comment": "Acier, aluminium ou matière légère (composite) ?",
+    "si": "Les jauges à ultrasons vont sur l’acier et l’aluminium. Pour une bouteille composite, prenez une balance."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Pèse-personne ou peson",
+    "pour": "Vérifier avant de partir",
+    "plus": "Ne coûte presque rien, marche avec toutes les bouteilles",
+    "moins": "Il faut débrancher la bouteille",
+    "budget": "0 à 20 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Jauge à ultrasons (posée sur la bouteille le temps de la mesure, ou collée dessous)",
+    "pour": "Un contrôle rapide",
+    "plus": "On ne débranche rien",
+    "moins": "Ne marche pas sur le composite",
+    "budget": "environ 109 € pour un modèle connecté",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Balance connectée sous la bouteille",
+    "pour": "Voir le niveau depuis le lit",
+    "plus": "Marche avec toutes les bouteilles, même composites",
+    "moins": "Une pile à changer, un peu de hauteur perdue",
+    "budget": "environ 78 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Bascule automatique entre deux bouteilles",
+    "pour": "Ne plus surveiller",
+    "plus": "Un voyant change de couleur quand la première est vide",
+    "moins": "Deux bouteilles à loger",
+    "budget": "environ 220 € avant pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Bouteille de 13 kg en acier : environ 25 kg pleine, donc environ 12 kg vide"
+  ],
+  "attention": "",
+  "astuce": "Le manomètre (cadran) d’une bouteille ne sert à rien pour le niveau : la pression reste la même tant qu’il reste du liquide. Elle dépend surtout de la température.",
+  "voir": [
+   "p_gaz",
+   "gaz-bascule-automatique",
+   "gaz-duree-bouteille"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/equipements-gaz/indicateurs-gaz/indicateur-niveau-de-gaz-gok-senso4s-plus-11191.html",
+    "titre": "Indicateur de niveau de gaz connecté (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car-plus.com/chaud-froid-gaz/equipements-gaz/indicateurs-gaz/balance-intelligente-igasview-pour-bouteilles-de-gaz-10935.html",
+    "titre": "Balance pour bouteille de gaz (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/controle-securite-gaz-pour-camping-car/7699-gaslock-indicateur-de-niveau-de-gaz.html",
+    "titre": "Indicateur de niveau à ultrasons (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://vancore.fr/blog/conseils/quel-gaz-utiliser-en-van-amenage",
+    "titre": "VanCore : quel gaz utiliser",
+    "langue": "fr"
+   },
+   {
+    "url": "https://engineeringtoolbox.com/propane-butane-mix-d_1043.html",
+    "titre": "Engineering ToolBox : pression du propane, du butane et des mélanges",
+    "langue": "en"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-changer-bouteille",
+  "theme": "gaz",
+  "type": "savoir-faire",
+  "titre": "Comment changer ma bouteille de gaz, pas à pas ?",
+  "mots": [
+   "changer bouteille gaz",
+   "brancher une bouteille",
+   "dévisser le gaz",
+   "dans quel sens ça se visse",
+   "pas à gauche",
+   "bouteille vide",
+   "je n’arrive pas à dévisser",
+   "remplacer la bouteille",
+   "mettre une bouteille neuve",
+   "visser le détendeur",
+   "première bouteille de gaz",
+   "bouteil de gaz"
+  ],
+  "reponse": "Tout se fait à la main, dehors, sans flamme autour : on ferme la bouteille, on dévisse, on change, on sangle, on revisse, puis on contrôle les raccords. Le pas de vis tourne à l’envers : on dévisse vers la droite.",
+  "verifier": [
+   {
+    "quoi": "Rien ne brûle",
+    "comment": "Éteignez feu, frigo au gaz, chauffage et cigarette, moteur coupé.",
+    "si": "Alors seulement, ouvrez le coffre."
+   },
+   {
+    "quoi": "Le joint du raccord",
+    "comment": "Regardez la rondelle au bout du raccord.",
+    "si": "Fendue, écrasée ou absente : faites-la remplacer avant de brancher."
+   },
+   {
+    "quoi": "La fuite après branchement",
+    "comment": "Vaporisez un aérosol détecteur de fuites sur le raccord, bouteille ouverte.",
+    "si": "Aucune bulle : c’est bon. Des bulles : refermez, resserrez à la main, recommencez. Encore des bulles : atelier."
+   }
+  ],
+  "etapes": [
+   "Fermez le robinet de la bouteille vide (vers la droite).",
+   "Dévissez l’écrou du tuyau : il tourne à l’envers, vers la droite. Aidez-vous de la clé plastique fournie, sans forcer.",
+   "Remettez le bouchon sur la bouteille vide, ouvrez les sangles, sortez-la.",
+   "Posez la pleine debout, robinet du bon côté, et sanglez-la bien.",
+   "Vissez l’écrou vers la gauche, à la main, puis serrez modérément.",
+   "Ouvrez doucement le robinet. Si votre tuyau ou votre détendeur a un bouton de sécurité, appuyez dessus environ 5 secondes.",
+   "Contrôlez avec l’aérosol détecteur de fuites.",
+   "Allumez un feu de la plaque : une petite attente est normale, l’air sort du tuyau."
+  ],
+  "solutions": [
+   {
+    "nom": "Aérosol détecteur de fuites",
+    "pour": "À chaque changement",
+    "plus": "Voit la plus petite fuite sans danger",
+    "moins": "À garder à bord",
+    "budget": "quelques euros",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Clé de serrage en plastique pour écrou de gaz",
+    "pour": "Les mains fragiles",
+    "plus": "Serre sans abîmer",
+    "moins": "Ne pas forcer avec",
+    "budget": "quelques euros",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Changement fait par le magasin",
+    "pour": "La première fois",
+    "plus": "On vous montre",
+    "moins": "Il faut se déplacer",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Presser le bouton de sécurité environ 5 secondes après chaque changement"
+  ],
+  "attention": "Jamais de flamme pour chercher une fuite. Jamais une bouteille couchée : elle enverrait du gaz liquide dans l’installation. Une bouteille débranchée voyage fermée, avec son bouchon, et attachée.",
+  "astuce": "Changez de bouteille avant la nuit et avant la pluie si la jauge est basse : c’est toujours à 3 heures du matin qu’elle se vide.",
+  "voir": [
+   "h_gaz",
+   "nogas",
+   "gasodor",
+   "gaz-bascule-automatique",
+   "gaz-coffre-regles"
+  ],
+  "sources": [
+   {
+    "url": "https://helpcenter.hymer.com/hc/fr-be/article_attachments/26537866619549",
+    "titre": "Mode d’emploi d’un camping-car Hymer (2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.suva.ch/84016.F",
+    "titre": "Suva : remplacer une bouteille de gaz en sécurité",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.campings.com/fr/content/tout-savoir-sur-le-camping/faq-camping/comment-changer-sa-bouteille-de-gaz-en-camping",
+    "titre": "Campings.com : changer sa bouteille de gaz",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/f-19738-notice_technique.pdf",
+    "titre": "Notice du détendeur à capteur de choc MonoControl CS (Truma)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/heizung-im-wohnmobil-oder-wohnwagen-bleibt-kalt-die-haeufigsten-ursachen-und-was-du-sofort-tun-kannst-424155/",
+    "titre": "CamperStyle : chauffage froid, les causes les plus fréquentes",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-dates-tuyau-detendeur",
+  "theme": "gaz",
+  "type": "savoir-faire",
+  "titre": "À quelle date changer le tuyau et le détendeur de gaz ?",
+  "mots": [
+   "date tuyau gaz",
+   "tuyau gaz périmé",
+   "lyre de gaz date",
+   "lyre périmée",
+   "durée de vie détendeur",
+   "détendeur trop vieux",
+   "flexible gaz",
+   "quand changer le détendeur",
+   "date de péremption gaz",
+   "mes tuyaux sont ils encore bons",
+   "lire la date de la lyre",
+   "détendeur hs"
+  ],
+  "reponse": "La date est écrite sur le tuyau souple (la « lyre ») : on le remplace avant cette date, ou tout de suite s’il est craquelé. Le détendeur se remplace au plus tard 10 ans après sa fabrication.",
+  "verifier": [
+   {
+    "quoi": "La date du tuyau",
+    "comment": "Coffre ouvert, bouteille fermée, lisez l’année imprimée le long du tuyau ou sur son embout.",
+    "si": "Date passée ou illisible : à remplacer."
+   },
+   {
+    "quoi": "L’état du tuyau",
+    "comment": "Pliez-le doucement et regardez-le de près.",
+    "si": "Fentes, plis durs, trace grasse : à remplacer même si la date est bonne."
+   },
+   {
+    "quoi": "La date du détendeur",
+    "comment": "Cherchez une année ou « mois/année » sur son étiquette.",
+    "si": "Plus de 10 ans : à remplacer."
+   },
+   {
+    "quoi": "La sécurité de rupture",
+    "comment": "Regardez si le tuyau branché sur la bouteille a un bouton (souvent vert).",
+    "si": "Oui : il coupe le gaz s’il est arraché. Obligatoire si vous roulez avec le chauffage."
+   }
+  ],
+  "etapes": [
+   "Notez les deux dates dans votre carnet et mettez un rappel un mois avant.",
+   "Faites remplacer tuyau et détendeur le même jour : un seul contrôle d’étanchéité suffit."
+  ],
+  "solutions": [
+   {
+    "nom": "Tuyau de gaz daté, avec sécurité de rupture",
+    "pour": "Remplacer un tuyau périmé",
+    "plus": "Coupe le gaz en cas d’arrachement",
+    "moins": "Le raccord dépend de la bouteille",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Tuyau en inox sans date",
+    "pour": "Ne plus surveiller la date",
+    "plus": "Dure longtemps",
+    "moins": "Plus cher ; à contrôler quand même",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Remplacement et contrôle par un professionnel du gaz",
+    "pour": "Détendeur fixé au véhicule, doute sur un raccord",
+    "plus": "Étanchéité contrôlée",
+    "moins": "Rendez-vous",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Détendeur : 10 ans au plus (fabricants)",
+   "Tuyaux : la date imprimée, et 10 ans au plus en Allemagne"
+  ],
+  "attention": "N’attendez pas une odeur de gaz pour changer un tuyau.",
+  "astuce": "À l’achat d’un camping-car d’occasion, lisez ces deux dates avant de discuter le prix.",
+  "voir": [
+   "h_gaz",
+   "p_gaz",
+   "gaz-g607",
+   "gaz-controle",
+   "verifier-occasion"
+  ],
+  "sources": [
+   {
+    "url": "https://www.mon-camping-car.com/f-19738-notice_technique.pdf",
+    "titre": "Notice du détendeur à capteur de choc MonoControl CS (Truma)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://helpcenter.hymer.com/hc/fr-be/article_attachments/26537866619549",
+    "titre": "Mode d’emploi d’un camping-car Hymer (2024)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.h2r-equipements.com/757-tuyau-lyre-gaz-camping-car-van",
+    "titre": "Tuyaux et lyres de gaz pour camping-car (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/kuehlschrank-wohnmobil-gas-waehrend-fahrt/",
+    "titre": "promobil : frigo au gaz en roulant",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.gok-blog.de/gaspruefung-wohnmobil-fristen-pruefung-austausch/",
+    "titre": "GOK (fabricant de détendeurs) : contrôle gaz, délais et pièces à changer",
+    "langue": "de"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-bascule-automatique",
+  "theme": "gaz",
+  "type": "manque",
+  "titre": "Ma bouteille se vide toujours en pleine nuit : comment ne plus me lever ?",
+  "mots": [
+   "inverseur automatique",
+   "bascule automatique",
+   "détendeur double",
+   "deux bouteilles branchées",
+   "duocontrol",
+   "duo control",
+   "panne de gaz la nuit",
+   "gaz vide à 3h du matin",
+   "réveillé par le froid",
+   "changer la bouteille en pyjama",
+   "plus de chauffage la nuit",
+   "basculer d’une bouteille à l’autre",
+   "inverseur manuel"
+  ],
+  "reponse": "Il existe un détendeur double qui passe tout seul à la deuxième bouteille quand la première est vide. Il est posé par l’atelier dans un coffre à deux bouteilles.",
+  "verifier": [
+   {
+    "quoi": "La place",
+    "comment": "Mesurez le coffre : deux bouteilles debout tiennent-elles ?",
+    "si": "Oui : la bascule est possible. Non : regardez plutôt une jauge ou un réservoir GPL."
+   },
+   {
+    "quoi": "Ce que vous avez déjà",
+    "comment": "Cherchez dans le coffre une petite boîte reliée aux deux bouteilles, avec un bouton tournant et un voyant.",
+    "si": "Vous avez déjà une bascule : ouvrez les deux bouteilles et tournez le bouton vers celle à vider en premier."
+   },
+   {
+    "quoi": "Vous chauffez en roulant ?",
+    "comment": "Regardez si le détendeur porte un capteur de choc.",
+    "si": "Oui : prenez un modèle double avec capteur de choc."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Noter la date et peser avant la nuit",
+    "pour": "Petit budget",
+    "plus": "Gratuit",
+    "moins": "Demande de la rigueur",
+    "budget": "0 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Balance ou jauge connectée",
+    "pour": "Être prévenu avant",
+    "plus": "Sans travaux",
+    "moins": "Il faut quand même changer la bouteille",
+    "budget": "78 à 110 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Détendeur double manuel",
+    "pour": "Deux bouteilles, petit prix",
+    "plus": "On tourne un bouton sans sortir le tuyau",
+    "moins": "Il faut encore se lever",
+    "budget": "",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Détendeur double automatique avec capteur de choc",
+    "pour": "Hiver, chauffage de nuit, chauffage en roulant",
+    "plus": "Bascule seul, voyant à l’intérieur possible",
+    "moins": "Le plus cher",
+    "budget": "environ 222 € en 2019, avant pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Voyant vert : la première bouteille sert ; rouge : la deuxième a pris le relais (selon le modèle)"
+  ],
+  "attention": "Quand la bascule a eu lieu, remplacez vite la bouteille vide : sinon vous êtes de nouveau à une seule bouteille.",
+  "astuce": "Partez avec la bouteille entamée en premier et la pleine en secours, jamais l’inverse.",
+  "voir": [
+   "p_duocontrol",
+   "g_truma",
+   "gaz-niveau-restant",
+   "gaz-rouler-ouvert"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/accessoires/equipements-et-accessoires/24684-truma-monocontrol-duocontrol-cs-gasfilter-nouveaux-detendeurs-et-filtre-a-gaz-truma-pour-camping-cars/",
+    "titre": "Camping-car.com : détendeurs simple et double, filtre à gaz",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/f-19738-notice_technique.pdf",
+    "titre": "Notice du détendeur à capteur de choc MonoControl CS (Truma)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/11-kg-gasflasche-im-wohnmobil-wie-lange-reicht-sie-wirklich-mit-kostenlosem-verbrauchsrechner-423990/",
+    "titre": "CamperStyle : combien de temps dure une bouteille de 11 kg",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "gaz-etranger",
+  "theme": "gaz",
+  "type": "projet",
+  "titre": "À l’étranger, personne ne veut échanger ma bouteille : comment avoir du gaz ?",
+  "mots": [
+   "gaz à l’étranger",
+   "échanger bouteille étranger",
+   "bouteille consigne refusée",
+   "adaptateur bouteille Europe",
+   "raccord gaz étranger",
+   "bouteille française en Europe",
+   "bouteille étrangère",
+   "kit raccord gaz",
+   "adaptateur gaz pays",
+   "4 adaptateurs gaz",
+   "ma bouteille ne s’échange pas",
+   "gaz en voyage",
+   "gasflasche ausland"
+  ],
+  "reponse": "Une bouteille consignée ne s’échange que dans son pays. Partez avec deux bouteilles pleines ; au-delà, achetez une bouteille sur place et branchez-la avec un raccord de prélèvement, ou passez au réservoir GPL.",
+  "verifier": [
+   {
+    "quoi": "La durée du voyage",
+    "comment": "Divisez vos kilos de gaz par 0,4 kg par jour l’été, 3 kg l’hiver.",
+    "si": "Deux bouteilles de 13 kg l’été : environ deux mois sans rien chercher."
+   },
+   {
+    "quoi": "Le raccord",
+    "comment": "Au magasin, essayez le raccord sur la bouteille locale AVANT de payer la consigne.",
+    "si": "Il se visse ou se clipse sans forcer : c’est bon. Sinon, demandez l’adaptateur « sortie libre » du pays."
+   },
+   {
+    "quoi": "La taille",
+    "comment": "Mesurez votre coffre et la bouteille étrangère.",
+    "si": "Trop haute ou trop large : elle ne pourra pas être sanglée, ne la prenez pas."
+   }
+  ],
+  "etapes": [
+   "Avant de partir : deux bouteilles pleines et un jeu de raccords européens.",
+   "Sur place : videz d’abord vos bouteilles françaises et gardez-les.",
+   "Achetez la bouteille locale en consigne, gardez le reçu pour la rendre à la sortie du pays.",
+   "Contrôlez le raccord à l’aérosol détecteur de fuites."
+  ],
+  "solutions": [
+   {
+    "nom": "Partir avec deux bouteilles pleines",
+    "pour": "Séjour d’été de moins de deux mois",
+    "plus": "Rien à chercher",
+    "moins": "Environ 50 kg de charge",
+    "budget": "70 à 95 € de gaz",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Jeu de raccords européens",
+    "pour": "Brancher une bouteille locale",
+    "plus": "Petit, pas cher",
+    "moins": "Ne sert pas pour les bouteilles à clip (Espagne, Portugal)",
+    "budget": "environ 25 € (jusqu’à 100 € le jeu complet)",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Petites bouteilles bleues",
+    "pour": "Cuisine seulement",
+    "plus": "Échangées dans une bonne partie de l’Ouest de l’Europe",
+    "moins": "Très chères au kilo, trop petites pour chauffer",
+    "budget": "environ 25 € la recharge de 1,8 kg",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Réservoir GPL fixe avec quatre embouts",
+    "pour": "Longs voyages, hiver",
+    "plus": "Plein dans presque toute l’Europe",
+    "moins": "Prix et pose",
+    "budget": "dès 679 € avant pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Consigne à l’étranger : souvent 20 à 40 €"
+  ],
+  "attention": "Un raccord de prélèvement sert à PRENDRE le gaz d’une bouteille. Il ne sert jamais à la remplir. Ne vissez jamais deux détendeurs l’un derrière l’autre.",
+  "astuce": "",
+  "voir": [
+   "p_gazetranger",
+   "x_bouteilleraccord",
+   "x_gazext",
+   "gaz-espagne-portugal",
+   "gaz-nord",
+   "gaz-maroc",
+   "gaz-gpl-choisir",
+   "gaz-gpl-embouts"
+  ],
+  "sources": [
+   {
+    "url": "https://vanlife-info.fr/destinations/carte-europe-gaz-adaptateurs/",
+    "titre": "Vanlife-info : bouteilles et raccords pays par pays",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/les-differents-adaptateurs-gaz-electricite-par-pays-europeens",
+    "titre": "Wikicampers : les adaptateurs gaz et électricité par pays",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.mon-camping-car.com/raccords-internationaux-p322-pour-touriste-francais-clesse.html",
+    "titre": "Jeu de raccords de bouteilles pour touriste français (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/gasversorgung-im-ausland-diese-promobil-tipps-helfen-in-europa-und-marokko/",
+    "titre": "promobil : s’approvisionner en gaz à l’étranger",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.laplanetedecaro.com/gaz-camping-car-changement-de-pays/",
+    "titre": "La planète de Caro : le gaz quand on change de pays (récit de voyage)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "gaz-espagne-portugal",
+  "theme": "gaz",
+  "type": "projet",
+  "titre": "Gaz en Espagne et au Portugal : quelle bouteille et quel raccord ?",
+  "mots": [
+   "gaz en Espagne",
+   "gaz au Portugal",
+   "bombona",
+   "butano",
+   "repsol",
+   "cepsa",
+   "galp",
+   "rubis",
+   "bouteille orange",
+   "bouteille espagnole",
+   "adaptateur espagnol",
+   "bouteille à clip",
+   "raccord à clipser",
+   "détendeur espagnol",
+   "bouteille portugaise en France",
+   "salida libre",
+   "botija de gas",
+   "hivernage Espagne gaz"
+  ],
+  "reponse": "Les bouteilles espagnoles et la plupart des portugaises se clipsent au lieu de se visser. Il vous faut un adaptateur à clipser « sortie libre » qui se branche avant votre détendeur, et une bouteille achetée sur place.",
+  "verifier": [
+   {
+    "quoi": "Le haut de la bouteille",
+    "comment": "Regardez : filetage à visser, ou embout lisse à clipser de 35 mm ?",
+    "si": "À clipser : adaptateur « sortie libre ». À visser : votre raccord habituel peut convenir, essayez."
+   },
+   {
+    "quoi": "Le mot sur l’emballage",
+    "comment": "Demandez « salida libre » (Espagne) ou un adaptateur sans réglage de pression.",
+    "si": "Si le vendeur propose un détendeur à 30 mbar complet, refusez : vous en avez déjà un, il ne faut pas en mettre deux."
+   },
+   {
+    "quoi": "La taille de la bouteille",
+    "comment": "Bouteille espagnole courante : 12 kg. Mesurez votre coffre.",
+    "si": "Trop large : cherchez une plus petite ou restez au GPL."
+   }
+  ],
+  "etapes": [
+   "Partez avec deux bouteilles françaises pleines.",
+   "Sur place, demandez dans une quincaillerie (ferretería) ou une station qui vend du gaz.",
+   "Achetez la bouteille et l’adaptateur le même jour, essayez avant de partir.",
+   "Avant de quitter le pays, rendez la bouteille avec le reçu."
+  ],
+  "solutions": [
+   {
+    "nom": "Adaptateur à clipser « sortie libre »",
+    "pour": "Brancher une bouteille locale sur votre détendeur",
+    "plus": "Petit prix",
+    "moins": "Se trouve surtout sur place",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Bouteille locale en consigne",
+    "pour": "Séjour long",
+    "plus": "Gaz disponible partout",
+    "moins": "À rendre en sortant du pays",
+    "budget": "consigne souvent 20 à 40 €",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Réservoir GPL et embout du pays",
+    "pour": "Tous les hivers dans le Sud",
+    "plus": "Plein à la pompe",
+    "moins": "Certaines stations refusent les bouteilles mobiles",
+    "budget": "dès 679 € avant pose",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Bouteille espagnole de 12 kg : 1 à 2 semaines selon l’usage",
+   "Une bouteille allemande ou française n’est ni échangée ni remplie au Portugal"
+  ],
+  "attention": "La bouteille espagnole courante contient du butane : en montagne ou par nuit de gel, elle s’arrête.",
+  "astuce": "Bouteille espagnole ramenée en France : l’adaptateur à clipser continue de marcher, mais personne ne l’échangera ici.",
+  "voir": [
+   "p_gazetranger",
+   "x_bouteilleraccord",
+   "gaz-etranger",
+   "gaz-gpl-embouts",
+   "gaz-gpl-refus"
+  ],
+  "sources": [
+   {
+    "url": "https://vanlife-info.fr/destinations/carte-europe-gaz-adaptateurs/",
+    "titre": "Vanlife-info : bouteilles et raccords pays par pays",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/le-gaz-en-espagne-et-au-portugal/259438",
+    "titre": "Forum Routard : le gaz en Espagne et au Portugal",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.campingcarportugal.com/forum/viewtopic.php?f=12&t=9656",
+    "titre": "Forum CampingCar Portugal : adaptateur ou détendeur ?",
+    "langue": "pt"
+   },
+   {
+    "url": "https://www.repsol.es/particulares/asesoramiento-consumo/bombona-gas-camper-usos/",
+    "titre": "Repsol : la bouteille de gaz en camper",
+    "langue": "es"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/les-differents-adaptateurs-gaz-electricite-par-pays-europeens",
+    "titre": "Wikicampers : les adaptateurs gaz et électricité par pays",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "gaz-nord",
+  "theme": "gaz",
+  "type": "projet",
+  "titre": "Gaz en Norvège, en Suède et au cap Nord : comment faire ?",
+  "mots": [
+   "gaz Norvège",
+   "gaz Suède",
+   "gaz Finlande",
+   "cap Nord gaz",
+   "bouteille Norvège",
+   "laponie gaz",
+   "gaz scandinavie",
+   "aurores boréales gaz",
+   "bouteille aga",
+   "bouteille suédoise",
+   "pole nord",
+   "combien de gaz pour le cap nord",
+   "gpl norvège"
+  ],
+  "reponse": "L’été, deux bouteilles pleines de 13 kg suffisent pour un voyage de moins de deux mois. L’hiver, elles tiennent une semaine : il faut louer des bouteilles sur place, avoir un réservoir GPL ou chauffer au gazole.",
+  "verifier": [
+   {
+    "quoi": "La saison",
+    "comment": "Été ou hiver ?",
+    "si": "Été : partez avec deux bouteilles de propane. Hiver : comptez 3 kg par jour au moins, jusqu’à 6 kg par grand froid."
+   },
+   {
+    "quoi": "Votre raccord",
+    "comment": "Regardez si votre jeu de raccords couvre la Norvège, la Suède et la Finlande.",
+    "si": "Non : ajoutez le raccord « pays du Nord »."
+   },
+   {
+    "quoi": "Le type de gaz",
+    "comment": "Propane seulement.",
+    "si": "Une bouteille de butane ne donnera rien."
+   }
+  ],
+  "etapes": [
+   "Faites le plein de GPL dans le froid, pas dans le Sud.",
+   "Notez deux points de vente avant chaque longue étape : ils sont rares au Nord.",
+   "Videz la neige des grilles du frigo et de la cheminée du chauffage tous les matins."
+  ],
+  "solutions": [
+   {
+    "nom": "Deux bouteilles de propane de 13 kg",
+    "pour": "Été, moins de deux mois",
+    "plus": "Le plus simple",
+    "moins": "Environ 50 kg",
+    "budget": "70 à 95 € de gaz",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Raccord des pays du Nord et bouteille louée sur place",
+    "pour": "Hiver ou voyage long",
+    "plus": "Échange facile dans le pays",
+    "moins": "À rendre avant la frontière",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Réservoir GPL fixe",
+    "pour": "Plusieurs hivers",
+    "plus": "Plein à la pompe",
+    "moins": "Stations rares tout au nord",
+    "budget": "dès 679 € avant pose",
+    "qui": "atelier"
+   },
+   {
+    "nom": "Chauffage au gazole",
+    "pour": "Hivers longs",
+    "plus": "Le carburant est partout",
+    "moins": "Travaux",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "GPL signalé par des voyageurs à Alta, Svolvær et Narvik (Norvège) : à vérifier avant de partir"
+  ],
+  "attention": "Le gaz de chauffage qui s’arrête par −20 °C, c’est aussi l’eau et les tuyaux qui gèlent. Ayez toujours une deuxième source de chaleur.",
+  "astuce": "",
+  "voir": [
+   "p_gazetranger",
+   "p_froid",
+   "gaz-ski-preparer",
+   "gaz-detendeur-givre",
+   "gaz-gpl-sud-hiver",
+   "frigo-grand-froid"
+  ],
+  "sources": [
+   {
+    "url": "https://www.routard.com/forums/t/gerer-les-bouteilles-de-gaz-voyage-camping-car-suede-norvege/422544",
+    "titre": "Forum Routard : les bouteilles de gaz en Suède et Norvège",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/adaptateur-bouteille-gaz-en-norvege/297429",
+    "titre": "Forum Routard : bouteille de gaz en Norvège",
+    "langue": "fr"
+   },
+   {
+    "url": "https://mon-camping-car.com/raccord-gaz-pour-bouteille-anglaise-finlande-islande-norvege.html",
+    "titre": "Raccord pour bouteilles du Royaume-Uni et des pays du Nord (magasin d’accessoires)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://vanlife-info.fr/destinations/carte-europe-gaz-adaptateurs/",
+    "titre": "Vanlife-info : bouteilles et raccords pays par pays",
+    "langue": "fr"
+   },
+   {
+    "url": "https://camperstyle.de/11-kg-gasflasche-im-wohnmobil-wie-lange-reicht-sie-wirklich-mit-kostenlosem-verbrauchsrechner-423990/",
+    "titre": "CamperStyle : combien de temps dure une bouteille de 11 kg",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "gaz-maroc",
+  "theme": "gaz",
+  "type": "projet",
+  "titre": "Gaz au Maroc : quelle bouteille, et où la remplir ?",
+  "mots": [
+   "gaz Maroc",
+   "bouteille marocaine",
+   "remplir bouteille Maroc",
+   "détendeur marocain",
+   "gpl Maroc",
+   "butane Maroc",
+   "gaz agadir",
+   "hivernage Maroc gaz",
+   "raccord Maroc",
+   "bouteille de gaz au maroc",
+   "recharger gaz maroc",
+   "gaz tiznit"
+  ],
+  "reponse": "Le plus simple est d’acheter une bouteille marocaine de butane, vendue partout et peu chère. Essayez votre raccord dessus avant de payer : selon les bouteilles, il va directement ou il faut un détendeur marocain.",
+  "verifier": [
+   {
+    "quoi": "Le raccord",
+    "comment": "Portez votre raccord chez le vendeur et présentez-le sur la bouteille.",
+    "si": "Il se visse sans forcer : parfait. Sinon, achetez l’adaptateur local, pas un deuxième détendeur à la suite."
+   },
+   {
+    "quoi": "La température la nuit",
+    "comment": "Montagne ou désert l’hiver : regardez la météo.",
+    "si": "Près de 0 °C : le butane s’arrête. Gardez votre propane français pour ces nuits-là."
+   },
+   {
+    "quoi": "La propreté",
+    "comment": "Regardez la flamme de la plaque après le branchement.",
+    "si": "Flamme jaune ou faible : gaz sale, un filtre protège l’installation."
+   }
+  ],
+  "etapes": [
+   "Partez avec deux bouteilles de propane pleines.",
+   "Gardez-les pour le chauffage, et cuisinez sur la bouteille locale.",
+   "Sur le bateau : trois bouteilles au plus, 47 kg en tout, fermées."
+  ],
+  "solutions": [
+   {
+    "nom": "Bouteille marocaine de 3, 6 ou 12 kg",
+    "pour": "Cuisine, long séjour",
+    "plus": "Partout et bon marché",
+    "moins": "Butane : pas pour le froid",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Remplissage de votre bouteille dans une usine à gaz",
+    "pour": "Bouteille en règle et bon raccord",
+    "plus": "Vous gardez votre bouteille",
+    "moins": "Seulement dans quelques villes, pas toujours accepté",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Filtre à gaz avant le détendeur",
+    "pour": "Voyage long",
+    "plus": "Arrête l’huile et les saletés",
+    "moins": "Cartouche à changer",
+    "budget": "environ 60 € (2019)",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Villes citées par des voyageurs pour le remplissage : Agadir, Tiznit, Safi, Nador, Mohammedia, Taza, Sidi Ifni"
+  ],
+  "attention": "Les sources se contredisent sur le raccord (français ou marocain) : ne partez jamais sans avoir essayé.",
+  "astuce": "",
+  "voir": [
+   "p_gazetranger",
+   "gaz-ferry",
+   "gaz-filtre",
+   "gaz-etranger",
+   "x_bouteilleraccord"
+  ],
+  "sources": [
+   {
+    "url": "https://www.lameridionale.fr/fr/experiences-de-voyage/le-maroc-en-camping-car-nous-vous-donnons-les-cles",
+    "titre": "La Méridionale : le Maroc en camping-car",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.fritz-berger.de/blog/reisen/reiseberichte/unsere-wohnmobil-tour-in-marokko-route-tipps-erfahrungen-teil-iii-2/",
+    "titre": "Fritz Berger : récit de voyage au Maroc, conseil gaz",
+    "langue": "de"
+   },
+   {
+    "url": "https://vanlife-info.fr/destinations/carte-europe-gaz-adaptateurs/",
+    "titre": "Vanlife-info : bouteilles et raccords pays par pays",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.routard.com/forums/t/bouteille-de-gaz-au-maroc/89869",
+    "titre": "Forum Routard : bouteille de gaz au Maroc",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
+ },
+ {
+  "id": "gaz-petite-bleue",
+  "theme": "gaz",
+  "type": "savoir-faire",
+  "titre": "La petite bouteille bleue marche-t-elle dans tous les pays ?",
+  "mots": [
+   "campingaz",
+   "camping gaz",
+   "bouteille bleue",
+   "907",
+   "904",
+   "petite bouteille bleue",
+   "bouteille 2,75 kg",
+   "bouteille 1,8 kg",
+   "gaz partout en europe",
+   "bouteille de camping",
+   "r907",
+   "recharger campingaz",
+   "petite bouteille van"
+  ],
+  "reponse": "Elle s’échange dans une bonne partie de l’Europe de l’Ouest, c’est son grand avantage. Mais elle contient peu de gaz et coûte cinq fois plus cher au kilo : c’est une bouteille pour cuisiner, pas pour chauffer.",
+  "verifier": [
+   {
+    "quoi": "Ce que vous voulez faire marcher",
+    "comment": "Cuisson seulement, ou aussi frigo et chauffage ?",
+    "si": "Cuisson : elle tient plusieurs semaines. Chauffage : vide en une journée."
+   },
+   {
+    "quoi": "Le raccord",
+    "comment": "Elle a son propre pas de vis.",
+    "si": "Il faut son robinet ou son raccord, et un détendeur à la bonne pression."
+   },
+   {
+    "quoi": "Le froid",
+    "comment": "Elle contient surtout du butane.",
+    "si": "Près de 0 °C : elle ne donne plus rien."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Petite bouteille bleue et son raccord",
+    "pour": "Fourgon sans chauffage au gaz, secours",
+    "plus": "S’échange dans plusieurs pays, légère",
+    "moins": "Très chère au kilo",
+    "budget": "25,50 € la 1,8 kg (12/2026)",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Petite bouteille de 5 ou 6 kg",
+    "pour": "France seulement",
+    "plus": "Trois fois moins chère au kilo",
+    "moins": "Pas d’échange à l’étranger",
+    "budget": "24 à 26 € la recharge",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "14,17 € le kilo pour la 1,8 kg, contre 2,67 à 3,84 € pour une bouteille de 13 kg (12/2026)",
+   "2,75 kg de gaz : environ 17 heures de grand feu"
+  ],
+  "attention": "",
+  "astuce": "Beaucoup de voyageurs gardent une bleue en secours, à côté de leur grande bouteille.",
+  "voir": [
+   "p_gazetranger",
+   "gaz-etranger",
+   "gaz-prix",
+   "x_gazext"
+  ],
+  "sources": [
+   {
+    "url": "https://vanlife-info.fr/destinations/carte-europe-gaz-adaptateurs/",
+    "titre": "Vanlife-info : bouteilles et raccords pays par pays",
+    "langue": "fr"
+   },
+   {
+    "url": "https://lepropane.com/bouteilles/prix/comparaison",
+    "titre": "Prix des bouteilles de gaz relevés en décembre 2026",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/gasversorgung-im-ausland-diese-promobil-tipps-helfen-in-europa-und-marokko/",
+    "titre": "promobil : s’approvisionner en gaz à l’étranger",
+    "langue": "de"
+   },
+   {
+    "url": "https://www.promobil.de/tipps/gasverbrauch-im-reisemobil/",
+    "titre": "promobil : la consommation de gaz en camping-car",
+    "langue": "de"
+   }
+  ],
+  "confiance": "moyenne"
+ }
+]

@@ -1582,12 +1582,12 @@
    "contester une amende",
    "avis de contravention"
   ],
-  "reponse": "Ne payez pas si vous voulez contester : payer, c’est reconnaître l’infraction. Vous avez 45 jours pour payer ou contester. Si c’est un « forfait de post-stationnement » (horodateur), la démarche est différente et passe d’abord par la commune.",
+  "reponse": "Ne payez pas si vous voulez contester : payer, c’est reconnaître l’infraction. Pour une contravention, vous avez 45 jours pour payer ou contester. Pour un « forfait de post-stationnement » (horodateur), les délais sont différents : 3 mois pour payer, 1 mois pour contester.",
   "verifier": [
    {
     "quoi": "Le type de papier",
     "comment": "« Avis de contravention » ou « forfait de post-stationnement » ?",
-    "si": "Forfait : recours à la commune d’abord ; contravention : contestation sur le site officiel des amendes."
+    "si": "Forfait : recours auprès du service écrit sur l’avis ; contravention : contestation sur le site officiel des amendes."
    },
    {
     "quoi": "Le motif",
@@ -1603,8 +1603,7 @@
   "etapes": [
    "Prenez des photos tout de suite : place, panneaux, entrées du parking, véhicule sans rien dehors.",
    "Demandez à la mairie une copie de l’arrêté.",
-   "Contestez dans les 45 jours avec photos, arrêté et explication courte.",
-   "Après une amende majorée, il reste 30 jours.",
+   "Contestez dans le délai avec photos, arrêté et explication courte.",
    "En location, c’est vous, le locataire, qui payez."
   ],
   "solutions": [
@@ -1635,15 +1634,15 @@
   ],
   "chiffres": [
    "Gênant, abusif ou arrêté du maire : 35 €, puis 75 € si oublié",
-   "Très gênant : 135 € ; dangereux : 135 € et 3 points",
-   "45 jours pour payer ou contester"
+   "Très gênant : 135 € ; dangereux : 135 € et 3 points"
   ],
-  "attention": "Payer n’empêche pas la fourrière si le véhicule reste en place.",
-  "astuce": "Depuis 2020, vous n’avez plus à régler un forfait de post-stationnement avant de le contester.",
+  "attention": "Contester un forfait de post-stationnement n’arrête pas le délai de paiement de 3 mois.",
+  "astuce": "",
   "voir": [
+   "contester-amende",
+   "contester-fps",
+   "amende-majoree",
    "contester-arrete",
-   "sept-jours",
-   "deux-places-parking",
    "amende-etranger"
   ],
   "sources": [
@@ -1658,8 +1657,8 @@
     "langue": "fr"
    },
    {
-    "url": "https://www.camping-car.com/actualites/toute-l-actualite/25860-dois-je-regler-mon-amende-de-stationnement-avant-de-la-contester/",
-    "titre": "Camping-Car Magazine — Régler son amende avant de la contester ? (16/09/2020)",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34440",
+    "titre": "Service-Public.fr — Forfait post-stationnement",
     "langue": "fr"
    }
   ],
@@ -3576,5 +3575,840 @@
    }
   ],
   "confiance": "faible"
+ },
+ {
+  "id": "ferry-reserver",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Réserver un ferry en camping-car sans payer trop ni se faire recaler",
+  "mots": [
+   "ferry",
+   "bateau camping-car",
+   "réserver traversée",
+   "prix ferry",
+   "hauteur ferry",
+   "longueur ferry",
+   "porte-vélos ferry",
+   "supplément au port",
+   "mesuré au port",
+   "embarquement",
+   "billet bateau"
+  ],
+  "reponse": "Donnez la longueur et la hauteur réelles, avec porte-vélos, coffre, antenne et climatisation : le véhicule peut être mesuré au port et la différence facturée. Réservez tôt pour l’été, et arrivez 60 à 90 minutes avant le départ.",
+  "verifier": [
+   {
+    "quoi": "Vos vraies mesures",
+    "comment": "Mètre en main, du pare-chocs au vélo, du sol au point le plus haut.",
+    "si": "Le prix change par palier : quelques centimètres de trop font passer dans la tranche du dessus."
+   },
+   {
+    "quoi": "La catégorie",
+    "comment": "Camping-car, ou fourgon transformé ?",
+    "si": "Certaines compagnies demandent un justificatif « camping-car » pour un fourgon aménagé."
+   },
+   {
+    "quoi": "Les conditions",
+    "comment": "Modification et annulation : combien, jusqu’à quand ?",
+    "si": "Billet le moins cher : souvent non remboursable."
+   }
+  ],
+  "etapes": [
+   "Comparez aller simple, aller-retour et ports voisins.",
+   "Demandez les réductions : réservation anticipée, retour, club de camping-caristes.",
+   "Avant le port : gaz fermé, frigo froid, sac pour la traversée prêt.",
+   "À bord : frein à main, vitesse engagée, alarme coupée si l’équipage le demande."
+  ],
+  "solutions": [
+   {
+    "nom": "Réserver tôt, date fixe",
+    "pour": "Été, Corse, Sardaigne, Maroc",
+    "plus": "Meilleur prix",
+    "moins": "Peu souple",
+    "budget": "Voir la grille de la compagnie",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Traversée de nuit ou de semaine",
+    "pour": "Budget serré",
+    "plus": "Moins cher",
+    "moins": "Fatigue ou cabine à payer",
+    "budget": "Variable",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Billet modifiable",
+    "pour": "Grand voyage",
+    "plus": "Vous restez libre",
+    "moins": "Plus cher",
+    "budget": "Variable",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Exemple Marseille-Tanger (03/2026) : véhicule de plus de 2,50 m de haut, 146 à 1 261 € selon la saison, plus 61,67 € de taxes",
+   "Italie-Grèce 2026 : 20 % en réservant tôt, 30 % sur le retour, 15 % pour certains clubs"
+  ],
+  "attention": "Au retour de Grèce ou du Maroc, regardez dans les soutes et sous le véhicule avant l’embarquement : personne ne doit s’y cacher.",
+  "astuce": "Démonter le porte-vélos peut faire changer de tranche.",
+  "voir": [
+   "ferry-gaz-frigo",
+   "ferry-animaux",
+   "ferry-dormir-a-bord",
+   "grece",
+   "corse",
+   "sardaigne",
+   "sicile"
+  ],
+  "sources": [
+   {
+    "url": "https://www.campercontact.com/fr/blog/avec-le-camping-car-sur-le-ferry",
+    "titre": "Campercontact — Avec le camping-car sur le ferry",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.lameridionale.fr/sites/default/files/media/document/2026-03/2603_laMeridionale_grille_tarifaire-Maroc.pdf",
+    "titre": "La Méridionale — Grille de prix Maroc (03/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.lameridionale.fr/sites/default/files/media/document/2026-06/260611_Meridionale-grille_tarifaire-Corse.pdf",
+    "titre": "La Méridionale — Grille de prix Corse (06/2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.superfast.com/SuperFastFerries/media/Root/Brochures/SUPERFAST-FERRIES-2026-FR.pdf",
+    "titre": "Superfast Ferries — Brochure 2026 Italie-Grèce",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "ferry-gaz-frigo",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Gaz et frigo pendant une traversée en ferry : que faire ?",
+  "mots": [
+   "gaz ferry",
+   "bouteille de gaz bateau",
+   "frigo ferry",
+   "frigo pendant la traversée",
+   "combien de bouteilles ferry",
+   "congélateur bateau",
+   "courant sur le ferry",
+   "gpl ferry"
+  ],
+  "reponse": "Bouteilles fermées, frigo au gaz éteint : c’est obligatoire sur tous les bateaux. Un frigo bien froid et plein, resté fermé, passe sans souci une traversée courte.",
+  "verifier": [
+   {
+    "quoi": "Vos bouteilles",
+    "comment": "Comptez-les et additionnez les kilos.",
+    "si": "Règle française : 3 bouteilles au plus, 47 kg en tout."
+   },
+   {
+    "quoi": "Le type de frigo",
+    "comment": "Au gaz, ou à compresseur sur batterie ?",
+    "si": "À compresseur : demandez à la compagnie s’il peut rester allumé."
+   },
+   {
+    "quoi": "La durée",
+    "comment": "Moins de 12 heures ou plus ?",
+    "si": "Plus : demandez une place avec prise au moment de réserver."
+   }
+  ],
+  "etapes": [
+   "La veille, mettez le frigo au plus froid sur secteur ou au gaz.",
+   "Remplissez les vides avec des bouteilles d’eau gelées, sorties du congélateur.",
+   "Au port, fermez la bouteille et le frigo, sans rouvrir la porte.",
+   "À l’arrivée, rallumez une fois sorti du port et touchez les produits fragiles : tièdes, on jette."
+  ],
+  "solutions": [
+   {
+    "nom": "Pains de glace",
+    "pour": "Traversée d’une nuit",
+    "plus": "Simple",
+    "moins": "Place perdue",
+    "budget": "Quelques euros",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Place branchée sur le pont",
+    "pour": "Longue traversée",
+    "plus": "Frigo en marche",
+    "moins": "Peu de places, à demander",
+    "budget": "Parfois payant",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Glacière à compresseur avec batterie",
+    "pour": "Grands voyages",
+    "plus": "Marche sans gaz",
+    "moins": "Prix, poids",
+    "budget": "Plusieurs centaines d’euros",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "3 bouteilles, 47 kg au total (arrêté du 20/12/2016)"
+  ],
+  "attention": "Aucun chauffage, aucune cuisson dans le garage du bateau.",
+  "astuce": "",
+  "voir": [
+   "h_gaz",
+   "p_gaz",
+   "h_frigo",
+   "ferry-reserver",
+   "tunnel-manche"
+  ],
+  "sources": [
+   {
+    "url": "https://www.camping-car.com/tourisme/balades-et-voyages/21365-ferries-bouteilles-de-gaz-et-camping-cars-la-loi-a-tranche/",
+    "titre": "Camping-Car Magazine — Ferries et bouteilles de gaz : ce que dit l’arrêté",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.campercontact.com/fr/blog/avec-le-camping-car-sur-le-ferry",
+    "titre": "Campercontact — Avec le camping-car sur le ferry",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "ferry-animaux",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Mon chien prend le ferry : où va-t-il pendant la traversée ?",
+  "mots": [
+   "chien ferry",
+   "chat bateau",
+   "cabine animaux",
+   "chenil bateau",
+   "laisser le chien dans le camping-car",
+   "muselière",
+   "ferry avec un chien",
+   "chien en soute"
+  ],
+  "reponse": "Déclarez-le en réservant : cabine acceptant les animaux, chenil ou pont, selon la compagnie. Ces cabines sont peu nombreuses et partent les premières. Évitez de le laisser dans le véhicule : le garage est bruyant et peut être très chaud.",
+  "verifier": [
+   {
+    "quoi": "Les règles de la compagnie",
+    "comment": "Demandez par écrit : cabine, chenil, pont, ou véhicule ?",
+    "si": "« Reste dans le véhicule » : traversée courte et fraîche seulement."
+   },
+   {
+    "quoi": "Ses papiers",
+    "comment": "Puce, passeport européen, rage à jour ?",
+    "si": "Premier vaccin : 21 jours d’attente avant de passer une frontière."
+   },
+   {
+    "quoi": "Le pays d’arrivée",
+    "comment": "Irlande, Malte, Finlande, Norvège, Grande-Bretagne ?",
+    "si": "Vermifuge fait par un vétérinaire avant l’arrivée, noté sur le passeport."
+   }
+  ],
+  "etapes": [
+   "Réservez la cabine animaux en même temps que le billet.",
+   "Longue promenade juste avant l’embarquement.",
+   "Prévoyez laisse, muselière, eau, gamelle, sacs et un tapis à son odeur.",
+   "Mal de mer : parlez-en au vétérinaire, pas de médicament humain."
+  ],
+  "solutions": [
+   {
+    "nom": "Cabine acceptant les animaux",
+    "pour": "Traversée de nuit",
+    "plus": "Il reste avec vous",
+    "moins": "Rare et payante",
+    "budget": "Selon la compagnie",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Tunnel sous la Manche",
+    "pour": "Grande-Bretagne",
+    "plus": "35 minutes, il ne quitte pas le véhicule",
+    "moins": "Plus cher qu’un ferry",
+    "budget": "Exemple lu : 503 € avec deux chiens",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Passer par la route",
+    "pour": "Chien malade en mer",
+    "plus": "Pas de bateau",
+    "moins": "Kilomètres",
+    "budget": "Carburant et péages",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Vermifuge : entre 24 et 120 heures avant l’arrivée (5 jours au plus tôt)"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "chien-voyage",
+   "p_chien",
+   "ferry-reserver",
+   "tunnel-manche"
+  ],
+  "sources": [
+   {
+    "url": "https://www.campercontact.com/fr/blog/avec-le-camping-car-sur-le-ferry",
+    "titre": "Campercontact — Avec le camping-car sur le ferry",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21374?lang=fr",
+    "titre": "Service-Public.fr — Voyager avec un chien, un chat ou un furet",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.superfast.com/SuperFastFerries/media/Root/Brochures/SUPERFAST-FERRIES-2026-FR.pdf",
+    "titre": "Superfast Ferries — Brochure 2026 Italie-Grèce",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/31174-traverser-la-manche-en-camping-car-avec-leshuttle-on-a-teste-lalternative-rapide-et-pet-friendly-au-ferry/",
+    "titre": "Camping-Car Magazine — Traverser la Manche en camping-car par le tunnel (essai)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "ferry-dormir-a-bord",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Peut-on encore dormir dans son camping-car sur le ferry (« camping à bord ») ?",
+  "mots": [
+   "camping à bord",
+   "open deck",
+   "dormir dans le camping-car sur le bateau",
+   "camping on board",
+   "grèce italie bateau",
+   "patras",
+   "igoumenitsa",
+   "ancône"
+  ],
+  "reponse": "Vers la Grèce, c’est terminé : les compagnies ont supprimé le « camping à bord ». Il faut maintenant une cabine ou un fauteuil. Méfiez-vous des vieux guides et des sites qui en parlent encore.",
+  "verifier": [
+   {
+    "quoi": "Votre billet",
+    "comment": "Lisez le mot exact : cabine, fauteuil, pont ?",
+    "si": "« Open deck » veut seulement dire que le véhicule est à l’air : on ne dort pas dedans pour autant."
+   },
+   {
+    "quoi": "La ligne",
+    "comment": "Une autre ligne le propose ?",
+    "si": "Demandez une réponse écrite à la compagnie avant de payer."
+   }
+  ],
+  "etapes": [
+   "Comptez la cabine dans votre budget avant de choisir entre bateau et route.",
+   "Préparez un sac : affaires de nuit, médicaments, chargeur, papiers. Le garage est fermé pendant la traversée.",
+   "Coupez la pompe, le gaz et fermez les lanterneaux avant de monter."
+  ],
+  "solutions": [
+   {
+    "nom": "Cabine à deux",
+    "pour": "Nuit complète",
+    "plus": "Repos, douche",
+    "moins": "Le plus cher",
+    "budget": "Selon la date",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Fauteuil",
+    "pour": "Budget serré",
+    "plus": "Moins cher",
+    "moins": "Nuit moyenne",
+    "budget": "Selon la date",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Route par la Slovénie, la Croatie et l’Albanie",
+    "pour": "Voyageurs qui ont le temps",
+    "plus": "Pas de bateau, un voyage en soi",
+    "moins": "Fatigue, péages, assurance à vérifier hors Union européenne",
+    "budget": "Carburant",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Suppression vers la Grèce depuis 2025, d’après deux agences de ferries"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "grece",
+   "ferry-reserver",
+   "ferry-gaz-frigo",
+   "balkans"
+  ],
+  "sources": [
+   {
+    "url": "https://www.go-ferry.com/travel-hub/camping-on-board-greece",
+    "titre": "Go-Ferry — La fin du camping à bord vers la Grèce",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.greekferries.gr/camping.asp",
+    "titre": "Greekferries — Camping à bord",
+    "langue": "en"
+   },
+   {
+    "url": "https://www.superfast.com/SuperFastFerries/media/Root/Brochures/SUPERFAST-FERRIES-2026-FR.pdf",
+    "titre": "Superfast Ferries — Brochure 2026 Italie-Grèce",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "tunnel-manche",
+  "theme": "voyage",
+  "type": "savoir-faire",
+  "titre": "Passer la Manche par le tunnel en camping-car",
+  "mots": [
+   "eurotunnel",
+   "leshuttle",
+   "tunnel sous la manche",
+   "passer en angleterre",
+   "gpl tunnel",
+   "ferry ou tunnel",
+   "calais folkestone",
+   "royaume-uni camping-car",
+   "eta"
+  ],
+  "reponse": "35 minutes, vous restez dans le véhicule, chien compris. C’est plus cher que le ferry, et un véhicule qui ROULE au GPL est refusé. Les bouteilles de gaz de la cellule sont admises, en quantité limitée.",
+  "verifier": [
+   {
+    "quoi": "Le carburant",
+    "comment": "Roulez-vous au GPL, même en bicarburation ?",
+    "si": "Refusé : prenez le ferry."
+   },
+   {
+    "quoi": "Le gaz de la cellule",
+    "comment": "Une bouteille : 47 kg au plus. Plusieurs : 50 kg au total. Réservoir fixe : rempli à moins de 80 %.",
+    "si": "Au-dessus : refus à l’enregistrement."
+   },
+   {
+    "quoi": "Les papiers",
+    "comment": "Passeport et autorisation « ETA » pour chaque personne, bébé compris.",
+    "si": "Pas d’ETA : pas de départ."
+   }
+  ],
+  "etapes": [
+   "Demandez l’ETA quelques jours avant sur le site officiel britannique.",
+   "Déclarez la hauteur et la longueur exactes.",
+   "Gaz coupé et bouteilles faciles à montrer.",
+   "Pas de viande ni de fromage au retour vers la France."
+  ],
+  "solutions": [
+   {
+    "nom": "Tunnel",
+    "pour": "Chien, mal de mer, pressé",
+    "plus": "35 minutes, on reste à bord",
+    "moins": "Plus cher",
+    "budget": "Exemple lu : 503 € avec deux chiens",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Ferry Calais-Douvres",
+    "pour": "Budget",
+    "plus": "Moins cher, pause",
+    "moins": "Files, chien séparé selon la ligne",
+    "budget": "Selon la date",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Ferry de nuit vers l’ouest ou l’Écosse",
+    "pour": "Voyage long",
+    "plus": "Évite des centaines de kilomètres",
+    "moins": "Cabine à payer",
+    "budget": "Selon la date",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "ETA : 20 £ par personne (2026), valable 2 ans, séjours de 6 mois au plus"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "royaume-uni",
+   "conduire-a-gauche",
+   "ferry-animaux",
+   "douane-nourriture"
+  ],
+  "sources": [
+   {
+    "url": "https://www.leshuttle.com/fr-fr/support/articles/gaz-utilise-pour-les-services-domestiques-7666882261521",
+    "titre": "LeShuttle — Gaz à bord des camping-cars",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.leshuttle.com/fr-fr/voyager-avec-nous/voyager-avec-differents-vehicules/camping-cars-et-attelages",
+    "titre": "LeShuttle — Camping-cars et attelages",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18860",
+    "titre": "Service-Public.fr — Royaume-Uni : prix de l’autorisation ETA",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.camping-car.com/actualites/toute-l-actualite/31174-traverser-la-manche-en-camping-car-avec-leshuttle-on-a-teste-lalternative-rapide-et-pet-friendly-au-ferry/",
+    "titre": "Camping-Car Magazine — Traverser la Manche en camping-car par le tunnel (essai)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "douane-alcool-tabac",
+  "theme": "voyage",
+  "type": "admin",
+  "titre": "Alcool, tabac, carburant : combien puis-je rapporter ?",
+  "mots": [
+   "douane",
+   "cigarettes",
+   "alcool andorre",
+   "bouteilles de vin frontière",
+   "combien de litres",
+   "franchise douanière",
+   "détaxe",
+   "rapporter de l’alcool",
+   "jerrican carburant",
+   "ramener des souvenirs"
+  ],
+  "reponse": "D’un pays de l’Union européenne, vous rapportez ce que vous voulez pour vous, avec des repères au-delà desquels la douane pose des questions. Hors Union (Royaume-Uni, Suisse, Andorre, Maroc, Norvège, Turquie), les quantités sont limitées par personne.",
+  "verifier": [
+   {
+    "quoi": "Le pays",
+    "comment": "Est-il dans l’Union européenne ?",
+    "si": "Andorre, la Suisse et le Royaume-Uni n’y sont pas ; pour Andorre, des quantités spéciales existent : voyez sa fiche."
+   },
+   {
+    "quoi": "Le nombre d’adultes",
+    "comment": "Les quantités se comptent par personne.",
+    "si": "Tabac et alcool : adultes seulement."
+   },
+   {
+    "quoi": "Le total des achats",
+    "comment": "Additionnez les tickets par personne.",
+    "si": "Au-dessus de la limite : déclarez, sinon amende et saisie."
+   }
+  ],
+  "etapes": [
+   "Gardez les tickets à portée de main.",
+   "Un doute ? Déclarez de vous-même au bureau de douane.",
+   "Ne transportez rien pour quelqu’un d’autre."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Hors Union : 200 cigarettes ; 4 L de vin, 16 L de bière et 1 L d’alcool de plus de 22° (ou 2 L à 22° au plus)",
+   "Hors Union : achats jusqu’à 300 € par voyageur en véhicule, 430 € en bateau, 150 € avant 15 ans",
+   "Carburant : réservoir et 10 litres en bidon",
+   "Dans l’Union, repères : 90 L de vin, 110 L de bière, 10 L d’alcool de plus de 22°"
+  ],
+  "attention": "Faux sacs, fausses lunettes : la contrefaçon est punie, même pour un seul objet.",
+  "astuce": "",
+  "voir": [
+   "andorre",
+   "suisse",
+   "royaume-uni",
+   "douane-nourriture",
+   "douane-argent-liquide"
+  ],
+  "sources": [
+   {
+    "url": "https://www.douane.gouv.fr/fiche/franchises-douanieres-et-fiscales-en-quantites-et-en-valeurs",
+    "titre": "Douane française — Franchises en quantités et en valeurs",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "douane-nourriture",
+  "theme": "voyage",
+  "type": "admin",
+  "titre": "Puis-je passer la frontière avec le frigo plein ?",
+  "mots": [
+   "frigo plein frontière",
+   "viande douane",
+   "fromage angleterre",
+   "nourriture maroc",
+   "croquettes chien frontière",
+   "fruits douane",
+   "jambon",
+   "aliments interdits",
+   "confisqué douane"
+  ],
+  "reponse": "Dans l’Union européenne, oui. En revenant du Royaume-Uni, du Maroc, de Turquie ou d’un autre pays hors Union, viande, charcuterie, lait et fromage sont interdits : la douane les jette.",
+  "verifier": [
+   {
+    "quoi": "Le sens du passage",
+    "comment": "Entrez-vous dans l’Union, ou en sortez-vous ?",
+    "si": "En sortie, c’est le pays d’arrivée qui décide : voyez sa fiche."
+   },
+   {
+    "quoi": "Le contenu",
+    "comment": "Viande, lait, fromage, charcuterie, même entamés ?",
+    "si": "Mangez-les avant la frontière."
+   },
+   {
+    "quoi": "Le chien",
+    "comment": "Croquettes et boîtes à la viande",
+    "si": "Elles contiennent de la viande : gardez-en peu, dans l’emballage d’origine, et demandez avant."
+   }
+  ],
+  "etapes": [
+   "Deux jours avant la frontière, videz le frigo en cuisinant.",
+   "Gardez conserves de légumes, pâtes, riz, biscuits.",
+   "Faites les courses juste après le passage.",
+   "Déclarez si vous n’êtes pas sûr."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "Vers l’Union : viande et lait 0 kg, poisson 20 kg, miel 2 kg par personne"
+  ],
+  "attention": "Fruits et légumes frais peuvent aussi être refusés dans beaucoup de pays.",
+  "astuce": "",
+  "voir": [
+   "royaume-uni",
+   "maroc",
+   "turquie",
+   "tunnel-manche"
+  ],
+  "sources": [
+   {
+    "url": "https://www.douane.gouv.fr/actualites/voyage-letranger-quels-aliments-peut-transporter-dans-sa-valise",
+    "titre": "Douane française — Quels aliments dans la valise ?",
+    "langue": "fr"
+   },
+   {
+    "url": "https://europa.eu/youreurope/citizens/travel/carry/meat-dairy-animal/index_fr.htm",
+    "titre": "Union européenne — Transporter viande, lait et autres aliments",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "douane-medicaments",
+  "theme": "voyage",
+  "type": "admin",
+  "titre": "Voyager avec mes médicaments : ordonnance, durée, frontière",
+  "mots": [
+   "médicaments à l’étranger",
+   "ordonnance voyage",
+   "traitement 3 mois",
+   "insuline camping-car",
+   "morphine douane",
+   "somnifères frontière",
+   "pharmacie de voyage",
+   "renouveler ordonnance étranger"
+  ],
+  "reponse": "Prenez de quoi tenir tout le voyage, avec l’ordonnance. Pour un retour en France, la quantité permise est celle de l’ordonnance, ou 3 mois de traitement sans ordonnance. Les médicaments classés stupéfiants demandent des papiers en plus.",
+  "verifier": [
+   {
+    "quoi": "La durée",
+    "comment": "Comptez les jours du voyage, plus deux semaines.",
+    "si": "Plus long que l’ordonnance : voyez le médecin un à deux mois avant."
+   },
+   {
+    "quoi": "La catégorie",
+    "comment": "Demandez au pharmacien si un produit est classé stupéfiant ou assimilé.",
+    "si": "Oui : ordonnance originale sur vous, et démarche auprès de l’agence du médicament selon le pays et la durée."
+   },
+   {
+    "quoi": "La température",
+    "comment": "Certains se gardent au frais, ou sous 25 °C.",
+    "si": "Un camping-car au soleil dépasse vite cette limite."
+   }
+  ],
+  "etapes": [
+   "Demandez une ordonnance avec le NOM DE LA MOLÉCULE, pas seulement la marque.",
+   "Gardez les boîtes d’origine et une copie de l’ordonnance dans le téléphone.",
+   "Séparez le stock en deux sacs.",
+   "Vérifiez les règles du pays d’arrivée auprès de son ambassade : certains interdisent des produits courants."
+  ],
+  "solutions": [
+   {
+    "nom": "Pochette isotherme",
+    "pour": "Insuline, chaleur",
+    "plus": "Petite, simple",
+    "moins": "À surveiller",
+    "budget": "Quelques dizaines d’euros",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Glacière à compresseur",
+    "pour": "Long voyage au chaud",
+    "plus": "Température réglable",
+    "moins": "Consomme du courant",
+    "budget": "Plusieurs centaines d’euros",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Sans ordonnance : 3 mois de traitement au plus pour l’entrée en France"
+  ],
+  "attention": "N’arrêtez jamais un traitement pour passer une frontière : demandez conseil à votre médecin.",
+  "astuce": "",
+  "voir": [
+   "sante-voyage",
+   "soins-etranger",
+   "h_frigo"
+  ],
+  "sources": [
+   {
+    "url": "https://www.douane.gouv.fr/demarche/vous-voyagez-avec-des-medicaments",
+    "titre": "Douane française — Voyager avec des médicaments",
+    "langue": "fr"
+   },
+   {
+    "url": "https://ansm.sante.fr/vos-demarches/patient/voyager-avec-mes-medicaments",
+    "titre": "ANSM — Voyager avec mes médicaments",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "élevée"
+ },
+ {
+  "id": "douane-argent-liquide",
+  "theme": "voyage",
+  "type": "admin",
+  "titre": "Combien d’argent liquide puis-je transporter ?",
+  "mots": [
+   "argent liquide",
+   "espèces",
+   "10 000 euros",
+   "déclarer argent douane",
+   "billets frontière",
+   "cash voyage",
+   "cacher son argent"
+  ],
+  "reponse": "Autant que vous voulez, mais à partir de 10 000 € vous devez le déclarer à la douane, à l’aller comme au retour. En pratique, prenez peu d’espèces et deux cartes de banques différentes.",
+  "verifier": [
+   {
+    "quoi": "Le total du véhicule",
+    "comment": "Comptez billets, chèques de voyage et or.",
+    "si": "10 000 € ou plus : déclaration en ligne avant de passer."
+   },
+   {
+    "quoi": "La règle du pays",
+    "comment": "La Tunisie, le Maroc et d’autres limitent la sortie de leur monnaie.",
+    "si": "Changez peu à la fois et gardez les reçus."
+   }
+  ],
+  "etapes": [
+   "Déclarez en ligne sur le site de la douane avant le départ.",
+   "Répartissez l’argent en trois endroits, jamais dans la boîte à gants.",
+   "Gardez 200 à 300 € de secours bien cachés."
+  ],
+  "solutions": [
+   {
+    "nom": "Petit coffre vissé",
+    "pour": "Tous",
+    "plus": "Décourage un vol rapide",
+    "moins": "À fixer",
+    "budget": "Quelques dizaines d’euros",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Deux cartes de deux réseaux",
+    "pour": "Tous",
+    "plus": "Une carte avalée ne vous bloque pas",
+    "moins": "Frais à comparer",
+    "budget": "Selon la banque",
+    "qui": "soi-même"
+   }
+  ],
+  "chiffres": [
+   "Seuil : 10 000 €"
+  ],
+  "attention": "Ne pas déclarer coûte très cher : la douane peut retenir l’argent et appliquer une lourde amende.",
+  "astuce": "",
+  "voir": [
+   "cartes-et-change",
+   "p_vol",
+   "tunisie"
+  ],
+  "sources": [
+   {
+    "url": "https://www.douane.gouv.fr/demarche/vous-voyagez-avec-de-largent-liquide-especes-instruments-negociables-au-porteur-or-0",
+    "titre": "Douane française — Voyager avec de l’argent liquide",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "drone",
+  "theme": "voyage",
+  "type": "admin",
+  "titre": "Emporter un drone en voyage : ai-je le droit ?",
+  "mots": [
+   "drone",
+   "dji",
+   "drone douane",
+   "drone maroc",
+   "voler parc national",
+   "drone europe",
+   "alphatango",
+   "assurance drone",
+   "confisqué"
+  ],
+  "reponse": "Dans l’Union européenne, un enregistrement fait en France vaut partout, mais chaque pays a ses zones interdites. Au Maroc, le drone est interdit et confisqué à la frontière : laissez-le à la maison.",
+  "verifier": [
+   {
+    "quoi": "Le poids et la caméra",
+    "comment": "250 g ou plus, ou caméra (hors jouet) ?",
+    "si": "Enregistrement obligatoire, numéro collé sur l’appareil."
+   },
+   {
+    "quoi": "La carte du pays",
+    "comment": "Cherchez la carte officielle des zones.",
+    "si": "Parcs naturels, plages, villes, frontières : très souvent interdits."
+   },
+   {
+    "quoi": "L’assurance",
+    "comment": "Le pays l’exige-t-il ?",
+    "si": "Italie : à chaque vol. Demandez une attestation à votre assureur."
+   }
+  ],
+  "etapes": [
+   "Enregistrez-vous dans votre pays et emportez l’attestation.",
+   "Restez sous 120 mètres, en vue, loin des gens.",
+   "Demandez avant de décoller près d’autres camping-cars.",
+   "Traversez-vous un pays qui l’interdit ? Le garder à bord suffit pour avoir des ennuis."
+  ],
+  "solutions": [],
+  "chiffres": [
+   "120 mètres de haut au plus",
+   "Enregistrement dès 250 g ou avec caméra"
+  ],
+  "attention": "En France, pas de vol de nuit.",
+  "astuce": "",
+  "voir": [
+   "maroc",
+   "parc-naturel",
+   "italie"
+  ],
+  "sources": [
+   {
+    "url": "https://www.drohnen.de/98641/drone-voyage-europe-regles-fr/",
+    "titre": "Drohnen.de — Voyager en Europe avec un drone (2026)",
+    "langue": "fr"
+   },
+   {
+    "url": "https://diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-entree-sejour",
+    "titre": "France Diplomatie — Maroc, entrée et séjour",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
  }
 ]
