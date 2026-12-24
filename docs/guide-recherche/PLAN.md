@@ -34,3 +34,14 @@
 
 ## Accueil : ce qui passe en premier
 Pannes les plus signalées à l'assistance ANWB, été 2026 (Campingtrend, août 2026) : voyant allumé, crevaison sans roue de secours, moteur qui ne démarre pas, perte de puissance, batterie morte. Fiches : `dash`, `crevaison-sans-roue`, `start`, `p_modedegrade`, `batterie-moteur-vide`. Puis les pannes de la cellule : eau, frigo, chauffage, 12 V, toilettes, gaz.
+
+## Dessin (décidé avant le code)
+**Sujet** : le Larousse du camping-cariste. **Pour qui** : souvent plus de 55 ans, sur téléphone, dehors, parfois stressé. **But de l'accueil** : dire son problème, avoir la réponse.
+- **Parti pris : la signalisation routière.** La couleur a un sens, comme sur la route : bleu panneau = information, jaune déviation = attention, rouge = danger, vert = c'est bon. Rien d'autre n'est coloré.
+  - clair : fond `#EEF3F8`, papier `#FFFFFF`, encre `#10213A`, bleu `#154889`, jaune `#FFC72C`, rouge `#C2182B`, vert `#0B6B3A` ; sombre : fond `#0B1626`, papier `#13233A`, encre `#E9F0F8`, bleu clair `#8DB8F2`.
+- **Lettres** : Overpass (née des panneaux d'autoroute) pour les titres, Atkinson Hyperlegible (faite pour les yeux fatigués) pour lire. Fichiers dans le guide, licence libre, aucun appel à Google.
+- **Signature : le camping-car en coupe.** Pour qui n'a pas les mots : on touche l'endroit (toit, cabine, cuisine, frigo, toilettes, soute, roues, dessous…) et on voit les problèmes de cet endroit. Dessin fait par nous.
+- **Accueil, de haut en bas** : panneau bleu avec la grande recherche ; le camping-car en coupe ; trois entrées (panne, manque, voyage) ; urgences en rouge ; les pannes les plus signalées ; les outils ; les 22 thèmes avec leur nombre de fiches.
+- **Fiche** : la réponse d'abord, en gros ; puis à vérifier, étapes numérotées (c'est un vrai ordre), solutions côte à côte avec budget et qui le fait ; chiffres ; attention en jaune ; voir aussi ; sources repliées et fiabilité.
+- Textes d'au moins 17 px, boutons d'au moins 48 px, contraste fort au soleil, tout au clavier, mouvements réduits respectés.
+- **Hors ligne** : un bouton « Garder tout le guide sur mon téléphone ».

@@ -153,5 +153,396 @@
    }
   ],
   "confiance": "moyenne"
+ },
+ {
+  "id": "electrique-camping-car",
+  "theme": "admin",
+  "type": "projet",
+  "titre": "Un camping-car à moteur électrique : est-ce déjà raisonnable ?",
+  "mots": [
+   "camping-car électrique",
+   "van électrique",
+   "fourgon électrique",
+   "autonomie camping-car électrique",
+   "acheter électrique",
+   "borne de recharge camping-car",
+   "moteur électrique"
+  ],
+  "reponse": "Pour un petit van et des étapes de moins de 200 km, oui. Pour un grand camping-car et de longues traversées, pas encore : peu de modèles, prix élevés, et beaucoup de bornes trop étroites pour un grand véhicule.",
+  "verifier": [
+   {
+    "quoi": "Vos étapes",
+    "comment": "Regardez vos trois derniers voyages : combien de kilomètres par jour ?",
+    "si": "Plus de 250 km la plupart des jours : il faudra une longue pause de recharge."
+   },
+   {
+    "quoi": "Le gabarit",
+    "comment": "Hauteur et longueur du modèle choisi.",
+    "si": "Beaucoup de bornes sont sous un toit ou dans une place courte : repérez-les avant sur une application."
+   },
+   {
+    "quoi": "Où dormez-vous ?",
+    "comment": "Avec une borne, ou en pleine nature ?",
+    "si": "Toujours loin de tout : l'électrique sera une contrainte."
+   }
+  ],
+  "etapes": [
+   "Louez-en un pour une semaine avant d'acheter.",
+   "Demandez l'autonomie réelle, chargé et à 100 km/h, pas celle de la brochure.",
+   "Demandez le poids autorisé et la charge utile qui reste : les batteries pèsent lourd.",
+   "Vérifiez avec quel permis il se conduit avant de signer."
+  ],
+  "solutions": [
+   {
+    "nom": "Louer pour essayer",
+    "pour": "Avant de décider",
+    "plus": "On voit tout de suite si les pauses gênent",
+    "moins": "Peu de modèles à louer",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Petit van électrique",
+    "pour": "Week-ends, étapes courtes",
+    "plus": "Silencieux, entre en ville",
+    "moins": "Peu de place, prix",
+    "budget": "50 000 à 80 000 €",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Diesel récent",
+    "pour": "Longs voyages, grand véhicule",
+    "plus": "Autonomie, choix",
+    "moins": "Bruit, zones à faibles émissions",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Autonomie réelle annoncée par un guide de voyageurs : 200 à 350 km, contre 400 km et plus dans les brochures (décembre 2026)",
+   "Recharge rapide : environ 30 minutes pour atteindre 80 %"
+  ],
+  "attention": "Ne branchez pas le moteur sur la borne d'un emplacement de camping sans demander : elle n'est pas faite pour cela et peut sauter ou chauffer.",
+  "astuce": "Une longue pause de recharge se fait bien à l'heure du repas.",
+  "voir": [
+   "permis-425",
+   "choisir-type",
+   "borne-voiture-electrique",
+   "louer-pour-essayer"
+  ],
+  "sources": [
+   {
+    "url": "https://www.laplanetedecaro.com/la-vanlife-version-electrique/",
+    "titre": "La Planète de Caro — Camping-car électrique : prix, modèles, autonomie (décembre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "penurie-carburant",
+  "theme": "voyage",
+  "type": "panne",
+  "titre": "Plus de gazole dans les stations : comment continuer ?",
+  "mots": [
+   "pénurie de carburant",
+   "grève carburant",
+   "station vide",
+   "plus de gazole",
+   "jerrican",
+   "bidon de gazole",
+   "trouver une station ouverte",
+   "blocage raffinerie"
+  ],
+  "reponse": "Cherchez les stations encore livrées sur le site officiel prix-carburants.gouv.fr, faites le plein dès la moitié du réservoir et roulez doucement. Un bidon de réserve est permis, sauf si le préfet du département l'a interdit.",
+  "verifier": [
+   {
+    "quoi": "Combien reste-t-il ?",
+    "comment": "Regardez l'autonomie affichée et votre jauge.",
+    "si": "Moins de 150 km : ne partez pas sans avoir trouvé une station."
+   },
+   {
+    "quoi": "Le bidon est-il permis ici ?",
+    "comment": "Regardez le site de la préfecture du département.",
+    "si": "Arrêté en cours : ne remplissez aucun bidon."
+   },
+   {
+    "quoi": "Votre chauffage",
+    "comment": "Marche-t-il au gazole du réservoir ?",
+    "si": "Il s'arrête avant que le réservoir soit vide : prévoyez une autre chaleur."
+   }
+  ],
+  "etapes": [
+   "Restez sur place un jour ou deux si vous êtes bien : c'est souvent la meilleure solution.",
+   "Appelez la station avant de faire le détour.",
+   "Roulez à 80 ou 90 km/h : vous gagnez beaucoup de kilomètres.",
+   "Passez la frontière si elle est proche."
+  ],
+  "solutions": [
+   {
+    "nom": "Attendre sur place",
+    "pour": "Séjour agréable",
+    "plus": "Gratuit, sans stress",
+    "moins": "Il faut de l'eau et du courant",
+    "budget": "",
+    "qui": "soi-même"
+   },
+   {
+    "nom": "Bidon prévu pour le carburant",
+    "pour": "Régions vides",
+    "plus": "Une marge de 100 à 200 km",
+    "moins": "Odeur, danger, parfois interdit",
+    "budget": "",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [
+   "Transport par un particulier : 60 litres au plus par bidon, 240 litres par véhicule (règle nationale, citée par un avocat, 2026)"
+  ],
+  "attention": "Jamais de bidon de carburant dans la cellule où l'on dort. Seulement un récipient fait pour le carburant, fermé, calé dans une soute aérée, loin du gaz et des flammes.",
+  "astuce": "",
+  "voir": [
+   "carburant-moins",
+   "x_panneseche",
+   "chauffage-coupe-nuit"
+  ],
+  "sources": [
+   {
+    "url": "https://kohenavocats.com/jerrican-essence-transport-60-litres-stockage-maison-arrete-prefet-interdiction-risques-2026/",
+    "titre": "Cabinet Kohen Avocats — Jerrican : ce que l'on peut transporter (2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "chasse-foret",
+  "theme": "securite",
+  "type": "vie",
+  "titre": "Je suis garé en forêt et j'entends des coups de feu : la chasse",
+  "mots": [
+   "chasse",
+   "chasseurs",
+   "battue",
+   "coups de feu",
+   "promener le chien pendant la chasse",
+   "forêt en automne",
+   "gilet orange",
+   "sécurité forêt"
+  ],
+  "reponse": "D'octobre à février, la chasse est possible presque tous les jours selon le département. Mettez du orange, sur vous et sur le chien, restez sur les grands chemins, et faites demi-tour devant un panneau « chasse en cours ».",
+  "verifier": [
+   {
+    "quoi": "Y a-t-il une chasse aujourd'hui ?",
+    "comment": "Demandez à la mairie et regardez les panneaux à l'entrée des chemins.",
+    "si": "Battue annoncée : garez-vous et promenez-vous ailleurs ce jour-là."
+   },
+   {
+    "quoi": "Votre place de nuit",
+    "comment": "Êtes-vous sur un chemin ou une lisière ?",
+    "si": "Les chasseurs arrivent tôt : préférez un vrai parking près d'un village."
+   }
+  ],
+  "etapes": [
+   "Portez un gilet orange ; évitez le brun, le vert, le beige et le blanc.",
+   "Tenez le chien en laisse, avec un gilet orange aussi.",
+   "Entendez-vous des trompes, des chiens ou des tirs ? Ne traversez pas : contournez ou repartez.",
+   "Manière de tirer dangereuse : éloignez-vous d'abord, puis appelez le 17."
+  ],
+  "solutions": [
+   {
+    "nom": "Gilet orange pour chacun, chien compris",
+    "pour": "Toutes les balades d'automne",
+    "plus": "Visible de loin",
+    "moins": "",
+    "budget": "Quelques euros",
+    "qui": "magasin"
+   }
+  ],
+  "chiffres": [],
+  "attention": "L'absence de panneau ou d'alerte sur une application ne prouve pas qu'il n'y a pas de chasse.",
+  "astuce": "",
+  "voir": [
+   "foret-dormir",
+   "animaux-sauvages",
+   "chien-perdu"
+  ],
+  "sources": [
+   {
+    "url": "https://www.parcours-rando.fr/2026/10/11/randonner-trekker-courir-periode-de-chasse/",
+    "titre": "Parcours Rando — Randonner en période de chasse (octobre 2026)",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "auto-stoppeur",
+  "theme": "conduite",
+  "type": "vie",
+  "titre": "Puis-je prendre un auto-stoppeur dans mon camping-car ?",
+  "mots": [
+   "auto-stop",
+   "autostoppeur",
+   "prendre quelqu'un en stop",
+   "faire monter un inconnu",
+   "covoiturage camping-car",
+   "passager en plus"
+  ],
+  "reponse": "Oui, s'il a une vraie place assise avec ceinture, comptée sur la carte grise. En cas d'accident, il est couvert par votre assurance comme n'importe quel passager.",
+  "verifier": [
+   {
+    "quoi": "La place",
+    "comment": "Comptez les ceintures et la case S.1 de la carte grise.",
+    "si": "Toutes prises : refusez. Personne ne voyage dans le lit ou debout."
+   },
+   {
+    "quoi": "L'âge",
+    "comment": "Demandez-le.",
+    "si": "Mineur : refusez, vous pourriez être poursuivi."
+   }
+  ],
+  "etapes": [
+   "Arrêtez-vous seulement où c'est permis : jamais sur la bande d'arrêt d'urgence.",
+   "Demandez la destination avant d'ouvrir.",
+   "Gardez clés, papiers et téléphone sur vous à chaque pause.",
+   "Un doute ? Dites non poliment et repartez."
+  ],
+  "solutions": [],
+  "chiffres": [],
+  "attention": "Avant une frontière, ne prenez personne : vous répondez de ce qui est transporté dans votre véhicule.",
+  "astuce": "",
+  "voir": [
+   "places-carte-grise",
+   "securite-places-ceintures",
+   "securite-cacher-valeurs"
+  ],
+  "sources": [
+   {
+    "url": "https://www.matmut.fr/assurance/auto/conseils/auto-stop-reglementation",
+    "titre": "Matmut — Auto-stop en France : loi et assurances",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "vitres-teintees",
+  "theme": "porteur",
+  "type": "projet",
+  "titre": "Puis-je teinter les vitres de la cabine ?",
+  "mots": [
+   "vitres teintées",
+   "film solaire cabine",
+   "film pare-brise",
+   "teinter les vitres",
+   "chaleur cabine vitres",
+   "amende vitres teintées"
+  ],
+  "reponse": "Pas devant : le pare-brise et les vitres des deux portes avant doivent laisser passer au moins 70 % de la lumière. Contre la chaleur à l'arrêt, un volet isolant extérieur fait bien mieux.",
+  "verifier": [
+   {
+    "quoi": "Quelle vitre ?",
+    "comment": "Pare-brise et portes avant, ou vitres derrière vous ?",
+    "si": "Derrière le conducteur, un film est permis."
+   },
+   {
+    "quoi": "Le véhicule est-il d'occasion ?",
+    "comment": "Regardez si un film a déjà été posé devant.",
+    "si": "Film foncé : faites-le retirer avant le contrôle."
+   }
+  ],
+  "etapes": [],
+  "solutions": [
+   {
+    "nom": "Volet isolant extérieur",
+    "pour": "Chaleur et froid à l'arrêt",
+    "plus": "Le plus efficace, cache la vue",
+    "moins": "À poser chaque soir",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Rideaux plissés de cabine",
+    "pour": "Intimité tous les soirs",
+    "plus": "Toujours en place",
+    "moins": "Isole moins",
+    "budget": "",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Film derrière le conducteur",
+    "pour": "Fourgon vitré",
+    "plus": "Moins de soleil, plus d'intimité",
+    "moins": "Pose soignée",
+    "budget": "",
+    "qui": "atelier"
+   }
+  ],
+  "chiffres": [
+   "Vitres avant trop foncées : 135 €, 3 points en moins, immobilisation possible"
+  ],
+  "attention": "",
+  "astuce": "",
+  "voir": [
+   "isolant-interieur-exterieur",
+   "rideaux-isolants",
+   "cabine-froide"
+  ],
+  "sources": [
+   {
+    "url": "https://www.legipermis.com/infractions/vitres-teintees-interdites.html",
+    "titre": "LegiPermis — Vitres teintées : amende et points",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
+ },
+ {
+  "id": "naturisme",
+  "theme": "stationnement",
+  "type": "vie",
+  "titre": "Aller dans un camping naturiste avec mon camping-car",
+  "mots": [
+   "naturisme",
+   "camping naturiste",
+   "naturiste camping-car",
+   "nudiste",
+   "plage naturiste"
+  ],
+  "reponse": "Les campings naturistes ont en général des emplacements pour camping-cars. À l'arrivée, l'accueil explique les zones où l'on est nu et celles où l'on ne l'est pas ; débutants et familles sont les bienvenus dans la plupart.",
+  "verifier": [
+   {
+    "quoi": "La carte de fédération",
+    "comment": "Demandez par téléphone si une licence est exigée ou vendue sur place.",
+    "si": "Exigée : demandez son prix, il s'ajoute à la nuit."
+   },
+   {
+    "quoi": "L'ambiance",
+    "comment": "Familles, couples, adultes seulement ?",
+    "si": "Regardez le site du camping avant de réserver."
+   }
+  ],
+  "etapes": [
+   "Emportez une grande serviette par personne : on la pose avant de s'asseoir.",
+   "Jamais de photo sans l'accord de tous.",
+   "Hors du camping et des plages signalées, on s'habille."
+  ],
+  "solutions": [],
+  "chiffres": [],
+  "attention": "Protégez-vous plus que d'habitude du soleil, surtout la première semaine.",
+  "astuce": "",
+  "voir": [
+   "camping-reservation",
+   "savoir-vivre"
+  ],
+  "sources": [
+   {
+    "url": "https://www.naturisme-tv.com/campings-naturistes-france/camping-naturiste/",
+    "titre": "Naturisme TV — Camping naturiste : guide pour bien choisir",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "faible"
  }
 ]
