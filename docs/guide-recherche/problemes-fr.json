@@ -217,7 +217,7 @@
   ],
   "type": "projet",
   "frequence": 5,
-  "deja": "h_lith",
+  "deja": null,
   "solutions_vues": [
    "vérifier que le chargeur et le régulateur solaire acceptent le lithium",
    "ajouter un booster DC-DC pour la charge en roulant",
@@ -248,7 +248,7 @@
   "solutions_vues": [
    "compter ce que consomme chaque appareil par jour",
    "panneau solaire et régulateur MPPT",
-   "deuxième batterie identique ou lithium",
+   "deuxième batterie identique, ou lithium avec booster et chargeur compatibles",
    "économiser (LED, télé basse consommation, recharger en roulant)"
   ],
   "sources": [
@@ -274,7 +274,7 @@
   "solutions_vues": [
    "deux batteries identiques, même âge et même modèle",
    "ne pas coupler une neuve et une vieille",
-   "une seule plus grosse ou une lithium plus légère selon le budget"
+   "une seule plus grosse, ou une lithium plus légère avec booster et chargeur compatibles"
   ],
   "sources": [
    "https://www.routard.com/forums/t/mettre-une-deuxieme-batterie-dans-un-camping-car/193009",
@@ -454,7 +454,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 4,
-  "deja": "p_convertisseur",
+  "deja": null,
   "solutions_vues": [
    "additionner la puissance de démarrage des appareils",
    "pur sinus pour l'électronique et les moteurs",
@@ -528,7 +528,7 @@
   ],
   "type": "manque",
   "frequence": 3,
-  "deja": "p_station",
+  "deja": null,
   "solutions_vues": [
    "pratique pour un petit van sans installation",
    "se recharge au secteur, en roulant ou au soleil",
@@ -553,7 +553,7 @@
   ],
   "type": "projet",
   "frequence": 3,
-  "deja": "g_efoy",
+  "deja": null,
   "solutions_vues": [
    "utile l'hiver et à l'ombre quand le solaire ne suffit plus",
    "prix d'achat et cartouches de méthanol chers",
@@ -1530,7 +1530,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 4,
-  "deja": "winter",
+  "deja": null,
   "solutions_vues": [
    "ouvrir la bonde du réservoir et la vanne du chauffe-eau",
    "robinets ouverts en position milieu",
@@ -1798,7 +1798,7 @@
   ],
   "type": "panne",
   "frequence": 4,
-  "deja": "p_cassette",
+  "deja": "h_wc",
   "solutions_vues": [
    "flotteur collé par les dépôts : nettoyer avec un produit pour cassette",
    "contact entre cassette et boîtier",
@@ -2046,7 +2046,7 @@
   ],
   "type": "projet",
   "frequence": 4,
-  "deja": "p_wcseches",
+  "deja": null,
   "solutions_vues": [
    "séparer liquide et solide évite les odeurs",
    "prévoir une aération et un fond absorbant",
@@ -2070,7 +2070,7 @@
   ],
   "type": "manque",
   "frequence": 3,
-  "deja": null,
+  "deja": "p_cassette",
   "solutions_vues": [
    "seconde cassette rangée en soute",
    "urinoir ou séparateur",
@@ -2167,7 +2167,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 5,
-  "deja": "p_gaz",
+  "deja": null,
   "solutions_vues": [
    "propane en hiver et dehors, le butane ne se vaporise plus près de 0 °C",
    "vérifier le détendeur et le raccord",
@@ -2696,7 +2696,7 @@
   ],
   "type": "manque",
   "frequence": 3,
-  "deja": "p_induction",
+  "deja": null,
   "solutions_vues": [
    "facile branché, en respectant l'ampérage",
    "sur batterie : lithium, convertisseur puissant et booster",
@@ -2901,7 +2901,7 @@
   "solutions_vues": [
    "borne, câble et fusible",
    "résistance 230 V à contrôler : atelier",
-   "rouler au gaz en attendant"
+   "le faire marcher au gaz à l'arrêt en attendant"
   ],
   "sources": [
    "https://www.routard.com/forums/t/panne-frigo-thetford-sur-220v/270666"
@@ -3146,7 +3146,7 @@
   ],
   "type": "manque",
   "frequence": 3,
-  "deja": "p_glaciere",
+  "deja": null,
   "solutions_vues": [
    "glacière à compression 12 V, avec une ligne directe et un fusible",
    "compter sa consommation",
@@ -3296,7 +3296,7 @@
   ],
   "type": "panne",
   "frequence": 4,
-  "deja": "heater",
+  "deja": "g_web",
   "solutions_vues": [
    "réservoir au-dessus du quart (la prise de gazole est plus haute)",
    "fusibles",
@@ -3942,7 +3942,7 @@
   "deja": null,
   "solutions_vues": [
    "comparer plusieurs points et suivre dans le temps",
-   "un renfort ou un vis peut fausser la mesure",
+   "un renfort ou une vis peut fausser la mesure",
    "contrôle professionnel si un point monte"
   ],
   "sources": [
@@ -5801,7 +5801,7 @@
   ],
   "type": "manque",
   "frequence": 3,
-  "deja": "x_ralentisseur",
+  "deja": "p_ralentisseur",
   "solutions_vues": [
    "prendre les pentes en biais",
    "roulettes de porte-à-faux",
@@ -6139,7 +6139,7 @@
   ],
   "type": "manque",
   "frequence": 3,
-  "deja": "p_auvent",
+  "deja": null,
   "solutions_vues": [
    "auvent gonflable indépendant pour laisser le véhicule partir",
    "parois de store",
@@ -6166,7 +6166,7 @@
   ],
   "type": "manque",
   "frequence": 5,
-  "deja": "h_portevelos",
+  "deja": null,
   "solutions_vues": [
    "peser les vélos sans batterie et comparer à la notice",
    "modèle surbaissé ou à élévateur",
@@ -6998,7 +6998,7 @@
  },
  {
   "theme": "securite",
-  "probleme": "Les portières du Ducato s'ouvrent au tournevis",
+  "probleme": "Les serrures de portes de mon Ducato sont faciles à forcer",
   "variantes": [
    "sécuriser porte ducato",
    "ducato facile à ouvrir",
@@ -7092,7 +7092,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 3,
-  "deja": "x_coffrefort",
+  "deja": null,
   "solutions_vues": [
    "coffre boulonné au châssis",
    "plusieurs cachettes",
@@ -7171,7 +7171,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 3,
-  "deja": "x_extincteur",
+  "deja": null,
   "solutions_vues": [
    "pas obligatoire en France pour un camping-car, même au-dessus de 3,5 t, mais vivement conseillé",
    "obligatoire dans d'autres pays (à vérifier avant de partir)",
@@ -7332,7 +7332,7 @@
   "frequence": 3,
   "deja": null,
   "solutions_vues": [
-   "fusibles, joints, colliers, adhésif d'étanchéité spécialisé, cordons de store, lampe frontale",
+   "fusibles, joints, colliers, cordons de store, lampe frontale",
    "multimètre",
    "trousse de secours et ordonnances",
    "liste de vérification avant de rouler"
@@ -7797,7 +7797,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 3,
-  "deja": "x_erreurcarburant",
+  "deja": null,
   "solutions_vues": [
    "lire l'étiquette de la pompe et celle de la trappe à carburant : elles doivent correspondre",
    "notice du véhicule en cas de doute",
@@ -8150,13 +8150,14 @@
   "solutions_vues": [
    "payer efface le droit de contester",
    "photos du panneau et de la place",
-   "contestation en ligne dans le délai indiqué sur l'avis",
+   "contestation en ligne ou par courrier sous 45 jours",
    "35 € pour un stationnement abusif, 135 € pour un très gênant"
   ],
   "sources": [
    "https://www.camping-car.com/actualites/reglementation/27072-camping-cars-attention-aux-verbalisations-a-tort/",
    "https://www.matmut.fr/assurance/camping-car/conseils/reglementation-stationner-camping-car",
-   "https://www.routard.com/forums/t/verbalisation-des-camping-car/462520"
+   "https://www.routard.com/forums/t/verbalisation-des-camping-car/462520",
+   "https://www.service-public.gouv.fr/particuliers/vosdroits/F18509"
   ]
  },
  {
@@ -8707,7 +8708,7 @@
   "frequence": 4,
   "deja": null,
   "solutions_vues": [
-   "élection de domicile dans une mairie/CCAS ou une association agréée, valable un an et renouvelable",
+   "élection de domicile dans une mairie/CCAS ou une association agréée, valable un an et renouvelable, avec un contact au moins tous les trois mois",
    "hébergement déclaré chez un proche",
    "prévenir banque, impôts, assurance"
   ],
@@ -8715,7 +8716,8 @@
    "https://www.routard.com/forums/t/avoir-une-adresse-fiscale-sans-domicile-fixe/232426",
    "https://www.routard.com/forums/t/comment-faire-une-adresse-fiscale-pour-vivre-en-camping-car/273106",
    "https://www.routard.com/forums/t/adresse-vivre-en-camping-car/280385",
-   "https://www.routard.com/forums/t/comment-trouver-une-assurance-camping-car-en-etant-sdf/436298"
+   "https://www.routard.com/forums/t/comment-trouver-une-assurance-camping-car-en-etant-sdf/436298",
+   "https://www.service-public.gouv.fr/particuliers/vosdroits/F17317"
   ]
  },
  {
@@ -9497,14 +9499,15 @@
   "frequence": 2,
   "deja": null,
   "solutions_vues": [
-   "autorisation de sortie du territoire et papiers",
+   "pour l'étranger : carte d'identité ou passeport et autorisation de sortie du territoire signée d'un parent",
    "assez de places avec ceinture",
    "siège adapté",
    "numéros des parents et carnet de santé"
   ],
   "sources": [
    "https://www.wikicampers.fr/blog/check-list-pour-voyager-en-famille",
-   "https://www.routard.com/forums/t/sieges-enfants-dans-camping-car/291157"
+   "https://www.routard.com/forums/t/sieges-enfants-dans-camping-car/291157",
+   "https://www.service-public.gouv.fr/particuliers/vosdroits/F1922"
   ]
  },
  {
@@ -9654,7 +9657,7 @@
   ],
   "type": "panne",
   "frequence": 3,
-  "deja": "x_therme",
+  "deja": null,
   "solutions_vues": [
    "baisser la température de l'eau",
    "tapis et barres antidérapantes",
@@ -10948,7 +10951,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 5,
-  "deja": "antman",
+  "deja": null,
   "solutions_vues": [
    "porteur : vidange, freins, pneus, distribution",
    "cellule : étanchéité chaque année, gaz, eau",
@@ -11001,7 +11004,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 4,
-  "deja": "winter",
+  "deja": null,
   "solutions_vues": [
    "vider toute l'eau",
    "batteries chargées",
@@ -11220,7 +11223,7 @@
   ],
   "type": "savoir-faire",
   "frequence": 3,
-  "deja": null,
+  "deja": "winter",
   "solutions_vues": [
    "batteries, pneus, liquides",
    "rincer et désinfecter le réservoir",
