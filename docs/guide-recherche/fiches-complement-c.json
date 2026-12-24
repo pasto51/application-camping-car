@@ -840,5 +840,85 @@
    }
   ],
   "confiance": "moyenne"
+ },
+ {
+  "id": "moustiquaire-dechiree",
+  "theme": "cellule",
+  "type": "panne",
+  "titre": "Ma moustiquaire est déchirée ou ses fils ont lâché",
+  "mots": [
+   "moustiquaire déchirée",
+   "trou dans la moustiquaire",
+   "moustiquaire plissée cassée",
+   "fil moustiquaire",
+   "moustiquaire de porte",
+   "moustiquaire lanterneau"
+  ],
+  "reponse": "Un petit trou se ferme avec une pièce autocollante pour moustiquaire. Une grande déchirure demande une toile neuve aux mêmes dimensions, sans changer le cadre. Fils cassés : un kit de cordelettes suffit le plus souvent.",
+  "verifier": [
+   {
+    "quoi": "Toile, fils ou cadre ?",
+    "comment": "Ouvrez et fermez lentement en regardant les plis.",
+    "si": "Plis qui pendent : ce sont les fils. Toile percée : c'est la toile."
+   },
+   {
+    "quoi": "La marque et la taille",
+    "comment": "Cherchez l'étiquette sur le cadre, mesurez hauteur et largeur.",
+    "si": "Notez-les avant d'aller au magasin."
+   }
+  ],
+  "etapes": [
+   "Nettoyez et séchez la toile autour du trou.",
+   "Collez une pièce de chaque côté.",
+   "Pour une toile neuve : ne tirez jamais sur l'ancienne pour décoller le cadre, il se tord.",
+   "Vérifiez que la toile glisse sans effort et sans flotter."
+  ],
+  "solutions": [
+   {
+    "nom": "Pièces autocollantes pour moustiquaire",
+    "pour": "Petit trou",
+    "plus": "Deux minutes",
+    "moins": "Se voit",
+    "budget": "Quelques euros",
+    "qui": "magasin"
+   },
+   {
+    "nom": "Toile ou cordelettes de rechange",
+    "pour": "Grande déchirure, fils cassés",
+    "plus": "On garde le cadre",
+    "moins": "Deux heures de patience",
+    "budget": "Souvent moins de 20 € pour les cordelettes",
+    "qui": "magasin|atelier"
+   },
+   {
+    "nom": "Moustiquaire neuve complète",
+    "pour": "Cadre tordu",
+    "plus": "Comme neuf",
+    "moins": "Prix",
+    "budget": "100 à 500 €",
+    "qui": "magasin|atelier"
+   }
+  ],
+  "chiffres": [],
+  "attention": "",
+  "astuce": "Une bande de couleur collée à hauteur des yeux évite de passer à travers, surtout avec des enfants ou un chien.",
+  "voir": [
+   "p_storeplisse",
+   "moustiquaire-porte",
+   "exterieur-moucherons"
+  ],
+  "sources": [
+   {
+    "url": "https://www.fornomad.fr/reparer-moustiquaire-plissee-porte-camping-car/",
+    "titre": "Fornomad — Réparer une moustiquaire plissée de porte",
+    "langue": "fr"
+   },
+   {
+    "url": "https://www.wikicampers.fr/blog/reparer-une-moustiquaire-de-porte-de-camping-car",
+    "titre": "Wikicampers — Réparer une moustiquaire de porte",
+    "langue": "fr"
+   }
+  ],
+  "confiance": "moyenne"
  }
 ]
